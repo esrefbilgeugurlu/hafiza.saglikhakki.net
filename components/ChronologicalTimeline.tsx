@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useMemo, useRef, useState } from "react";
 import { ArrowUpRight, Clock, MapPin } from "lucide-react";
 import type { Locale, Vaka } from "@/types/archive";
 import { getAllCaseMedia, type UiStrings } from "@/lib/archive-data";
@@ -21,6 +21,9 @@ export function ChronologicalTimeline({
   const { openCase } = useCaseDrawer();
   const [era, setEra] = useState<EraKey>("ALL");
   const [scope, setScope] = useState<string>("ALL");
+  const [expanded, setExpanded] = useState(false);
+  const sectionRef = useRef<HTMLElement>(null);
+  const MOBILE_LIMIT = 6;
 
   const mediaMap = useMemo(() => getAllCaseMedia(), []);
 
@@ -91,6 +94,7 @@ export function ChronologicalTimeline({
 
   return (
     <section
+      ref={sectionRef}
       id="zaman-tuneli"
       aria-label={locale === "tr" ? "Kronolojik Zaman Tüneli" : "Chronological Timeline"}
       className="border-t border-[var(--border)] pt-12"
@@ -121,7 +125,10 @@ export function ChronologicalTimeline({
         <div className="flex flex-wrap gap-1.5">
           <button
             type="button"
-            onClick={() => setScope("ALL")}
+            onClick={() => {
+              setScope("ALL");
+              setExpanded(false);
+            }}
             className={`rounded border px-2.5 py-1 font-mono-code text-xs transition-colors ${
               scope === "ALL"
                 ? "border-[var(--navy)] bg-[var(--navy-solid)] text-[#F5F2EB]"
@@ -134,7 +141,10 @@ export function ChronologicalTimeline({
             <button
               key={s}
               type="button"
-              onClick={() => setScope(s === scope ? "ALL" : s)}
+              onClick={() => {
+                setScope(s === scope ? "ALL" : s);
+                setExpanded(false);
+              }}
               className={`rounded border px-2.5 py-1 font-mono-code text-xs transition-colors ${
                 scope === s
                   ? "border-[var(--navy)] bg-[var(--navy-solid)] text-[#F5F2EB]"
@@ -155,7 +165,10 @@ export function ChronologicalTimeline({
             <button
               key={item.key}
               type="button"
-              onClick={() => setEra(item.key)}
+              onClick={() => {
+                setEra(item.key);
+                setExpanded(false);
+              }}
               className={`rounded-full px-3.5 py-1.5 text-xs font-medium transition-colors ${
                 active
                   ? "bg-[var(--burgundy)] text-[#F5F2EB]"
@@ -173,7 +186,12 @@ export function ChronologicalTimeline({
         {visibleCases.map((vaka, idx) => {
           const media = mediaMap[vaka.id];
           return (
-            <li key={vaka.id} className="relative">
+            <li
+              key={vaka.id}
+              className={`relative ${
+                !expanded && idx >= MOBILE_LIMIT ? "hidden sm:block" : ""
+              }`}
+            >
               <span
                 aria-hidden="true"
                 className="absolute -left-[27px] top-5 h-3 w-3 rounded-full border-2 border-[var(--navy)] bg-[var(--bg)] sm:-left-[35px]"
@@ -243,6 +261,33 @@ export function ChronologicalTimeline({
           );
         })}
       </ol>
+
+      {visibleCases.length > MOBILE_LIMIT && (
+        <button
+          type="button"
+          aria-expanded={expanded}
+          onClick={() => {
+            if (expanded) {
+              setExpanded(false);
+              sectionRef.current?.scrollIntoView({
+                behavior: "smooth",
+                block: "start",
+              });
+            } else {
+              setExpanded(true);
+            }
+          }}
+          className="mt-5 w-full rounded border border-[var(--navy)]/40 bg-[var(--bg)] px-3 py-2 text-sm font-medium text-[var(--navy)] sm:hidden"
+        >
+          {expanded
+            ? locale === "tr"
+              ? "Daha az göster"
+              : "Show less"
+            : locale === "tr"
+              ? `Devamını gör (${visibleCases.length - MOBILE_LIMIT} vaka daha)`
+              : `See more (${visibleCases.length - MOBILE_LIMIT} more cases)`}
+        </button>
+      )}
     </section>
   );
 }

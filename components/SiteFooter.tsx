@@ -26,11 +26,11 @@ export function SiteFooter({
     mounted && theme === "dark" ? org.logo_koyu_zemin : org.logo_acik_zemin;
 
   return (
-    <footer className="no-print mt-16 border-t border-[var(--border)] bg-[var(--surface)]">
-      <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+    <footer className="no-print mt-12 border-t border-[var(--border)] bg-[var(--surface)] sm:mt-16">
+      <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-10">
         {/* Partner & Lead Organization Logos */}
-        <div className="flex flex-col justify-between gap-6 border-b border-[var(--border)] pb-8 md:flex-row md:items-center">
-          <div className="flex flex-wrap items-center gap-5 sm:gap-7">
+        <div className="flex flex-col justify-between gap-5 border-b border-[var(--border)] pb-6 sm:gap-6 sm:pb-8 md:flex-row md:items-center">
+          <div className="flex flex-wrap items-center gap-4 sm:gap-7">
             <a
               href={org.web}
               target="_blank"
@@ -41,7 +41,7 @@ export function SiteFooter({
               <img
                 src={shLogoSrc}
                 alt={org.alt_metin[locale]}
-                className="h-8 w-auto object-contain sm:h-9"
+                className="h-7 w-auto object-contain sm:h-9"
               />
             </a>
 
@@ -60,19 +60,19 @@ export function SiteFooter({
               <img
                 src={program.logo_hafiza_ve_genclik_yerel}
                 alt={program.kurum_adi[locale]}
-                className="h-12 w-auto object-contain sm:h-14 dark:invert dark:opacity-90"
+                className="h-11 w-auto object-contain sm:h-14 dark:invert dark:opacity-90"
               />
             </a>
           </div>
 
-          <div className="flex flex-wrap items-center gap-2 text-xs">
+          <div className="grid grid-cols-2 gap-2 text-xs sm:flex sm:flex-wrap sm:items-center">
             <a
               href={`mailto:${org.eposta}?subject=${encodeURIComponent(
                 locale === "tr"
                   ? "Tıbbın Hafızası — Kaynak Önerisi / Düzeltme"
                   : "Memory of Medicine — Source Suggestion / Correction"
               )}`}
-              className="inline-flex items-center gap-1.5 rounded border border-[var(--navy)]/40 bg-[var(--bg)] px-3 py-1.5 font-medium text-[var(--navy)] transition-colors hover:bg-[var(--navy-solid)] hover:text-[#F5F2EB]"
+              className="inline-flex items-center justify-center gap-1.5 rounded border border-[var(--navy)]/40 bg-[var(--bg)] px-3 py-1.5 font-medium text-[var(--navy)] transition-colors hover:bg-[var(--navy-solid)] hover:text-[#F5F2EB]"
             >
               <Mail className="h-3.5 w-3.5" aria-hidden="true" />
               <span>{ui.labels.suggest_correction}</span>
@@ -80,7 +80,7 @@ export function SiteFooter({
 
             <Link
               href={`/${locale}/gizlilik`}
-              className="inline-flex items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--bg)] px-3 py-1.5 font-medium text-[var(--ink-muted)] transition-colors hover:border-[var(--ink)] hover:text-[var(--ink)]"
+              className="inline-flex items-center justify-center gap-1.5 rounded border border-[var(--border)] bg-[var(--bg)] px-3 py-1.5 font-medium text-[var(--ink-muted)] transition-colors hover:border-[var(--ink)] hover:text-[var(--ink)]"
             >
               <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
               <span>{ui.labels.privacy_link}</span>
@@ -100,22 +100,24 @@ export function SiteFooter({
             <BrandMark className="h-9 w-9 shrink-0 sm:h-10 sm:w-10" />
             <span>{siteConfig.proje.kisa_ad[locale]}</span>
           </Link>
-          <span className="hidden h-4 w-px bg-[var(--border)] sm:inline-block" aria-hidden="true" />
-          {ui.nav.map((item) => (
+          <span className="hidden h-4 w-px bg-[var(--border)] md:inline-block" aria-hidden="true" />
+          <div className="hidden md:contents">
+            {ui.nav.map((item) => (
+              <Link
+                key={item.yol}
+                href={`/${locale}${item.yol}`}
+                className="hover:text-[var(--navy)] hover:underline"
+              >
+                {item.etiket}
+              </Link>
+            ))}
             <Link
-              key={item.yol}
-              href={`/${locale}${item.yol}`}
+              href={`/${locale}/gizlilik`}
               className="hover:text-[var(--navy)] hover:underline"
             >
-              {item.etiket}
+              {ui.labels.colophon_link}
             </Link>
-          ))}
-          <Link
-            href={`/${locale}/gizlilik`}
-            className="hover:text-[var(--navy)] hover:underline"
-          >
-            {ui.labels.colophon_link}
-          </Link>
+          </div>
         </nav>
 
         {/* Disclaimer & Metadata Row */}
@@ -125,7 +127,7 @@ export function SiteFooter({
           </p>
 
           <div className="flex flex-col gap-2 text-xs text-[var(--ink-muted)] md:items-end">
-            <div className="flex flex-wrap items-center gap-3">
+            <div className="flex flex-col gap-1.5 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3">
               <a
                 href={org.web}
                 target="_blank"
@@ -171,7 +173,7 @@ export function SiteFooter({
               </a>
               <Link
                 href={`/${locale}/gizlilik`}
-                className="hover:text-[var(--navy)]"
+                className="hidden hover:text-[var(--navy)] sm:inline"
               >
                 {ui.labels.colophon_link}
               </Link>
