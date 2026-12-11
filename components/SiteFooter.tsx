@@ -95,9 +95,9 @@ export function SiteFooter({
         >
           <Link
             href={`/${locale}`}
-            className="mr-1 inline-flex items-center gap-2 font-serif-display text-sm font-semibold text-[var(--ink)] hover:text-[var(--navy)]"
+            className="mr-1 inline-flex items-center gap-2.5 font-serif-display text-sm font-semibold text-[var(--ink)] hover:text-[var(--navy)]"
           >
-            <BrandMark className="h-6 w-6 shrink-0" />
+            <BrandMark className="h-9 w-9 shrink-0 sm:h-10 sm:w-10" />
             <span>{siteConfig.proje.kisa_ad[locale]}</span>
           </Link>
           <span className="hidden h-4 w-px bg-[var(--border)] sm:inline-block" aria-hidden="true" />

@@ -99,9 +99,9 @@ export function SiteHeader({
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-2.5 px-3.5 py-2.5 sm:px-6 sm:py-3">
         <Link
           href={`/${locale}`}
-          className="group flex shrink-0 items-center gap-2.5 sm:gap-3 focus:outline-none"
+          className="group flex shrink-0 items-center gap-3 sm:gap-3.5 focus:outline-none"
         >
-          <BrandMark className="h-9 w-9 shrink-0 transition-transform group-hover:scale-[1.03] sm:h-10 sm:w-10" />
+          <BrandMark className="h-11 w-11 shrink-0 transition-transform group-hover:scale-[1.03] sm:h-14 sm:w-14" />
           <div className="leading-none">
             <span className="block whitespace-nowrap font-serif-display text-[17px] font-semibold leading-tight tracking-tight text-[var(--ink)] sm:text-xl">
               {projectTitle}

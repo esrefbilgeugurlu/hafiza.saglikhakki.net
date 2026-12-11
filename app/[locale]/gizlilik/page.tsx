@@ -9,9 +9,11 @@ import {
   Mail,
   Presentation,
   Scale,
+  Shapes,
   ShieldCheck,
   Users,
 } from "lucide-react";
+import { BrandMark } from "@/components/BrandMark";
 import { buildLocaleMetadata } from "@/config/seo-next-metadata";
 import { getSiteConfig, getVakalar, isValidLocale } from "@/lib/archive-data";
 
@@ -272,6 +274,106 @@ export default async function GizlilikPage({
             <Mail className="h-3.5 w-3.5" aria-hidden="true" />
             <span>{kunye.iletisim_ve_duzeltme_bildirimi}</span>
           </a>
+        </div>
+      </section>
+
+      {/* Project Emblem & Visual Symbolism */}
+      <section
+        id="amblem"
+        aria-labelledby="emblem-heading"
+        className="rounded-md border border-[var(--border)] bg-[var(--surface)] p-6 space-y-5"
+      >
+        <div className="space-y-1">
+          <div className="flex items-center gap-2 font-mono-code text-xs font-semibold uppercase tracking-wider text-[var(--burgundy)]">
+            <Shapes className="h-4 w-4" aria-hidden="true" />
+            <span>
+              {locale === "tr" ? "AMBLEM & SİMGE ANLAMI" : "EMBLEM & SYMBOLISM"}
+            </span>
+          </div>
+          <h2
+            id="emblem-heading"
+            className="font-serif-display text-xl font-semibold text-[var(--ink)] sm:text-2xl"
+          >
+            {locale === "tr"
+              ? "Proje Amblemi ve Görsel Dili"
+              : "Project Emblem & Visual Symbolism"}
+          </h2>
+        </div>
+
+        <div className="flex flex-col gap-6 md:flex-row md:items-start">
+          <div className="flex shrink-0 flex-col items-center gap-3 rounded-md border border-[var(--border)] bg-[var(--bg)] p-5 md:w-52">
+            <BrandMark className="h-28 w-28 sm:h-32 sm:w-32" />
+            <p className="text-center font-mono-code text-[11px] text-[var(--ink-muted)]">
+              {locale === "tr"
+                ? "Dil bağımsız arşiv mührü"
+                : "Language-independent archival seal"}
+            </p>
+            <a
+              href="/logos/project-emblem.svg"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 font-mono-code text-[11px] font-medium text-[var(--navy)] hover:underline"
+            >
+              <span>
+                {locale === "tr" ? "SVG olarak görüntüle" : "View vector SVG"}
+              </span>
+              <ExternalLink className="h-3 w-3" aria-hidden="true" />
+            </a>
+          </div>
+
+          <div className="flex-1 space-y-4">
+            <p className="text-sm leading-relaxed text-[var(--ink)]">
+              {locale === "tr"
+                ? "Tıbbın Hafızası / Memory of Medicine amblemi, hem Türkçe hem İngilizce yayınlarda harf veya kısaltmaya bağlı kalmadan aynı anlamı taşıyan evrensel bir hafıza mührü olarak tasarlandı. Amblemdeki her biçim ve renk, arşivin temel ilkelerini temsil eder:"
+                : "The Tıbbın Hafızası / Memory of Medicine emblem was designed as a language-independent archival seal carrying the same meaning across both Turkish and English editions without relying on initials. Each form and color reflects a core principle of the archive:"}
+            </p>
+
+            <div className="grid gap-3 sm:grid-cols-2">
+              <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-3.5 text-xs leading-relaxed text-[var(--ink-muted)]">
+                <strong className="mb-1 block font-mono-code text-[11px] uppercase tracking-wider text-[var(--navy)]">
+                  {locale === "tr"
+                    ? "Açık Arşiv Defteri"
+                    : "Open Archival Ledger"}
+                </strong>
+                {locale === "tr"
+                  ? "Alt kısımdaki açık sayfa kıvrımları, tıbbın kamusal hafızasını, belgelere dayalı açık erişimli arşivi ve gelecek kuşaklara bırakılan tarihsel kaydı simgeler."
+                  : "The open pages at the base represent the public memory of medicine, open-access documentary evidence, and the historical record preserved for future generations."}
+              </div>
+
+              <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-3.5 text-xs leading-relaxed text-[var(--ink-muted)]">
+                <strong className="mb-1 block font-mono-code text-[11px] uppercase tracking-wider text-[var(--burgundy)]">
+                  {locale === "tr"
+                    ? "Asklepios Asası & Etik Uyarı Noktası"
+                    : "Rod of Asclepius & Ethical Marker"}
+                </strong>
+                {locale === "tr"
+                  ? "Merkezdeki dikey asa ve yılan tıp geleneğini temsil eder; yılanın başındaki kızıl nokta ise etik sorumluluğa ve tarihsel ihlallere karşı uyanıklığa işaret eder."
+                  : "The central staff and single serpent signify the healing tradition, while the crimson dot at the serpent's head marks ethical accountability and vigilance against historical abuses."}
+              </div>
+
+              <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-3.5 text-xs leading-relaxed text-[var(--ink-muted)]">
+                <strong className="mb-1 block font-mono-code text-[11px] uppercase tracking-wider text-[var(--archive-blue)]">
+                  {locale === "tr"
+                    ? "Gölge Arşiv Köşe Çerçeveleri"
+                    : "Shadow Archive Corner Brackets"}
+                </strong>
+                {locale === "tr"
+                  ? "Dört köşedeki arşiv kadraj çizgileri, kaydı tutulmamış ya da adı silinmiş özneler için bırakılan boş anıt çerçevesini ve görünmez kılınan hafızayı temsil eder."
+                  : "The four corner framing marks echo the empty memorial frames of the Shadow Archive, honoring unnamed or silenced subjects whose records were erased."}
+              </div>
+
+              <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-3.5 text-xs leading-relaxed text-[var(--ink-muted)]">
+                <strong className="mb-1 block font-mono-code text-[11px] uppercase tracking-wider text-[var(--green)]">
+                  {locale === "tr"
+                    ? "Lacivert Zemin & Bordo Mühür"
+                    : "Navy Field & Burgundy Seal"}
+                </strong>
+                {locale === "tr"
+                  ? "Sağlık Hakkı Derneği'nin kurumsal laciverti (#13294B) kamusal güveni ve sürekliliği; üstteki oksit bordo şerit (#8C2D2D) ise tarihsel yüzleşmeyi ve hesap verebilirliği simgeler."
+                  : "The Health Right Association's institutional navy (#13294B) anchors public trust and continuity, while the oxide burgundy seal bar (#8C2D2D) signifies historical reckoning and accountability."}
+              </div>
+            </div>
+          </div>
         </div>
       </section>
     </div>
