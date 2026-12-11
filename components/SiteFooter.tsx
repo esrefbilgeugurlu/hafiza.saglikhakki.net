@@ -51,15 +51,15 @@ export function SiteFooter({
             />
 
             <a
-              href={siteConfig.proje.program_baglantisi}
+              href={program.kurum_web}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center py-1 transition-opacity hover:opacity-85"
-              title={program.program_adi[locale]}
+              title={program.kurum_adi[locale]}
             >
               <img
                 src={program.logo_hafiza_ve_genclik_yerel}
-                alt={program.program_adi[locale]}
+                alt={program.kurum_adi[locale]}
                 className="h-12 w-auto object-contain sm:h-14 dark:invert dark:opacity-90"
               />
             </a>
@@ -136,12 +136,26 @@ export function SiteFooter({
                 <ExternalLink className="h-3 w-3" aria-hidden="true" />
               </a>
               <a
-                href={siteConfig.proje.program_baglantisi}
+                href={program.kurum_web}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 hover:text-[var(--navy)]"
               >
-                <span>hafizavegenclik.org</span>
+                <span>hakikatadalethafiza.org</span>
+                <ExternalLink className="h-3 w-3" aria-hidden="true" />
+              </a>
+              <a
+                href={program.program_web}
+                target="_blank"
+                rel="noopener noreferrer"
+                title="hafizavegenclik.org"
+                className="inline-flex items-center gap-1 hover:text-[var(--navy)]"
+              >
+                <span>
+                  {locale === "tr"
+                    ? "Hafıza ve Gençlik Programı"
+                    : "Memory & Youth Program"}
+                </span>
                 <ExternalLink className="h-3 w-3" aria-hidden="true" />
               </a>
             </div>

@@ -176,8 +176,26 @@ export default async function GizlilikPage({
             <dt className="font-mono-code text-[11px] uppercase tracking-wider text-[var(--ink-muted)]">
               {locale === "tr" ? "Program Bağlamı" : "Program Context"}
             </dt>
-            <dd className="mt-1 text-sm font-medium text-[var(--ink)]">
-              {program.program_adi[locale]} — {program.kurum_adi[locale]}
+            <dd className="mt-1 flex flex-wrap items-center gap-1.5 text-sm font-medium text-[var(--ink)]">
+              <a
+                href={program.kurum_web}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-[var(--navy)] hover:underline"
+              >
+                <span>{program.kurum_adi[locale]}</span>
+                <ExternalLink className="h-3 w-3" aria-hidden="true" />
+              </a>
+              <span aria-hidden="true">—</span>
+              <a
+                href={program.program_web}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-[var(--navy)] hover:underline"
+              >
+                <span>{program.program_adi[locale]}</span>
+                <ExternalLink className="h-3 w-3" aria-hidden="true" />
+              </a>
             </dd>
           </div>
 

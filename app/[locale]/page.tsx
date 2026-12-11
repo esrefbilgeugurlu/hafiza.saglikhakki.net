@@ -130,8 +130,8 @@ export default async function HomePage({
           <div className="space-y-5 lg:col-span-7">
             <div className="font-mono-code text-[11px] uppercase tracking-wider text-[var(--navy)]">
               {locale === "tr"
-                ? "SAĞLIK HAKKI DERNEĞİ · HAFIZA VE GENÇLİK PROGRAMI"
-                : "HEALTH RIGHT ASSOCIATION · MEMORY & YOUTH PROGRAM"}
+                ? "SAĞLIK HAKKI DERNEĞİ · HAFIZA MERKEZİ – HAFIZA VE GENÇLİK PROGRAMI"
+                : "HEALTH RIGHT ASSOCIATION · HAFIZA MERKEZİ – MEMORY & YOUTH PROGRAM"}
             </div>
 
             <h1 className="font-serif-display text-3xl font-semibold leading-tight tracking-tight text-[var(--ink)] sm:text-5xl">
