@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ExternalLink, Mail, ShieldCheck } from "lucide-react";
 import type { Locale } from "@/types/archive";
 import type { SiteConfig, UiStrings } from "@/lib/archive-data";
+import { BrandMark } from "./BrandMark";
 import { useTheme } from "./ThemeProvider";
 
 export function SiteFooter({
@@ -90,8 +91,16 @@ export function SiteFooter({
         {/* Quick Gallery Links */}
         <nav
           aria-label={locale === "tr" ? "Alt gezinme" : "Footer navigation"}
-          className="flex flex-wrap gap-x-4 gap-y-2 border-b border-[var(--border)] py-4 text-xs text-[var(--ink-muted)]"
+          className="flex flex-wrap items-center gap-x-4 gap-y-2 border-b border-[var(--border)] py-4 text-xs text-[var(--ink-muted)]"
         >
+          <Link
+            href={`/${locale}`}
+            className="mr-1 inline-flex items-center gap-2 font-serif-display text-sm font-semibold text-[var(--ink)] hover:text-[var(--navy)]"
+          >
+            <BrandMark className="h-6 w-6 shrink-0" />
+            <span>{siteConfig.proje.kisa_ad[locale]}</span>
+          </Link>
+          <span className="hidden h-4 w-px bg-[var(--border)] sm:inline-block" aria-hidden="true" />
           {ui.nav.map((item) => (
             <Link
               key={item.yol}

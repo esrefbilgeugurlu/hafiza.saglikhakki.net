@@ -6,6 +6,7 @@ import { usePathname, useSearchParams } from "next/navigation";
 import { Download, Menu, Moon, Sun, X } from "lucide-react";
 import type { Locale } from "@/types/archive";
 import type { SiteConfig, UiStrings } from "@/lib/archive-data";
+import { BrandMark } from "./BrandMark";
 import { useTheme } from "./ThemeProvider";
 
 function LanguageSwitcher({
@@ -100,12 +101,7 @@ export function SiteHeader({
           href={`/${locale}`}
           className="group flex shrink-0 items-center gap-2.5 sm:gap-3 focus:outline-none"
         >
-          <span
-            aria-hidden="true"
-            className="flex h-8 w-8 shrink-0 items-center justify-center rounded-sm border border-[#13294B]/30 bg-[#13294B] font-serif-display text-sm font-semibold tracking-tight text-[#F5F2EB] transition-transform group-hover:scale-[1.03] sm:h-9 sm:w-9"
-          >
-            {locale === "tr" ? "TH" : "MM"}
-          </span>
+          <BrandMark className="h-9 w-9 shrink-0 transition-transform group-hover:scale-[1.03] sm:h-10 sm:w-10" />
           <div className="leading-none">
             <span className="block whitespace-nowrap font-serif-display text-[17px] font-semibold leading-tight tracking-tight text-[var(--ink)] sm:text-xl">
               {projectTitle}
@@ -113,7 +109,7 @@ export function SiteHeader({
             <span className="hidden font-mono-code text-[10px] uppercase tracking-wider text-[var(--ink-muted)] sm:block">
               {locale === "tr"
                 ? "Sağlık Hakkı Derneği · Dijital Hafıza Arşivi"
-                : "Right to Health Association · Digital Archive"}
+                : "Health Right Association · Digital Archive"}
             </span>
           </div>
         </Link>

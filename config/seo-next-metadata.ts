@@ -68,7 +68,10 @@ export function buildLocaleMetadata(
       images: [seo.og_image],
     },
     icons: {
-      icon: "/logos/favicon-512.png",
+      icon: [
+        { url: "/logos/project-emblem.svg", type: "image/svg+xml" },
+        { url: "/logos/favicon-512.png", sizes: "512x512", type: "image/png" },
+      ],
       apple: "/logos/favicon-512.png",
     },
     robots: {

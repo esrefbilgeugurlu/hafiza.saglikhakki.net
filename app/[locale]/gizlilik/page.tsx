@@ -201,7 +201,7 @@ export default async function GizlilikPage({
             <dd className="mt-1 text-sm text-[var(--ink)]">
               {locale === "tr"
                 ? kunye.tasarim_ve_gelistirme
-                : "Right to Health Association (Sağlık Hakkı Derneği)"}
+                : "Health Right Association (Sağlık Hakkı Derneği)"}
             </dd>
           </div>
 

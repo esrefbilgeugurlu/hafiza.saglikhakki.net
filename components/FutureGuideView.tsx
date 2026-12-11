@@ -184,7 +184,10 @@ export function FutureGuideView({
                 : "5 Essential Questions for Informed Consent"}
             </h2>
             <p className="mt-1 font-mono-code text-xs text-[var(--ink-muted)]">
-              hafiza.saglikhakki.net · Sağlık Hakkı Derneği
+              hafiza.saglikhakki.net ·{" "}
+              {locale === "tr"
+                ? "Sağlık Hakkı Derneği"
+                : "Health Right Association"}
             </p>
           </div>
 

@@ -34,7 +34,7 @@
     "yurutucu_kurum": {
       "ad": {
         "tr": "Sağlık Hakkı Derneği",
-        "en": "Right to Health Association (Sağlık Hakkı Derneği)"
+        "en": "Health Right Association (Sağlık Hakkı Derneği)"
       },
       "web": "https://saglikhakki.net",
       "eposta": "bilgi@saglikhakki.net",
@@ -44,7 +44,7 @@
       "koyu_zemin_css_fallback": "brightness-0 invert opacity-90",
       "alt_metin": {
         "tr": "Sağlık Hakkı Derneği Logosu",
-        "en": "Right to Health Association Logo"
+        "en": "Health Right Association Logo"
       }
     },
     "program_ve_destek": {
@@ -103,7 +103,7 @@
       ]
     },
     "en": {
-      "meta_title_template": "%s | Memory of Medicine – Right to Health Association",
+      "meta_title_template": "%s | Memory of Medicine – Health Right Association",
       "default_title": "Memory of Medicine | Digital Archive on Bodies, Power, and Equitable Healthcare",
       "default_description": "From Antiquity to the 21st century, global and Ottoman-Turkish history: a bilingual open-access archive documenting erased names, informed consent struggles, and contemporary health equity.",
       "og_image": "/logos/og-cover-en-1200x630.png",
@@ -111,6 +111,7 @@
         "history of medicine",
         "bioethics",
         "right to health",
+        "health right association",
         "informed consent",
         "medical humanities",
         "Ottoman medical history",

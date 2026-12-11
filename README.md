@@ -14,7 +14,7 @@
 - **Şema & SEO (`types/`, `config/`):**
   - `types/archive.ts`, `config/seo-next-metadata.ts`, `config/sitemap.ts`
 - **Logolar, Arşiv Medyası & Statik Dosyalar (`public/`):**
-  - `public/logos/` (`saglik-hakki-dernegi-light.png`, `saglik-hakki-dernegi-dark.png`, `hafiza-ve-genclik.png`, `og-cover-tr-1200x630.png`, `og-cover-en-1200x630.png`, `favicon-512.png`)
+  - `public/logos/` (`project-emblem.svg`, `saglik-hakki-dernegi-light.png`, `saglik-hakki-dernegi-dark.png`, `hafiza-ve-genclik.png`, `og-cover-tr-1200x630.png`, `og-cover-en-1200x630.png`, `favicon-512.png`)
   - `public/archive-media/` (Doğrulanmış tarihî belgeler + özel müze gravürleri)
   - `public/sunum/` (`tibbin-hafizasi-sunum-tr.pdf`, `memory-of-medicine-deck-en.pdf` — 16 slaytlık TR & EN PDF sunumları; etkileşimli sunum rotası `/tr/sunum` ve `/en/sunum`)
 - **Belgeler (`docs/`):**

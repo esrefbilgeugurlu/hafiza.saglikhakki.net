@@ -9,7 +9,12 @@ function imgDataUri(relPath) {
   const abs = path.join(ROOT, "public", relPath.replace(/^\//, ""));
   const buf = fs.readFileSync(abs);
   const ext = path.extname(abs).toLowerCase();
-  const mime = ext === ".png" ? "image/png" : "image/jpeg";
+  const mime =
+    ext === ".svg"
+      ? "image/svg+xml"
+      : ext === ".png"
+        ? "image/png"
+        : "image/jpeg";
   return `data:${mime};base64,${buf.toString("base64")}`;
 }
 
@@ -29,6 +34,7 @@ function buildHtml(locale) {
   const logoShLight = imgDataUri("/logos/saglik-hakki-dernegi-light.png");
   const logoShDark = imgDataUri("/logos/saglik-hakki-dernegi-dark.png");
   const logoHg = imgDataUri("/logos/hafiza-ve-genclik.png");
+  const projectEmblem = imgDataUri("/logos/project-emblem.svg");
 
   const slideHtml = sunum.slaytlar
     .map((s) => {
@@ -61,9 +67,12 @@ function buildHtml(locale) {
                <span class="logo-sep"></span>
                <img src="${logoHg}" alt="Hafıza ve Gençlik" class="logo-hg-invert" />
              </div>`
-          : `<div class="mini-brand">${
-              locale === "tr" ? "Tıbbın Hafızası" : "Memory of Medicine"
-            } · hafiza.saglikhakki.net</div>`;
+          : `<div class="mini-brand">
+               <img src="${projectEmblem}" alt="" class="mini-emblem" />
+               <span>${
+                 locale === "tr" ? "Tıbbın Hafızası" : "Memory of Medicine"
+               } · hafiza.saglikhakki.net</span>
+             </div>`;
 
       return `
       <section class="slide ${isDark ? "theme-dark" : "theme-light"}">
@@ -383,11 +392,19 @@ function buildHtml(locale) {
     color: #B4AEA0;
   }
   .mini-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
     font-family: ui-monospace, "SF Mono", Menlo, Monaco, monospace;
     font-size: 11.5px;
     font-weight: 600;
     color: #13294B;
     white-space: nowrap;
+  }
+  .mini-emblem {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
   }
   .cover-logos {
     display: flex;

@@ -2,7 +2,7 @@
 
 **Project Title:** Memory of Medicine *(Turkish: Tıbbın Hafızası)*
 **Subtitle:** An Open-Access Digital Archive from the Historical Exploitation of Bodies to Equitable Healthcare
-**Lead Organization:** Right to Health Association (*Sağlık Hakkı Derneği*, `https://saglikhakki.net` · `bilgi@saglikhakki.net`)
+**Lead Organization:** Health Right Association (*Sağlık Hakkı Derneği*, `https://saglikhakki.net` · `bilgi@saglikhakki.net`)
 **Program Context:** Developed within the Memory and Youth Program (*Hafıza ve Gençlik Programı*, `https://hafizavegenclik.org/projeler`)
 **Languages:** Bilingual — Turkish (`tr`) & English (`en`) | **License:** CC BY-NC-SA 4.0
 
