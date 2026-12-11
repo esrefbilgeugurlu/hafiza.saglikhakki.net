@@ -61,6 +61,37 @@
     "referans": "American Psychiatric Association, DSM-II 7th Printing Decision (1973) & DSM-III (1980)"
   },
   {
+    "id": "tibbi-cihaz-yasasi-1976",
+    "yil": 1976,
+    "donem_etiketi": "1976",
+    "belge_adi": "Tıbbi Cihaz Değişiklikleri Yasası (Medical Device Amendments)",
+    "kurum_veya_kaynak": "ABD Kongresi ve FDA",
+    "kategori": "Yasal Düzenleme / Mevzuat",
+    "tetikleyen_tarihsel_baglam": "Ön onay olmadan piyasaya sürülen Dalkon Shield rahim içi aracının binlerce kadında ağır pelvik enfeksiyona, kısırlığa ve ölümlere yol açması.",
+    "temel_kazanim": "Tıbbi cihazlar için risk temelli sınıflandırma (Sınıf I, II, III), piyasaya çıkış öncesi bilimsel güvenlik/etkinlik onayı ve üretim sonrası izleme zorunluluğu getirdi.",
+    "sinirlilik_ve_guncel_gerilim": "Mevcut cihazlara 'eşdeğerlik' (510(k)) yoluyla hızlandırılmış onay mekanizması ve algoritmik tıbbi cihazların güncel kalibrasyon açıkları hâlâ tartışılmaktadır.",
+    "bagli_vaka_idler": [
+      "des-ve-dalkon-shield-kadin-sagligi-1953",
+      "bugunun-karanlik-odalari-veri-onyargisi"
+    ],
+    "referans": "Medical Device Amendments of 1976, Public Law 94-295, U.S. FDA History Archives"
+  },
+  {
+    "id": "mahkum-koruma-subpart-c-1978",
+    "yil": 1978,
+    "donem_etiketi": "1978",
+    "belge_adi": "Mahkûmları Koruma Yönetmeliği (45 CFR 46 Subpart C)",
+    "kurum_veya_kaynak": "ABD Sağlık, Eğitim ve Refah Bakanlığı (HEW / HHS)",
+    "kategori": "Yasal Düzenleme / Mevzuat",
+    "tetikleyen_tarihsel_baglam": "Holmesburg Hapishanesi gibi cezaevlerinde mahkûmların küçük ödemeler karşılığında kozmetik, ilaç ve toksik kimyasal deneylerine konu edilmesi.",
+    "temel_kazanim": "Özgürlüğü kısıtlı bireylerde ticari deneyleri kısıtladı, etik kurullarda en az bir mahkûm veya mahkûm temsilcisi bulunmasını şart koştu.",
+    "sinirlilik_ve_guncel_gerilim": "Yalnızca federal fonlu veya düzenlemeye tabi çalışmaları bağlarken, cezaevlerindeki sağlık hizmeti yetersizliği ve gönüllü katılım sınırları tartışılmaya devam etmektedir.",
+    "bagli_vaka_idler": [
+      "holmesburg-hapishanesi-deneyleri-1951"
+    ],
+    "referans": "U.S. Department of Health, Education, and Welfare, 45 CFR 46 Subpart C (Federal Register, Vol. 43, 1978)"
+  },
+  {
     "id": "belmont-raporu-1979",
     "yil": 1979,
     "donem_etiketi": "1974–1979",
@@ -109,6 +140,21 @@
     "referans": "National Institutes of Health Revitalization Act of 1993 (Public Law 103-43)"
   },
   {
+    "id": "achre-radyasyon-raporu-1995",
+    "yil": 1995,
+    "donem_etiketi": "1995",
+    "belge_adi": "İnsan Radyasyon Deneyleri Danışma Komitesi (ACHRE) Raporu ve Özrü",
+    "kurum_veya_kaynak": "ABD Başkanlık Danışma Komitesi (ACHRE)",
+    "kategori": "Küresel Araştırma Etiği",
+    "tetikleyen_tarihsel_baglam": "Ebb Cade, Vanderbilt hamile kadın çalışmaları ve Fernald Okulu dahil Soğuk Savaş gizli radyasyon deneylerinin arşivlerden ifşa edilmesi.",
+    "temel_kazanim": "Gizli devlet arşivlerini açarak rızasız radyasyon deneylerini belgeledi, resmî devlet özrüne ve ulusal güvenlik araştırmalarında dahi açık rıza kuralının teyidine zemin hazırladı.",
+    "sinirlilik_ve_guncel_gerilim": "Birçok kurban ve aile tazminat davalarına geç ulaşabilmiş, bazı laboratuvar kayıtları arşivlerde eksik kalmıştır.",
+    "bagli_vaka_idler": [
+      "insan-radyasyon-deneyleri-achre-1945"
+    ],
+    "referans": "Advisory Committee on Human Radiation Experiments (ACHRE), Final Report (U.S. GPO, 1995)"
+  },
+  {
     "id": "ich-gcp-1996",
     "yil": 1996,
     "donem_etiketi": "1996 (Sürekli Güncellenen)",
@@ -141,6 +187,22 @@
     "referans": "Hasta Hakları Yönetmeliği, T.C. Resmî Gazete, Tarih: 01.08.1998, Sayı: 23420 (ve güncel değişiklikler)"
   },
   {
+    "id": "doha-bildirgesi-2001",
+    "yil": 2001,
+    "donem_etiketi": "2001",
+    "belge_adi": "DTÖ TRIPS ve Halk Sağlığı Doha Bildirgesi",
+    "kurum_veya_kaynak": "Dünya Ticaret Örgütü (WTO) & Küresel Sivil Toplum",
+    "kategori": "Uluslararası Etik Kod",
+    "tetikleyen_tarihsel_baglam": "Güney Afrika'daki Treatment Action Campaign (TAC) ve küresel sivil toplumun, 39 ilaç şirketinin patent davasını geri çekmesini sağlayan HIV/AIDS ilaç erişimi mücadelesi.",
+    "temel_kazanim": "TRIPS Fikri Mülkiyet Anlaşması'nın ülkelerin halk sağlığını koruma ve zorunlu lisansla jenerik ilaç üretme/ithal etme hakkını engelleyemeyeceğini resmen ilan etti.",
+    "sinirlilik_ve_guncel_gerilim": "COVID-19 aşı erişimi ve yeni nesil nadir hastalık tedavilerinde teknoloji transferi ile fikri mülkiyet esnekliklerinin uygulanması hâlâ siyasi engellerle karşılaşmaktadır.",
+    "bagli_vaka_idler": [
+      "hiv-aids-act-up-ve-hasta-devrimi-1987",
+      "10-90-acigi-ve-asi-adaletsizligi"
+    ],
+    "referans": "World Trade Organization, Declaration on the TRIPS Agreement and Public Health, WT/MIN(01)/DEC/2 (14 November 2001)"
+  },
+  {
     "id": "guatemala-resmi-ozur-ve-pcsbi-2010",
     "yil": 2010,
     "donem_etiketi": "2010–2011",
@@ -169,6 +231,21 @@
       "henrietta-lacks-ve-porto-riko-hapi"
     ],
     "referans": "K. L. Hudson & F. S. Collins, 'Biospecimen policy: Family matters', Nature, 500, 2013, 141-142"
+  },
+  {
+    "id": "malta-interseks-yasasi-2015",
+    "yil": 2015,
+    "donem_etiketi": "2015",
+    "belge_adi": "Malta Cinsiyet Özellikleri ve Bedensel Özerklik Yasası (GIGESC)",
+    "kurum_veya_kaynak": "Malta Parlamentosu",
+    "kategori": "Yasal Düzenleme / Mevzuat",
+    "tetikleyen_tarihsel_baglam": "İnterseks insan hakları hareketinin mücadelesi ve David Reimer vakası sonrası rızasız bebeklik müdahalelerine yönelik küresel eleştiriler.",
+    "temel_kazanim": "Tıbben acil olmayan cinsiyet normalleştirme cerrahilerini, bireyin kendisi aydınlatılmış onam verebilecek yaşa gelene dek yasaklayan dünyadaki ilk ulusal yasa oldu.",
+    "sinirlilik_ve_guncel_gerilim": "Dünyanın pek çok ülkesinde hâlâ yasal yasak bulunmamakta ve çocukluk çağı cerrahi uygulamaları sürmektedir.",
+    "bagli_vaka_idler": [
+      "interseks-cerrahileri-ve-david-reimer-1967"
+    ],
+    "referans": "Malta Gender Identity, Gender Expression and Sex Characteristics Act (Act XI of 2015)"
   },
   {
     "id": "trust-kodu-2018",

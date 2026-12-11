@@ -64,8 +64,8 @@ export default async function HomePage({
       title: locale === "tr" ? "Gölge Arşiv" : "The Shadow Archive",
       desc:
         locale === "tr"
-          ? "Adı araştırmalarla geri verilen 8 isim ve kayıtlardan silinen adsızlar için 7 boş çerçeve."
-          : "8 historically eclipsed or dissenting figures alongside 7 typographic frames confronting archival silence.",
+          ? `Adı araştırmalarla geri verilen ${golge.ismi_geri_verilenler.length} isim ve kayıtlardan silinen adsızlar için ${golge.arsivsel_sessizlik.length} boş çerçeve.`
+          : `${golge.ismi_geri_verilenler.length} historically eclipsed or dissenting figures alongside ${golge.arsivsel_sessizlik.length} typographic frames confronting archival silence.`,
     },
     {
       href: `/${locale}/atlas`,
@@ -74,8 +74,8 @@ export default async function HomePage({
       title: locale === "tr" ? "Zaman & Mekân Atlası" : "Time & Space Atlas",
       desc:
         locale === "tr"
-          ? "MÖ 1750'den günümüze, küreselden Osmanlı ve Türkiye'ye 22 doğrulanmış vakanın aranabilir arşivi."
-          : "Searchable archive of 22 verified cases spanning 1750 BCE to the present, from global history to Ottoman-Turkish archives.",
+          ? `MÖ 1750'den günümüze, küreselden Osmanlı ve Türkiye'ye ${vakalar.length} doğrulanmış vakanın aranabilir arşivi.`
+          : `Searchable archive of ${vakalar.length} verified cases spanning 1750 BCE to the present, from global history to Ottoman-Turkish archives.`,
     },
     {
       href: `/${locale}/direnis`,
@@ -84,8 +84,8 @@ export default async function HomePage({
       title: locale === "tr" ? "Direniş & Biyoetik Çizelgesi" : "Resistance & Ethics Timeline",
       desc:
         locale === "tr"
-          ? "1947 Nürnberg Kodu'ndan 2023 klinik formül reformlarına 13 etik ve hukuki dönüm noktası."
-          : "13 bioethical and legal turning points from the 1947 Nuremberg Code to 2023 race-neutral clinical formulas.",
+          ? `1947 Nürnberg Kodu'ndan 2023 klinik formül reformlarına ${etik.length} etik ve hukuki dönüm noktası.`
+          : `${etik.length} bioethical and legal turning points from the 1947 Nuremberg Code to 2023 race-neutral clinical formulas.`,
     },
   ];
 

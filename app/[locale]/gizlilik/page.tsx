@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Compass, ExternalLink, Mail, Scale, ShieldCheck, Users } from "lucide-react";
 import { buildLocaleMetadata } from "@/config/seo-next-metadata";
-import { getSiteConfig, isValidLocale } from "@/lib/archive-data";
+import { getSiteConfig, getVakalar, isValidLocale } from "@/lib/archive-data";
 
 export async function generateMetadata({
   params,
@@ -26,6 +26,7 @@ export default async function GizlilikPage({
   if (!isValidLocale(locale)) notFound();
 
   const cfg = getSiteConfig();
+  const caseCount = getVakalar(locale).length;
   const org = cfg.kurumsal_kimlik.yurutucu_kurum;
   const program = cfg.kurumsal_kimlik.program_ve_destek;
   const kunye = cfg.kurumsal_kimlik.kunye_taslak;
@@ -57,8 +58,8 @@ export default async function GizlilikPage({
 
         <p className="text-sm leading-relaxed text-[var(--ink)] sm:text-[15px]">
           {locale === "tr"
-            ? "Tıbbın Hafızası, modern tıp tarihini yalnızca buluşların çizgisel hikâyesi olarak anlatan resmî anlatının ötesine geçerek; Antik Çağ'dan 21. yüzyıla, küresel arşivlerden Osmanlı ve Cumhuriyet dönemi Türkiye tıp tarihine uzanan 22 belgeli vakayı bir araya getirir. Amacımız bilime, aşıya ya da klinik araştırmalara karşı çıkmak değil; bedeni güçsüzleştiren tarihsel eşitsizliklerle yüzleşerek aydınlatılmış onamın, hasta haklarının ve herkes için adil erişimin kamusal hafızasını güçlendirmektir."
-            : "Memory of Medicine looks beyond linear narratives of scientific triumph to bring together 22 verified cases bridging global medical history and Ottoman-Turkish archives from Antiquity to the 21st century. Rather than opposing science, vaccines, or clinical research, this project confronts historical asymmetries in bodily autonomy to strengthen public memory around informed consent, patient rights, and equitable access to care."}
+            ? `Tıbbın Hafızası, modern tıp tarihini yalnızca buluşların çizgisel hikâyesi olarak anlatan resmî anlatının ötesine geçerek; Antik Çağ'dan 21. yüzyıla, küresel arşivlerden Osmanlı ve Cumhuriyet dönemi Türkiye tıp tarihine uzanan ${caseCount} belgeli vakayı bir araya getirir. Amacımız bilime, aşıya ya da klinik araştırmalara karşı çıkmak değil; bedeni güçsüzleştiren tarihsel eşitsizliklerle yüzleşerek aydınlatılmış onamın, hasta haklarının ve herkes için adil erişimin kamusal hafızasını güçlendirmektir.`
+            : `Memory of Medicine looks beyond linear narratives of scientific triumph to bring together ${caseCount} verified cases bridging global medical history and Ottoman-Turkish archives from Antiquity to the 21st century. Rather than opposing science, vaccines, or clinical research, this project confronts historical asymmetries in bodily autonomy to strengthen public memory around informed consent, patient rights, and equitable access to care.`}
         </p>
 
         <ul className="grid gap-3 pt-1 text-xs text-[var(--ink-muted)] sm:grid-cols-3">

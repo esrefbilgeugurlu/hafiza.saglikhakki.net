@@ -526,8 +526,8 @@ export function CaseDrawer() {
                       className="inline-block font-mono-code text-xs text-[var(--navy)] hover:underline"
                     >
                       {locale === "tr"
-                        ? "Tüm 13 Etik Dönüm Noktasını incele →"
-                        : "Explore all 13 Bioethics Milestones →"}
+                        ? `Tüm ${etikCizelge.length} Etik Dönüm Noktasını incele →`
+                        : `Explore all ${etikCizelge.length} Bioethics Milestones →"}
                     </Link>
                   </div>
                 )}

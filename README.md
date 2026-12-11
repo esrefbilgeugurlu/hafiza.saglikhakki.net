@@ -9,7 +9,7 @@
 - **Tek Gerçeklik Kaynağı (`data/`):**
   - `data/site-config.json` — Kurumsal kimlik, `#13294B` SH Mavisi (Pantone 2767), logolar, SEO, künye, çerezsiz gizlilik
   - `data/i18n-ui.json` — Tüm TR & EN arayüz metinleri, sekmeler, filtreler ve İçerik Notu
-  - `data/tr/` & `data/en/` — %100 ID eşli 22 doğrulanmış vaka, 7 nesne, 8+7 Gölge Arşiv kaydı, 13 biyoetik dönüm noktası, Adil Tıp rehberi ve editoryal metinler
+  - `data/tr/` & `data/en/` — %100 ID eşli 31 doğrulanmış vaka, 7 nesne, 12+9 Gölge Arşiv kaydı, 18 biyoetik dönüm noktası, Adil Tıp rehberi ve editoryal metinler
 - **Şema & SEO (`types/`, `config/`):**
   - `types/archive.ts`, `config/seo-next-metadata.ts`, `config/sitemap.ts`
 - **Logolar & Statik Dosyalar (`public/`):**

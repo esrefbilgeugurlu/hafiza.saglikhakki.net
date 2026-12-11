@@ -5,6 +5,7 @@ import { buildLocaleMetadata } from "@/config/seo-next-metadata";
 import {
   getAggregatedBibliography,
   getEditoryalMetinler,
+  getEtikCizelge,
   getUiStrings,
   getVakalar,
   isValidLocale,
@@ -33,6 +34,7 @@ export default async function MetodolojiPage({
 
   const editoryal = getEditoryalMetinler(locale);
   const vakalar = getVakalar(locale);
+  const milestones = getEtikCizelge(locale);
   const citations = getAggregatedBibliography(locale);
   const ui = getUiStrings(locale);
 
@@ -49,8 +51,8 @@ export default async function MetodolojiPage({
         </h1>
         <p className="text-base leading-relaxed text-[var(--ink-muted)]">
           {locale === "tr"
-            ? "Her satırın nasıl doğrulandığını, birincil belgesi kayıp veya popüler söylentiyle çelişen vakaların nasıl işaretlendiğini ve 22 vaka ile 13 biyoetik belgesinin tüm akademik kaynakçasını burada inceleyebilirsiniz."
-            : "Inspect how every entry is verified, how lost primary records or unverified rumors are flagged, and search the complete academic bibliography across all 22 cases and 13 milestones."}
+            ? `Her satırın nasıl doğrulandığını, birincil belgesi kayıp veya popüler söylentiyle çelişen vakaların nasıl işaretlendiğini ve ${vakalar.length} vaka ile ${milestones.length} biyoetik belgesinin tüm akademik kaynakçasını burada inceleyebilirsiniz.`
+            : `Inspect how every entry is verified, how lost primary records or unverified rumors are flagged, and search the complete academic bibliography across all ${vakalar.length} cases and ${milestones.length} milestones.`}
         </p>
       </header>
 

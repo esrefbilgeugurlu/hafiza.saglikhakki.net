@@ -61,6 +61,37 @@
     "referans": "American Psychiatric Association, DSM-II 7th Printing Decision (1973) & DSM-III (1980)"
   },
   {
+    "id": "tibbi-cihaz-yasasi-1976",
+    "yil": 1976,
+    "donem_etiketi": "1976",
+    "belge_adi": "Medical Device Amendments of 1976",
+    "kurum_veya_kaynak": "U.S. Congress & FDA",
+    "kategori": "Legislation / Regulation",
+    "tetikleyen_tarihsel_baglam": "The unregulated Dalkon Shield IUD causing thousands of severe pelvic infections, septic abortions, infertility, and deaths.",
+    "temel_kazanim": "Established risk-based device classification (Classes I, II, III), mandatory premarket safety and effectiveness review, and post-market reporting.",
+    "sinirlilik_ve_guncel_gerilim": "Substantial-equivalence pathways (510(k)) and equity calibration gaps in hardware/AI devices remain ongoing regulatory debates.",
+    "bagli_vaka_idler": [
+      "des-ve-dalkon-shield-kadin-sagligi-1953",
+      "bugunun-karanlik-odalari-veri-onyargisi"
+    ],
+    "referans": "Medical Device Amendments of 1976, Public Law 94-295, U.S. FDA History Archives"
+  },
+  {
+    "id": "mahkum-koruma-subpart-c-1978",
+    "yil": 1978,
+    "donem_etiketi": "1978",
+    "belge_adi": "Federal Prisoner Research Protections (45 CFR 46 Subpart C)",
+    "kurum_veya_kaynak": "U.S. Department of Health, Education, and Welfare (HEW / HHS)",
+    "kategori": "Legislation / Regulation",
+    "tetikleyen_tarihsel_baglam": "Non-consensual or economically coerced commercial, drug, and toxic chemical testing on prisoners such as at Holmesburg Prison.",
+    "temel_kazanim": "Strictly restricted research involving incarcerated people and mandated at least one prisoner or prisoner advocate on reviewing ethics boards (IRBs).",
+    "sinirlilik_ve_guncel_gerilim": "Applies directly to federally regulated studies while disparities in prison healthcare access persist.",
+    "bagli_vaka_idler": [
+      "holmesburg-hapishanesi-deneyleri-1951"
+    ],
+    "referans": "U.S. Department of Health, Education, and Welfare, 45 CFR 46 Subpart C (Federal Register, Vol. 43, 1978)"
+  },
+  {
     "id": "belmont-raporu-1979",
     "yil": 1979,
     "donem_etiketi": "1974–1979",
@@ -109,6 +140,21 @@
     "referans": "National Institutes of Health Revitalization Act of 1993 (Public Law 103-43)"
   },
   {
+    "id": "achre-radyasyon-raporu-1995",
+    "yil": 1995,
+    "donem_etiketi": "1995",
+    "belge_adi": "Advisory Committee on Human Radiation Experiments (ACHRE) Report",
+    "kurum_veya_kaynak": "U.S. Presidential Advisory Committee (ACHRE)",
+    "kategori": "Global Research Ethics",
+    "tetikleyen_tarihsel_baglam": "Declassification of Cold War radiation studies including Ebb Cade, Vanderbilt pregnant women trials, and Fernald State School.",
+    "temel_kazanim": "Declassified thousands of secret records, prompted a formal U.S. Presidential apology, and affirmed that national security never suspends informed consent.",
+    "sinirlilik_ve_guncel_gerilim": "Compensation processes arrived decades late for many survivors, and partial Cold War laboratory records remain incomplete.",
+    "bagli_vaka_idler": [
+      "insan-radyasyon-deneyleri-achre-1945"
+    ],
+    "referans": "Advisory Committee on Human Radiation Experiments (ACHRE), Final Report (U.S. GPO, 1995)"
+  },
+  {
     "id": "ich-gcp-1996",
     "yil": 1996,
     "donem_etiketi": "1996 (Continuously Revised)",
@@ -141,6 +187,22 @@
     "referans": "Hasta Hakları Yönetmeliği, Official Gazette of the Republic of Turkey, August 1, 1998, No. 23420 (as amended)"
   },
   {
+    "id": "doha-bildirgesi-2001",
+    "yil": 2001,
+    "donem_etiketi": "2001",
+    "belge_adi": "WTO Doha Declaration on the TRIPS Agreement and Public Health",
+    "kurum_veya_kaynak": "World Trade Organization (WTO) & Global Civil Society",
+    "kategori": "International Ethics Code",
+    "tetikleyen_tarihsel_baglam": "South Africa's Treatment Action Campaign (TAC) and global allies defeating the 39-company pharmaceutical lawsuit over generic HIV medicines.",
+    "temel_kazanim": "Affirmed that international patent rules (TRIPS) must not prevent states from protecting public health or using compulsory licensing for essential medicines.",
+    "sinirlilik_ve_guncel_gerilim": "Applying TRIPS flexibilities and technology transfer during pandemics and for high-cost biologics continues to face geopolitical resistance.",
+    "bagli_vaka_idler": [
+      "hiv-aids-act-up-ve-hasta-devrimi-1987",
+      "10-90-acigi-ve-asi-adaletsizligi"
+    ],
+    "referans": "World Trade Organization, Declaration on the TRIPS Agreement and Public Health, WT/MIN(01)/DEC/2 (November 14, 2001)"
+  },
+  {
     "id": "guatemala-resmi-ozur-ve-pcsbi-2010",
     "yil": 2010,
     "donem_etiketi": "2010–2011",
@@ -169,6 +231,21 @@
       "henrietta-lacks-ve-porto-riko-hapi"
     ],
     "referans": "K. L. Hudson & F. S. Collins, 'Biospecimen policy: Family matters', Nature, 500, 2013, 141–142"
+  },
+  {
+    "id": "malta-interseks-yasasi-2015",
+    "yil": 2015,
+    "donem_etiketi": "2015",
+    "belge_adi": "Malta Gender Identity, Gender Expression and Sex Characteristics Act",
+    "kurum_veya_kaynak": "Parliament of Malta",
+    "kategori": "Legislation / Regulation",
+    "tetikleyen_tarihsel_baglam": "Intersex human-rights advocacy and global scrutiny following the David Reimer revelations.",
+    "temel_kazanim": "Became the first national statute globally prohibiting non-consensual, medically deferrable sex-assignment surgeries on intersex minors until they can consent.",
+    "sinirlilik_ve_guncel_gerilim": "Most countries still lack statutory protections barring non-urgent infant intersex interventions.",
+    "bagli_vaka_idler": [
+      "interseks-cerrahileri-ve-david-reimer-1967"
+    ],
+    "referans": "Malta Gender Identity, Gender Expression and Sex Characteristics Act (Act XI of 2015)"
   },
   {
     "id": "trust-kodu-2018",

@@ -402,6 +402,44 @@
     ]
   },
   {
+    "id": "lobotomi-ve-vipeholm-engellilik-1935",
+    "baslik": "Lobotomi Dalgaları ve Vipeholm Çürük Deneyleri: Psikiyatri ile Engellilikte Rıza İhlalleri",
+    "donem": "1935–1955",
+    "yil_siralama": 1935,
+    "cografya": "Portekiz, ABD ve İsveç (Vipeholm)",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Engellilik ve Öjeni",
+      "Ataerkillik ve Kadın Bedeni"
+    ],
+    "ozet": "Portekizli nörolog António Egas Moniz'in 1935'te geliştirdiği prefrontal lökotomiye 1949'da Nobel Tıp Ödülü verilmesi, ağır psikiyatrik ve davranışsal müdahaleleri meşrulaştırdı; ABD'de Walter Freeman ve James Watts'ın uyguladığı lobotomilerin yaklaşık yüzde 60'ı kadınlara (1941'de ailesinin onayıyla kalıcı yeti yitimine uğrayan Rosemary Kennedy dahil) yapıldı. Aynı yıllarda İsveç'teki Vipeholm Hastanesi'nde (1945–1955) zihinsel engelli hastalara şeker ile diş çürüğü ilişkisini ölçmek için rızaları olmadan yüksek şekerli yapışkan karameller verilerek ağır diş hasarı oluşturuldu.",
+    "iktidar_faili_ve_mekanizma": "Kurumsal psikiyatri otoritesinin toplumsal cinsiyet uyumsuzluğunu ve engelliliği geri dönüşsüz beyin müdahaleleriyle bastırması; kapalı bakım kurumlarındaki hastaların denekleştirilmesi.",
+    "silinen_isimler": [
+      "Rosemary Kennedy",
+      "ABD ve Avrupa'da aile veya kurum kararıyla lobotomi uygulanan on binlerce hasta (çoğunluğu kadınlar)",
+      "İsveç Vipeholm Hastanesi'nde diş çürüğü deneyine konu edilen zihinsel engelli hastalar"
+    ],
+    "arastirma_notu_adsizlik": "Vipeholm hastalarının büyük bölümü ağır kurumsal tecrit altında yaşadığı için bireysel tanıklıkları arşivlere geçmemiştir.",
+    "direnis_ve_karsi_bellek": "1950'lerde antipsikotik tedavilerin ve hasta hakları hareketinin yükselişiyle lobotominin terk edilmesi; günümüzde engelli bireylerin psikiyatrik müdahalelerde kendi rızası ve destekli karar alma haklarının savunulması.",
+    "bugunku_izi": "Ruh sağlığı ve engellilik alanında geri dönüşsüz müdahaleler için sıkı bağımsız yargı/etik denetimi ve kişinin iradesini merkeze alan bakım modelleri.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "Vipeholm çalışması diyet şekerinin diş çürüğüne etkisini bilimsel olarak kanıtlamış olsa da modern biyoetik, bilimsel bilginin rızasız ve zarar verici kurumsal deneylerle üretilmesini kesin biçimde mahkûm eder. Lobotomi oranları ülkelere ve hastane türlerine göre değişir.",
+    "kaynaklar": [
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Mical Raz, The Lobotomy Letters: The Making of American Psychosurgery (University of Rochester Press, 2013); Jack El-Hai, The Lobotomist (Wiley, 2005)"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Bo Krasse, 'The Vipeholm Dental Caries Study: Recollections and Reflections 50 Years Later', Journal of Dental Research, 80(9), 2001, 1785-1788"
+      },
+      {
+        "tur": "Birincil Arşiv",
+        "referans": "The Nobel Prize in Physiology or Medicine 1949 (António Egas Moniz) Archive"
+      }
+    ]
+  },
+  {
     "id": "ravensbruck-ve-birim-731",
     "baslik": "Ravensbrück Kadın Kampı ve Birim 731: Savaşta Tıbbi Şiddet ve Unutturma Politikası",
     "donem": "1935–1947",
@@ -436,6 +474,73 @@
       {
         "tur": "Akademik Kitap",
         "referans": "Sheldon H. Harris, Factories of Death: Japanese Biological Warfare, 1932-1945, and the American Cover-Up (Routledge, 1994 / 2002)"
+      }
+    ]
+  },
+  {
+    "id": "kanada-yerli-yatili-okul-beslenme-deneyleri-1942",
+    "baslik": "Kanada Yerli Yatılı Okullarında Beslenme Deneyleri: İyileştirmek Yerine Gözlemlemek",
+    "donem": "1942–1952 (İfşa: 2013)",
+    "yil_siralama": 1942,
+    "cografya": "Kuzey Manitoba ve Kanada Yerli Yatılı Okulları",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Irkçılık ve Sömürgecilik",
+      "Savaş Esirleri ve Devlet Şiddeti"
+    ],
+    "ozet": "Kanada federal beslenme araştırmacıları 1942–1952 arasında ağır yetersiz beslenme yaşayan Yerli topluluklar ve en az altı Yatılı Okul'daki yaklaşık bin Yerli çocuk üzerinde rıza almadan kontrollü deneyler yürüttü. Çocuklara yeterli süt ve temel gıda takviyesi verilerek durumu düzeltmek yerine, vitamin ve mineral eksikliklerinin etkilerini gözlemlemek amacıyla bazı gruplarda süt payları kasten düşük tutuldu, diş bakımı kısıtlandı ve deneyler 1947 Nürnberg Kodu'nun ardından dahi sürdü.",
+    "iktidar_faili_ve_mekanizma": "Sömürgeci devlet bürokrasisi ile beslenme biliminin, zorla ailelerinden koparılmış yatılı okul çocuklarını yetersiz beslenme laboratuvarına çevirmesi.",
+    "silinen_isimler": [
+      "Kuzey Manitoba'daki Cree toplulukları ve en az 6 Kanada Yerli Yatılı Okulu'nda rızasız deneye alınan çocuklar"
+    ],
+    "arastirma_notu_adsizlik": "Devlet arşivlerinde çocuklar çoğunlukla okul kodları ve kan değeri tabloları üzerinden kayıt altına alınmıştır.",
+    "direnis_ve_karsi_bellek": "Tarihçi Ian Mosby'nin 2013 tarihli arşiv araştırmasının bulguları kamuoyuna taşıması ve Kanada Hakikat ve Uzlaşma Komisyonu'nun (TRC, 2015) yatılı okullardaki tıbbi istismarı resmî raporla belgelemesi.",
+    "bugunku_izi": "Yerli ve kırılgan topluluklarla yürütülen araştırmalarda topluluk egemenliği, veri mülkiyeti ve ön rıza zorunluluğu.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "Araştırma protokolleri Kanada ulusal arşiv belgeleriyle eksiksiz doğrulanmıştır; kurum içi bazı alt raporlar ve bireysel çocuk dosyaları zaman içinde kaybolmuştur.",
+    "kaynaklar": [
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Ian Mosby, 'Administering Colonial Science: Nutrition Research and Human Biomedical Experimentation in Aboriginal Communities and Residential Schools, 1942-1952', Histoire sociale / Social History, 46(91), 2013, 145-172"
+      },
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "Truth and Reconciliation Commission of Canada (TRC), Final Report: Honouring the Truth, Reconciling for the Future (2015)"
+      }
+    ]
+  },
+  {
+    "id": "insan-radyasyon-deneyleri-achre-1945",
+    "baslik": "Soğuk Savaş İnsan Radyasyon Deneyleri ve 1995 ACHRE Yüzleşmesi",
+    "donem": "1944–1974 (İfşa ve Özür: 1995)",
+    "yil_siralama": 1945,
+    "cografya": "Oak Ridge, Vanderbilt (Tennessee) ve Fernald (Massachusetts), ABD",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Savaş Esirleri ve Devlet Şiddeti",
+      "Irkçılık ve Sömürgecilik",
+      "Engellilik ve Öjeni",
+      "Ataerkillik ve Kadın Bedeni"
+    ],
+    "ozet": "Soğuk Savaş ve nükleer program döneminde ABD kurumları rızasız yüzlerce radyasyon deneyi yürüttü. 1945'te trafik kazasıyla askeri hastaneye getirilen siyah inşaat işçisi Ebb Cade ('HP-12'), haberi olmadan plütonyum enjekte edilen ilk insan oldu ve kemik/diş örnekleri için tedavisi geciktirildi. Vanderbilt Üniversitesi'nde 829 yoksul hamile kadına 'vitamin içeceği' diye radyoaktif demir (Fe-59) verildi; Massachusetts'teki Fernald Okulu'nda ise zihinsel engelli erkek çocuklara 'bilim kulübü' adı altında radyoaktif kalsiyum ve demir katkılı kahvaltılık gevrek yedirildi.",
+    "iktidar_faili_ve_mekanizma": "Ulusal güvenlik gizliliği bahanesiyle hastane, üniversite ve devlet kurumlarının yoksul, siyah, hamile ve engelli bireylerden bilgi ve rıza esirgemesi.",
+    "silinen_isimler": [
+      "Ebb Cade (HP-12 koduyla gizlenen ilk plütonyum enjeksiyonu hastası)",
+      "Vanderbilt prenatal kliniğindeki 829 yoksul hamile kadın ve çocukları",
+      "Fernald Devlet Okulu'ndaki zihinsel engelli erkek çocuklar"
+    ],
+    "direnis_ve_karsi_bellek": "Araştırmacı gazeteci Eileen Welsome'un gizli belgeleri ortaya çıkarması üzerine 1994'te kurulan İnsan Radyasyon Deneyleri Danışma Komitesi'nin (ACHRE) 1995 kapsamlı raporunu yayımlaması ve ABD Başkanı'nın resmî özrü ile Vanderbilt davasında (Craft v. Vanderbilt) varılan tazminat uzlaşması.",
+    "bugunku_izi": "Ulusal güvenlik veya acil teknoloji gerekçelerinin dahi tıbbi aydınlatılmış onam ilkesinin üstüne çıkamayacağı kuralı.",
+    "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
+    "belirsizlik_ve_sinir": "1995 ACHRE raporu gizliliği kaldırılmış binlerce belgeye dayanır; ancak bazı Soğuk Savaş laboratuvar kayıtlarının kısmen imha edilmiş veya eksik kalmış olduğu raporda ayrıca belirtilmiştir.",
+    "kaynaklar": [
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "Advisory Committee on Human Radiation Experiments (ACHRE), Final Report (U.S. Government Printing Office, 1995)"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Eileen Welsome, The Plutonium Files: America's Secret Medical Experiments in the Cold War (Dial Press, 1999)"
       }
     ]
   },
@@ -509,6 +614,71 @@
     ]
   },
   {
+    "id": "holmesburg-hapishanesi-deneyleri-1951",
+    "baslik": "Holmesburg Hapishanesi Deneyleri: Mahkûmların İlacın ve Piyasanın Denekleri Yapılması",
+    "donem": "1951–1974",
+    "yil_siralama": 1951,
+    "cografya": "Philadelphia, Pennsylvania, ABD",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Sınıf Ayrımı ve Yoksulluk",
+      "Irkçılık ve Sömürgecilik",
+      "Savaş Esirleri ve Devlet Şiddeti"
+    ],
+    "ozet": "Dermatolog Dr. Albert Kligman ve Pensilvanya Üniversitesi ekibi, 1951'den 1974'e kadar Philadelphia'daki Holmesburg Hapishanesi'nde çoğunluğu yoksul ve siyah olan mahkûmları cüzi ücretler karşılığında kozmetiklerden ilaçlara (Retin-A dahil), radyoaktif izotoplardan dioksine kadar yüzlerce maddeyi test etmek için kullandı. Cezaevini ilk gördüğünde 'önümde dönümlerce deri uzanıyor' diyen Kligman'ın yürüttüğü bu çalışmalar, özgürlüğü kısıtlı kişilerin gerçek anlamda özgür rıza veremeyeceği gerçeğini gözler önüne serdi.",
+    "iktidar_faili_ve_mekanizma": "Cezaevi yoksulluğu ve özgürlük kısıtının ilaç şirketleri, akademi ve askeri kurumlar için ucuz denek havuzuna dönüştürülmesi.",
+    "silinen_isimler": [
+      "Holmesburg Hapishanesi'nde onlarca yıl deneye alınan yüzlerce yoksul ve siyah mahkûm"
+    ],
+    "arastirma_notu_adsizlik": "Mahkûmların tıbbi kayıtları ve cezaevi deney defterleri uzun yıllar ticari gizlilik ve kurum arşivleri ardında tutulmuştur.",
+    "direnis_ve_karsi_bellek": "Yazar Allen M. Hornblum'un mahkûmlarla yürüttüğü sözlü tarih ve arşiv çalışması ('Acres of Skin', 1998); ABD federal hükümetinin 1978'de mahkûmları koruyan 45 CFR 46 Subpart C düzenlemesini yürürlüğe koyması ve etik kurullarda mahkûm temsilcisi şartı getirmesi.",
+    "bugunku_izi": "Özgürlüğü kısıtlı bireylerin (mahkûmlar, gözaltındakiler) ticari ilaç veya kozmetik testlerinde denek olarak kullanılmasının uluslararası biyoetikte yasaklanması.",
+    "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
+    "belirsizlik_ve_sinir": "Federal yönetmelikler ve tarihî cezaevi sözleşmeleri belgelenmiştir; ancak bazı eski mahkûmların uzun vadeli sağlık verileri tam takip edilememiştir.",
+    "kaynaklar": [
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Allen M. Hornblum, Acres of Skin: Human Experiments at Holmesburg Prison (Routledge, 1998)"
+      },
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "U.S. Department of Health, Education, and Welfare, 45 CFR 46 Subpart C: Additional Protections Pertaining to Biomedical and Behavioral Research Involving Prisoners as Subjects (1978)"
+      }
+    ]
+  },
+  {
+    "id": "des-ve-dalkon-shield-kadin-sagligi-1953",
+    "baslik": "DES ve Dalkon Shield: Etkisizliği Kanıtlanan İlaçlar ile Denetimsiz Cihazların Faturası",
+    "donem": "1953–1976",
+    "yil_siralama": 1953,
+    "cografya": "ABD ve Küresel Pazar",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Ataerkillik ve Kadın Bedeni",
+      "İlaç Endüstrisi ve Küresel Güney"
+    ],
+    "ozet": "Sentetik östrojen DES (Dietilstilbestrol), 1953'te Dieckmann çalışmasının düşük önlemede etkisiz olduğunu kanıtlamasına rağmen yaklaşık yirmi yıl daha milyonlarca hamile kadına reçete edildi; 1971'de Herbst ve arkadaşları annesi DES kullanan genç kadınlarda nadir vajinal berrak hücreli adenokarsinom geliştiğini kanıtladı. Aynı dönemde hiçbir ön güvenlik onayı aranmayan Dalkon Shield rahim içi aracı, çok lifli ipinin bakterileri rahme taşıması nedeniyle binlerce kadında ağır pelvik enfeksiyona, septik düşüklere, kalıcı kısırlığa ve ölümlere yol açtı.",
+    "iktidar_faili_ve_mekanizma": "Tıbbi cihazlar için ön ruhsat denetiminin bulunmaması, olumsuz bilimsel kanıtların pazarlama lehine göz ardı edilmesi ve kadın üreme sağlığında güvenlik gevşekliği.",
+    "silinen_isimler": [
+      "Kuşaklar arası kanser ve infertilite riskiyle yaşayan 'DES kızları' ve anneleri",
+      "Dalkon Shield nedeniyle ağır enfeksiyon, kısırlık ve can kaybı yaşayan binlerce kadın"
+    ],
+    "direnis_ve_karsi_bellek": "DES hastalarının ve kadın sağlığı örgütlerinin davaları; Dalkon Shield felaketinin doğrudan tetiklemesiyle ABD'de tıbbi cihazlarda ön onay ve risk sınıflandırması zorunluluğu getiren 1976 Tıbbi Cihaz Değişiklikleri Yasası'nın kabulü.",
+    "bugunku_izi": "Yalnızca ilaçların değil, rahim içi araçlardan kalp pillerine ve yapay eklemlere kadar tüm tıbbi cihazların piyasaya çıkmadan önce sıkı klinik güvenlik onayından geçmesi kuralı.",
+    "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
+    "belirsizlik_ve_sinir": "DES'in etkisizliğini gösteren 1953 çalışması ve 1971 NEJM bulguları hakemli tıp arşivindedir; Dalkon Shield'ın uluslararası dağıtımı nedeniyle dünya genelindeki kesin mağdur sayısı tahmin aralıklarıyla verilir.",
+    "kaynaklar": [
+      {
+        "tur": "Hakemli Makale",
+        "referans": "W. J. Dieckmann et al., American Journal of Obstetrics and Gynecology, 66(5), 1953; A. L. Herbst, H. Ulfelder & D. C. Poskanzer, 'Adenocarcinoma of the Vagina: Association of Maternal Stilbestrol Therapy with Tumor Appearance in Young Women', NEJM, 284(16), 1971, 878-881"
+      },
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "Medical Device Amendments of 1976 (Public Law 94-295), U.S. FDA History Archives"
+      }
+    ]
+  },
+  {
     "id": "willowbrook-ve-beecher-ifsasi-1956",
     "baslik": "Willowbrook Hepatit Araştırması ve Dr. Henry Beecher'ın İçeriden İfşası",
     "donem": "1956–1970",
@@ -567,6 +737,135 @@
       {
         "tur": "Akademik Kitap",
         "referans": "Trent Stephens & Rock Brynner, Dark Remedy: The Impact of Thalidomide and Its Revival as a Vital Medicine (Perseus, 2001)"
+      }
+    ]
+  },
+  {
+    "id": "interseks-cerrahileri-ve-david-reimer-1967",
+    "baslik": "İnterseks Bebeklerde Rızasız 'Normalleştirme' Cerrahileri ve David Reimer İfşası",
+    "donem": "1950'ler–Günümüz",
+    "yil_siralama": 1967,
+    "cografya": "ABD, Kanada ve Avrupa (Malta 2015)",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Ataerkillik ve Kadın Bedeni",
+      "Engellilik ve Öjeni"
+    ],
+    "ozet": "Yirminci yüzyılın ortasından itibaren atipik cinsiyet özellikleriyle (interseks) doğan bebeklere, acil tıbbi zorunluluk bulunmamasına karşın anatomiyi ikili cinsiyet kalıbına uydurmak amacıyla geri dönüşsüz cerrahiler ve hormon müdahaleleri uygulandı. Bu model, Johns Hopkins psikoloğu John Money'nin sünnet hatası sonrası kız olarak büyütülen David Reimer ('John/Joan') vakasını 'başarı' diye sunmasına dayandırıldı. 1997'de Milton Diamond ve Keith Sigmundson, David Reimer'ın yaşadığı ağır travmayı ve modelin bilimsel olarak çöktüğünü belgeledi.",
+    "iktidar_faili_ve_mekanizma": "Tıbbi-psikiyatrik 'ikili beden normu'nun, çocuğun ileride kendi bedeni ve kimliği hakkında söz söyleme hakkını bebeklikte geri dönüşsüz biçimde elinden alması.",
+    "silinen_isimler": [
+      "David Reimer",
+      "Bebeklikte tıbbi zorunluluk olmadan cerrahiye maruz bırakılıp yaşam boyu gizlilik içinde tutulan interseks bireyler"
+    ],
+    "direnis_ve_karsi_bellek": "İnterseks insan hakları savunucularının gizlilik perdesini kırarak bedensel özerklik talep etmesi; 2015'te Malta'nın, rıza veremeyecek yaştaki çocuklara tıbben zorunlu olmayan cinsiyet müdahalelerini yasaklayan dünyadaki ilk yasayı (GIGESC) çıkarması.",
+    "bugunku_izi": "Acil sağlık riski taşımayan interseks cerrahilerinin çocuğun kendi aydınlatılmış onamını verebileceği yaşa ertelenmesine yönelik uluslararası insan hakları ve tıp etiği standartları.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "Klinik yaklaşımlar son yirmi yılda önemli ölçüde tartışmaya açılmışsa da dünya genelinde ertelenebilir müdahalelere ilişkin yasal düzenlemeler ve klinik kılavuzlar ülkeden ülkeye hâlâ farklılık göstermektedir.",
+    "kaynaklar": [
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Milton Diamond & H. Keith Sigmundson, 'Sex Reassignment at Birth: Long-term Review and Clinical Implications', Archives of Pediatrics and Adolescent Medicine, 151(3), 1997, 298-304"
+      },
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "Malta Gender Identity, Gender Expression and Sex Characteristics Act (2015); UN OHCHR & Council of Europe Human Rights Reports on Intersex People"
+      }
+    ]
+  },
+  {
+    "id": "yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973",
+    "baslik": "Yerli ve Göçmen Kadınların Doğumda Zorla Kısırlaştırılması: ABD'den Peru'ya",
+    "donem": "1973–2000",
+    "yil_siralama": 1973,
+    "cografya": "ABD (IHS & Los Angeles) ve Peru (And Bölgesi)",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Ataerkillik ve Kadın Bedeni",
+      "Irkçılık ve Sömürgecilik",
+      "Sınıf Ayrımı ve Yoksulluk"
+    ],
+    "ozet": "Zorunlu kısırlaştırma yalnızca 1930'larda kalmadı; 20. yüzyılın son çeyreğinde de yerli, siyah, göçmen ve yoksul kadınları hedef aldı. 1976 ABD Sayıştay (GAO) raporu, 1973–1976 arasında yalnızca 4 Indian Health Service bölgesinde 3.406 Yerli kadının geçerli onam olmadan kısırlaştırıldığını belgeledi. 1978 'Madrigal v. Quilligan' davasında Los Angeles'ta doğum sancısı çeken Meksikalı göçmen kadınlara anlamadıkları İngilizce formlar imzalatıldığı ortaya çıktı. Peru'da ise 1996–2000 arasında devlet eliyle yürütülen programda yüz binlerce kırsal/Quechua kadına baskı ve gıda tehdidiyle tüp ligasyonu uygulandı.",
+    "iktidar_faili_ve_mekanizma": "Dil bariyeri, doğum sancısı anındaki kırılganlık, ırksal önyargı ve devletlerin yoksul/yerli nüfusu azaltma politikaları.",
+    "silinen_isimler": [
+      "Dolores Madrigal ve Madrigal v. Quilligan davasının 10 Meksika kökenli kadın davacısı",
+      "María Mamérita Mestanza Chávez (Peru davasının sembol ismi)",
+      "ABD IHS ve Peru kırsalında rızasız kısırlaştırılan binlerce Yerli kadın"
+    ],
+    "direnis_ve_karsi_bellek": "Madrigal davasının Kaliforniya'da iki dilli onam formlarını ve 72 saatlik bekleme süresini zorunlu kılması; Peru Ombudsmanlığı (Defensoría del Pueblo) raporları ve Amerikalılar Arası İnsan Hakları Komisyonu (IACHR) önünde yürütülen uluslararası adalet mücadelesi.",
+    "bugunku_izi": "Doğum sancısı veya acil müdahale sırasında geri dönüşsüz üreme kararları alınamaması ve hastanın ana dilinde tam aydınlatılmış onam zorunluluğu.",
+    "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
+    "belirsizlik_ve_sinir": "1976 GAO verileri yalnızca 12 IHS bölgesinin 4'ünü kapsadığı için gerçek toplamın daha yüksek olduğu kabul edilir; Peru'daki rakamlar resmî sağlık kayıtları ile insan hakları komisyonu dosyaları üzerinden belgelenmiştir.",
+    "kaynaklar": [
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "U.S. Government Accountability Office (GAO), Investigation of Allegations Concerning Indian Health Service (HRD-77-3, 1976); Madrigal v. Quilligan, No. CV 75-2057-JWC (C.D. Cal. 1978)"
+      },
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "Defensoría del Pueblo (Perú), La aplicación de la anticoncepción quirúrgica y los derechos reproductivos; IACHR, María Mamérita Mestanza Chávez v. Peru (Case 12.191, 2003)"
+      }
+    ]
+  },
+  {
+    "id": "cuzzam-damgalamasi-ve-turkan-saylan-1976",
+    "baslik": "Cüzzamın Tecrit Tarihinden İyileşme Hakkına: 'Miskinler Tekkesi'nden Prof. Dr. Türkan Saylan'a",
+    "donem": "Osmanlı'dan 2009'a (Dönüm: 1976)",
+    "yil_siralama": 1976,
+    "cografya": "İstanbul (Üsküdar / Bakırköy) ve Anadolu, Türkiye",
+    "kapsam": "Osmanlı / Türkiye",
+    "eksenler": [
+      "Engellilik ve Öjeni",
+      "Sınıf Ayrımı ve Yoksulluk"
+    ],
+    "ozet": "Yüzyıllar boyunca cüzzam (lepra) hastaları Osmanlı'daki 'Miskinler Tekkesi' uygulamasından Cumhuriyet'in ilk dönemlerindeki koğuş tecridine kadar toplumdan dışlandı; hastalık tıbbi bir durumdan çok korku ve damgalama nedeni sayıldı. Prof. Dr. Türkan Saylan 1976'da Cüzzamla Savaş Derneği'ni kurarak ve Bakırköy Lepra Hastanesi'nde yürüttüğü çalışmalarla Anadolu'nun en ücra köylerindeki hastaları erken tanı, çoklu ilaç tedavisi ve sosyal rehabilitasyonla buluşturdu; hem tıbbi dışlanmayı hem toplumsal korkuyu kırdı.",
+    "iktidar_faili_ve_mekanizma": "Bulaşıcı ve şekil bozucu kronik hastalıkların yoksulluk ve damgalamayla birleşerek hastaları kamusal hayattan ve sağlık hakkından tecrit etmesi.",
+    "silinen_isimler": [
+      "Miskinler Tekkesi ve tecrit koğuşlarında ailesinden ve toplumdan gizlenerek yaşayan cüzzam hastaları"
+    ],
+    "direnis_ve_karsi_bellek": "Prof. Dr. Türkan Saylan ve ekibinin hastaların elini tutarak önyargıyı kırması, Bakırköy Lepra Hastanesi'ni bilimsel tedavi ve rehabilitasyon merkezine dönüştürmesi ve 1986'da Uluslararası Gandhi Ödülü ile tescillenen insan odaklı halk sağlığı mücadelesi.",
+    "bugunku_izi": "Kronik ve bulaşıcı hastalıklarda tecrit ve damgalama yerine erken tanı, ücretsiz tedaviye erişim ve sosyal içerme ilkeleri.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "Osmanlı Miskinler Tekkesi hastalar için bir barınma ve vakıf kurumu işlevi de görmüştür; ancak modern antibiyotik tedavisi öncesi dönemde mecburen tecrit ve toplumsal dışlanma üretmiştir.",
+    "kaynaklar": [
+      {
+        "tur": "Birincil Arşiv",
+        "referans": "Cüzzamla Savaş Derneği ve İstanbul Üniversitesi Lepra Araştırma ve Uygulama Merkezi Arşivi; International Gandhi Award Archive (1986)"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Osmanlı'da Miskinler Tekkeleri ve Cumhuriyet dönemi lepra mücadelesi üzerine Türkiye Tıp Tarihi ve DergiPark yayınları"
+      }
+    ]
+  },
+  {
+    "id": "hiv-aids-act-up-ve-hasta-devrimi-1987",
+    "baslik": "HIV/AIDS Aktivizmi, ACT UP ve Doha Bildirgesi: Hastaların Bilimi ve Patentleri Dönüştürmesi",
+    "donem": "1981–2001",
+    "yil_siralama": 1987,
+    "cografya": "ABD, Güney Afrika ve Küresel Güney",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "İlaç Endüstrisi ve Küresel Güney",
+      "Sınıf Ayrımı ve Yoksulluk",
+      "Irkçılık ve Sömürgecilik"
+    ],
+    "ozet": "HIV/AIDS salgınının ilk yıllarında devlet ihmali, damgalama ve katı plasebo kuralları hastaları ölümcül bir bekleyişe mahkûm etti; kadınlar, yoksullar ve siyah hastalar klinik çalışmalardan dışlandı. 1987'de kurulan ACT UP, bilimsel protokolleri doğrudan inceleyip FDA önünde eylemler yaparak 'Paralel İzlek' (Parallel Track) erişimini ve hastaların araştırma tasarımına ortak edilmesini kazandı. 2001'de ise Güney Afrika'daki Treatment Action Campaign (TAC) ve küresel sivil toplum, 39 çokuluslu ilaç şirketinin Güney Afrika'ya açtığı patent davasını geri çekmesini sağlayarak DTÖ Doha Bildirgesi'nin yolunu açtı.",
+    "iktidar_faili_ve_mekanizma": "Salgının başındaki kurumsal ayrımcılık, hastaları karar süreçlerinden dışlayan bürokratik araştırma kalıpları ve salgın anında hayat kurtarıcı ilaçları erişilmez kılan patent tekelleri.",
+    "silinen_isimler": [
+      "Salgının ilk on yılında klinik araştırmalardan dışlanan ve tedaviye erişemeden ölen milyonlarca HIV pozitif birey"
+    ],
+    "direnis_ve_karsi_bellek": "ACT UP'ın klinik araştırma demokratikleşmesi devrimi ve Zackie Achmat öncülüğündeki TAC ile MSF'nin 2001'de jenerik antiretroviral ilaç erişimini ve Doha Bildirgesi'ni kazanması.",
+    "bugunku_izi": "Hasta örgütlerinin yalnızca 'onam veren pasif özneler' değil, klinik araştırma tasarımının ve küresel ilaç erişim politikalarının meşru paydaşı olması.",
+    "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
+    "belirsizlik_ve_sinir": "ACT UP ve TAC'nin kazandığı reformlar küresel ölçekte milyonlarca hayat kurtarmış olsa da yüksek maliyetli yeni nesil tedavilerde patent ve erişim gerilimi farklı hastalıklarda sürmektedir.",
+    "kaynaklar": [
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Steven Epstein, Impure Science: AIDS, Activism, and the Politics of Knowledge (University of California Press, 1996)"
+      },
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "WTO, Declaration on the TRIPS Agreement and Public Health (Doha Declaration, WT/MIN(01)/DEC/2, 2001); Treatment Action Campaign (TAC) & FDA Parallel Track Archives"
       }
     ]
   },

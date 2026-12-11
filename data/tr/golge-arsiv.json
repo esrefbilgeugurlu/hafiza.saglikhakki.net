@@ -79,6 +79,46 @@
       "resmi_tarihin_golgesi": "Tıp fakültesi ders kitaplarındaki dermatoloji görsellerinin ezici çoğunluğu açık ten tonlarına göre hazırlanmıştı.",
       "geri_kazanilan_hafiza": "Henüz ikinci sınıf tıp öğrencisiyken koyu ten tonlarında klinik belirtilerin nasıl göründüğünü belgeleyen açık erişimli 'Mind the Gap' el kitabını hazırlayarak küresel tıp eğitiminde temsil dönüşümünü tetikledi.",
       "bagli_vaka_id": "bugunun-karanlik-odalari-veri-onyargisi"
+    },
+    {
+      "id": "rosemary-kennedy",
+      "isim": "Rosemary Kennedy",
+      "rol_etiketi": "Bedel Ödeyen / Tanık",
+      "donem": "1918–2005",
+      "cografya": "Washington D.C. / Wisconsin, ABD",
+      "resmi_tarihin_golgesi": "Ailesinin statüsü ve 'sessiz iyileştirme' söylemi ardında 1941 lobotomisi yıllarca kamuoyundan gizlendi.",
+      "geri_kazanilan_hafiza": "23 yaşında kendi onamı olmadan uygulanan lobotomi sonrası ömür boyu bakım kurumunda yaşaması, kadınların ve zihinsel farklılığı olan bireylerin rıza dışı psikiyatrik müdahalelere karşı korunmasının simgesi oldu.",
+      "bagli_vaka_id": "lobotomi-ve-vipeholm-engellilik-1935"
+    },
+    {
+      "id": "ebb-cade",
+      "isim": "Ebb Cade",
+      "rol_etiketi": "Bedel Ödeyen / Tanık",
+      "donem": "1892–1953",
+      "cografya": "Oak Ridge, Tennessee, ABD",
+      "resmi_tarihin_golgesi": "Manhattan Projesi gizli dosyalarında adı silinerek yalnızca 'HP-12' (İnsan Ürünü-12) koduyla kaydedildi.",
+      "geri_kazanilan_hafiza": "Araştırmacı gazeteci Eileen Welsome'un arşivi çözmesiyle gerçek adı ve yaşamı geri verildi; 1995 ACHRE raporuyla gizli radyasyon deneylerinin yüzü haline geldi.",
+      "bagli_vaka_id": "insan-radyasyon-deneyleri-achre-1945"
+    },
+    {
+      "id": "prof-dr-turkan-saylan",
+      "isim": "Prof. Dr. Türkan Saylan",
+      "rol_etiketi": "Direniş ve Karşı-Bellek",
+      "donem": "1935–2009",
+      "cografya": "İstanbul / Anadolu, Türkiye",
+      "resmi_tarihin_golgesi": "Cüzzamlı hastalar toplumdan ve tıbbi ilgi alanından 'Miskinler Tekkesi' korkusuyla dışlanmıştı.",
+      "geri_kazanilan_hafiza": "1976'dan itibaren Cüzzamla Savaş Derneği ve Bakırköy Lepra Hastanesi'nde yürüttüğü sahadaki çalışmalarıyla hastalara yalnızca ilaç değil toplumsal onur ve yaşam hakkı kazandırdı; 1986 Uluslararası Gandhi Ödülü'ne layık görüldü.",
+      "bagli_vaka_id": "cuzzam-damgalamasi-ve-turkan-saylan-1976"
+    },
+    {
+      "id": "zackie-achmat-act-up-tac",
+      "isim": "Zackie Achmat, TAC ve ACT UP Aktivistleri",
+      "rol_etiketi": "Direniş ve Karşı-Bellek",
+      "donem": "1987–2001",
+      "cografya": "New York, ABD & Cape Town, Güney Afrika",
+      "resmi_tarihin_golgesi": "Hastalar yalnızca ilaç şirketlerinin ve bürokrasinin kararlarını bekleyen pasif alıcılar olarak görülüyordu.",
+      "geri_kazanilan_hafiza": "ACT UP klinik araştırma tasarımında hastaya söz hakkı kazandırdı; Zackie Achmat ve TAC ise 2001'de 39 ilaç devinin Güney Afrika'ya açtığı patent davasını düşürterek Doha Bildirgesi'ne giden yolu açtı.",
+      "bagli_vaka_id": "hiv-aids-act-up-ve-hasta-devrimi-1987"
     }
   ],
   "arsivsel_sessizlik": [
@@ -144,6 +184,24 @@
       "adini_neden_bilmiyoruz": "İhmal edilmiş tropikal hastalıklara yakalanan milyonlarca yoksul yurttaş veya hakkında hiçbir klinik araştırma başlatılmamış ultra-nadir hastalık sahipleri, modern biyomedikal Ar-Ge bilançolarında 'kârlı pazar' oluşturmadıkları için görünmez kalır. Birçoğu doğru tanı bile alamadan, adı ulusal kayıt sistemlerine geçmeden yaşamını yitirir.",
       "kayit_turu": "Küresel Ar-Ge ve Nadir Hastalık Literatürü (Pedrique vd., 2013; Farooq vd., 2020)",
       "bagli_vaka_id": "nadir-hastaliklar-yetim-ilac-paradoksu"
+    },
+    {
+      "id": "sessizlik-kanada-yatili-okullari",
+      "cerceve_etiketi": "[ OKUL KODU — ÖĞRENCİ #... ]",
+      "donem_ve_yer": "Kanada Yerli Yatılı Okulları, 1942–1952",
+      "baslik": "Beslenme Deneyine Alınan Yerli Çocuklar",
+      "adini_neden_bilmiyoruz": "Federal beslenme araştırmacıları çocukları bireysel hak sahipleri olarak değil, yalnızca yatılı okul numaraları ve kan testi çizelgeleri üzerinden kaydetti. Birçok çocuğun adı ve deney dosyası 2013 arşiv ifşasına dek ailelerinden dahi gizli kaldı.",
+      "kayit_turu": "Kanada Federal Arşivleri & Ian Mosby (2013)",
+      "bagli_vaka_id": "kanada-yerli-yatili-okul-beslenme-deneyleri-1942"
+    },
+    {
+      "id": "sessizlik-holmesburg-mahkumlari",
+      "cerceve_etiketi": "[ MAHKÛM DENEY KARTI — 'ACRES OF SKIN' ]",
+      "donem_ve_yer": "Holmesburg Hapishanesi, Philadelphia, 1951–1974",
+      "baslik": "Yama Testlerindeki Numaralı Mahkûmlar",
+      "adini_neden_bilmiyoruz": "Ticari ilaç ve kozmetik firmaları adına yapılan testlerde katılımcılar cezaevi numaralarıyla izlendi; sözleşmelerde yer alan feragat belgeleri, mahkûmların yaşadığı uzun vadeli yan etkileri kurumsal gizlilik perdesi ardında bıraktı.",
+      "kayit_turu": "Cezaevi Araştırma Sözleşmeleri & Allen M. Hornblum (1998)",
+      "bagli_vaka_id": "holmesburg-hapishanesi-deneyleri-1951"
     }
   ]
 }

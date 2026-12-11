@@ -47,8 +47,8 @@ export default async function DirenisPage({
         </h1>
         <p className="text-base leading-relaxed text-[var(--ink-muted)]">
           {locale === "tr"
-            ? "Bugün sahip olduğumuz hasta hakları ve araştırma etiği kuralları kendiliğinden oluşmadı. Tanıklıklar, içeriden gelen hekim itirazları ve hasta örgütlenmeleriyle kazanılan 13 tarihsel dönüm noktasını inceleyin."
-            : "Modern patient rights and clinical research protections did not emerge automatically. Explore 13 historical milestones won through survivor testimony, internal physician dissent, and patient advocacy."}
+            ? `Bugün sahip olduğumuz hasta hakları ve araştırma etiği kuralları kendiliğinden oluşmadı. Tanıklıklar, içeriden gelen hekim itirazları ve hasta örgütlenmeleriyle kazanılan ${milestones.length} tarihsel dönüm noktasını inceleyin.`
+            : `Modern patient rights and clinical research protections did not emerge automatically. Explore ${milestones.length} historical milestones won through survivor testimony, internal physician dissent, and patient advocacy.`}
         </p>
       </header>
 

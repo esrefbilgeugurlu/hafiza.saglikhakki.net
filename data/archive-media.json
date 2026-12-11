@@ -70,6 +70,16 @@
         "en": "Carrie Buck and her daughter Emma (1924) — Subject of the 1927 U.S. Supreme Court Buck v. Bell compulsory sterilization ruling."
       }
     },
+    "lobotomi-ve-vipeholm-engellilik-1935": {
+      "src": "/archive-media/rosemary-kennedy-portrait.png",
+      "year": "1940s",
+      "source": "Historical Portrait / Wikimedia Commons",
+      "license": "Public Domain",
+      "caption": {
+        "tr": "Rosemary Kennedy — 1941'de ailesinin onayıyla uygulanan prefrontal lobotomi sonrası ömür boyu konuşma ve hareket yetisini kaybetti.",
+        "en": "Rosemary Kennedy — Permanently incapacitated after a 1941 prefrontal lobotomy authorized without her informed consent."
+      }
+    },
     "ravensbruck-ve-birim-731": {
       "src": "/archive-media/nuremberg-doctors-trial-judges.jpg",
       "year": "1946–1947",
@@ -80,6 +90,16 @@
         "en": "Judges at the Nuremberg Doctors' Trial (1946–1947) — Survivor testimonies led directly to the ten-point Nuremberg Code."
       }
     },
+    "insan-radyasyon-deneyleri-achre-1945": {
+      "src": "/archive-media/fernald-state-school.jpg",
+      "year": "1946–1953",
+      "source": "Walter E. Fernald State School Archive / Wikimedia Commons",
+      "license": "Public Domain",
+      "caption": {
+        "tr": "Walter E. Fernald Devlet Okulu (Massachusetts) — Soğuk Savaş döneminde zihinsel engelli çocuklara radyoaktif izotoplu tahıl verilen kurum.",
+        "en": "Walter E. Fernald State School (Massachusetts) — Institution where disabled boys were fed radioisotope-laced cereal in the Cold War."
+      }
+    },
     "henrietta-lacks-ve-porto-riko-hapi": {
       "src": "/archive-media/hela-cells-fluorescence.jpg",
       "year": "1951–1956",
@@ -88,6 +108,26 @@
       "caption": {
         "tr": "Canlı HeLa hücrelerinin çok renkli floresan mikroskop görüntüsü — Rızasız alınan doku biyomedikal bilimin temel taşlarından birine dönüştü.",
         "en": "Multicolor fluorescence micrograph of living HeLa cells — Taken without consent in 1951, transforming modern biomedical research."
+      }
+    },
+    "holmesburg-hapishanesi-deneyleri-1951": {
+      "src": "/archive-media/holmesburg-prison.jpg",
+      "year": "1951–1974",
+      "source": "Philadelphia Historical Archive / Wikimedia Commons",
+      "license": "Public Domain",
+      "caption": {
+        "tr": "Holmesburg Hapishanesi (Philadelphia) — 1951–1974 arasında çoğunluğu yoksul ve siyah mahkûmlar üzerinde yürütülen deneylerin mekânı.",
+        "en": "Holmesburg Prison (Philadelphia) — Site of pharmaceutical, cosmetic, and toxic chemical experiments on incarcerated men (1951–1974)."
+      }
+    },
+    "des-ve-dalkon-shield-kadin-sagligi-1953": {
+      "src": "/archive-media/dalkon-shield-1971.jpg",
+      "year": "c. 1971",
+      "source": "U.S. FDA History Archives / Wikimedia Commons",
+      "license": "Public Domain",
+      "caption": {
+        "tr": "Dalkon Shield rahim içi aracı (yak. 1971) — Tıbbi cihazlarda ön onay denetimi bulunmadığı dönemde binlerce kadında ağır enfeksiyon ve kısırlığa yol açtı.",
+        "en": "Dalkon Shield IUD (c. 1971) — Marketed before federal premarket device regulation, causing pelvic sepsis, infertility, and deaths."
       }
     },
     "willowbrook-ve-beecher-ifsasi-1956": {
@@ -110,6 +150,16 @@
         "en": "Dr. Frances Oldham Kelsey receiving the President's Award for Distinguished Federal Civilian Service in 1962."
       }
     },
+    "hiv-aids-act-up-ve-hasta-devrimi-1987": {
+      "src": "/archive-media/act-up-fda-1988.jpg",
+      "year": "1988",
+      "source": "U.S. FDA History Archives (4898662239)",
+      "license": "Public Domain",
+      "caption": {
+        "tr": "ACT UP aktivistlerinin 1988 FDA önündeki HIV/AIDS klinik araştırma ve tedavi erişimi eylemi.",
+        "en": "ACT UP demonstrators outside the U.S. FDA headquarters in 1988 demanding accelerated clinical trial access."
+      }
+    },
     "bugunun-karanlik-odalari-veri-onyargisi": {
       "src": "/archive-media/pulse-oximeter-clinical.jpg",
       "year": "2020",
@@ -130,6 +180,16 @@
       "caption": {
         "tr": "Dr. Safiye Ali (sol başta) ve Dr. Besim Ömer Paşa Süt Damlası Bakımevi'nde.",
         "en": "Dr. Safiye Ali and Dr. Besim Ömer Pasha at the Süt Damlası clinic."
+      }
+    },
+    "rosemary-kennedy": {
+      "src": "/archive-media/rosemary-kennedy-portrait.png",
+      "year": "1940s",
+      "source": "Historical Portrait / Wikimedia Commons",
+      "license": "Public Domain",
+      "caption": {
+        "tr": "Rosemary Kennedy (1918–2005) — 1941 rıza dışı lobotomi vakasının sembol ismi.",
+        "en": "Rosemary Kennedy (1918–2005) — Subject of the 1941 non-consensual lobotomy."
       }
     },
     "frances-oldham-kelsey": {
@@ -162,6 +222,36 @@
       "caption": {
         "tr": "Dr. Frances Kelsey ve 1962 İlaç Güvenliği Değişikliği dönemi.",
         "en": "Dr. Frances Kelsey at the 1962 drug safety reform ceremony."
+      }
+    },
+    "tibbi-cihaz-yasasi-1976": {
+      "src": "/archive-media/dalkon-shield-1971.jpg",
+      "year": "1976",
+      "source": "U.S. FDA History Archives",
+      "license": "Public Domain",
+      "caption": {
+        "tr": "Dalkon Shield krizi sonrası 1976 Tıbbi Cihaz Değişiklikleri yasalaştı.",
+        "en": "The Dalkon Shield crisis directly catalyzed the 1976 Medical Device Amendments."
+      }
+    },
+    "mahkum-koruma-subpart-c-1978": {
+      "src": "/archive-media/holmesburg-prison.jpg",
+      "year": "1978",
+      "source": "Historical Archive / Wikimedia Commons",
+      "license": "Public Domain",
+      "caption": {
+        "tr": "Holmesburg Hapishanesi deneylerinin ardından 45 CFR 46 Subpart C koruma kuralları yürürlüğe girdi.",
+        "en": "Federal 45 CFR 46 Subpart C prisoner safeguards followed exposures at Holmesburg Prison."
+      }
+    },
+    "doha-bildirgesi-2001": {
+      "src": "/archive-media/act-up-fda-1988.jpg",
+      "year": "1988–2001",
+      "source": "U.S. FDA History Archives",
+      "license": "Public Domain",
+      "caption": {
+        "tr": "ACT UP ve TAC aktivizmi küresel ilaç erişimi ve Doha Bildirgesi'nin yolunu açtı.",
+        "en": "ACT UP and TAC patient activism paved the way to the 2001 Doha Declaration."
       }
     }
   },

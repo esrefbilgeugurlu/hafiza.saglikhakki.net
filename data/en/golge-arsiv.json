@@ -79,6 +79,46 @@
       "resmi_tarihin_golgesi": "Standard medical textbooks overwhelmingly depicted dermatological signs exclusively on light skin.",
       "geri_kazanilan_hafiza": "As a second-year medical student, he authored the open-access handbook 'Mind the Gap,' documenting clinical signs on darker skin tones and catalyzing global reform in medical education.",
       "bagli_vaka_id": "bugunun-karanlik-odalari-veri-onyargisi"
+    },
+    {
+      "id": "rosemary-kennedy",
+      "isim": "Rosemary Kennedy",
+      "rol_etiketi": "Subject / Witness",
+      "donem": "1918–2005",
+      "cografya": "Washington, D.C. / Wisconsin, USA",
+      "resmi_tarihin_golgesi": "Her 1941 lobotomy was concealed from the public for decades behind family privacy and psychiatric claims.",
+      "geri_kazanilan_hafiza": "Incapacitated for life at age 23 without her informed consent, her story became a lasting emblem in disability rights and women's mental health advocacy.",
+      "bagli_vaka_id": "lobotomi-ve-vipeholm-engellilik-1935"
+    },
+    {
+      "id": "ebb-cade",
+      "isim": "Ebb Cade",
+      "rol_etiketi": "Subject / Witness",
+      "donem": "1892–1953",
+      "cografya": "Oak Ridge, Tennessee, USA",
+      "resmi_tarihin_golgesi": "Classified Manhattan Project files erased his name under the experiment code 'HP-12' (Human Product-12).",
+      "geri_kazanilan_hafiza": "Reporter Eileen Welsome recovered his name and biography, anchoring the 1995 ACHRE investigation and Presidential apology.",
+      "bagli_vaka_id": "insan-radyasyon-deneyleri-achre-1945"
+    },
+    {
+      "id": "prof-dr-turkan-saylan",
+      "isim": "Prof. Dr. Türkan Saylan",
+      "rol_etiketi": "Resistance & Counter-Memory",
+      "donem": "1935–2009",
+      "cografya": "Istanbul / Anatolia, Turkey",
+      "resmi_tarihin_golgesi": "People with leprosy were historically marginalized behind fear and isolation wards.",
+      "geri_kazanilan_hafiza": "Founding Turkey's Leprosy Relief Association in 1976 and leading Bakırköy Leprosy Hospital, she restored medical treatment and social dignity to excluded patients, receiving the 1986 International Gandhi Award.",
+      "bagli_vaka_id": "cuzzam-damgalamasi-ve-turkan-saylan-1976"
+    },
+    {
+      "id": "zackie-achmat-act-up-tac",
+      "isim": "Zackie Achmat, TAC & ACT UP Activists",
+      "rol_etiketi": "Resistance & Counter-Memory",
+      "donem": "1987–2001",
+      "cografya": "New York, USA & Cape Town, South Africa",
+      "resmi_tarihin_golgesi": "Patients were treated as passive subjects barred from shaping clinical trial protocols or questioning patent barriers.",
+      "geri_kazanilan_hafiza": "ACT UP transformed FDA trial access and patient representation, while Zackie Achmat and TAC defeated a 39-company patent lawsuit in 2001, helping win the WTO Doha Declaration.",
+      "bagli_vaka_id": "hiv-aids-act-up-ve-hasta-devrimi-1987"
     }
   ],
   "arsivsel_sessizlik": [
@@ -144,6 +184,24 @@
       "adini_neden_bilmiyoruz": "Millions living with neglected tropical diseases and patients with ultra-rare conditions lacking any clinical trials remain invisible on commercial R&D balance sheets. Many pass away without an accurate diagnosis, never entering national health registries.",
       "kayit_turu": "Global R&D & Rare Disease Literature (Pedrique et al., 2013; Farooq et al., 2020)",
       "bagli_vaka_id": "nadir-hastaliklar-yetim-ilac-paradoksu"
+    },
+    {
+      "id": "sessizlik-kanada-yatili-okullari",
+      "cerceve_etiketi": "[ SCHOOL CODE — STUDENT #... ]",
+      "donem_ve_yer": "Canadian Indian Residential Schools, 1942–1952",
+      "baslik": "Indigenous Children Enrolled in Nutrition Experiments",
+      "adini_neden_bilmiyoruz": "Federal nutrition researchers logged children solely by school identifiers and blood-assay tables. Even their families were never informed until Ian Mosby's 2013 archival findings.",
+      "kayit_turu": "Canadian Federal Archives & Ian Mosby (2013)",
+      "bagli_vaka_id": "kanada-yerli-yatili-okul-beslenme-deneyleri-1942"
+    },
+    {
+      "id": "sessizlik-holmesburg-mahkumlari",
+      "cerceve_etiketi": "[ INMATE PATCH CARD — 'ACRES OF SKIN' ]",
+      "donem_ve_yer": "Holmesburg Prison, Philadelphia, 1951–1974",
+      "baslik": "Numbered Inmates in Commercial Patch Tests",
+      "adini_neden_bilmiyoruz": "Testing conducted for pharmaceutical and cosmetic firms tracked incarcerated participants by inmate numbers, leaving long-term injuries unrecorded behind corporate non-disclosure.",
+      "kayit_turu": "Prison Research Contracts & Allen M. Hornblum (1998)",
+      "bagli_vaka_id": "holmesburg-hapishanesi-deneyleri-1951"
     }
   ]
 }

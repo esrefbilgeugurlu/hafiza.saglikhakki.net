@@ -402,6 +402,44 @@
     ]
   },
   {
+    "id": "lobotomi-ve-vipeholm-engellilik-1935",
+    "baslik": "Lobotomy Waves and the Vipeholm Caries Study: Coercion in Psychiatry and Disability Care",
+    "donem": "1935–1955",
+    "yil_siralama": 1935,
+    "cografya": "Portugal, United States, and Sweden (Vipeholm)",
+    "kapsam": "Global",
+    "eksenler": [
+      "Disability and Eugenics",
+      "Patriarchy and the Female Body"
+    ],
+    "ozet": "After Portuguese neurologist António Egas Moniz pioneered prefrontal leucotomy in 1935—and received the 1949 Nobel Prize—psychosurgery expanded rapidly across asylums. In the United States, roughly 60% of lobotomy patients operated on by figures like Walter Freeman were women, including Rosemary Kennedy (incapacitated in 1941 at age 23 without her own consent). During the same era in Sweden (1945–1955), institutionalized patients with intellectual disabilities at Vipeholm Hospital were fed sticky, sugar-laden toffees without valid consent to induce and measure severe dental decay.",
+    "iktidar_faili_ve_mekanizma": "Institutional psychiatric authority using irreversible brain surgery to suppress female nonconformity and disability, alongside closed-ward experimentation on institutionalized patients.",
+    "silinen_isimler": [
+      "Rosemary Kennedy",
+      "Tens of thousands of predominantly female psychiatric patients lobotomized across the U.S. and Europe",
+      "Intellectually disabled residents of Vipeholm Hospital subjected to induced tooth decay"
+    ],
+    "arastirma_notu_adsizlik": "Because Vipeholm residents lived in closed institutional isolation, few first-person patient testimonies entered the historical record.",
+    "direnis_ve_karsi_bellek": "The decline of lobotomy with 1950s psychiatric reforms and patient-rights movements; contemporary disability-rights advocacy centering supported decision-making and strict bans on non-consensual irreversible interventions.",
+    "bugunku_izi": "Independent legal and ethical oversight over irreversible psychiatric procedures and consent protections for individuals in institutional care.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "While the Vipeholm study established the link between sugar frequency and dental caries, modern bioethics unequivocally condemns producing scientific knowledge through non-consensual, harmful institutional experimentation. Lobotomy gender proportions varied across hospitals and countries.",
+    "kaynaklar": [
+      {
+        "tur": "Academic Book",
+        "referans": "Mical Raz, The Lobotomy Letters: The Making of American Psychosurgery (University of Rochester Press, 2013); Jack El-Hai, The Lobotomist (Wiley, 2005)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Bo Krasse, 'The Vipeholm Dental Caries Study: Recollections and Reflections 50 Years Later', Journal of Dental Research, 80(9), 2001, 1785–1788"
+      },
+      {
+        "tur": "Primary Archive",
+        "referans": "The Nobel Prize in Physiology or Medicine 1949 (António Egas Moniz) Archive"
+      }
+    ]
+  },
+  {
     "id": "ravensbruck-ve-birim-731",
     "baslik": "Ravensbrück Women's Camp and Unit 731: Wartime Medical Violence and the Politics of Impunity",
     "donem": "1935–1947",
@@ -436,6 +474,73 @@
       {
         "tur": "Academic Book",
         "referans": "Sheldon H. Harris, Factories of Death: Japanese Biological Warfare, 1932–1945, and the American Cover-Up (Routledge, 1994 / 2002)"
+      }
+    ]
+  },
+  {
+    "id": "kanada-yerli-yatili-okul-beslenme-deneyleri-1942",
+    "baslik": "Nutrition Experiments in Canadian Indigenous Residential Schools: Observing Hunger Instead of Healing",
+    "donem": "1942–1952 (Uncovered: 2013)",
+    "yil_siralama": 1942,
+    "cografya": "Northern Manitoba and Indigenous Residential Schools, Canada",
+    "kapsam": "Global",
+    "eksenler": [
+      "Racism and Colonialism",
+      "Prisoners of War and State Violence"
+    ],
+    "ozet": "Between 1942 and 1952, Canadian federal nutrition experts conducted non-consensual experiments on malnourished Indigenous communities and roughly a thousand Indigenous children across at least six Indian Residential Schools. Rather than providing adequate food and milk to remedy chronic hunger, researchers deliberately kept control groups on restricted milk rations and withheld dental care to track vitamin deficiency markers—continuing even after the 1947 Nuremberg Code.",
+    "iktidar_faili_ve_mekanizma": "Colonial state administration and nutrition science converting children forcibly separated into residential schools into captive subjects of deficiency experiments.",
+    "silinen_isimler": [
+      "Cree community members in Northern Manitoba and roughly 1,000 Indigenous children across six residential schools"
+    ],
+    "arastirma_notu_adsizlik": "Government archival files logged the children primarily by school codes and clinical nutrition tables rather than personal names.",
+    "direnis_ve_karsi_bellek": "Historian Ian Mosby's 2013 archival exposé bringing the experiments to public reckoning, and Canada's Truth and Reconciliation Commission (2015) formally documenting medical abuse in residential schools.",
+    "bugunku_izi": "Community sovereignty, Indigenous data governance, and mandatory prior community consent in health research.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "Experimental protocols are thoroughly documented in Canadian federal archives, though some local school sub-reports and individual medical charts did not survive.",
+    "kaynaklar": [
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Ian Mosby, 'Administering Colonial Science: Nutrition Research and Human Biomedical Experimentation in Aboriginal Communities and Residential Schools, 1942–1952', Histoire sociale / Social History, 46(91), 2013, 145–172"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "Truth and Reconciliation Commission of Canada (TRC), Final Report: Honouring the Truth, Reconciling for the Future (2015)"
+      }
+    ]
+  },
+  {
+    "id": "insan-radyasyon-deneyleri-achre-1945",
+    "baslik": "Cold War Human Radiation Experiments and the 1995 ACHRE Reckoning",
+    "donem": "1944–1974 (Uncovered & Apology: 1995)",
+    "yil_siralama": 1945,
+    "cografya": "Oak Ridge, Vanderbilt (Tennessee), and Fernald (Massachusetts), USA",
+    "kapsam": "Global",
+    "eksenler": [
+      "Prisoners of War and State Violence",
+      "Racism and Colonialism",
+      "Disability and Eugenics",
+      "Patriarchy and the Female Body"
+    ],
+    "ozet": "During the Manhattan Project and Cold War, U.S. agencies sponsored hundreds of non-consensual radiation studies. In 1945, Ebb Cade ('HP-12'), a Black construction worker hospitalized after an auto crash at Oak Ridge, became the first human injected with plutonium without his knowledge, with fracture care delayed to collect tissue samples. At Vanderbilt University, 829 low-income pregnant women were given radioactive iron (Fe-59) disguised as a prenatal vitamin drink; at Massachusetts' Fernald State School, disabled boys in a 'Science Club' were fed radioisotope-laced breakfast cereal.",
+    "iktidar_faili_ve_mekanizma": "National security secrecy enabling hospitals, universities, and federal agencies to withhold disclosure and consent from Black, poor, pregnant, and disabled subjects.",
+    "silinen_isimler": [
+      "Ebb Cade (classified under code HP-12)",
+      "829 low-income pregnant women enrolled at the Vanderbilt prenatal clinic and their children",
+      "Intellectually disabled boys at Walter E. Fernald State School"
+    ],
+    "direnis_ve_karsi_bellek": "Investigative reporting by Eileen Welsome leading to the 1994 Advisory Committee on Human Radiation Experiments (ACHRE), its landmark 1995 Final Report, a formal U.S. Presidential apology, and legal settlement in Craft v. Vanderbilt.",
+    "bugunku_izi": "The principle that national security or frontier technology never overrides individual informed consent.",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "belirsizlik_ve_sinir": "The 1995 ACHRE report drew on thousands of newly declassified records, while explicitly noting that some Cold War laboratory files had been lost or destroyed.",
+    "kaynaklar": [
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "Advisory Committee on Human Radiation Experiments (ACHRE), Final Report (U.S. Government Printing Office, 1995)"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "Eileen Welsome, The Plutonium Files: America's Secret Medical Experiments in the Cold War (Dial Press, 1999)"
       }
     ]
   },
@@ -509,6 +614,71 @@
     ]
   },
   {
+    "id": "holmesburg-hapishanesi-deneyleri-1951",
+    "baslik": "Holmesburg Prison Experiments: Incarcerated Bodies as Commercial Test Sites",
+    "donem": "1951–1974",
+    "yil_siralama": 1951,
+    "cografya": "Philadelphia, Pennsylvania, USA",
+    "kapsam": "Global",
+    "eksenler": [
+      "Class Divide and Poverty",
+      "Racism and Colonialism",
+      "Prisoners of War and State Violence"
+    ],
+    "ozet": "From 1951 to 1974, University of Pennsylvania dermatologist Dr. Albert Kligman used predominantly poor, Black incarcerated men at Philadelphia's Holmesburg Prison—famously describing the prison population as 'acres of skin'—for small cash payments to test cosmetics, commercial pharmaceuticals (including Retin-A), radioisotopes, and dioxin compounds. The scandal underscored why incarcerated people cannot exercise uncoerced consent in commercial research.",
+    "iktidar_faili_ve_mekanizma": "Carceral poverty and deprivation of liberty converted into an inexpensive human testing pool for pharmaceutical firms, academia, and military contractors.",
+    "silinen_isimler": [
+      "Hundreds of predominantly Black and low-income men incarcerated at Holmesburg Prison"
+    ],
+    "arastirma_notu_adsizlik": "Prison medical logs and corporate testing records remained shielded behind commercial confidentiality and institutional archives for decades.",
+    "direnis_ve_karsi_bellek": "Allen M. Hornblum's oral history and archival investigation ('Acres of Skin', 1998) and the 1978 enactment of federal regulations (45 CFR 46 Subpart C) restricting prisoner research and requiring prisoner representatives on ethics boards.",
+    "bugunku_izi": "International bioethical prohibitions on using prisoners or detainees as subjects for commercial drug or cosmetic trials.",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "belirsizlik_ve_sinir": "Federal regulations and institutional testing contracts are well documented, though long-term health outcomes for many former prisoners were never systematically tracked.",
+    "kaynaklar": [
+      {
+        "tur": "Academic Book",
+        "referans": "Allen M. Hornblum, Acres of Skin: Human Experiments at Holmesburg Prison (Routledge, 1998)"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "U.S. Department of Health, Education, and Welfare, 45 CFR 46 Subpart C: Additional Protections Pertaining to Biomedical and Behavioral Research Involving Prisoners as Subjects (1978)"
+      }
+    ]
+  },
+  {
+    "id": "des-ve-dalkon-shield-kadin-sagligi-1953",
+    "baslik": "DES and the Dalkon Shield: Ignored Efficacy Failures and Unregulated Medical Devices",
+    "donem": "1953–1976",
+    "yil_siralama": 1953,
+    "cografya": "United States and Global Markets",
+    "kapsam": "Global",
+    "eksenler": [
+      "Patriarchy and the Female Body",
+      "Pharmaceutical Industry and the Global South"
+    ],
+    "ozet": "Synthetic estrogen DES (diethylstilbestrol) continued to be prescribed to millions of pregnant women for 18 years even after Dieckmann et al. (1953) proved it failed to prevent miscarriages; in 1971, Herbst et al. linked prenatal DES exposure to rare clear-cell vaginal adenocarcinoma in 'DES daughters.' Simultaneously, the Dalkon Shield IUD—marketed without federal premarket device approval—used a multifilament string that wicked bacteria into the uterus, causing severe pelvic inflammatory disease, septic abortions, infertility, and deaths.",
+    "iktidar_faili_ve_mekanizma": "Absence of premarket safety regulation for medical devices, aggressive marketing overriding null clinical trial evidence, and lax oversight of women's reproductive products.",
+    "silinen_isimler": [
+      "Mothers and 'DES daughters' facing intergenerational cancer and reproductive risks",
+      "Thousands of women harmed or sterilized by Dalkon Shield pelvic sepsis"
+    ],
+    "direnis_ve_karsi_bellek": "Lawsuits by DES Action and women's health advocates, alongside the Dalkon Shield crisis directly catalyzing the 1976 U.S. Medical Device Amendments establishing premarket review and risk classification.",
+    "bugunku_izi": "Mandatory premarket clinical safety and post-market surveillance across all medical devices, from IUDs and pacemakers to orthopedic implants.",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "belirsizlik_ve_sinir": "Both the 1953 Dieckmann trial and the 1971 NEJM study sit in peer-reviewed archives; global Dalkon Shield injury totals remain estimated ranges due to international distribution.",
+    "kaynaklar": [
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "W. J. Dieckmann et al., American Journal of Obstetrics and Gynecology, 66(5), 1953; A. L. Herbst, H. Ulfelder & D. C. Poskanzer, 'Adenocarcinoma of the Vagina: Association of Maternal Stilbestrol Therapy with Tumor Appearance in Young Women', NEJM, 284(16), 1971, 878–881"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "Medical Device Amendments of 1976 (Public Law 94-295), U.S. FDA History Archives"
+      }
+    ]
+  },
+  {
     "id": "willowbrook-ve-beecher-ifsasi-1956",
     "baslik": "The Willowbrook Hepatitis Study and Dr. Henry Beecher's Whistleblowing from Within",
     "donem": "1956–1970",
@@ -567,6 +737,135 @@
       {
         "tur": "Academic Book",
         "referans": "Trent Stephens & Rock Brynner, Dark Remedy: The Impact of Thalidomide and Its Revival as a Vital Medicine (Perseus, 2001)"
+      }
+    ]
+  },
+  {
+    "id": "interseks-cerrahileri-ve-david-reimer-1967",
+    "baslik": "Non-Consensual Intersex Infant Surgeries and the David Reimer Exposé",
+    "donem": "1950s–Present",
+    "yil_siralama": 1967,
+    "cografya": "United States, Canada, and Europe (Malta 2015)",
+    "kapsam": "Global",
+    "eksenler": [
+      "Patriarchy and the Female Body",
+      "Disability and Eugenics"
+    ],
+    "ozet": "From the mid-20th century onward, infants born with atypical sex characteristics (intersex traits) routinely underwent irreversible, medically unnecessary 'normalizing' surgeries and hormone regimens. This clinical protocol leaned heavily on Johns Hopkins psychologist John Money's misrepresented 'John/Joan' (David Reimer) case following a botched infancy circumcision. In 1997, Milton Diamond and Keith Sigmundson dismantled Money's claims, revealing David Reimer's severe distress and catalyzing global challenges to infant genital surgeries.",
+    "iktidar_faili_ve_mekanizma": "Medicalized binary-body norms stripping children of future bodily autonomy and informed consent before they can speak for themselves.",
+    "silinen_isimler": [
+      "David Reimer",
+      "Intersex individuals subjected in infancy to medically deferrable surgeries surrounded by lifelong secrecy"
+    ],
+    "direnis_ve_karsi_bellek": "Intersex human-rights movements breaking clinical secrecy to demand bodily integrity, culminating in Malta's 2015 GIGESC Act—the first national law banning non-consensual deferrable sex-assignment surgeries on minors.",
+    "bugunku_izi": "International bioethical and human-rights standards urging deferral of non-urgent intersex surgeries until the individual can give informed consent.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "While clinical standards have faced growing scrutiny over the past two decades, legal bans and pediatric practice regarding deferrable surgeries still vary markedly across countries.",
+    "kaynaklar": [
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Milton Diamond & H. Keith Sigmundson, 'Sex Reassignment at Birth: Long-term Review and Clinical Implications', Archives of Pediatrics and Adolescent Medicine, 151(3), 1997, 298–304"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "Malta Gender Identity, Gender Expression and Sex Characteristics Act (2015); UN OHCHR & Council of Europe Human Rights Reports on Intersex People"
+      }
+    ]
+  },
+  {
+    "id": "yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973",
+    "baslik": "Coerced Sterilization of Indigenous and Migrant Women: From the U.S. to Peru",
+    "donem": "1973–2000",
+    "yil_siralama": 1973,
+    "cografya": "United States (IHS & Los Angeles) and Peru (Andean Region)",
+    "kapsam": "Global",
+    "eksenler": [
+      "Patriarchy and the Female Body",
+      "Racism and Colonialism",
+      "Class Divide and Poverty"
+    ],
+    "ozet": "Coerced sterilization did not end in the 1930s—it persisted into the late 20th century against Indigenous, Black, migrant, and impoverished women. A 1976 U.S. Government Accountability Office (GAO) investigation documented 3,406 Native American women sterilized without valid consent across just 4 of 12 Indian Health Service regions (1973–1976). In Madrigal v. Quilligan (1978), Mexican-origin women in Los Angeles testified they were handed English consent forms during active labor. In Peru (1996–2000), a state family-planning drive subjected hundreds of thousands of rural, Quechua-speaking women to coercive surgical sterilizations.",
+    "iktidar_faili_ve_mekanizma": "Language barriers, acute vulnerability during childbirth, racialized population anxieties, and state coercion tied to food aid or hospital care.",
+    "silinen_isimler": [
+      "Dolores Madrigal and the ten Mexican-origin plaintiffs of Madrigal v. Quilligan",
+      "María Mamérita Mestanza Chávez (symbol of the Peruvian accountability case)",
+      "Thousands of Native American and Andean Indigenous women sterilized without valid consent"
+    ],
+    "direnis_ve_karsi_bellek": "Madrigal v. Quilligan catalyzing bilingual consent forms and mandatory 72-hour waiting periods in California; Peru's Ombudsman (Defensoría del Pueblo) investigations and Inter-American Commission on Human Rights (IACHR) accountability proceedings.",
+    "bugunku_izi": "Prohibitions against obtaining irreversible sterilization consent during active labor and mandatory native-language informed consent safeguards.",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "belirsizlik_ve_sinir": "Because the 1976 GAO audit examined only 4 of 12 IHS service areas, scholars note the national total was higher; Peruvian figures combine health ministry registries and human-rights ombudsman audits.",
+    "kaynaklar": [
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "U.S. Government Accountability Office (GAO), Investigation of Allegations Concerning Indian Health Service (HRD-77-3, 1976); Madrigal v. Quilligan, No. CV 75-2057-JWC (C.D. Cal. 1978)"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "Defensoría del Pueblo (Perú), La aplicación de la anticoncepción quirúrgica y los derechos reproductivos; IACHR, María Mamérita Mestanza Chávez v. Peru (Case 12.191, 2003)"
+      }
+    ]
+  },
+  {
+    "id": "cuzzam-damgalamasi-ve-turkan-saylan-1976",
+    "baslik": "From Leprosy Isolation to the Right to Heal: 'Miskinler Tekkesi' and Prof. Dr. Türkan Saylan",
+    "donem": "Ottoman Era – 2009 (Turning Point: 1976)",
+    "yil_siralama": 1976,
+    "cografya": "Istanbul (Üsküdar / Bakırköy) and Anatolia, Turkey",
+    "kapsam": "Ottoman / Turkey",
+    "eksenler": [
+      "Disability and Eugenics",
+      "Class Divide and Poverty"
+    ],
+    "ozet": "For centuries, people living with leprosy (Hansen's disease) faced social exile in Turkey—from Ottoman 'Miskinler Tekkesi' isolation lodges to segregated psychiatric-hospital wards in the early Republic—viewed through fear rather than medical care. Founding the Leprosy Relief Association (Cüzzamla Savaş Derneği) in 1976 and leading Bakırköy Leprosy Hospital, Prof. Dr. Türkan Saylan traveled across rural Anatolia to bring early diagnosis, multidrug therapy, and social rehabilitation directly to patients, dismantling both clinical neglect and public stigma.",
+    "iktidar_faili_ve_mekanizma": "Chronic infectious illness intersecting with poverty and deep social stigma to isolate patients from civic life and dignified healthcare.",
+    "silinen_isimler": [
+      "People with leprosy hidden from families and society inside Ottoman isolation lodges and closed hospital wards"
+    ],
+    "direnis_ve_karsi_bellek": "Prof. Dr. Türkan Saylan and her medical team physically touching and treating patients to dispel fear, transforming Bakırköy Leprosy Hospital into a center of dignity, and earning the 1986 International Gandhi Award.",
+    "bugunku_izi": "Combating disease-related stigma through community outreach, free multidrug therapy, and social inclusion rather than institutional quarantine.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "Ottoman Miskinler Tekkesi institutions also functioned as charitable waqf shelters for destitute patients; nevertheless, prior to modern antimicrobial cures they inevitably institutionalized social exclusion.",
+    "kaynaklar": [
+      {
+        "tur": "Primary Archive",
+        "referans": "Leprosy Relief Association (Cüzzamla Savaş Derneği) & Istanbul University Leprosy Research Center Archives; International Gandhi Award Archive (1986)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Medical history scholarship on Ottoman Miskinler Tekkesi institutions and Turkish leprosy eradication campaigns in DergiPark medical history journals"
+      }
+    ]
+  },
+  {
+    "id": "hiv-aids-act-up-ve-hasta-devrimi-1987",
+    "baslik": "HIV/AIDS Activism, ACT UP, and the Doha Declaration: Patients Rewriting Science and Patent Law",
+    "donem": "1981–2001",
+    "yil_siralama": 1987,
+    "cografya": "United States, South Africa, and the Global South",
+    "kapsam": "Global",
+    "eksenler": [
+      "Pharmaceutical Industry and the Global South",
+      "Class Divide and Poverty",
+      "Racism and Colonialism"
+    ],
+    "ozet": "During the early HIV/AIDS crisis, state neglect, stigma, and rigid placebo trials left dying patients barred from experimental therapies while women and marginalized patients were systematically excluded. Founded in 1987, ACT UP mastered clinical trial science and staged direct actions at the FDA, winning the 'Parallel Track' access pathway and patient seats in trial design. In 2001, South Africa's Treatment Action Campaign (TAC) and global allies forced 39 multinational drugmakers to drop their lawsuit blocking generic antiretrovirals, paving the way for the WTO Doha Declaration on TRIPS and Public Health.",
+    "iktidar_faili_ve_mekanizma": "Early epidemic neglect, top-down trial bureaucracy excluding affected patients, and intellectual property monopolies pricing life-saving treatments out of reach in the Global South.",
+    "silinen_isimler": [
+      "Millions of people living with HIV who died excluded from early trials or priced out of antiretroviral therapy"
+    ],
+    "direnis_ve_karsi_bellek": "ACT UP democratizing clinical trial design and FDA review, followed by Zackie Achmat, TAC, and MSF securing generic antiretroviral access and the November 2001 WTO Doha Declaration.",
+    "bugunku_izi": "Affirming that patient coalitions are legitimate co-designers of clinical trials and that public health supersedes rigid patent barriers during global health crises.",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "belirsizlik_ve_sinir": "While ACT UP and TAC reshaped clinical participation and generic HIV access worldwide, patent and affordability tensions persist for newer biologics and emerging therapies.",
+    "kaynaklar": [
+      {
+        "tur": "Academic Book",
+        "referans": "Steven Epstein, Impure Science: AIDS, Activism, and the Politics of Knowledge (University of California Press, 1996)"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "WTO, Declaration on the TRIPS Agreement and Public Health (Doha Declaration, WT/MIN(01)/DEC/2, 2001); Treatment Action Campaign (TAC) & FDA Parallel Track Archives"
       }
     ]
   },

@@ -40,7 +40,7 @@ export function SiteFooter({
               <img
                 src={shLogoSrc}
                 alt={org.alt_metin[locale]}
-                className="h-9 w-auto object-contain sm:h-10"
+                className="h-8 w-auto object-contain sm:h-9"
               />
             </a>
 
@@ -59,7 +59,7 @@ export function SiteFooter({
               <img
                 src={program.logo_hafiza_ve_genclik_yerel}
                 alt={program.program_adi[locale]}
-                className="h-9 w-auto object-contain sm:h-10 dark:invert dark:opacity-90"
+                className="h-12 w-auto object-contain sm:h-14 dark:invert dark:opacity-90"
               />
             </a>
           </div>
