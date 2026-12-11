@@ -113,7 +113,7 @@ export function SiteHeader({
               <Link
                 key={item.yol}
                 href={`/${locale}${item.yol}`}
-                className={`rounded px-2.5 py-1.5 text-[13px] font-medium transition-colors ${
+                className={`rounded px-2 py-1.5 text-xs font-medium whitespace-nowrap transition-colors xl:px-2.5 xl:text-[13px] ${
                   active
                     ? "bg-[var(--navy-solid)] text-[#F5F2EB]"
                     : "text-[var(--ink-muted)] hover:bg-[var(--surface-muted)] hover:text-[var(--ink)]"

@@ -1,7 +1,7 @@
 # Tıbbın Hafızası — 90 Dakikalık Gençlik Hafıza Atölyesi Kolaylaştırıcı Rehberi
 
 **Hedef Grup:** Üniversite öğrencileri, genç sağlık çalışanları, insan hakları savunucuları ve gençlik programı katılımcıları (15–25 kişi).
-**Dijital Referans:** `https://hafiza.saglikhakki.net`
+**Dijital Referans & Sunum Desteği:** `https://hafiza.saglikhakki.net` · İndirilebilir 16 Slaytlık TR/EN Sunum (`/tr/sunum`, `/en/sunum` veya `public/sunum/*.pdf`)
 
 ## Akış Planı (90 Dakika)
 

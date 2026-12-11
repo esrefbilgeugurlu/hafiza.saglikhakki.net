@@ -1,0 +1,554 @@
+{
+  "baslik": "Tıbbın Hafızası — Proje Sunumu",
+  "alt_baslik": "Bedenin Tarihsel Sömürüsünden Adil ve Kapsayıcı Tıbba (MÖ 1750 – Günümüz)",
+  "pdf_url": "/sunum/tibbin-hafizasi-sunum-tr.pdf",
+  "slaytlar": [
+    {
+      "sira": 1,
+      "bolum_etiketi": "PROJE SUNUMU · 16 SLAYT",
+      "baslik": "Tıbbın Hafızası",
+      "alt_baslik": "Bedenin Tarihsel Sömürüsünden Adil ve Kapsayıcı Tıbba Açık Erişimli Bir Dijital Hafıza Mekânı",
+      "tema": "koyu",
+      "vurgulu_metrikler": [
+        "MÖ ~1750 → Günümüz",
+        "hafiza.saglikhakki.net",
+        "TR & EN · CC BY-NC-SA 4.0"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Yürütücü Kurum & Program Bağlamı",
+          "aciklama": "Sağlık Hakkı Derneği tarafından, Hakikat Adalet Hafıza Merkezi'nin Hafıza ve Gençlik Programı kapsamında hazırlanmıştır."
+        },
+        {
+          "baslik": "Künye",
+          "aciklama": "Dr. Eşref Bilge Uğurlu — Sağlık Hakkı Aktivisti · İletişim: bilgi@saglikhakki.net"
+        }
+      ],
+      "alt_not": "Yürütücü kurum sorumluluğuyla açık erişimli olarak yayımlanmaktadır; destekleyici kurumların resmî görüşlerini yansıtmaz.",
+      "gorsel": {
+        "src": "/archive-media/hero-editorial-plate.png",
+        "alt": "Terazi, arşiv defteri, boş çerçeve ve mikroskobu gösteren müze gravürü"
+      },
+      "bagli_vaka_idler": []
+    },
+    {
+      "sira": 2,
+      "bolum_etiketi": "AÇILIŞ SORUSU VE KAPSAM",
+      "baslik": "Tıp Hepimiz İçin Gelişti. Peki Bedelini Kim Ödedi?",
+      "alt_baslik": "Çizgisel ilerleme anlatısının gölgesinde kalan iktidar ilişkilerini ve silinen isimleri birincil belgelerle okuyoruz.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "34 Doğrulanmış Vaka (25 Küresel · 9 Osmanlı/TR)",
+        "9 Tıbbi Nesne",
+        "14+11 Gölge Arşiv",
+        "20 Etik Dönüm Noktası"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Resmî Anlatının Kör Noktası",
+          "aciklama": "Tıp tarihi çoğunlukla buluşçuların adı üzerinden anlatılır; oysa pek çok standart alet, ilaç ve etik kural 'gözden çıkarılabilir' sayılan bedenler üzerinden kuruldu."
+        },
+        {
+          "baslik": "Küresel ile Yerel Arasında Köprü",
+          "aciklama": "Antik Mezopotamya ve Alabama'dan Osmanlı doğum odalarına, 1. Dünya Savaşı esir kamplarından Cumhuriyet dönemi sağlık mücadelelerine tek kronolojik hat."
+        },
+        {
+          "baslik": "Dört Temel Analitik Soru",
+          "aciklama": "Her dosyada aynı dört soruyu yanıtlıyoruz: İktidar kimdeydi? Kimin adı silindi? Nasıl direnildi? Bugün ne değişmeli?"
+        }
+      ],
+      "alt_not": "Kaynak temeli: Her vaka birincil arşiv, mevzuat tutanağı veya hakemli akademik monografi ile eşleştirilmiştir.",
+      "bagli_vaka_idler": [
+        "antik-cag-beden-hiyerarsisi",
+        "osmanli-ebelik-ve-frengi-denetimi"
+      ]
+    },
+    {
+      "sira": 3,
+      "bolum_etiketi": "ANA MESAJ VE KAVRAMSAL SENTEZ",
+      "baslik": "Bilime Karşı Değil; Rızasızlığa ve Dışlanmaya Karşı Hafıza",
+      "alt_baslik": "Geçmişi hatırlamak aşı ya da tıbbi araştırmaya güvensizlik üretmek için değil; herkes için güvenli ve adil bilim talep etmek içindir.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "Bilim Yanlısı Eleştirel Çerçeve",
+        "01 İstismar Ekseni",
+        "02 Dışlanma Ekseni"
+      ],
+      "maddeler": [
+        {
+          "baslik": "01 · İstismar Ekseni (Rıza Dışı veya Kırılgan Katılım)",
+          "aciklama": "Köleleştirilmiş kadınlar, mahkûmlar, engelliler, sömürge tebaası ve savaş esirleri doğrudan faydasını görmedikleri yüksek riskli uygulamalara maruz kaldı."
+        },
+        {
+          "baslik": "02 · Dışlanma Ekseni (Veriden ve Tedaviden Yok Sayılma)",
+          "aciklama": "Aynı gruplar standart ilaç dozlarından (Zolpidem), genetik biyobankalardan (%78 Avrupa), cihaz kalibrasyonundan ve nadir/ihmal edilmiş hastalık Ar-Ge'sinden dışlandı."
+        },
+        {
+          "baslik": "Ortak Hedef",
+          "aciklama": "Bağımsız etik denetim, klinik çalışmalarda gerçek çeşitlilik, veri şeffaflığı ve araştırma sonrası adil erişim."
+        }
+      ],
+      "alt_not": "Temel çerçeve: Modern tıp etiği, bilime karşı çıkarak değil; dışlananların tanıklığı ve hekimlerin öz-eleştirisiyle kuruldu.",
+      "gorsel": {
+        "src": "/archive-media/plate-main-message-bridge.png",
+        "alt": "Sömürü ve dışlanma hafızasından adil ve kapsayıcı tıbba uzanan müze gravürü"
+      },
+      "bagli_vaka_idler": [
+        "ilac-dozlari-genetik-ve-klinik-formuller",
+        "faz-1-profesyonel-gonulluler-ve-etik-ihraci"
+      ]
+    },
+    {
+      "sira": 4,
+      "bolum_etiketi": "METODOLOJİ VE GÖRSEL ETİK",
+      "baslik": "Söylentiye Yer Yok: Üç Katmanlı Belge Standardı",
+      "alt_baslik": "Sansasyondan ve komplo düşüncesinden kesin çizgilerle ayrılan müze küratörlüğü ve akademik şeffaflık.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "Birincil Arşiv + Hakemli Yayın",
+        "Sıfır Vahşet Görseli",
+        "Kurumsal Nesnellik"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Arşiv Ne Diyor, Söylenti Ne Diyor?",
+          "aciklama": "1921 TBMM tutanakları Seydibeşir'de kasıtlı körleştirme iddiasını doğrulamaz (trahom/beslenme yetersizliği); aktif çatışma bölgelerinde ise gizli ticari Faz I değil hastanelere yönelik saldırılar belgelenmiştir."
+        },
+        {
+          "baslik": "Kayıp Kayıt Şeffaflığı",
+          "aciklama": "Antik İskenderiye viviseksiyonları gibi birincil papirüslerin kayıp olduğu noktalarda belirsizlik gizlenmez, 'İkincil Antik Aktarım' rozetiyle okura açılır."
+        },
+        {
+          "baslik": "Travma Pornosuna Hayır",
+          "aciklama": "Mağdurları dijital dünyada ikinci kez nesneleştirecek şiddet fotoğrafları yerine %100 kamu malı belge, kurum görseli, nesne SVG'leri ve özel müze gravürleri kullanılır."
+        }
+      ],
+      "alt_not": "Referans: TBMM Zabıt Ceridesi (1921); Y. Yanıkdağ, Millete Deva Olmak (Tarih Vakfı); H. von Staden (1989); WHO SSA.",
+      "gorsel": {
+        "src": "/archive-media/sidi-bishr-archive.jpg",
+        "alt": "İskenderiye Sidi Bişr (Seydibeşir) tarihî kartpostalı"
+      },
+      "bagli_vaka_idler": [
+        "osmanli-savas-esirleri-seydibesir-1914",
+        "antik-cag-beden-hiyerarsisi"
+      ]
+    },
+    {
+      "sira": 5,
+      "bolum_etiketi": "ANTİK ÇAĞ'DAN 19. YÜZYILA",
+      "baslik": "Bedenin Sınıfsal ve Cinsiyetli Hukuki Hiyerarşisi",
+      "alt_baslik": "Yazılı tıp hukukunun ilk satırlarından itibaren rıza ve bedensel değer toplumsal statüye göre kodlandı.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "Hammurabi (MÖ ~1750)",
+        "Platon Nomoi IV (720c–e)",
+        "1832 Anatomi Yasası"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Özgür Yurttaş vs. Köle Hasta",
+          "aciklama": "Hammurabi Kanunları (Md. 215–223) hekim cezasını hastanın sınıfına göre ayırırken; Platon, Yasalar'da özgür hastaya ikna ve rıza, köleye ise açıklama yapmadan emir uygulandığını kaydeder."
+        },
+        {
+          "baslik": "'Gezgin Rahim' ve 'Tek Cinsiyet Modeli'",
+          "aciklama": "Hipokrat Külliyatı kadın şikâyetlerini histeri çatısına indirgerken, Galen kadın üreme organlarını erkeğin 'eksik/içe dönük' hâli sayarak yüzyıllık bir önyargı kurdu."
+        },
+        {
+          "baslik": "1832 İngiltere Anatomi Yasası",
+          "aciklama": "Düşkünler evlerinde cenazesini kaldıracak parası olmadan ölen yoksulların bedenleri anatomi masalarına devredildi; diseksiyon fiilen yoksulluğun cezasına dönüştü."
+        }
+      ],
+      "alt_not": "Kaynaklar: Celsus, De Medicina; Thomas Laqueur, Making Sex (1990); Ruth Richardson, Death, Dissection and the Destitute (1987).",
+      "gorsel": {
+        "src": "/archive-media/hammurabi-louvre.jpg",
+        "alt": "Louvre Müzesi Hammurabi Kanunları Steli (Sb 8)"
+      },
+      "bagli_vaka_idler": [
+        "antik-cag-beden-hiyerarsisi",
+        "ingiltere-anatomi-yasasi-1832"
+      ]
+    },
+    {
+      "sira": 6,
+      "bolum_etiketi": "KÖLELİK, ATAERKİLLİK VE SAHTE TANILAR",
+      "baslik": "Anarcha, Betsey, Lucy ve İtaatsizliğin Tıbbileştirilmesi",
+      "alt_baslik": "Rıza dışı cerrahiler ve özgürlük talebini 'akıl hastalığı' ilan eden ideolojik tanı icatları.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "Alabama (1845–1849)",
+        "Anestezisiz ~30 Ameliyat",
+        "Drapetomani (1851)"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Jinekolojinin Gölgesindeki Anneler",
+          "aciklama": "J. Marion Sims, fistül onarımı ve spekulumu köleleştirilmiş Anarcha, Betsey ve Lucy üzerinde geliştirdi; 1846'dan itibaren eter anestezisi bulunmasına karşın siyahların acıyı az hissettiği mitiyle anestezi vermedi."
+        },
+        {
+          "baslik": "Kaçma Arzusunun Hastalık İlanı",
+          "aciklama": "Samuel Cartwright 1851'de kölelikten kaçan siyahları 'drapetomani' hastası saydı; aynı yüzyılda ataerkil normlara uymayan kadınlar 'histeri' damgasıyla kapatıldı."
+        },
+        {
+          "baslik": "Karşı-Hafıza: Boşalan Kaide",
+          "aciklama": "Aktivistlerin mücadelesiyle Sims'in Central Park heykeli 2018'de kaldırıldı; 1973 ve 1980'de eşcinsellik ve histeri DSM sınıflamasından çıkarıldı."
+        }
+      ],
+      "alt_not": "Kaynaklar: Deirdre Cooper Owens, Medical Bondage (2017); Harriet A. Washington, Medical Apartheid (2006).",
+      "gorsel": {
+        "src": "/archive-media/sims-empty-pedestal-cp.jpg",
+        "alt": "New York Central Park'ta 2018'de kaldırılan J. Marion Sims heykelinin boş kaidesi"
+      },
+      "bagli_vaka_idler": [
+        "anarcha-betsey-lucy-1845",
+        "itaatsizligin-tibbilesmesi-1851"
+      ]
+    },
+    {
+      "sira": 7,
+      "bolum_etiketi": "SÖMÜRGE TIBBI VE SAVAŞ KAMPLARI",
+      "baslik": "Sömürge Afrikası'ndan Ravensbrück'e ve Birim 731'e",
+      "alt_baslik": "Zorunlu kamp enjeksiyonları, savaş esirleri ve Nürnberg'de doğan mutlak rıza ilkesi.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "Atoxyl & Lomidine (1906–54)",
+        "Ravensbrück (1942–43)",
+        "Nürnberg Kodu (1947)"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Sömürge Afrikası Uyku Hastalığı Kampanyaları",
+          "aciklama": "1906–07'de Robert Koch'un Atoxyl arsenik deneyleri hastalarda kalıcı körlüğe yol açtı; 1948–54 Fransız Lomidine kampanyaları ise 1954 Gribi (Kamerun) gangren felaketine rağmen sürdürüldü."
+        },
+        {
+          "baslik": "Ravensbrück Kadınları ve Jadwiga Dzido",
+          "aciklama": "74 Polonyalı kadın mahkûma sülfonamid testi için kasıtlı enfekte yaralar açıldı; gizli fotoğraflar sızdıran mahkûmlar ve Jadwiga Dzido 1946–47 Nürnberg Doktorlar Davası'nda tanıklık etti."
+        },
+        {
+          "baslik": "Unutturma Siyaseti: Birim 731 Dokunulmazlığı",
+          "aciklama": "Nazi doktorları yargılanıp Nürnberg Kodu yazılırken, Birim 731 ('maruta' esirleri) liderleri biyolojik savaş verisi karşılığında savaş sonrası yargı dokunulmazlığı aldı."
+        }
+      ],
+      "alt_not": "Kaynaklar: Guillaume Lachenal, The Lomidine Files (2017); Lowes & Montero, AER (2021); Paul Weindling (2014); Sheldon Harris (2002).",
+      "gorsel": {
+        "src": "/archive-media/nuremberg-doctors-trial-judges.jpg",
+        "alt": "Nürnberg Doktorlar Davası (1946–1947) mahkeme heyeti"
+      },
+      "bagli_vaka_idler": [
+        "somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906",
+        "ravensbruck-ve-birim-731"
+      ]
+    },
+    {
+      "sira": 8,
+      "bolum_etiketi": "ÖJENİ VE NÜRNBERG SONRASI İHLALLER",
+      "baslik": "Kurumsal Karanlık Odalar ve İçeriden İfşa (1927–1979)",
+      "alt_baslik": "Nürnberg Kodu'nun yalnızca savaş suçları sanıldığı yıllarda demokratik kurumlarda süren insan deneyleri.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "Aktion T4 (>70.000 Kişi)",
+        "Tuskegee (40 Yıl)",
+        "Beecher İfşası (NEJM 1966)"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Küresel Öjeni, Lobotomi ve Engellilik Hafızası",
+          "aciklama": "Buck v. Bell (1927) ve İsveç zorunlu kısırlaştırmaları; Nazi Aktion T4 katli; Rosemary Kennedy ve Vipeholm çürük deneyleri; Kanada Yerli Yatılı Okullarında (1942–52) beslenme kısıtlamaları."
+        },
+        {
+          "baslik": "Tuskegee, Guatemala, Radyasyon (ACHRE) ve Holmesburg",
+          "aciklama": "Tuskegee'de 399 siyah erkeğe penisilin verilmedi (1932–72); Guatemala'da kasıtlı bulaş yapıldı (2010 özrü); Ebb Cade ve Fernald Okulu'nda rızasız radyasyon izlendi; Holmesburg mahkûmları denek yapıldı."
+        },
+        {
+          "baslik": "İçeriden Direniş: Beecher, Buxtun ve Belmont",
+          "aciklama": "1966'da Dr. Henry Beecher 22 etik dışı çalışmayı NEJM'de ifşa etti; ihbarcı Peter Buxtun Tuskegee'yi durdurdu ve 1979 Belmont Raporu modern IRB denetimini doğurdu."
+        }
+      ],
+      "alt_not": "Kaynaklar: H. K. Beecher, NEJM (1966); PCSBI Guatemala Report (2011); ACHRE (1995); Ian Mosby (2013); Allen Hornblum (1998).",
+      "gorsel": {
+        "src": "/archive-media/willowbrook-nypl.jpg",
+        "alt": "Willowbrook Devlet Okulu arşiv fotoğrafı (NYPL)"
+      },
+      "bagli_vaka_idler": [
+        "kuresel-ojeni-ve-aktion-t4-1927",
+        "tuskegee-frengi-deneyi-1932",
+        "willowbrook-ve-beecher-ifsasi-1956"
+      ]
+    },
+    {
+      "sira": 9,
+      "bolum_etiketi": "OSMANLI VE CUMHURİYET YEREL HAFIZASI I",
+      "baslik": "Osmanlı'dan Cumhuriyet'e: Beden, Salgın ve Öjeni Sınırı",
+      "alt_baslik": "Türkiye tıp tarihi kendi özgün biyopolitik eksenleri ve arşiv sınırlarıyla incelenmelidir.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "Ebelik Sınıfı (1842)",
+        "Toptaşı (1873–1927)",
+        "Erzurum 1915 · 1930 Öjeni Sınırı"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Doğumun Erkekleşmesi ve Cinsiyetçi Frengi Denetimi",
+          "aciklama": "Mekteb-i Tıbbiye sonrası geleneksel ebeler 'acuze' diye dışlanırken, 1884 ve 1915 nizamnameleri yoksul kadınları zorunlu muayeneye tabi tutup erkek müşterileri muaf tuttu."
+        },
+        {
+          "baslik": "Toptaşı Bimarhanesi ve 1. Dünya Savaşı Esirleri",
+          "aciklama": "Luigi Mongeri'nin zincir kaldırma reformlarına rağmen savaş/kıtlık Toptaşı'nı ağır tecride itti; Rus/Mısır kamplarından dönen Osmanlı esirlerinin 'dikenli tel psikozu' travması ise bastırıldı."
+        },
+        {
+          "baslik": "Kritik Tarihsel Nüanslar: Erzurum 1915 ve 1930 Öjeni",
+          "aciklama": "1915 Doğu Cephesi'nde Dr. Tevfik Sağlam güvenli aşıyı savunarak kurum içi etik itiraz yükseltti. 1930'larda Türkiye'de öjeni tartışılsa da ABD, İsveç veya Almanya'daki gibi zorunlu kısırlaştırma yasası hiç çıkarılmadı."
+        }
+      ],
+      "alt_not": "Kaynaklar: Gülhan Balsoy; Fatih Artvinli; Yücel Yanıkdağ (Tarih Vakfı); Ayça Alemdaroğlu, Body & Society (2005); Şeref Etker.",
+      "gorsel": {
+        "src": "/archive-media/mektebi-tibbiye-haydarpasa.jpg",
+        "alt": "Haydarpaşa Mekteb-i Tıbbiye-i Şahane tarihî binası"
+      },
+      "bagli_vaka_idler": [
+        "osmanli-ebelik-ve-frengi-denetimi",
+        "toptasi-bimarhanesi-1873",
+        "erzurum-tifus-etigi-tartismasi-1915",
+        "erken-cumhuriyet-ojeni-tartismasi-1930"
+      ]
+    },
+    {
+      "sira": 10,
+      "bolum_etiketi": "YEREL KARŞI-HAFIZA VE HEKİM DAYANIŞMASI II",
+      "baslik": "Dr. Safiye Ali, Prof. Dr. Türkan Saylan ve Kot İşçileri",
+      "alt_baslik": "Türkiye tarihinden bilimsel hekimliğin toplum ve işçi haklarıyla birleştiği üç güçlü direniş mirası.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "Dr. Safiye Ali (1923)",
+        "Cüzzam Mücadelesi (1976)",
+        "Kot Kumlama Yasağı (2009)"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Dr. Safiye Ali: Erkek Egemen Bürokrasiye Karşı",
+          "aciklama": "Darülfünun kadın öğrenci almadığı için Almanya'da eğitim görüp 1923'te Türkiye'nin ilk kadın hekimi oldu; Süt Damlası'nda yoksul anne ve bebekler için sahada direndi."
+        },
+        {
+          "baslik": "Prof. Dr. Türkan Saylan: Miskinler Tekkesi'nden İyileşmeye",
+          "aciklama": "1976'da Cüzzamla Savaş Derneği'ni kurarak yüzyıllık tecrit damgasını modern çoklu ilaç tedavisi ve Anadolu taramalarıyla yıktı (1986 Uluslararası Gandhi Ödülü)."
+        },
+        {
+          "baslik": "Kot Taşlama İşçileri ve Göğüs Hekimleri Dayanışması",
+          "aciklama": "Kayıt dışı atölyelerde akut silikozise yakalanan genç işçiler, Dr. Metin Akgün (ERJ 2008), Prof. Dr. Zeki Kılıçaslan ve TTB ile 2009'da dünyada ilk yasağı ve 2011'de 6111 sayılı Kanun aylığını kazandı."
+        }
+      ],
+      "alt_not": "Kaynaklar: Nuran Yıldırım (Tarih Vakfı); Cüzzamla Savaş Derneği Arşivi; M. Akgün vd., ERJ 32(5), 2008; Genelge 2009/24 & Kanun 6111.",
+      "gorsel": {
+        "src": "/archive-media/safiye-ali-sut-damlasi.png",
+        "alt": "Dr. Safiye Ali ve Dr. Besim Ömer Paşa Süt Damlası Bakımevi'nde"
+      },
+      "bagli_vaka_idler": [
+        "dr-safiye-ali-direnis-1923",
+        "cuzzam-damgalamasi-ve-turkan-saylan-1976",
+        "silikozis-ve-kot-taslama-iscileri-2005"
+      ]
+    },
+    {
+      "sira": 11,
+      "bolum_etiketi": "KADIN SAĞLIĞI, CİHAZLAR VE ÖZERKLİK",
+      "baslik": "Üreme Hakkı, Cihaz Güvenliği ve Doğumda Eşitlik",
+      "alt_baslik": "Henrietta Lacks'ten Dr. Frances Kelsey'ye, DES ve Dalkon Shield'dan doğum sonrası dinlenmeyen seslere.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "HeLa Genom Anlaşması (2013)",
+        "Tıbbi Cihaz Yasası (1976)",
+        "DSÖ Saygılı Doğum (2014)"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Henrietta Lacks (1951) & Porto Riko Hap Denemeleri (1956)",
+          "aciklama": "İzinsiz alınan HeLa hücreleri biyoteknolojiyi kurarken Lacks ailesi 2013 NIH anlaşmasıyla söz hakkı kazandı; Porto Riko'da üç kadına otopsisiz kapanan yan etkiler feminist kolektiflerce sorgulandı."
+        },
+        {
+          "baslik": "Talidomid Direnişi, DES ve Dalkon Shield",
+          "aciklama": "FDA uzmanı Dr. Frances Kelsey Talidomid'i durdurup 1962 yasasını kazandı; etkisizliği 1953'te bilinen DES ve denetimsiz Dalkon Shield RİA ise 1976 Tıbbi Cihaz Yasası'nı zorunlu kıldı."
+        },
+        {
+          "baslik": "Zorla Kısırlaştırma, İnterseks Özerkliği ve Anne Ölümleri",
+          "aciklama": "1973–2000 ABD/Peru kısırlaştırmaları, David Reimer ifşası (1997) sonrası 2015 Malta interseks yasası ve 2019 CDC verileriyle aydınlanan Dr. Shalon Irving mücadelesi."
+        }
+      ],
+      "alt_not": "Kaynaklar: Rebecca Skloot (2010); A. L. Herbst, NEJM (1971); M. Diamond (1997); WHO/RHR/14.23 (2014); Petersen, CDC MMWR (2019).",
+      "gorsel": {
+        "src": "/archive-media/dalkon-shield-1971.jpg",
+        "alt": "Dalkon Shield rahim içi aracı (yak. 1971, FDA Tarih Arşivi)"
+      },
+      "bagli_vaka_idler": [
+        "henrietta-lacks-ve-porto-riko-hapi",
+        "des-ve-dalkon-shield-kadin-sagligi-1953",
+        "talidomid-ve-frances-kelsey-1957",
+        "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014"
+      ]
+    },
+    {
+      "sira": 12,
+      "bolum_etiketi": "NESNELERİN FATURASI VE GÖLGE ARŞİV",
+      "baslik": "9 Gündelik Nesne · 14 İsim & 11 Sessizlik Çerçevesi",
+      "alt_baslik": "Masum görünen tıbbi gereçlerin ardındaki bedel ve kayıtlardan kazınan ya da hiç yazılmayan özneler.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "9 Etkileşimli Nesne Kartı",
+        "14 İsmi Geri Verilen Figür",
+        "11 Arşivsel Sessizlik Çerçevesi"
+      ],
+      "maddeler": [
+        {
+          "baslik": "9 Tıbbi Nesnenin Gizli Tarihsel Faturası",
+          "aciklama": "Vajinal Spekulum · Hücre Kültürü Kabı (HeLa) · Doğum Kontrol Hapı · Dalkon Shield RİA · Sülfonamid Şişesi · Silika Toz Maskesi · Nabız Oksimetresi · Onam Formu · Yetim İlaç Flakonu."
+        },
+        {
+          "baslik": "İsmi Geri Verilenler (Karşı-Portreler)",
+          "aciklama": "Anarcha, Betsey, Lucy; Dr. Safiye Ali; Jadwiga Dzido; Rosemary Kennedy; Ebb Cade; Henrietta Lacks; Dr. Frances Kelsey; Dr. Henry Beecher; Herman Shaw & Peter Buxtun; Prof. Dr. Türkan Saylan; Zackie Achmat (TAC); Kot İşçileri & Hekimler; Malone Mukwende; Dr. Shalon Irving."
+        },
+        {
+          "baslik": "Arşivsel Sessizlik ('Bu Kişinin Adını Neden Bilmiyoruz?')",
+          "aciklama": "İskenderiye mahkûmları, Osmanlı bimarhane/frengi kadınları, sömürge kamp defterleri, Birim 731 'maruta'ları, Kanada yatılı okul çocukları, kayıt dışı kot işçileri ve güvencesiz Faz I gönüllüleri için 11 boş tipografik anıt çerçevesi."
+        }
+      ],
+      "alt_not": "Modüller: /nesneler sayfasında Atölye Modu gizle/aç kartları; /golge-arsiv sayfasında iki sekmeli dijital anıt.",
+      "bagli_vaka_idler": [
+        "dr-safiye-ali-direnis-1923",
+        "cuzzam-damgalamasi-ve-turkan-saylan-1976",
+        "silikozis-ve-kot-taslama-iscileri-2005"
+      ]
+    },
+    {
+      "sira": 13,
+      "bolum_etiketi": "BUGÜNÜN KARANLIK ODALARI I",
+      "baslik": "Varsayılan İnsan Normu: İlaç Dozları, Cihazlar ve Yapay Zekâ",
+      "alt_baslik": "Tarihsel beyaz erkek referansı 21. yüzyılda farmakolojide, oksimetrelerde ve algoritmalarda ölçülebilir sapmalar üretiyor.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "%78 Avrupa GWAS Verisi",
+        "%4,5 Koyu Ten Görseli",
+        "3x Gizli Hipoksemi Riski"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Cinsiyete Duyarsız İlaç Dozları (1977–2020)",
+          "aciklama": "Kadınların uzun süre dışlanması sonrası FDA, 2013'te Zolpidem kadın dozunu yarıya indirdi; 2020 tarihli Zucker & Prendergast çalışması 86 onaylı ilaçta kadınlarda belirgin yüksek yan etki riskini kanıtladı."
+        },
+        {
+          "baslik": "Cihaz Kalibrasyonu ve Ders Kitapları",
+          "aciklama": "2018 çalışması tıp kitaplarında koyu ten oranını %4,5 buldu (Malone Mukwende 'Mind the Gap' ile karşılık verdi); 2020 NEJM çalışması oksimetrelerin koyu tende hipoksemiyi ~3 kat sık kaçırdığını gösterdi."
+        },
+        {
+          "baslik": "Algoritmalar ve Irk Katsayılarının Kaldırılması",
+          "aciklama": "2019 Science makalesi milyonlarca hastayı yöneten algoritmada ırksal önyargıyı belgeledi; akademi ve hekimlerin mücadelesiyle 2021'de eGFR'den, 2023'te spirometreden ırk katsayıları kaldırıldı."
+        }
+      ],
+      "alt_not": "Hakemli Kaynaklar: Sjoding vd., NEJM (2020); Obermeyer vd., Science (2019); Sirugo vd., Cell (2019); Zucker, Biol Sex Differ (2020).",
+      "gorsel": {
+        "src": "/archive-media/plate-default-human-norm.png",
+        "alt": "Tek tip standart insan çerçevesinin çeşitliliğe açılışını simgeleyen müze gravürü"
+      },
+      "bagli_vaka_idler": [
+        "ilac-dozlari-genetik-ve-klinik-formuller",
+        "bugunun-karanlik-odalari-veri-onyargisi"
+      ]
+    },
+    {
+      "sira": 14,
+      "bolum_etiketi": "BUGÜNÜN KARANLIK ODALARI II",
+      "baslik": "Klinik Deney Coğrafyası, 10/90 Açığı ve Yetim İlaçlar",
+      "alt_baslik": "Kârın yönlendirdiği Ar-Ge ile kamu fonlu keşiflerin yüksek maliyetli fiyatlamaya dönüşme gerilimi.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "%4 İhmal Edilmiş Hastalık Ar-Ge'si",
+        ">%90 Tedavisiz Nadir Hastalık",
+        "Doha Bildirgesi (2001)"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Profesyonel Gönüllüler ve Etik İhracı (TRUST 2018)",
+          "aciklama": "ABD/AB'de Faz I gönüllü havuzu sıklıkla geçim baskısı yaşayan azınlık/sigortasız bireylerden oluşurken, Faz II–III denemeler Küresel Güney'e yayılıyor; bu nedenle Helsinki Md. 34 ve TRUST Kodu kritik."
+        },
+        {
+          "baslik": "ACT UP, TAC, 10/90 Açığı ve Aşı Adaletsizliği",
+          "aciklama": "2000–2011 arası onaylanan ilaçların yalnızca %4'ü ihmal edilmiş hastalıklara ayrıldı. HIV aktivistleri 2001 Doha Bildirgesi'ni ve MPP gönüllü lisanslamasını kazandı; COVID-19 bu açığı yeniden gösterdi."
+        },
+        {
+          "baslik": "Nadir Hastalıklar ve Kamu Fonundan Tekele Akış",
+          "aciklama": "6.000–7.000 nadir hastalığın %90+'ında tedavi yok; Orak Hücre Anemisi Kistik Fibrozis'in üç katı yaygınken çok daha az fon alıyor (Farooq 2020). Kamu/vakıf tohumlu gen tedavileri ise geri ödeme bütçelerini zorluyor."
+        }
+      ],
+      "alt_not": "Hakemli Kaynaklar: Pedrique vd., Lancet Glob Health (2013); Farooq vd., JAMA Netw Open (2020); Cleary vd., PNAS (2018); Fisher (2020).",
+      "gorsel": {
+        "src": "/archive-media/plate-orphan-drug-access.png",
+        "alt": "Kamu fonlu genetik tedavilerin erişime açılışını simgeleyen müze gravürü"
+      },
+      "bagli_vaka_idler": [
+        "hiv-aids-act-up-ve-hasta-devrimi-1987",
+        "10-90-acigi-ve-asi-adaletsizligi",
+        "nadir-hastaliklar-yetim-ilac-paradoksu"
+      ]
+    },
+    {
+      "sira": 15,
+      "bolum_etiketi": "DİRENİŞTEN HUKUKA VE ORTAK SORUMLULUĞA",
+      "baslik": "20 Biyoetik Dönüm Noktası ve 4 Paydaşlı Çözüm Gündemi",
+      "alt_baslik": "Etik belgeler gökten inmedi; her biri bedel ödeyenlerin ve içeriden itiraz edenlerin ortak kazanımıdır.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "1947 Nürnberg → 2023 ATS",
+        "4 Paydaş Sorumluluğu",
+        "DNDi · MPP · FDORA 2022"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Kamu ve Düzenleyici Otoriteler",
+          "aciklama": "Kamu destekli keşiflere şeffaf fiyat ve erişim koşulu eklemek; cihaz ve klinik yapay zekâ onaylarında çok ırklı/cinsiyetli temsil testlerini zorunlu kılmak (FDORA 2022, 1998 Türkiye Hasta Hakları, 2009 Kot Yasağı)."
+        },
+        {
+          "baslik": "Akademi ve Tıp Eğitimi",
+          "aciklama": "Biyoetiği ve tıp tarihini çekirdek müfredata almak; klinik formüllerden ırk katsayılarını temizlemek (eGFR 2021, ATS 2023) ve eğitim atlaslarını kapsayıcı kılmak ('Mind the Gap')."
+        },
+        {
+          "baslik": "Sağlık Ekosistemi, Sivil Toplum ve Gençlik",
+          "aciklama": "Hasta örgütlerini araştırma tasarımına ortak etmek (ICH-GCP, MPP, DNDi); gençlik hafıza atölyeleri ve açık arşivlerle bilimsel okuryazarlığı güçlendirmek."
+        }
+      ],
+      "alt_not": "Tam kronoloji için /direnis sayfasında 20 biyoetik belge ve bağlantılı vaka dosyaları yer almaktadır.",
+      "bagli_vaka_idler": [
+        "ravensbruck-ve-birim-731",
+        "tuskegee-frengi-deneyi-1932",
+        "silikozis-ve-kot-taslama-iscileri-2005"
+      ]
+    },
+    {
+      "sira": 16,
+      "bolum_etiketi": "GENÇLER VE HASTALAR İÇİN CEP REHBERİ",
+      "baslik": "Aydınlatılmış Onam İçin 5 Temel Soru",
+      "alt_baslik": "Hafızayı bugünün hasta haklarına ve güvenli, eşitlikçi klinik katılıma dönüştüren pratik pusula.",
+      "tema": "koyu",
+      "vurgulu_metrikler": [
+        "Yazdırılabilir Cep Kartı (/gelecek)",
+        "Çerezsiz Açık Erişim",
+        "CC BY-NC-SA 4.0"
+      ],
+      "maddeler": [
+        {
+          "baslik": "1–2. Tedavi mi Araştırma mı? Risk ve Alternatifler Neler?",
+          "aciklama": "Standart bakım ile deneysel araştırma sınırını; bilinen yan etkileri, belirsizlikleri ve reddetme hâlindeki alternatifleri sade dille öğrenin."
+        },
+        {
+          "baslik": "3–4. Biyolojik Örnekler, Veri ve Çekilme Hakkı",
+          "aciklama": "Doku, kan veya genetik verilerin gelecekte kullanım amacını (Henrietta Lacks mirası) ve vazgeçtiğinizde normal tedaviye erişiminizin korunacağını teyit edin."
+        },
+        {
+          "baslik": "5. Bağımsız Etik Kurul Onayı ve Katılımcı Güvencesi",
+          "aciklama": "Çalışmanın bağımsız etik kurul onayı aldığını ve olası bir zarar durumunda geçerli sigorta/bakım güvencesini sorun. · Web: hafiza.saglikhakki.net · bilgi@saglikhakki.net"
+        }
+      ],
+      "alt_not": "Sağlık Hakkı Derneği · saglikhakki.net | Hafıza ve Gençlik Programı · hafizavegenclik.org/projeler | CC BY-NC-SA 4.0",
+      "bagli_vaka_idler": [
+        "henrietta-lacks-ve-porto-riko-hapi",
+        "willowbrook-ve-beecher-ifsasi-1956"
+      ]
+    }
+  ]
+}

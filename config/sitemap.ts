@@ -2,7 +2,7 @@
 import type { MetadataRoute } from "next";
 
 const BASE = "https://hafiza.saglikhakki.net";
-const ROUTES = ["", "/nesneler", "/golge-arsiv", "/atlas", "/direnis", "/gelecek", "/metodoloji", "/gizlilik"];
+const ROUTES = ["", "/nesneler", "/golge-arsiv", "/atlas", "/direnis", "/gelecek", "/metodoloji", "/sunum", "/gizlilik"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();

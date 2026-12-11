@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { ArrowRight, CheckCircle2, Printer, ShieldCheck } from "lucide-react";
+import { ArrowRight, CheckCircle2, Download, Presentation, Printer, ShieldCheck } from "lucide-react";
 import Link from "next/link";
 import type { GelecekRehberVerisi, Locale } from "@/types/archive";
 import type { UiStrings } from "@/lib/archive-data";
@@ -190,6 +190,55 @@ export function FutureGuideView({
             </li>
           ))}
         </ol>
+      </section>
+
+      {/* Downloadable Workshop & Briefing Presentation Card */}
+      <section className="print-hide-when-card rounded-lg border border-[var(--border)] bg-[var(--surface)] p-6">
+        <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <div className="max-w-xl space-y-1.5">
+            <span className="font-mono-code text-xs uppercase tracking-wider text-[var(--navy)]">
+              {locale === "tr"
+                ? "EĞİTİM & SUNUM MATERYALİ · 16 SLAYT"
+                : "EDUCATIONAL & BRIEFING DECK · 16 SLIDES"}
+            </span>
+            <h2 className="font-serif-display text-xl font-semibold text-[var(--ink)]">
+              {locale === "tr"
+                ? "Tıbbın Hafızası — PDF Sunum Dosyaları (TR & EN)"
+                : "Memory of Medicine — PDF Presentation Decks (TR & EN)"}
+            </h2>
+            <p className="text-sm text-[var(--ink-muted)]">
+              {locale === "tr"
+                ? "Gençlik atölyelerinde, derslerde ve sivil toplum sunumlarında doğrudan kullanabileceğiniz 16 slaytlık Türkçe ve İngilizce sunumu görüntüleyin veya PDF olarak indirin."
+                : "Browse online or download the 16-slide Turkish and English presentation decks designed for youth workshops, classrooms, and civil-society briefings."}
+            </p>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2">
+            <Link
+              href={`/${locale}/sunum`}
+              className="inline-flex items-center gap-2 rounded bg-[var(--navy-solid)] px-4 py-2 text-xs font-medium text-[#F5F2EB] transition-opacity hover:opacity-90"
+            >
+              <Presentation className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>{locale === "tr" ? "Sunumu Aç" : "Open Deck"}</span>
+            </Link>
+            <a
+              href="/sunum/tibbin-hafizasi-sunum-tr.pdf"
+              download
+              className="inline-flex items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--bg)] px-3 py-2 text-xs font-medium text-[var(--ink)] transition-colors hover:border-[var(--navy)]"
+            >
+              <Download className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>TR PDF</span>
+            </a>
+            <a
+              href="/sunum/memory-of-medicine-deck-en.pdf"
+              download
+              className="inline-flex items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--bg)] px-3 py-2 text-xs font-medium text-[var(--ink)] transition-colors hover:border-[var(--navy)]"
+            >
+              <Download className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>EN PDF</span>
+            </a>
+          </div>
+        </div>
       </section>
     </div>
   );

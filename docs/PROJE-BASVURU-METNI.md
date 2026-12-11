@@ -24,6 +24,6 @@ Platformun hem uluslararası tıp tarihi ve biyoetik literatürünü Türkçeye 
 * **Travma Pornosuna Hayır (%100 Görsel Kapsama) & Çerezsiz Erişim:** Grafik şiddet veya işkence fotoğrafı kullanılmaz; 34 vakanın tamamı kamu malı tarihî belge/kurum görselleri veya özel müze gravürleriyle sunulur. Site izleyici/reklam çerezi olmadan `CC BY-NC-SA 4.0` lisansıyla yayınlanır.
 
 ## 5. Çıktılar
-1. `hafiza.saglikhakki.net` üzerinde 8 rotalı, iki dilli (TR/EN), WCAG AAA kontrastlı ve mobil uyumlu dijital hafıza mekânı.
+1. `hafiza.saglikhakki.net` üzerinde 9 rotalı (`/sunum` dahil), iki dilli (TR/EN), WCAG AAA kontrastlı ve mobil uyumlu dijital hafıza mekânı.
 2. `CC BY-NC-SA 4.0` lisanslı, TR ve EN dillerinde birebir eşlenmiş 34 vakalık açık JSON ve biyoetik veri seti.
-3. 90 dakikalık Gençlik Hafıza Atölyesi kolaylaştırıcı rehberi ve yazdırılabilir 5 soruluk Aydınlatılmış Onam kartı.
+3. 90 dakikalık Gençlik Hafıza Atölyesi kolaylaştırıcı rehberi, yazdırılabilir 5 soruluk Aydınlatılmış Onam kartı ve doğrudan indirilebilir **16 slaytlık TR/EN PDF sunum paketi** (`public/sunum/tibbin-hafizasi-sunum-tr.pdf` · `public/sunum/memory-of-medicine-deck-en.pdf`).

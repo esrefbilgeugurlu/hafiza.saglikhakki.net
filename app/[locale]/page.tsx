@@ -2,7 +2,16 @@ import React from "react";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { ArrowDown, ArrowRight, BookOpen, Compass, Frame, Scale } from "lucide-react";
+import {
+  ArrowDown,
+  ArrowRight,
+  BookOpen,
+  Compass,
+  Download,
+  Frame,
+  Presentation,
+  Scale,
+} from "lucide-react";
 import { buildLocaleMetadata } from "@/config/seo-next-metadata";
 import {
   getEditoryalMetinler,
@@ -11,6 +20,7 @@ import {
   getGolgeArsiv,
   getNesneler,
   getSiteConfig,
+  getSunum,
   getUiStrings,
   getVakalar,
   isValidLocale,
@@ -46,6 +56,7 @@ export default async function HomePage({
   const golge = getGolgeArsiv(locale);
   const etik = getEtikCizelge(locale);
   const gelecek = getGelecekRehber(locale);
+  const sunum = getSunum(locale);
 
   const pillars = [
     {
@@ -192,6 +203,16 @@ export default async function HomePage({
                   {locale === "tr" ? "5 Onam Sorusu" : "5 Consent Questions"}
                 </span>
               </Link>
+
+              <Link
+                href={`/${locale}/sunum`}
+                className="inline-flex items-center gap-2 rounded border border-[var(--navy)]/35 bg-[var(--surface)] px-4 py-2.5 text-sm font-medium text-[var(--navy)] transition-colors hover:border-[var(--navy)] hover:bg-[var(--navy-solid)] hover:text-[#F5F2EB]"
+              >
+                <Presentation className="h-4 w-4" aria-hidden="true" />
+                <span>
+                  {locale === "tr" ? "16 Slaytlı Sunum (PDF)" : "16-Slide Deck (PDF)"}
+                </span>
+              </Link>
             </div>
           </div>
 
@@ -217,6 +238,50 @@ export default async function HomePage({
         scenes={editoryal.ana_sayfa_scrollytelling}
         locale={locale}
       />
+
+      {/* Presentation Deck Showcase Strip */}
+      <section className="rounded-lg border border-[var(--border)] bg-[var(--surface)] p-6 sm:p-8">
+        <div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
+          <div className="max-w-2xl space-y-2">
+            <span className="font-mono-code text-xs uppercase tracking-wider text-[var(--burgundy)]">
+              {locale === "tr"
+                ? `BRİFİNG & ATÖLYE PAKETİ · ${sunum.slaytlar.length} SLAYT`
+                : `BRIEFING & WORKSHOP DECK · ${sunum.slaytlar.length} SLIDES`}
+            </span>
+            <h2 className="font-serif-display text-2xl font-semibold text-[var(--ink)] sm:text-3xl">
+              {sunum.baslik}
+            </h2>
+            <p className="text-sm leading-relaxed text-[var(--ink-muted)]">
+              {sunum.alt_baslik}
+            </p>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2.5">
+            <Link
+              href={`/${locale}/sunum`}
+              className="inline-flex items-center gap-2 rounded bg-[var(--navy-solid)] px-4 py-2.5 text-sm font-medium text-[#F5F2EB] transition-opacity hover:opacity-90"
+            >
+              <Presentation className="h-4 w-4" aria-hidden="true" />
+              <span>
+                {locale === "tr" ? "Sunumu İncele" : "Explore Presentation"}
+              </span>
+            </Link>
+
+            <a
+              href={sunum.pdf_url}
+              download
+              className="inline-flex items-center gap-2 rounded border border-[var(--border)] bg-[var(--bg)] px-4 py-2.5 text-sm font-medium text-[var(--ink)] transition-colors hover:border-[var(--navy)] hover:text-[var(--navy)]"
+            >
+              <Download className="h-4 w-4" aria-hidden="true" />
+              <span>
+                {locale === "tr"
+                  ? "PDF İndir (TR)"
+                  : "Download PDF (EN)"}
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
 
       {/* 4 Core Pillars */}
       <section className="border-t border-[var(--border)] pt-12">

@@ -1,7 +1,17 @@
 import React from "react";
+import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Compass, ExternalLink, Mail, Scale, ShieldCheck, Users } from "lucide-react";
+import {
+  Compass,
+  Download,
+  ExternalLink,
+  Mail,
+  Presentation,
+  Scale,
+  ShieldCheck,
+  Users,
+} from "lucide-react";
 import { buildLocaleMetadata } from "@/config/seo-next-metadata";
 import { getSiteConfig, getVakalar, isValidLocale } from "@/lib/archive-data";
 
@@ -206,6 +216,47 @@ export default async function GizlilikPage({
             </div>
           )}
         </dl>
+
+        {/* Open-Access Presentation Deck Download Card */}
+        <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-4">
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+            <div>
+              <span className="font-mono-code text-[11px] uppercase tracking-wider text-[var(--navy)]">
+                {locale === "tr" ? "PROJE SUNUM PAKETİ · 16 SLAYT" : "PROJECT BRIEFING DECK · 16 SLIDES"}
+              </span>
+              <p className="mt-1 text-xs leading-relaxed text-[var(--ink-muted)]">
+                {locale === "tr"
+                  ? "Projenin kapsamını, arşiv doğrulama ilkesini ve temel bulgularını özetleyen Türkçe ve İngilizce PDF sunumlarını açık erişimle indirebilirsiniz."
+                  : "Browse online or download the open-access 16-slide Turkish and English PDF decks summarizing the archive's scope, verification standard, and key findings."}
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center gap-2 shrink-0">
+              <Link
+                href={`/${locale}/sunum`}
+                className="inline-flex items-center gap-1.5 rounded bg-[var(--navy-solid)] px-3 py-1.5 text-xs font-medium text-[#F5F2EB] transition-opacity hover:opacity-90"
+              >
+                <Presentation className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>{locale === "tr" ? "Sunum Sayfası" : "Open Deck"}</span>
+              </Link>
+              <a
+                href="/sunum/tibbin-hafizasi-sunum-tr.pdf"
+                download
+                className="inline-flex items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1.5 font-mono-code text-xs text-[var(--ink)] hover:border-[var(--navy)]"
+              >
+                <Download className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>TR PDF</span>
+              </a>
+              <a
+                href="/sunum/memory-of-medicine-deck-en.pdf"
+                download
+                className="inline-flex items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1.5 font-mono-code text-xs text-[var(--ink)] hover:border-[var(--navy)]"
+              >
+                <Download className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>EN PDF</span>
+              </a>
+            </div>
+          </div>
+        </div>
 
         <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[var(--border)] pt-4">
           <div className="text-xs text-[var(--ink-muted)]">

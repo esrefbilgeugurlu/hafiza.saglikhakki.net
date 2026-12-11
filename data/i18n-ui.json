@@ -32,6 +32,10 @@
       {
         "yol": "/metodoloji",
         "etiket": "Metodoloji & Kaynakça"
+      },
+      {
+        "yol": "/sunum",
+        "etiket": "Sunum"
       }
     ],
     "content_advisory": {
@@ -101,6 +105,10 @@
       {
         "yol": "/metodoloji",
         "etiket": "Methodology & Sources"
+      },
+      {
+        "yol": "/sunum",
+        "etiket": "Presentation"
       }
     ],
     "content_advisory": {

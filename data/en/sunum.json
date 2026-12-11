@@ -1,0 +1,554 @@
+{
+  "baslik": "Memory of Medicine — Project Presentation",
+  "alt_baslik": "From the Historical Exploitation of Bodies to Equitable and Inclusive Healthcare (1750 BCE – Present)",
+  "pdf_url": "/sunum/memory-of-medicine-deck-en.pdf",
+  "slaytlar": [
+    {
+      "sira": 1,
+      "bolum_etiketi": "PROJECT PRESENTATION · 16 SLIDES",
+      "baslik": "Memory of Medicine",
+      "alt_baslik": "An Open-Access Bilingual Digital Archive from the Historical Exploitation of Bodies to Equitable Healthcare",
+      "tema": "koyu",
+      "vurgulu_metrikler": [
+        "c. 1750 BCE → Present",
+        "hafiza.saglikhakki.net",
+        "TR & EN · CC BY-NC-SA 4.0"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Lead Organization & Program Context",
+          "aciklama": "Produced by the Right to Health Association (Sağlık Hakkı Derneği) within the Memory and Youth Program of the Truth Justice Memory Center."
+        },
+        {
+          "baslik": "Colophon",
+          "aciklama": "Dr. Eşref Bilge Uğurlu — Right to Health Activist · Contact: bilgi@saglikhakki.net"
+        }
+      ],
+      "alt_not": "Published as an open-access educational resource; content responsibility rests solely with the authors and does not necessarily reflect partner views.",
+      "gorsel": {
+        "src": "/archive-media/hero-editorial-plate.png",
+        "alt": "Museum engraving depicting balance scale, archival ledger, empty frame, and microscope"
+      },
+      "bagli_vaka_idler": []
+    },
+    {
+      "sira": 2,
+      "bolum_etiketi": "OPENING QUESTION & SCOPE",
+      "baslik": "Medicine Advanced for Humanity. Who Paid the Unseen Price?",
+      "alt_baslik": "Moving beyond linear stories of scientific triumph to trace power, erased names, and institutional reform through primary archives.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "34 Verified Cases (25 Global · 9 Ottoman/Turkey)",
+        "9 Medical Objects",
+        "14+11 Shadow Archive",
+        "20 Ethics Milestones"
+      ],
+      "maddeler": [
+        {
+          "baslik": "The Blind Spot in Standard History",
+          "aciklama": "Textbooks preserve discoverers' names, yet foundational instruments, drugs, and bioethical rules were often forged on bodies treated as expendable."
+        },
+        {
+          "baslik": "Bridging Global History and Ottoman-Turkish Archives",
+          "aciklama": "A unified chronology connecting Antiquity and colonial camps to Ottoman birthing rooms, WWI POW camps, and Republican public-health struggles."
+        },
+        {
+          "baslik": "Four Core Analytical Questions",
+          "aciklama": "Asked of every case file: Who held power? Whose name was erased? How was it resisted? What must change today?"
+        }
+      ],
+      "alt_not": "Evidence base: Every entry is anchored in primary archives, legislative records, or peer-reviewed scholarship.",
+      "bagli_vaka_idler": [
+        "antik-cag-beden-hiyerarsisi",
+        "osmanli-ebelik-ve-frengi-denetimi"
+      ]
+    },
+    {
+      "sira": 3,
+      "bolum_etiketi": "CORE MESSAGE & CONCEPTUAL SYNTHESIS",
+      "baslik": "Not Against Science — Standing with Memory for Fairer Medicine",
+      "alt_baslik": "Remembering exploitation does not foster anti-vaccine or anti-science skepticism; it demands transparent, inclusive care for everyone.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "Pro-Science Critical Lens",
+        "01 Axis of Exploitation",
+        "02 Axis of Exclusion"
+      ],
+      "maddeler": [
+        {
+          "baslik": "01 · Axis of Exploitation (Non-Consensual or Precarious Risk)",
+          "aciklama": "Enslaved women, colonized villagers, prisoners, disabled patients, and POWs bore lethal or unconsented experimental risks without sharing benefits."
+        },
+        {
+          "baslik": "02 · Axis of Exclusion (Omission from Data & Care)",
+          "aciklama": "The same groups were omitted from dosing studies (zolpidem), genomic biobanks (78% European), pulse oximeter calibration, and neglected/rare-disease R&D."
+        },
+        {
+          "baslik": "Shared Goal",
+          "aciklama": "Independent ethical oversight, representative clinical research, unbiased devices/AI, and equitable post-trial and rare-disease access."
+        }
+      ],
+      "alt_not": "Core thesis: Modern bioethics was built not by rejecting medicine, but through survivor testimony and internal clinical self-criticism.",
+      "gorsel": {
+        "src": "/archive-media/plate-main-message-bridge.png",
+        "alt": "Museum engraving bridging closed ledgers and empty frames toward balanced scales and inclusive science"
+      },
+      "bagli_vaka_idler": [
+        "ilac-dozlari-genetik-ve-klinik-formuller",
+        "faz-1-profesyonel-gonulluler-ve-etik-ihraci"
+      ]
+    },
+    {
+      "sira": 4,
+      "bolum_etiketi": "METHODOLOGY & VISUAL ETHICS",
+      "baslik": "Zero Unverified Rumor: Three-Tier Archival Verification",
+      "alt_baslik": "Distinguishing peer-reviewed documentation from conspiracy myths through curated museum storytelling.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "Primary Archives + Peer Review",
+        "Zero Graphic Violence",
+        "Balanced Tone"
+      ],
+      "maddeler": [
+        {
+          "baslik": "What Does the Archive Say vs. Popular Myth?",
+          "aciklama": "1921 Turkish parliamentary records do not corroborate deliberate blinding in Seydibeşir (pointing to trachoma and malnutrition); active war zones suffer bombed hospitals, not secret commercial Phase I trials."
+        },
+        {
+          "baslik": "Transparency on Lost Primary Records",
+          "aciklama": "Where primary manuscripts are lost—such as Ancient Alexandrian vivisection—cases are explicitly badged as 'Secondary Classical Transmission'."
+        },
+        {
+          "baslik": "Refusing Trauma Pornography",
+          "aciklama": "Instead of graphic violence that re-objectifies victims, 100% of cases use verified public-domain records, architectural photos, object SVGs, or bespoke engravings."
+        }
+      ],
+      "alt_not": "References: TBMM Zabıt Ceridesi (1921); Y. Yanıkdağ, Healing the Nation (2013); H. von Staden (1989); WHO SSA.",
+      "gorsel": {
+        "src": "/archive-media/sidi-bishr-archive.jpg",
+        "alt": "Historical postcard of Sidi Bishr (Seydibeşir), Alexandria"
+      },
+      "bagli_vaka_idler": [
+        "osmanli-savas-esirleri-seydibesir-1914",
+        "antik-cag-beden-hiyerarsisi"
+      ]
+    },
+    {
+      "sira": 5,
+      "bolum_etiketi": "ANTIQUITY TO THE 19TH CENTURY",
+      "baslik": "Stratifying the Body in Early Law & Anatomy",
+      "alt_baslik": "From Mesopotamian legal codes to the British Anatomy Act, bodily autonomy tracked civic status and wealth.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "Hammurabi (c. 1750 BCE)",
+        "Plato Laws IV (720c–e)",
+        "UK Anatomy Act 1832"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Free Citizen vs. Enslaved Patient",
+          "aciklama": "Hammurabi's Code (Arts. 215–223) tied surgical penalties to class status; Plato's Laws recorded dialogue and consent for free citizens versus unceremonious commands for enslaved patients."
+        },
+        {
+          "baslik": "'Wandering Womb' and Galen's One-Sex Model",
+          "aciklama": "Hippocratic 'hysteria' theory and Galen's framing of female anatomy as an inverted, incomplete male baseline shaped clinical dismissal for centuries."
+        },
+        {
+          "baslik": "Bodies of the Destitute (1832)",
+          "aciklama": "Britain's 1832 Anatomy Act transferred unclaimed workhouse paupers' corpses directly to dissection tables, effectively penalizing poverty after death."
+        }
+      ],
+      "alt_not": "Sources: Celsus, De Medicina; Thomas Laqueur, Making Sex (1990); Ruth Richardson, Death, Dissection and the Destitute (1987).",
+      "gorsel": {
+        "src": "/archive-media/hammurabi-louvre.jpg",
+        "alt": "Code of Hammurabi Stele at Musée du Louvre (Sb 8)"
+      },
+      "bagli_vaka_idler": [
+        "antik-cag-beden-hiyerarsisi",
+        "ingiltere-anatomi-yasasi-1832"
+      ]
+    },
+    {
+      "sira": 6,
+      "bolum_etiketi": "SLAVERY, PATRIARCHY & IDEOLOGICAL DIAGNOSES",
+      "baslik": "Anarcha, Betsey, Lucy & Pathologizing Resistance",
+      "alt_baslik": "Non-consensual surgical experiments and pseudo-diagnoses turning freedom-seeking and dissent into disease.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "Alabama (1845–1849)",
+        "~30 Unanesthetized Surgeries",
+        "Drapetomania (1851)"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Mothers of Gynecology in the Shadow of Sims",
+          "aciklama": "J. Marion Sims developed fistula repair and the speculum on enslaved women Anarcha, Betsey, and Lucy, denying anesthesia despite ether's availability after 1846 under racialized pain myths."
+        },
+        {
+          "baslik": "Diagnosing Flight and Nonconformity",
+          "aciklama": "Samuel Cartwright invented 'drapetomania' in 1851 to pathologize enslaved people fleeing bondage, while women defying patriarchal roles were institutionalized as 'hysterical'."
+        },
+        {
+          "baslik": "Counter-Memory: The Empty Pedestal",
+          "aciklama": "Grassroots activism led to the 2018 removal of Sims's Central Park statue, while feminist and LGBTQ+ movements forced the DSM reforms of 1973 and 1980."
+        }
+      ],
+      "alt_not": "Sources: Deirdre Cooper Owens, Medical Bondage (2017); Harriet A. Washington, Medical Apartheid (2006).",
+      "gorsel": {
+        "src": "/archive-media/sims-empty-pedestal-cp.jpg",
+        "alt": "Empty pedestal in Central Park after the 2018 removal of J. Marion Sims's statue"
+      },
+      "bagli_vaka_idler": [
+        "anarcha-betsey-lucy-1845",
+        "itaatsizligin-tibbilesmesi-1851"
+      ]
+    },
+    {
+      "sira": 7,
+      "bolum_etiketi": "COLONIAL MEDICINE & WARTIME CAMPS",
+      "baslik": "From Colonial Africa to Ravensbrück and Unit 731",
+      "alt_baslik": "Compulsory tropical campaigns, wartime atrocities, and the uneven politics of postwar accountability.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "Atoxyl & Lomidine (1906–54)",
+        "Ravensbrück (1942–43)",
+        "Nuremberg Code (1947)"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Sleeping-Sickness Campaigns in Colonial Africa",
+          "aciklama": "Robert Koch's 1906–07 Atoxyl arsenic trials in East Africa blinded patients, while French colonial teams imposed compulsory Lomidine injections until the 1954 Gribi gangrene disaster."
+        },
+        {
+          "baslik": "Ravensbrück Women & Jadwiga Dzido",
+          "aciklama": "74 Polish women prisoners endured deliberate wound infections to test sulfonamides; survivors smuggled secret photos and testified at Nuremberg to establish voluntary consent."
+        },
+        {
+          "baslik": "Politics of Impunity: Unit 731",
+          "aciklama": "While Nazi physicians stood trial at Nuremberg, Unit 731's commanders received U.S. postwar immunity in exchange for biological warfare records on 'maruta' captives."
+        }
+      ],
+      "alt_not": "Sources: Guillaume Lachenal, The Lomidine Files (2017); Lowes & Montero, AER (2021); Paul Weindling (2014); Sheldon Harris (2002).",
+      "gorsel": {
+        "src": "/archive-media/nuremberg-doctors-trial-judges.jpg",
+        "alt": "Judges presiding over the Nuremberg Doctors' Trial (1946–1947)"
+      },
+      "bagli_vaka_idler": [
+        "somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906",
+        "ravensbruck-ve-birim-731"
+      ]
+    },
+    {
+      "sira": 8,
+      "bolum_etiketi": "EUGENICS & POST-NUREMBERG ABUSES",
+      "baslik": "Institutional Dark Rooms & Insider Whistleblowing (1927–1979)",
+      "alt_baslik": "Assuming Nuremberg applied only to wartime crimes allowed non-consensual studies inside democratic institutions.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "Aktion T4 (>70,000 Victims)",
+        "Tuskegee (40 Years)",
+        "Beecher Expose (NEJM 1966)"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Global Eugenics, Lobotomy & Disability Memory",
+          "aciklama": "From Buck v. Bell (1927), Swedish sterilizations, and Nazi Aktion T4 to Rosemary Kennedy, Sweden's Vipeholm dental experiments, and Canadian Residential School nutrition trials (1942–52)."
+        },
+        {
+          "baslik": "Tuskegee, Guatemala, Cold War Radiation & Holmesburg",
+          "aciklama": "Withholding penicillin in Tuskegee (1932–72), intentional STD inoculation in Guatemala (2010 apology), Ebb Cade & Fernald radiation tests (ACHRE), and Holmesburg Prison."
+        },
+        {
+          "baslik": "Conscience from Within: Beecher, Buxtun & Belmont",
+          "aciklama": "Dr. Henry K. Beecher exposed 22 unethical studies in NEJM (1966); Peter Buxtun leaked Tuskegee (1972), leading to the 1979 Belmont Report and mandatory IRB review."
+        }
+      ],
+      "alt_not": "Sources: H. K. Beecher, NEJM (1966); PCSBI Guatemala Report (2011); ACHRE (1995); Ian Mosby (2013); Allen Hornblum (1998).",
+      "gorsel": {
+        "src": "/archive-media/willowbrook-nypl.jpg",
+        "alt": "Archival photograph of Willowbrook State School (NYPL)"
+      },
+      "bagli_vaka_idler": [
+        "kuresel-ojeni-ve-aktion-t4-1927",
+        "tuskegee-frengi-deneyi-1932",
+        "willowbrook-ve-beecher-ifsasi-1956"
+      ]
+    },
+    {
+      "sira": 9,
+      "bolum_etiketi": "OTTOMAN & REPUBLICAN LOCAL MEMORY I",
+      "baslik": "Ottoman to Republican Turkey: Bodies, War & Legal Boundaries",
+      "alt_baslik": "Reading Turkish medical history through its distinct biopolitical mechanisms without anachronistic parallels.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "Midwifery Class (1842)",
+        "Toptaşı Asylum (1873)",
+        "Erzurum 1915 · 1930 Eugenics Limit"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Masculinization of Birth & Gendered Syphilis Policing",
+          "aciklama": "Midwives were cast as 'ignorant hags' after 1842, while 1884/1915 regulations enforced weekly police-medical inspections on poor women while exempting male clients."
+        },
+        {
+          "baslik": "Toptaşı Asylum & WWI Ottoman POWs",
+          "aciklama": "Despite Luigi Mongeri's chain-removal reforms, wartime scarcity entrenched isolation at Toptaşı; returning WWI POWs saw 'barbed-wire psychosis' silenced as national weakness."
+        },
+        {
+          "baslik": "Crucial Historical Nuances: Erzurum 1915 & 1930s Eugenics",
+          "aciklama": "In 1915, Dr. Tevfik Sağlam championed inactivated typhus vaccines in internal dissent. Crucially, while eugenics was debated in 1930s Turkey, compulsory sterilization laws were never enacted."
+        }
+      ],
+      "alt_not": "Sources: Gülhan Balsoy; Fatih Artvinli; Yücel Yanıkdağ, Healing the Nation (2013); Ayça Alemdaroğlu (2005); Şeref Etker.",
+      "gorsel": {
+        "src": "/archive-media/mektebi-tibbiye-haydarpasa.jpg",
+        "alt": "Imperial School of Medicine (Mekteb-i Tıbbiye-i Şahane), Haydarpaşa"
+      },
+      "bagli_vaka_idler": [
+        "osmanli-ebelik-ve-frengi-denetimi",
+        "toptasi-bimarhanesi-1873",
+        "erzurum-tifus-etigi-tartismasi-1915",
+        "erken-cumhuriyet-ojeni-tartismasi-1930"
+      ]
+    },
+    {
+      "sira": 10,
+      "bolum_etiketi": "LOCAL COUNTER-MEMORY & SOLIDARITY II",
+      "baslik": "Dr. Safiye Ali, Prof. Dr. Türkan Saylan & Denim Sandblasters",
+      "alt_baslik": "Three landmark Turkish struggles where clinical rigor allied directly with women's, patients', and workers' rights.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "Dr. Safiye Ali (1923)",
+        "Leprosy Anti-Stigma (1976)",
+        "World-First Ban (2009)"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Dr. Safiye Ali: Defying Institutional Exclusion",
+          "aciklama": "Barred from Ottoman medical school, she graduated in Germany to become Turkey's first licensed woman physician (1923), pioneering Süt Damlası maternal-infant care."
+        },
+        {
+          "baslik": "Prof. Dr. Türkan Saylan: Ending Leprosy Isolation",
+          "aciklama": "Founding the Leprosy Relief Association in 1976, she dismantled centuries of Miskinler Tekkesi exclusion through multi-drug therapy and Anatolian outreach (1986 Gandhi Award)."
+        },
+        {
+          "baslik": "Denim Sandblasters & Pulmonologist Solidarity",
+          "aciklama": "Uninsured textile workers with acute silicosis teamed with chest physicians (Dr. Metin Akgün, Prof. Dr. Zeki Kılıçaslan, TTB) to win Turkey's world-first 2009 ban and 2011 Law No. 6111 pensions."
+        }
+      ],
+      "alt_not": "Sources: Nuran Yıldırım; Istanbul Univ. Leprosy Center Archive; Metin Akgun et al., ERJ 32(5), 2008; Circular 2009/24 & Law No. 6111.",
+      "gorsel": {
+        "src": "/archive-media/safiye-ali-sut-damlasi.png",
+        "alt": "Dr. Safiye Ali and Dr. Besim Ömer Pasha at the Süt Damlası clinic"
+      },
+      "bagli_vaka_idler": [
+        "dr-safiye-ali-direnis-1923",
+        "cuzzam-damgalamasi-ve-turkan-saylan-1976",
+        "silikozis-ve-kot-taslama-iscileri-2005"
+      ]
+    },
+    {
+      "sira": 11,
+      "bolum_etiketi": "WOMEN'S HEALTH, DEVICES & AUTONOMY",
+      "baslik": "Reproductive Justice, Device Safety & Respectful Birth",
+      "alt_baslik": "From Henrietta Lacks and Dr. Frances Kelsey to Dalkon Shield, coerced sterilizations, and maternal survival.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "HeLa Genome Pact (2013)",
+        "Device Amendments (1976)",
+        "WHO Birth Statement (2014)"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Henrietta Lacks (1951) & Puerto Rico Trials (1956)",
+          "aciklama": "HeLa cells built modern biotech without family consent until the 2013 NIH pact; unautopsied deaths in Rio Piedras contraceptive trials fueled the women's health movement."
+        },
+        {
+          "baslik": "Thalidomide Refusal, DES & Dalkon Shield",
+          "aciklama": "FDA reviewer Dr. Frances Kelsey halted Thalidomide (1962 reform); ineffective DES (disproven 1953, linked to cancer 1971) and Dalkon Shield sepsis forced the 1976 Medical Device Act."
+        },
+        {
+          "baslik": "Sterilizations, Intersex Autonomy & Maternal Disparities",
+          "aciklama": "1973–2000 US/Peru sterilizations, David Reimer's 1997 expose (preceding Malta's 2015 intersex law), and Dr. Shalon Irving's 2017 death highlighting 3.2x Black maternal mortality."
+        }
+      ],
+      "alt_not": "Sources: Rebecca Skloot (2010); A. L. Herbst, NEJM (1971); M. Diamond (1997); WHO/RHR/14.23 (2014); Petersen, CDC MMWR (2019).",
+      "gorsel": {
+        "src": "/archive-media/dalkon-shield-1971.jpg",
+        "alt": "Dalkon Shield IUD (c. 1971, U.S. FDA History Archives)"
+      },
+      "bagli_vaka_idler": [
+        "henrietta-lacks-ve-porto-riko-hapi",
+        "des-ve-dalkon-shield-kadin-sagligi-1953",
+        "talidomid-ve-frances-kelsey-1957",
+        "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014"
+      ]
+    },
+    {
+      "sira": 12,
+      "bolum_etiketi": "OBJECTS GALLERY & THE SHADOW ARCHIVE",
+      "baslik": "9 Everyday Objects · 14 Reclaimed Names & 11 Silence Frames",
+      "alt_baslik": "Uncovering the hidden historical invoice inside clinical tools and confronting why ledgers left thousands unnamed.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "9 Interactive Objects",
+        "14 Reclaimed Names",
+        "11 Empty Silence Frames"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Hidden Cost of 9 Everyday Instruments",
+          "aciklama": "Vaginal Speculum · HeLa Culture Dish · Contraceptive Blister · Dalkon Shield IUD · Sulfonamide Vial · Silica Respirator · Pulse Oximeter · Consent Form · Orphan Drug Vial."
+        },
+        {
+          "baslik": "Reclaimed Names (Counter-Portraits)",
+          "aciklama": "Anarcha, Betsey & Lucy; Dr. Safiye Ali; Jadwiga Dzido; Rosemary Kennedy; Ebb Cade; Henrietta Lacks; Dr. Frances Kelsey; Dr. Henry Beecher; Herman Shaw & Peter Buxtun; Prof. Dr. Türkan Saylan; Zackie Achmat; Sandblasters & Physicians; Malone Mukwende; Dr. Shalon Irving."
+        },
+        {
+          "baslik": "Archival Silence ('Why Do We Not Know Their Names?')",
+          "aciklama": "11 empty typographic monuments for Alexandrian prisoners, Ottoman regulated women, colonial camp tallies, Unit 731 numbers, Indigenous pupils, uninsured sandblasters, and Phase I codes."
+        }
+      ],
+      "alt_not": "Interactive modules: /nesneler includes Workshop Reveal/Hide mode; /golge-arsiv links every card to its archival dossier.",
+      "bagli_vaka_idler": [
+        "dr-safiye-ali-direnis-1923",
+        "cuzzam-damgalamasi-ve-turkan-saylan-1976",
+        "silikozis-ve-kot-taslama-iscileri-2005"
+      ]
+    },
+    {
+      "sira": 13,
+      "bolum_etiketi": "TODAY'S DARK ROOMS I",
+      "baslik": "Default Human Baseline: Dosing, Devices & Clinical AI",
+      "alt_baslik": "The historical white-male reference body produces measurable disparities in 21st-century pharmacology, sensors, and code.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "78% European GWAS Data",
+        "4.5% Dark-Skin Imagery",
+        "3x Missed Hypoxemia Risk"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Sex-Blind Drug Dosing (1977–2020)",
+          "aciklama": "Following the 1977 exclusion of women from early trials, the FDA halved women's Zolpidem dose in 2013; Zucker & Prendergast (2020) documented sex differences across 86 approved drugs."
+        },
+        {
+          "baslik": "Medical Textbooks & Pulse Oximeters",
+          "aciklama": "Only 4.5% of U.S. textbook skin imagery showed dark tones (2018)—prompting Malone Mukwende's 'Mind the Gap'—while a 2020 NEJM study proved oximeters missed occult hypoxemia ~3x more often in Black patients."
+        },
+        {
+          "baslik": "Health Algorithms & Abolishing Race Coefficients",
+          "aciklama": "Obermeyer et al. (Science, 2019) uncovered algorithmic cost bias; clinician-student advocacy led NKF-ASN (2021) and ATS (2023) to remove race corrections from eGFR and spirometry."
+        }
+      ],
+      "alt_not": "Peer-reviewed evidence: Sjoding et al., NEJM (2020); Obermeyer et al., Science (2019); Sirugo et al., Cell (2019); Zucker (2020).",
+      "gorsel": {
+        "src": "/archive-media/plate-default-human-norm.png",
+        "alt": "Museum engraving illustrating the shift from a single rigid baseline to diverse physiology"
+      },
+      "bagli_vaka_idler": [
+        "ilac-dozlari-genetik-ve-klinik-formuller",
+        "bugunun-karanlik-odalari-veri-onyargisi"
+      ]
+    },
+    {
+      "sira": 14,
+      "bolum_etiketi": "TODAY'S DARK ROOMS II",
+      "baslik": "Trial Geography, the 10/90 R&D Gap & Orphan Drugs",
+      "alt_baslik": "Market-driven research priorities and the tension between publicly seeded discoveries and monopoly pricing.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "4% Neglected-Disease Approvals",
+        ">90% Untreated Rare Diseases",
+        "Doha Declaration (2001)"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Serial Phase I Volunteers & Ethics Dumping (TRUST 2018)",
+          "aciklama": "High-income Phase I clinics rely disproportionately on uninsured minorities while Phase II–III trials travel to the Global South—making Helsinki Art. 34 post-trial access essential."
+        },
+        {
+          "baslik": "ACT UP, TAC, the 10/90 Gap & Vaccine Equity",
+          "aciklama": "Only 4% of new drugs approved in 2000–2011 targeted neglected tropical diseases. HIV coalitions won the 2001 Doha Declaration and MPP licensing, yet COVID-19 reopened the global access divide."
+        },
+        {
+          "baslik": "Rare ('Orphan') Diseases & Public-to-Private Value Flow",
+          "aciklama": "Over 90% of 6,000–7,000 rare diseases lack approved therapies; Sickle Cell Disease receives far less funding than Cystic Fibrosis despite 3x higher U.S. prevalence, while publicly seeded gene therapies strain national budgets."
+        }
+      ],
+      "alt_not": "Peer-reviewed evidence: Pedrique et al., Lancet Glob Health (2013); Farooq et al., JAMA Netw Open (2020); Cleary et al., PNAS (2018).",
+      "gorsel": {
+        "src": "/archive-media/plate-orphan-drug-access.png",
+        "alt": "Museum engraving illustrating rare-disease discoveries moving from locked vaults to patient access"
+      },
+      "bagli_vaka_idler": [
+        "hiv-aids-act-up-ve-hasta-devrimi-1987",
+        "10-90-acigi-ve-asi-adaletsizligi",
+        "nadir-hastaliklar-yetim-ilac-paradoksu"
+      ]
+    },
+    {
+      "sira": 15,
+      "bolum_etiketi": "FROM RESISTANCE TO EQUITABLE POLICY",
+      "baslik": "20 Bioethics Milestones & Four-Stakeholder Agenda",
+      "alt_baslik": "Rights did not descend from above—turning historical reckoning into shared institutional responsibility.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "1947 Nuremberg → 2023 ATS",
+        "4 Stakeholder Pillars",
+        "DNDi · MPP · FDORA 2022"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Public Authorities & Regulators",
+          "aciklama": "Attach transparent pricing and access terms to publicly seeded discoveries; mandate demographic diversity and AI/device equity audits (FDORA 2022, 1998 Patient Rights Law, 2009 Sandblasting Ban)."
+        },
+        {
+          "baslik": "Academia & Medical Education",
+          "aciklama": "Embed bioethics and history into core clinical training; keep formulas race-neutral (2021 eGFR, 2023 spirometry) and standardize diverse skin-tone imagery ('Mind the Gap')."
+        },
+        {
+          "baslik": "Health-Tech Ecosystem, Civil Society & Youth",
+          "aciklama": "Co-design trials with patients and scale voluntary licensing (ICH-GCP, MPP, DNDi) while youth workshops and open archives sustain health literacy."
+        }
+      ],
+      "alt_not": "Explore all 20 linked bioethical and legal milestones interactively at /en/direnis.",
+      "bagli_vaka_idler": [
+        "ravensbruck-ve-birim-731",
+        "tuskegee-frengi-deneyi-1932",
+        "silikozis-ve-kot-taslama-iscileri-2005"
+      ]
+    },
+    {
+      "sira": 16,
+      "bolum_etiketi": "POCKET GUIDE FOR YOUTH & PATIENTS",
+      "baslik": "5 Essential Questions for Informed Consent",
+      "alt_baslik": "Translating historical memory into practical bodily sovereignty, clinical trust, and equitable participation.",
+      "tema": "koyu",
+      "vurgulu_metrikler": [
+        "Printable Pocket Card (/gelecek)",
+        "Cookieless Open Access",
+        "CC BY-NC-SA 4.0"
+      ],
+      "maddeler": [
+        {
+          "baslik": "1–2. Standard Care or Research? Risks & Alternatives?",
+          "aciklama": "Clarify the boundary between routine care and investigational trials, and request plain-language explanations of risks, uncertainties, and alternatives."
+        },
+        {
+          "baslik": "3–4. Future Biospecimen Reuse & Right to Withdraw",
+          "aciklama": "Ask how blood, tissue, or genomic data may be reused (Henrietta Lacks's legacy) and confirm that withdrawing never penalizes regular care."
+        },
+        {
+          "baslik": "5. Independent Ethics Approval & Injury Safeguards",
+          "aciklama": "Verify independent ethics-board approval and insurance coverage in case of harm. · Web: hafiza.saglikhakki.net · bilgi@saglikhakki.net"
+        }
+      ],
+      "alt_not": "Right to Health Association · saglikhakki.net | Memory and Youth Program · hafizavegenclik.org/projeler | CC BY-NC-SA 4.0",
+      "bagli_vaka_idler": [
+        "henrietta-lacks-ve-porto-riko-hapi",
+        "willowbrook-ve-beecher-ifsasi-1956"
+      ]
+    }
+  ]
+}

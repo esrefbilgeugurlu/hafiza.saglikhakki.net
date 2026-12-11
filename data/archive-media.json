@@ -3,7 +3,7 @@
     "antik-cag-beden-hiyerarsisi": {
       "src": "/archive-media/hammurabi-louvre.jpg",
       "year": "c. 1750 BCE",
-      "source": "Musée du Louvre (Sb 8) / Wikimedia Commons",
+      "source": "Musée du Louvre (Sb 8) · Fotoğraf: Fred Romero / Wikimedia Commons",
       "license": "CC BY 2.0",
       "caption": {
         "tr": "Hammurabi Kanunları Steli (Louvre Sb 8) — Özgür yurttaş ile kölenin tıbbi müdahale ve ceza ölçütlerini ayıran yazılı hukuk metni.",
@@ -33,7 +33,7 @@
     "toptasi-bimarhanesi-1873": {
       "src": "/archive-media/atik-valide-toptasi.jpg",
       "year": "1873–1927",
-      "source": "Üsküdar Atik Valide Külliyesi / Wikimedia Commons",
+      "source": "Üsküdar Atik Valide Külliyesi · Fotoğraf: Hugh Laurence / Wikimedia Commons",
       "license": "CC BY-SA 4.0",
       "caption": {
         "tr": "Toptaşı Bimarhanesi'ne ev sahipliği yapan Üsküdar Atik Valide Külliyesi — Osmanlı'da modern psikiyatrinin kurumsal başlangıcı.",
@@ -72,8 +72,8 @@
     },
     "lobotomi-ve-vipeholm-engellilik-1935": {
       "src": "/archive-media/rosemary-kennedy-portrait.png",
-      "year": "1940s",
-      "source": "Historical Portrait / Wikimedia Commons",
+      "year": "1938",
+      "source": "Dorothy Wilding (Kennedy Family Collection) / Wikimedia Commons",
       "license": "Public Domain",
       "caption": {
         "tr": "Rosemary Kennedy — 1941'de ailesinin onayıyla uygulanan prefrontal lobotomi sonrası ömür boyu konuşma ve hareket yetisini kaybetti.",
@@ -103,7 +103,7 @@
     "henrietta-lacks-ve-porto-riko-hapi": {
       "src": "/archive-media/hela-cells-fluorescence.jpg",
       "year": "1951–1956",
-      "source": "NIH / Wikimedia Commons",
+      "source": "Mikrografi: 8x57is / Wikimedia Commons",
       "license": "CC BY-SA 4.0",
       "caption": {
         "tr": "Canlı HeLa hücrelerinin çok renkli floresan mikroskop görüntüsü — Rızasız alınan doku biyomedikal bilimin temel taşlarından birine dönüştü.",
@@ -161,10 +161,10 @@
       }
     },
     "bugunun-karanlik-odalari-veri-onyargisi": {
-      "src": "/archive-media/pulse-oximeter-clinical.jpg",
-      "year": "2020",
-      "source": "Clinical Equipment Archive / Wikimedia Commons",
-      "license": "Public Domain",
+      "src": "/archive-media/pulse-oximeter-clinical.png",
+      "year": "2011 / NEJM 2020",
+      "source": "Fotoğraf: Thinkpaul / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
       "caption": {
         "tr": "Parmak tipi nabız oksimetresi — 2020 NEJM çalışması koyu tenli hastalarda gizli hipokseminin yaklaşık 3 kat sık kaçırıldığını belgeledi.",
         "en": "Fingertip pulse oximeter — A 2020 NEJM study proved occult hypoxemia was missed nearly 3x more often in Black patients."
@@ -173,7 +173,7 @@
     "anarcha-betsey-lucy-1845": {
       "src": "/archive-media/sims-empty-pedestal-cp.jpg",
       "year": "2018–2021",
-      "source": "Central Park Historical Documentation / Wikimedia Commons",
+      "source": "Central Park · Fotoğraf: Jim.henderson / Wikimedia Commons",
       "license": "CC BY 4.0",
       "caption": {
         "tr": "New York Central Park'ta 2018'de kaldırılan J. Marion Sims heykelinin boş kaidesi — Anarcha, Betsey ve Lucy'nin geri çağrılan hafızasının simgesi.",
@@ -193,7 +193,7 @@
     "somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906": {
       "src": "/archive-media/trypanosoma-brucei-sem.jpg",
       "year": "1906–1954",
-      "source": "Wellcome / Wikimedia Commons SEM Micrograph",
+      "source": "Sue Vaughan / Wellcome Collection (t5y24wrt)",
       "license": "CC BY 4.0",
       "caption": {
         "tr": "Afrika uyku hastalığı etkeni Trypanosoma brucei elektron mikroskop görüntüsü — Sömürge dönemindeki zorunlu Atoxyl ve Lomidine kampanyalarının arka planı.",
@@ -212,8 +212,8 @@
     },
     "erken-cumhuriyet-ojeni-tartismasi-1930": {
       "src": "/archive-media/ankara-hifzissihha-1930s.jpg",
-      "year": "1930s",
-      "source": "Library of Congress Matson Collection / Wikimedia Commons",
+      "year": "1935",
+      "source": "Library of Congress Matson Collection (matpc.16732)",
       "license": "Public Domain",
       "caption": {
         "tr": "Ankara Merkez Hıfzıssıhha Enstitüsü (1930'lar, LOC Arşivi) — Erken Cumhuriyet'in kurumsal halk sağlığı yapılanması ve öjeni tartışmalarının tarihsel bağlamı.",
@@ -232,8 +232,8 @@
     },
     "kanada-yerli-yatili-okul-beslenme-deneyleri-1942": {
       "src": "/archive-media/amos-residential-school-canada.png",
-      "year": "1940s–1950s",
-      "source": "Library and Archives Canada / Wikimedia Commons",
+      "year": "c. 1955",
+      "source": "National Centre for Truth and Reconciliation (NCTR) Archives / Wikimedia Commons",
       "license": "Public Domain",
       "caption": {
         "tr": "Kanada yerli yatılı okul arşiv fotoğrafı — 2013'te belgelenen rızasız beslenme araştırmalarının yürütüldüğü kurumsal yatılı okul sistemi.",
@@ -272,8 +272,8 @@
     },
     "cuzzam-damgalamasi-ve-turkan-saylan-1976": {
       "src": "/archive-media/turkan-saylan-portrait.jpg",
-      "year": "1976–2009",
-      "source": "Kamusal Anıt Fotoğrafı / Wikimedia Commons",
+      "year": "2018 (Anıt)",
+      "source": "Fotoğraf: Nedim Ardoğa / Wikimedia Commons",
       "license": "CC BY-SA 4.0",
       "caption": {
         "tr": "Prof. Dr. Türkan Saylan anıt büstü — Cüzzamlı hastaların tecrit damgasını bilimsel tedavi ve sosyal dayanışmayla yıkan öncü hekim.",
@@ -354,8 +354,8 @@
     },
     "rosemary-kennedy": {
       "src": "/archive-media/rosemary-kennedy-portrait.png",
-      "year": "1940s",
-      "source": "Historical Portrait / Wikimedia Commons",
+      "year": "1938",
+      "source": "Dorothy Wilding (Kennedy Family Collection) / Wikimedia Commons",
       "license": "Public Domain",
       "caption": {
         "tr": "Rosemary Kennedy (1918–2005) — 1941 rıza dışı lobotomi vakasının sembol ismi.",
@@ -375,7 +375,7 @@
     "anarcha-betsey-lucy": {
       "src": "/archive-media/sims-empty-pedestal-cp.jpg",
       "year": "2018",
-      "source": "Central Park Historical Documentation / Wikimedia Commons",
+      "source": "Central Park · Fotoğraf: Jim.henderson / Wikimedia Commons",
       "license": "CC BY 4.0",
       "caption": {
         "tr": "Central Park'ta heykeli kaldırılan J. Marion Sims'in boş kaidesi (2018).",
@@ -394,8 +394,8 @@
     },
     "prof-dr-turkan-saylan": {
       "src": "/archive-media/turkan-saylan-portrait.jpg",
-      "year": "1976–2009",
-      "source": "Kamusal Anıt / Wikimedia Commons",
+      "year": "2018",
+      "source": "Fotoğraf: Nedim Ardoğa / Wikimedia Commons",
       "license": "CC BY-SA 4.0",
       "caption": {
         "tr": "Prof. Dr. Türkan Saylan anıt büstü.",
@@ -499,7 +499,7 @@
     "dogum-kontrol-hapi": {
       "src": "/archive-media/enovid-1960-bottle.jpg",
       "year": "1960",
-      "source": "Smithsonian / DPLA",
+      "source": "Science History Institute / DPLA (Wikimedia Commons)",
       "license": "CC BY 4.0",
       "caption": {
         "tr": "Enovid 10 mg oral kontraseptif şişesi (tarihî müze örneği).",

@@ -4,6 +4,7 @@ import type {
   GolgeArsivVerisi,
   Locale,
   NesneKarti,
+  SunumVerisi,
   Vaka,
 } from "@/types/archive";
 
@@ -17,6 +18,7 @@ import golgeArsivTr from "@/data/tr/golge-arsiv.json";
 import etikCizelgeTr from "@/data/tr/etik-cizelge.json";
 import gelecekRehberTr from "@/data/tr/gelecek-rehber.json";
 import editoryalMetinlerTr from "@/data/tr/editoryal-metinler.json";
+import sunumTr from "@/data/tr/sunum.json";
 
 import vakalarEn from "@/data/en/vakalar.json";
 import nesnelerEn from "@/data/en/nesneler.json";
@@ -24,6 +26,7 @@ import golgeArsivEn from "@/data/en/golge-arsiv.json";
 import etikCizelgeEn from "@/data/en/etik-cizelge.json";
 import gelecekRehberEn from "@/data/en/gelecek-rehber.json";
 import editoryalMetinlerEn from "@/data/en/editoryal-metinler.json";
+import sunumEn from "@/data/en/sunum.json";
 
 export interface ScrollytellingScene {
   sahne: number;
@@ -116,6 +119,10 @@ export function getEditoryalMetinler(locale: Locale): EditoryalMetinlerVerisi {
   return (
     locale === "tr" ? editoryalMetinlerTr : editoryalMetinlerEn
   ) as EditoryalMetinlerVerisi;
+}
+
+export function getSunum(locale: Locale): SunumVerisi {
+  return (locale === "tr" ? sunumTr : sunumEn) as SunumVerisi;
 }
 
 export function getCaseMedia(caseId: string): ArchiveMediaEntry | null {

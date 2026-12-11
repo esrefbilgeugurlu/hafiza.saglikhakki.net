@@ -100,3 +100,31 @@ export interface GelecekRehberVerisi {
   cok_paydasli_gundem: PaydasSorumlulugu[];
   gencler_icin_onam_rehberi: OnamSorusu[];
 }
+
+export interface SunumMadde {
+  baslik: string;
+  aciklama: string;
+}
+
+export interface SunumSlayti {
+  sira: number;
+  bolum_etiketi: string;
+  baslik: string;
+  alt_baslik: string;
+  tema: "acik" | "koyu";
+  vurgulu_metrikler?: string[];
+  maddeler: SunumMadde[];
+  alt_not: string;
+  gorsel?: {
+    src: string;
+    alt: string;
+  };
+  bagli_vaka_idler: string[];
+}
+
+export interface SunumVerisi {
+  baslik: string;
+  alt_baslik: string;
+  pdf_url: string;
+  slaytlar: SunumSlayti[];
+}
