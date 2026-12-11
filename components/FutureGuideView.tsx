@@ -1,10 +1,11 @@
 "use client";
 
 import React from "react";
-import { ArrowRight, CheckCircle2, Download, Presentation, Printer, ShieldCheck } from "lucide-react";
+import { ArrowRight, CheckCircle2, Download, Presentation, Printer, ShieldCheck, ZoomIn } from "lucide-react";
 import Link from "next/link";
 import type { GelecekRehberVerisi, Locale } from "@/types/archive";
 import type { UiStrings } from "@/lib/archive-data";
+import { useImageLightbox } from "./ImageLightboxContext";
 
 export function FutureGuideView({
   data,
@@ -15,6 +16,7 @@ export function FutureGuideView({
   locale: Locale;
   ui: UiStrings;
 }) {
+  const { openLightbox } = useImageLightbox();
   return (
     <div className="space-y-12">
       {/* Manifesto Summary with Bespoke Engraving */}
@@ -43,15 +45,47 @@ export function FutureGuideView({
           </div>
         </div>
         <figure className="overflow-hidden rounded border border-[var(--border)] bg-[#F5F2EB] lg:col-span-5">
-          <img
-            src="/archive-media/plate-main-message-bridge.png"
-            alt={
-              locale === "tr"
-                ? "Sömürü ve dışlanma hafızasından adil ve kapsayıcı tıbba köprü kuran müze gravürü"
-                : "Museum engraving bridging historical exploitation and exclusion toward inclusive healthcare"
+          <button
+            type="button"
+            onClick={() =>
+              openLightbox({
+                src: "/archive-media/plate-main-message-bridge.png",
+                alt:
+                  locale === "tr"
+                    ? "Sömürü ve dışlanma hafızasından adil ve kapsayıcı tıbba köprü kuran müze gravürü"
+                    : "Museum engraving bridging historical exploitation and exclusion toward inclusive healthcare",
+                caption:
+                  locale === "tr"
+                    ? "Sömürü ve Dışlanma Hafızasından Çok Paydaşlı Adil Tıbba"
+                    : "From Memory of Exploitation & Exclusion to Equitable Medicine",
+                source:
+                  locale === "tr"
+                    ? "Tıbbın Hafızası Müze Gravürü"
+                    : "Memory of Medicine Editorial Plate",
+                year: "CC BY-NC-SA 4.0",
+              })
             }
-            className="aspect-[16/9] w-full object-cover"
-          />
+            aria-label={
+              locale === "tr"
+                ? "Müze gravürünü tam boyutta büyüt"
+                : "Enlarge museum plate"
+            }
+            className="group relative block aspect-[16/9] w-full cursor-zoom-in overflow-hidden focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[var(--navy)]"
+          >
+            <img
+              src="/archive-media/plate-main-message-bridge.png"
+              alt={
+                locale === "tr"
+                  ? "Sömürü ve dışlanma hafızasından adil ve kapsayıcı tıbba köprü kuran müze gravürü"
+                  : "Museum engraving bridging historical exploitation and exclusion toward inclusive healthcare"
+              }
+              className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+            />
+            <span className="absolute bottom-2 right-2 inline-flex items-center gap-1 rounded bg-[#141311]/75 px-2 py-0.5 font-mono-code text-[10px] text-[#F5F2EB]">
+              <ZoomIn className="h-3 w-3" aria-hidden="true" />
+              <span>{locale === "tr" ? "Büyüt" : "Zoom"}</span>
+            </span>
+          </button>
         </figure>
       </section>
 

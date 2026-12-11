@@ -36,7 +36,7 @@ export function ContentAdvisory({ ui }: { ui: UiStrings }) {
       aria-label={ui.content_advisory.etiket}
       className="no-print border-b border-[var(--border)] bg-[var(--surface-muted)]/85 text-xs text-[var(--ink)]"
     >
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2 sm:px-6">
+      <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-2.5 sm:flex-row sm:items-center sm:justify-between sm:gap-3 sm:px-6">
         <div className="flex items-start gap-2 sm:items-center">
           <Info
             className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[var(--archive-blue)] sm:mt-0"
@@ -55,7 +55,7 @@ export function ContentAdvisory({ ui }: { ui: UiStrings }) {
         <button
           type="button"
           onClick={handleDismiss}
-          className="inline-flex shrink-0 items-center gap-1 rounded border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1 font-medium text-[var(--ink)] transition-colors hover:border-[var(--navy)] hover:text-[var(--navy)] focus:outline-none focus:ring-2 focus:ring-[var(--navy)]"
+          className="inline-flex shrink-0 items-center gap-1 self-end rounded border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1 font-medium text-[var(--ink)] transition-colors hover:border-[var(--navy)] hover:text-[var(--navy)] focus:outline-none focus:ring-2 focus:ring-[var(--navy)] sm:self-auto"
         >
           <span>{ui.content_advisory.kapat}</span>
           <X className="h-3 w-3" aria-hidden="true" />

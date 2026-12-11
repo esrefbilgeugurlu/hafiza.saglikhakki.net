@@ -17,6 +17,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { CaseDrawerProvider } from "@/components/CaseDrawerContext";
 import { CaseDrawer } from "@/components/CaseDrawer";
+import { ImageLightboxProvider } from "@/components/ImageLightboxContext";
 
 export function generateStaticParams() {
   return [{ locale: "tr" }, { locale: "en" }];
@@ -59,24 +60,26 @@ export default async function LocaleLayout({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <div className="flex min-h-screen flex-col overflow-x-clip" lang={locale}>
-        <ContentAdvisory ui={ui} />
-        <SiteHeader locale={locale} ui={ui} siteConfig={siteConfig} />
+        <ImageLightboxProvider locale={locale}>
+          <ContentAdvisory ui={ui} />
+          <SiteHeader locale={locale} ui={ui} siteConfig={siteConfig} />
 
-        <CaseDrawerProvider
-          locale={locale}
-          ui={ui}
-          vakalar={vakalar}
-          nesneler={nesneler}
-          golgeArsiv={golgeArsiv}
-          etikCizelge={etikCizelge}
-        >
-          <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 sm:px-6 sm:py-10">
-            {children}
-          </main>
-          <CaseDrawer />
-        </CaseDrawerProvider>
+          <CaseDrawerProvider
+            locale={locale}
+            ui={ui}
+            vakalar={vakalar}
+            nesneler={nesneler}
+            golgeArsiv={golgeArsiv}
+            etikCizelge={etikCizelge}
+          >
+            <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 sm:px-6 sm:py-10">
+              {children}
+            </main>
+            <CaseDrawer />
+          </CaseDrawerProvider>
 
-        <SiteFooter locale={locale} ui={ui} siteConfig={siteConfig} />
+          <SiteFooter locale={locale} ui={ui} siteConfig={siteConfig} />
+        </ImageLightboxProvider>
       </div>
     </ThemeProvider>
   );

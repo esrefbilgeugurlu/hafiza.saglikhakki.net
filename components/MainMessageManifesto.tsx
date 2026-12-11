@@ -2,8 +2,9 @@
 
 import React from "react";
 import Link from "next/link";
-import { ArrowRight, Compass, Frame, Scale, Sparkles } from "lucide-react";
+import { ArrowRight, Compass, Frame, Scale, Sparkles, ZoomIn } from "lucide-react";
 import type { GelecekRehberVerisi, Locale } from "@/types/archive";
+import { useImageLightbox } from "./ImageLightboxContext";
 
 export function MainMessageManifesto({
   gelecek,
@@ -14,6 +15,7 @@ export function MainMessageManifesto({
   locale: Locale;
   caseCount: number;
 }) {
+  const { openLightbox } = useImageLightbox();
   const fourQuestions =
     locale === "tr"
       ? [
@@ -122,7 +124,33 @@ export function MainMessageManifesto({
       {/* Visual Synthesis: Engraving + Dual Historical Asymmetry (Exploitation & Exclusion) */}
       <div className="mt-6 grid gap-6 lg:grid-cols-12 lg:items-center">
         <figure className="overflow-hidden rounded-md border border-[var(--border)] bg-[var(--bg)] lg:col-span-5">
-          <div className="aspect-[16/9] w-full overflow-hidden bg-[#F5F2EB]">
+          <button
+            type="button"
+            onClick={() =>
+              openLightbox({
+                src: "/archive-media/plate-main-message-bridge.png",
+                alt:
+                  locale === "tr"
+                    ? "Kilitli arşiv defteri ve boş çerçeveden adalet terazisi ve eşit tıbba uzanan müze gravürü"
+                    : "Museum engraving bridging closed archival ledgers and empty frames toward balanced scales and inclusive science",
+                caption:
+                  locale === "tr"
+                    ? "Sömürü ve Dışlanma Hafızasından Çok Paydaşlı Adil Tıbba"
+                    : "From Memory of Exploitation & Exclusion to Equitable Medicine",
+                source:
+                  locale === "tr"
+                    ? "Tıbbın Hafızası Müze Gravürü"
+                    : "Memory of Medicine Editorial Plate",
+                year: "CC BY-NC-SA 4.0",
+              })
+            }
+            aria-label={
+              locale === "tr"
+                ? "Kavramsal sentez gravürünü tam boyutta büyüt"
+                : "Enlarge conceptual bridge plate"
+            }
+            className="group relative block aspect-[16/9] w-full cursor-zoom-in overflow-hidden bg-[#F5F2EB] focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[var(--navy)]"
+          >
             <img
               src="/archive-media/plate-main-message-bridge.png"
               alt={
@@ -130,9 +158,13 @@ export function MainMessageManifesto({
                   ? "Kilitli arşiv defteri ve boş çerçeveden adalet terazisi ve eşit tıbba uzanan müze gravürü"
                   : "Museum engraving bridging closed archival ledgers and empty frames toward balanced scales and inclusive science"
               }
-              className="h-full w-full object-cover"
+              className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
             />
-          </div>
+            <span className="absolute bottom-2 right-2 inline-flex items-center gap-1 rounded bg-[#141311]/75 px-2 py-0.5 font-mono-code text-[10px] text-[#F5F2EB]">
+              <ZoomIn className="h-3 w-3" aria-hidden="true" />
+              <span>{locale === "tr" ? "Büyüt" : "Zoom"}</span>
+            </span>
+          </button>
           <figcaption className="border-t border-[var(--border)] px-3.5 py-2 font-mono-code text-[11px] text-[var(--ink-muted)]">
             {locale === "tr"
               ? "Sömürü ve Dışlanma Hafızasından Çok Paydaşlı Adil Tıbba"

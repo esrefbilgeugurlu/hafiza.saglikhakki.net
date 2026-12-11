@@ -9,9 +9,11 @@ import {
   FolderOpen,
   LayoutGrid,
   Presentation,
+  ZoomIn,
 } from "lucide-react";
 import type { Locale, SunumVerisi, Vaka } from "@/types/archive";
 import { useCaseDrawer } from "./CaseDrawerContext";
+import { useImageLightbox } from "./ImageLightboxContext";
 
 type ViewMode = "stage" | "grid" | "pdf";
 
@@ -29,6 +31,7 @@ export function PresentationDeckView({
   vakalar,
 }: PresentationDeckViewProps) {
   const { openCase } = useCaseDrawer();
+  const { openLightbox } = useImageLightbox();
   const [activeIndex, setActiveIndex] = useState(0);
   const [viewMode, setViewMode] = useState<ViewMode>("stage");
 
@@ -256,13 +259,33 @@ export function PresentationDeckView({
                         : "border-[var(--border)] bg-[var(--bg)]"
                     }`}
                   >
-                    <div className="overflow-hidden rounded bg-[#EFEBE2]">
+                    <button
+                      type="button"
+                      onClick={() =>
+                        openLightbox({
+                          src: current.gorsel!.src,
+                          alt: current.gorsel!.alt,
+                          caption: current.gorsel!.alt,
+                          source: current.alt_not,
+                        })
+                      }
+                      aria-label={
+                        locale === "tr"
+                          ? `${current.gorsel.alt} — Tam boyutta büyüt`
+                          : `${current.gorsel.alt} — Enlarge image`
+                      }
+                      className="group relative flex w-full cursor-zoom-in items-center justify-center overflow-hidden rounded bg-[#EFEBE2] p-2 dark:bg-[#1E1D1A] focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[var(--navy)]"
+                    >
                       <img
                         src={current.gorsel.src}
                         alt={current.gorsel.alt}
-                        className="aspect-[16/10] w-full object-cover object-center"
+                        className="mx-auto max-h-72 w-full object-contain transition-transform duration-200 group-hover:scale-[1.01]"
                       />
-                    </div>
+                      <span className="absolute bottom-2 right-2 inline-flex items-center gap-1 rounded bg-[#141311]/75 px-2 py-0.5 font-mono-code text-[10px] text-[#F5F2EB]">
+                        <ZoomIn className="h-3 w-3" aria-hidden="true" />
+                        <span>{locale === "tr" ? "Büyüt" : "Zoom"}</span>
+                      </span>
+                    </button>
                     <figcaption
                       className={`mt-2.5 font-mono-code text-[11px] leading-relaxed ${
                         isDarkSlide ? "text-[#ABA59B]" : "text-[var(--ink-muted)]"

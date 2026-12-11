@@ -1,9 +1,9 @@
 "use client";
 
-import React, { Suspense, useState } from "react";
+import React, { Suspense, useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
-import { Menu, Moon, Sun, X } from "lucide-react";
+import { Download, Menu, Moon, Sun, X } from "lucide-react";
 import type { Locale } from "@/types/archive";
 import type { SiteConfig, UiStrings } from "@/lib/archive-data";
 import { useTheme } from "./ThemeProvider";
@@ -28,7 +28,7 @@ function LanguageSwitcher({
     <Link
       href={href}
       aria-label={ui.switch_lang_aria}
-      className="inline-flex items-center gap-1 rounded border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1.5 font-mono-code text-xs font-medium tracking-wide transition-colors hover:border-[var(--navy)] focus:outline-none focus:ring-2 focus:ring-[var(--navy)]"
+      className="inline-flex h-8 shrink-0 items-center gap-1 rounded border border-[var(--border)] bg-[var(--surface)] px-2.5 font-mono-code text-xs font-medium tracking-wide transition-colors hover:border-[var(--navy)] focus:outline-none focus:ring-2 focus:ring-[var(--navy)]"
     >
       <span
         className={
@@ -68,6 +68,10 @@ export function SiteHeader({
 
   const projectTitle = siteConfig.proje.kisa_ad[locale];
 
+  useEffect(() => {
+    setMobileOpen(false);
+  }, [pathname]);
+
   const isRouteActive = (yol: string) => {
     const full = `/${locale}${yol}`;
     if (yol === "") {
@@ -75,6 +79,11 @@ export function SiteHeader({
     }
     return pathname === full || pathname.startsWith(`${full}/`);
   };
+
+  const pdfHref =
+    locale === "tr"
+      ? "/sunum/tibbin-hafizasi-sunum-tr.pdf"
+      : "/sunum/memory-of-medicine-deck-en.pdf";
 
   return (
     <header className="no-print sticky top-0 z-40 border-b border-[var(--border)] bg-[var(--bg)]/95 backdrop-blur-sm">
@@ -85,51 +94,46 @@ export function SiteHeader({
         <div className="bg-[#3A5A40]" />
       </div>
 
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
-        {/* Brand Wordmark */}
+      {/* Row 1: Uncrowded Editorial Masthead */}
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-2.5 px-3.5 py-2.5 sm:px-6 sm:py-3">
         <Link
           href={`/${locale}`}
-          className="group flex min-w-0 items-center gap-2.5 focus:outline-none"
+          className="group flex shrink-0 items-center gap-2.5 sm:gap-3 focus:outline-none"
         >
           <span
             aria-hidden="true"
-            className="flex h-8 w-8 shrink-0 items-center justify-center rounded-sm border border-[#13294B]/30 bg-[#13294B] font-serif-display text-sm font-semibold tracking-tight text-[#F5F2EB] transition-transform group-hover:scale-[1.03]"
+            className="flex h-8 w-8 shrink-0 items-center justify-center rounded-sm border border-[#13294B]/30 bg-[#13294B] font-serif-display text-sm font-semibold tracking-tight text-[#F5F2EB] transition-transform group-hover:scale-[1.03] sm:h-9 sm:w-9"
           >
             {locale === "tr" ? "TH" : "MM"}
           </span>
-          <span className="truncate font-serif-display text-base font-semibold leading-none tracking-tight text-[var(--ink)] sm:text-lg">
-            {projectTitle}
-          </span>
+          <div className="leading-none">
+            <span className="block whitespace-nowrap font-serif-display text-[17px] font-semibold leading-tight tracking-tight text-[var(--ink)] sm:text-xl">
+              {projectTitle}
+            </span>
+            <span className="hidden font-mono-code text-[10px] uppercase tracking-wider text-[var(--ink-muted)] sm:block">
+              {locale === "tr"
+                ? "Sağlık Hakkı Derneği · Dijital Hafıza Arşivi"
+                : "Right to Health Association · Digital Archive"}
+            </span>
+          </div>
         </Link>
 
-        {/* Desktop Nav */}
-        <nav
-          aria-label={locale === "tr" ? "Ana gezinme" : "Main navigation"}
-          className="hidden items-center gap-1 lg:flex"
-        >
-          {ui.nav.map((item) => {
-            const active = isRouteActive(item.yol);
-            return (
-              <Link
-                key={item.yol}
-                href={`/${locale}${item.yol}`}
-                className={`rounded px-2 py-1.5 text-xs font-medium whitespace-nowrap transition-colors xl:px-2.5 xl:text-[13px] ${
-                  active
-                    ? "bg-[var(--navy-solid)] text-[#F5F2EB]"
-                    : "text-[var(--ink-muted)] hover:bg-[var(--surface-muted)] hover:text-[var(--ink)]"
-                }`}
-              >
-                {item.etiket}
-              </Link>
-            );
-          })}
-        </nav>
+        {/* Right Controls */}
+        <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+          <Link
+            href={`/${locale}/gizlilik`}
+            className={`hidden items-center rounded border px-2.5 py-1.5 text-xs font-medium transition-colors md:inline-flex ${
+              isRouteActive("/gizlilik")
+                ? "border-[var(--navy-solid)] bg-[var(--navy-solid)] text-[#F5F2EB]"
+                : "border-[var(--border)] bg-[var(--surface)] text-[var(--ink-muted)] hover:border-[var(--navy)] hover:text-[var(--ink)]"
+            }`}
+          >
+            {locale === "tr" ? "Künye & Amaç" : "About & Colophon"}
+          </Link>
 
-        {/* Controls */}
-        <div className="flex items-center gap-2">
           <Suspense
             fallback={
-              <span className="rounded border border-[var(--border)] px-2.5 py-1.5 font-mono-code text-xs">
+              <span className="inline-flex h-8 items-center rounded border border-[var(--border)] px-2.5 font-mono-code text-xs">
                 {locale === "tr" ? "TR | EN" : "EN | TR"}
               </span>
             }
@@ -142,7 +146,7 @@ export function SiteHeader({
             onClick={toggleTheme}
             aria-label={ui.theme_toggle_aria}
             title={ui.theme_toggle_aria}
-            className="inline-flex h-8 w-8 items-center justify-center rounded border border-[var(--border)] bg-[var(--surface)] text-[var(--ink)] transition-colors hover:border-[var(--navy)] hover:text-[var(--navy)] focus:outline-none focus:ring-2 focus:ring-[var(--navy)]"
+            className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded border border-[var(--border)] bg-[var(--surface)] text-[var(--ink)] transition-colors hover:border-[var(--navy)] hover:text-[var(--navy)] focus:outline-none focus:ring-2 focus:ring-[var(--navy)]"
           >
             {mounted && theme === "dark" ? (
               <Sun className="h-4 w-4" aria-hidden="true" />
@@ -156,22 +160,50 @@ export function SiteHeader({
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-expanded={mobileOpen}
             aria-label={locale === "tr" ? "Menüyü aç/kapat" : "Toggle menu"}
-            className="inline-flex h-8 w-8 items-center justify-center rounded border border-[var(--border)] bg-[var(--surface)] text-[var(--ink)] lg:hidden"
+            className="inline-flex h-8 shrink-0 items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--surface)] px-2 text-xs font-medium text-[var(--ink)] transition-colors hover:border-[var(--navy)] sm:px-2.5 lg:hidden"
           >
             {mobileOpen ? (
               <X className="h-4 w-4" aria-hidden="true" />
             ) : (
               <Menu className="h-4 w-4" aria-hidden="true" />
             )}
+            <span className="hidden min-[400px]:inline">
+              {locale === "tr" ? "Menü" : "Menu"}
+            </span>
           </button>
         </div>
+      </div>
+
+      {/* Row 2: Dedicated Clean Desktop Navigation Rail */}
+      <div className="hidden border-t border-[var(--border)]/80 bg-[var(--surface)]/80 lg:block">
+        <nav
+          aria-label={locale === "tr" ? "Ana gezinme" : "Main navigation"}
+          className="mx-auto flex max-w-6xl items-center justify-between gap-1 px-6 py-1.5"
+        >
+          {ui.nav.map((item) => {
+            const active = isRouteActive(item.yol);
+            return (
+              <Link
+                key={item.yol}
+                href={`/${locale}${item.yol}`}
+                className={`whitespace-nowrap rounded px-3 py-1.5 text-[13px] font-medium transition-colors ${
+                  active
+                    ? "bg-[var(--navy-solid)] text-[#F5F2EB]"
+                    : "text-[var(--ink-muted)] hover:bg-[var(--surface-muted)] hover:text-[var(--ink)]"
+                }`}
+              >
+                {item.etiket}
+              </Link>
+            );
+          })}
+        </nav>
       </div>
 
       {/* Mobile Nav Drawer */}
       {mobileOpen && (
         <nav
           aria-label={locale === "tr" ? "Mobil gezinme" : "Mobile navigation"}
-          className="border-t border-[var(--border)] bg-[var(--surface)] px-4 py-3 lg:hidden"
+          className="max-h-[calc(100dvh-4.25rem)] overflow-y-auto border-t border-[var(--border)] bg-[var(--surface)] px-4 py-3 shadow-lg lg:hidden"
         >
           <div className="flex flex-col gap-1">
             {ui.nav.map((item) => {
@@ -191,6 +223,36 @@ export function SiteHeader({
                 </Link>
               );
             })}
+
+            <div className="my-2 border-t border-[var(--border)]" />
+
+            <Link
+              href={`/${locale}/gizlilik`}
+              onClick={() => setMobileOpen(false)}
+              className={`rounded px-3 py-2 text-sm font-medium transition-colors ${
+                isRouteActive("/gizlilik")
+                  ? "bg-[var(--navy-solid)] text-[#F5F2EB]"
+                  : "text-[var(--ink-muted)] hover:bg-[var(--surface-muted)] hover:text-[var(--ink)]"
+              }`}
+            >
+              {locale === "tr"
+                ? "Künye, Amaç & Gizlilik"
+                : "Purpose, Colophon & Privacy"}
+            </Link>
+
+            <a
+              href={pdfHref}
+              download
+              onClick={() => setMobileOpen(false)}
+              className="mt-1 inline-flex items-center justify-center gap-2 rounded border border-[var(--navy)]/35 bg-[var(--bg)] px-3 py-2 text-xs font-medium text-[var(--navy)]"
+            >
+              <Download className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>
+                {locale === "tr"
+                  ? "Proje Sunumunu İndir (PDF · 16 Slayt)"
+                  : "Download Presentation (PDF · 16 Slides)"}
+              </span>
+            </a>
           </div>
         </nav>
       )}

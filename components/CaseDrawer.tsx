@@ -17,8 +17,10 @@ import {
   UserCheck,
   UserX,
   X,
+  ZoomIn,
 } from "lucide-react";
 import { useCaseDrawer } from "./CaseDrawerContext";
+import { useImageLightbox } from "./ImageLightboxContext";
 import {
   getCaseMedia,
   getOpenArchiveLinks,
@@ -40,6 +42,7 @@ export function CaseDrawer() {
     golgeArsiv,
     etikCizelge,
   } = useCaseDrawer();
+  const { openLightbox } = useImageLightbox();
   const [activeTab, setActiveTab] = useState<TabKey>("iktidar");
   const closeButtonRef = useRef<HTMLButtonElement | null>(null);
   const scrollContainerRef = useRef<HTMLDivElement | null>(null);
@@ -143,8 +146,10 @@ export function CaseDrawer() {
         {/* Top Archive Bar */}
         <div className="flex items-center justify-between gap-2 border-b border-[var(--border)] bg-[var(--surface)] px-4 py-3 sm:px-7">
           <div className="flex min-w-0 flex-wrap items-center gap-2">
-            <span className="truncate font-mono-code text-[11px] uppercase tracking-wider text-[var(--ink-muted)]">
-              {activeCase.id}
+            <span className="font-mono-code text-[11px] font-medium uppercase tracking-wider text-[var(--ink-muted)]">
+              {locale === "tr"
+                ? `DOSYA #${String(currentIdx + 1).padStart(2, "0")} / ${sortedCases.length}`
+                : `DOSSIER #${String(currentIdx + 1).padStart(2, "0")} / ${sortedCases.length}`}
             </span>
             <span className="hidden text-[var(--border)] sm:inline">•</span>
             <span className="inline-flex items-center gap-1 rounded border border-[var(--archive-blue)]/40 bg-[var(--archive-blue)]/10 px-2 py-0.5 font-mono-code text-[11px] font-medium text-[var(--archive-blue)]">
@@ -206,13 +211,35 @@ export function CaseDrawer() {
           {/* Verified Archival Visual Plate (when available) */}
           {media && (
             <figure className="mt-5 overflow-hidden rounded-md border border-[var(--border)] bg-[var(--surface)]">
-              <div className="max-h-60 w-full overflow-hidden bg-[var(--surface-muted)]">
+              <button
+                type="button"
+                onClick={() =>
+                  openLightbox({
+                    src: media.src,
+                    alt: media.caption[locale],
+                    caption: media.caption[locale],
+                    source: media.source,
+                    year: media.year,
+                    license: media.license,
+                  })
+                }
+                aria-label={
+                  locale === "tr"
+                    ? `${media.caption[locale]} — Tam boyutta büyüt`
+                    : `${media.caption[locale]} — Enlarge image`
+                }
+                className="group relative flex w-full cursor-zoom-in items-center justify-center bg-[#EFEBE2] p-2.5 sm:p-4 dark:bg-[#1E1D1A] focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[var(--navy)]"
+              >
                 <img
                   src={media.src}
                   alt={media.caption[locale]}
-                  className="h-full max-h-60 w-full object-cover"
+                  className="max-h-72 w-auto max-w-full rounded-sm object-contain transition-transform duration-200 group-hover:scale-[1.01] sm:max-h-80"
                 />
-              </div>
+                <span className="absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 rounded bg-[#141311]/80 px-2.5 py-1 font-mono-code text-[10px] font-medium text-[#F5F2EB] transition-colors group-hover:bg-[#13294B]">
+                  <ZoomIn className="h-3 w-3" aria-hidden="true" />
+                  <span>{locale === "tr" ? "Büyüt" : "Enlarge"}</span>
+                </span>
+              </button>
               <figcaption className="space-y-1 border-t border-[var(--border)] p-3 text-xs">
                 <p className="leading-relaxed text-[var(--ink)]">
                   {media.caption[locale]}
@@ -645,6 +672,7 @@ export function CaseDrawer() {
               <ArrowLeft className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
               <span className="truncate">
                 {locale === "tr" ? "Önceki: " : "Prev: "}
+                <span className="hidden sm:inline">{prevCase.baslik} · </span>
                 {prevCase.donem}
               </span>
             </button>
@@ -660,6 +688,7 @@ export function CaseDrawer() {
             >
               <span className="truncate">
                 {locale === "tr" ? "Sonraki: " : "Next: "}
+                <span className="hidden sm:inline">{nextCase.baslik} · </span>
                 {nextCase.donem}
               </span>
               <ArrowRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />

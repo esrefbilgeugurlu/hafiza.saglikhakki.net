@@ -87,6 +87,28 @@ export function SiteFooter({
           </div>
         </div>
 
+        {/* Quick Gallery Links */}
+        <nav
+          aria-label={locale === "tr" ? "Alt gezinme" : "Footer navigation"}
+          className="flex flex-wrap gap-x-4 gap-y-2 border-b border-[var(--border)] py-4 text-xs text-[var(--ink-muted)]"
+        >
+          {ui.nav.map((item) => (
+            <Link
+              key={item.yol}
+              href={`/${locale}${item.yol}`}
+              className="hover:text-[var(--navy)] hover:underline"
+            >
+              {item.etiket}
+            </Link>
+          ))}
+          <Link
+            href={`/${locale}/gizlilik`}
+            className="hover:text-[var(--navy)] hover:underline"
+          >
+            {ui.labels.colophon_link}
+          </Link>
+        </nav>
+
         {/* Disclaimer & Metadata Row */}
         <div className="mt-6 grid gap-6 md:grid-cols-3 md:items-start">
           <p className="text-xs leading-relaxed text-[var(--ink-muted)] md:col-span-2">

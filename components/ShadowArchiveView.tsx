@@ -1,10 +1,11 @@
 "use client";
 
 import React, { useState } from "react";
-import { ArrowUpRight, FileText, Frame, UserCheck } from "lucide-react";
+import { ArrowUpRight, FileText, Frame, UserCheck, ZoomIn } from "lucide-react";
 import type { GolgeArsivVerisi, Locale } from "@/types/archive";
 import { getShadowMedia, type UiStrings } from "@/lib/archive-data";
 import { useCaseDrawer } from "./CaseDrawerContext";
+import { useImageLightbox } from "./ImageLightboxContext";
 
 type ShadowTab = "reclaimed" | "silence";
 
@@ -18,6 +19,7 @@ export function ShadowArchiveView({
   ui: UiStrings;
 }) {
   const { openCase } = useCaseDrawer();
+  const { openLightbox } = useImageLightbox();
   const [tab, setTab] = useState<ShadowTab>("reclaimed");
 
   return (
@@ -85,11 +87,35 @@ export function ShadowArchiveView({
 
                   {media && (
                     <figure className="mt-4 overflow-hidden rounded border border-[var(--border)] bg-[var(--bg)]">
-                      <img
-                        src={media.src}
-                        alt={media.caption[locale]}
-                        className="h-44 w-full object-cover object-top"
-                      />
+                      <button
+                        type="button"
+                        onClick={() =>
+                          openLightbox({
+                            src: media.src,
+                            alt: media.caption[locale],
+                            caption: media.caption[locale],
+                            source: media.source,
+                            year: media.year,
+                            license: media.license,
+                          })
+                        }
+                        aria-label={
+                          locale === "tr"
+                            ? `${media.caption[locale]} — Tam boyutta büyüt`
+                            : `${media.caption[locale]} — Enlarge image`
+                        }
+                        className="group relative flex w-full cursor-zoom-in items-center justify-center bg-[#EFEBE2] p-2.5 dark:bg-[#1E1D1A] focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[var(--navy)]"
+                      >
+                        <img
+                          src={media.src}
+                          alt={media.caption[locale]}
+                          className="mx-auto max-h-56 w-auto max-w-full rounded-sm object-contain transition-transform duration-200 group-hover:scale-[1.01]"
+                        />
+                        <span className="absolute bottom-2 right-2 inline-flex items-center gap-1 rounded bg-[#141311]/75 px-2 py-0.5 font-mono-code text-[10px] text-[#F5F2EB] transition-colors group-hover:bg-[#13294B]">
+                          <ZoomIn className="h-3 w-3" aria-hidden="true" />
+                          <span>{locale === "tr" ? "Büyüt" : "Zoom"}</span>
+                        </span>
+                      </button>
                       <figcaption className="border-t border-[var(--border)] px-3 py-1.5 font-mono-code text-[10px] text-[var(--ink-muted)]">
                         {media.caption[locale]} ({media.source})
                       </figcaption>

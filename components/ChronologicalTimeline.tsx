@@ -4,6 +4,7 @@ import React, { useMemo, useState } from "react";
 import { ArrowUpRight, Clock, MapPin } from "lucide-react";
 import type { Locale, Vaka } from "@/types/archive";
 import { getAllCaseMedia, type UiStrings } from "@/lib/archive-data";
+import { getMediaFraming } from "@/lib/media-framing";
 import { useCaseDrawer } from "./CaseDrawerContext";
 
 type EraKey = "ALL" | "ERA_1" | "ERA_2" | "ERA_3" | "ERA_4";
@@ -219,15 +220,23 @@ export function ChronologicalTimeline({
                     </div>
                   </div>
 
-                  {media && (
-                    <div className="h-32 w-full shrink-0 overflow-hidden rounded border border-[var(--border)] bg-[var(--bg)] sm:h-24 sm:w-36">
-                      <img
-                        src={media.src}
-                        alt={media.caption[locale]}
-                        className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
-                      />
-                    </div>
-                  )}
+                  {media && (() => {
+                    const framing = getMediaFraming(media.src);
+                    return (
+                      <div className="aspect-[16/10] w-full shrink-0 overflow-hidden rounded border border-[var(--border)] bg-[#EFEBE2] dark:bg-[#1E1D1A] sm:aspect-auto sm:h-28 sm:w-44">
+                        <img
+                          src={media.src}
+                          alt={media.caption[locale]}
+                          style={{ objectPosition: framing.focalPoint }}
+                          className={`h-full w-full transition-transform duration-300 group-hover:scale-[1.03] ${
+                            framing.cardFit === "contain"
+                              ? "object-contain p-1.5"
+                              : "object-cover"
+                          }`}
+                        />
+                      </div>
+                    );
+                  })()}
                 </div>
               </button>
             </li>

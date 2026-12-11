@@ -10,6 +10,7 @@ import {
   MapPin,
   RotateCcw,
   Search,
+  ZoomIn,
 } from "lucide-react";
 import type { Locale, Vaka } from "@/types/archive";
 import {
@@ -17,7 +18,9 @@ import {
   isSpecialTransparencyCase,
   type UiStrings,
 } from "@/lib/archive-data";
+import { getMediaFraming } from "@/lib/media-framing";
 import { useCaseDrawer } from "./CaseDrawerContext";
+import { useImageLightbox } from "./ImageLightboxContext";
 
 export function AtlasArchive({
   vakalar,
@@ -29,6 +32,7 @@ export function AtlasArchive({
   ui: UiStrings;
 }) {
   const { openCase } = useCaseDrawer();
+  const { openLightbox } = useImageLightbox();
   const [query, setQuery] = useState("");
   const [scope, setScope] = useState<string>("ALL");
   const [axis, setAxis] = useState<string>("ALL");
@@ -312,15 +316,44 @@ export function AtlasArchive({
                       <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
                     </button>
                   </div>
-                  {media && (
-                    <div className="h-36 w-full shrink-0 overflow-hidden rounded border border-[var(--border)] bg-[var(--bg)] sm:h-28 sm:w-40">
-                      <img
-                        src={media.src}
-                        alt={media.caption[locale]}
-                        className="h-full w-full object-cover"
-                      />
-                    </div>
-                  )}
+                  {media && (() => {
+                    const framing = getMediaFraming(media.src);
+                    return (
+                      <button
+                        type="button"
+                        onClick={() =>
+                          openLightbox({
+                            src: media.src,
+                            alt: media.caption[locale],
+                            caption: media.caption[locale],
+                            source: media.source,
+                            year: media.year,
+                            license: media.license,
+                          })
+                        }
+                        aria-label={
+                          locale === "tr"
+                            ? `${media.caption[locale]} — Tam boyutta büyüt`
+                            : `${media.caption[locale]} — Enlarge image`
+                        }
+                        className="group relative aspect-[16/10] w-full shrink-0 cursor-zoom-in overflow-hidden rounded border border-[var(--border)] bg-[#EFEBE2] dark:bg-[#1E1D1A] sm:aspect-auto sm:h-28 sm:w-44 focus:outline-none focus:ring-2 focus:ring-[var(--navy)]"
+                      >
+                        <img
+                          src={media.src}
+                          alt={media.caption[locale]}
+                          style={{ objectPosition: framing.focalPoint }}
+                          className={`h-full w-full transition-transform duration-300 group-hover:scale-[1.03] ${
+                            framing.cardFit === "contain"
+                              ? "object-contain p-1.5"
+                              : "object-cover"
+                          }`}
+                        />
+                        <span className="absolute bottom-1.5 right-1.5 inline-flex items-center gap-1 rounded bg-[#141311]/75 px-1.5 py-0.5 font-mono-code text-[10px] text-[#F5F2EB]">
+                          <ZoomIn className="h-2.5 w-2.5" aria-hidden="true" />
+                        </span>
+                      </button>
+                    );
+                  })()}
                 </article>
               </li>
             );
@@ -337,18 +370,48 @@ export function AtlasArchive({
                 className="flex flex-col justify-between overflow-hidden rounded-md border border-[var(--border)] bg-[var(--surface)] transition-colors hover:border-[var(--navy)]"
               >
                 <div>
-                  {media && (
-                    <div className="relative h-40 w-full overflow-hidden border-b border-[var(--border)] bg-[var(--surface-muted)]">
-                      <img
-                        src={media.src}
-                        alt={media.caption[locale]}
-                        className="h-full w-full object-cover"
-                      />
-                      <span className="absolute bottom-2 right-2 rounded bg-[#141311]/75 px-2 py-0.5 font-mono-code text-[10px] text-[#F5F2EB]">
-                        {media.year}
-                      </span>
-                    </div>
-                  )}
+                  {media && (() => {
+                    const framing = getMediaFraming(media.src);
+                    return (
+                      <button
+                        type="button"
+                        onClick={() =>
+                          openLightbox({
+                            src: media.src,
+                            alt: media.caption[locale],
+                            caption: media.caption[locale],
+                            source: media.source,
+                            year: media.year,
+                            license: media.license,
+                          })
+                        }
+                        aria-label={
+                          locale === "tr"
+                            ? `${media.caption[locale]} — Tam boyutta büyüt`
+                            : `${media.caption[locale]} — Enlarge image`
+                        }
+                        className="group relative block aspect-[16/10] w-full cursor-zoom-in overflow-hidden border-b border-[var(--border)] bg-[#EFEBE2] dark:bg-[#1E1D1A] focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[var(--navy)]"
+                      >
+                        <img
+                          src={media.src}
+                          alt={media.caption[locale]}
+                          style={{ objectPosition: framing.focalPoint }}
+                          className={`h-full w-full transition-transform duration-300 group-hover:scale-[1.02] ${
+                            framing.cardFit === "contain"
+                              ? "object-contain p-2"
+                              : "object-cover"
+                          }`}
+                        />
+                        <span className="absolute bottom-2 left-2 rounded bg-[#141311]/75 px-2 py-0.5 font-mono-code text-[10px] text-[#F5F2EB]">
+                          {media.year}
+                        </span>
+                        <span className="absolute bottom-2 right-2 inline-flex items-center gap-1 rounded bg-[#141311]/75 px-2 py-0.5 font-mono-code text-[10px] text-[#F5F2EB] transition-colors group-hover:bg-[#13294B]">
+                          <ZoomIn className="h-3 w-3" aria-hidden="true" />
+                          <span>{locale === "tr" ? "Büyüt" : "Zoom"}</span>
+                        </span>
+                      </button>
+                    );
+                  })()}
 
                   <div className="p-5 sm:p-6">
                     <div className="flex flex-wrap items-center justify-between gap-2 font-mono-code text-[11px]">

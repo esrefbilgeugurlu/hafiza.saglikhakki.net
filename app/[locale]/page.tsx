@@ -7,10 +7,10 @@ import {
   ArrowRight,
   BookOpen,
   Compass,
-  Download,
   Frame,
   Presentation,
   Scale,
+  ShieldCheck,
 } from "lucide-react";
 import { buildLocaleMetadata } from "@/config/seo-next-metadata";
 import {
@@ -99,6 +99,26 @@ export default async function HomePage({
           ? `1947 Nürnberg Kodu'ndan 2023 klinik formül reformlarına ${etik.length} etik ve hukuki dönüm noktası.`
           : `${etik.length} bioethical and legal turning points from the 1947 Nuremberg Code to 2023 race-neutral clinical formulas.`,
     },
+    {
+      href: `/${locale}/gelecek`,
+      icon: <ShieldCheck className="h-5 w-5 text-[var(--green)]" aria-hidden="true" />,
+      badge: locale === "tr" ? "5 Soru" : "5 Questions",
+      title: locale === "tr" ? "Adil Tıp & 5 Onam Sorusu" : "Equitable Medicine & Consent",
+      desc:
+        locale === "tr"
+          ? "Çok paydaşlı çözüm gündemi ve gençler ile hastalar için yazdırılabilir 5 soruluk Aydınlatılmış Onam cep kartı."
+          : "Multi-stakeholder equity agenda and printable 5-question Informed Consent pocket card for youth and patients.",
+    },
+    {
+      href: `/${locale}/sunum`,
+      icon: <Presentation className="h-5 w-5 text-[var(--navy)]" aria-hidden="true" />,
+      badge: locale === "tr" ? `${sunum.slaytlar.length} Slayt · PDF` : `${sunum.slaytlar.length} Slides · PDF`,
+      title: locale === "tr" ? "Proje Sunumu & PDF Paketi" : "Project Deck & PDF Briefing",
+      desc:
+        locale === "tr"
+          ? "Atölye, ders ve sivil toplum sunumları için 16 slaytlık etkileşimli Türkçe ve İngilizce sunumu inceleyin veya PDF indirin."
+          : "Explore or download the 16-slide bilingual TR & EN PDF presentation decks built for workshops and briefings.",
+    },
   ];
 
   return (
@@ -133,44 +153,58 @@ export default async function HomePage({
                   : "Memory against erasure and coercion—for more trustworthy science."}
               </p>
               <p className="mt-1.5 text-sm leading-relaxed text-[var(--ink-muted)] sm:text-[15px]">
-                {gelecek.manifesto_ozet}
+                {locale === "tr"
+                  ? "Antik Çağ'dan 21. yüzyıla, küresel tıp tarihinden Osmanlı ve Türkiye arşivlerine uzanan 34 belgeli vakayla; tıbbi bilgi üretilirken kimin rızasının çiğnendiğini, kimin adının silindiğini ve bugünün hasta haklarının nasıl kazanıldığını kayıt altına alır. Bilime veya aşıya karşı değil; kimsenin 'gözden çıkarılabilir' sayılmadığı, şeffaf ve kapsayıcı bir sağlık hakkı için hafızanın yanındadır."
+                  : "Across 34 documented cases spanning Antiquity to the 21st century—bridging global medical history with Ottoman and Turkish archives—this space records whose consent was bypassed, whose names were erased, and how patient rights were won. Not against science or vaccines, it stands with memory for transparent, inclusive healthcare where no body is expendable."}
               </p>
             </div>
 
-            {/* Archive Metrics */}
+            {/* Clickable Archive Metrics */}
             <div className="grid grid-cols-2 gap-3 border-y border-[var(--border)] py-4 sm:grid-cols-4">
-              <div>
-                <div className="font-mono-code text-2xl font-semibold text-[var(--navy)]">
+              <Link
+                href={`/${locale}/atlas`}
+                className="group rounded p-1.5 -m-1.5 transition-colors hover:bg-[var(--bg)]"
+              >
+                <div className="font-mono-code text-2xl font-semibold text-[var(--navy)] group-hover:underline">
                   {vakalar.length}
                 </div>
                 <div className="text-xs text-[var(--ink-muted)]">
                   {locale === "tr" ? "Doğrulanmış Vaka" : "Verified Cases"}
                 </div>
-              </div>
-              <div>
-                <div className="font-mono-code text-2xl font-semibold text-[var(--burgundy)]">
+              </Link>
+              <Link
+                href={`/${locale}/nesneler`}
+                className="group rounded p-1.5 -m-1.5 transition-colors hover:bg-[var(--bg)]"
+              >
+                <div className="font-mono-code text-2xl font-semibold text-[var(--burgundy)] group-hover:underline">
                   {nesneler.length}
                 </div>
                 <div className="text-xs text-[var(--ink-muted)]">
                   {locale === "tr" ? "Tıbbi Nesne" : "Medical Objects"}
                 </div>
-              </div>
-              <div>
-                <div className="font-mono-code text-2xl font-semibold text-[var(--ink)]">
+              </Link>
+              <Link
+                href={`/${locale}/golge-arsiv`}
+                className="group rounded p-1.5 -m-1.5 transition-colors hover:bg-[var(--bg)]"
+              >
+                <div className="font-mono-code text-2xl font-semibold text-[var(--ink)] group-hover:underline">
                   {golge.ismi_geri_verilenler.length} + {golge.arsivsel_sessizlik.length}
                 </div>
                 <div className="text-xs text-[var(--ink-muted)]">
                   {locale === "tr" ? "Gölge Arşiv" : "Shadow Archive"}
                 </div>
-              </div>
-              <div>
-                <div className="font-mono-code text-2xl font-semibold text-[var(--green)]">
+              </Link>
+              <Link
+                href={`/${locale}/direnis`}
+                className="group rounded p-1.5 -m-1.5 transition-colors hover:bg-[var(--bg)]"
+              >
+                <div className="font-mono-code text-2xl font-semibold text-[var(--green)] group-hover:underline">
                   {etik.length}
                 </div>
                 <div className="text-xs text-[var(--ink-muted)]">
                   {locale === "tr" ? "Etik Dönüm Noktası" : "Ethics Milestones"}
                 </div>
-              </div>
+              </Link>
             </div>
 
             {/* Hero CTAs */}
@@ -223,72 +257,12 @@ export default async function HomePage({
         </div>
       </section>
 
-      {/* Promoted Main Message & 4-Question Conceptual Bridge */}
-      <MainMessageManifesto
-        gelecek={gelecek}
-        locale={locale}
-        caseCount={vakalar.length}
-      />
-
-      {/* At-a-Glance Interactive Chronological Timeline */}
-      <ChronologicalTimeline vakalar={vakalar} locale={locale} ui={ui} />
-
-      {/* 5-Scene Scrollytelling */}
-      <HomeScrollytelling
-        scenes={editoryal.ana_sayfa_scrollytelling}
-        locale={locale}
-      />
-
-      {/* Presentation Deck Showcase Strip */}
-      <section className="rounded-lg border border-[var(--border)] bg-[var(--surface)] p-6 sm:p-8">
-        <div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
-          <div className="max-w-2xl space-y-2">
-            <span className="font-mono-code text-xs uppercase tracking-wider text-[var(--burgundy)]">
-              {locale === "tr"
-                ? `BRİFİNG & ATÖLYE PAKETİ · ${sunum.slaytlar.length} SLAYT`
-                : `BRIEFING & WORKSHOP DECK · ${sunum.slaytlar.length} SLIDES`}
-            </span>
-            <h2 className="font-serif-display text-2xl font-semibold text-[var(--ink)] sm:text-3xl">
-              {sunum.baslik}
-            </h2>
-            <p className="text-sm leading-relaxed text-[var(--ink-muted)]">
-              {sunum.alt_baslik}
-            </p>
-          </div>
-
-          <div className="flex flex-wrap items-center gap-2.5">
-            <Link
-              href={`/${locale}/sunum`}
-              className="inline-flex items-center gap-2 rounded bg-[var(--navy-solid)] px-4 py-2.5 text-sm font-medium text-[#F5F2EB] transition-opacity hover:opacity-90"
-            >
-              <Presentation className="h-4 w-4" aria-hidden="true" />
-              <span>
-                {locale === "tr" ? "Sunumu İncele" : "Explore Presentation"}
-              </span>
-            </Link>
-
-            <a
-              href={sunum.pdf_url}
-              download
-              className="inline-flex items-center gap-2 rounded border border-[var(--border)] bg-[var(--bg)] px-4 py-2.5 text-sm font-medium text-[var(--ink)] transition-colors hover:border-[var(--navy)] hover:text-[var(--navy)]"
-            >
-              <Download className="h-4 w-4" aria-hidden="true" />
-              <span>
-                {locale === "tr"
-                  ? "PDF İndir (TR)"
-                  : "Download PDF (EN)"}
-              </span>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      {/* 4 Core Pillars */}
-      <section className="border-t border-[var(--border)] pt-12">
-        <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
+      {/* Section 2: Exhibition Galleries & Modules Grid */}
+      <section className="space-y-6">
+        <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <span className="font-mono-code text-xs uppercase tracking-wider text-[var(--navy)]">
-              {locale === "tr" ? "DÖRT TEMEL SÜTUN" : "FOUR ANALYTICAL PILLARS"}
+              {locale === "tr" ? "SERGİ HARİTASI & MODÜLLER" : "EXHIBITION MAP & MODULES"}
             </span>
             <h2 className="mt-1 font-serif-display text-3xl font-semibold text-[var(--ink)]">
               {locale === "tr" ? "Sergi Odaları" : "Exhibition Galleries"}
@@ -305,21 +279,21 @@ export default async function HomePage({
           </Link>
         </div>
 
-        <div className="grid gap-5 md:grid-cols-2">
+        <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {pillars.map((p) => (
             <Link
               key={p.href}
               href={p.href}
-              className="group flex flex-col justify-between rounded-md border border-[var(--border)] bg-[var(--surface)] p-6 transition-colors hover:border-[var(--navy)]"
+              className="group flex flex-col justify-between rounded-md border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-6 transition-colors hover:border-[var(--navy)]"
             >
               <div>
-                <div className="flex items-center justify-between">
+                <div className="flex items-center justify-between gap-2">
                   {p.icon}
                   <span className="rounded bg-[var(--surface-muted)] px-2.5 py-0.5 font-mono-code text-xs font-semibold text-[var(--ink)]">
                     {p.badge}
                   </span>
                 </div>
-                <h3 className="mt-4 font-serif-display text-2xl font-semibold text-[var(--ink)] group-hover:text-[var(--navy)]">
+                <h3 className="mt-4 font-serif-display text-xl font-semibold leading-snug text-[var(--ink)] group-hover:text-[var(--navy)]">
                   {p.title}
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-[var(--ink-muted)]">
@@ -338,6 +312,22 @@ export default async function HomePage({
           ))}
         </div>
       </section>
+
+      {/* Section 3: Promoted Main Message & 4-Question Conceptual Bridge */}
+      <MainMessageManifesto
+        gelecek={gelecek}
+        locale={locale}
+        caseCount={vakalar.length}
+      />
+
+      {/* Section 4: 5-Scene Curatorial Scrollytelling */}
+      <HomeScrollytelling
+        scenes={editoryal.ana_sayfa_scrollytelling}
+        locale={locale}
+      />
+
+      {/* Section 5: At-a-Glance Interactive Chronological Timeline */}
+      <ChronologicalTimeline vakalar={vakalar} locale={locale} ui={ui} />
     </div>
   );
 }

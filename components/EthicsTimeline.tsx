@@ -1,10 +1,12 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
-import { ArrowUpRight, BookMarked } from "lucide-react";
+import { ArrowUpRight, BookMarked, ZoomIn } from "lucide-react";
 import type { EtikBelge, Locale, Vaka } from "@/types/archive";
 import { getMilestoneMedia, type UiStrings } from "@/lib/archive-data";
+import { getMediaFraming } from "@/lib/media-framing";
 import { useCaseDrawer } from "./CaseDrawerContext";
+import { useImageLightbox } from "./ImageLightboxContext";
 
 export function EthicsTimeline({
   milestones,
@@ -18,6 +20,7 @@ export function EthicsTimeline({
   ui: UiStrings;
 }) {
   const { openCase } = useCaseDrawer();
+  const { openLightbox } = useImageLightbox();
   const [category, setCategory] = useState<string>("ALL");
 
   const categories = useMemo(
@@ -100,18 +103,50 @@ export function EthicsTimeline({
                     </p>
                   </div>
 
-                  {media && (
-                    <figure className="w-full shrink-0 overflow-hidden rounded border border-[var(--border)] bg-[var(--bg)] sm:w-56">
-                      <img
-                        src={media.src}
-                        alt={media.caption[locale]}
-                        className="h-32 w-full object-cover object-top"
-                      />
-                      <figcaption className="border-t border-[var(--border)] px-2.5 py-1 font-mono-code text-[10px] text-[var(--ink-muted)]">
-                        {media.year} · {media.source}
-                      </figcaption>
-                    </figure>
-                  )}
+                  {media && (() => {
+                    const framing = getMediaFraming(media.src);
+                    return (
+                      <figure className="w-full shrink-0 overflow-hidden rounded border border-[var(--border)] bg-[var(--bg)] sm:w-60">
+                        <button
+                          type="button"
+                          onClick={() =>
+                            openLightbox({
+                              src: media.src,
+                              alt: media.caption[locale],
+                              caption: media.caption[locale],
+                              source: media.source,
+                              year: media.year,
+                              license: media.license,
+                            })
+                          }
+                          aria-label={
+                            locale === "tr"
+                              ? `${media.caption[locale]} — Tam boyutta büyüt`
+                              : `${media.caption[locale]} — Enlarge image`
+                          }
+                          className="group relative block aspect-[16/10] w-full cursor-zoom-in overflow-hidden bg-[#EFEBE2] dark:bg-[#1E1D1A] focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[var(--navy)]"
+                        >
+                          <img
+                            src={media.src}
+                            alt={media.caption[locale]}
+                            style={{ objectPosition: framing.focalPoint }}
+                            className={`h-full w-full transition-transform duration-200 group-hover:scale-[1.02] ${
+                              framing.cardFit === "contain"
+                                ? "object-contain p-1.5"
+                                : "object-cover"
+                            }`}
+                          />
+                          <span className="absolute bottom-1.5 right-1.5 inline-flex items-center gap-1 rounded bg-[#141311]/75 px-1.5 py-0.5 font-mono-code text-[10px] text-[#F5F2EB]">
+                            <ZoomIn className="h-2.5 w-2.5" aria-hidden="true" />
+                            <span>{locale === "tr" ? "Büyüt" : "Zoom"}</span>
+                          </span>
+                        </button>
+                        <figcaption className="border-t border-[var(--border)] px-2.5 py-1 font-mono-code text-[10px] text-[var(--ink-muted)]">
+                          {media.year} · {media.source}
+                        </figcaption>
+                      </figure>
+                    );
+                  })()}
                 </div>
 
                 <div className="mt-5 grid gap-4 md:grid-cols-3">

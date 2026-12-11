@@ -56,9 +56,9 @@ export function HomeScrollytelling({
       className="mt-14 border-t border-[var(--border)] pt-12"
     >
       <div className="grid gap-10 lg:grid-cols-12">
-        {/* Sticky Chapter Rail */}
-        <div className="lg:col-span-5">
-          <div className="lg:sticky lg:top-24 rounded-md border border-[var(--border)] bg-[var(--surface)] p-6">
+        {/* Sticky Chapter Rail (Desktop Only to avoid mobile Scene 01 duplication) */}
+        <div className="hidden lg:block lg:col-span-5">
+          <div className="lg:sticky lg:top-28 rounded-md border border-[var(--border)] bg-[var(--surface)] p-6">
             <div className="flex items-center justify-between font-mono-code text-[11px] uppercase tracking-wider text-[var(--ink-muted)]">
               <span>
                 {locale === "tr" ? "SERGİ SAHNELERİ" : "EXHIBITION SCENES"}
@@ -104,6 +104,30 @@ export function HomeScrollytelling({
 
         {/* Scrolling Narrative Panels */}
         <div className="space-y-6 lg:col-span-7">
+          {/* Compact Mobile Chapter Jump Bar */}
+          <div className="flex flex-wrap items-center gap-1.5 lg:hidden">
+            <span className="mr-1 font-mono-code text-[11px] uppercase tracking-wider text-[var(--ink-muted)]">
+              {locale === "tr" ? "Bölümler:" : "Chapters:"}
+            </span>
+            {scenes.map((scene) => {
+              const isActive = scene.sahne === activeScene;
+              return (
+                <button
+                  key={scene.sahne}
+                  type="button"
+                  onClick={() => scrollToScene(scene.sahne)}
+                  className={`rounded border px-2.5 py-1 font-mono-code text-[11px] transition-colors ${
+                    isActive
+                      ? "border-[var(--navy)] bg-[var(--navy-solid)] text-[#F5F2EB]"
+                      : "border-[var(--border)] bg-[var(--surface)] text-[var(--ink-muted)]"
+                  }`}
+                >
+                  {String(scene.sahne).padStart(2, "0")} · {scene.etiket}
+                </button>
+              );
+            })}
+          </div>
+
           {scenes.map((scene, idx) => {
             const isActive = scene.sahne === activeScene;
             return (
