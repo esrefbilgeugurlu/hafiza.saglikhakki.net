@@ -527,7 +527,7 @@ export function CaseDrawer() {
                     >
                       {locale === "tr"
                         ? `Tüm ${etikCizelge.length} Etik Dönüm Noktasını incele →`
-                        : `Explore all ${etikCizelge.length} Bioethics Milestones →"}
+                        : `Explore all ${etikCizelge.length} Bioethics Milestones →`}
                     </Link>
                   </div>
                 )}
