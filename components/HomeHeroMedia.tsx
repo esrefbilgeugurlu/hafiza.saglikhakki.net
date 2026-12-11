@@ -22,6 +22,13 @@ const FEATURED_CLIPS: FeaturedClip[] = [
     titleEn: "Dr. Safiye Ali — Süt Damlası",
   },
   {
+    caseId: "cuzzam-damgalamasi-ve-turkan-saylan-1976",
+    src: "/archive-media/turkan-saylan-portrait.jpg",
+    year: "1976",
+    titleTr: "Prof. Dr. Türkan Saylan",
+    titleEn: "Prof. Dr. Türkan Saylan",
+  },
+  {
     caseId: "talidomid-ve-frances-kelsey-1957",
     src: "/archive-media/frances-kelsey-fda-1962.jpg",
     year: "1962",
@@ -61,24 +68,24 @@ export function HomeHeroMedia({ locale }: { locale: Locale }) {
               ? "Hukuk · Arşiv · Adsızlık · Bilim"
               : "Law · Archive · Erasure · Science"}
           </span>
-          <span>MÖ 1750 — 2023</span>
+          <span>{locale === "tr" ? "MÖ 1750 — Günümüz" : "1750 BCE — Present"}</span>
         </figcaption>
       </figure>
 
-      {/* 3 Clickable Archival Document Thumbnails */}
-      <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-3">
+      {/* 4 Clickable Archival Document Thumbnails */}
+      <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
         {FEATURED_CLIPS.map((clip) => (
           <button
             key={clip.caseId}
             type="button"
             onClick={() => openCase(clip.caseId)}
-            className="group flex items-center gap-2.5 rounded border border-[var(--border)] bg-[var(--bg)] p-2 text-left transition-colors hover:border-[var(--navy)] sm:flex-col sm:items-stretch"
+            className="group flex items-center gap-2.5 rounded border border-[var(--border)] bg-[var(--bg)] p-2 text-left transition-colors hover:border-[var(--navy)]"
           >
-            <div className="h-14 w-20 shrink-0 overflow-hidden rounded-sm border border-[var(--border)] bg-[var(--surface-muted)] sm:h-20 sm:w-full">
+            <div className="h-14 w-16 shrink-0 overflow-hidden rounded-sm border border-[var(--border)] bg-[var(--surface-muted)]">
               <img
                 src={clip.src}
                 alt={locale === "tr" ? clip.titleTr : clip.titleEn}
-                className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                className="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.03]"
               />
             </div>
             <div className="min-w-0 flex-1">

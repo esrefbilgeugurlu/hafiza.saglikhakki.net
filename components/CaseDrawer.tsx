@@ -604,6 +604,31 @@ export function CaseDrawer() {
                     ))}
                   </ul>
                 </div>
+
+                {/* Main Message & Action Bridge */}
+                <div className="rounded border border-[var(--green)]/35 bg-[var(--green)]/5 p-3.5 text-xs">
+                  <div className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--green)]">
+                    {locale === "tr"
+                      ? "Hafızadan Adil Tıbba"
+                      : "From Memory to Fair Care"}
+                  </div>
+                  <p className="mt-1 leading-relaxed text-[var(--ink)]/90">
+                    {locale === "tr"
+                      ? "Bu arşiv tıbba karşı değil; rızayı, erişimi ve temsiliyet eşitliğini güçlendirmek içindir."
+                      : "This archive does not oppose medicine—it exists to strengthen informed consent, representation, and equitable care."}
+                  </p>
+                  <Link
+                    href={`/${locale}/gelecek`}
+                    onClick={closeCase}
+                    className="mt-2 inline-flex items-center gap-1 font-mono-code text-[11px] font-medium text-[var(--navy)] hover:underline"
+                  >
+                    <span>
+                      {locale === "tr"
+                        ? "Gençler İçin 5 Onam Sorusu ve Çözüm Rehberi →"
+                        : "Open 5 Informed Consent Questions & Equity Guide →"}
+                    </span>
+                  </Link>
+                </div>
               </div>
             )}
           </div>

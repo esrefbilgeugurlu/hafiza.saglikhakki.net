@@ -209,6 +209,45 @@
     ]
   },
   {
+    "id": "somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906",
+    "baslik": "Sömürge Afrikası'nda Uyku Hastalığı Kampanyaları: Atoxyl'den 'Lomidinasyon'a",
+    "donem": "1906–1954",
+    "yil_siralama": 1906,
+    "cografya": "Doğu Afrika (Victoria Gölü Sese Adaları) ve Fransız Ekvator Afrikası (Kamerun, Gabon, Kongo)",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Irkçılık ve Sömürgecilik",
+      "Savaş Esirleri ve Devlet Şiddeti",
+      "İlaç Endüstrisi ve Küresel Güney"
+    ],
+    "ozet": "Afrika uyku hastalığı (tripanosomiyazis) salgınları sırasında sömürge tıbbı yerel halklar üzerinde zorunlu ve yüksek riskli kitlesel müdahaleler yürüttü. 1906–1907'de Nobel ödüllü bakteriyolog Robert Koch, Alman Doğu Afrikası'ndaki (Victoria Gölü Sese Adaları) kamplarda arsenik türevi Atoxyl'ün yüksek dozlarını uyguladı; tedavi pek çok hastada kalıcı optik sinir hasarı ve körlüğe yol açtı. İkinci Dünya Savaşı sonrası 1948–1954 arasında Fransız sömürge sağlık ekipleri, Avrupa yurttaşlarından yazılı onay isterken Afrikalı köylere koruyucu 'mucize ilaç' iddiasıyla zorla milyonlarca Lomidine (pentamidin) enjeksiyonu yaptı; 1954'te Kamerun'un Gribi köyünde kontamine enjeksiyonlar onlarca kişinin ölümüne ve ağır kangrenlere yol açtı.",
+    "iktidar_faili_ve_mekanizma": "Alman ve Fransız sömürge yönetimlerinin askeri-tıbbi seferberlik ekipleri; sömürge tebaası için aydınlatılmış onamı yok sayan zorunlu kamp karantinaları ve toplu enjeksiyon rejimleri.",
+    "silinen_isimler": [
+      "Victoria Gölü Sese Adaları kamplarında Atoxyl nedeniyle görme yetisini kaybeden Doğu Afrikalı hastalar",
+      "1954 Gribi (Kamerun) enjeksiyon felaketinde yaşamını yitiren ve sakat kalan köylüler",
+      "Orta Afrika'da 'lomidinasyon' defterlerine yalnızca köy sayıları olarak geçirilen milyonlarca kişi"
+    ],
+    "arastirma_notu_adsizlik": "Sömürge sıhhiye raporları uygulanan enjeksiyon sayısını ve ölüm oranlarını bürokratik istatistiklerle tutarken, rızasız enjeksiyona tabi tutulan köylülerin bireysel adlarını ve tanıklıklarını nadiren kaydetti.",
+    "direnis_ve_karsi_bellek": "Orta Afrikalı toplulukların mobil sağlık ekiplerinin geldiği günlerde ormanlara çekilerek ve köyleri boşaltarak zorunlu enjeksiyonlara karşı pasif direniş örgütlemesi; 21. yüzyılda Robert Koch Enstitüsü dahil bilim kurumlarının kendi sömürgeci araştırma geçmişleriyle yüzleşmesi.",
+    "bugunku_izi": "Uluslararası salgın müdahalelerinde yerel topluluk rızası, sömürge döneminden miras kalan tıbbi güvensizliğin nedenleri (Lowes ve Montero'nun ampirik çalışmaları) ve küresel sağlıkta tepeden inmeci 'tek kurşun' teknolojizmine karşı eşit ortaklık ilkesi.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "Sömürge dönemi uyku hastalığı kampanyaları ölümcül salgınları kontrol altına alma hedefi de taşıyordu; ancak Guillaume Lachenal'in Fransız ve Kamerun arşivlerinden gösterdiği üzere Lomidine'in önleyici etkinliğine dair şüpheler ve ölümler yetkililerce yıllarca örtbas edilmiştir.",
+    "kaynaklar": [
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Guillaume Lachenal, The Lomidine Files: The Untold Story of a Medical Disaster in Colonial Africa (Johns Hopkins University Press, 2017)"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Sara Lowes & Eduardo Montero, 'The Legacy of Colonial Medicine in Central Africa', American Economic Review, 111(4), 2021, 1284-1314"
+      },
+      {
+        "tur": "Birincil Arşiv",
+        "referans": "Robert Koch-Institut Historical Archives (1906–1907 East Africa Sleeping Sickness Expedition); Wolfgang U. Eckart, Medizin und Kolonialimperialismus: Deutschland 1884-1945 (1997)"
+      }
+    ]
+  },
+  {
     "id": "osmanli-savas-esirleri-seydibesir-1914",
     "baslik": "1. Dünya Savaşı Osmanlı Esirleri: Esaret Travması ve Seydibeşir Belge Sınavı",
     "donem": "1914–1921",
@@ -866,6 +905,81 @@
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "WTO, Declaration on the TRIPS Agreement and Public Health (Doha Declaration, WT/MIN(01)/DEC/2, 2001); Treatment Action Campaign (TAC) & FDA Parallel Track Archives"
+      }
+    ]
+  },
+  {
+    "id": "silikozis-ve-kot-taslama-iscileri-2005",
+    "baslik": "Kayıt Dışı İşçi Bedeni ve Hekim Dayanışması: Kot Taşlama İşçilerinde Silikozis Mücadelesi",
+    "donem": "2005–2011 (Küresel Arka Plan: 1930–Günümüz)",
+    "yil_siralama": 2005,
+    "cografya": "İstanbul, Erzurum ve Bingöl (Türkiye)",
+    "kapsam": "Osmanlı / Türkiye",
+    "eksenler": [
+      "Sınıf Ayrımı ve Yoksulluk",
+      "Güncel Teknoloji ve Veri Önyargısı"
+    ],
+    "ozet": "Meslek hastalıkları tarihi, 1930'ların ABD Hawk's Nest tünel faciasından günümüze dek ağır toz ve kimyasal maruziyetinin yoksul ve güvencesiz işçiler üzerinde nasıl görünmez kılındığını gösterir. Türkiye'de 2000'li yıllarda küresel moda endüstrisi için merdiven altı, havalandırmasız ve kayıt dışı atölyelerde yüksek basınçlı silika kumuyla kot taşlama yapan genç erkek işçiler arasında hızla ölümcül akut silikozis salgını patlak verdi. Türk göğüs hastalıkları hekimlerinin (Dr. Metin Akgün ve ekibinin 2008 European Respiratory Journal çalışması; Prof. Dr. Zeki Kılıçaslan ve TTB) bilimsel belgelemeleri ile Kot Kumlama İşçileri Dayanışma Komitesi'nin ortak mücadelesi sonucu Türkiye, 27 Mart 2009'da dünyada kot kumlamayı yasaklayan ilk ülke oldu ve 2011'de 6111 sayılı Kanun ile sigortasız hastalara da maluliyet aylığı bağlandı.",
+    "iktidar_faili_ve_mekanizma": "Hızlı moda tedarik zincirlerinin alt işverenlik ve kayıt dışı atölye düzeni; iş sağlığı denetimi eksikliği nedeniyle ölümcül silika maruziyetinin sigortasız ve yoksul genç işçilere yüklenmesi.",
+    "silinen_isimler": [
+      "Sigortasız ve merdiven altı atölyelerde çalıştıkları için yıllarca resmi meslek hastalığı istatistiklerine girmeyen genç kot işçileri",
+      "Köylerine geri dönüp sessizce solunum yetmezliğinden yaşamını yitiren onlarca genç işçi"
+    ],
+    "arastirma_notu_adsizlik": "Çalışanların büyük bölümü sosyal güvenlik kaydı olmadan çalıştırıldığı için hastalığın erken yıllarında ne ulusal SGK meslek hastalığı kayıtlarında ne de küresel marka tedarik raporlarında görünür oldular.",
+    "direnis_ve_karsi_bellek": "Kot Kumlama İşçileri Dayanışma Komitesi ile Atatürk Üniversitesi ve İstanbul Üniversitesi hekimlerinin (Dr. Metin Akgün, Prof. Dr. Zeki Kılıçaslan, TTB) omuz omuza yürüttüğü bilimsel-hukuki savunuculuk; Sağlık Bakanlığı'nın 2009/24 sayılı Genelgesi ve 25 Şubat 2011 tarihli 6111 sayılı Kanun'da 2022 sayılı Kanun Geçici 2. madde kazanımı.",
+    "bugunku_izi": "Meslek hastalığı hekimliğinin yalnızca tanı koymak değil işçi sağlığı ve güvencesiz üretim zincirlerini görünür kılmak olduğu gerçeği; yapay taş tezgâh işçilerinde yeniden yükselen silikozise karşı küresel iş sağlığı denetimi.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "Kayıt dışı atölyelerde çalışıp tanıya ulaşamayan işçiler nedeniyle toplam etkilenen sayısı resmi SGK verilerinin üzerindedir; 6111 sayılı Kanun sigortasız işçilere gelir bağlasa da düzenlemenin meslek hastalığı tazminatı yerine 2022 sayılı muhtaçlık aylığı çerçevesinde kurulması hak savunucularınca eleştirilmeye devam etmektedir.",
+    "kaynaklar": [
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Metin Akgun et al., 'An epidemic of silicosis among former denim sandblasters', European Respiratory Journal, 32(5), 2008, 1295-1303"
+      },
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "T.C. Sağlık Bakanlığı 27.03.2009 tarihli 2009/24 sayılı Kot Kumlama Yasağı Genelgesi; 6111 sayılı Kanun (25.02.2011, RG 27857) ile 2022 sayılı Kanun Geçici Madde 2"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "David Rosner & Gerald Markowitz, Deadly Dust: Silicosis and the Politics of Occupational Disease in Twentieth-Century America (Princeton University Press, 1991)"
+      }
+    ]
+  },
+  {
+    "id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014",
+    "baslik": "Doğum Odalarında Dinlenmeyen Sesler: Obstetrik Saygısızlık ve Anne Ölümü Eşitsizliği",
+    "donem": "1847–Günümüz (Dönüm: 2014–2019)",
+    "yil_siralama": 2014,
+    "cografya": "Küresel (Viyana Tarihsel Kökeni, ABD, Latin Amerika ve Küresel Doğum Kliniği Standartları)",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Ataerkillik ve Kadın Bedeni",
+      "Irkçılık ve Sömürgecilik",
+      "Sınıf Ayrımı ve Yoksulluk"
+    ],
+    "ozet": "Doğumun hastaneleştiği 1847 Viyana Genel Hastanesi'nde Ignaz Semmelweis, erkek hekimlerin yönettiği birinci klinikte lohusa humması ölüm oranının kadın ebelerin yönettiği ikinci kliniğin yaklaşık üç katı olduğunu el yıkama deneyiyle kanıtladı ancak tıp otoritesi tarafından dışlandı. İki yüzyıl sonra bile kadınların doğum sırasında ve sonrasında acı ve belirti bildirimlerinin küçümsenmesi sürmektedir. Dünya Sağlık Örgütü 2014 bildirgesi sağlık kurumlarındaki saygısızlık ve kötü muameleyi küresel bir insan hakları sorunu ilan etti. 2019 CDC MMWR raporu ise ABD'de siyah ve yerli kadınların gebeliğe bağlı ölüm oranlarının beyaz kadınlardan sırasıyla 3,2 ve 2,3 kat yüksek olduğunu ve eğitim düzeyi yükselse dahi bu uçurumun kapanmadığını belgeledi; sağlık eşitsizliği çalışan CDC epidemiyoloğu Dr. Shalon Irving'in 2017'de doğumdan üç hafta sonra yardım çağrılarına rağmen yaşamını yitirmesi sembol vakaya dönüştü.",
+    "iktidar_faili_ve_mekanizma": "Kurumsal doğum kliniklerinde hiyerarşik hekim-hasta iletişimi, rızasız müdahaleler ve siyah, yerli veya yoksul kadınların doğum sonrası uyarı belirtilerini 'abartı' olarak geçiştiren önyargılı klinik kültür.",
+    "silinen_isimler": [
+      "1847 Viyana Genel Hastanesi Birinci Kliniği'nde önlenebilir lohusa hummasıyla ölen yoksul anneler",
+      "Dr. Shalon Irving (1980–2017, CDC epidemiyoloğu)",
+      "Doğum sırasında onaysız epizyotomi, zorbalık veya geç tanı yaşayan milyonlarca kadın"
+    ],
+    "direnis_ve_karsi_bellek": "Semmelweis'in el hijyeni kanıtıyla başlattığı kurumsal mücadele; Latin Amerika'da 'obstetrik şiddet' kavramının yasalara girmesi; Wanda Irving'in kurduğu 'Dr. Shalon's Maternal Action Project' ve DSÖ'nün 2014 'Saygılı Anne Bakımı' bildirgesi.",
+    "bugunku_izi": "Modern obstetrik ve jinekolojide bilimsel müdahaleye karşı çıkmadan hastayı merkeze alan aydınlatılmış onam, doğum sonrası uyarı işaretlerinin ciddiyetle dinlenmesi (CDC 'Hear Her' kampanyası) ve her kadının eşit yaşama hakkı.",
+    "kanit_seviyesi": "Hakemli Güncel Bilimsel Makale",
+    "belirsizlik_ve_sinir": "Kurumsal doğum bakımı anne ve bebek ölümlerini tarih boyunca dramatik biçimde azaltmıştır; bu başlık tıbbi doğum bakımını reddetmek için değil, teknik güvenliğin yanına saygılı dinleme, rıza ve ırksal/sınıfsal eşitliğin zorunlu olarak eklenmesi gerektiğini göstermek için arşivlenmiştir.",
+    "kaynaklar": [
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "World Health Organization (WHO), 'The prevention and elimination of disrespect and abuse during facility-based childbirth' (WHO/RHR/14.23, 2014)"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "E. E. Petersen et al., 'Racial/Ethnic Disparities in Pregnancy-Related Deaths — United States, 2007–2016', CDC MMWR, 68(35), 2019, 762-765"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Ignaz Semmelweis, The Etiology, Concept, and Prophylaxis of Childbed Fever (1861 / University of Wisconsin Press tercümesi, 1983); CDC 'Hear Her' Campaign & Dr. Shalon Irving Archive"
       }
     ]
   },

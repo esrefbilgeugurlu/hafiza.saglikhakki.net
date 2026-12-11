@@ -109,6 +109,39 @@ export function ObjectIllustration({ id }: { id: string }) {
         </svg>
       );
 
+    case "rahim-ici-arac-dalkon":
+      return (
+        <svg viewBox="0 0 120 90" className="h-20 w-28" fill="none" aria-hidden="true">
+          <path
+            d="M60 16 C44 16, 36 28, 36 41 C36 53, 46 60, 60 60 C74 60, 84 53, 84 41 C84 28, 76 16, 60 16 Z"
+            stroke={stroke}
+            strokeWidth="1.7"
+          />
+          <path d="M45 30 L34 26 M43 41 L32 41 M45 50 L36 54" stroke={stroke} strokeWidth="1.5" strokeLinecap="round" />
+          <path d="M75 30 L86 26 M77 41 L88 41 M75 50 L84 54" stroke={stroke} strokeWidth="1.5" strokeLinecap="round" />
+          <circle cx="60" cy="39" r="9" stroke="#2B4C6F" strokeWidth="1.4" strokeDasharray="2 2" />
+          <path d="M60 60 C60 68, 57 73, 58 80 M62 60 C62 68, 65 73, 64 80" stroke="#8C2D2D" strokeWidth="1.5" strokeLinecap="round" />
+        </svg>
+      );
+
+    case "toz-maskesi-silikozis":
+      return (
+        <svg viewBox="0 0 120 90" className="h-20 w-28" fill="none" aria-hidden="true">
+          <path
+            d="M32 42 C32 25, 88 25, 88 42 C88 60, 74 72, 60 72 C46 72, 32 60, 32 42 Z"
+            stroke={stroke}
+            strokeWidth="1.7"
+          />
+          <circle cx="60" cy="48" r="10" stroke="#2B4C6F" strokeWidth="1.5" />
+          <path d="M55 48 L65 48 M60 43 L60 53" stroke="#2B4C6F" strokeWidth="1.4" />
+          <path d="M32 36 C20 34, 18 46, 32 48 M88 36 C100 34, 102 46, 88 48" stroke={stroke} strokeWidth="1.4" strokeLinecap="round" />
+          <circle cx="24" cy="24" r="1.5" fill="#8C2D2D" />
+          <circle cx="96" cy="22" r="1.5" fill="#8C2D2D" />
+          <circle cx="20" cy="60" r="1.5" fill="#8C2D2D" />
+          <circle cx="98" cy="58" r="1.5" fill="#8C2D2D" />
+        </svg>
+      );
+
     case "yetim-ilac-flakonu":
     default:
       return (

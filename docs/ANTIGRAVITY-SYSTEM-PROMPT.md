@@ -9,8 +9,9 @@ Bu paketteki `data/`, `types/`, `config/` ve `public/` klasörleriyle birlikte G
 ### 1. İKİ DİLLİ MİMARİ (TR / EN) VE TEK GERÇEKLİK KAYNAĞI
 - **Rota Yapısı:** Tüm sayfalar `/[locale]/...` (`tr` ve `en`) altında çalışsın; kök `/` adresi otomatik olarak `/tr`'ye yönlendirsin (veya varsayılan `tr` olarak açılsın). Header'da tek tıkla çalışan **`TR | EN`** dil değiştirici bulunsun; dil değiştiğinde kullanıcı aynı sayfada ve (açıksa) aynı vaka ID'sinde kalsın.
 - **Tek Gerçeklik Kaynağı (Single Source of Truth):**
-  - Türkçe veriler: `data/tr/vakalar.json` (22 vaka), `nesneler.json` (7), `golge-arsiv.json` (8+7), `etik-cizelge.json` (13), `gelecek-rehber.json`, `editoryal-metinler.json`.
+  - Türkçe veriler: `data/tr/vakalar.json` (34 vaka), `nesneler.json` (9), `golge-arsiv.json` (14+11), `etik-cizelge.json` (20), `gelecek-rehber.json`, `editoryal-metinler.json`.
   - İngilizce veriler: `data/en/` altındaki birebir aynı ID'li 6 dosya.
+  - Görsel kayıt haritası: `data/archive-media.json` (34 vakanın tamamı için kamu malı belge veya özel müze gravürü).
   - Arayüz metinleri ve yapılandırma: `data/i18n-ui.json` ve `data/site-config.json`.
 - **Halüsinasyon Yasağı:** Kesinlikle yeni veya uydurma tarihsel vaka, isim, istatistik ya da kaynak ekleme. Tüm arayüz etiketlerini `data/i18n-ui.json`'dan oku.
 
@@ -36,11 +37,11 @@ Bu paketteki `data/`, `types/`, `config/` ve `public/` klasörleriyle birlikte G
 - `/[locale]/gizlilik` sayfasında `site-config.json`'daki çerezsiz gizlilik bildirimi ve künye (`kunye_taslak`) alanını sun.
 
 ### 5. SAYFA ROTALARI (8 ROTA × 2 DİL)
-1. `/[locale]` — 5 sahneli kaydırmalı (scrollytelling) giriş + 4 temel sütun
-2. `/[locale]/nesneler` — 7 gündelik nesnenin gizli faturası
-3. `/[locale]/golge-arsiv` — 2 sekmeli anıt: İsmi Geri Verilenler (8) + Arşivsel Sessizlik (7 boş çerçeve)
-4. `/[locale]/atlas` — 22 vakanın kronolojik, kapsam, eksen ve canlı arama filtreli arşivi
-5. `/[locale]/direnis` — 13 etik/hukuki dönüm noktası çizelgesi (`bagli_vaka_idler` ile tek tık vaka bağlantılı)
+1. `/[locale]` — Ana mesaj manifestosu, 4 temel soru, etkileşimli kronolojik zaman tüneli + 5 sahneli kaydırmalı (scrollytelling) giriş + 4 temel sütun
+2. `/[locale]/nesneler` — 9 gündelik nesnenin gizli faturası
+3. `/[locale]/golge-arsiv` — 2 sekmeli anıt: İsmi Geri Verilenler (14) + Arşivsel Sessizlik (11 boş çerçeve)
+4. `/[locale]/atlas` — 34 vakanın kronolojik, kapsam, eksen ve canlı arama filtreli arşivi
+5. `/[locale]/direnis` — 20 etik/hukuki dönüm noktası çizelgesi (`bagli_vaka_idler` ile tek tık vaka bağlantılı)
 6. `/[locale]/gelecek` — "Sömürü mü, Dışlanma mı?" köprüsü + 4 paydaşlı çözüm gündemi + Yazdırılabilir 5 Onam Sorusu kartı
-7. `/[locale]/metodoloji` — 4 metodoloji ilkesi, "Söylenti vs. Arşiv" örnekleri ve 22 vakanın tüm kaynaklarını toplayan aranabilir akademik kaynakça
-8. `/[locale]/gizlilik` — Çerezsiz gizlilik/KVKK bildirimi, açık lisans ve künye
+7. `/[locale]/metodoloji` — 4 metodoloji ilkesi, "Söylenti vs. Arşiv" örnekleri ve 34 vaka ile 20 etik dönüm noktasının tüm kaynaklarını toplayan aranabilir akademik kaynakça
+8. `/[locale]/gizlilik` — Çalışmanın amacı, çerezsiz gizlilik/KVKK bildirimi, açık lisans ve künye

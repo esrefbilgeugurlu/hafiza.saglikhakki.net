@@ -209,6 +209,45 @@
     ]
   },
   {
+    "id": "somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906",
+    "baslik": "Sleeping Sickness Campaigns in Colonial Africa: From Atoxyl to 'Lomidinization'",
+    "donem": "1906–1954",
+    "yil_siralama": 1906,
+    "cografya": "East Africa (Ssese Islands, Lake Victoria) & French Equatorial Africa (Cameroon, Gabon, Congo)",
+    "kapsam": "Global",
+    "eksenler": [
+      "Racism and Colonialism",
+      "Prisoners of War and State Violence",
+      "Pharma Industry and Global South"
+    ],
+    "ozet": "During colonial sleeping-sickness (trypanosomiasis) epidemics, European imperial medicine ran coercive, high-risk mass campaigns across Africa. In 1906–1907, Nobel laureate Robert Koch administered escalating doses of the arsenic compound Atoxyl in internment-like camps on the Ssese Islands in German East Africa, causing irreversible optic nerve damage and blindness in many patients. After WWII (1948–1954), French colonial mobile teams required written consent from Europeans while forcibly injecting millions of African villagers with Lomidine (pentamidine) as a supposed six-month 'magic-bullet' prophylactic—culminating in the 1954 Gribi disaster in Cameroon where contaminated injections caused dozens of deaths and severe gangrene.",
+    "iktidar_faili_ve_mekanizma": "German and French colonial military-medical mobilization teams using compulsory quarantine camps and non-consensual mass injection sweeps over colonized subjects.",
+    "silinen_isimler": [
+      "East African sleeping-sickness camp patients blinded by high-dose Atoxyl regimens on the Ssese Islands",
+      "Villagers killed or maimed by gangrene in the 1954 Gribi (Cameroon) Lomidine disaster",
+      "Millions recorded solely as village tallies in colonial 'lomidinization' ledgers"
+    ],
+    "arastirma_notu_adsizlik": "Colonial sanitary ledgers meticulously tallied injection counts and mortality percentages while omitting the names, consent, and testimonies of subjected villagers.",
+    "direnis_ve_karsi_bellek": "African communities organizing collective flight into forests ahead of mobile injection teams; 21st-century institutional reckonings including the Robert Koch Institute's public historical review of its 1906–1907 colonial trials.",
+    "bugunku_izi": "Why historical coercion in colonial campaigns still shapes contemporary medical trust in Central Africa (documented empirically by Lowes & Montero, 2021), underscoring community consent and equal global-health partnerships over top-down 'magic bullet' interventions.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "Colonial sleeping-sickness campaigns also sought to curb genuine fatal epidemics; however, archival work by Guillaume Lachenal demonstrates that officials covered up fatalities and continued mass Lomidine prophylaxis despite mounting evidence of ineffectiveness and toxicity.",
+    "kaynaklar": [
+      {
+        "tur": "Academic Book",
+        "referans": "Guillaume Lachenal, The Lomidine Files: The Untold Story of a Medical Disaster in Colonial Africa (Johns Hopkins University Press, 2017)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Sara Lowes & Eduardo Montero, 'The Legacy of Colonial Medicine in Central Africa', American Economic Review, 111(4), 2021, 1284-1314"
+      },
+      {
+        "tur": "Primary Archive",
+        "referans": "Robert Koch-Institut Historical Archives (1906–1907 East Africa Sleeping Sickness Expedition); Wolfgang U. Eckart, Medizin und Kolonialimperialismus (1997)"
+      }
+    ]
+  },
+  {
     "id": "osmanli-savas-esirleri-seydibesir-1914",
     "baslik": "Ottoman WWI Prisoners of War: Captivity Trauma and the Seydibeşir Archival Test",
     "donem": "1914–1921",
@@ -866,6 +905,81 @@
       {
         "tur": "Legislation / Transcript",
         "referans": "WTO, Declaration on the TRIPS Agreement and Public Health (Doha Declaration, WT/MIN(01)/DEC/2, 2001); Treatment Action Campaign (TAC) & FDA Parallel Track Archives"
+      }
+    ]
+  },
+  {
+    "id": "silikozis-ve-kot-taslama-iscileri-2005",
+    "baslik": "Uninsured Workers' Lungs and Physician Solidarity: Silicosis Among Denim Sandblasters",
+    "donem": "2005–2011 (Global Context: 1930–Present)",
+    "yil_siralama": 2005,
+    "cografya": "Istanbul, Erzurum, and Bingöl (Turkey)",
+    "kapsam": "Ottoman / Turkey",
+    "eksenler": [
+      "Class Stratification and Poverty",
+      "Contemporary Tech and Data Bias"
+    ],
+    "ozet": "From the 1930s U.S. Hawk's Nest tunnel disaster onward, occupational medicine shows how fatal dust hazards fall first on unregistered and impoverished workers. In 2000s Turkey, an acute, rapidly fatal epidemic of silicosis struck young informal workers manually sandblasting denim jeans with crystalline silica in unventilated workshops for global apparel supply chains. Clinical documentation by Turkish pulmonologists (Dr. Metin Akgün et al., European Respiratory Journal, 2008; Prof. Dr. Zeki Kılıçaslan and the Turkish Medical Association) alongside the Solidarity Committee of Denim Sandblasting Workers compelled Turkey on March 27, 2009 to become the first country to ban textile sandblasting, followed by disability pension protections for uninsured workers under Law No. 6111 in 2011.",
+    "iktidar_faili_ve_mekanizma": "Subcontracted fast-fashion supply chains relying on unregistered workshops and lack of occupational safety enforcement, shifting lethal silica exposure onto uninsured young migrants and rural workers.",
+    "silinen_isimler": [
+      "Informal young sandblasting workers omitted for years from official occupational-disease registries due to lack of social security enrollment",
+      "Rural workers who returned to their home villages in eastern Turkey and died uncounted from acute respiratory failure"
+    ],
+    "arastirma_notu_adsizlik": "Because most workshops operated informally without social-insurance registration, affected workers were initially invisible in both national SGK injury statistics and corporate supply-chain audits.",
+    "direnis_ve_karsi_bellek": "Joint advocacy by the Solidarity Committee of Denim Sandblasting Workers and chest physicians (Dr. Metin Akgün, Prof. Dr. Zeki Kılıçaslan, TTB), winning Ministry of Health Circular No. 2009/24 (March 27, 2009) and uninsured disability benefits via Law No. 6111 (Feb 25, 2011).",
+    "bugunku_izi": "Demonstrates how ethical physicians act as allies to workers by making invisible occupational hazards medically legible—an urgent lesson amid global silicosis resurgences among engineered-stone workers.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "Because informal workers often returned to rural areas without diagnosis, total prevalence exceeds official registries; advocates also continue to critique that Law No. 6111 classified benefits under Law No. 2022 means-tested assistance rather than full occupational-disease insurance.",
+    "kaynaklar": [
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Metin Akgun et al., 'An epidemic of silicosis among former denim sandblasters', European Respiratory Journal, 32(5), 2008, 1295-1303"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "Turkish Ministry of Health Circular No. 2009/24 (27 March 2009 Ban on Denim Sandblasting); Law No. 6111 (25 Feb 2011, Provisional Article 2 to Law No. 2022)"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "David Rosner & Gerald Markowitz, Deadly Dust: Silicosis and the Politics of Occupational Disease in Twentieth-Century America (Princeton University Press, 1991)"
+      }
+    ]
+  },
+  {
+    "id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014",
+    "baslik": "Unheard in the Delivery Room: Obstetric Disrespect and Maternal Mortality Disparities",
+    "donem": "1847–Present (Turning Point: 2014–2019)",
+    "yil_siralama": 2014,
+    "cografya": "Global (Historical Vienna Roots, United States, Latin America & WHO Standards)",
+    "kapsam": "Global",
+    "eksenler": [
+      "Patriarchy and Female Bodies",
+      "Racism and Colonialism",
+      "Class Stratification and Poverty"
+    ],
+    "ozet": "At Vienna General Hospital in 1847, Ignaz Semmelweis proved that maternal deaths from childbed fever in the physicians' First Clinic were nearly triple those of the midwives' Second Clinic due to unwashed hands, yet was ostracized by the medical establishment. Nearly two centuries later, ignoring or minimizing women's voices during pregnancy and birth remains fatal. The WHO's 2014 statement condemned disrespect and abuse during facility-based childbirth as a human rights violation. A 2019 CDC MMWR report documented that Black and Indigenous women in the United States died from pregnancy-related causes at 3.2 and 2.3 times the rate of white women—even with college degrees—symbolized by CDC health-equity epidemiologist Dr. Shalon Irving's 2017 postpartum death after her repeated symptom warnings were dismissed.",
+    "iktidar_faili_ve_mekanizma": "Hierarchical clinical authority, non-consensual obstetric interventions, and implicit bias leading clinicians to dismiss pain and postpartum warning signs among Black, Indigenous, and low-income mothers.",
+    "silinen_isimler": [
+      "Impoverished women who died from preventable puerperal fever in 19th-century hospital wards",
+      "Dr. Shalon Irving (1980–2017, CDC health-equity epidemiologist)",
+      "Millions of women subjected to unconsented obstetric procedures or delayed postpartum diagnosis"
+    ],
+    "direnis_ve_karsi_bellek": "Semmelweis's empirical fight for hand hygiene; legal recognition of 'obstetric violence' across Latin America; Wanda Irving's Dr. Shalon's Maternal Action Project; and WHO's 2014 Respectful Maternity Care framework.",
+    "bugunku_izi": "Pairing lifesaving clinical obstetrics with respectful listening, explicit consent, the CDC 'Hear Her' warning-sign standard, and systemic reform to close preventable racial and class gaps in maternal survival.",
+    "kanit_seviyesi": "Peer-Reviewed Scientific Study",
+    "belirsizlik_ve_sinir": "Modern hospital obstetrics dramatically lowered overall maternal mortality worldwide; archiving this issue does not oppose hospital childbirth, but insists that technical care fails when consent and attentive listening are unequally distributed.",
+    "kaynaklar": [
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "World Health Organization (WHO), 'The prevention and elimination of disrespect and abuse during facility-based childbirth' (WHO/RHR/14.23, 2014)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "E. E. Petersen et al., 'Racial/Ethnic Disparities in Pregnancy-Related Deaths — United States, 2007–2016', CDC MMWR, 68(35), 2019, 762-765"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "Ignaz Semmelweis, The Etiology, Concept, and Prophylaxis of Childbed Fever (1861 / Univ. of Wisconsin Press ed., 1983); CDC 'Hear Her' Campaign & Dr. Shalon Irving Archive"
       }
     ]
   },

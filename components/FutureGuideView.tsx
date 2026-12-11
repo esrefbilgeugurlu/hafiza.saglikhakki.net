@@ -1,7 +1,8 @@
 "use client";
 
 import React from "react";
-import { CheckCircle2, Printer, ShieldCheck } from "lucide-react";
+import { ArrowRight, CheckCircle2, Printer, ShieldCheck } from "lucide-react";
+import Link from "next/link";
 import type { GelecekRehberVerisi, Locale } from "@/types/archive";
 import type { UiStrings } from "@/lib/archive-data";
 
@@ -16,16 +17,42 @@ export function FutureGuideView({
 }) {
   return (
     <div className="space-y-12">
-      {/* Manifesto Summary */}
-      <section className="print-hide-when-card rounded-md border-l-4 border-l-[var(--navy)] border border-[var(--border)] bg-[var(--surface)] p-6 sm:p-8">
-        <div className="font-mono-code text-xs font-semibold uppercase tracking-wider text-[var(--navy)]">
-          {locale === "tr"
-            ? "BİLİM YANLISI ELEŞTİREL ÇERÇEVE"
-            : "PRO-SCIENCE CRITICAL FRAMEWORK"}
+      {/* Manifesto Summary with Bespoke Engraving */}
+      <section className="print-hide-when-card grid gap-6 rounded-md border-l-4 border-l-[var(--navy)] border border-[var(--border)] bg-[var(--surface)] p-6 sm:p-8 lg:grid-cols-12 lg:items-center">
+        <div className="lg:col-span-7">
+          <div className="font-mono-code text-xs font-semibold uppercase tracking-wider text-[var(--navy)]">
+            {locale === "tr"
+              ? "BİLİM YANLISI ELEŞTİREL ÇERÇEVE · ANA MESAJ"
+              : "PRO-SCIENCE CRITICAL FRAMEWORK · CORE MESSAGE"}
+          </div>
+          <p className="mt-3 font-serif-display text-xl leading-relaxed text-[var(--ink)] sm:text-2xl">
+            {data.manifesto_ozet}
+          </p>
+          <div className="mt-4">
+            <Link
+              href={`/${locale}/atlas`}
+              className="inline-flex items-center gap-1.5 font-mono-code text-xs font-medium text-[var(--navy)] hover:underline"
+            >
+              <span>
+                {locale === "tr"
+                  ? "Tüm vakaları Zaman & Mekân Atlası'nda incele"
+                  : "Explore all documented cases in the Atlas"}
+              </span>
+              <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </Link>
+          </div>
         </div>
-        <p className="mt-3 font-serif-display text-xl leading-relaxed text-[var(--ink)] sm:text-2xl">
-          {data.manifesto_ozet}
-        </p>
+        <figure className="overflow-hidden rounded border border-[var(--border)] bg-[#F5F2EB] lg:col-span-5">
+          <img
+            src="/archive-media/plate-main-message-bridge.png"
+            alt={
+              locale === "tr"
+                ? "Sömürü ve dışlanma hafızasından adil ve kapsayıcı tıbba köprü kuran müze gravürü"
+                : "Museum engraving bridging historical exploitation and exclusion toward inclusive healthcare"
+            }
+            className="aspect-[16/9] w-full object-cover"
+          />
+        </figure>
       </section>
 
       {/* Exploitation vs Exclusion Bridge */}

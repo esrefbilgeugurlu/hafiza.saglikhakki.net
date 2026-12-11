@@ -203,6 +203,21 @@
     "referans": "World Trade Organization, Declaration on the TRIPS Agreement and Public Health, WT/MIN(01)/DEC/2 (14 November 2001)"
   },
   {
+    "id": "turkiye-kot-kumlama-yasagi-2009",
+    "yil": 2009,
+    "donem_etiketi": "2009–2011",
+    "belge_adi": "Türkiye Kot Kumlama Yasağı Genelgesi ve 6111 Sayılı Kanun Silikozis Hakkı",
+    "kurum_veya_kaynak": "T.C. Sağlık Bakanlığı (Genelge 2009/24) ve TBMM (6111 Sayılı Kanun)",
+    "kategori": "Yerel Mevzuat / Hasta Hakları",
+    "tetikleyen_tarihsel_baglam": "Kayıt dışı tekstil atölyelerinde genç işçilerde görülen ölümcül akut silikozis salgınının hekimler (Dr. Metin Akgün, Prof. Dr. Zeki Kılıçaslan, TTB) ve Kot Kumlama İşçileri Dayanışma Komitesi tarafından belgelenmesi.",
+    "temel_kazanim": "27 Mart 2009 tarihli genelgeyle Türkiye dünyada kot ve tekstilde silika kumlamayı yasaklayan ilk ülke oldu; 25 Şubat 2011 tarihli 6111 sayılı Kanun ile sigortasız çalışan silikozis hastalarına da maluliyet aylığı ve sağlık güvencesi tanındı.",
+    "sinirlilik_ve_guncel_gerilim": "Ölümcül üretim sürecinin yasaklanmasından sonra üretimin denetimsiz başka ülkelere kayma riski sürerken, hak savunucuları bağlanan aylığın 2022 sayılı sosyal yardım yasası yerine tam meslek hastalığı sigortası statüsüne alınmasını savunmaya devam etmektedir.",
+    "bagli_vaka_idler": [
+      "silikozis-ve-kot-taslama-iscileri-2005"
+    ],
+    "referans": "T.C. Sağlık Bakanlığı Genelge 2009/24 (27.03.2009); 6111 sayılı Kanun Geçici Madde 2 (RG 25.02.2011, 27857)"
+  },
+  {
     "id": "guatemala-resmi-ozur-ve-pcsbi-2010",
     "yil": 2010,
     "donem_etiketi": "2010–2011",
@@ -231,6 +246,22 @@
       "henrietta-lacks-ve-porto-riko-hapi"
     ],
     "referans": "K. L. Hudson & F. S. Collins, 'Biospecimen policy: Family matters', Nature, 500, 2013, 141-142"
+  },
+  {
+    "id": "dso-saygili-dogum-bildirgesi-2014",
+    "yil": 2014,
+    "donem_etiketi": "2014",
+    "belge_adi": "DSÖ Saygılı Anne ve Doğum Bakımı Bildirgesi",
+    "kurum_veya_kaynak": "Dünya Sağlık Örgütü (WHO)",
+    "kategori": "Küresel Araştırma Etiği",
+    "tetikleyen_tarihsel_baglam": "Sağlık tesislerindeki doğumlar sırasında özellikle yoksul, etnik azınlık ve genç kadınların maruz kaldığı sözlü/fiziksel kötü muamele, rızasız müdahaleler ve doğum sonrası uyarı işaretlerinin görmezden gelinmesi.",
+    "temel_kazanim": "Saygılı doğum bakımını temel bir insan hakkı olarak tanımladı; her kadının şiddetten uzak, aydınlatılmış rızaya dayalı, mahremiyetine ve acı bildirimine saygı gösterilen bakım alma hakkını küresel klinik standart haline getirdi.",
+    "sinirlilik_ve_guncel_gerilim": "Klinik personel yetersizliği ve kurumsal önyargılar nedeniyle yüksek gelirli ülkelerde dahi siyah ve yerli kadınların anne ölümü oranları ortalamanın katbekat üzerinde seyretmektedir.",
+    "bagli_vaka_idler": [
+      "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014",
+      "osmanli-ebelik-ve-frengi-denetimi"
+    ],
+    "referans": "WHO, 'The prevention and elimination of disrespect and abuse during facility-based childbirth' (WHO/RHR/14.23, 2014)"
   },
   {
     "id": "malta-interseks-yasasi-2015",

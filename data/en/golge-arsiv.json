@@ -119,6 +119,26 @@
       "resmi_tarihin_golgesi": "Patients were treated as passive subjects barred from shaping clinical trial protocols or questioning patent barriers.",
       "geri_kazanilan_hafiza": "ACT UP transformed FDA trial access and patient representation, while Zackie Achmat and TAC defeated a 39-company patent lawsuit in 2001, helping win the WTO Doha Declaration.",
       "bagli_vaka_id": "hiv-aids-act-up-ve-hasta-devrimi-1987"
+    },
+    {
+      "id": "kot-iscileri-ve-hekim-dayanismasi",
+      "isim": "Denim Sandblasters & Physician Solidarity (Dr. Metin Akgün, Prof. Dr. Zeki Kılıçaslan & Workers' Committee)",
+      "rol_etiketi": "Whistleblower / Ethical Dissent",
+      "donem": "2005–2011",
+      "cografya": "Erzurum, Istanbul & Bingöl, Turkey",
+      "resmi_tarihin_golgesi": "Breathlessness among young informal textile workers went unrecorded in official occupational-injury registries and obscured behind global apparel supply chains.",
+      "geri_kazanilan_hafiza": "Turkish pulmonologists and the Workers' Solidarity Committee documented the epidemic in peer-reviewed journals and won the world's first national ban on denim sandblasting (2009) plus uninsured disability benefits (2011).",
+      "bagli_vaka_id": "silikozis-ve-kot-taslama-iscileri-2005"
+    },
+    {
+      "id": "dr-shalon-irving",
+      "isim": "Dr. Shalon Irving",
+      "rol_etiketi": "Bore the Cost / Witness",
+      "donem": "1980–2017",
+      "cografya": "Atlanta, Georgia, United States",
+      "resmi_tarihin_golgesi": "Despite her dual doctorate, CDC public health expertise, and continuous follow-up, her postpartum hypertension and pain warnings were repeatedly brushed aside.",
+      "geri_kazanilan_hafiza": "Her preventable death and her mother Wanda Irving's advocacy catalyzed national maternal health reform and the CDC's 'Hear Her' campaign.",
+      "bagli_vaka_id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014"
     }
   ],
   "arsivsel_sessizlik": [
@@ -202,6 +222,24 @@
       "adini_neden_bilmiyoruz": "Testing conducted for pharmaceutical and cosmetic firms tracked incarcerated participants by inmate numbers, leaving long-term injuries unrecorded behind corporate non-disclosure.",
       "kayit_turu": "Prison Research Contracts & Allen M. Hornblum (1998)",
       "bagli_vaka_id": "holmesburg-hapishanesi-deneyleri-1951"
+    },
+    {
+      "id": "sessizlik-somurge-afrikasi-kamplari",
+      "cerceve_etiketi": "[ COLONIAL CAMP LEDGER — NO CONSENT REQUIRED ]",
+      "donem_ve_yer": "Lake Victoria & Central Africa, 1906–1954",
+      "baslik": "Unnamed Villagers of the Atoxyl and Lomidine Campaigns",
+      "adini_neden_bilmiyoruz": "German and French colonial medical teams demanded signed consent from European citizens while subjecting African communities to compulsory sleeping-sickness camps and toxic injections. Official ledgers tracked village tallies and fatality rates, leaving individual victims unnamed.",
+      "kayit_turu": "Colonial Sanitary Ledgers (Lachenal, 2017; RKI Archives)",
+      "bagli_vaka_id": "somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906"
+    },
+    {
+      "id": "sessizlik-kayit-disi-kot-iscileri",
+      "cerceve_etiketi": "[ UNINSURED WORKSHOP — NO OCCUPATIONAL RECORD ]",
+      "donem_ve_yer": "Istanbul & Eastern Anatolia, 2005–2011",
+      "baslik": "Undocumented Denim Sandblasters Outside Insurance Registries",
+      "adini_neden_bilmiyoruz": "Working in unregistered, unventilated workshops without social security contracts meant that once young workers developed acute silicosis, they appeared in neither employer payrolls nor official occupational-disease statistics until fellow workers and pulmonologists documented them.",
+      "kayit_turu": "Clinical Registry Data & Law No. 6111 Parliamentary Records",
+      "bagli_vaka_id": "silikozis-ve-kot-taslama-iscileri-2005"
     }
   ]
 }

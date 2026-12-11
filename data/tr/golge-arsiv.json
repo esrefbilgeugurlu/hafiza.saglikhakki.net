@@ -119,6 +119,26 @@
       "resmi_tarihin_golgesi": "Hastalar yalnızca ilaç şirketlerinin ve bürokrasinin kararlarını bekleyen pasif alıcılar olarak görülüyordu.",
       "geri_kazanilan_hafiza": "ACT UP klinik araştırma tasarımında hastaya söz hakkı kazandırdı; Zackie Achmat ve TAC ise 2001'de 39 ilaç devinin Güney Afrika'ya açtığı patent davasını düşürterek Doha Bildirgesi'ne giden yolu açtı.",
       "bagli_vaka_id": "hiv-aids-act-up-ve-hasta-devrimi-1987"
+    },
+    {
+      "id": "kot-iscileri-ve-hekim-dayanismasi",
+      "isim": "Kot Taşlama İşçileri ve Hekim Dayanışması (Dr. Metin Akgün, Prof. Dr. Zeki Kılıçaslan ve İşçi Komitesi)",
+      "rol_etiketi": "İhbarcı / Etik Direniş",
+      "donem": "2005–2011",
+      "cografya": "Erzurum, İstanbul ve Bingöl, Türkiye",
+      "resmi_tarihin_golgesi": "Kayıt dışı atölyelerde çalışan genç işçilerin nefes darlığı şikâyetleri yıllarca bireysel vaka veya tüberküloz benzeri tablo sayıldı; küresel tekstil zinciri üretimdeki insan maliyetini görmezden geldi.",
+      "geri_kazanilan_hafiza": "Göğüs hastalıkları hekimleri ve Kot Kumlama İşçileri Dayanışma Komitesi ortak bilimsel yayınlar ve hak savunuculuğuyla salgını görünür kılarak 2009'da dünyada ilk kot kumlama yasağını ve 2011'de 6111 sayılı Kanun kapsamındaki maluliyet aylığı hakkını kazandı.",
+      "bagli_vaka_id": "silikozis-ve-kot-taslama-iscileri-2005"
+    },
+    {
+      "id": "dr-shalon-irving",
+      "isim": "Dr. Shalon Irving",
+      "rol_etiketi": "Bedel Ödeyen / Tanık",
+      "donem": "1980–2017",
+      "cografya": "Atlanta, Georgia, ABD",
+      "resmi_tarihin_golgesi": "Doktorası, halk sağlığı uzmanlığı ve kurumsal imkânlarına rağmen doğum sonrası yüksek tansiyon ve ağrı uyarıları klinik kontrollerde ciddiye alınmadı.",
+      "geri_kazanilan_hafiza": "Sağlık eşitsizliklerini araştıran CDC epidemiyoloğunun önlenebilir ölümü ve annesi Wanda Irving'in yürüttüğü savunuculuk, gebelik ve doğum sonrası bakımda 'dinleme ve ırksal/cinsiyetçi önyargı' krizini küresel gündeme taşıdı.",
+      "bagli_vaka_id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014"
     }
   ],
   "arsivsel_sessizlik": [
@@ -202,6 +222,24 @@
       "adini_neden_bilmiyoruz": "Ticari ilaç ve kozmetik firmaları adına yapılan testlerde katılımcılar cezaevi numaralarıyla izlendi; sözleşmelerde yer alan feragat belgeleri, mahkûmların yaşadığı uzun vadeli yan etkileri kurumsal gizlilik perdesi ardında bıraktı.",
       "kayit_turu": "Cezaevi Araştırma Sözleşmeleri & Allen M. Hornblum (1998)",
       "bagli_vaka_id": "holmesburg-hapishanesi-deneyleri-1951"
+    },
+    {
+      "id": "sessizlik-somurge-afrikasi-kamplari",
+      "cerceve_etiketi": "[ SÖMÜRGE KAMP DEFTERİ — RIZA ARANMADI ]",
+      "donem_ve_yer": "Victoria Gölü & Orta Afrika, 1906–1954",
+      "baslik": "Atoxyl ve Lomidine Kampanyalarının Adsız Köylüleri",
+      "adini_neden_bilmiyoruz": "Alman ve Fransız sömürge sağlık ekipleri, Avrupa yurttaşlarından yazılı onay alırken Afrikalı toplulukları zorunlu uyku hastalığı taramalarına ve yüksek riskli enjeksiyonlara tabi tuttu. Resmî raporlar enjeksiyon sayılarını ve körlük ya da kangren ölümlerini köy toplamları olarak kaydetti; kişilerin adları arşiv dışı bırakıldı.",
+      "kayit_turu": "Sömürge Sıhhiye Raporları (Lachenal, 2017; RKI Arşivleri)",
+      "bagli_vaka_id": "somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906"
+    },
+    {
+      "id": "sessizlik-kayit-disi-kot-iscileri",
+      "cerceve_etiketi": "[ SİGORTASIZ ATÖLYE — MESLEK HASTALIĞI KAYDI YOK ]",
+      "donem_ve_yer": "İstanbul & Doğu Anadolu, 2005–2011",
+      "baslik": "Merdiven Altı Atölyelerin Kayıtsız Silikozis Hastaları",
+      "adini_neden_bilmiyoruz": "Kayıt dışı atölyelerde çalışan genç kot işçileri, iş akdi ve SGK sigortası bulunmadığı için hastalandıklarında ne işveren bordrolarında ne de resmî meslek hastalığı istatistiklerinde yer alabildi. Onların adları ancak işçilerin kendi dayanışma komitesi ve hekimlerin saha taramalarıyla kayda geçti.",
+      "kayit_turu": "Göğüs Hastalıkları Klinik Verileri ve 6111 Sayılı Kanun Tutanakları",
+      "bagli_vaka_id": "silikozis-ve-kot-taslama-iscileri-2005"
     }
   ]
 }

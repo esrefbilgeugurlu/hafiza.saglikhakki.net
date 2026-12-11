@@ -18,6 +18,7 @@ import {
 import { HomeScrollytelling } from "@/components/HomeScrollytelling";
 import { HomeHeroMedia } from "@/components/HomeHeroMedia";
 import { ChronologicalTimeline } from "@/components/ChronologicalTimeline";
+import { MainMessageManifesto } from "@/components/MainMessageManifesto";
 
 export async function generateMetadata({
   params,
@@ -54,8 +55,8 @@ export default async function HomePage({
       title: locale === "tr" ? "Nesnelerin Gizli Faturası" : "Hidden Cost of Objects",
       desc:
         locale === "tr"
-          ? "Spekulumdan nabız oksimetresine 7 gündelik tıbbi nesnenin ardındaki belgeli hafızayı keşfedin."
-          : "Trace the documented history behind 7 everyday medical instruments from the speculum to the pulse oximeter.",
+          ? `Spekulumdan toz maskesine ve nabız oksimetresine ${nesneler.length} gündelik tıbbi nesnenin ardındaki belgeli hafızayı keşfedin.`
+          : `Trace the documented history behind ${nesneler.length} everyday medical instruments from the speculum and dust respirator to the pulse oximeter.`,
     },
     {
       href: `/${locale}/golge-arsiv`,
@@ -110,12 +111,17 @@ export default async function HomePage({
               {siteConfig.proje.alt_baslik[locale]}
             </p>
 
-            {/* Main Message Callout (At-a-Glance Answer) */}
+            {/* Main Message Callout (At-a-Glance Thesis) */}
             <div className="rounded-md border-l-4 border-l-[var(--burgundy)] border border-[var(--border)] bg-[var(--bg)] p-4 sm:p-5">
               <div className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--burgundy)]">
                 {locale === "tr" ? "ANA MESAJ" : "CORE MESSAGE"}
               </div>
-              <p className="mt-1.5 text-sm leading-relaxed text-[var(--ink)] sm:text-[15px]">
+              <p className="mt-1 font-serif-display text-base font-semibold leading-snug text-[var(--ink)] sm:text-lg">
+                {locale === "tr"
+                  ? "Bilime değil, rızasızlığa ve dışlanmaya karşı hafıza."
+                  : "Memory against erasure and coercion—for more trustworthy science."}
+              </p>
+              <p className="mt-1.5 text-sm leading-relaxed text-[var(--ink-muted)] sm:text-[15px]">
                 {gelecek.manifesto_ozet}
               </p>
             </div>
@@ -195,6 +201,13 @@ export default async function HomePage({
           </div>
         </div>
       </section>
+
+      {/* Promoted Main Message & 4-Question Conceptual Bridge */}
+      <MainMessageManifesto
+        gelecek={gelecek}
+        locale={locale}
+        caseCount={vakalar.length}
+      />
 
       {/* At-a-Glance Interactive Chronological Timeline */}
       <ChronologicalTimeline vakalar={vakalar} locale={locale} ui={ui} />

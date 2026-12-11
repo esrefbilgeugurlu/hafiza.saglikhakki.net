@@ -47,5 +47,19 @@
     "gorunen_yuz": "Nadir genetik hastalıklarda hayat kurtaran yüksek teknolojili modern tedavi.",
     "gizli_fatura": "Tanımlı 6.000-7.000 nadir hastalığın yüzde 90'ından fazlası 'küçük pazar' sayıldığı için hâlâ tedavisizdir; geliştirilen yetim ilaçlar ise tekel fiyatlaması nedeniyle yoksul ve orta gelirli aileleri erişim krizine sürükler.",
     "bagli_vaka_id": "nadir-hastaliklar-yetim-ilac-paradoksu"
+  },
+  {
+    "id": "rahim-ici-arac-dalkon",
+    "nesne_adi": "Rahim İçi Araç (Dalkon Shield, ~1971)",
+    "gorunen_yuz": "1970'lerde milyonlarca kadına 'güvenli ve modern doğum kontrolü' vaadiyle sunulan tıbbi cihaz.",
+    "gizli_fatura": "ABD'de tıbbi cihazlar için satış öncesi zorunlu klinik etkinlik ve güvenlik onayı henüz yokken piyasaya sürüldü; çok lifli ipi bakterileri rahim içine taşıyarak ağır pelvik enfeksiyonlara, kısırlığa ve ölümlere yol açtıktan sonra 1976 Tıbbi Cihaz Değişiklikleri yasasını tetikledi.",
+    "bagli_vaka_id": "des-ve-dalkon-shield-kadin-sagligi-1953"
+  },
+  {
+    "id": "toz-maskesi-silikozis",
+    "nesne_adi": "Silika Kumlama ve Toz Maskesi",
+    "gorunen_yuz": "Endüstriyel atölyelerde sıradan iş güvenliği ekipmanı ve moda üretiminde kot eskitme işlemi.",
+    "gizli_fatura": "Türkiye'de 2000'lerde havalandırmasız ve kayıt dışı kot taşlama atölyelerinde çalışan genç işçiler koruyucu maske ve SGK kaydı olmadan silika tozuna maruz kalarak akut silikozise yakalandı; işçi ve hekim dayanışmasıyla 2009'da dünyada ilk ulusal yasak kazanıldı.",
+    "bagli_vaka_id": "silikozis-ve-kot-taslama-iscileri-2005"
   }
 ]

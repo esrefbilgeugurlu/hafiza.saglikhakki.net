@@ -47,5 +47,19 @@
     "gorunen_yuz": "Cutting-edge therapy offering life-saving hope for rare genetic conditions.",
     "gizli_fatura": "Over 90% of 6,000–7,000 rare diseases remain untreated as 'too small a market,' while approved orphan therapies often carry monopoly prices straining public health budgets.",
     "bagli_vaka_id": "nadir-hastaliklar-yetim-ilac-paradoksu"
+  },
+  {
+    "id": "rahim-ici-arac-dalkon",
+    "nesne_adi": "Intrauterine Device (Dalkon Shield, c. 1971)",
+    "gorunen_yuz": "Medical device marketed in the 1970s as modern, safe non-hormonal contraception.",
+    "gizli_fatura": "Released before federal premarket approval existed for medical devices; its multifilament tail wicked bacteria into the uterus, causing severe pelvic sepsis, infertility, and deaths—directly catalyzing the 1976 U.S. Medical Device Amendments.",
+    "bagli_vaka_id": "des-ve-dalkon-shield-kadin-sagligi-1953"
+  },
+  {
+    "id": "toz-maskesi-silikozis",
+    "nesne_adi": "Respirator & Silica Sandblasting Nozzle",
+    "gorunen_yuz": "Standard occupational dust protection and textile finishing hardware in global garment workshops.",
+    "gizli_fatura": "In 2000s Turkey, young uninsured workers in unventilated workshops sandblasted denim without proper respirators, triggering fatal acute silicosis until joint worker-physician advocacy won the world's first national ban in 2009.",
+    "bagli_vaka_id": "silikozis-ve-kot-taslama-iscileri-2005"
   }
 ]

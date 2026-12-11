@@ -203,6 +203,21 @@
     "referans": "World Trade Organization, Declaration on the TRIPS Agreement and Public Health, WT/MIN(01)/DEC/2 (November 14, 2001)"
   },
   {
+    "id": "turkiye-kot-kumlama-yasagi-2009",
+    "yil": 2009,
+    "donem_etiketi": "2009–2011",
+    "belge_adi": "Turkey's Denim Sandblasting Ban & Law No. 6111 Silicosis Disability Entitlement",
+    "kurum_veya_kaynak": "Turkish Ministry of Health (Circular 2009/24) & Grand National Assembly (Law No. 6111)",
+    "kategori": "Domestic Law / Patient Rights",
+    "tetikleyen_tarihsel_baglam": "Clinical and public documentation by Turkish chest physicians (Dr. Metin Akgün, Prof. Dr. Zeki Kılıçaslan, TTB) and the Denim Sandblasters Solidarity Committee exposing acute silicosis among uninsured garment workers.",
+    "temel_kazanim": "On March 27, 2009 Turkey became the first country globally to ban silica sandblasting in textiles; on February 25, 2011 Law No. 6111 granted monthly disability pensions and health coverage even to previously uninsured workers.",
+    "sinirlilik_ve_guncel_gerilim": "Supply chains risked shifting sandblasting to poorly regulated countries abroad, while worker advocates continue to call for full occupational-disease insurance recognition beyond means-tested Law No. 2022 pensions.",
+    "bagli_vaka_idler": [
+      "silikozis-ve-kot-taslama-iscileri-2005"
+    ],
+    "referans": "Turkish Ministry of Health Circular No. 2009/24 (27 March 2009); Law No. 6111 (Official Gazette 25 Feb 2011, No. 27857)"
+  },
+  {
     "id": "guatemala-resmi-ozur-ve-pcsbi-2010",
     "yil": 2010,
     "donem_etiketi": "2010–2011",
@@ -231,6 +246,22 @@
       "henrietta-lacks-ve-porto-riko-hapi"
     ],
     "referans": "K. L. Hudson & F. S. Collins, 'Biospecimen policy: Family matters', Nature, 500, 2013, 141–142"
+  },
+  {
+    "id": "dso-saygili-dogum-bildirgesi-2014",
+    "yil": 2014,
+    "donem_etiketi": "2014",
+    "belge_adi": "WHO Statement on Respectful Maternity Care & Eliminating Obstetric Abuse",
+    "kurum_veya_kaynak": "World Health Organization (WHO)",
+    "kategori": "Global Research Ethics",
+    "tetikleyen_tarihsel_baglam": "Worldwide documentation of verbal/physical mistreatment, non-consensual obstetric interventions, and dismissal of postpartum danger signs among marginalized and low-income mothers.",
+    "temel_kazanim": "Recognized respectful, consensual maternity care as an essential human right, establishing clinical accountability to protect bodily dignity and attentive postpartum listening alongside medical safety.",
+    "sinirlilik_ve_guncel_gerilim": "Even in high-income hospitals, racial disparities in maternal mortality remain steep, underscoring the need for structural bias reform alongside technical emergency care.",
+    "bagli_vaka_idler": [
+      "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014",
+      "osmanli-ebelik-ve-frengi-denetimi"
+    ],
+    "referans": "WHO, 'The prevention and elimination of disrespect and abuse during facility-based childbirth' (WHO/RHR/14.23, 2014)"
   },
   {
     "id": "malta-interseks-yasasi-2015",
