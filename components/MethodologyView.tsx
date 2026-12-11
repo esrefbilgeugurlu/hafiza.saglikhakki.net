@@ -1,9 +1,12 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
-import { AlertTriangle, ArrowUpRight, BookOpen, Search } from "lucide-react";
-import type { Locale, Vaka } from "@/types/archive";
+import { AlertTriangle, ArrowUpRight, BookMarked, BookOpen, ExternalLink, Search } from "lucide-react";
+import type { GlossaryTerm, Locale, Vaka } from "@/types/archive";
 import {
+  classifySourceTier,
+  extractPubMedUrl,
+  getSourceTierBadgeLabel,
   isSpecialTransparencyCase,
   type AggregatedCitation,
   type MethodologyPrinciple,
@@ -13,12 +16,14 @@ import { useCaseDrawer } from "./CaseDrawerContext";
 
 export function MethodologyView({
   principles,
+  glossary,
   vakalar,
   citations,
   locale,
   ui,
 }: {
   principles: MethodologyPrinciple[];
+  glossary: GlossaryTerm[];
   vakalar: Vaka[];
   citations: AggregatedCitation[];
   locale: Locale;
@@ -124,6 +129,54 @@ export function MethodologyView({
         </div>
       </section>
 
+      {/* Bilingual Concept & Historical Terminology Glossary */}
+      {glossary.length > 0 && (
+        <section className="space-y-4">
+          <div className="flex items-center gap-2">
+            <BookMarked className="h-5 w-5 text-[var(--burgundy)]" aria-hidden="true" />
+            <h2 className="font-serif-display text-2xl font-semibold text-[var(--ink)]">
+              {locale === "tr"
+                ? `Temel Kavramlar ve Tarihsel Terimler Sözlüğü (${glossary.length} Terim)`
+                : `Key Concepts & Historical Terminology Glossary (${glossary.length} Terms)`}
+            </h2>
+          </div>
+
+          <div className="grid gap-4 md:grid-cols-2">
+            {glossary.map((item) => (
+              <article
+                key={item.terim}
+                className="flex flex-col justify-between rounded-md border border-[var(--border)] bg-[var(--surface)] p-5"
+              >
+                <div>
+                  <span className="font-mono-code text-[11px] uppercase tracking-wider text-[var(--ink-muted)]">
+                    {item.donem_veya_baglam}
+                  </span>
+                  <h3 className="mt-1 font-serif-display text-lg font-semibold leading-snug text-[var(--ink)]">
+                    {item.terim}
+                  </h3>
+                  <p className="mt-2 text-xs leading-relaxed text-[var(--ink)]/90 sm:text-sm">
+                    {item.aciklama}
+                  </p>
+                </div>
+
+                <div className="mt-3 pt-2 border-t border-[var(--border)]">
+                  <button
+                    type="button"
+                    onClick={() => openCase(item.bagli_vaka_id)}
+                    className="inline-flex items-center gap-1 font-mono-code text-xs font-medium text-[var(--navy)] hover:underline"
+                  >
+                    <span>
+                      {locale === "tr" ? "İlgili vaka dosyasını aç" : "Open linked case dossier"}
+                    </span>
+                    <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  </button>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* Searchable Academic Bibliography */}
       <section className="space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
@@ -178,37 +231,64 @@ export function MethodologyView({
         </div>
 
         <ul className="space-y-2.5">
-          {filteredCitations.map((item) => (
-            <li
-              key={item.id}
-              className="flex flex-col justify-between gap-3 rounded-md border border-[var(--border)] bg-[var(--surface)] p-4 sm:flex-row sm:items-center"
-            >
-              <div className="space-y-1">
-                <div className="flex flex-wrap items-center gap-2">
-                  <span className="rounded bg-[var(--archive-blue)]/10 px-2 py-0.5 font-mono-code text-[11px] font-medium text-[var(--archive-blue)]">
-                    {item.tur}
-                  </span>
-                  <span className="font-mono-code text-[11px] text-[var(--ink-muted)]">
-                    {item.period} · {item.linkedTitle}
-                  </span>
-                </div>
-                <p className="text-sm leading-relaxed text-[var(--ink)]">
-                  {item.referans}
-                </p>
-              </div>
+          {filteredCitations.map((item) => {
+            const tier = classifySourceTier(item.tur);
+            const pubmedUrl = extractPubMedUrl(item.referans);
+            const tierCls =
+              tier === "primary"
+                ? "border-[var(--green)]/35 bg-[var(--green)]/10 text-[var(--green)]"
+                : tier === "academic"
+                  ? "border-[var(--archive-blue)]/35 bg-[var(--archive-blue)]/10 text-[var(--archive-blue)]"
+                  : "border-[var(--border)] bg-[var(--surface-muted)] text-[var(--ink-muted)]";
 
-              {item.linkedCaseIds.length > 0 && (
-                <button
-                  type="button"
-                  onClick={() => openCase(item.linkedCaseIds[0])}
-                  className="inline-flex shrink-0 items-center gap-1 self-start rounded border border-[var(--navy)]/40 bg-[var(--bg)] px-2.5 py-1.5 text-xs font-medium text-[var(--navy)] transition-colors hover:bg-[var(--navy-solid)] hover:text-[#F5F2EB] sm:self-center"
-                >
-                  <span>{ui.labels.inspect_archive}</span>
-                  <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                </button>
-              )}
-            </li>
-          ))}
+            return (
+              <li
+                key={item.id}
+                className="flex flex-col justify-between gap-3 rounded-md border border-[var(--border)] bg-[var(--surface)] p-4 sm:flex-row sm:items-center"
+              >
+                <div className="space-y-1">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span
+                      className={`rounded border px-2 py-0.5 font-mono-code text-[10px] font-semibold uppercase tracking-wider ${tierCls}`}
+                    >
+                      {getSourceTierBadgeLabel(tier, locale)}
+                    </span>
+                    <span className="rounded bg-[var(--surface-muted)] px-2 py-0.5 font-mono-code text-[11px] font-medium text-[var(--ink-muted)]">
+                      {item.tur}
+                    </span>
+                    <span className="font-mono-code text-[11px] text-[var(--ink-muted)]">
+                      {item.period} · {item.linkedTitle}
+                    </span>
+                    {pubmedUrl && (
+                      <a
+                        href={pubmedUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 font-mono-code text-[11px] font-medium text-[var(--navy)] hover:underline"
+                      >
+                        <span>PubMed</span>
+                        <ExternalLink className="h-3 w-3" aria-hidden="true" />
+                      </a>
+                    )}
+                  </div>
+                  <p className="text-sm leading-relaxed text-[var(--ink)]">
+                    {item.referans}
+                  </p>
+                </div>
+
+                {item.linkedCaseIds.length > 0 && (
+                  <button
+                    type="button"
+                    onClick={() => openCase(item.linkedCaseIds[0])}
+                    className="inline-flex shrink-0 items-center gap-1 self-start rounded border border-[var(--navy)]/40 bg-[var(--bg)] px-2.5 py-1.5 text-xs font-medium text-[var(--navy)] transition-colors hover:bg-[var(--navy-solid)] hover:text-[#F5F2EB] sm:self-center"
+                  >
+                    <span>{ui.labels.inspect_archive}</span>
+                    <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  </button>
+                )}
+              </li>
+            );
+          })}
         </ul>
       </section>
     </div>

@@ -38,6 +38,38 @@
     ]
   },
   {
+    "id": "osmanli-cerrahi-riza-senetleri-1524",
+    "baslik": "Surgical Consent Deeds in Ottoman Sharia Court Records (Hüccet-i Şer'iyye / Rıza Senedi)",
+    "donem": "1524–1677",
+    "yil_siralama": 1524,
+    "cografya": "Bursa, Istanbul/Üsküdar, Konya, Gaziantep, and Tripoli, Ottoman Empire",
+    "kapsam": "Ottoman / Turkey",
+    "eksenler": [
+      "Class Divide and Poverty",
+      "Patriarchy and the Female Body"
+    ],
+    "ozet": "Centuries before modern biomedical consent forms, Ottoman sharia court registers (şer'iyye sicilleri) recorded written surgical consent deeds (rıza senetleri) before qadis and witnesses ahead of high-risk operations such as hernia repairs and bladder-stone extractions. Bursa court entry A-40/221a (dated August 24, 1524) documents patient Dimitri bin Nikola and surgeon Seydî Ali bin Berekât agreeing to a 300-akçe fee and mutual acceptance of surgical risk, while 17th-century Üsküdar registers even preserve contracts concluded by female surgeon Küpeli Saliha Hatun.",
+    "iktidar_faili_ve_mekanizma": "Pre-modern contractual waivers within Ottoman qisās and diyet (blood-money) liability law designed to shield practitioners from criminal and financial claims alongside risk disclosure.",
+    "silinen_isimler": [
+      "Ordinary patients signing pre-surgical liability deeds across Bursa, Üsküdar, and Anatolian court registers",
+      "Küpeli Saliha Hatun (17th-century woman hernia surgeon documented in Üsküdar sharia court deeds)"
+    ],
+    "direnis_ve_karsi_bellek": "Archival scholarship by legal and medical historians (Ömür Şaylıgil & Hilmi Özden, 2014, among others) recovering early patient-surgeon agreements and challenging Eurocentric timelines that start consent history solely in the 20th century.",
+    "bugunku_izi": "Ensuring written consent functions as transparent patient autonomy and dialogue (as codified in Turkey's 1998 Patient Rights Regulation) rather than defensive liability waivers shielding institutions.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "Crucial legal distinction: While 16th- and 17th-century Ottoman rıza senetleri documented patient agreement, procedure scope, and fee terms, their primary legal purpose was releasing surgeons from Islamic blood-money (diyet) liability—so they are historical precursors rather than equivalents of modern autonomous informed consent.",
+    "kaynaklar": [
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Ömür Şaylıgil & Hilmi Özden, 'A written consent form dating back to 1524 in Bursa Şer'iye (Sharia Court) records and a proposal of a new start date for consent forms', Annals of Saudi Medicine, 34(6), 2014, 475–480 (PMID: 25827701)"
+      },
+      {
+        "tur": "Primary Archive",
+        "referans": "Bursa Sharia Court Registers A-40/221a (24 August 1524 / 26 Dhu al-Qi'dah 930 AH); 17th-Century Üsküdar, Konya & Istanbul Sharia Court Surgical Deeds"
+      }
+    ]
+  },
+  {
     "id": "ingiltere-anatomi-yasasi-1832",
     "baslik": "The 1832 Anatomy Act: Paupers' Bodies and the Dissection Table",
     "donem": "1832",
@@ -116,8 +148,8 @@
       "Racism and Colonialism",
       "Patriarchy and the Female Body"
     ],
-    "ozet": "Often celebrated as the 'Father of Modern Gynecology,' surgeon J. Marion Sims developed his surgical repair for vesicovaginal fistula—and the prototype of the modern speculum—through repeated experimental operations on enslaved Black women. Even after ether anesthesia entered clinical use in 1846, Sims relied on the racist myth that Black people felt less physical pain, operating on Anarcha approximately 30 times without anesthesia between 1845 and 1849.",
-    "iktidar_faili_ve_mekanizma": "Chattel slavery law, under which surgical experimentation proceeded through contractual arrangements with enslavers rather than the women's own consent.",
+    "ozet": "Often celebrated as the 'Father of Modern Gynecology,' surgeon J. Marion Sims developed his vesicovaginal fistula repair and modern speculum prototype through experimental surgeries on enslaved Black women in Montgomery, Alabama. Sims began operating in December 1845—ten months before the first public demonstration of ether anesthesia in October 1846—and continued operating on Anarcha (roughly 30 times through 1849), Betsey, and Lucy without anesthesia even after ether became widely available in late 1846, asserting their pain was 'not sufficient' while later using anesthesia for white patients and giving post-operative opium.",
+    "iktidar_faili_ve_mekanizma": "Chattel slavery law, under which experimentation proceeded via contracts with enslavers rather than women's consent, paired with racist assumptions minimizing Black patients' pain.",
     "silinen_isimler": [
       "Anarcha",
       "Betsey",
@@ -125,7 +157,7 @@
       "Other enslaved women operated on in Sims's clinic whose names were never recorded"
     ],
     "arastirma_notu_adsizlik": "Sims's autobiography mentions only the first names of Anarcha, Betsey, and Lucy; their surnames and the identities of other women in his hospital were omitted from the historical record.",
-    "direnis_ve_karsi_bellek": "The women sustained one another through post-operative care and survival solidarity. In April 2018, following years of advocacy by Black feminist historians and activists, Sims's statue was removed from New York's Central Park and memorial initiatives honoring the 'Mothers of Gynecology' were established.",
+    "direnis_ve_karsi_bellek": "The women sustained one another through post-operative care and survival solidarity. Years of advocacy by Black feminist historians and activists led to the April 2018 removal of Sims's statue from New York's Central Park and the September 2021 unveiling of Michelle Browder's 'Mothers of Gynecology' monument in Montgomery, Alabama.",
     "bugunku_izi": "False beliefs regarding higher pain thresholds among Black patients continue to surface in medical training surveys and disparities in clinical pain management.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "Primary documentation of the surgeries derives almost exclusively from Sims's own medical articles and autobiography; no written first-person testimony from Anarcha, Betsey, or Lucy survives.",
@@ -209,6 +241,43 @@
     ]
   },
   {
+    "id": "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892",
+    "baslik": "Ottoman to Republican Vaccine Memory: Women Variolators, Telkihhâne-i Şâhâne & Hıfzıssıhha",
+    "donem": "1717–1928",
+    "yil_siralama": 1892,
+    "cografya": "Edirne, Istanbul, and Ankara (Ottoman Empire / Republic of Turkey)",
+    "kapsam": "Ottoman / Turkey",
+    "eksenler": [
+      "Patriarchy and the Female Body",
+      "Class Divide and Poverty"
+    ],
+    "ozet": "Memory of Medicine documents not only abuses, but also vital public-health achievements and their forgotten practitioners. Between 1717 and 1721, local women variolators practicing smallpox inoculation in Edirne and Istanbul introduced the technique to Europe via Lady Mary Wortley Montagu's letters and physicians Emanuel Timoni and Giacomo Pilarino, yet these women's individual names went unrecorded. In the late 19th century, the Ottoman state established the Rabies Institute (1887), the Imperial Smallpox Vaccination Institute (Telkihhâne-i Şâhâne, 1892, under Dr. Hüseyin Remzi Bey), and the Imperial Bacteriology Institute (1893)—a public vaccine sovereignty lineage culminating in the 1928 Refik Saydam Central Hygiene Institute (Law No. 1267).",
+    "iktidar_faili_ve_mekanizma": "Medical historiography erasing the names of local women practitioners who preserved variolation knowledge, alongside institutional efforts to replace foreign vaccine dependence with free public immunization.",
+    "silinen_isimler": [
+      "Unnamed local Greek and Turkish women variolators in 18th-century Edirne and Istanbul",
+      "Provincial Ottoman and early Republican vaccination officers and laboratory staff"
+    ],
+    "arastirma_notu_adsizlik": "While elite observers Timoni, Pilarino, and Montagu were recorded by name in European academies, the elderly women actually performing inoculations in Edirne remained anonymous.",
+    "direnis_ve_karsi_bellek": "Dr. Hüseyin Remzi Bey institutionalizing domestic smallpox vaccine production in 1892, successive Ottoman Smallpox Regulations (1894, 1904, 1915), and universal free immunization in the Republic drastically curbing smallpox mortality.",
+    "bugunku_izi": "Rather than feeding vaccine skepticism, this dossier affirms the life-saving value of transparent domestic public vaccine manufacturing and free, equitable immunization programs.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "Historiographical correction: While popular accounts occasionally claim the Ottomans passed the 'world's first compulsory vaccination law in 1885,' primary Düstur legal collections and research by Prof. Dr. Nuran Yıldırım establish that the formal Ottoman Smallpox Vaccination Regulations were enacted in 1894, 1904, and 1915.",
+    "kaynaklar": [
+      {
+        "tur": "Academic Book",
+        "referans": "Nuran Yıldırım, İstanbul'un Sağlık Tarihi (2010) & Türkiye'de Çiçek Aşısı Üretimi, 1840–1980"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "Düstur: Ottoman Smallpox Vaccination Regulations (1894, 1904, 1915); Central Hygiene Institute Law No. 1267 (Official Gazette, May 27, 1928)"
+      },
+      {
+        "tur": "Primary Archive",
+        "referans": "Emanuel Timoni & Giacomo Pilarino (Philosophical Transactions, 1714–1716); Lady Mary Wortley Montagu, Turkish Embassy Letters (1717)"
+      }
+    ]
+  },
+  {
     "id": "somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906",
     "baslik": "Sleeping Sickness Campaigns in Colonial Africa: From Atoxyl to 'Lomidinization'",
     "donem": "1906–1954",
@@ -218,9 +287,9 @@
     "eksenler": [
       "Racism and Colonialism",
       "Prisoners of War and State Violence",
-      "Pharma Industry and Global South"
+      "Pharmaceutical Industry and the Global South"
     ],
-    "ozet": "During colonial sleeping-sickness (trypanosomiasis) epidemics, European imperial medicine ran coercive, high-risk mass campaigns across Africa. In 1906–1907, Nobel laureate Robert Koch administered escalating doses of the arsenic compound Atoxyl in internment-like camps on the Ssese Islands in German East Africa, causing irreversible optic nerve damage and blindness in many patients. After WWII (1948–1954), French colonial mobile teams required written consent from Europeans while forcibly injecting millions of African villagers with Lomidine (pentamidine) as a supposed six-month 'magic-bullet' prophylactic—culminating in the 1954 Gribi disaster in Cameroon where contaminated injections caused dozens of deaths and severe gangrene.",
+    "ozet": "During colonial sleeping-sickness (trypanosomiasis) epidemics, European imperial medicine ran coercive, high-risk mass campaigns. In 1906–1907, Nobel laureate Robert Koch administered high-dose arsenic (Atoxyl) in internment-like camps on the Ssese Islands in German East Africa, blinding many patients through optic nerve toxicity. After WWII (1948–1954), French and Belgian colonial medical teams conducted 'lomidinization'—compulsory six-monthly mass preventive pentamidine (Lomidine) injection sweeps—requiring written consent from Europeans while forcibly injecting millions of African villagers; in November 1954, contaminated prophylactic Lomidine injections administered to roughly 300 villagers in Gribi (Yokadouma subdivision, eastern French Cameroon) caused fulminant gas gangrene and dozens of deaths.",
     "iktidar_faili_ve_mekanizma": "German and French colonial military-medical mobilization teams using compulsory quarantine camps and non-consensual mass injection sweeps over colonized subjects.",
     "silinen_isimler": [
       "East African sleeping-sickness camp patients blinded by high-dose Atoxyl regimens on the Ssese Islands",
@@ -231,7 +300,7 @@
     "direnis_ve_karsi_bellek": "African communities organizing collective flight into forests ahead of mobile injection teams; 21st-century institutional reckonings including the Robert Koch Institute's public historical review of its 1906–1907 colonial trials.",
     "bugunku_izi": "Why historical coercion in colonial campaigns still shapes contemporary medical trust in Central Africa (documented empirically by Lowes & Montero, 2021), underscoring community consent and equal global-health partnerships over top-down 'magic bullet' interventions.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Colonial sleeping-sickness campaigns also sought to curb genuine fatal epidemics; however, archival work by Guillaume Lachenal demonstrates that officials covered up fatalities and continued mass Lomidine prophylaxis despite mounting evidence of ineffectiveness and toxicity.",
+    "belirsizlik_ve_sinir": "Colonial sleeping-sickness campaigns sought to curb deadly epidemics, and the November 1954 Gribi disaster stemmed specifically from contaminated vials in a local campaign. Yet Guillaume Lachenal's archival research reveals that officials concealed fatalities and pressed ahead with mass Lomidine prophylaxis despite mounting evidence of toxicity and limited preventive efficacy.",
     "kaynaklar": [
       {
         "tur": "Academic Book",
@@ -279,23 +348,23 @@
   },
   {
     "id": "erzurum-tifus-etigi-tartismasi-1915",
-    "baslik": "The 1915 Erzurum Typhus Vaccine Controversy: Internal Ethical Dissent in Wartime Medicine",
-    "donem": "1915–1916",
+    "baslik": "The 1915 Erzurum Typhus Vaccine Controversy: Frontline Dissent & the 1919 Inquiry",
+    "donem": "1915–1919",
     "yil_siralama": 1915,
-    "cografya": "Erzurum (Eastern Front), Ottoman Empire",
+    "cografya": "Erzurum and Erzincan (Eastern Front) / Istanbul, Ottoman Empire",
     "kapsam": "Ottoman / Turkey",
     "eksenler": [
       "Prisoners of War and State Violence"
     ],
-    "ozet": "Amid a devastating typhus epidemic decimating the Ottoman Third Army on the Eastern Front, military physicians Dr. Tevfik Sağlam (via 60°C heat inactivation) and Dr. Reşat Rıza pursued inactivated (safe) typhus vaccines. During the same crisis, Prof. Dr. Hamdi Suat (Aknar)—a founding figure of modern Turkish pathology who also tested cold inactivation (-16°C)—injected uninactivated typhus-infected blood into condemned prisoners in Erzurum and Erzincan and published his findings in Germany in 1916, sparking fierce scientific and ethical opposition from fellow Ottoman military doctors three decades before the Nuremberg Code.",
-    "iktidar_faili_ve_mekanizma": "The risk that wartime epidemic urgency overrides patient safety and the boundaries of consent.",
+    "ozet": "During the catastrophic typhus epidemic ravaging the Ottoman Third Army on the Eastern Front, two competing immunization approaches diverged. Third Army Sanitary Chief Dr. Tevfik Salim (Sağlam) standardized a heat-inactivated (60°C) blood vaccine (first tested on 9 volunteering physicians and officers at Hasankale on March 28, 1915), alongside Dr. Reşat Rıza's safe inactivation work. Meanwhile, pioneering pathologist Prof. Dr. Hamdi Suat (Aknar) tested cold inactivation (-16°C) first on himself, but also administered uninactivated infected blood challenges ('muafiyet-i katiye') to condemned prisoners in Erzurum/Erzincan and published those trials in Germany in 1916—provoking fierce ethical and scientific objections from Ottoman military colleagues three decades before Nuremberg.",
+    "iktidar_faili_ve_mekanizma": "The danger of wartime epidemic urgency eroding patient safety and consent boundaries around condemned prisoners, alongside intense post-armistice political and judicial disputes over medical records.",
     "silinen_isimler": [
-      "Unnamed condemned prisoners, soldiers, and civilians subjected to uninactivated typhus inoculations during the 1915 Erzurum and Erzincan epidemic"
+      "Unnamed condemned prisoners, soldiers, and civilians subjected to immunization trials during the 1915 Erzurum and Erzincan typhus epidemic"
     ],
-    "direnis_ve_karsi_bellek": "Ottoman Third Army medical leadership and clinicians such as Dr. Tevfik Sağlam openly challenged a colleague's hazardous methods even under extreme wartime collapse, insisting on inactivated, safer vaccination standards.",
-    "bugunku_izi": "The principle that research ethics and patient safety must never be suspended, even during wars or public health emergencies.",
+    "direnis_ve_karsi_bellek": "Ottoman Third Army sanitary leadership, Dr. Tevfik Sağlam, and fellow clinicians publicly opposing hazardous live inoculations under extreme wartime collapse and upholding 60°C heat-inactivated vaccine safety.",
+    "bugunku_izi": "Demonstrates that research ethics cannot be suspended during emergencies and that wartime medical controversies require separating primary publications from post-war political accusations.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "This episode belongs to a fundamentally different historical context than ideological extermination camps (Nazi Germany / Unit 731): it occurred in 1915 frontline conditions prior to international bioethical codes and was actively contested from within the Ottoman medical corps itself.",
+    "belirsizlik_ve_sinir": "Three distinct evidentiary layers must be separated: (1) Hamdi Suat's 1916 German paper is primary documentation of uninactivated prisoner blood trials; (2) internal ethical dissent by Ottoman military doctors is attested in Sağlam's memoirs and contemporary literature; (3) during the 1918–1919 Istanbul armistice, Capt. Dr. Haydar Cemal accused Hamdi Suat of lethal experiments on Armenian deportees—however, the 1919 Ottoman Ministry of War/Interior inquiry examined Hamdi Suat's April 15, 1919 defense and service records, proved the two physicians had not served together in Erzincan at the alleged time, and dropped the extermination charges.",
     "kaynaklar": [
       {
         "tur": "Primary Archive",
@@ -303,35 +372,45 @@
       },
       {
         "tur": "Peer-Reviewed Article",
-        "referans": "Şeref Etker, archival studies on the Erzurum typhus vaccine and Dr. Hamdi Suat in Osmanlı Bilimi Araştırmaları and Tıp Tarihi Araştırmaları"
+        "referans": "Mustafa Karatepe, 'I. Dünya Savaşı Yıllarında Tifüs Aşısının Uygulanmasında Türk Hekimlerinin Rolü', Mikrobiyoloji Bülteni, 42(2), 2008, 301–313 (PMID: 18697428)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Şeref Etker, archival studies on the Erzurum typhus vaccine, the 1919 inquiry, and Dr. Hamdi Suat in Osmanlı Bilimi Araştırmaları and Tıp Tarihi Araştırmaları"
       }
     ]
   },
   {
     "id": "dr-safiye-ali-direnis-1923",
-    "baslik": "Dr. Safiye Ali: Counter-Memory Against Male-Dominated Medical Bureaucracy",
-    "donem": "1923–1952",
+    "baslik": "Pioneer Women Physicians from Late Ottoman Empire to the Republic: Polidi, Kavalcıyan, Safiye Ali & the 1922 Cohort",
+    "donem": "1896–1952",
     "yil_siralama": 1923,
-    "cografya": "Istanbul, Republic of Turkey",
+    "cografya": "Istanbul, Adapazarı, and İzmit (Ottoman Empire / Republic of Turkey)",
     "kapsam": "Ottoman / Turkey",
     "eksenler": [
       "Patriarchy and the Female Body",
       "Class Divide and Poverty"
     ],
-    "ozet": "Barred from Istanbul's Darülfünun Faculty of Medicine because women were not yet admitted, Safiye Ali studied medicine at the University of Würzburg in Germany and became Turkey's first licensed female physician in 1923. Facing institutional exclusion and lower consultation fees as a woman physician from male medical peers and society, she dedicated her practice at the Süt Damlası (Drop of Milk) clinic to impoverished mothers and infants while campaigning for women's equal access to medical education.",
-    "iktidar_faili_ve_mekanizma": "Institutional and bureaucratic patriarchy excluding women from medical education and professional authority.",
+    "ozet": "The history of women physicians in Turkey is too rich to reduce to a single individual. While Istanbul's Darülfünun Faculty of Medicine barred female students, Paris-trained Ottoman Greek physician İrini Anna Polidi obtained an exceptional 1896 imperial decree to practice in Istanbul, and Adapazarı-born Ottoman Armenian physician Dr. Zaruhi Kavalcıyan ('Dr. Kaval,' 1877–1969) graduated from the University of Illinois College of Medicine in 1903—yet faced licensing barriers forbidding independent clinics, working beside her physician father and teaching sciences. In September 1922 Darülfünun finally admitted women (first graduates in 1927–1928); Würzburg graduate Dr. Safiye Ali became in June 1923 the first Muslim/Turkish woman licensed to practice independently, dedicating her Süt Damlası clinic to impoverished mothers and infants.",
+    "iktidar_faili_ve_mekanizma": "Institutional and legal patriarchy excluding women from Istanbul's medical school (until 1922) and independent licensure, compounded by fee discrimination.",
     "silinen_isimler": [
-      "Dr. Safiye Ali (a pioneering physician long underrepresented in standard curricula)",
+      "İrini Anna Polidi (Ottoman Greek physician granted special practice authorization in Istanbul, 1896)",
+      "Dr. Zaruhi Kavalcıyan (1903 U.S. medical graduate barred from independent licensing under late-Ottoman rules)",
+      "Dr. Safiye Ali and the September 1922 Darülfünun women medical students cohort (e.g., Müfide Küley, Suat Rasim Giz, Fitnat Celal Taygun)",
       "Working-class Istanbul mothers cared for at the Süt Damlası clinic"
     ],
-    "direnis_ve_karsi_bellek": "A foundational figure of counter-memory in Turkish medicine, linking women's professional emancipation directly to maternal-child healthcare for low-income families.",
-    "bugunku_izi": "Ongoing efforts toward gender equity in medical leadership, surgical specialties, and community-oriented maternal healthcare.",
+    "direnis_ve_karsi_bellek": "Multi-ethnic and multi-generational counter-memory uniting İrini Anna Polidi, Zaruhi Kavalcıyan, Safiye Ali, and the 1922 Darülfünun women students who broke open medical education.",
+    "bugunku_izi": "Gender equity in medical leadership alongside historical recognition of both minority and Republican pioneer women physicians.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Safiye Ali's career and advocacy are thoroughly documented through contemporary press, Child Protection Society (Himaye-i Etfal) archives, and family records.",
+    "belirsizlik_ve_sinir": "Historiographical nuance: Because definitions of 'first woman doctor' vary between earning a foreign diploma, receiving an exceptional imperial permit, or holding full Republican clinic licensure, this archive documents Polidi (1896), Kavalcıyan (1903), the 1922 Darülfünun cohort, and Safiye Ali (1923) together.",
     "kaynaklar": [
       {
         "tur": "Academic Book",
         "referans": "Nuran Yıldırım, Türkiye'nin İlk Kadın Doktoru Safiye Ali (Tarih Vakfı Yurt Yayınları)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Medical history studies in DergiPark & Hacettepe archives on Ottoman and early Republican pioneer women physicians (İrini Anna Polidi, Zaruhi Kavalcıyan, and the 1922 Darülfünun cohort)"
       }
     ]
   },
@@ -383,23 +462,63 @@
     "eksenler": [
       "Disability and Eugenics"
     ],
-    "ozet": "During the 1930s, when eugenics was mainstream across the U.S., Britain, and Scandinavia, prominent Turkish physicians such as Mazhar Osman and Fahrettin Kerim Gökay actively debated 'racial hygiene' and 'healthy generations' in medical journals and congresses. The 1930 Public Hygiene Law mandated premarital medical exams. Crucially, however—and in stark contrast to the United States, Sweden, or Nazi Germany—Turkey never enacted or implemented compulsory state sterilization laws.",
-    "iktidar_faili_ve_mekanizma": "Biopolitical discourse in a young nation-state recovering from war casualties, positioning medicine as the arbiter of the 'fit citizen.'",
+    "ozet": "During the 1930s, when eugenics was mainstream across the U.S., Britain, and Scandinavia, prominent Turkish physicians such as Mazhar Osman and Fahrettin Kerim Gökay debated 'racial hygiene,' anthropometry, and 'healthy generations' in medical journals and congresses, while the 1930 Public Hygiene Law (Arts. 122–124) introduced premarital medical exams and marriage restrictions for active syphilis, leprosy, and severe mental illness. Crucially, however, Turkey never enacted compulsory state sterilization laws—and the June 1936 Turkish Penal Code amendments (Law No. 3038, adapted from Italy's 1930 Rocco Code) explicitly criminalized unauthorized sterilization and abortion under pronatalist policy.",
+    "iktidar_faili_ve_mekanizma": "Biopolitical discourse in a post-war nation-state, premarital sanitary regulation (Law No. 1593), anthropometric classification, and psychiatric stigma.",
     "silinen_isimler": [
-      "Disabled and chronically ill citizens discussed in medical debates as 'unfit for marriage' without a voice in policy"
+      "Disabled and chronically ill citizens discussed in medical debates and 1930 marriage-hygiene rules as 'unfit' without a voice in policy"
     ],
-    "direnis_ve_karsi_bellek": "Compulsory sterilization proposals failed to gain legislative traction; Republican public health remained centered predominantly on infectious disease eradication and maternal-child welfare ('positive' public health).",
-    "bugunku_izi": "Balancing public health goals with individual privacy, disability rights, and reproductive freedom under human rights law.",
+    "direnis_ve_karsi_bellek": "Statutory rejection of compulsory sterilization; Republican health policy remained centered primarily on infectious disease control and maternal-child welfare ('positive' public health).",
+    "bugunku_izi": "Balancing public health goals with disability rights, privacy, and reproductive autonomy under human rights law.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Comparative nuance: This entry does not equate early Republican medicine with totalitarian eugenics regimes; rather, it documents how 1930s global medical discourse echoed in Turkey and highlights the clear legal limits it never crossed.",
+    "belirsizlik_ve_sinir": "Comparative nuance: This dossier neither equates early Republican medicine with forced-sterilization regimes nor overlooks the reality of Law No. 1593 marriage restrictions, anthropometric debates, and psychiatric stigma—documenting both the legal ceiling (Law No. 3038) and discursive pressures side by side.",
     "kaynaklar": [
       {
         "tur": "Peer-Reviewed Article",
         "referans": "Ayça Alemdaroğlu, 'Politics of the Body and Eugenic Discourse in Early Republican Turkey', Body & Society, 11(3), 2005, 61–76"
       },
       {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Murat Ergin, 'Biometrics and Anthropometrics: The Twins of Turkish Modernity', Patterns of Prejudice, 42(3), 2008, 281–304"
+      },
+      {
         "tur": "Legislation / Transcript",
-        "referans": "Public Hygiene Law No. 1593 (Umumi Hıfzıssıhha Kanunu, 1930); 1930s National Turkish Medical Congresses & İstanbul Seririyatı"
+        "referans": "Public Hygiene Law No. 1593 Arts. 122–124 (1930); Penal Code Amendment Law No. 3038 (June 1936); 1930s National Turkish Medical Congresses"
+      }
+    ]
+  },
+  {
+    "id": "lubeck-bcg-ve-elixir-sulfanilamide-1930",
+    "baslik": "The Lübeck BCG Disaster & Elixir Sulfanilamide: Birth of Biological Quality Control and Drug Safety",
+    "donem": "1930–1938",
+    "yil_siralama": 1931,
+    "cografya": "Lübeck (Germany) and the United States",
+    "kapsam": "Global",
+    "eksenler": [
+      "Class Divide and Poverty",
+      "Pharmaceutical Industry and the Global South"
+    ],
+    "ozet": "Modern pharmacovigilance and clinical safety oversight emerged from two landmark regulatory failures. [Lübeck · 1930]: In Lübeck, Germany, oral BCG tuberculosis vaccine lots accidentally cross-contaminated in a local laboratory with virulent human tubercle bacilli (the Kiel strain) were given to 251 newborns, killing 72 infants and prompting the 1931 German Reich Guidelines on Human Experimentation (Richtlinien). [United States · 1937]: Seven years later, S.E. Massengill Co. marketed 'Elixir Sulfanilamide' dissolved in toxic antifreeze solvent diethylene glycol without toxicity testing; over 100 deaths (many of them children) directly drove passage of the 1938 U.S. Federal Food, Drug, and Cosmetic Act requiring premarket safety proof.",
+    "iktidar_faili_ve_mekanizma": "Unchecked laboratory cross-contamination (Lübeck) and an unregulated commercial drug market lacking mandatory premarket animal and toxicity testing (1937 U.S.).",
+    "silinen_isimler": [
+      "251 newborns given contaminated oral BCG vaccine in 1930 Lübeck, including 72 infants who died",
+      "Over 100 children and adults poisoned by diethylene glycol in the 1937 Elixir Sulfanilamide disaster"
+    ],
+    "direnis_ve_karsi_bellek": "The Lübeck trial producing the 1931 Richtlinien ethics code; nationwide FDA field inspectors tracing lethal Elixir bottles in 1937 alongside bereaved families' letters to Congress winning the 1938 FD&C Act.",
+    "bugunku_izi": "Demonstrates not anti-vaccine or anti-medicine skepticism, but why independent batch quality control, Good Manufacturing Practices (GMP), and mandatory premarket safety approval are indispensable.",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "belirsizlik_ve_sinir": "Courts established that the Lübeck tragedy stemmed from local laboratory cross-contamination rather than intrinsic flaws in BCG itself; both disasters are presented with distinct dates and geographies to contrast manufacturing failure with regulatory gaps.",
+    "kaynaklar": [
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "Reich Ministry of the Interior Richtlinien on Human Experimentation (Feb 28, 1931); U.S. Federal Food, Drug, and Cosmetic Act of 1938 (Public Law 75-717)"
+      },
+      {
+        "tur": "Primary Archive",
+        "referans": "Carol Ballentine, 'Taste of Raspberries, Taste of Death: The 1937 Elixir Sulfanilamide Incident', FDA History Archives (1981)"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "Christian Bonah et al. & Paul Weindling scholarship on the 1930 Lübeck BCG trial and the 1931 German research guidelines"
       }
     ]
   },
@@ -451,7 +570,7 @@
       "Disability and Eugenics",
       "Patriarchy and the Female Body"
     ],
-    "ozet": "After Portuguese neurologist António Egas Moniz pioneered prefrontal leucotomy in 1935—and received the 1949 Nobel Prize—psychosurgery expanded rapidly across asylums. In the United States, roughly 60% of lobotomy patients operated on by figures like Walter Freeman were women, including Rosemary Kennedy (incapacitated in 1941 at age 23 without her own consent). During the same era in Sweden (1945–1955), institutionalized patients with intellectual disabilities at Vipeholm Hospital were fed sticky, sugar-laden toffees without valid consent to induce and measure severe dental decay.",
+    "ozet": "Two distinct institutional settings across two continents exposed severe consent failures. [Lobotomy Waves · 1935–1950s]: After Portuguese neurologist António Egas Moniz pioneered prefrontal leucotomy in 1935—and received the 1949 Nobel Prize—psychosurgery expanded rapidly; in the U.S., roughly 60% of lobotomy patients under figures such as Walter Freeman were women, including Rosemary Kennedy (incapacitated in 1941 at age 23 under paternal authorization without her own consent). [Vipeholm · 1945–1955, Sweden]: At Vipeholm Hospital, institutionalized patients with intellectual disabilities were fed sticky, sugar-heavy toffees without valid consent to induce and measure severe dental decay.",
     "iktidar_faili_ve_mekanizma": "Institutional psychiatric authority using irreversible brain surgery to suppress female nonconformity and disability, alongside closed-ward experimentation on institutionalized patients.",
     "silinen_isimler": [
       "Rosemary Kennedy",
@@ -489,7 +608,7 @@
       "Prisoners of War and State Violence",
       "Patriarchy and the Female Body"
     ],
-    "ozet": "During World War II, wartime regimes turned clinical medicine into an instrument of military violence. At the Ravensbrück women's concentration camp, Nazi physicians deliberately inflicted deep leg wounds packed with bacteria, glass, and wood splinters on 74 Polish women prisoners to test sulfonamide antibiotics. Concurrently, Imperial Japan's Unit 731 referred to Chinese, Korean, and Russian captives as 'logs' (maruta), subjecting them to live vivisections, frostbite experiments, and biological weapons testing. While Nazi doctors stood trial at Nuremberg, Unit 731's leaders received U.S. immunity from prosecution in exchange for their biological warfare data.",
+    "ozet": "During World War II, wartime regimes turned clinical medicine into an instrument of military violence. [Ravensbrück · 1942–1943, Germany]: At the Ravensbrück women's concentration camp, Nazi physicians deliberately inflicted deep leg wounds packed with bacteria, glass, and wood splinters on 74 Polish women prisoners to test sulfonamide antibiotics. [Unit 731 · 1935–1945, Pingfang/Manchuria]: Imperial Japan's Unit 731 referred to Chinese, Korean, and Russian captives as 'logs' (maruta), subjecting them to live vivisections, frostbite experiments, and biological weapons testing. While Nazi doctors stood trial at Nuremberg (1946–1947), Unit 731's leaders received U.S. prosecutorial immunity in exchange for biological warfare data.",
     "iktidar_faili_ve_mekanizma": "Totalitarian wartime camp systems followed by early Cold War international impunity traded for scientific data.",
     "silinen_isimler": [
       "Jadwiga Dzido",
@@ -627,16 +746,16 @@
       "Patriarchy and the Female Body",
       "Pharmaceutical Industry and the Global South"
     ],
-    "ozet": "In 1951, cervical cancer cells were taken without consent from Henrietta Lacks in a racially segregated ward at Johns Hopkins Hospital; as the first immortal human cell line (HeLa), they enabled the polio vaccine, cancer therapies, and modern biotechnology while her family remained unaware for decades. Five years later, the first oral contraceptive (Enovid) was field-tested on low-income women in colonial Puerto Rico without full disclosure of its experimental status; severe side effects were dismissed and three deaths during the trial went unautopsied.",
+    "ozet": "[Baltimore · 1951]: Cervical cancer cells were taken without consent from Henrietta Lacks in a racially segregated ward at Johns Hopkins Hospital; as the first immortal human cell line (HeLa), they enabled the polio vaccine and cancer research while her family remained unaware for decades. [Río Piedras, Puerto Rico · 1956]: Five years later, the first oral contraceptive (Enovid) was field-tested on low-income women in colonial Puerto Rico without full disclosure of its experimental status; severe side effects were dismissed, and three participants who died during the trial were not autopsied—leaving causal links to the high-dose formulation officially uninvestigated.",
     "iktidar_faili_ve_mekanizma": "Segregated charity wards, looser regulatory oversight in colonial territories, and the commercialization of human biological material without consent.",
     "silinen_isimler": [
       "Henrietta Lacks",
-      "Low-income women in the Río Piedras housing project and three unnamed women who died during the trial"
+      "Low-income women in the Río Piedras housing project and three unnamed trial participants who died without autopsies"
     ],
     "direnis_ve_karsi_bellek": "Decades of legal and ethical advocacy by the Lacks family—yielding the 2013 NIH HeLa genome data-access agreement and a 2023 legal settlement—alongside 1970s feminist health collectives (Our Bodies, Ourselves) that won mandatory side-effect disclosures on oral contraceptive packaging.",
     "bugunku_izi": "Informed consent for biobanking and biospecimens, genomic privacy governance, and equitable oversight of cross-border clinical trials.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Written consent for leftover clinical tissue was not legally required in the U.S. in 1951; the core ethical breach lay in keeping the Lacks family uninformed for decades while an industry profited and they lacked basic health insurance.",
+    "belirsizlik_ve_sinir": "Written consent for leftover clinical tissue was not legally required in the U.S. in 1951; the core ethical breaches lay in keeping the Lacks family uninformed for decades while an industry profited, and in failing to perform autopsies on three women who died during the 1956 Río Piedras Enovid trial.",
     "kaynaklar": [
       {
         "tur": "Academic Book",
@@ -644,7 +763,7 @@
       },
       {
         "tur": "Academic Book",
-        "referans": "Laura Briggs, Reproducing Empire: Race, Sex, Science, and U.S. Imperialism in Puerto Rico (University of California Press, 2002)"
+        "referans": "Laura Briggs, Reproducing Empire: Race, Sex, Science, and U.S. Imperialism in Puerto Rico (University of California Press, 2002); Lara Marks, Sexual Chemistry: A History of the Contraceptive Pill (Yale University Press, 2001)"
       },
       {
         "tur": "Documentary",
@@ -696,7 +815,7 @@
       "Patriarchy and the Female Body",
       "Pharmaceutical Industry and the Global South"
     ],
-    "ozet": "Synthetic estrogen DES (diethylstilbestrol) continued to be prescribed to millions of pregnant women for 18 years even after Dieckmann et al. (1953) proved it failed to prevent miscarriages; in 1971, Herbst et al. linked prenatal DES exposure to rare clear-cell vaginal adenocarcinoma in 'DES daughters.' Simultaneously, the Dalkon Shield IUD—marketed without federal premarket device approval—used a multifilament string that wicked bacteria into the uterus, causing severe pelvic inflammatory disease, septic abortions, infertility, and deaths.",
+    "ozet": "[DES · 1953–1971]: Synthetic estrogen DES (diethylstilbestrol) continued to be prescribed to millions of pregnant women for 18 years even after Dieckmann et al. (1953) proved it failed to prevent miscarriages; in 1971, Herbst et al. linked prenatal DES exposure to rare clear-cell vaginal adenocarcinoma in 'DES daughters.' [Dalkon Shield · 1971–1976]: Over the same decades, the Dalkon Shield IUD—marketed without federal premarket device approval—used a multifilament string that wicked bacteria into the uterus, causing severe pelvic inflammatory disease, septic abortions, infertility, and deaths.",
     "iktidar_faili_ve_mekanizma": "Absence of premarket safety regulation for medical devices, aggressive marketing overriding null clinical trial evidence, and lax oversight of women's reproductive products.",
     "silinen_isimler": [
       "Mothers and 'DES daughters' facing intergenerational cancer and reproductive risks",
@@ -776,6 +895,72 @@
       {
         "tur": "Academic Book",
         "referans": "Trent Stephens & Rock Brynner, Dark Remedy: The Impact of Thalidomide and Its Revival as a Vital Medicine (Perseus, 2001)"
+      }
+    ]
+  },
+  {
+    "id": "nusret-fisek-sagligin-sosyallestirilmesi-1961",
+    "baslik": "Nusret Fişek & Law No. 224: Institutionalizing Primary Health Care as a Public Right",
+    "donem": "1961–1983",
+    "yil_siralama": 1961,
+    "cografya": "Ankara, Muş, and Rural Anatolia (Turkey)",
+    "kapsam": "Ottoman / Turkey",
+    "eksenler": [
+      "Class Divide and Poverty"
+    ],
+    "ozet": "Enacted on January 5, 1961 (Official Gazette Jan 12, 1961, No. 10705) and architected by Prof. Dr. Nusret Fişek, Law No. 224 on the Socialization of Health Services challenged urban-centered curative fragmentation with preventive medicine and population-based primary care. Piloted in Muş in 1963, the system planned community health centers (sağlık ocakları) and rural clinics (sağlık evleri) per 5,000–10,000 residents staffed by midwives, nurses, and physicians—implementing universal primary care principles 17 years before the 1978 WHO Alma-Ata Declaration.",
+    "iktidar_faili_ve_mekanizma": "Urban-concentrated curative healthcare distribution leaving rural poor populations without basic preventive services, later compounded by budgetary and staffing underinvestment.",
+    "silinen_isimler": [
+      "Rural Anatolian families who suffered preventable maternal and infant deaths due to lack of local clinicians",
+      "Community midwives and health officers working under harsh field conditions during socialization rollouts"
+    ],
+    "direnis_ve_karsi_bellek": "Prof. Dr. Nusret Fişek's leadership in drafting and piloting Law No. 224, followed by his 1980s tenure heading the Turkish Medical Association (TTB) defending medical ethics against torture and capital punishment.",
+    "bugunku_izi": "Championing preventive medicine, immunization, and free equitable primary care regardless of geography or income.",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "belirsizlik_ve_sinir": "While Law No. 224 marked a historic public-health breakthrough, structural budget shortfalls, physician shortages in eastern provinces, and subsequent health-sector shifts prevented uniform nationwide implementation across all eras.",
+    "kaynaklar": [
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "Law No. 224 on the Socialization of Health Services (Sağlık Hizmetlerinin Sosyalleştirilmesi Hakkında Kanun, Jan 5, 1961; Official Gazette Jan 12, 1961, No. 10705)"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "Nusret H. Fişek, Halk Sağlığına Giriş (Hacettepe University – WHO Center, 1983); TTB Nusret Fişek Public Health Archive"
+      }
+    ]
+  },
+  {
+    "id": "jewish-chronic-disease-hospital-kanser-deneyi-1963",
+    "baslik": "The Jewish Chronic Disease Hospital Case: Unconsented Live Cancer Cell Injections",
+    "donem": "1963–1966",
+    "yil_siralama": 1963,
+    "cografya": "Brooklyn, New York, USA",
+    "kapsam": "Global",
+    "eksenler": [
+      "Disability and Eugenics",
+      "Class Divide and Poverty"
+    ],
+    "ozet": "In July 1963, Sloan-Kettering Institute researcher Dr. Chester M. Southam—with hospital director Dr. Emanuel Mandel's backing—arranged for live human cancer cells to be injected into 22 debilitated, elderly patients at Brooklyn's Jewish Chronic Disease Hospital to test immune rejection. Investigators deliberately omitted the word 'cancer' and withheld written consent on the paternalistic grounds of avoiding patient anxiety. Three resident physicians refused to participate and resigned, and board member William A. Hyman won a landmark Court of Appeals ruling (Hyman v. Jewish Chronic Disease Hospital, 1965) forcing disclosure of hospital charts.",
+    "iktidar_faili_ve_mekanizma": "Prestigious biomedical authority exploiting frail institutionalized elders and withholding material risk disclosure under the guise of benevolent paternalism.",
+    "silinen_isimler": [
+      "22 elderly, chronically ill hospitalized patients injected with live cancer cells without valid disclosure"
+    ],
+    "direnis_ve_karsi_bellek": "Three dissenting resident physicians refusing to participate and board director William A. Hyman's legal victory opening the hospital files—culminating in 1966 New York Board of Regents censures and NIH ethics-board (IRB) reforms.",
+    "bugunku_izi": "The firm bioethical rule that material research risks and experimental nature may never be concealed 'to avoid alarming the patient.'",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "belirsizlik_ve_sinir": "Investigators contended the injected cells were rapidly rejected and caused no tumors; courts and bioethicists nevertheless ruled that intentional omission of material risk violated informed consent regardless of physical outcome.",
+    "kaynaklar": [
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "Matter of Hyman v. Jewish Chronic Disease Hospital, 15 N.Y.2d 317 (N.Y. Ct. App. 1965); New York Board of Regents Discipline Decision (1966)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Elinor Langer, 'Human Experimentation: Cancer Studies at Sloan-Kettering Stir Public Debate on Medical Ethics', Science, 143(3606), 1964, 551–553"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "Jay Katz, Experimentation with Human Beings (Russell Sage Foundation, 1972)"
       }
     ]
   },
@@ -909,6 +1094,37 @@
     ]
   },
   {
+    "id": "havasupai-kabilesi-genetik-onam-davasi-1990",
+    "baslik": "The Havasupai Tribe Genetic Consent Case: Secondary DNA Use & Community Sovereignty",
+    "donem": "1990–2010",
+    "yil_siralama": 1990,
+    "cografya": "Supai and Tempe (Arizona), USA",
+    "kapsam": "Global",
+    "eksenler": [
+      "Racism and Colonialism",
+      "Contemporary Technology and Data Bias"
+    ],
+    "ozet": "Between 1990 and 1994, roughly 100 members of the Havasupai Tribe in Arizona donated blood samples to Arizona State University (ASU) researchers to study their community's high rate of Type 2 diabetes. Relying on vague 'broad consent' wording, researchers used the stored DNA without tribal authorization for studies on schizophrenia, inbreeding, and ancestral migration theories conflicting with tribal beliefs. After Havasupai councilwoman Carletta Tilousi uncovered the misuse at a 2003 university presentation, the tribe fought a seven-year legal battle ending in a 2010 settlement ($700,000 compensation, community remedies, and ceremonial return of frozen blood vials).",
+    "iktidar_faili_ve_mekanizma": "Ambiguous 'broad consent' forms paired with asymmetrical academic power enabling unauthorized secondary research on stored Indigenous biospecimens.",
+    "silinen_isimler": [
+      "Carletta Tilousi and Havasupai tribal members who donated blood in hope of diabetes treatment"
+    ],
+    "direnis_ve_karsi_bellek": "Carletta Tilousi and the Havasupai Tribe's seven-year litigation (Havasupai Tribe v. Arizona Board of Regents, 2008/2010), catalyzing tiered genomic consent models and Indigenous CARE Data Governance Principles.",
+    "bugunku_izi": "Modern biobank ethics affirming that one blanket signature does not authorize unrelated future genomic studies without transparent re-consent and community oversight.",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "belirsizlik_ve_sinir": "Although the 2010 legal settlement carried no formal admission of institutional liability, the case stands in NEJM and global bioethics scholarship as a watershed precedent on secondary biospecimen governance.",
+    "kaynaklar": [
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Michelle M. Mello & Leslie E. Wolf, 'The Havasupai Indian Tribe Case — Lessons for Research Involving Stored Biologic Samples', New England Journal of Medicine, 363(3), 2010, 204–207 (PMID: 20538622)"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "Havasupai Tribe v. Arizona Board of Regents, 220 Ariz. 214, 204 P.3d 1063 (Ariz. Ct. App. 2008); 2010 Settlement Agreement"
+      }
+    ]
+  },
+  {
     "id": "silikozis-ve-kot-taslama-iscileri-2005",
     "baslik": "Uninsured Workers' Lungs and Physician Solidarity: Silicosis Among Denim Sandblasters",
     "donem": "2005–2011 (Global Context: 1930–Present)",
@@ -916,8 +1132,8 @@
     "cografya": "Istanbul, Erzurum, and Bingöl (Turkey)",
     "kapsam": "Ottoman / Turkey",
     "eksenler": [
-      "Class Stratification and Poverty",
-      "Contemporary Tech and Data Bias"
+      "Class Divide and Poverty",
+      "Contemporary Technology and Data Bias"
     ],
     "ozet": "From the 1930s U.S. Hawk's Nest tunnel disaster onward, occupational medicine shows how fatal dust hazards fall first on unregistered and impoverished workers. In 2000s Turkey, an acute, rapidly fatal epidemic of silicosis struck young informal workers manually sandblasting denim jeans with crystalline silica in unventilated workshops for global apparel supply chains. Clinical documentation by Turkish pulmonologists (Dr. Metin Akgün et al., European Respiratory Journal, 2008; Prof. Dr. Zeki Kılıçaslan and the Turkish Medical Association) alongside the Solidarity Committee of Denim Sandblasting Workers compelled Turkey on March 27, 2009 to become the first country to ban textile sandblasting, followed by disability pension protections for uninsured workers under Law No. 6111 in 2011.",
     "iktidar_faili_ve_mekanizma": "Subcontracted fast-fashion supply chains relying on unregistered workshops and lack of occupational safety enforcement, shifting lethal silica exposure onto uninsured young migrants and rural workers.",
@@ -953,9 +1169,9 @@
     "cografya": "Global (Historical Vienna Roots, United States, Latin America & WHO Standards)",
     "kapsam": "Global",
     "eksenler": [
-      "Patriarchy and Female Bodies",
+      "Patriarchy and the Female Body",
       "Racism and Colonialism",
-      "Class Stratification and Poverty"
+      "Class Divide and Poverty"
     ],
     "ozet": "At Vienna General Hospital in 1847, Ignaz Semmelweis proved that maternal deaths from childbed fever in the physicians' First Clinic were nearly triple those of the midwives' Second Clinic due to unwashed hands, yet was ostracized by the medical establishment. Nearly two centuries later, ignoring or minimizing women's voices during pregnancy and birth remains fatal. The WHO's 2014 statement condemned disrespect and abuse during facility-based childbirth as a human rights violation. A 2019 CDC MMWR report documented that Black and Indigenous women in the United States died from pregnancy-related causes at 3.2 and 2.3 times the rate of white women—even with college degrees—symbolized by CDC health-equity epidemiologist Dr. Shalon Irving's 2017 postpartum death after her repeated symptom warnings were dismissed.",
     "iktidar_faili_ve_mekanizma": "Hierarchical clinical authority, non-consensual obstetric interventions, and implicit bias leading clinicians to dismiss pain and postpartum warning signs among Black, Indigenous, and low-income mothers.",
@@ -966,7 +1182,7 @@
     ],
     "direnis_ve_karsi_bellek": "Semmelweis's empirical fight for hand hygiene; legal recognition of 'obstetric violence' across Latin America; Wanda Irving's Dr. Shalon's Maternal Action Project; and WHO's 2014 Respectful Maternity Care framework.",
     "bugunku_izi": "Pairing lifesaving clinical obstetrics with respectful listening, explicit consent, the CDC 'Hear Her' warning-sign standard, and systemic reform to close preventable racial and class gaps in maternal survival.",
-    "kanit_seviyesi": "Peer-Reviewed Scientific Study",
+    "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
     "belirsizlik_ve_sinir": "Modern hospital obstetrics dramatically lowered overall maternal mortality worldwide; archiving this issue does not oppose hospital childbirth, but insists that technical care fails when consent and attentive listening are unequally distributed.",
     "kaynaklar": [
       {

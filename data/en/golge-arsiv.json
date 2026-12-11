@@ -16,8 +16,8 @@
       "rol_etiketi": "Resistance & Counter-Memory",
       "donem": "1894–1952",
       "cografya": "Istanbul, Turkey",
-      "resmi_tarihin_golgesi": "Istanbul's Faculty of Medicine barred female students, and male medical authorities resisted her practice even after graduation.",
-      "geri_kazanilan_hafiza": "Trained in Germany, she became Turkey's first licensed female physician in 1923. Through the Süt Damlası clinic for impoverished mothers and infants, she forged a lasting legacy uniting gender equality with social medicine.",
+      "resmi_tarihin_golgesi": "Istanbul's Faculty of Medicine barred female students until September 1922; following late-Ottoman pioneers such as İrini Anna Polidi (1896) and Zaruhi Kavalcıyan (1903), Safiye Ali still confronted institutional exclusion and fee discrimination from male peers.",
+      "geri_kazanilan_hafiza": "Trained in Germany, in June 1923 she became the first Muslim/Turkish woman licensed to practice independently in the Republic of Turkey—joining Polidi, Kavalcıyan, and the 1922 Darülfünun women's cohort while leading maternal-infant care at the Süt Damlası clinic.",
       "bagli_vaka_id": "dr-safiye-ali-direnis-1923"
     },
     {
@@ -139,6 +139,26 @@
       "resmi_tarihin_golgesi": "Despite her dual doctorate, CDC public health expertise, and continuous follow-up, her postpartum hypertension and pain warnings were repeatedly brushed aside.",
       "geri_kazanilan_hafiza": "Her preventable death and her mother Wanda Irving's advocacy catalyzed national maternal health reform and the CDC's 'Hear Her' campaign.",
       "bagli_vaka_id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014"
+    },
+    {
+      "id": "prof-dr-nusret-fisek",
+      "isim": "Prof. Dr. Nusret Fişek",
+      "rol_etiketi": "Resistance & Counter-Memory",
+      "donem": "1914–1990",
+      "cografya": "Ankara / Muş, Turkey",
+      "resmi_tarihin_golgesi": "Healthcare delivery remained concentrated in urban hospitals and fragmented curative clinics rather than universal rural primary care.",
+      "geri_kazanilan_hafiza": "Architect of Turkey's 1961 Law No. 224 on the Socialization of Health Services establishing community health centers (sağlık ocakları) and preventive team care; later led the Turkish Medical Association (1980s) in defending medical ethics against torture and capital punishment.",
+      "bagli_vaka_id": "nusret-fisek-sagligin-sosyallestirilmesi-1961"
+    },
+    {
+      "id": "carletta-tilousi-ve-havasupai",
+      "isim": "Carletta Tilousi & Members of the Havasupai Tribe",
+      "rol_etiketi": "Bore the Cost / Witness",
+      "donem": "1990–2010",
+      "cografya": "Supai / Arizona, USA",
+      "resmi_tarihin_golgesi": "Blood samples donated for Type 2 diabetes research were repurposed under vague broad consent language for unapproved studies on schizophrenia, inbreeding, and migration.",
+      "geri_kazanilan_hafiza": "After discovering the secondary use at a 2003 dissertation presentation, councilwoman Carletta Tilousi spearheaded a landmark lawsuit resulting in the 2010 return of remaining frozen vials and Indigenous genomic consent safeguards.",
+      "bagli_vaka_id": "havasupai-kabilesi-genetik-onam-davasi-1990"
     }
   ],
   "arsivsel_sessizlik": [

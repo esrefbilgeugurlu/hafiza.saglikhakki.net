@@ -1,5 +1,37 @@
 [
   {
+    "id": "reich-insan-deneyleri-yonergesi-1931",
+    "yil": 1931,
+    "donem_etiketi": "1931",
+    "belge_adi": "German Reich Guidelines on Human Experimentation (Richtlinien)",
+    "kurum_veya_kaynak": "German Reich Ministry of the Interior",
+    "kategori": "International Ethics Code",
+    "tetikleyen_tarihsel_baglam": "The 1930 Lübeck BCG tuberculosis vaccine contamination tragedy (72 infant deaths) and legislative scrutiny of earlier non-consensual clinical studies.",
+    "temel_kazanim": "Sixteen years before Nuremberg, formally codified explicit informed consent, mandatory prior animal testing, protection of dying patients, and prohibition of exploiting socioeconomic vulnerability.",
+    "sinirlilik_ve_guncel_gerilim": "Despite remaining formally on the books, the guidelines were systematically violated under the Nazi regime—proving written ethics codes collapse without democratic oversight and rule of law.",
+    "bagli_vaka_idler": [
+      "lubeck-bcg-ve-elixir-sulfanilamide-1930",
+      "ravensbruck-ve-birim-731"
+    ],
+    "referans": "Reichsminister des Innern, Richtlinien für neuartige Heilbehandlung und für die Vornahme wissenschaftlicher Versuche am Menschen (Feb 28, 1931)"
+  },
+  {
+    "id": "abd-fdc-ilac-guvenligi-yasasi-1938",
+    "yil": 1938,
+    "donem_etiketi": "1938",
+    "belge_adi": "U.S. Federal Food, Drug, and Cosmetic Act (FD&C Act)",
+    "kurum_veya_kaynak": "U.S. Congress & FDA",
+    "kategori": "Legislation / Regulation",
+    "tetikleyen_tarihsel_baglam": "The 1937 Elixir Sulfanilamide disaster, in which toxic diethylene glycol solvent marketed without toxicity testing killed over 100 children and adults.",
+    "temel_kazanim": "For the first time in U.S. history, required manufacturers to submit premarket proof of drug safety prior to marketing, founding modern drug regulatory review.",
+    "sinirlilik_ve_guncel_gerilim": "While establishing premarket safety, proof of efficacy was not legally mandated until the 1962 Kefauver-Harris Drug Amendments following thalidomide.",
+    "bagli_vaka_idler": [
+      "lubeck-bcg-ve-elixir-sulfanilamide-1930",
+      "talidomid-ve-frances-kelsey-1957"
+    ],
+    "referans": "Federal Food, Drug, and Cosmetic Act of 1938, Public Law 75-717, U.S. FDA History Archives"
+  },
+  {
     "id": "nurnberg-kodu-1947",
     "yil": 1947,
     "donem_etiketi": "1947",
@@ -13,6 +45,22 @@
       "ravensbruck-ve-birim-731"
     ],
     "referans": "Trials of War Criminals before the Nuernberg Military Tribunals under Control Council Law No. 10, Vol. 2 (1949), pp. 181–182"
+  },
+  {
+    "id": "turkiye-224-sosyallestirme-kanunu-1961",
+    "yil": 1961,
+    "donem_etiketi": "1961",
+    "belge_adi": "Law No. 224 on the Socialization of Health Services (Turkey)",
+    "kurum_veya_kaynak": "Grand National Assembly of Turkey & Ministry of Health (Architect: Prof. Dr. Nusret Fişek)",
+    "kategori": "Domestic Law / Patient Rights",
+    "tetikleyen_tarihsel_baglam": "Severe rural-urban inequities leaving Anatolian villages outside preventive primary care and facing high preventable maternal and infant mortality.",
+    "temel_kazanim": "Seventeen years before the 1978 WHO Alma-Ata Declaration, enshrined universal free primary care through neighborhood clinics (sağlık ocakları) and rural health houses staffed by multidisciplinary teams.",
+    "sinirlilik_ve_guncel_gerilim": "Chronic budget constraints and later market-oriented health financing reforms generated persistent tensions between preventive primary care and performance-driven hospital volume.",
+    "bagli_vaka_idler": [
+      "nusret-fisek-sagligin-sosyallestirilmesi-1961",
+      "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892"
+    ],
+    "referans": "Law No. 224 (Sağlık Hizmetlerinin Sosyalleştirilmesi Hakkında Kanun, Jan 5, 1961; Official Gazette Jan 12, 1961, No. 10705)"
   },
   {
     "id": "kefauver-harris-1962",
@@ -98,12 +146,13 @@
     "belge_adi": "National Research Act & The Belmont Report",
     "kurum_veya_kaynak": "U.S. National Commission for the Protection of Human Subjects",
     "kategori": "International Ethics Code",
-    "tetikleyen_tarihsel_baglam": "Peter Buxtun's 1972 Tuskegee whistleblowing, Dr. Henry Beecher's 1966 NEJM exposé of 22 unethical studies, and U.S. Senate hearings.",
+    "tetikleyen_tarihsel_baglam": "Peter Buxtun's 1972 Tuskegee whistleblowing, Dr. Henry Beecher's 1966 NEJM exposé of 22 unethical studies (alongside the 1963 Brooklyn live cancer-cell injections), and U.S. Senate hearings.",
     "temel_kazanim": "Mandated Institutional Review Boards (IRBs) in 1974 and articulated the three pillars of modern bioethics in 1979: Respect for Persons, Beneficence, and Justice (fair distribution of research burdens and benefits).",
     "sinirlilik_ve_guncel_gerilim": "Despite formal endorsement of the Justice principle, economically vulnerable populations continue to shoulder a disproportionate share of early-phase Phase I toxicity testing.",
     "bagli_vaka_idler": [
       "tuskegee-frengi-deneyi-1932",
       "willowbrook-ve-beecher-ifsasi-1956",
+      "jewish-chronic-disease-hospital-kanser-deneyi-1963",
       "faz-1-profesyonel-gonulluler-ve-etik-ihraci"
     ],
     "referans": "National Research Act (1974); The Belmont Report (April 18, 1979)"
@@ -243,7 +292,8 @@
     "temel_kazanim": "Granted two Lacks family representatives voting seats on the NIH working group reviewing HeLa genome access requests and required formal acknowledgment of Henrietta Lacks in resulting publications.",
     "sinirlilik_ve_guncel_gerilim": "Applies specifically to NIH-controlled HeLa genomic data and does not establish a universal legal or benefit-sharing mechanism for historical biospecimens.",
     "bagli_vaka_idler": [
-      "henrietta-lacks-ve-porto-riko-hapi"
+      "henrietta-lacks-ve-porto-riko-hapi",
+      "havasupai-kabilesi-genetik-onam-davasi-1990"
     ],
     "referans": "K. L. Hudson & F. S. Collins, 'Biospecimen policy: Family matters', Nature, 500, 2013, 141–142"
   },

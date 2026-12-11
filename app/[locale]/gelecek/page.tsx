@@ -18,6 +18,10 @@ export async function generateMetadata({
   if (!isValidLocale(locale)) return {};
   return buildLocaleMetadata(locale, "/gelecek", {
     title: locale === "tr" ? "Adil Tıp & Haklar" : "Equitable Medicine",
+    description:
+      locale === "tr"
+        ? "Tarihsel istismar ve güncel dışlanma arasındaki bağlar, dört paydaşlı adil tıp gündemi ve gençler için yazdırılabilir 5 Aydınlatılmış Onam Sorusu cep kartı."
+        : "Connecting historical exploitation and contemporary exclusion: a four-stakeholder health equity agenda and printable 5-question Informed Consent pocket card.",
   });
 }
 

@@ -38,10 +38,10 @@
       "alt_baslik": "Moving beyond linear stories of scientific triumph to trace power, erased names, and institutional reform through primary archives.",
       "tema": "acik",
       "vurgulu_metrikler": [
-        "34 Verified Cases (25 Global · 9 Ottoman/Turkey)",
+        "40 Verified Cases (28 Global · 12 Ottoman/Turkey)",
         "9 Medical Objects",
-        "14+11 Shadow Archive",
-        "20 Ethics Milestones"
+        "16+11 Shadow Archive",
+        "23 Ethics Milestones"
       ],
       "maddeler": [
         {
@@ -182,7 +182,7 @@
       "maddeler": [
         {
           "baslik": "Mothers of Gynecology in the Shadow of Sims",
-          "aciklama": "J. Marion Sims developed fistula repair and the speculum on enslaved women Anarcha, Betsey, and Lucy, denying anesthesia despite ether's availability after 1846 under racialized pain myths."
+          "aciklama": "J. Marion Sims began operating in December 1845 and continued performing surgeries on Anarcha, Betsey, and Lucy without anesthesia through 1849 even after ether entered clinical use in October 1846."
         },
         {
           "baslik": "Diagnosing Flight and Nonconformity",
@@ -281,22 +281,22 @@
       "alt_baslik": "Reading Turkish medical history through its distinct biopolitical mechanisms without anachronistic parallels.",
       "tema": "acik",
       "vurgulu_metrikler": [
-        "Midwifery Class (1842)",
-        "Toptaşı Asylum (1873)",
-        "Erzurum 1915 · 1930 Eugenics Limit"
+        "Consent Deeds (1524–1677)",
+        "Telkihhâne (1892) · Midwives",
+        "Erzurum 1915 · 1930/1936 Limit"
       ],
       "maddeler": [
         {
-          "baslik": "Masculinization of Birth & Gendered Syphilis Policing",
-          "aciklama": "Midwives were cast as 'ignorant hags' after 1842, while 1884/1915 regulations enforced weekly police-medical inspections on poor women while exempting male clients."
+          "baslik": "Surgical Consent Deeds, Vaccine Memory & Midwives",
+          "aciklama": "Bursa/Üsküdar sharia court deeds recorded written risk contracts from 1524; Telkihhâne-i Şâhâne (1892) pioneered domestic smallpox vaccine production, while 1884/1915 rules policed poor women one-sidedly."
         },
         {
           "baslik": "Toptaşı Asylum & WWI Ottoman POWs",
           "aciklama": "Despite Luigi Mongeri's chain-removal reforms, wartime scarcity entrenched isolation at Toptaşı; returning WWI POWs saw 'barbed-wire psychosis' silenced as national weakness."
         },
         {
-          "baslik": "Crucial Historical Nuances: Erzurum 1915 & 1930s Eugenics",
-          "aciklama": "In 1915, Dr. Tevfik Sağlam championed inactivated typhus vaccines in internal dissent. Crucially, while eugenics was debated in 1930s Turkey, compulsory sterilization laws were never enacted."
+          "baslik": "Crucial Nuances: Erzurum 1915 & 1930/1936 Eugenics Limit",
+          "aciklama": "In 1915, Dr. Tevfik Sağlam championed inactivated typhus vaccines in internal dissent (a 1919 commission dismissed extermination claims). Despite 1930 premarital exams, Turkey never passed forced sterilization and criminalized it under the 1936 Penal Code (Law No. 3038)."
         }
       ],
       "alt_not": "Sources: Gülhan Balsoy; Fatih Artvinli; Yücel Yanıkdağ, Healing the Nation (2013); Ayça Alemdaroğlu (2005); Şeref Etker.",
@@ -318,18 +318,18 @@
       "alt_baslik": "Three landmark Turkish struggles where clinical rigor allied directly with women's, patients', and workers' rights.",
       "tema": "acik",
       "vurgulu_metrikler": [
-        "Dr. Safiye Ali (1923)",
-        "Leprosy Anti-Stigma (1976)",
+        "Polidi · Kavalcıyan · Safiye Ali",
+        "Law No. 224 (1961)",
         "World-First Ban (2009)"
       ],
       "maddeler": [
         {
-          "baslik": "Dr. Safiye Ali: Defying Institutional Exclusion",
-          "aciklama": "Barred from Ottoman medical school, she graduated in Germany to become Turkey's first licensed woman physician (1923), pioneering Süt Damlası maternal-infant care."
+          "baslik": "Pioneer Women Physicians & Dr. Safiye Ali",
+          "aciklama": "Following pioneers İrini Anna Polidi (1896) and Zaruhi Kavalcıyan (1903), Darülfünun admitted women in Sept 1922; German-trained Dr. Safiye Ali earned independent Turkish clinic licensure in June 1923."
         },
         {
-          "baslik": "Prof. Dr. Türkan Saylan: Ending Leprosy Isolation",
-          "aciklama": "Founding the Leprosy Relief Association in 1976, she dismantled centuries of Miskinler Tekkesi exclusion through multi-drug therapy and Anatolian outreach (1986 Gandhi Award)."
+          "baslik": "Prof. Dr. Nusret Fişek (Law No. 224) & Prof. Dr. Türkan Saylan",
+          "aciklama": "Turkey's 1961 Law No. 224 piloted free rural primary clinics (sağlık ocakları) from Muş ahead of Alma-Ata; Prof. Dr. Türkan Saylan dismantled leprosy stigma from 1976 onward (1986 Gandhi Award)."
         },
         {
           "baslik": "Denim Sandblasters & Pulmonologist Solidarity",
@@ -490,11 +490,11 @@
     {
       "sira": 15,
       "bolum_etiketi": "FROM RESISTANCE TO EQUITABLE POLICY",
-      "baslik": "20 Bioethics Milestones & Four-Stakeholder Agenda",
+      "baslik": "23 Bioethics Milestones & Four-Stakeholder Agenda",
       "alt_baslik": "Rights did not descend from above—turning historical reckoning into shared institutional responsibility.",
       "tema": "acik",
       "vurgulu_metrikler": [
-        "1947 Nuremberg → 2023 ATS",
+        "1931 Richtlinien → 2023 ATS",
         "4 Stakeholder Pillars",
         "DNDi · MPP · FDORA 2022"
       ],
@@ -512,7 +512,7 @@
           "aciklama": "Co-design trials with patients and scale voluntary licensing (ICH-GCP, MPP, DNDi) while youth workshops and open archives sustain health literacy."
         }
       ],
-      "alt_not": "Explore all 20 linked bioethical and legal milestones interactively at /en/direnis.",
+      "alt_not": "Explore all 23 linked bioethical and legal milestones interactively at /en/direnis.",
       "bagli_vaka_idler": [
         "ravensbruck-ve-birim-731",
         "tuskegee-frengi-deneyi-1932",

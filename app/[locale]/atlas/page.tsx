@@ -12,8 +12,13 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   if (!isValidLocale(locale)) return {};
+  const vakalar = getVakalar(locale);
   return buildLocaleMetadata(locale, "/atlas", {
     title: locale === "tr" ? "Zaman & Mekân Atlası" : "Time & Space Atlas",
+    description:
+      locale === "tr"
+        ? `MÖ 1750'den günümüze, küresel tıp tarihinden Osmanlı ve Türkiye arşivlerine ${vakalar.length} doğrulanmış vakanın iktidar eksenine ve kanıt seviyesine göre aranabilir atlası.`
+        : `Searchable bilingual atlas of ${vakalar.length} verified cases spanning 1750 BCE to the present across global and Ottoman-Turkish medical history.`,
   });
 }
 

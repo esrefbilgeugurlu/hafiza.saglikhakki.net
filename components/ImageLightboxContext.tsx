@@ -3,6 +3,7 @@
 import React, { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";
 import { ExternalLink, X } from "lucide-react";
 import type { Locale } from "@/types/archive";
+import { formatMediaDateLabel } from "@/lib/archive-data";
 
 export interface LightboxPayload {
   src: string;
@@ -136,7 +137,18 @@ export function ImageLightboxProvider({
                     <div className="mt-1.5 flex flex-wrap items-center justify-between gap-2 font-mono-code text-[10px] text-[#B3ADA2]">
                       <span>{item.source ?? ""}</span>
                       <span>
-                        {[item.year, item.license].filter(Boolean).join(" · ")}
+                        {[
+                          item.year
+                            ? formatMediaDateLabel(
+                                item.year,
+                                item.source ?? "",
+                                locale
+                              )
+                            : null,
+                          item.license,
+                        ]
+                          .filter(Boolean)
+                          .join(" · ")}
                       </span>
                     </div>
                   )}

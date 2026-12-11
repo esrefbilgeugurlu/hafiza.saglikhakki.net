@@ -17,8 +17,13 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   if (!isValidLocale(locale)) return {};
+  const milestones = getEtikCizelge(locale);
   return buildLocaleMetadata(locale, "/direnis", {
     title: locale === "tr" ? "Direniş & Etik Çizelgesi" : "Resistance & Ethics Timeline",
+    description:
+      locale === "tr"
+        ? `1931 Alman Yönergesi ve 1947 Nürnberg Kodu'ndan 2023 klinik formül reformlarına ${milestones.length} biyoetik ve hukuki dönüm noktası.`
+        : `${milestones.length} bioethical and legal milestones from the 1931 Research Guidelines and 1947 Nuremberg Code to 2023 race-neutral clinical formulas.`,
   });
 }
 
@@ -38,7 +43,7 @@ export default async function DirenisPage({
     <div className="space-y-8">
       <header className="max-w-3xl space-y-3">
         <span className="font-mono-code text-xs uppercase tracking-wider text-[var(--green)]">
-          {locale === "tr" ? "SERGİ ODASI 04 · 1947–2023" : "EXHIBITION GALLERY 04 · 1947–2023"}
+          {locale === "tr" ? "SERGİ ODASI 04 · 1931–2023" : "EXHIBITION GALLERY 04 · 1931–2023"}
         </span>
         <h1 className="font-serif-display text-3xl font-semibold tracking-tight text-[var(--ink)] sm:text-4xl">
           {locale === "tr"

@@ -46,7 +46,69 @@
     },
     {
       "baslik": "Bilim Yanlısı Eleştirel Çerçeve",
-      "aciklama": "Bu arşiv modern tıbba, aşılara veya klinik araştırmalara karşı değil; sağlık biliminin tüm insanları kapsayacak biçimde etik, şeffaf ve adil işlemesi için oluşturulmuştur."
+      "aciklama": "Bu arşiv tıp tarihinin bilimsel ilerlemelerini, etik ihlallerini, adı unutulan öznelerini ve insan hakları mücadelesini birlikte değerlendirir; modern tıbba, aşılara veya klinik araştırmalara karşı değil, sağlık biliminin tüm insanları kapsayacak biçimde etik, şeffaf ve adil işlemesi için oluşturulmuştur."
+    }
+  ],
+  "kavramlar_sozlugu": [
+    {
+      "terim": "Aydınlatılmış Onam vs. Cerrahi Rıza Senedi (Hüccet-i Şer'iyye)",
+      "donem_veya_baglam": "16. yy Osmanlı Hukuku → 1947 Nürnberg / 1998 Mevzuatı",
+      "aciklama": "Osmanlı şer'iyye sicillerindeki rıza senetleri hastanın ameliyata onayını ve ücreti kayıt altına alsa da öncelikle cerrahı diyet (kan parası) davalarından koruyan bir ibra sözleşmesiydi. Modern aydınlatılmış onam ise bireyin kendi bedeni üzerindeki özerkliğini, risk ve alternatifleri anlayarak özgürce karar verme ve dilediği an vazgeçme hakkını esas alır.",
+      "bagli_vaka_id": "osmanli-cerrahi-riza-senetleri-1524"
+    },
+    {
+      "terim": "Bimarhane ve Miskinler Tekkesi",
+      "donem_veya_baglam": "Osmanlı İmparatorluğu (19. yy – 1927)",
+      "aciklama": "Osmanlı'da bimarhane akıl ve ruh sağlığı hastalarının tedavi ve tecrit edildiği kurumları (Toptaşı Bimarhanesi), miskinler tekkesi ise cüzzam (lepra) hastalarının vakıf yardımıyla barındırıldığı ancak toplum dışına çıkarıldığı tecrit mekânlarını ifade eder.",
+      "bagli_vaka_id": "toptasi-bimarhanesi-1873"
+    },
+    {
+      "terim": "Telkihhâne-i Şâhâne ve Hıfzıssıhha",
+      "donem_veya_baglam": "1892–1930'lar (Osmanlı / Erken Cumhuriyet)",
+      "aciklama": "Telkihhâne-i Şâhâne, 1892'de İstanbul'da yerli ve standardize çiçek aşısı üretmek üzere kurulan Aşıhane'dir; Hıfzıssıhha (halk sağlığı ve koruyucu hekimlik) ise salgınlara karşı kamusal aşı, serum ve sıhhi koruma sistemini tanımlar.",
+      "bagli_vaka_id": "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892"
+    },
+    {
+      "terim": "Öjeni vs. Pronatalist Halk Sağlığı",
+      "donem_veya_baglam": "1920'ler–1940'lar",
+      "aciklama": "Öjeni, 'uygunsuz' sayılan engelli, hasta veya yoksul grupların üremesini zorla kısıtlamayı (negatif öjeni) savunan ideolojidir. Erken Cumhuriyet Türkiye'sinde 1930 evlilik muayenesi ve öjeni söylemi tartışılmışsa da zorunlu kısırlaştırma yasalaşmamış; 1936 TCK değişikliği nüfus artırıcı (pronatalist) çizgide rızasız kısırlaştırmayı suç saymıştır.",
+      "bagli_vaka_id": "erken-cumhuriyet-ojeni-tartismasi-1930"
+    },
+    {
+      "terim": "Lomidinasyon (Lomidinization)",
+      "donem_veya_baglam": "1948–1954 Fransız/Belçika Orta Afrikası",
+      "aciklama": "Uyku hastalığına karşı koruyucu olduğu iddiasıyla Afrikalı köylere altı ayda bir zorla uygulanan toplu Lomidine (pentamidin) enjeksiyon seferberliğinin sömürge tıbbındaki adıdır; Kasım 1954 Gribi (Kamerun) gazlı kangren felaketiyle hafızaya kazındı.",
+      "bagli_vaka_id": "somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906"
+    },
+    {
+      "terim": "Arşivsel Sessizlik",
+      "donem_veya_baglam": "Tıp Tarihçiliği ve Hafıza Çalışmaları",
+      "aciklama": "Resmî defterlerin buluşçuları ve kurumları adıyla kaydederken hastaları, esirleri veya ebeleri yalnızca numara, koğuş kodu ya da idari kategoriyle anması sonucu bireysel isimlerin ve tanıklıkların tarihten silinmesidir.",
+      "bagli_vaka_id": "ravensbruck-ve-birim-731"
+    },
+    {
+      "terim": "Etik İhracı (Ethics Dumping)",
+      "donem_veya_baglam": "Küresel Klinik Araştırmalar · TRUST Kodu (2018)",
+      "aciklama": "Yüksek gelirli ülkelerdeki araştırma kurumlarının kendi ülkelerinde etik kurul onayı alamayacak veya maliyetli kalacak klinik çalışmaları denetimi zayıf, düşük gelirli coğrafyalara taşımasıdır.",
+      "bagli_vaka_id": "faz-1-profesyonel-gonulluler-ve-etik-ihraci"
+    },
+    {
+      "terim": "10/90 Araştırma Açığı",
+      "donem_veya_baglam": "1999 Global Forum Raporu → Günümüz",
+      "aciklama": "Küresel sağlık Ar-Ge harcamalarının büyük çoğunluğunun yüksek gelirli pazarlardaki hastalıklara yönelip, küresel hastalık yükünün büyük kısmını taşıyan yoksul ve tropikal coğrafya hastalıklarının geride bırakılması asimetrisidir.",
+      "bagli_vaka_id": "10-90-acigi-ve-asi-adaletsizligi"
+    },
+    {
+      "terim": "Yetim İlaç Paradoksu",
+      "donem_veya_baglam": "1983 ABD / 2000 AB Mevzuatı → Günümüz",
+      "aciklama": "Nadir hastalıklara teşvik için verilen pazar münhasırlığı sayesinde yüzlerce yeni tedavi geliştirilmiş olsa da kamu fonlu temel keşiflerin milyon dolarlık tekel fiyatlarına dönüşmesi ve nadir hastalıkların %90+'ının hâlâ tedavisiz kalması çelişkisidir.",
+      "bagli_vaka_id": "nadir-hastaliklar-yetim-ilac-paradoksu"
+    },
+    {
+      "terim": "Varsayılan İnsan Normu ve Algoritmik Önyargı",
+      "donem_veya_baglam": "1977 Dışlaması → 2023 Klinik Formül Reformları",
+      "aciklama": "Tıbbi cihazların (nabız oksimetresi), ilaç dozlarının (Zolpidem), genomik veri tabanlarının (%78 Avrupa) ve sağlık yapay zekâlarının dar ve erkek-egemen referans örneklemlerle kurulması sonucu diğer gruplarda sistematik tanı ve tedavi hatası üretmesidir.",
+      "bagli_vaka_id": "ilac-dozlari-genetik-ve-klinik-formuller"
     }
   ]
 }

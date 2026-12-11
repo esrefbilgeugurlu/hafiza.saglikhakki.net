@@ -1,6 +1,7 @@
 import type {
   EtikBelge,
   GelecekRehberVerisi,
+  GlossaryTerm,
   GolgeArsivVerisi,
   Locale,
   NesneKarti,
@@ -43,6 +44,7 @@ export interface MethodologyPrinciple {
 export interface EditoryalMetinlerVerisi {
   ana_sayfa_scrollytelling: ScrollytellingScene[];
   metodoloji_ilkeleri: MethodologyPrinciple[];
+  kavramlar_sozlugu?: GlossaryTerm[];
 }
 
 export interface ArchiveMediaEntry {
@@ -179,6 +181,22 @@ export function getOpenArchiveLinks(vaka: Vaka): OpenArchivePortal[] {
           tr: "1921 esir müzakereleri ve sağlık mevzuatı tutanakları",
           en: "1921 parliamentary debates and public health legislative transcripts",
         },
+      },
+      {
+        name: "T.C. Cumhurbaşkanlığı Devlet Arşivleri",
+        url: "https://www.devletarsivleri.gov.tr",
+        note: {
+          tr: "Osmanlı Arşivi (BOA) sıhhiye, bimarhane ve nizamname belgeleri",
+          en: "Presidency of State Archives Ottoman sanitary, asylum, and decree catalogs",
+        },
+      },
+      {
+        name: "Mevzuat Bilgi Sistemi (Resmî Gazete)",
+        url: "https://www.mevzuat.gov.tr",
+        note: {
+          tr: "1593 Umumi Hıfzıssıhha, 224 Sayılı Kanun, 6111 Sayılı Kanun ve Hasta Hakları Yönetmeliği",
+          en: "Official Gazette texts: Law No. 1593, Law No. 224, Law No. 6111, and Patient Rights Regulation",
+        },
       }
     );
   } else {
@@ -237,6 +255,80 @@ export function isSpecialTransparencyCase(vaka: Vaka): boolean {
     lvl.includes("Myth") ||
     lvl.includes("Secondary")
   );
+}
+
+export type SourceTier = "primary" | "academic" | "other";
+
+export function classifySourceTier(tur: string): SourceTier {
+  const normalized = tur.toLocaleLowerCase("en-US");
+  if (
+    normalized.includes("birincil") ||
+    normalized.includes("primary") ||
+    normalized.includes("mevzuat") ||
+    normalized.includes("legislation") ||
+    normalized.includes("tutanak") ||
+    normalized.includes("transcript")
+  ) {
+    return "primary";
+  }
+  if (
+    normalized.includes("hakemli") ||
+    normalized.includes("peer") ||
+    normalized.includes("akademik") ||
+    normalized.includes("academic")
+  ) {
+    return "academic";
+  }
+  return "other";
+}
+
+export function getSourceTierBadgeLabel(
+  tier: SourceTier,
+  locale: Locale
+): string {
+  switch (tier) {
+    case "primary":
+      return locale === "tr" ? "Birincil / Mevzuat" : "Primary / Statutory";
+    case "academic":
+      return locale === "tr" ? "Hakemli / Akademik" : "Peer-Reviewed / Academic";
+    case "other":
+      return locale === "tr" ? "Belgesel / Rapor" : "Documentary / Record";
+  }
+}
+
+export function extractPubMedUrl(referans: string): string | null {
+  const match = referans.match(/PMID:\s*(\d+)/i);
+  return match ? `https://pubmed.ncbi.nlm.nih.gov/${match[1]}/` : null;
+}
+
+export function isEditorialPlateSource(source: string): boolean {
+  return source.includes("Müze Gravürü") || source.includes("Ed. Plate");
+}
+
+export function formatMediaDateLabel(
+  year: string,
+  source: string,
+  locale: Locale
+): string {
+  if (isEditorialPlateSource(source)) {
+    return locale === "tr"
+      ? `Temsilî Dönem (Gravür): ${year}`
+      : `Depicted Era (Plate): ${year}`;
+  }
+  return locale === "tr"
+    ? `Görsel Tarihi: ${year}`
+    : `Visual Date: ${year}`;
+}
+
+export function formatMediaCardBadge(
+  year: string,
+  source: string,
+  locale: Locale
+): string {
+  if (isEditorialPlateSource(source)) {
+    return locale === "tr" ? `Gravür · ${year}` : `Plate · ${year}`;
+  }
+  return locale === "tr" ? `Görsel: ${year}` : `Photo: ${year}`;
 }
 
 export function getAggregatedBibliography(locale: Locale): AggregatedCitation[] {

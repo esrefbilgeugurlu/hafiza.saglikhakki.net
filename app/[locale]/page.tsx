@@ -96,8 +96,8 @@ export default async function HomePage({
       title: locale === "tr" ? "Direniş & Biyoetik Çizelgesi" : "Resistance & Ethics Timeline",
       desc:
         locale === "tr"
-          ? `1947 Nürnberg Kodu'ndan 2023 klinik formül reformlarına ${etik.length} etik ve hukuki dönüm noktası.`
-          : `${etik.length} bioethical and legal turning points from the 1947 Nuremberg Code to 2023 race-neutral clinical formulas.`,
+          ? `1931 Alman İnsan Deneyleri Yönergesi'nden 2023 klinik formül reformlarına ${etik.length} etik ve hukuki dönüm noktası.`
+          : `${etik.length} bioethical and legal turning points from the 1931 Research Guidelines and 1947 Nuremberg Code to 2023 race-neutral clinical formulas.`,
     },
     {
       href: `/${locale}/gelecek`,
@@ -154,8 +154,8 @@ export default async function HomePage({
               </p>
               <p className="mt-1.5 text-sm leading-relaxed text-[var(--ink-muted)] sm:text-[15px]">
                 {locale === "tr"
-                  ? "Antik Çağ'dan 21. yüzyıla, küresel tıp tarihinden Osmanlı ve Türkiye arşivlerine uzanan 34 belgeli vakayla; tıbbi bilgi üretilirken kimin rızasının çiğnendiğini, kimin adının silindiğini ve bugünün hasta haklarının nasıl kazanıldığını kayıt altına alır. Bilime veya aşıya karşı değil; kimsenin 'gözden çıkarılabilir' sayılmadığı, şeffaf ve kapsayıcı bir sağlık hakkı için hafızanın yanındadır."
-                  : "Across 34 documented cases spanning Antiquity to the 21st century—bridging global medical history with Ottoman and Turkish archives—this space records whose consent was bypassed, whose names were erased, and how patient rights were won. Not against science or vaccines, it stands with memory for transparent, inclusive healthcare where no body is expendable."}
+                  ? `Tıp tarihinin bilimsel ilerlemelerini, etik ihlallerini, adı unutulan öznelerini ve insan hakları mücadelesini birlikte inceleyen ${vakalar.length} belgeli vakayla; kimin rızasının çiğnendiğini ve bugünün hasta haklarının nasıl kazanıldığını kayıt altına alır. Bilime veya aşıya karşı değil; şeffaf ve kapsayıcı sağlık hakkı için hafızanın yanındadır.`
+                  : `Across ${vakalar.length} documented cases spanning Antiquity to the 21st century—examining scientific advances alongside ethical violations, erased names, and human rights struggles—this space records how informed consent and patient rights were won. Not against science or vaccines, it stands with memory for transparent, inclusive healthcare.`}
               </p>
             </div>
 

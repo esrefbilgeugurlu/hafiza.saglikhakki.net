@@ -19,8 +19,14 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   if (!isValidLocale(locale)) return {};
+  const vakalar = getVakalar(locale);
+  const milestones = getEtikCizelge(locale);
   return buildLocaleMetadata(locale, "/metodoloji", {
     title: locale === "tr" ? "Metodoloji & Kaynakça" : "Methodology & Sources",
+    description:
+      locale === "tr"
+        ? `${vakalar.length} vaka ve ${milestones.length} etik belge için üç katmanlı kanıt standardı, temel kavramlar sözlüğü ve aranabilir akademik kaynakça.`
+        : `Three-tier verification standard, key bioethics terminology glossary, and searchable academic bibliography across ${vakalar.length} cases and ${milestones.length} milestones.`,
   });
 }
 
@@ -58,6 +64,7 @@ export default async function MetodolojiPage({
 
       <MethodologyView
         principles={editoryal.metodoloji_ilkeleri}
+        glossary={editoryal.kavramlar_sozlugu ?? []}
         vakalar={vakalar}
         citations={citations}
         locale={locale}

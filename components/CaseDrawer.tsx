@@ -7,9 +7,12 @@ import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
+  CheckCircle2,
   ExternalLink,
   FileSearch,
   Frame,
+  Link2,
+  Mail,
   MapPin,
   Scale,
   ShieldAlert,
@@ -22,8 +25,12 @@ import {
 import { useCaseDrawer } from "./CaseDrawerContext";
 import { useImageLightbox } from "./ImageLightboxContext";
 import {
+  classifySourceTier,
+  extractPubMedUrl,
+  formatMediaDateLabel,
   getCaseMedia,
   getOpenArchiveLinks,
+  getSourceTierBadgeLabel,
   isSpecialTransparencyCase,
 } from "@/lib/archive-data";
 import { ObjectIllustration } from "./ObjectIllustration";
@@ -85,6 +92,22 @@ export function CaseDrawer() {
   const isSpecial = isSpecialTransparencyCase(activeCase);
   const media = getCaseMedia(activeCase.id);
   const openArchives = getOpenArchiveLinks(activeCase);
+  const primarySourceCount = activeCase.kaynaklar.filter(
+    (k) => classifySourceTier(k.tur) === "primary"
+  ).length;
+  const academicSourceCount = activeCase.kaynaklar.filter(
+    (k) => classifySourceTier(k.tur) === "academic"
+  ).length;
+  const correctionSubject = encodeURIComponent(
+    locale === "tr"
+      ? `[Tıbbın Hafızası Düzeltme / Kaynak] ${activeCase.baslik} (${activeCase.id})`
+      : `[Memory of Medicine Correction / Source] ${activeCase.baslik} (${activeCase.id})`
+  );
+  const correctionBody = encodeURIComponent(
+    locale === "tr"
+      ? `Dosya: ${activeCase.baslik}\nKalıcı URL: https://hafiza.saglikhakki.net/${locale}/atlas/${activeCase.id}\n\nÖnerilen kaynak veya düzeltme notu:\n`
+      : `Dossier: ${activeCase.baslik}\nPermanent URL: https://hafiza.saglikhakki.net/${locale}/atlas/${activeCase.id}\n\nSuggested citation or correction:\n`
+  );
 
   const matchedReclaimed = golgeArsiv.ismi_geri_verilenler.filter(
     (item) => item.bagli_vaka_id === activeCase.id
@@ -158,16 +181,26 @@ export function CaseDrawer() {
             </span>
           </div>
 
-          <button
-            ref={closeButtonRef}
-            type="button"
-            onClick={closeCase}
-            className="inline-flex shrink-0 items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--bg)] px-2.5 py-1.5 text-xs font-medium text-[var(--ink)] transition-colors hover:border-[var(--navy)] hover:text-[var(--navy)] focus:outline-none focus:ring-2 focus:ring-[var(--navy)]"
-            aria-label={ui.labels.close}
-          >
-            <X className="h-4 w-4" aria-hidden="true" />
-            <span>{ui.labels.close}</span>
-          </button>
+          <div className="flex shrink-0 items-center gap-2">
+            <Link
+              href={`/${locale}/atlas/${activeCase.id}`}
+              onClick={closeCase}
+              className="hidden sm:inline-flex items-center gap-1 rounded border border-[var(--border)] bg-[var(--bg)] px-2.5 py-1.5 font-mono-code text-[11px] text-[var(--navy)] transition-colors hover:border-[var(--navy)] hover:underline"
+            >
+              <Link2 className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>{locale === "tr" ? "Kalıcı Sayfa" : "Full URL"}</span>
+            </Link>
+            <button
+              ref={closeButtonRef}
+              type="button"
+              onClick={closeCase}
+              className="inline-flex shrink-0 items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--bg)] px-2.5 py-1.5 text-xs font-medium text-[var(--ink)] transition-colors hover:border-[var(--navy)] hover:text-[var(--navy)] focus:outline-none focus:ring-2 focus:ring-[var(--navy)]"
+              aria-label={ui.labels.close}
+            >
+              <X className="h-4 w-4" aria-hidden="true" />
+              <span>{ui.labels.close}</span>
+            </button>
+          </div>
         </div>
 
         {/* Scrollable Content */}
@@ -247,7 +280,8 @@ export function CaseDrawer() {
                 <div className="flex flex-wrap items-center justify-between gap-2 font-mono-code text-[10px] text-[var(--ink-muted)]">
                   <span>{media.source}</span>
                   <span>
-                    {media.year} · {media.license}
+                    {formatMediaDateLabel(media.year, media.source, locale)} ·{" "}
+                    {media.license}
                   </span>
                 </div>
               </figcaption>
@@ -258,6 +292,61 @@ export function CaseDrawer() {
           <p className="mt-5 text-[15px] leading-relaxed text-[var(--ink)]/95">
             {activeCase.ozet}
           </p>
+
+          {/* Evidence & Verification Audit Summary */}
+          <div className="mt-5 rounded-md border border-[var(--border)] bg-[var(--surface)] p-4">
+            <div className="mb-2.5 flex items-center justify-between gap-2">
+              <div className="flex items-center gap-1.5 font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--navy)]">
+                <CheckCircle2 className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                <span>
+                  {locale === "tr"
+                    ? "Kanıt ve Doğrulama Özeti"
+                    : "Evidence & Verification Summary"}
+                </span>
+              </div>
+              <Link
+                href={`/${locale}/atlas/${activeCase.id}`}
+                onClick={closeCase}
+                className="font-mono-code text-[10px] text-[var(--navy)] hover:underline sm:hidden"
+              >
+                {locale === "tr" ? "Kalıcı Sayfa →" : "Full URL →"}
+              </Link>
+            </div>
+            <dl className="grid grid-cols-2 gap-2.5 text-xs sm:grid-cols-4">
+              <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-2">
+                <dt className="font-mono-code text-[10px] text-[var(--ink-muted)]">
+                  {locale === "tr" ? "Olay Dönemi" : "Event Period"}
+                </dt>
+                <dd className="mt-0.5 font-medium text-[var(--ink)]">
+                  {activeCase.donem}
+                </dd>
+              </div>
+              <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-2">
+                <dt className="font-mono-code text-[10px] text-[var(--ink-muted)]">
+                  {locale === "tr" ? "Birincil / Mevzuat" : "Primary / Law"}
+                </dt>
+                <dd className="mt-0.5 font-mono-code font-semibold text-[var(--green)]">
+                  {primarySourceCount}
+                </dd>
+              </div>
+              <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-2">
+                <dt className="font-mono-code text-[10px] text-[var(--ink-muted)]">
+                  {locale === "tr" ? "Hakemli / Akademik" : "Peer / Academic"}
+                </dt>
+                <dd className="mt-0.5 font-mono-code font-semibold text-[var(--archive-blue)]">
+                  {academicSourceCount}
+                </dd>
+              </div>
+              <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-2">
+                <dt className="font-mono-code text-[10px] text-[var(--ink-muted)]">
+                  {locale === "tr" ? "Toplam Kaynak" : "Total Citations"}
+                </dt>
+                <dd className="mt-0.5 font-mono-code font-semibold text-[var(--ink)]">
+                  {activeCase.kaynaklar.length}
+                </dd>
+              </div>
+            </dl>
+          </div>
 
           {/* Mandatory Uncertainty & Archival Limits Box */}
           <div
@@ -582,19 +671,50 @@ export function CaseDrawer() {
                     {ui.labels.sources} ({activeCase.kaynaklar.length})
                   </div>
                   <ul className="space-y-2.5">
-                    {activeCase.kaynaklar.map((src, idx) => (
-                      <li
-                        key={idx}
-                        className="rounded border border-[var(--border)] bg-[var(--bg)] p-3 text-sm"
-                      >
-                        <span className="mb-1 inline-block rounded bg-[var(--archive-blue)]/10 px-2 py-0.5 font-mono-code text-[11px] font-medium text-[var(--archive-blue)]">
-                          {src.tur}
-                        </span>
-                        <p className="mt-1 leading-relaxed text-[var(--ink)]/90">
-                          {src.referans}
-                        </p>
-                      </li>
-                    ))}
+                    {activeCase.kaynaklar.map((src, idx) => {
+                      const tier = classifySourceTier(src.tur);
+                      const pubmedUrl = extractPubMedUrl(src.referans);
+                      const tierCls =
+                        tier === "primary"
+                          ? "border-[var(--green)]/35 bg-[var(--green)]/10 text-[var(--green)]"
+                          : tier === "academic"
+                            ? "border-[var(--archive-blue)]/35 bg-[var(--archive-blue)]/10 text-[var(--archive-blue)]"
+                            : "border-[var(--border)] bg-[var(--surface-muted)] text-[var(--ink-muted)]";
+
+                      return (
+                        <li
+                          key={idx}
+                          className="rounded border border-[var(--border)] bg-[var(--bg)] p-3 text-sm"
+                        >
+                          <div className="flex flex-wrap items-center justify-between gap-2">
+                            <div className="flex flex-wrap items-center gap-1.5">
+                              <span
+                                className={`inline-block rounded border px-2 py-0.5 font-mono-code text-[10px] font-semibold uppercase tracking-wider ${tierCls}`}
+                              >
+                                {getSourceTierBadgeLabel(tier, locale)}
+                              </span>
+                              <span className="inline-block rounded bg-[var(--surface-muted)] px-2 py-0.5 font-mono-code text-[11px] font-medium text-[var(--ink-muted)]">
+                                {src.tur}
+                              </span>
+                            </div>
+                            {pubmedUrl && (
+                              <a
+                                href={pubmedUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-1 font-mono-code text-[11px] font-medium text-[var(--navy)] hover:underline"
+                              >
+                                <span>PubMed</span>
+                                <ExternalLink className="h-3 w-3" aria-hidden="true" />
+                              </a>
+                            )}
+                          </div>
+                          <p className="mt-1.5 leading-relaxed text-[var(--ink)]/90">
+                            {src.referans}
+                          </p>
+                        </li>
+                      );
+                    })}
                   </ul>
                 </div>
 
@@ -630,6 +750,22 @@ export function CaseDrawer() {
                       </li>
                     ))}
                   </ul>
+                </div>
+
+                {/* Per-case Source Suggestion / Correction Box */}
+                <div className="flex flex-wrap items-center justify-between gap-3 rounded border border-[var(--border)] bg-[var(--bg)] p-3.5 text-xs">
+                  <span className="text-[var(--ink-muted)]">
+                    {locale === "tr"
+                      ? "Bu vaka dosyası için birincil belge veya düzeltme öneriniz mi var?"
+                      : "Have a primary archival source or correction for this dossier?"}
+                  </span>
+                  <a
+                    href={`mailto:bilgi@saglikhakki.net?subject=${correctionSubject}&body=${correctionBody}`}
+                    className="inline-flex items-center gap-1.5 rounded border border-[var(--navy)]/40 bg-[var(--surface)] px-3 py-1.5 font-mono-code text-[11px] font-medium text-[var(--navy)] transition-colors hover:bg-[var(--navy-solid)] hover:text-[#F5F2EB]"
+                  >
+                    <Mail className="h-3.5 w-3.5" aria-hidden="true" />
+                    <span>{ui.labels.suggest_correction}</span>
+                  </a>
                 </div>
 
                 {/* Main Message & Action Bridge */}

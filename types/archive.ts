@@ -101,6 +101,13 @@ export interface GelecekRehberVerisi {
   gencler_icin_onam_rehberi: OnamSorusu[];
 }
 
+export interface GlossaryTerm {
+  terim: string;
+  donem_veya_baglam: string;
+  aciklama: string;
+  bagli_vaka_id: string;
+}
+
 export interface SunumMadde {
   baslik: string;
   aciklama: string;

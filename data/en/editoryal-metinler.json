@@ -46,7 +46,69 @@
     },
     {
       "baslik": "Pro-Science Critical Framework",
-      "aciklama": "This platform stands firmly with evidence-based medicine, vaccination, and ethical clinical research—working to make healthcare transparent, representative, and accessible to all."
+      "aciklama": "This archive examines medical history's scientific advances, ethical violations, erased subjects, and human rights struggles together—standing firmly with evidence-based medicine, vaccination, and ethical clinical research to make healthcare transparent and equitable for all."
+    }
+  ],
+  "kavramlar_sozlugu": [
+    {
+      "terim": "Informed Consent vs. Ottoman Rıza Senedi (Sharia Consent Deed)",
+      "donem_veya_baglam": "16th-Century Ottoman Law → 1947 Nuremberg / 1998 Regulations",
+      "aciklama": "Ottoman sharia court deeds (hüccet-i şer'iyye) recorded patient agreement and surgical fees before high-risk procedures, yet functioned primarily to release surgeons from blood-money (diyet) liability. Modern informed consent centers patient autonomy, plain-language risk/alternative disclosure, and the unqualified right to withdraw.",
+      "bagli_vaka_id": "osmanli-cerrahi-riza-senetleri-1524"
+    },
+    {
+      "terim": "Bimarhane & Miskinler Tekkesi",
+      "donem_veya_baglam": "Ottoman Empire (19th C. – 1927)",
+      "aciklama": "In Ottoman medical history, 'bimarhane' denoted psychiatric care and confinement institutions (such as Toptaşı Asylum), while 'miskinler tekkesi' were charitable waqf lodges where people living with leprosy (Hansen's disease) were sheltered yet socially isolated prior to modern antibiotics.",
+      "bagli_vaka_id": "toptasi-bimarhanesi-1873"
+    },
+    {
+      "terim": "Telkihhâne-i Şâhâne & Hıfzıssıhha",
+      "donem_veya_baglam": "1892–1930s (Ottoman / Early Republic)",
+      "aciklama": "Founded in Istanbul in 1892 under Dr. Hüseyin Remzi Bey, Telkihhâne-i Şâhâne was the Ottoman Imperial Smallpox Vaccination Institute producing domestic vaccine; 'hıfzıssıhha' refers to public hygiene and state-led preventive immunization infrastructure.",
+      "bagli_vaka_id": "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892"
+    },
+    {
+      "terim": "Eugenics vs. Pronatalist Public Health",
+      "donem_veya_baglam": "1920s–1940s",
+      "aciklama": "Coercive (negative) eugenics forced sterilization upon marginalized or disabled citizens. While 1930s Turkish medical elites debated eugenics and Law No. 1593 (1930) regulated premarital exams, Turkey never passed forced sterilization laws and its 1936 Penal Code (Law No. 3038) criminalized non-medical sterilization under pronatalist policy.",
+      "bagli_vaka_id": "erken-cumhuriyet-ojeni-tartismasi-1930"
+    },
+    {
+      "terim": "Lomidinization (Lomidinasyon)",
+      "donem_veya_baglam": "1948–1954 French/Belgian Equatorial Africa",
+      "aciklama": "Refers to compulsory six-monthly mass preventive pentamidine (Lomidine) injection campaigns imposed by colonial mobile teams across Central Africa against sleeping sickness, culminating in the November 1954 Gribi gangrene disaster in French Cameroon.",
+      "bagli_vaka_id": "somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906"
+    },
+    {
+      "terim": "Archival Silence",
+      "donem_veya_baglam": "Medical Historiography & Memory Studies",
+      "aciklama": "The structural erasure that occurs when official ledgers preserve physicians and institutions by name while logging patients, captives, or traditional healers only as numbers, ward codes, or administrative categories.",
+      "bagli_vaka_id": "ravensbruck-ve-birim-731"
+    },
+    {
+      "terim": "Ethics Dumping",
+      "donem_veya_baglam": "Global Clinical Research · TRUST Code (2018)",
+      "aciklama": "The practice of exporting research studies from high-income institutions to low-income settings with weaker oversight when those protocols would be rejected by ethics committees at home.",
+      "bagli_vaka_id": "faz-1-profesyonel-gonulluler-ve-etik-ihraci"
+    },
+    {
+      "terim": "The 10/90 R&D Gap",
+      "donem_veya_baglam": "1999 Global Forum Report → Present",
+      "aciklama": "The structural asymmetry in which the overwhelming share of global biomedical R&D investment targets profitable conditions in wealthy markets while neglected diseases affecting low-income populations remain chronically underfunded.",
+      "bagli_vaka_id": "10-90-acigi-ve-asi-adaletsizligi"
+    },
+    {
+      "terim": "The Orphan Drug Paradox",
+      "donem_veya_baglam": "1983 U.S. / 2000 EU Legislation → Present",
+      "aciklama": "Although statutory exclusivity incentives catalyzed hundreds of rare-disease therapies, over 90% of rare diseases remain untreated while many publicly seeded discoveries convert into multi-million-dollar monopolies straining public reimbursement budgets.",
+      "bagli_vaka_id": "nadir-hastaliklar-yetim-ilac-paradoksu"
+    },
+    {
+      "terim": "Default Human Baseline & Algorithmic Bias",
+      "donem_veya_baglam": "1977 Exclusion → 2023 Clinical Formula Reforms",
+      "aciklama": "How calibrating clinical devices (pulse oximeters), dosing regimens (zolpidem), genomic biobanks (78% European), and healthcare AI around narrow male or light-skinned cohorts produces measurable diagnostic and treatment errors for everyone else.",
+      "bagli_vaka_id": "ilac-dozlari-genetik-ve-klinik-formuller"
     }
   ]
 }

@@ -38,10 +38,10 @@
       "alt_baslik": "Çizgisel ilerleme anlatısının gölgesinde kalan iktidar ilişkilerini ve silinen isimleri birincil belgelerle okuyoruz.",
       "tema": "acik",
       "vurgulu_metrikler": [
-        "34 Doğrulanmış Vaka (25 Küresel · 9 Osmanlı/TR)",
+        "40 Doğrulanmış Vaka (28 Küresel · 12 Osmanlı/TR)",
         "9 Tıbbi Nesne",
-        "14+11 Gölge Arşiv",
-        "20 Etik Dönüm Noktası"
+        "16+11 Gölge Arşiv",
+        "23 Etik Dönüm Noktası"
       ],
       "maddeler": [
         {
@@ -182,7 +182,7 @@
       "maddeler": [
         {
           "baslik": "Jinekolojinin Gölgesindeki Anneler",
-          "aciklama": "J. Marion Sims, fistül onarımı ve spekulumu köleleştirilmiş Anarcha, Betsey ve Lucy üzerinde geliştirdi; 1846'dan itibaren eter anestezisi bulunmasına karşın siyahların acıyı az hissettiği mitiyle anestezi vermedi."
+          "aciklama": "J. Marion Sims Aralık 1845'te fistül onarımına başladı ve eterin Ekim 1846'dan itibaren kullanıma girmesinden sonra da 1849'a dek Anarcha, Betsey ve Lucy'yi anestezisiz ameliyat etmeyi sürdürdü."
         },
         {
           "baslik": "Kaçma Arzusunun Hastalık İlanı",
@@ -281,22 +281,22 @@
       "alt_baslik": "Türkiye tıp tarihi kendi özgün biyopolitik eksenleri ve arşiv sınırlarıyla incelenmelidir.",
       "tema": "acik",
       "vurgulu_metrikler": [
-        "Ebelik Sınıfı (1842)",
-        "Toptaşı (1873–1927)",
-        "Erzurum 1915 · 1930 Öjeni Sınırı"
+        "Rıza Senetleri (1524–1677)",
+        "Telkihhâne (1892) · Ebelik",
+        "Erzurum 1915 · 1930/1936 Sınırı"
       ],
       "maddeler": [
         {
-          "baslik": "Doğumun Erkekleşmesi ve Cinsiyetçi Frengi Denetimi",
-          "aciklama": "Mekteb-i Tıbbiye sonrası geleneksel ebeler 'acuze' diye dışlanırken, 1884 ve 1915 nizamnameleri yoksul kadınları zorunlu muayeneye tabi tutup erkek müşterileri muaf tuttu."
+          "baslik": "Cerrahi Rıza Senetleri, Aşı Hafızası ve Ebelik",
+          "aciklama": "1524–1677 Bursa/Üsküdar şer'iyye sicillerinde yazılı cerrahi rıza senetleri kaydedildi; 1892 Telkihhâne-i Şâhâne yerli çiçek aşısını kurdu, 1884/1915 frengi nizamnameleri ise kadınları tek taraflı denetledi."
         },
         {
           "baslik": "Toptaşı Bimarhanesi ve 1. Dünya Savaşı Esirleri",
           "aciklama": "Luigi Mongeri'nin zincir kaldırma reformlarına rağmen savaş/kıtlık Toptaşı'nı ağır tecride itti; Rus/Mısır kamplarından dönen Osmanlı esirlerinin 'dikenli tel psikozu' travması ise bastırıldı."
         },
         {
-          "baslik": "Kritik Tarihsel Nüanslar: Erzurum 1915 ve 1930 Öjeni",
-          "aciklama": "1915 Doğu Cephesi'nde Dr. Tevfik Sağlam güvenli aşıyı savunarak kurum içi etik itiraz yükseltti. 1930'larda Türkiye'de öjeni tartışılsa da ABD, İsveç veya Almanya'daki gibi zorunlu kısırlaştırma yasası hiç çıkarılmadı."
+          "baslik": "Kritik Tarihsel Nüanslar: Erzurum 1915 ve 1930/1936 Öjeni Sınırı",
+          "aciklama": "1915 Doğu Cephesi'nde Dr. Tevfik Sağlam güvenli ısıtmalı aşıyı savunarak iç itiraz yükseltti (1919 komisyonu imha ithamını düşürdü). 1930 evlilik muayenesine karşın zorunlu kısırlaştırma hiç yasalaşmadı; 1936 TCK 3038 sayılı Kanun kısırlaştırmayı suç saydı."
         }
       ],
       "alt_not": "Kaynaklar: Gülhan Balsoy; Fatih Artvinli; Yücel Yanıkdağ (Tarih Vakfı); Ayça Alemdaroğlu, Body & Society (2005); Şeref Etker.",
@@ -318,18 +318,18 @@
       "alt_baslik": "Türkiye tarihinden bilimsel hekimliğin toplum ve işçi haklarıyla birleştiği üç güçlü direniş mirası.",
       "tema": "acik",
       "vurgulu_metrikler": [
-        "Dr. Safiye Ali (1923)",
-        "Cüzzam Mücadelesi (1976)",
+        "Polidi · Kavalcıyan · Safiye Ali",
+        "224 Sayılı Kanun (1961)",
         "Kot Kumlama Yasağı (2009)"
       ],
       "maddeler": [
         {
-          "baslik": "Dr. Safiye Ali: Erkek Egemen Bürokrasiye Karşı",
-          "aciklama": "Darülfünun kadın öğrenci almadığı için Almanya'da eğitim görüp 1923'te Türkiye'nin ilk kadın hekimi oldu; Süt Damlası'nda yoksul anne ve bebekler için sahada direndi."
+          "baslik": "Öncü Kadın Hekimler ve Dr. Safiye Ali",
+          "aciklama": "İrini Anna Polidi (1896) ve Dr. Zaruhi Kavalcıyan (1903) öncülüğünün ardından Eylül 1922'de Darülfünun kadınlara açıldı; Dr. Safiye Ali Haziran 1923'te serbest hekimlik ruhsatı alıp Süt Damlası'nda sahada çalıştı."
         },
         {
-          "baslik": "Prof. Dr. Türkan Saylan: Miskinler Tekkesi'nden İyileşmeye",
-          "aciklama": "1976'da Cüzzamla Savaş Derneği'ni kurarak yüzyıllık tecrit damgasını modern çoklu ilaç tedavisi ve Anadolu taramalarıyla yıktı (1986 Uluslararası Gandhi Ödülü)."
+          "baslik": "Prof. Dr. Nusret Fişek (224 Sayılı Kanun) ve Prof. Dr. Türkan Saylan",
+          "aciklama": "1961 tarihli 224 sayılı Kanun Muş'tan başlayarak ücretsiz kır sağlık ocaklarını kurdu; Prof. Dr. Türkan Saylan ise 1976'dan itibaren cüzzam damgalama ve tecridini bilimsel tedaviyle yıktı (1986 Gandhi Ödülü)."
         },
         {
           "baslik": "Kot Taşlama İşçileri ve Göğüs Hekimleri Dayanışması",
@@ -490,11 +490,11 @@
     {
       "sira": 15,
       "bolum_etiketi": "DİRENİŞTEN HUKUKA VE ORTAK SORUMLULUĞA",
-      "baslik": "20 Biyoetik Dönüm Noktası ve 4 Paydaşlı Çözüm Gündemi",
+      "baslik": "23 Biyoetik Dönüm Noktası ve 4 Paydaşlı Çözüm Gündemi",
       "alt_baslik": "Etik belgeler gökten inmedi; her biri bedel ödeyenlerin ve içeriden itiraz edenlerin ortak kazanımıdır.",
       "tema": "acik",
       "vurgulu_metrikler": [
-        "1947 Nürnberg → 2023 ATS",
+        "1931 Richtlinien → 2023 ATS",
         "4 Paydaş Sorumluluğu",
         "DNDi · MPP · FDORA 2022"
       ],
@@ -512,7 +512,7 @@
           "aciklama": "Hasta örgütlerini araştırma tasarımına ortak etmek (ICH-GCP, MPP, DNDi); gençlik hafıza atölyeleri ve açık arşivlerle bilimsel okuryazarlığı güçlendirmek."
         }
       ],
-      "alt_not": "Tam kronoloji için /direnis sayfasında 20 biyoetik belge ve bağlantılı vaka dosyaları yer almaktadır.",
+      "alt_not": "Tam kronoloji için /direnis sayfasında 23 biyoetik belge ve bağlantılı vaka dosyaları yer almaktadır.",
       "bagli_vaka_idler": [
         "ravensbruck-ve-birim-731",
         "tuskegee-frengi-deneyi-1932",

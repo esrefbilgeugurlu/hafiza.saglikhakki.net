@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
+import Link from "next/link";
 import {
   AlertTriangle,
   ArrowUpDown,
@@ -14,6 +15,7 @@ import {
 } from "lucide-react";
 import type { Locale, Vaka } from "@/types/archive";
 import {
+  formatMediaCardBadge,
   getAllCaseMedia,
   isSpecialTransparencyCase,
   type UiStrings,
@@ -302,7 +304,12 @@ export function AtlasArchive({
                       </span>
                     </div>
                     <h2 className="font-serif-display text-xl font-semibold text-[var(--ink)]">
-                      {vaka.baslik}
+                      <Link
+                        href={`/${locale}/atlas/${vaka.id}`}
+                        className="transition-colors hover:text-[var(--navy)] hover:underline"
+                      >
+                        {vaka.baslik}
+                      </Link>
                     </h2>
                     <p className="text-sm leading-relaxed text-[var(--ink)]/85">
                       {vaka.ozet}
@@ -402,8 +409,8 @@ export function AtlasArchive({
                               : "object-cover"
                           }`}
                         />
-                        <span className="absolute bottom-2 left-2 rounded bg-[#141311]/75 px-2 py-0.5 font-mono-code text-[10px] text-[#F5F2EB]">
-                          {media.year}
+                        <span className="absolute bottom-2 left-2 rounded bg-[#141311]/80 px-2 py-0.5 font-mono-code text-[10px] text-[#F5F2EB]">
+                          {formatMediaCardBadge(media.year, media.source, locale)}
                         </span>
                         <span className="absolute bottom-2 right-2 inline-flex items-center gap-1 rounded bg-[#141311]/75 px-2 py-0.5 font-mono-code text-[10px] text-[#F5F2EB] transition-colors group-hover:bg-[#13294B]">
                           <ZoomIn className="h-3 w-3" aria-hidden="true" />
@@ -424,7 +431,12 @@ export function AtlasArchive({
                     </div>
 
                     <h2 className="mt-3 font-serif-display text-xl font-semibold leading-snug text-[var(--ink)]">
-                      {vaka.baslik}
+                      <Link
+                        href={`/${locale}/atlas/${vaka.id}`}
+                        className="transition-colors hover:text-[var(--navy)] hover:underline"
+                      >
+                        {vaka.baslik}
+                      </Link>
                     </h2>
 
                     <div className="mt-2 flex items-center gap-1.5 font-mono-code text-xs text-[var(--ink-muted)]">

@@ -8,7 +8,13 @@ import siteConfig from "../data/site-config.json";
 export function buildLocaleMetadata(
   locale: Locale,
   routePath = "",
-  overrides?: { title?: string; description?: string }
+  overrides?: {
+    title?: string;
+    description?: string;
+    ogImage?: string;
+    ogType?: "website" | "article";
+    keywords?: string[];
+  }
 ): Metadata {
   const seo = siteConfig.seo[locale];
   const base = siteConfig.seo.canonical_base;
@@ -19,6 +25,10 @@ export function buildLocaleMetadata(
     ? seo.meta_title_template.replace("%s", overrides.title)
     : seo.default_title;
   const resolvedDescription = overrides?.description ?? seo.default_description;
+  const resolvedOgImage = overrides?.ogImage ?? seo.og_image;
+  const resolvedKeywords = overrides?.keywords
+    ? Array.from(new Set([...overrides.keywords, ...seo.keywords]))
+    : seo.keywords;
 
   return {
     metadataBase: new URL(base),
@@ -29,7 +39,7 @@ export function buildLocaleMetadata(
           template: seo.meta_title_template,
         },
     description: resolvedDescription,
-    keywords: seo.keywords,
+    keywords: resolvedKeywords,
     authors: [
       {
         name: siteConfig.kurumsal_kimlik.yurutucu_kurum.ad[locale],
@@ -39,13 +49,15 @@ export function buildLocaleMetadata(
     alternates: {
       canonical: currentUrl,
       languages: {
+        tr: trUrl,
+        en: enUrl,
         "tr-TR": trUrl,
         "en-US": enUrl,
         "x-default": trUrl,
       },
     },
     openGraph: {
-      type: "website",
+      type: overrides?.ogType ?? "website",
       locale: locale === "tr" ? "tr_TR" : "en_US",
       alternateLocale: locale === "tr" ? ["en_US"] : ["tr_TR"],
       url: currentUrl,
@@ -54,7 +66,7 @@ export function buildLocaleMetadata(
       description: resolvedDescription,
       images: [
         {
-          url: seo.og_image,
+          url: resolvedOgImage,
           width: 1200,
           height: 630,
           alt: resolvedTitle,
@@ -65,7 +77,7 @@ export function buildLocaleMetadata(
       card: "summary_large_image",
       title: resolvedTitle,
       description: resolvedDescription,
-      images: [seo.og_image],
+      images: [resolvedOgImage],
     },
     icons: {
       icon: [

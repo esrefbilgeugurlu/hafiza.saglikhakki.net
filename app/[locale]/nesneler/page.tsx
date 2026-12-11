@@ -12,8 +12,13 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   if (!isValidLocale(locale)) return {};
+  const nesneler = getNesneler(locale);
   return buildLocaleMetadata(locale, "/nesneler", {
     title: locale === "tr" ? "Nesnelerin Faturası" : "Hidden Cost of Objects",
+    description:
+      locale === "tr"
+        ? `Spekulumdan nabız oksimetresine, aydınlatılmış onam formundan toz maskesine ${nesneler.length} tıbbi nesnenin ardındaki belgeli rıza ve adalet tarihi.`
+        : `Documented consent and justice histories behind ${nesneler.length} everyday medical objects from the speculum and pulse oximeter to the consent form.`,
   });
 }
 

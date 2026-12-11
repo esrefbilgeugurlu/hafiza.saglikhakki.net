@@ -16,8 +16,8 @@
       "rol_etiketi": "Direniş ve Karşı-Bellek",
       "donem": "1894–1952",
       "cografya": "İstanbul, Türkiye",
-      "resmi_tarihin_golgesi": "Darülfünun Tıp Fakültesi'nin kapıları kadınlara kapalıydı; mezuniyetinden sonra da erkek egemen tıp bürokrasisinde mesleki dışlanmayla karşılaştı.",
-      "geri_kazanilan_hafiza": "Almanya'da tıp okuyarak 1923'te Türkiye'nin icazet alan ilk kadın hekimi oldu. Süt Damlası Bakımevi'nde yoksul anne ve bebekler için sahada çalışarak hem sınıf hem toplumsal cinsiyet eşitsizliğine karşı kurucu bir direniş hafızası bıraktı.",
+      "resmi_tarihin_golgesi": "Darülfünun Tıp Fakültesi'nin kapıları Eylül 1922'ye kadar kadınlara kapalıydı; İrini Anna Polidi (1896) ve Zaruhi Kavalcıyan (1903) gibi öncülerin ardından mezun olan Safiye Ali de erkek egemen tıp bürokrasisinde mesleki dışlanma ve düşük ücret ayrımcılığıyla karşılaştı.",
+      "geri_kazanilan_hafiza": "Almanya'da tıp okuyarak Haziran 1923'te Türkiye Cumhuriyeti'nde serbest çalışma ruhsatı alan ilk Müslüman/Türk kadın hekim oldu. Süt Damlası Bakımevi'nde yoksul anne ve bebekler için sahada çalışarak —İrini Anna Polidi, Zaruhi Kavalcıyan ve 1922 Darülfünun kuşağıyla birlikte— kurucu bir kadın hekimlik hafızası bıraktı.",
       "bagli_vaka_id": "dr-safiye-ali-direnis-1923"
     },
     {
@@ -139,6 +139,26 @@
       "resmi_tarihin_golgesi": "Doktorası, halk sağlığı uzmanlığı ve kurumsal imkânlarına rağmen doğum sonrası yüksek tansiyon ve ağrı uyarıları klinik kontrollerde ciddiye alınmadı.",
       "geri_kazanilan_hafiza": "Sağlık eşitsizliklerini araştıran CDC epidemiyoloğunun önlenebilir ölümü ve annesi Wanda Irving'in yürüttüğü savunuculuk, gebelik ve doğum sonrası bakımda 'dinleme ve ırksal/cinsiyetçi önyargı' krizini küresel gündeme taşıdı.",
       "bagli_vaka_id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014"
+    },
+    {
+      "id": "prof-dr-nusret-fisek",
+      "isim": "Prof. Dr. Nusret Fişek",
+      "rol_etiketi": "Direniş ve Karşı-Bellek",
+      "donem": "1914–1990",
+      "cografya": "Ankara / Muş, Türkiye",
+      "resmi_tarihin_golgesi": "Sağlık hizmetleri yalnızca büyük kent hastanelerinde ve hastalandıktan sonra tedaviye odaklanan parçalı bir yapı içindeydi.",
+      "geri_kazanilan_hafiza": "5 Ocak 1961 tarihli 224 sayılı Sağlık Hizmetlerinin Sosyalleştirilmesi Hakkında Kanun'un mimarı olarak koruyucu hekimliği, sağlık ocaklarını ve ekip temelli birinci basamağı savundu; 1980'lerde Türk Tabipleri Birliği Başkanı olarak işkenceye ve idam cezasına karşı hekimlik etiğini savundu.",
+      "bagli_vaka_id": "nusret-fisek-sagligin-sosyallestirilmesi-1961"
+    },
+    {
+      "id": "carletta-tilousi-ve-havasupai",
+      "isim": "Carletta Tilousi ve Havasupai Kabilesi Üyeleri",
+      "rol_etiketi": "Bedel Ödeyen / Tanık",
+      "donem": "1990–2010",
+      "cografya": "Supai / Arizona, ABD",
+      "resmi_tarihin_golgesi": "Diyabet araştırması için verilen kan örnekleri, geniş ve belirsiz onam ifadelerine dayanılarak topluluğun bilgisi dışında şizofreni ve akrabalık çalışmalarına aktarıldı.",
+      "geri_kazanilan_hafiza": "2003'te bir doktora sunumunda örneklerin amaç dışı kullanıldığını fark eden Carletta Tilousi'nin açtığı hukuki mücadele, 2010'da dondurulmuş kan örneklerinin törenle iadesini ve yerli genetik veri egemenliği kurallarını kazandı.",
+      "bagli_vaka_id": "havasupai-kabilesi-genetik-onam-davasi-1990"
     }
   ],
   "arsivsel_sessizlik": [

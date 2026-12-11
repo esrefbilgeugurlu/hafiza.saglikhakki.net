@@ -272,7 +272,7 @@
     },
     "cuzzam-damgalamasi-ve-turkan-saylan-1976": {
       "src": "/archive-media/turkan-saylan-portrait.jpg",
-      "year": "2018 (Anıt)",
+      "year": "2018",
       "source": "Fotoğraf: Nedim Ardoğa / Wikimedia Commons",
       "license": "CC BY-SA 4.0",
       "caption": {
@@ -339,6 +339,66 @@
         "tr": "Kamu fonlarıyla başlayan genetik tedavi keşiflerinin yüksek fiyat duvarlarını aşarak erişime kavuşmasını simgeleyen müze gravürü.",
         "en": "Editorial museum engraving portraying the bridge from publicly funded genetic discoveries to equitable rare-disease access."
       }
+    },
+    "osmanli-cerrahi-riza-senetleri-1524": {
+      "src": "/archive-media/plate-ottoman-consent-deeds.png",
+      "year": "1524–1677",
+      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "license": "CC BY-NC-SA 4.0",
+      "caption": {
+        "tr": "Osmanlı şer'iyye sicillerindeki cerrahi rıza senetlerini (hüccet-i şer'iyye) simgeleyen müze gravürü (özel editoryal illüstrasyon).",
+        "en": "Editorial museum engraving symbolizing 16th–17th-century Ottoman sharia court surgical consent deeds (rıza senetleri)."
+      }
+    },
+    "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892": {
+      "src": "/archive-media/plate-ottoman-vaccine-telkihhane.png",
+      "year": "1717–1928",
+      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "license": "CC BY-NC-SA 4.0",
+      "caption": {
+        "tr": "Yerel kadın aşıcılardan Telkihhâne-i Şâhâne ve Hıfzıssıhha'ya uzanan Osmanlı-Cumhuriyet aşı hafızasını simgeleyen müze gravürü.",
+        "en": "Editorial museum engraving honoring local women variolators, Telkihhâne-i Şâhâne, and public vaccine sovereignty."
+      }
+    },
+    "lubeck-bcg-ve-elixir-sulfanilamide-1930": {
+      "src": "/archive-media/plate-lubeck-elixir-safety.png",
+      "year": "1930–1938",
+      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "license": "CC BY-NC-SA 4.0",
+      "caption": {
+        "tr": "1930 Lübeck BCG kontaminasyonu ve 1937 Elixir Sulfanilamide sonrası kurulan ilaç güvenliği denetimini simgeleyen müze gravürü.",
+        "en": "Editorial museum engraving depicting premarket drug safety oversight and laboratory quality control born after 1930 Lübeck and 1937 Elixir."
+      }
+    },
+    "nusret-fisek-sagligin-sosyallestirilmesi-1961": {
+      "src": "/archive-media/plate-nusret-fisek-224.png",
+      "year": "1961–1983",
+      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "license": "CC BY-NC-SA 4.0",
+      "caption": {
+        "tr": "224 sayılı Kanun ve Prof. Dr. Nusret Fişek öncülüğündeki kır sağlık ocağı modelini simgeleyen müze gravürü (özel editoryal illüstrasyon).",
+        "en": "Editorial museum engraving portraying rural community clinics (sağlık ocakları) under Turkey's 1961 Law No. 224."
+      }
+    },
+    "jewish-chronic-disease-hospital-kanser-deneyi-1963": {
+      "src": "/archive-media/plate-jcdh-consent-1963.png",
+      "year": "1963–1966",
+      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "license": "CC BY-NC-SA 4.0",
+      "caption": {
+        "tr": "1963 Brooklyn vakasında hasta dosyalarının açıklanmasını ve bağımsız etik kurul denetimini simgeleyen müze gravürü.",
+        "en": "Editorial museum engraving symbolizing chart disclosure, internal whistleblowing, and ethics-board oversight following the 1963 Brooklyn case."
+      }
+    },
+    "havasupai-kabilesi-genetik-onam-davasi-1990": {
+      "src": "/archive-media/plate-havasupai-biobank-dna.png",
+      "year": "1990–2010",
+      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "license": "CC BY-NC-SA 4.0",
+      "caption": {
+        "tr": "Havasupai Kabilesi davası ve yerli halkların kademeli genetik onam ile biyolojik örnek egemenliğini simgeleyen müze gravürü.",
+        "en": "Editorial museum engraving representing the Havasupai Tribe settlement, tiered consent, and Indigenous genomic data sovereignty."
+      }
     }
   },
   "shadows": {
@@ -400,6 +460,26 @@
       "caption": {
         "tr": "Prof. Dr. Türkan Saylan anıt büstü.",
         "en": "Monumental bust of Prof. Dr. Türkan Saylan."
+      }
+    },
+    "prof-dr-nusret-fisek": {
+      "src": "/archive-media/plate-nusret-fisek-224.png",
+      "year": "1961–1983",
+      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "license": "CC BY-NC-SA 4.0",
+      "caption": {
+        "tr": "224 sayılı Kanun ve Sağlık Ocağı modelini simgeleyen müze gravürü.",
+        "en": "Editorial museum engraving symbolizing Law No. 224 and rural community clinics."
+      }
+    },
+    "carletta-tilousi-ve-havasupai": {
+      "src": "/archive-media/plate-havasupai-biobank-dna.png",
+      "year": "1990–2010",
+      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "license": "CC BY-NC-SA 4.0",
+      "caption": {
+        "tr": "Carletta Tilousi ve Havasupai Kabilesi'nin genetik veri egemenliği mücadelesini simgeleyen müze gravürü.",
+        "en": "Editorial museum engraving honoring Carletta Tilousi and Havasupai genomic data sovereignty."
       }
     }
   },
@@ -492,6 +572,36 @@
       "caption": {
         "tr": "Semmelweis'ten 2014 DSÖ Saygılı Anne ve Doğum Bakımı Bildirgesi'ne.",
         "en": "From Semmelweis's warning to the 2014 WHO Respectful Maternity Care statement."
+      }
+    },
+    "reich-insan-deneyleri-yonergesi-1931": {
+      "src": "/archive-media/plate-lubeck-elixir-safety.png",
+      "year": "1931",
+      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "license": "CC BY-NC-SA 4.0",
+      "caption": {
+        "tr": "Lübeck faciası sonrası yayımlanan 1931 İnsan Deneyleri Yönergesi (Richtlinien).",
+        "en": "1931 German Reich Human Experimentation Guidelines enacted after the Lübeck trial."
+      }
+    },
+    "abd-fdc-ilac-guvenligi-yasasi-1938": {
+      "src": "/archive-media/plate-lubeck-elixir-safety.png",
+      "year": "1938",
+      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "license": "CC BY-NC-SA 4.0",
+      "caption": {
+        "tr": "Elixir Sulfanilamide felaketinin ardından kabul edilen 1938 Gıda, İlaç ve Kozmetik Yasası.",
+        "en": "1938 U.S. Federal Food, Drug, and Cosmetic Act enacted after the Elixir Sulfanilamide tragedy."
+      }
+    },
+    "turkiye-224-sosyallestirme-kanunu-1961": {
+      "src": "/archive-media/plate-nusret-fisek-224.png",
+      "year": "1961",
+      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "license": "CC BY-NC-SA 4.0",
+      "caption": {
+        "tr": "1961 tarihli 224 Sayılı Sağlık Hizmetlerinin Sosyalleştirilmesi Hakkında Kanun.",
+        "en": "Turkey's 1961 Law No. 224 establishing universal rural community health centers."
       }
     }
   },

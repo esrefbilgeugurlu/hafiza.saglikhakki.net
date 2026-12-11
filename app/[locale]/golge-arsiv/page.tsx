@@ -12,8 +12,13 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   if (!isValidLocale(locale)) return {};
+  const data = getGolgeArsiv(locale);
   return buildLocaleMetadata(locale, "/golge-arsiv", {
     title: locale === "tr" ? "Gölge Arşiv" : "Shadow Archive",
+    description:
+      locale === "tr"
+        ? `Tıp tarihinde adı geri kazanılan ${data.ismi_geri_verilenler.length} öncü ve tanık ile kayıtlardan silinen adsızlar için ${data.arsivsel_sessizlik.length} arşivsel sessizlik çerçevesi.`
+        : `${data.ismi_geri_verilenler.length} reclaimed pioneers and witnesses alongside ${data.arsivsel_sessizlik.length} archival silence frames honoring unnamed subjects in medical history.`,
   });
 }
 

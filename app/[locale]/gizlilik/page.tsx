@@ -24,8 +24,13 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   if (!isValidLocale(locale)) return {};
+  const caseCount = getVakalar(locale).length;
   return buildLocaleMetadata(locale, "/gizlilik", {
     title: locale === "tr" ? "Gizlilik & Künye" : "Privacy & Colophon",
+    description:
+      locale === "tr"
+        ? `${caseCount} vakalık dijital tıp hafızası arşivi için çalışmanın amacı, editoryal düzeltme süreci, görsel telif ilkesi, WCAG erişilebilirlik ve çerezsiz gizlilik politikası.`
+        : `Purpose, editorial correction policy, visual licensing, WCAG accessibility commitment, and cookieless privacy policy for this ${caseCount}-case digital archive.`,
   });
 }
 
@@ -70,8 +75,8 @@ export default async function GizlilikPage({
 
         <p className="text-sm leading-relaxed text-[var(--ink)] sm:text-[15px]">
           {locale === "tr"
-            ? `Tıbbın Hafızası, modern tıp tarihini yalnızca buluşların çizgisel hikâyesi olarak anlatan resmî anlatının ötesine geçerek; Antik Çağ'dan 21. yüzyıla, küresel arşivlerden Osmanlı ve Cumhuriyet dönemi Türkiye tıp tarihine uzanan ${caseCount} belgeli vakayı bir araya getirir. Amacımız bilime, aşıya ya da klinik araştırmalara karşı çıkmak değil; bedeni güçsüzleştiren tarihsel eşitsizliklerle yüzleşerek aydınlatılmış onamın, hasta haklarının ve herkes için adil erişimin kamusal hafızasını güçlendirmektir.`
-            : `Memory of Medicine looks beyond linear narratives of scientific triumph to bring together ${caseCount} verified cases bridging global medical history and Ottoman-Turkish archives from Antiquity to the 21st century. Rather than opposing science, vaccines, or clinical research, this project confronts historical asymmetries in bodily autonomy to strengthen public memory around informed consent, patient rights, and equitable access to care.`}
+            ? `Tıbbın Hafızası; tıp tarihinin bilimsel ilerlemelerini, etik ihlallerini, adı unutulan öznelerini ve insan hakları mücadelesini birlikte inceleyerek, Antik Çağ'dan 21. yüzyıla küresel arşivlerden Osmanlı ve Cumhuriyet dönemi Türkiye tıp tarihine uzanan ${caseCount} belgeli vakayı bir araya getirir. Amacımız bilime, aşıya ya da klinik araştırmalara karşı çıkmak değil; aydınlatılmış onamın, hasta haklarının ve herkes için adil erişimin kamusal hafızasını güçlendirmektir.`
+            : `Memory of Medicine examines scientific advances alongside ethical violations, erased subjects, and human rights struggles across ${caseCount} verified cases bridging global medical history and Ottoman-Turkish archives from Antiquity to the 21st century. Rather than opposing science, vaccines, or clinical research, it strengthens public memory around informed consent, patient rights, and equitable access to care.`}
         </p>
 
         <ul className="grid gap-3 pt-1 text-xs text-[var(--ink-muted)] sm:grid-cols-3">
@@ -154,6 +159,51 @@ export default async function GizlilikPage({
           </a>
         </section>
       </div>
+
+      {/* Editorial Verification, Visual Rights & Accessibility Governance */}
+      <section className="grid gap-5 md:grid-cols-3">
+        <article className="rounded-md border border-[var(--border)] bg-[var(--surface)] p-5 space-y-2.5">
+          <span className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--navy)]">
+            {locale === "tr" ? "EDİTORYAL DOĞRULAMA & DÜZELTME" : "EDITORIAL CORRECTION POLICY"}
+          </span>
+          <h2 className="font-serif-display text-lg font-semibold text-[var(--ink)]">
+            {locale === "tr" ? "Hata Bildirimi ve Revizyon Süreci" : "Corrections & Archival Review"}
+          </h2>
+          <p className="text-xs leading-relaxed text-[var(--ink)]/90">
+            {locale === "tr"
+              ? "Her dosya birincil arşiv, mevzuat veya hakemli literatürle doğrulanır. Eksik künye, tarihleme uyarısı veya birincil belge önerisi bilgi@saglikhakki.net adresine iletildiğinde dosya açık biçimde güncellenir ve sürüm geçmişine işlenir."
+              : "Every dossier rests on primary records, statutes, or peer-reviewed scholarship. Corrections or primary citation updates sent to bilgi@saglikhakki.net are reviewed against primary sources and visibly updated in the archive."}
+          </p>
+        </article>
+
+        <article className="rounded-md border border-[var(--border)] bg-[var(--surface)] p-5 space-y-2.5">
+          <span className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--burgundy)]">
+            {locale === "tr" ? "GÖRSEL HAKLARI & TARİHLENDİRME" : "VISUAL RIGHTS & DATING"}
+          </span>
+          <h2 className="font-serif-display text-lg font-semibold text-[var(--ink)]">
+            {locale === "tr" ? "Açık Lisans ve Temsil İlkesi" : "Public Domain & Representation"}
+          </h2>
+          <p className="text-xs leading-relaxed text-[var(--ink)]/90">
+            {locale === "tr"
+              ? "Şiddet veya vahşet fotoğrafları yerine yalnızca kamu malı / açık lisanslı arşiv belgeleri (Wellcome, LOC, NYPL, USHMM, FDA, Wikimedia) ile özel editoryal gravürler kullanılır. Portre, anıt veya belge tarihleri ('Görsel Tarihi'), olay döneminden ayrı etiketlenir."
+              : "Graphic violence is excluded. Every plate is either an attributed public-domain/open-license record (Wellcome, LOC, NYPL, USHMM, FDA, Wikimedia) or a bespoke museum engraving, with visual/artifact dates labeled separately from historical event eras."}
+          </p>
+        </article>
+
+        <article className="rounded-md border border-[var(--border)] bg-[var(--surface)] p-5 space-y-2.5">
+          <span className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--green)]">
+            {locale === "tr" ? "ERİŞİLEBİLİRLİK BİLDİRİMİ" : "ACCESSIBILITY STATEMENT"}
+          </span>
+          <h2 className="font-serif-display text-lg font-semibold text-[var(--ink)]">
+            {locale === "tr" ? "WCAG 2.2 AA Hedefi ve Açık Tasarım" : "WCAG 2.2 AA Target"}
+          </h2>
+          <p className="text-xs leading-relaxed text-[var(--ink)]/90">
+            {locale === "tr"
+              ? "Arayüz klavye gezintisi, yüksek kontrastlı Açık/Koyu Arşiv temaları, ekran okuyucu ARIA etiketleri ve görsel alt metinleriyle WCAG 2.2 AA standartlarına uyum hedeflenerek geliştirilmektedir. Erişim engeli bildirimlerini bize iletebilirsiniz."
+              : "Built toward WCAG 2.2 AA conformance with full keyboard navigation, high-contrast Light/Dark Archive themes, ARIA dialog roles, and descriptive image alt text. Please report any accessibility barriers to our team."}
+          </p>
+        </article>
+      </section>
 
       {/* Colophon */}
       <section className="rounded-md border border-[var(--border)] bg-[var(--surface)] p-6 space-y-5">

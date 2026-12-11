@@ -1,5 +1,37 @@
 [
   {
+    "id": "reich-insan-deneyleri-yonergesi-1931",
+    "yil": 1931,
+    "donem_etiketi": "1931",
+    "belge_adi": "Alman İmparatorluk İnsan Deneyleri Yönergesi (Reichsrundschreiben / Richtlinien)",
+    "kurum_veya_kaynak": "Alman İçişleri Bakanlığı (Reichsgesundheitsamt)",
+    "kategori": "Uluslararası Etik Kod",
+    "tetikleyen_tarihsel_baglam": "1930 Lübeck BCG verem aşısı kontaminasyon faciası (72 bebeğin ölümü) ve öncesinde yürütülen rızasız klinik denemelere yönelik parlamenter ve hukuki tepkiler.",
+    "temel_kazanim": "Nürnberg Kodu'ndan 16 yıl önce ilk kez açık aydınlatılmış onam, hayvan deneyleriyle ön hazırlık zorunluluğu, ölmekte olan hastalarda deney yasağı ve ekonomik/sosyal kırılganlık istismarının reddi ilkelerini resmî devlet yönergesine geçirdi.",
+    "sinirlilik_ve_guncel_gerilim": "Yönerge 1931'de yürürlüğe girmesine karşın Nazi rejimi altında açıkça çiğnendi; demokratik ve hukuk devleti güvenceleri olmadan yazılı kuralların kendi başına yeterli olamayacağının en acı tarihsel kanıtıdır.",
+    "bagli_vaka_idler": [
+      "lubeck-bcg-ve-elixir-sulfanilamide-1930",
+      "ravensbruck-ve-birim-731"
+    ],
+    "referans": "Reichsminister des Innern, Richtlinien für neuartige Heilbehandlung und für die Vornahme wissenschaftlicher Versuche am Menschen (28 Şubat 1931)"
+  },
+  {
+    "id": "abd-fdc-ilac-guvenligi-yasasi-1938",
+    "yil": 1938,
+    "donem_etiketi": "1938",
+    "belge_adi": "ABD Federal Gıda, İlaç ve Kozmetik Yasası (FD&C Act)",
+    "kurum_veya_kaynak": "ABD Kongresi ve FDA",
+    "kategori": "Yasal Düzenleme / Mevzuat",
+    "tetikleyen_tarihsel_baglam": "Zehirli dietilen glikol çözücüsüyle toksisite testi yapılmadan piyasaya sürülen 'Elixir Sulfanilamide' ilacının 100'den fazla çocuk ve yetişkini öldürmesi (1937).",
+    "temel_kazanim": "Tarihte ilk kez bir ilacın piyasaya sunulabilmesi için üreticinin satış öncesinde düzenleyici otoriteye güvenlik kanıtı sunmasını yasal zorunluluk haline getirdi ve modern ilaç ruhsatlandırma sisteminin temelini attı.",
+    "sinirlilik_ve_guncel_gerilim": "1938 yasası güvenliği şart koşsa da ilacın 'etkinliğini' kanıtlama yükümlülüğü ancak 1962 Talidomid krizi ve Kefauver-Harris değişikliğiyle tamamlanabildi.",
+    "bagli_vaka_idler": [
+      "lubeck-bcg-ve-elixir-sulfanilamide-1930",
+      "talidomid-ve-frances-kelsey-1957"
+    ],
+    "referans": "Federal Food, Drug, and Cosmetic Act of 1938, Public Law 75-717, U.S. FDA History Archives"
+  },
+  {
     "id": "nurnberg-kodu-1947",
     "yil": 1947,
     "donem_etiketi": "1947",
@@ -13,6 +45,22 @@
       "ravensbruck-ve-birim-731"
     ],
     "referans": "Trials of War Criminals before the Nuernberg Military Tribunals under Control Council Law No. 10, Vol. 2 (1949), pp. 181-182"
+  },
+  {
+    "id": "turkiye-224-sosyallestirme-kanunu-1961",
+    "yil": 1961,
+    "donem_etiketi": "1961",
+    "belge_adi": "224 Sayılı Sağlık Hizmetlerinin Sosyalleştirilmesi Hakkında Kanun",
+    "kurum_veya_kaynak": "TBMM ve T.C. Sağlık Bakanlığı (Mimar: Prof. Dr. Nusret Fişek)",
+    "kategori": "Yerel Mevzuat / Hasta Hakları",
+    "tetikleyen_tarihsel_baglam": "Kırsal Anadolu'nun temel koruyucu sağlık hizmetlerinden yoksun kalması ve tedavi odaklı kent hastaneleri dışındaki nüfusta görülen yüksek anne-bebek ölümleri ile salgınlar.",
+    "temel_kazanim": "1978 DSÖ Alma-Ata Bildirgesi'nden 17 yıl önce sağlık hizmetini temel insan hakkı sayarak her 5.000–10.000 kişiye bir 'sağlık ocağı' ve kırsal köylere 'sağlık evi' ile ücretsiz, ekip temelli koruyucu hekimlik modelini yasalaştırdı.",
+    "sinirlilik_ve_guncel_gerilim": "Mali kaynak darlığı ve sonraki sağlık finansmanı modelleri nedeniyle sosyalleştirme ruhunun koruyucu birinci basamak ilkeleri ile performans/piyasa baskıları arasındaki gerilim sürmektedir.",
+    "bagli_vaka_idler": [
+      "nusret-fisek-sagligin-sosyallestirilmesi-1961",
+      "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892"
+    ],
+    "referans": "224 Sayılı Sağlık Hizmetlerinin Sosyalleştirilmesi Hakkında Kanun (Kabul: 05.01.1961, RG 12.01.1961, Sayı: 10705)"
   },
   {
     "id": "kefauver-harris-1962",
@@ -98,12 +146,13 @@
     "belge_adi": "Ulusal Araştırma Yasası ve Belmont Raporu",
     "kurum_veya_kaynak": "ABD Biyomedikal ve Davranışsal Araştırma Deneklerini Koruma Ulusal Komisyonu",
     "kategori": "Uluslararası Etik Kod",
-    "tetikleyen_tarihsel_baglam": "Peter Buxtun'un 1972'de Tuskegee Frengi Deneyi'ni basına ifşa etmesi, Henry Beecher'ın 1966'da Willowbrook dahil 22 etik dışı çalışmayı yayımlaması ve ABD Senatosu soruşturmaları.",
+    "tetikleyen_tarihsel_baglam": "Peter Buxtun'un 1972'de Tuskegee Frengi Deneyi'ni basına ifşa etmesi, Henry Beecher'ın 1966'da Willowbrook dahil 22 etik dışı çalışmayı ve 1963 Brooklyn canlı kanser hücresi enjeksiyonlarını gündeme taşıması ve ABD Senatosu soruşturmaları.",
     "temel_kazanim": "1974'te Kurumsal Etik Kurulları (IRB) zorunlu hale getirdi; 1979 Belmont Raporu ile modern biyoetiğin üç temel ilkesini belirledi: Kişiye Saygı (özerklik ve onam), Yararlılık (zarar vermeme) ve Adalet (araştırmanın yükü ile faydasının adil dağılımı).",
     "sinirlilik_ve_guncel_gerilim": "Adalet ilkesi yazılı olarak kabul edilmesine karşın, yüksek gelirli ülkelerdeki Faz I deneylerinde ekonomik çaresizlik içindeki yoksul ve azınlık bireylerin orantısız biçimde yük üstlenmesi (profesyonel gönüllülük) sürmektedir.",
     "bagli_vaka_idler": [
       "tuskegee-frengi-deneyi-1932",
       "willowbrook-ve-beecher-ifsasi-1956",
+      "jewish-chronic-disease-hospital-kanser-deneyi-1963",
       "faz-1-profesyonel-gonulluler-ve-etik-ihraci"
     ],
     "referans": "National Research Act (1974); The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research (18 Nisan 1979)"
@@ -243,7 +292,8 @@
     "temel_kazanim": "Lacks ailesinin iki temsilcisinin, HeLa genom verilerine erişim başvurularını onaylayan NIH çalışma grubunda doğrudan söz hakkına sahip olması ve bilimsel yayınlarda Henrietta Lacks'e açık teşekkür edilmesi kararlaştırıldı.",
     "sinirlilik_ve_guncel_gerilim": "Anlaşma yalnızca NIH kontrolündeki HeLa genom verileri için geçerlidir; geçmişte izinsiz alınmış diğer biyolojik materyaller veya ticari kâr paylaşımı için evrensel bir hukuki tazminat mekanizması kurmaz.",
     "bagli_vaka_idler": [
-      "henrietta-lacks-ve-porto-riko-hapi"
+      "henrietta-lacks-ve-porto-riko-hapi",
+      "havasupai-kabilesi-genetik-onam-davasi-1990"
     ],
     "referans": "K. L. Hudson & F. S. Collins, 'Biospecimen policy: Family matters', Nature, 500, 2013, 141-142"
   },
