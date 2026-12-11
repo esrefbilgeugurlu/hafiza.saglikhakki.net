@@ -1,0 +1,158 @@
+"use client";
+
+import React, { useMemo, useState } from "react";
+import { ArrowUpRight, BookMarked } from "lucide-react";
+import type { EtikBelge, Locale, Vaka } from "@/types/archive";
+import type { UiStrings } from "@/lib/archive-data";
+import { useCaseDrawer } from "./CaseDrawerContext";
+
+export function EthicsTimeline({
+  milestones,
+  vakalar,
+  locale,
+  ui,
+}: {
+  milestones: EtikBelge[];
+  vakalar: Vaka[];
+  locale: Locale;
+  ui: UiStrings;
+}) {
+  const { openCase } = useCaseDrawer();
+  const [category, setCategory] = useState<string>("ALL");
+
+  const categories = useMemo(
+    () => Array.from(new Set(milestones.map((m) => m.kategori))),
+    [milestones]
+  );
+
+  const visible = useMemo(
+    () =>
+      category === "ALL"
+        ? milestones
+        : milestones.filter((m) => m.kategori === category),
+    [milestones, category]
+  );
+
+  const titleById = useMemo(
+    () => Object.fromEntries(vakalar.map((v) => [v.id, v.baslik])),
+    [vakalar]
+  );
+
+  return (
+    <div className="space-y-8">
+      {/* Category Filter */}
+      <div className="flex flex-wrap items-center gap-2 border-b border-[var(--border)] pb-4">
+        <button
+          type="button"
+          onClick={() => setCategory("ALL")}
+          className={`rounded-full px-3.5 py-1.5 text-xs font-medium transition-colors ${
+            category === "ALL"
+              ? "bg-[var(--green)] text-[#F5F2EB]"
+              : "border border-[var(--border)] bg-[var(--surface)] text-[var(--ink-muted)] hover:text-[var(--ink)]"
+          }`}
+        >
+          {ui.labels.filter_all} ({milestones.length})
+        </button>
+        {categories.map((cat) => (
+          <button
+            key={cat}
+            type="button"
+            onClick={() => setCategory(cat)}
+            className={`rounded-full px-3.5 py-1.5 text-xs font-medium transition-colors ${
+              category === cat
+                ? "bg-[var(--green)] text-[#F5F2EB]"
+                : "border border-[var(--border)] bg-[var(--surface)] text-[var(--ink-muted)] hover:text-[var(--ink)]"
+            }`}
+          >
+            {cat}
+          </button>
+        ))}
+      </div>
+
+      {/* Vertical Timeline */}
+      <ol className="relative space-y-6 border-l-2 border-[var(--green)]/40 pl-6 sm:pl-8">
+        {visible.map((item) => (
+          <li key={item.id} className="relative">
+            <span
+              aria-hidden="true"
+              className="absolute -left-[33px] top-6 h-4 w-4 rounded-full border-2 border-[var(--green)] bg-[var(--bg)] sm:-left-[41px]"
+            />
+
+            <article className="rounded-md border border-[var(--border)] bg-[var(--surface)] p-6">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <span className="rounded bg-[var(--green)]/15 px-2.5 py-0.5 font-mono-code text-xs font-semibold text-[var(--green)]">
+                  {item.donem_etiketi}
+                </span>
+                <span className="font-mono-code text-[11px] text-[var(--ink-muted)]">
+                  {item.kategori}
+                </span>
+              </div>
+
+              <h2 className="mt-3 font-serif-display text-2xl font-semibold text-[var(--ink)]">
+                {item.belge_adi}
+              </h2>
+              <p className="mt-1 font-mono-code text-xs text-[var(--archive-blue)]">
+                {item.kurum_veya_kaynak}
+              </p>
+
+              <div className="mt-5 grid gap-4 md:grid-cols-3">
+                <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-4">
+                  <div className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--burgundy)]">
+                    {locale === "tr" ? "Tetikleyen Bağlam" : "Historical Trigger"}
+                  </div>
+                  <p className="mt-1.5 text-sm leading-relaxed text-[var(--ink)]/90">
+                    {item.tetikleyen_tarihsel_baglam}
+                  </p>
+                </div>
+
+                <div className="rounded border border-[var(--green)]/30 bg-[var(--green)]/5 p-4">
+                  <div className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--green)]">
+                    {locale === "tr" ? "Temel Kazanım" : "Core Gain"}
+                  </div>
+                  <p className="mt-1.5 text-sm leading-relaxed text-[var(--ink)]">
+                    {item.temel_kazanim}
+                  </p>
+                </div>
+
+                <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-4">
+                  <div className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--archive-blue)]">
+                    {locale === "tr"
+                      ? "Sınırlılık & Güncel Gerilim"
+                      : "Limits & Current Tension"}
+                  </div>
+                  <p className="mt-1.5 text-sm leading-relaxed text-[var(--ink)]/90">
+                    {item.sinirlilik_ve_guncel_gerilim}
+                  </p>
+                </div>
+              </div>
+
+              <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-[var(--border)] pt-4">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="font-mono-code text-[11px] uppercase tracking-wider text-[var(--ink-muted)]">
+                    {ui.labels.related_cases}:
+                  </span>
+                  {item.bagli_vaka_idler.map((vid) => (
+                    <button
+                      key={vid}
+                      type="button"
+                      onClick={() => openCase(vid)}
+                      className="inline-flex items-center gap-1 rounded border border-[var(--navy)]/35 bg-[var(--bg)] px-2.5 py-1 text-xs font-medium text-[var(--navy)] transition-colors hover:bg-[var(--navy-solid)] hover:text-[#F5F2EB]"
+                    >
+                      <span>{titleById[vid] ?? vid}</span>
+                      <ArrowUpRight className="h-3 w-3 shrink-0" aria-hidden="true" />
+                    </button>
+                  ))}
+                </div>
+
+                <span className="inline-flex items-center gap-1.5 font-mono-code text-[11px] text-[var(--ink-muted)]">
+                  <BookMarked className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                  <span>{item.referans}</span>
+                </span>
+              </div>
+            </article>
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+}

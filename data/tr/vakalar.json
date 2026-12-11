@@ -1,0 +1,762 @@
+[
+  {
+    "id": "antik-cag-beden-hiyerarsisi",
+    "baslik": "Antik Çağ'da Bedenin Hukuki ve Tıbbi Hiyerarşisi: Hammurabi'den Galen'e",
+    "donem": "MÖ ~1750 – MS 2. Yüzyıl",
+    "yil_siralama": -1750,
+    "cografya": "Mezopotamya, Antik Yunan, İskenderiye, Roma",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Sınıf Ayrımı ve Yoksulluk",
+      "Ataerkillik ve Kadın Bedeni"
+    ],
+    "ozet": "Yazılı tıp tarihinin başlangıcından itibaren tıbbi bakım, rıza ve bedensel dokunulmazlık toplumsal statüye ve cinsiyete göre ayrıştı. Hammurabi Kanunları hekim cezalarını hastanın özgür veya köle olmasına göre belirledi; Platon özgür hastaya rıza ve açıklama, köleye ise emirle tedavi uygulandığını kaydetti; Hipokrat Külliyatı 'gezgin rahim' (histeri) fikrini, Galen ise kadın bedenini 'eksik erkek' olarak gören tek cinsiyet modelini kurdu. İskenderiye'de Herophilos ve Erasistratos'un idam mahkûmları üzerinde canlı viviseksiyon yaptığı aktarıldı.",
+    "iktidar_faili_ve_mekanizma": "Kölelik hukuku, antik krallıkların hapishane otoritesi ve erkek bedenini norm kabul eden doğa felsefesi.",
+    "silinen_isimler": [
+      "Hammurabi maddelerindeki adsız köle hastalar",
+      "İskenderiye hapishanelerinden alınan adsız mahkûmlar",
+      "Bergama'daki köle ve esir gladyatörler"
+    ],
+    "arastirma_notu_adsizlik": "Antik tıp ve hukuk metinleri, mülk veya suçlu statüsündeki kişilerin bireysel adlarını değil yalnızca toplumsal kategorilerini kaydetmiştir.",
+    "direnis_ve_karsi_bellek": "Modern antik tıp tarihçiliği ve feminist tarih yazımı, bu metinleri 'evrensel bilim başlangıcı' yerine sınıfsal ve cinsiyetli iktidar belgeleri olarak yeniden okuyarak sessizleştirilen özneleri görünür kılar.",
+    "bugunku_izi": "Kadınların ağrı ve ruhsal şikâyetlerinin 'psikolojik/histerik' diye küçümsenmesi ve sosyoekonomik sınıfa göre değişen aydınlatılmış onam kalitesi.",
+    "kanit_seviyesi": "İkincil Antik Aktarım (Birincil Kayıt Kayıp)",
+    "belirsizlik_ve_sinir": "Hammurabi, Platon (Nomoi IV, 720c-e), Hipokrat Külliyatı ve Galen metinleri doğrudan elimizdedir. Ancak Herophilos ve Erasistratos'un kendi yazıları kayıptır; canlı viviseksiyon bilgisi Romalı yazar Celsus (De Medicina, MS 1. yy) ve Tertullianus'un aktarımlarına dayanır.",
+    "kaynaklar": [
+      {
+        "tur": "Birincil Arşiv",
+        "referans": "Hammurabi Kanunları (Maddeler 215-223); Platon, Yasalar (Nomoi, Kitap IV, 720c-e); Celsus, De Medicina (Prooemium)"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Heinrich von Staden, Herophilus: The Art of Medicine in Early Alexandria (Cambridge University Press, 1989)"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Thomas Laqueur, Making Sex: Body and Gender from the Greeks to Freud (Harvard University Press, 1990)"
+      }
+    ]
+  },
+  {
+    "id": "ingiltere-anatomi-yasasi-1832",
+    "baslik": "1832 Anatomi Yasası: Yoksulların Kadavraları",
+    "donem": "1832",
+    "yil_siralama": 1832,
+    "cografya": "Birleşik Krallık",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Sınıf Ayrımı ve Yoksulluk"
+    ],
+    "ozet": "Tıp fakültelerinin artan kadavra ihtiyacını karşılamak ve mezar hırsızlığını önlemek gerekçesiyle çıkarılan 1832 Anatomi Yasası, düşkünler evlerinde ve hastanelerde ölen, cenazesini kaldıracak parası veya yakını olmayan yoksulların bedenlerini doğrudan anatomi okullarına devretti. Daha önce yalnızca idam edilen katillere uygulanan zorunlu diseksiyon, fiilen yoksulluğun cezasına dönüştü.",
+    "iktidar_faili_ve_mekanizma": "Britanya Parlamentosu yasama gücü ve anatomi eğitimi piyasası; yoksulun ölümü üzerindeki bedensel mülkiyetin devletçe kaldırılması.",
+    "silinen_isimler": [
+      "19. yüzyıl düşkünler evlerinde ölen binlerce sahipsiz yoksul"
+    ],
+    "arastirma_notu_adsizlik": "Yoksullar için cenaze masrafını karşılayamamak, bedenlerinin anatomi kayıt defterlerine yalnızca numara ve kurum adıyla geçmesine neden oldu.",
+    "direnis_ve_karsi_bellek": "İşçi sınıfı örgütlenmeleri, cenaze yardımlaşma sandıkları (burial clubs) kurarak üyelerinin bedenlerini anatomi masalarından korumak için kolektif dayanışma ağları oluşturdu.",
+    "bugunku_izi": "Modern tıp eğitiminde yalnızca kişinin sağlığında veya ailesinin açık yazılı rızasıyla gerçekleşen gönüllü beden bağışı protokolleri.",
+    "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
+    "belirsizlik_ve_sinir": "Yasa metni ve parlamento tutanakları eksiksizdir; ancak ülke genelindeki yerel düşkünler evlerinden sevk edilen tüm bireylerin toplam sayısı yerel kayıt farklılıkları nedeniyle tahmini aralıklarla hesaplanır.",
+    "kaynaklar": [
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "Anatomy Act 1832 (2 & 3 Will. 4 c. 75), UK Parliament Archives"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Ruth Richardson, Death, Dissection and the Destitute (Routledge & Kegan Paul, 1987)"
+      }
+    ]
+  },
+  {
+    "id": "osmanli-ebelik-ve-frengi-denetimi",
+    "baslik": "Osmanlı'da Doğumun Erkekleşmesi ve Frengi Mücadelesinde Kadın Bedeninin Denetimi",
+    "donem": "1842–1921",
+    "yil_siralama": 1842,
+    "cografya": "İstanbul ve Anadolu (Özellikle Kastamonu), Osmanlı İmparatorluğu",
+    "kapsam": "Osmanlı / Türkiye",
+    "eksenler": [
+      "Ataerkillik ve Kadın Bedeni",
+      "Sınıf Ayrımı ve Yoksulluk"
+    ],
+    "ozet": "1842-1843'te Mekteb-i Tıbbiye bünyesinde Ebelik Sınıfı'nın açılmasıyla başlayan doğumu tıbbileştirme süreci, geleneksel kadın ebeleri 'cahil acuze' olarak damgalarken doğum otoritesini erkek hekimlere aktardı. Aynı yüzyılın sonunda yayılan frengi salgınında (1884 Belediye Nizamnamesi ve 1915 Emraz-ı Zühreviye Nizamnamesi) seks işçisi ve yoksul kadınlar polis-hekim denetiminde zorunlu muayeneye tabi tutulurken, hastalığı taşıyan erkek müşteriler benzer bir denetimden muaf bırakıldı.",
+    "iktidar_faili_ve_mekanizma": "Modernleşen Osmanlı devletinin nüfus ve halk sağlığı bürokrasisi; polis-tıp iş birliğiyle yürütülen cinsiyetçi ve sınıfsal sıhhi gözetim.",
+    "silinen_isimler": [
+      "Tıp yayınlarında 'kocakarı / acuze' diye anonimleştirilen geleneksel Osmanlı ebeleri",
+      "Zührevi Hastalıklar Hastanesi ve zabtiye kayıtlarındaki adsız yoksul kadınlar"
+    ],
+    "arastirma_notu_adsizlik": "Resmi arşivler kadınları çoğu zaman yalnızca 'fuhuşla iştigal eden' veya 'gayri diplomalı kabile' kategorileri altında anonim vaka olarak kaydetmiştir.",
+    "direnis_ve_karsi_bellek": "Geleneksel ebelerin mahalle içi dayanışma ağlarıyla pratiklerini sürdürmesi; geç Osmanlı kadın dergilerinde kadınların sağlık ve eğitim hakkı taleplerinin yükselmesi.",
+    "bugunku_izi": "Doğumda obstetrik şiddet tartışmaları ve cinsel sağlık politikalarında kadın bedeninin orantısız biçimde denetlenmesine yönelik eleştiriler.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "Ebelik modernleşmesi ve frengi mücadelesi anne-bebek ölümleri ile salgınları azaltma gibi somut halk sağlığı ihtiyaçlarına da yanıt veriyordu; vaka tek boyutlu bir baskı değil, modernleşme ile ataerkil denetimin iç içe geçişi olarak okunmalıdır.",
+    "kaynaklar": [
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Gülhan Balsoy, Kahraman Doktor İhtiyar Acuzeye Karşı: Geç Osmanlı Doğum Politikaları (Can Yayınları)"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Tuba Demirci & Selçuk Akşin Somel, 'Women's Bodies, Demography, and Public Health: Abortion Policy and Perspectives in the Ottoman Empire of the Nineteenth Century', Journal of the History of Sexuality, 17(3), 2008"
+      },
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "1915 Emraz-ı Zühreviyenin Men-i Sirayeti Nizamnamesi ve 1921 Frenginin Men ve Tahdid-i Sirayeti Kanunu (Düstur / TBMM Zabıt Cerideleri)"
+      }
+    ]
+  },
+  {
+    "id": "anarcha-betsey-lucy-1845",
+    "baslik": "Anarcha, Betsey ve Lucy: Modern Jinekolojinin Gölgesindeki Bedenler",
+    "donem": "1845–1849",
+    "yil_siralama": 1845,
+    "cografya": "Montgomery, Alabama, ABD",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Irkçılık ve Sömürgecilik",
+      "Ataerkillik ve Kadın Bedeni"
+    ],
+    "ozet": "'Modern Jinekolojinin Babası' olarak anılan cerrah J. Marion Sims, doğum sonrası gelişen vezikovajinal fistül onarım tekniğini ve modern spekulumun öncülünü köleleştirilmiş siyah kadınlar üzerinde geliştirdi. 1846'dan itibaren eter anestezisi kullanıma girmiş olmasına rağmen, siyahların biyolojik olarak daha az acı hissettiği yönündeki ırkçı mite dayanarak Anarcha'yı 1845–1849 arasında anestezi vermeden yaklaşık 30 kez ameliyat etti.",
+    "iktidar_faili_ve_mekanizma": "Kölelik mülkiyet rejimi; kadınların rızası yerine köle sahiplerinin sözleşmeli izniyle yürütülen cerrahi denemeler.",
+    "silinen_isimler": [
+      "Anarcha",
+      "Betsey",
+      "Lucy",
+      "Sims'in kayıtlarında adı geçmeyen diğer köleleştirilmiş kadınlar"
+    ],
+    "arastirma_notu_adsizlik": "Sims'in otobiyografisinde yalnızca Anarcha, Betsey ve Lucy'nin ön adları yer alır; soyadları ve aynı süreçte ameliyat edilen diğer kadınların isimleri arşivlerde kayıtlı değildir.",
+    "direnis_ve_karsi_bellek": "Köleleştirilmiş kadınların birbirlerine ameliyat sonrası bakım sağlayarak hayatta kalma dayanışması kurması; günümüzde siyah feminist tarihçilerin ve aktivistlerin mücadelesiyle J. Marion Sims'in New York Central Park'taki heykelinin Nisan 2018'de kaldırılması ve 'Jinekolojinin Anneleri' anıtının kurulması.",
+    "bugunku_izi": "Siyah hastaların acı eşiğinin daha yüksek olduğuna dair yanlış inancın modern tıp öğrencileri ve ağrı yönetimi pratiklerinde hâlâ izlerinin görülmesi.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "Ameliyat detaylarının ana birincil kaynağı Sims'in kendi makaleleri ve otobiyografisidir; kadınların kendi sesinden yazılı tanıklık bulunmamaktadır.",
+    "kaynaklar": [
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Deirdre Cooper Owens, Medical Bondage: Race, Gender, and the Origins of American Gynecology (University of Georgia Press, 2017)"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Harriet A. Washington, Medical Apartheid (Doubleday, 2006)"
+      },
+      {
+        "tur": "Belgesel",
+        "referans": "Remembering Anarcha (Yön. Josh Carples, 2021)"
+      }
+    ]
+  },
+  {
+    "id": "itaatsizligin-tibbilesmesi-1851",
+    "baslik": "Drapetomani ve Histeri: İtaatsizliği Hastalık İlan Etmek",
+    "donem": "19. Yüzyıl – 20. Yüzyıl Ortası",
+    "yil_siralama": 1851,
+    "cografya": "ABD ve Avrupa",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Irkçılık ve Sömürgecilik",
+      "Ataerkillik ve Kadın Bedeni"
+    ],
+    "ozet": "Tıp dili tarih boyunca toplumsal itaatsizliği bastırmak için sahte veya ideolojik tanılar üretti. 1851'de ABD'li hekim Samuel A. Cartwright, kölelikten kaçmaya çalışan siyahları 'drapetomani' adlı bir akıl hastalığından muzdarip ilan etti ve tedavi olarak kırbaçlamayı önerdi. Aynı dönemde ataerkil kalıplara uymayan, öfkelenen veya bağımsızlık talep eden kadınlar 'histeri' tanısıyla akıl hastanelerine kapatıldı; ilerleyen yüzyılda elektroşok ve lobotomi gibi müdahalelere maruz kaldı.",
+    "iktidar_faili_ve_mekanizma": "Psikiyatrik ve tıbbi tanı koyma yetkisinin, kölelik ve ataerkil aile düzenine yönelik direnişi patolojize etmek için kullanılması.",
+    "silinen_isimler": [
+      "Kölelikten kaçtığı için 'hasta' damgası yiyen siyahlar",
+      "Aile içi veya politik itaatsizlik nedeniyle akıl hastanelerine kapatılan kadınlar"
+    ],
+    "direnis_ve_karsi_bellek": "Kölelik karşıtı siyah entelektüellerin Cartwright'ın tezlerini bizzat 19. yüzyılda alaya alarak çürütmesi; 1970'lerde feminist hareketin ve LGBTQ+ aktivistlerinin psikiyatrik damgalamaya karşı yürüttüğü mücadele (eşcinselliğin 1973'te DSM'den çıkarılması ve 'histeri'nin 1980'de DSM-III'ten silinmesi).",
+    "bugunku_izi": "Ruh sağlığı tanı ölçütlerinin kültürel, toplumsal cinsiyet ve politik önyargılardan arındırılmasına yönelik süregelen eleştirel psikiyatri tartışmaları.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "Drapetomani tanısı Güney eyaletlerindeki kölelik savunucusu tıp dergilerinde yayımlanmış, Kuzey'de ise daha o dönemde eleştirilmiştir; dolayısıyla tüm tıp dünyasında oybirliğiyle kabul görmüş bir tanı değildir.",
+    "kaynaklar": [
+      {
+        "tur": "Birincil Arşiv",
+        "referans": "Samuel A. Cartwright, 'Report on the Diseases and Physical Peculiarities of the Negro Race', New Orleans Medical and Surgical Journal (1851)"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Harriet A. Washington, Medical Apartheid (2006)"
+      }
+    ]
+  },
+  {
+    "id": "toptasi-bimarhanesi-1873",
+    "baslik": "Toptaşı Bimarhanesi: Osmanlı'da Akıl Hastaları, Yoksulluk ve Kapatılma",
+    "donem": "1873–1927",
+    "yil_siralama": 1873,
+    "cografya": "İstanbul, Osmanlı İmparatorluğu / Türkiye",
+    "kapsam": "Osmanlı / Türkiye",
+    "eksenler": [
+      "Engellilik ve Öjeni",
+      "Sınıf Ayrımı ve Yoksulluk"
+    ],
+    "ozet": "Süleymaniye Bimarhanesi'nin 1873'te Üsküdar Toptaşı'na taşınmasıyla Osmanlı'da modern psikiyatrinin kurumsal dönemi başladı. Başhekim Luigi Mongeri'nin zincirleri kaldırma ve insani bakım reformları kritik bir kırılma yaratsa da savaş yılları, bütçe darlığı ve aşırı kalabalık nedeniyle Toptaşı uzun yıllar kimsesizlerin, yoksulların ve toplum dışına itilen akıl hastalarının ağır tecrit koşullarında tutulduğu bir mekân olarak kaldı; 1927'de Bakırköy'e nakledildi.",
+    "iktidar_faili_ve_mekanizma": "Savaş ve kaynak kıtlığı altında yoksul ve kimsesiz akıl hastalarını kamusal alandan tecrit eden kurumsal kapatılma düzeni.",
+    "silinen_isimler": [
+      "Toptaşı Bimarhanesi'nde kimsesiz ve yoksul olarak yaşamını yitiren akıl hastaları"
+    ],
+    "arastirma_notu_adsizlik": "Dönemin kurumsal defterlerinde hastaların çoğunun yaşam öyküsü değil, yalnızca sevk makamı ve kısa tıbbi tanımlaması yer alır.",
+    "direnis_ve_karsi_bellek": "Luigi Mongeri'nin zincirleme pratiğine son veren reform çabaları; günümüzde ruh sağlığı alanında kapatılma yerine toplum temelli bakım ve hasta hakları hareketleri.",
+    "bugunku_izi": "Ruh sağlığı hastalarının damgalanmasıyla mücadele ve zorunlu yatış süreçlerinde şeffaf hukuki güvencelerin güçlendirilmesi.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "Toptaşı'ndaki ağır koşullar tek başına tıbbi ihmalin değil, 19. yüzyıl sonu ve 1. Dünya Savaşı yıllarındaki imparatorluk çapındaki ekonomik çöküşün ve kıtlığın da doğrudan sonucudur.",
+    "kaynaklar": [
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Fatih Artvinli, Delilik, Siyaset ve Toplum: Toptaşı Bimarhanesi (1873-1927) (Boğaziçi Üniversitesi Yayınevi)"
+      },
+      {
+        "tur": "Birincil Arşiv",
+        "referans": "Devlet Arşivleri Başkanlığı Osmanlı Arşivi (BOA) – Dahiliye ve Şehremaneti Bimarhane kayıtları"
+      }
+    ]
+  },
+  {
+    "id": "osmanli-savas-esirleri-seydibesir-1914",
+    "baslik": "1. Dünya Savaşı Osmanlı Esirleri: Esaret Travması ve Seydibeşir Belge Sınavı",
+    "donem": "1914–1921",
+    "yil_siralama": 1914,
+    "cografya": "Sibirya (Krasnoyarsk) ve Mısır (Seydibeşir / Sidi Bişr)",
+    "kapsam": "Osmanlı / Türkiye",
+    "eksenler": [
+      "Savaş Esirleri ve Devlet Şiddeti"
+    ],
+    "ozet": "1. Dünya Savaşı'nda Rusya ve Mısır kamplarında yıllarca tutulan on binlerce Osmanlı askeri, ağır beslenme yetersizliği, salgın hastalıklar ve 'dikenli tel hastalığı' adı verilen esaret psikozuyla yüzleşti. Dönüşte ise dönemin tıbbi-milliyetçi söylemi, esirlerin ruhsal travmasını çoğu zaman iyileşme hakkı olarak değil 'zayıflık' veya 'ulusal dejenerasyon' kaygısıyla okudu. Popüler medyada sıkça yinelenen 'İngilizlerin Seydibeşir'de 15.000 esiri kasten krezol banyosuyla kör ettiği' anlatısı ise arşivlerde doğrulanmamıştır.",
+    "iktidar_faili_ve_mekanizma": "Savaş esareti kamplarındaki ihmal ve ağır yaşam koşulları ile savaş sonrasında esirlerin travma hafızasını bastıran milliyetçi-tıbbi söylem.",
+    "silinen_isimler": [
+      "Sibirya ve Mısır esir kamplarında travma ve salgınla mücadele eden Osmanlı erleri"
+    ],
+    "direnis_ve_karsi_bellek": "Esirlerin kamplarda kendi aralarında el yazması gazeteler çıkararak, tiyatro ve eğitim faaliyetleriyle akıl sağlıklarını ve kolektif hafızalarını ayakta tutma mücadelesi.",
+    "bugunku_izi": "Savaş ve çatışma travmalarının damgalanmadan tanınması ve tarihsel hafızanın popüler söylentilerden arındırılarak birincil arşivlerle kurulması.",
+    "kanit_seviyesi": "Söylenti vs. Arşiv İncelemesi",
+    "belirsizlik_ve_sinir": "Seydibeşir'de kasıtlı bir körleştirme deneyine dair birincil arşiv kanıtı bulunmamaktadır. 1921 TBMM müzakereleri, Hilal-i Ahmer belgeleri ve akademik tarihçilik, büyük ölçekli göz hasarının yaygın trahom, ağır beslenme yetersizlikleri (A vitamini eksikliğine bağlı gece körlüğü ve B3/niasin eksikliğine bağlı pellagra) ve aşırı yoğun dezenfeksiyon pratiklerinden kaynaklandığını ortaya koyar.",
+    "kaynaklar": [
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Yücel Yanıkdağ, Millete Deva Olmak: Osmanlı Savaş Esirleri, Tıp ve Milliyetçilik, 1914-1939 (Tarih Vakfı Yurt Yayınları; İng. ilk baskı: Healing the Nation, Edinburgh University Press, 2013)"
+      },
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "TBMM Zabıt Ceridesi (1921 yılı Mısır ve Seydibeşir esirleri oturum kayıtları)"
+      }
+    ]
+  },
+  {
+    "id": "erzurum-tifus-etigi-tartismasi-1915",
+    "baslik": "Erzurum 1915 Tifüs Aşısı Tartışması: Savaş Tıbbında Kurum İçi Etik İtiraz",
+    "donem": "1915–1916",
+    "yil_siralama": 1915,
+    "cografya": "Erzurum (Doğu Cephesi), Osmanlı İmparatorluğu",
+    "kapsam": "Osmanlı / Türkiye",
+    "eksenler": [
+      "Savaş Esirleri ve Devlet Şiddeti"
+    ],
+    "ozet": "1. Dünya Savaşı'nın Doğu Cephesi'nde 3. Ordu'yu kırıp geçiren yıkıcı tifüs salgını sırasında Osmanlı askeri hekimleri Dr. Tevfik Sağlam (60°C ısıtma) ve Dr. Reşat Rıza güvenli (inaktive) aşı geliştirmek için çalıştı. Aynı dönemde modern Türk patolojisinin kurucularından Prof. Dr. Hamdi Suat (Aknar), soğukta (-16°C) inaktive aşı yönteminin yanı sıra Erzurum ve Erzincan'da inaktive edilmemiş tifüslü kanı bazı idam mahkûmlarına uyguladığı denemelerini 1916'da Almanya'da yayımlayınca, daha Nürnberg Kodu'ndan otuz yıl önce Osmanlı askeri tıbbiyesi içinde sert bilimsel ve etik itirazlarla karşılaştı.",
+    "iktidar_faili_ve_mekanizma": "Olağanüstü savaş salgını koşullarında bilimsel aciliyetin hasta güvenliği ve rıza sınırlarını aşması riski.",
+    "silinen_isimler": [
+      "1915 Erzurum ve Erzincan salgını sırasında aşı ve bağışıklama denemelerine maruz kalan adsız idam mahkûmları, askerler ve siviller"
+    ],
+    "direnis_ve_karsi_bellek": "Osmanlı 3. Ordu sıhhiye yönetimi ve Dr. Tevfik Sağlam gibi hekimlerin, savaşın en ağır koşullarında dahi meslektaşlarının riskli uygulamalarına açıkça karşı çıkarak inaktive ve güvenli aşı standardını savunmaları.",
+    "bugunku_izi": "Salgın ve savaş gibi olağanüstü acil durumlarda dahi klinik araştırma etiğinin ve hasta güvenliğinin askıya alınamayacağı ilkesi.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "Bu vaka, sistematik ideolojik imha kamplarından (Nazi/Birim 731) tamamen farklı bir tarihsel bağlamdadır; uluslararası araştırma etiği kodlarının henüz oluşmadığı 1915 cephe tıbbı koşullarında yaşanmış ve bizzat Osmanlı hekimlerinin kendi iç denetimiyle tartışmaya açılmıştır.",
+    "kaynaklar": [
+      {
+        "tur": "Birincil Arşiv",
+        "referans": "Tevfik Sağlam, Büyük Harpte 3. Orduda Sıhhi Hizmet (1941); Hamdi Suat, 'Über die Ergebnisse der Immunisierungsversuche gegen Typhus exanthematicus', Zeitschrift für Hygiene und Infektionskrankheiten, 82(2), 1916, 235-242"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Şeref Etker, Erzurum tifüs aşısı ve Dr. Hamdi Suat (Aknar) üzerine Osmanlı Bilimi Araştırmaları ve Tıp Tarihi Araştırmaları makaleleri"
+      }
+    ]
+  },
+  {
+    "id": "dr-safiye-ali-direnis-1923",
+    "baslik": "Dr. Safiye Ali: Erkek Egemen Tıp Bürokrasisine Karşı Karşı-Hafıza",
+    "donem": "1923–1952",
+    "yil_siralama": 1923,
+    "cografya": "İstanbul, Türkiye",
+    "kapsam": "Osmanlı / Türkiye",
+    "eksenler": [
+      "Ataerkillik ve Kadın Bedeni",
+      "Sınıf Ayrımı ve Yoksulluk"
+    ],
+    "ozet": "Darülfünun Tıp Fakültesi kadın öğrencilere kapalı olduğu için Almanya'nın Würzburg kentinde tıp eğitimi alan Safiye Ali, 1923'te Türkiye'nin icazet alan ilk kadın hekimi oldu. Erkek egemen tıp çevrelerindeki mesleki dışlanmaya ve muayenehanesinde karşılaştığı ücret eşitsizliğine karşın Süt Damlası Bakımevi'nde yoksul anneler ve bebekler için sahada çalıştı; kadınların tıp eğitimine eşit erişimi için aktif mücadele yürüttü.",
+    "iktidar_faili_ve_mekanizma": "Kadınları tıp fakültesinden ve hekimlik otoritesinden dışlayan kurumsal ve bürokratik ataerkillik.",
+    "silinen_isimler": [
+      "Dr. Safiye Ali (uzun yıllar ders kitaplarında yeterince yer verilmeyen öncü hekim)",
+      "Süt Damlası Bakımevi'nden hizmet alan yoksul İstanbul anneleri"
+    ],
+    "direnis_ve_karsi_bellek": "Türkiye'de kadın hekimliğinin ve yoksul odaklı anne-çocuk sağlığı pratiğinin kurucu direniş figürü.",
+    "bugunku_izi": "Sağlık alanında toplumsal cinsiyet eşitliği ve kadın hekimlerin liderlik/uzmanlık alanlarındaki temsil mücadelesi.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "Safiye Ali'nin yaşamı ve mesleki mücadelesi dönem basını, Himaye-i Etfal kayıtları ve aile arşivleriyle güçlü biçimde belgelenmiştir.",
+    "kaynaklar": [
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Nuran Yıldırım, Türkiye'nin İlk Kadın Doktoru Safiye Ali (Tarih Vakfı Yurt Yayınları)"
+      }
+    ]
+  },
+  {
+    "id": "kuresel-ojeni-ve-aktion-t4-1927",
+    "baslik": "Küresel Öjeni, Zorunlu Kısırlaştırmalar ve Aktion T4: Engellilik Hafızası",
+    "donem": "1927–1975",
+    "yil_siralama": 1927,
+    "cografya": "ABD, İsveç, Almanya ve Avrupa",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Engellilik ve Öjeni",
+      "Sınıf Ayrımı ve Yoksulluk",
+      "Savaş Esirleri ve Devlet Şiddeti"
+    ],
+    "ozet": "20. yüzyılda öjeni yalnızca totaliter rejimlere özgü değildi; demokratik ülkelerde de ana akım tıp ve hukuk desteği gördü. ABD Yüksek Mahkemesi'nin 1927 tarihli 'Buck v. Bell' kararının ardından ülke genelinde 60.000'den fazla kişi (çoğunluğu yoksul kadınlar, engelliler ve azınlıklar) zorla kısırlaştırıldı. İsveç'te 1934–1975 arasında çıkarılan yasalarla on binlerce yurttaş (önemli bir kısmı kurumsal baskı ve sosyal yardım şartıyla) kısırlaştırıldı. Nazi Almanyası ise bu mantığı uç noktaya taşıyarak 1939–1941 arasında doktorlar eliyle yürüttüğü 'Aktion T4' programında yaklaşık 70.000 engelli ve psikiyatri hastasını sistematik olarak öldürdü.",
+    "iktidar_faili_ve_mekanizma": "'Biyolojik ıslah' iddiasıyla devletlerin, mahkemelerin ve tıp kurumlarının engelli ve yoksul bireylerin üreme ve yaşam hakkını gasp etmesi.",
+    "silinen_isimler": [
+      "Carrie Buck (Buck v. Bell davasının öznesi)",
+      "Aktion T4 programında öldürülen yaklaşık 70.000 engelli birey ve çocuk",
+      "ABD ve İsveç'te zorunlu veya baskı altında kısırlaştırılan on binlerce yoksul kadın ve Roman"
+    ],
+    "direnis_ve_karsi_bellek": "Aktion T4'e karşı ailelerin ve yerel çevrelerin yükselen itirazları; İsveç hükümetinin 1997–2000 arasında resmi araştırma komisyonu kurarak 1999'da hayatta kalanlara tazminat ödemesi; 2006 BM Engelli Hakları Sözleşmesi ile engelli bireylerin bedensel özerkliğinin güvenceye alınması.",
+    "bugunku_izi": "Genetik tarama ve modern biyoteknolojide 'istenmeyen beden' kavramının geri dönmesini önleyen engelli hakları temelli biyoetik çerçevesi.",
+    "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
+    "belirsizlik_ve_sinir": "Aktion T4'ün 1941'de resmen durdurulmasının ardından savaş sonuna kadar 'vahşi ötanazi' (aç bırakma ve aşırı doz) ile öldürülen engelli sayısıyla birlikte toplam kayıp 200.000'in üzerindedir. İsveç verilerinde açık zorlama ile sosyal baskı altındaki rıza oranları komisyon raporlarında ayrı kategorilerde incelenir.",
+    "kaynaklar": [
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Henry Friedlander, The Origins of Nazi Genocide: From Euthanasia to the Final Solution (University of North Carolina Press, 1995)"
+      },
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "Buck v. Bell, 274 U.S. 200 (1927); Swedish Government Commission Report on Sterilizations (SOU 2000:20)"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Paul Weindling, Health, Race and German Politics between National Unification and Nazism (Cambridge University Press, 1989)"
+      }
+    ]
+  },
+  {
+    "id": "erken-cumhuriyet-ojeni-tartismasi-1930",
+    "baslik": "Erken Cumhuriyet'te 'Irk Hıfzıssıhhası' Tartışmaları: Küresel Dalga ve Yerel Sınırlar",
+    "donem": "1930–1939",
+    "yil_siralama": 1930,
+    "cografya": "İstanbul ve Ankara, Türkiye Cumhuriyeti",
+    "kapsam": "Osmanlı / Türkiye",
+    "eksenler": [
+      "Engellilik ve Öjeni"
+    ],
+    "ozet": "1930'larda ABD, İngiltere ve İskandinavya dahil tüm dünyada ana akım olan öjeni tartışması Türkiye'deki tıp çevrelerine de yansıdı. Mazhar Osman ve Fahrettin Kerim Gökay gibi dönemin önde gelen hekimleri, tıp dergilerinde ve kongrelerde 'gürbüz ve sağlıklı nesil' hedefiyle öjeni fikirlerini tartıştı; 1930 tarihli Umumi Hıfzıssıhha Kanunu ile evlilik öncesi sağlık muayenesi yasalaştı. Buna karşılık, dönemin ABD, İsveç veya Almanya uygulamalarından kritik biçimde farklı olarak Türkiye'de devlet eliyle zorunlu kısırlaştırma yasası hiçbir zaman çıkarılmadı ve uygulanmadı.",
+    "iktidar_faili_ve_mekanizma": "Savaş sonrası nüfus kaybını telafi etmeye çalışan genç ulus-devlette tıbbın 'sağlıklı yurttaş' ölçütünü belirleyen biyopolitik söylemi.",
+    "silinen_isimler": [
+      "Dönemin tıbbi tartışmalarında 'uygun olmayan evlilik / kalıtım' kategorileri üzerinden konuşulan ancak söz hakkı tanınmayan engelli ve hasta yurttaşlar"
+    ],
+    "direnis_ve_karsi_bellek": "Türkiye'deki hukuki ve toplumsal tartışmalarda zorunlu kısırlaştırma önerilerinin yasalaşmaması; halk sağlığı politikalarının ağırlıklı olarak bulaşıcı hastalıklarla mücadele ve anne-çocuk sağlığı (pozitif halk sağlığı) ekseninde kalması.",
+    "bugunku_izi": "Halk sağlığı politikaları ile bireysel mahremiyet ve üreme özgürlüğü arasındaki dengenin insan hakları hukuku çerçevesinde korunması.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "Karşılaştırmalı tarihsel nüans: Bu başlık Cumhuriyet tıbbını totaliter öjeni rejimleriyle eşitlemek için değil, 1930'ların küresel tıp söyleminin Türkiye'ye nasıl yansıdığını ve hangi hukuki sınırlarda kaldığını belgelemek için yer almaktadır.",
+    "kaynaklar": [
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Ayça Alemdaroğlu, 'Politics of the Body and Eugenic Discourse in Early Republican Turkey', Body & Society, 11(3), 2005, 61-76"
+      },
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "1593 Sayılı Umumi Hıfzıssıhha Kanunu (1930); 1930'lar Millî Türk Tıp Kongreleri ve İstanbul Seririyatı yayınları"
+      }
+    ]
+  },
+  {
+    "id": "tuskegee-frengi-deneyi-1932",
+    "baslik": "Tuskegee Frengi Deneyi: 40 Yıllık Tedavisiz Gözlem",
+    "donem": "1932–1972",
+    "yil_siralama": 1932,
+    "cografya": "Macon County, Alabama, ABD",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Irkçılık ve Sömürgecilik",
+      "Sınıf Ayrımı ve Yoksulluk"
+    ],
+    "ozet": "ABD Halk Sağlığı Servisi (USPHS), yoksul siyah çiftçilere 'kötü kan tedavisi' uyguladığını söyleyerek frengili 399 erkeği (ve 201 kişilik kontrol grubunu) 40 yıl boyunca izledi. 1940'larda penisilin kesin tedavi olarak standartlaşmasına rağmen, hastalığın ölümcül seyrini gözlemlemek için bu erkeklere ilaç bilerek verilmedi ve başka yerlerden tedavi almaları engellendi.",
+    "iktidar_faili_ve_mekanizma": "Federal kamu sağlığı bürokrasisinin yoksulluk ve ırksal ayrımcılıktan yararlanarak ücretsiz muayene ve cenaze masrafı vaadiyle yürüttüğü sistematik aldatma.",
+    "silinen_isimler": [
+      "Herman Shaw",
+      "Charlie Pollard",
+      "Deneyde yer alan 600 siyah çiftçi ve enfeksiyondan etkilenen eşleri ile çocukları"
+    ],
+    "direnis_ve_karsi_bellek": "Halk sağlığı çalışanı Peter Buxtun'un yıllarca süren kurum içi itirazlarının ardından 1972'de belgeleri gazeteci Jean Heller'a (Associated Press) sızdırması; hayatta kalanların hukuki mücadelesi ve 1997'de Herman Shaw'ın katılımıyla ABD Başkanı'nın resmi özrü.",
+    "bugunku_izi": "1974 Ulusal Araştırma Yasası, Kurumsal Etik Kurulların (IRB) zorunlu hale gelmesi ve 1979 Belmont Raporu (kişiye saygı, yararlılık, adalet ilkeleri).",
+    "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
+    "belirsizlik_ve_sinir": "Çalışma kamu kurumunun kendi arşivlerinde ve 1973 ABD Senatosu soruşturma tutanaklarında eksiksiz olarak belgelenmiştir.",
+    "kaynaklar": [
+      {
+        "tur": "Akademik Kitap",
+        "referans": "James H. Jones, Bad Blood: The Tuskegee Syphilis Experiment (Free Press, 1981 / 1993)"
+      },
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "The Belmont Report (National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research, 1979)"
+      },
+      {
+        "tur": "Belgesel",
+        "referans": "The Deadly Deception (PBS / NOVA, 1993)"
+      }
+    ]
+  },
+  {
+    "id": "ravensbruck-ve-birim-731",
+    "baslik": "Ravensbrück Kadın Kampı ve Birim 731: Savaşta Tıbbi Şiddet ve Unutturma Politikası",
+    "donem": "1935–1947",
+    "yil_siralama": 1942,
+    "cografya": "Ravensbrück (Almanya) ve Pingfang/Harbin (Mançurya)",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Savaş Esirleri ve Devlet Şiddeti",
+      "Ataerkillik ve Kadın Bedeni"
+    ],
+    "ozet": "2. Dünya Savaşı'nda devletler tıp bilgisini askeri araca dönüştürdü. Nazi doktorları Ravensbrück kadın kampında 74 Polonyalı kadın mahkûmun bacaklarında kasıtlı yaralar açıp içine bakteri, cam ve kıymık koyarak sülfonamid antibiyotiklerini test etti. Aynı yıllarda Japon ordusunun Birim 731'i Çinli, Koreli ve Rus savaş esirlerini 'kütük' (maruta) diye adlandırarak canlı diseksiyon, donma ve biyolojik silah deneylerine tabi tuttu. Savaş sonunda Nazi doktorları Nürnberg'de yargılanırken, Birim 731 liderleri biyolojik savaş verilerini paylaşmaları karşılığında ABD'den yargı dokunulmazlığı aldı.",
+    "iktidar_faili_ve_mekanizma": "Totaliter savaş devletlerinin toplama/esir kampları ve Soğuk Savaş başlangıcında bilimsel veri uğruna uygulanan uluslararası cezasızlık politikası.",
+    "silinen_isimler": [
+      "Jadwiga Dzido",
+      "Ravensbrück'te deneylere maruz bırakılan 74 Polonyalı kadın mahkûm ('Tavşanlar')",
+      "Birim 731'de yalnızca numaralarla kaydedilen binlerce adsız Çinli, Koreli ve Rus esir"
+    ],
+    "arastirma_notu_adsizlik": "Birim 731, 1945'te kampı havaya uçurup kayıtları imha ettiği için kurbanların çok büyük bölümünün kimliği hâlâ tespit edilememiştir.",
+    "direnis_ve_karsi_bellek": "Ravensbrück mahkûmlarının kamp dışına idrarla yazılmış gizli mektuplar ve gizlice çekilmiş yara fotoğrafları sızdırması; Jadwiga Dzido'nun 1946-1947 Nürnberg Doktorlar Davası'nda bacağındaki izi mahkemeye göstererek doğrudan tanıklık etmesi.",
+    "bugunku_izi": "Modern uluslararası tıp etiğinin temel taşı olan 1947 Nürnberg Kodu'nun 1. maddesi: 'İnsan deneğinin gönüllü rızası mutlak surette gereklidir.'",
+    "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
+    "belirsizlik_ve_sinir": "Nürnberg kayıtları son derece ayrıntılıdır; Birim 731'deki toplam can kaybı, Japon ordusunun 1945'te arşivleri imha etmesi nedeniyle akademik literatürde farklı tahmin aralıklarıyla verilir.",
+    "kaynaklar": [
+      {
+        "tur": "Birincil Arşiv",
+        "referans": "Harvard Law School Nuremberg Trials Project – Medical Case (United States v. Karl Brandt et al., 1946-1947)"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Paul Weindling, Victims and Survivors of Nazi Human Experiments (Bloomsbury, 2014)"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Sheldon H. Harris, Factories of Death: Japanese Biological Warfare, 1932-1945, and the American Cover-Up (Routledge, 1994 / 2002)"
+      }
+    ]
+  },
+  {
+    "id": "guatemala-frengi-deneyleri-1946",
+    "baslik": "Guatemala Deneyleri ve 2010 Resmi Özrü: Devlet Arşiviyle Yüzleşme",
+    "donem": "1946–1948 (İfşa ve Özür: 2010)",
+    "yil_siralama": 1946,
+    "cografya": "Guatemala (ABD Halk Sağlığı Servisi Ortak Çalışması)",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Irkçılık ve Sömürgecilik",
+      "Savaş Esirleri ve Devlet Şiddeti",
+      "Engellilik ve Öjeni"
+    ],
+    "ozet": "Nürnberg Doktorlar Davası'nın tam yürütüldüğü yıllarda (1946–1948), ABD Halk Sağlığı Servisi hekimi John Charles Cutler liderliğindeki ekip, Guatemala makamlarının iş birliğiyle penisilin profilaksisini test etmek amacıyla mahkûmlara, askerlere, seks işçilerine ve akıl hastanesindeki hastalara rızaları olmadan kasten frengi ve bel soğukluğu bulaştırdı. Arşivlerde yarım yüzyıl gizli kalan bu skandal, tarihçi Susan Reverby'nin araştırmasıyla 2010'da gün yüzüne çıktı.",
+    "iktidar_faili_ve_mekanizma": "Sınır ötesi tıbbi araştırma asimetrisi; özgürlüğü kısıtlı grupların (mahkûmlar ve psikiyatri hastaları) devletler arası protokollerle rıza dışı denek yapılması.",
+    "silinen_isimler": [
+      "Guatemala Ulusal Akıl Hastanesi hastaları, hapishane mahkûmları ve askerlerden oluşan 1.300'den fazla kişi"
+    ],
+    "direnis_ve_karsi_bellek": "Tarihçi Susan Reverby'nin arşiv belgelerini kamuoyuna taşıması üzerine Ekim 2010'da ABD hükümetinin Guatemala halkından resmen özür dilemesi ve Başkanlık Biyoetik Komisyonu'nun 'Ethically Impossible' (2011) raporunu yayımlayarak uluslararası araştırma denetimini gözden geçirmesi.",
+    "bugunku_izi": "Uluslararası kamu fonlu araştırmalarda ev sahibi ülke yurttaşları için de en az araştıran ülkenin kendi yurttaşları kadar sıkı etik koruma sağlanması zorunluluğu.",
+    "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
+    "belirsizlik_ve_sinir": "Kayıtların tamamı ABD Başkanlık Biyoetik Komisyonu tarafından incelenmiş olup, deneye maruz kalan tüm kişilerin uzun vadeli akıbetleri ve ailelerine ulaşma süreci yıllar sonra dahi kısmen eksik kalmıştır.",
+    "kaynaklar": [
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "Presidential Commission for the Study of Bioethical Issues (PCSBI), 'Ethically Impossible': STD Research in Guatemala from 1946 to 1948 (2011)"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Susan M. Reverby, 'Normal Exposure and Inoculation Syphilis: A PHS Tuskegee Doctor in Guatemala, 1946-1948', Journal of Policy History, 23(1), 2011"
+      }
+    ]
+  },
+  {
+    "id": "henrietta-lacks-ve-porto-riko-hapi",
+    "baslik": "Henrietta Lacks (HeLa) ve Porto Riko Doğum Kontrol Hapı Denemeleri",
+    "donem": "1951–1956",
+    "yil_siralama": 1951,
+    "cografya": "Baltimore (ABD) ve Rio Piedras (Porto Riko)",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Irkçılık ve Sömürgecilik",
+      "Ataerkillik ve Kadın Bedeni",
+      "İlaç Endüstrisi ve Küresel Güney"
+    ],
+    "ozet": "1951'de Johns Hopkins Hastanesi'nin siyah hastalara ayrılmış koğuşunda rahim ağzı kanseri tedavisi gören Henrietta Lacks'in hücreleri kendisinden ve ailesinden izin alınmadan alındı; laboratuvarda sürekli bölünebilen ilk insan hücre hattı (HeLa) modern biyomedikal endüstrinin temelini oluşturdu. Beş yıl sonra, ilk oral kontraseptif (Enovid) ABD'deki yasal kısıtlamalar nedeniyle sömürge statüsündeki Porto Riko'da yoksul kadınlar üzerinde tam bilgilendirme yapılmadan denendi; ciddi yan etkiler küçümsendi ve ölen üç kadına otopsi yapılmadı.",
+    "iktidar_faili_ve_mekanizma": "Irksal olarak ayrılmış yoksul hastane koğuşları, sömürge topraklarında gevşek düzenleyici denetim ve biyolojik materyalin ticarileştirilmesi.",
+    "silinen_isimler": [
+      "Henrietta Lacks",
+      "Porto Riko Rio Piedras konut projesindeki yoksul kadınlar ve deney sırasında ölen üç adsız kadın"
+    ],
+    "direnis_ve_karsi_bellek": "Lacks ailesinin on yıllar süren hukuki ve etik mücadelesi (2013'te NIH ile HeLa genom verisinin erişim kontrolü anlaşması ve 2023'te biyoteknoloji şirketiyle varılan hukuki uzlaşma); 1970'lerde feminist kadın sağlığı kolektiflerinin (Our Bodies, Ourselves) doğum kontrol hapı prospektüslerine yan etki uyarısı koydurması.",
+    "bugunku_izi": "Biyobankalarda doku/hücre bağışı onamı, genetik mahremiyet ve çokuluslu klinik araştırmaların Küresel Güney'e ihracındaki etik denetim tartışmaları.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "1951 yılında doku örneği için yazılı rıza almak ABD'de yasal zorunluluk değildi; ancak Lacks ailesinin 1970'lere kadar durumdan habersiz bırakılması ve sağlık güvencesinden yoksun kalması temel etik kırılmayı oluşturur.",
+    "kaynaklar": [
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Rebecca Skloot, The Immortal Life of Henrietta Lacks (Crown, 2010; Türkçe: Henrietta Lacks'ın Ölümsüz Hayatı)"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Laura Briggs, Reproducing Empire: Race, Sex, Science, and U.S. Imperialism in Puerto Rico (University of California Press, 2002)"
+      },
+      {
+        "tur": "Belgesel",
+        "referans": "The Way of All Flesh (BBC, Yön. Adam Curtis, 1997)"
+      }
+    ]
+  },
+  {
+    "id": "willowbrook-ve-beecher-ifsasi-1956",
+    "baslik": "Willowbrook Hepatit Araştırması ve Dr. Henry Beecher'ın İçeriden İfşası",
+    "donem": "1956–1970",
+    "yil_siralama": 1956,
+    "cografya": "New York ve Boston, ABD",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Engellilik ve Öjeni",
+      "Sınıf Ayrımı ve Yoksulluk"
+    ],
+    "ozet": "New York'taki Willowbrook Devlet Okulu'nda kalan zihinsel engelli çocuklara, hepatit aşısı geliştirmek amacıyla kasıtlı olarak hepatit virüsü bulaştırıldı. Kuruma yer bulmakta çaresiz kalan ailelere, çocuklarının kabulü için bu araştırmaya onay vermeleri yönünde örtülü baskı uygulandı. 1966'da Harvardlı anestezist Dr. Henry K. Beecher, New England Journal of Medicine dergisinde Willowbrook dahil 22 etik dışı klinik çalışmayı ifşa ederek modern tıp etiğinin içeriden dönüşümünü başlattı.",
+    "iktidar_faili_ve_mekanizma": "Kurumsal bakım bağımlılığı ve yetersiz kamu hizmetlerinin yarattığı çaresizliğin ebeveyn onamını zorlayıcı biçimde kullanması.",
+    "silinen_isimler": [
+      "Willowbrook Devlet Okulu'ndaki zihinsel engelli çocuklar"
+    ],
+    "direnis_ve_karsi_bellek": "Dr. Henry K. Beecher'ın kendi meslektaşlarının etik ihlallerini 1966'da dünyanın en saygın tıp dergisinde yayımlayarak kurumsal öz-eleştiri başlatması; engelli hakları savunucularının mücadelesiyle kurumun ağır koşullarının ifşa edilmesi ve çocuk araştırmalarında özel koruma kurallarının getirilmesi.",
+    "bugunku_izi": "Çocuklar ve karar verme yeterliliği sınırlı bireylerde araştırma yapılmasının ancak doğrudan yarar veya minimal risk şartıyla ve bağımsız etik kurul denetimiyle mümkün olması.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "Araştırmacılar o dönem kurumda hepatitin zaten neredeyse tüm çocuklara bulaştığını savunmuş; ancak modern biyoetik bu savunmanın kasıtlı enfeksiyonu ve zorlayıcı kayıt koşulunu meşrulaştırmadığında hemfikir olmuştur.",
+    "kaynaklar": [
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Henry K. Beecher, 'Ethics and Clinical Research', New England Journal of Medicine, 274(24), 1966, 1354-1360"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "David J. Rothman & Sheila M. Rothman, The Willowbrook Wars (Harper & Row, 1984)"
+      }
+    ]
+  },
+  {
+    "id": "talidomid-ve-frances-kelsey-1957",
+    "baslik": "Talidomid Faciası ve Dr. Frances Kelsey'nin Bilimsel Direnişi",
+    "donem": "1957–1962",
+    "yil_siralama": 1957,
+    "cografya": "Avrupa, Avustralya, Kanada, Japonya ve ABD",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Ataerkillik ve Kadın Bedeni",
+      "İlaç Endüstrisi ve Küresel Güney"
+    ],
+    "ozet": "1950'lerin sonunda hamilelik bulantısı ve uykusuzluğa karşı 'tamamen güvenli' iddiasıyla 40'tan fazla ülkede piyasaya sürülen Talidomid, gebelikte fetüs üzerindeki etkileri yeterince test edilmediği için dünya genelinde yaklaşık 10.000 bebeğin ağır uzuv gelişimi eksikliğiyle doğmasına ve binlerce gebelik kaybına yol açtı. ABD'de ise FDA inceleme uzmanı Dr. Frances Oldham Kelsey, yoğun ticari baskılara rağmen yeterli güvenlik kanıtı bulunmadığını savunarak ilacın onayını reddetti ve ülkeyi büyük bir felaketten korudu.",
+    "iktidar_faili_ve_mekanizma": "Yetersiz ruhsatlandırma denetimi, gebelik fizyolojisine yönelik bilimsel veri eksikliği ve hızlı pazarlama baskısı.",
+    "silinen_isimler": [
+      "Dünya genelinde Talidomid'den etkilenen yaklaşık 10.000 bebek ve gebelik kaybı yaşayan kadınlar"
+    ],
+    "direnis_ve_karsi_bellek": "Dr. Frances Oldham Kelsey'nin kanıta dayalı kararlılığı, Avustralyalı kadın doğum uzmanı William McBride ve Alman pediatrist Widukind Lenz'in uyarıları; 1962 Kefauver-Harris Yasası ile modern ilaç güvenliği ve farmakovijilans standartlarının kurulması.",
+    "bugunku_izi": "Modern ilaç geliştirmede çok aşamalı klinik güvenlik testleri, gebelik kategorileri, bağımsız ruhsat otoriteleri ve yan etki izleme (farmakovijilans) sistemleri.",
+    "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
+    "belirsizlik_ve_sinir": "Talidomid'in yol açtığı travma, 1977'de FDA'nın koruma amacıyla kadınları erken faz ilaç denemelerinden dışlamasına neden olmuş; bu koruyucu refleks ise ilerleyen on yıllarda ilaç dozajlarında cinsiyet veri açığına yol açmıştır.",
+    "kaynaklar": [
+      {
+        "tur": "Birincil Arşiv",
+        "referans": "U.S. FDA History Archives – Frances Oldham Kelsey and the Kefauver-Harris Drug Amendments of 1962"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Trent Stephens & Rock Brynner, Dark Remedy: The Impact of Thalidomide and Its Revival as a Vital Medicine (Perseus, 2001)"
+      }
+    ]
+  },
+  {
+    "id": "ilac-dozlari-genetik-ve-klinik-formuller",
+    "baslik": "Varsayılan İnsan Normu: İlaç Dozları, Genetik Veri ve Irksal Formüller",
+    "donem": "1977–2023",
+    "yil_siralama": 2019,
+    "cografya": "Küresel Klinik Standartlar",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Ataerkillik ve Kadın Bedeni",
+      "Irkçılık ve Sömürgecilik",
+      "Güncel Teknoloji ve Veri Önyargısı"
+    ],
+    "ozet": "Modern tıbbın referans bedeni uzun yıllar ağırlıklı olarak Batılı, açık tenli erkek fizyolojisi olarak kuruldu. 1977'de doğurganlık çağındaki kadınların erken faz denemelerden dışlanmasının ardından pek çok ilaç erkek metabolizmasına göre dozlandı; FDA 2013'te uyku ilacı Zolpidem'in kadın dozunu yarıya indirdi ve 2020'deki bir inceleme 86 onaylı ilaçta belirgin cinsiyet kaynaklı farmakokinetik farklar saptadı. Küresel genetik araştırmalarda (GWAS) katılımcıların yaklaşık yüzde 78'inin Avrupa kökenli olması ve böbrek (eGFR) ile akciğer (spirometri) testlerindeki ırk düzeltme katsayıları, tanı ve tedavide yapısal eşitsizlikler üretti.",
+    "iktidar_faili_ve_mekanizma": "Tarihsel olarak dar örneklemlerle oluşturulmuş klinik normlar, Avrupa merkezli biyobankalar ve bilimsel temeli tartışmalı ırksal düzeltme katsayıları.",
+    "silinen_isimler": [
+      "Erkek referans dozajına göre yüksek yan etki yaşayan kadın hastalar",
+      "Irksal eGFR katsayısı nedeniyle böbrek nakli listesine geç giren siyah hastalar",
+      "Genetik veritabanlarında yeterince temsil edilmeyen Avrupa dışı nüfuslar"
+    ],
+    "direnis_ve_karsi_bellek": "1993 NIH Yasası ve 2022 ABD FDORA (Klinik Araştırma Çeşitlilik Planları) düzenlemesi; akademik derneklerin 2021'de eGFR'den, 2023'te spirometreden ırk katsayısını kaldırması; NIH 'All of Us' gibi kapsayıcı biyobanka girişimleri.",
+    "bugunku_izi": "Bu bulgular tıbba güvensizlik için değil, tam tersine kadınların ve farklı nüfusların güvenli, etik ve kapsayıcı klinik araştırmalarda eşit temsil edilmesi gerekliliği için bilimsel gerekçe sunar.",
+    "kanit_seviyesi": "Hakemli Güncel Bilimsel Makale",
+    "belirsizlik_ve_sinir": "Son on yılda düzenleyici otoriteler, akademi ve ilaç geliştiriciler kadın ve azınlık temsilini artırmak için somut kılavuzlar yayımlamıştır; ancak geçmiş on yıllarda onaylanmış ilaçların ve veri setlerinin yarattığı tarihsel açık kademeli olarak kapanmaktadır.",
+    "kaynaklar": [
+      {
+        "tur": "Hakemli Makale",
+        "referans": "I. Zucker & B. J. Prendergast, 'Sex differences in pharmacokinetics predict adverse drug reactions in women', Biology of Sex Differences, 11(32), 2020"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "G. Sirugo, S. M. Williams & S. A. Tishkoff, 'The Missing Diversity in Human Genetic Studies', Cell, 177(1), 2019, 26-31"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "C. Delgado et al. (NKF-ASN Task Force), JASN/AJKD (2021); N. R. Bhakta et al. (ATS Official Statement on Race and Spirometry), AJRCCM (2023)"
+      }
+    ]
+  },
+  {
+    "id": "bugunun-karanlik-odalari-veri-onyargisi",
+    "baslik": "Bugünün Karanlık Odaları: Cihazlarda, Ders Kitaplarında ve Algoritmalarda Önyargı",
+    "donem": "1993–Günümüz",
+    "yil_siralama": 2020,
+    "cografya": "Küresel",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Güncel Teknoloji ve Veri Önyargısı",
+      "Irkçılık ve Sömürgecilik",
+      "Ataerkillik ve Kadın Bedeni"
+    ],
+    "ozet": "Tıbbın beyaz erkek normu 21. yüzyılda cihaz kalibrasyonları ve algoritmalar aracılığıyla yeniden üretiliyor. 2018'de yayımlanan bir çalışma tıp ders kitaplarındaki cilt görsellerinin yalnızca %4,5'inin koyu ten tonlarını temsil ettiğini gösterdi. 2019'da milyonlarca hastayı yöneten bir sağlık algoritmasının siyah hastaların riskini sistematik olarak düşük hesapladığı, 2020'de ise nabız oksimetrelerinin koyu tenli hastalarda gizli oksijen düşüklüğünü yaklaşık üç kat daha sık kaçırdığı hakemli dergilerde kanıtlandı.",
+    "iktidar_faili_ve_mekanizma": "Tarihsel olarak dar örneklemlerle kalibre edilen tıbbi cihazlar, eksik temsil içeren eğitim materyalleri ve sağlık harcamasını hastalık şiddeti yerine kullanan önyargılı yapay zekâ modelleri.",
+    "silinen_isimler": [
+      "Standart erkek semptomlarına uymadığı için kalp krizi geç tanı alan kadınlar",
+      "Koyu ten tonunda cilt hastalıkları veya hipoksemisi geç fark edilen hastalar"
+    ],
+    "direnis_ve_karsi_bellek": "Tıp öğrencisi Malone Mukwende'nin koyu tenlerde klinik belirtileri gösteren 'Mind the Gap' (2020) el kitabını oluşturması; tıbbi yapay zekâ ve cihaz denetiminde temsiliyet zorunluluğu getiren uluslararası sağlık etiği girişimleri.",
+    "bugunku_izi": "Sağlık teknolojilerinin 'tarafsız kod veya donanım' olmadığı, eğitildiği tarihsel verinin adaletsizliklerini devraldığı gerçeği ve cihaz/algoritma eşitliği standartları.",
+    "kanit_seviyesi": "Hakemli Güncel Bilimsel Makale",
+    "belirsizlik_ve_sinir": "Belirtilen yüzdeler ve oranlar atıf yapılan spesifik ABD/Uluslararası kohort çalışmalarının hakemli bulgularıdır; farklı ülke ve cihaz üreticilerinde sapma oranları değişkenlik gösterebilir.",
+    "kaynaklar": [
+      {
+        "tur": "Hakemli Makale",
+        "referans": "M. W. Sjoding et al., 'Racial Bias in Pulse Oximetry Measurement', New England Journal of Medicine (NEJM), 383, 2020, 2477-2478"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Z. Obermeyer et al., 'Dissecting racial bias in an algorithm used to manage the health of populations', Science, 366(6464), 2019, 447-453"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "P. Louie & R. Wilkes, 'Representations of race and skin tone in medical textbook imagery', Social Science & Medicine, 202, 2018, 38-42"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Caroline Criado Perez, Invisible Women (2019; Türkçe: Görünmez Kadınlar)"
+      }
+    ]
+  },
+  {
+    "id": "faz-1-profesyonel-gonulluler-ve-etik-ihraci",
+    "baslik": "Güncel Klinik Araştırma Ekolojisi: Ekonomik Kırılganlık, Küreselleşme ve Etik Standartlar",
+    "donem": "1990'lar–Günümüz",
+    "yil_siralama": 2020,
+    "cografya": "ABD, Avrupa, Küresel Güney ve Çatışma Bölgeleri",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Sınıf Ayrımı ve Yoksulluk",
+      "İlaç Endüstrisi ve Küresel Güney",
+      "Savaş Esirleri ve Devlet Şiddeti"
+    ],
+    "ozet": "1996'da yürürlüğe giren İyi Klinik Uygulamalar (ICH-GCP) ve bağımsız etik kurullar sayesinde modern klinik araştırmalar tarihsel dönemle kıyaslanmayacak ölçüde sıkı kurallara bağlanmıştır. Buna karşın yapısal eşitsizlikler farklı biçimlerde sürer: En erken toksisite çalışmalarının (Faz I) büyük bölümü ABD ve Batı Avrupa'da yürütülse de katılımcı havuzunda ekonomik güvencesizliği yüksek bireylerin orantısız yer aldığı belgelenmiştir. Faz II/III araştırmalarının 1990'lardan itibaren Küresel Güney'e ve Doğu Avrupa'ya yayılması (1996 Nijerya Kano menenjit tartışması gibi erken dönem krizleri dahil) 'etik ihracı' ve deney sonrası tedaviye erişim sorularını doğurmuştur. Aktif savaş bölgelerinde ise ticari ilaç deneyleri değil, hastanelerin zarar görmesi ve temel sağlık tedarikinin kesilmesi temel insani krizdir.",
+    "iktidar_faili_ve_mekanizma": "Ekonomik eşitsizliğin 'gönüllü katılım' kararını daraltması, ülkeler arası düzenleyici kapasite farkları ve çatışma bölgelerinde sağlık altyapısının korunamaması.",
+    "silinen_isimler": [
+      "Geçim baskısıyla tekrarlı Faz I çalışmalarına katılan güvencesiz gönüllüler",
+      "Deneyine katıldığı onaylı tedaviye yüksek fiyat nedeniyle erişemeyen Küresel Güney hastaları",
+      "Çatışma bölgelerinde temel aşı ve ilaçtan mahrum kalan siviller"
+    ],
+    "arastirma_notu_adsizlik": "Katılımcı gizliliği etik bir zorunluluktur; ancak sosyoekonomik verilerin şeffaf raporlanmaması ekonomik kırılganlık örüntülerini görünmez kılabilir.",
+    "direnis_ve_karsi_bellek": "1996 ICH-GCP standartları, 2018 AB destekli TRUST Kodu, Helsinki Bildirgesi Madde 34 (deney sonrası erişim) ve hasta örgütlerinin araştırma protokollerinin tasarımına doğrudan ortak edilmesi; DSÖ ve MSF'nin çatışma bölgelerindeki sağlık ihlallerini düzenli izlemesi.",
+    "bugunku_izi": "Klinik araştırmaları reddetmek değil; dünya genelinde eşit etik denetim, yerel kapasite güçlendirme, deney sonrası erişim ve kapsayıcı katılım standartlarını tüm paydaşlarla güvenceye almak.",
+    "kanit_seviyesi": "Söylenti vs. Arşiv İncelemesi",
+    "belirsizlik_ve_sinir": "Popüler söylemdeki 'en tehlikeli ilk deneylerin aktif savaş bölgelerinde gizlice yapıldığı' iddiası bilimsel veri geçerliliği ve regülasyon pratikleri bakımından doğrulanmamaktadır. 1996 Kano menenjit vakasında ise hukuki sorumluluk kabul edilmeksizin 2009'da tazminat uzlaşmasına varılmıştır.",
+    "kaynaklar": [
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Jill A. Fisher, Adverse Events: Race, Inequality, and the Testing of New Pharmaceuticals (NYU Press, 2020)"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Adriana Petryna, When Experiments Travel: Clinical Trials and the Global Search for Human Subjects (Princeton University Press, 2009)"
+      },
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "ICH-GCP (E6, 1996); TRUST Global Code of Conduct (2018); WHO Surveillance System for Attacks on Health Care (SSA)"
+      }
+    ]
+  },
+  {
+    "id": "10-90-acigi-ve-asi-adaletsizligi",
+    "baslik": "Kimin Hastalığına Ar-Ge Yapılıyor? 10/90 Açığı ve Küresel Erişim Gerilimi",
+    "donem": "1999–Günümüz",
+    "yil_siralama": 2021,
+    "cografya": "Küresel Kuzey – Küresel Güney Ekseni",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "İlaç Endüstrisi ve Küresel Güney",
+      "Sınıf Ayrımı ve Yoksulluk"
+    ],
+    "ozet": "Küresel sağlık araştırmalarının yönü hastalık yüküyle orantılı dağılmaz: 2000–2011 arasında dünyada onaylanan yeni ilaç ve aşıların yalnızca yüzde 4'ü yoksul coğrafyaları vuran ihmal edilmiş tropikal hastalıklara yönelikti. COVID-19 pandemisi, rekor hızda geliştirilen hayat kurtarıcı aşılara karşın yüksek ve düşük gelirli ülkeler arasındaki erişim uçurumunu ve inovasyonu finanse eden fikri mülkiyet (patent) sistemi ile acil küresel erişim (teknoloji transferi / TRIPS muafiyeti) arasındaki derin politika gerilimini görünür kıldı.",
+    "iktidar_faili_ve_mekanizma": "Pazar büyüklüğüne duyarlı Ar-Ge finansman modeli, yüksek gelirli ülkelerin salgın dönemlerindeki tedarik önceliği ve küresel üretim kapasitesinin coğrafi eşitsizliği.",
+    "silinen_isimler": [
+      "İhmal edilmiş tropikal hastalıklar nedeniyle yaşamını yitiren yoksul yurttaşlar",
+      "Pandemi döneminde temel aşılara geç erişen düşük gelirli ülke sağlık çalışanları ve sivilleri"
+    ],
+    "direnis_ve_karsi_bellek": "Kamu, akademi, sivil toplum ve endüstri iş birliğiyle kurulan İhmal Edilmiş Hastalıklar İçin İlaç Girişimi (DNDi) ve Birleşmiş Milletler destekli İlaç Patent Havuzu (Medicines Patent Pool) gibi gönüllü lisanslama ve kâr amacı gütmeyen Ar-Ge modellerinin yeni tedavileri erişilebilir kılması.",
+    "bugunku_izi": "Bilimsel inovasyonu sürdürülebilir kılarken, acil salgınlarda bölgesel üretim, teknoloji transferi ve kademeli fiyatlandırma mekanizmalarını kalıcı hale getiren küresel sağlık mimarisi arayışı.",
+    "kanit_seviyesi": "Hakemli Güncel Bilimsel Makale",
+    "belirsizlik_ve_sinir": "10/90 açığı tarihsel bir başlangıç ölçütüdür; son yirmi yılda kamu-özel ortaklıkları, gönüllü lisanslama ve kâr amacı gütmeyen girişimlerle ihmal edilmiş hastalıklara ayrılan fonlar artmış olsa da küresel hastalık yükü ile yatırım arasındaki yapısal dengesizlik sürmektedir.",
+    "kaynaklar": [
+      {
+        "tur": "Hakemli Makale",
+        "referans": "B. Pedrique et al., 'The drug and vaccine landscape for neglected diseases (2000-11): a systematic assessment', The Lancet Global Health, 1(6), 2013, e371-e379"
+      },
+      {
+        "tur": "Birincil Arşiv",
+        "referans": "Global Forum for Health Research, The 10/90 Report (1999); Medicines Patent Pool & DNDi Impact Reports; WTO TRIPS Policy Debates (2020-2022)"
+      }
+    ]
+  },
+  {
+    "id": "nadir-hastaliklar-yetim-ilac-paradoksu",
+    "baslik": "Nadir ('Yetim') Hastalıklar: Kamu Fonundan Özel Tekele, Fiyatlama ve Erişim Krizi",
+    "donem": "1983–Günümüz",
+    "yil_siralama": 2022,
+    "cografya": "Küresel (ABD, Avrupa ve Türkiye Dahil Orta/Düşük Gelirli Ülkeler)",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "İlaç Endüstrisi ve Küresel Güney",
+      "Sınıf Ayrımı ve Yoksulluk",
+      "Irkçılık ve Sömürgecilik",
+      "Engellilik ve Öjeni"
+    ],
+    "ozet": "Tanımlanmış yaklaşık 6.000–7.000 nadir hastalığın yüzde 90'ından fazlasında hâlâ onaylı tedavi yoktur. Araştırma kaynakları da eşit dağılmaz: 2020'de yayımlanan çalışma, ABD'de siyah nüfusta yaygın olan Orak Hücre Anemisi'nin, beyaz nüfusta yaygın olan Kistik Fibrozis'ten üç kat sık görülmesine rağmen hasta başına çok daha az federal ve vakıf fonu aldığını gösterdi. Yetim ilaç teşvik yasaları (1983 ABD / 2000 AB) yüzlerce yeni tedaviyi mümkün kılarken, önemli bir yapısal gerilim doğurdu: Pek çok ileri gen tedavisinin (SMA gibi alanlar dahil) ilk temel bilimsel keşifleri kamu fonları ve hasta vakıflarının bağışlarıyla finanse edilmesine karşın, geç aşama lisanslama ve satın almalarla oluşan özel pazar tekelleri, üretim maliyetinden kopuk 'değer temelli' milyon dolarlık fiyatlara yol açmaktadır.",
+    "iktidar_faili_ve_mekanizma": "Erken aşama riskini kamu ve hayırseverlerin üstlenip ticari tekeli özel piyasanın topladığı fikri mülkiyet akışı; gizli indirim anlaşmaları (managed entry agreements) ve kamuoyu baskısı üzerinden ulusal geri ödeme bütçelerinde oluşan ağır mali pazarlık asimetrisi.",
+    "silinen_isimler": [
+      "Pazar büyüklüğü yetersiz görüldüğü için hakkında klinik çalışma başlatılmamış ultra-nadir hastalık hastaları",
+      "Orta ve düşük gelirli ülkelerde yüksek maliyetli tedavilere erişim için bireysel bağış kampanyalarına ve hukuki süreçlere mecbur kalan aileler"
+    ],
+    "arastirma_notu_adsizlik": "Pek çok düşük ve orta gelirli ülkede ulusal nadir hastalık kayıt sistemlerinin eksikliği, tanı alamadan kaybedilen hastaları sağlık istatistiklerinden siler.",
+    "direnis_ve_karsi_bellek": "Uluslararası nadir hastalık hasta örgütlerinin yenidoğan taramalarının yaygınlaştırılması, kamu fonlu keşiflere 'erişilebilir fiyat' şartı eklenmesi, fiyat şeffaflığı ve ülkeler arası ortak satın alma (joint procurement) mekanizmaları için yürüttüğü savunuculuk.",
+    "bugunku_izi": "Yüksek riskli biyomedikal inovasyonu finanse etme zorunluluğu ile orta gelirli ülkelerin (Türkiye dahil) kamu sağlık bütçelerinin sürdürülebilirliği arasında şeffaf, kamusal çıkarı gözeten yeni fiyatlama ve erişim sözleşmeleri kurmak.",
+    "kanit_seviyesi": "Hakemli Güncel Bilimsel Makale",
+    "belirsizlik_ve_sinir": "Yetim ilaç geliştirme süreçlerinde klinik başarısızlık riski ve geç aşama geliştirme maliyetleri gerçektir; bu nedenle buradaki eleştiri inovasyonun kendisine değil, kamu/vakıf destekli temel araştırmaların şeffaf olmayan tekel fiyatlarına dönüşmesine ve kamu bütçeleri üzerindeki erişim baskısına yöneliktir.",
+    "kaynaklar": [
+      {
+        "tur": "Hakemli Makale",
+        "referans": "F. Farooq et al., 'Comparison of US Federal and Foundation Funding of Research for Sickle Cell Disease and Cystic Fibrosis', JAMA Network Open, 3(3), 2020, e201737"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "E. G. Cleary et al., 'Contribution of NIH funding to new drug approvals 2010-2016', PNAS, 115(10), 2018; R. K. Nayak, J. Avorn & A. S. Kesselheim, BMJ, 367, 2019, l5766"
+      },
+      {
+        "tur": "Birincil Arşiv",
+        "referans": "OECD Health Working Papers – Performance-Based Managed Entry Agreements & Pharmaceutical Pricing Transparency; U.S. Orphan Drug Act (1983); EC Regulation 141/2000"
+      }
+    ]
+  }
+]

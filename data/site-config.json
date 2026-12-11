@@ -1,0 +1,142 @@
+{
+  "proje": {
+    "kisa_ad": {
+      "tr": "Tıbbın Hafızası",
+      "en": "Memory of Medicine"
+    },
+    "alternatif_kisa_adlar": {
+      "tr": [
+        "Tıbbın Hafızası",
+        "Bedenin Arşivi",
+        "Tıbbın Karanlık Odaları",
+        "Kimin Bedeni, Kimin Bilimi?"
+      ],
+      "en": [
+        "Memory of Medicine",
+        "Archive of the Body",
+        "Medicine's Dark Rooms",
+        "Whose Body, Whose Science?"
+      ]
+    },
+    "alt_baslik": {
+      "tr": "Bedenin Tarihsel Sömürüsünden Adil Tıbba Açık Erişimli Bir Dijital Hafıza Mekânı",
+      "en": "An Open-Access Digital Archive from the Historical Exploitation of Bodies to Equitable Healthcare"
+    },
+    "alan_adi": "https://hafiza.saglikhakki.net",
+    "varsayilan_dil": "tr",
+    "desteklenen_diller": [
+      "tr",
+      "en"
+    ],
+    "program_baglantisi": "https://hafizavegenclik.org/projeler"
+  },
+  "kurumsal_kimlik": {
+    "yurutucu_kurum": {
+      "ad": {
+        "tr": "Sağlık Hakkı Derneği",
+        "en": "Right to Health Association (Sağlık Hakkı Derneği)"
+      },
+      "web": "https://saglikhakki.net",
+      "eposta": "bilgi@saglikhakki.net",
+      "marka_rengi_lacivert": "#13294B",
+      "logo_acik_zemin": "/logos/saglik-hakki-dernegi-light.png",
+      "logo_koyu_zemin": "/logos/saglik-hakki-dernegi-dark.png",
+      "koyu_zemin_css_fallback": "brightness-0 invert opacity-90",
+      "alt_metin": {
+        "tr": "Sağlık Hakkı Derneği Logosu",
+        "en": "Right to Health Association Logo"
+      }
+    },
+    "program_ve_destek": {
+      "program_adi": {
+        "tr": "Hafıza ve Gençlik Programı",
+        "en": "Memory and Youth Program"
+      },
+      "kurum_adi": {
+        "tr": "Hakikat Adalet Hafıza Merkezi",
+        "en": "Truth Justice Memory Center (Hafıza Merkezi)"
+      },
+      "program_web": "https://hafizavegenclik.org",
+      "kurum_web": "https://hakikatadalethafiza.org",
+      "logo_hafiza_ve_genclik_yerel": "/logos/hafiza-ve-genclik.png",
+      "logo_hafiza_ve_genclik_kaynak_url": "https://hafizavegenclik.org/storage/settings/November2024/WGqboeKxN2tAof1YVUpe.png",
+      "logo_hafiza_merkezi_yerel": "/logos/hafiza-merkezi.svg",
+      "footer_destek_notu": {
+        "tr": "Bu dijital hafıza mekânı, Hafıza ve Gençlik Programı kapsamında geliştirilmiştir. İçeriklerden yalnızca proje yürütücüleri sorumludur; destekleyici kurumların resmi görüşlerini yansıtmaz.",
+        "en": "This digital memory space was developed within the scope of the Memory and Youth Program. Responsibility for the content rests solely with the project authors and does not necessarily reflect the official views of supporting institutions."
+      }
+    },
+    "kunye_taslak": {
+      "not": "Proje künyesi ve iletişim bilgileri.",
+      "proje_koordinasyonu": "Dr. Eşref Bilge Uğurlu — Sağlık Hakkı Aktivisti",
+      "arastirma_ve_editorya": "Dr. Eşref Bilge Uğurlu — Sağlık Hakkı Aktivisti",
+      "akademik_danisma": "",
+      "tasarim_ve_gelistirme": "Sağlık Hakkı Derneği",
+      "iletisim_ve_duzeltme_bildirimi": "bilgi@saglikhakki.net"
+    },
+    "gizlilik_ve_cerez_politikasi": {
+      "cerez_kullanimi": false,
+      "analitik_onerisi": "Çerezsiz gizlilik odaklı analitik (Plausible / Umami) veya sıfır izleyici",
+      "tr_ozet": "hafiza.saglikhakki.net ziyaretçilerinden kişisel veri toplamaz, reklam çerezi kullanmaz ve üçüncü taraflarla veri paylaşmaz.",
+      "en_ozet": "hafiza.saglikhakki.net collects no personal data, sets no advertising cookies, and shares no visitor data with third parties."
+    },
+    "lisans": "CC BY-NC-SA 4.0"
+  },
+  "seo": {
+    "canonical_base": "https://hafiza.saglikhakki.net",
+    "tr": {
+      "meta_title_template": "%s | Tıbbın Hafızası – Sağlık Hakkı Derneği",
+      "default_title": "Tıbbın Hafızası | Beden, İktidar ve Adil Tıp İçin Dijital Arşiv",
+      "default_description": "Antik Çağ'dan 21. yüzyıla, küreselden Osmanlı ve Türkiye'ye: Tıp tarihinde silinen isimleri, rıza mücadelesini ve bugünün sağlık eşitliği gündemini birincil arşivlerle inceleyen iki dilli dijital hafıza mekânı.",
+      "og_image": "/logos/og-cover-tr-1200x630.png",
+      "keywords": [
+        "tıp tarihi",
+        "hafıza ve gençlik",
+        "biyoetik",
+        "sağlık hakkı",
+        "aydınlatılmış onam",
+        "kadın sağlığı tarihi",
+        "savaş esirleri hafızası",
+        "osmanlı tıp tarihi",
+        "nadir hastalıklar erişim",
+        "sağlık hakkı derneği"
+      ]
+    },
+    "en": {
+      "meta_title_template": "%s | Memory of Medicine – Right to Health Association",
+      "default_title": "Memory of Medicine | Digital Archive on Bodies, Power, and Equitable Healthcare",
+      "default_description": "From Antiquity to the 21st century, global and Ottoman-Turkish history: a bilingual open-access archive documenting erased names, informed consent struggles, and contemporary health equity.",
+      "og_image": "/logos/og-cover-en-1200x630.png",
+      "keywords": [
+        "history of medicine",
+        "bioethics",
+        "right to health",
+        "informed consent",
+        "medical humanities",
+        "Ottoman medical history",
+        "health equity",
+        "rare diseases access",
+        "clinical trial ethics",
+        "memory studies"
+      ]
+    }
+  },
+  "tasarim_sistemi": {
+    "renkler": {
+      "zemin_acik": "#F5F2EB",
+      "zemin_koyu": "#141311",
+      "metin_acik": "#1C1B18",
+      "metin_koyu": "#EAE6DD",
+      "kurumsal_lacivert_sh": "#13294B",
+      "arsiv_mavisi_kanit": "#2B4C6F",
+      "oksit_bordo_ihlal": "#8C2D2D",
+      "direnis_yesili": "#3A5A40",
+      "ikincil_cizgi": "#D6D0C4"
+    },
+    "tipografi": {
+      "baslik_serif": "Newsreader",
+      "govde_sans": "Inter",
+      "veri_mono": "JetBrains Mono"
+    }
+  }
+}

@@ -1,0 +1,762 @@
+[
+  {
+    "id": "antik-cag-beden-hiyerarsisi",
+    "baslik": "Legal and Medical Hierarchies of the Body in Antiquity: From Hammurabi to Galen",
+    "donem": "c. 1750 BCE – 2nd Century CE",
+    "yil_siralama": -1750,
+    "cografya": "Mesopotamia, Ancient Greece, Alexandria, Rome",
+    "kapsam": "Global",
+    "eksenler": [
+      "Class Divide and Poverty",
+      "Patriarchy and the Female Body"
+    ],
+    "ozet": "From the earliest written medical records, healthcare, consent, and bodily inviolability were stratified by social status and gender. The Code of Hammurabi pegged surgical fees and penalties for malpractice to whether the patient was free or enslaved. Plato recorded a two-tier medicine in which physicians engaged free citizens in dialogue and persuasion while issuing bare commands to enslaved patients. The Hippocratic Corpus framed the 'wandering womb' (hysteria), and Galen established the 'one-sex model' depicting female anatomy as an incomplete version of the male body. In Ptolemaic Alexandria, Herophilus and Erasistratus were reported to have performed live vivisections on condemned prisoners supplied by royal prisons.",
+    "iktidar_faili_ve_mekanizma": "Ancient slave law, royal carceral authority, and natural philosophies enshrining the male body as the universal anatomical norm.",
+    "silinen_isimler": [
+      "Unnamed enslaved patients referenced in the Code of Hammurabi",
+      "Unnamed prisoners transferred from Alexandrian royal prisons",
+      "Enslaved and captive gladiators treated in Pergamon"
+    ],
+    "arastirma_notu_adsizlik": "Ancient legal and medical texts recorded individuals held as property or prisoners not by personal name, but solely as legal or social categories.",
+    "direnis_ve_karsi_bellek": "Modern historians of ancient medicine and feminist scholars re-read these foundational texts not as neutral origins of science, but as documents of class and gender power, recovering silenced historical subjects.",
+    "bugunku_izi": "The persistence of dismissing women's pain and distress as 'psychosomatic' or 'hysterical,' alongside socioeconomic disparities in the quality of informed consent.",
+    "kanit_seviyesi": "Secondary Classical Transmission (Primary Record Lost)",
+    "belirsizlik_ve_sinir": "The Code of Hammurabi, Plato's Laws (Book IV, 720c–e), the Hippocratic Corpus, and Galen's treatises survive directly. However, the original writings of Herophilus and Erasistratus are lost; reports of human vivisection derive from later classical authors, principally Celsus (De Medicina, 1st century CE) and Tertullian.",
+    "kaynaklar": [
+      {
+        "tur": "Primary Archive",
+        "referans": "Code of Hammurabi (Laws 215–223); Plato, Laws (Nomoi, Book IV, 720c–e); Celsus, De Medicina (Prooemium)"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "Heinrich von Staden, Herophilus: The Art of Medicine in Early Alexandria (Cambridge University Press, 1989)"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "Thomas Laqueur, Making Sex: Body and Gender from the Greeks to Freud (Harvard University Press, 1990)"
+      }
+    ]
+  },
+  {
+    "id": "ingiltere-anatomi-yasasi-1832",
+    "baslik": "The 1832 Anatomy Act: Paupers' Bodies and the Dissection Table",
+    "donem": "1832",
+    "yil_siralama": 1832,
+    "cografya": "United Kingdom",
+    "kapsam": "Global",
+    "eksenler": [
+      "Class Divide and Poverty"
+    ],
+    "ozet": "Enacted to meet medical schools' growing demand for cadavers and curb grave-robbing, Britain's 1832 Anatomy Act authorized the transfer of 'unclaimed' bodies of impoverished people dying in workhouses and public hospitals directly to anatomy schools. Compulsory dissection—previously reserved as a post-mortem punishment for executed murderers—effectively became a penalty of destitution.",
+    "iktidar_faili_ve_mekanizma": "Parliamentary legislation and the medical education market stripping the destitute of bodily sovereignty even in death.",
+    "silinen_isimler": [
+      "Thousands of unclaimed workhouse poor dissected across 19th-century Britain"
+    ],
+    "arastirma_notu_adsizlik": "Being unable to afford a burial meant a person's body entered anatomical ledgers largely as an institutional number rather than a mourned life.",
+    "direnis_ve_karsi_bellek": "Working-class communities organized mutual-aid 'burial clubs,' pooling scarce wages to shield their members' bodies from compulsory dissection.",
+    "bugunku_izi": "Modern anatomical education governed strictly by voluntary whole-body donation programs grounded in explicit prior written consent.",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "belirsizlik_ve_sinir": "The statutory text and parliamentary debates are fully preserved; however, exact nationwide totals of individuals transferred from local workhouses remain estimated ranges due to uneven parish record-keeping.",
+    "kaynaklar": [
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "Anatomy Act 1832 (2 & 3 Will. 4 c. 75), UK Parliament Archives"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "Ruth Richardson, Death, Dissection and the Destitute (Routledge & Kegan Paul, 1987)"
+      }
+    ]
+  },
+  {
+    "id": "osmanli-ebelik-ve-frengi-denetimi",
+    "baslik": "The Masculinization of Childbirth and Syphilis Policing of Poor Women in the Ottoman Empire",
+    "donem": "1842–1921",
+    "yil_siralama": 1842,
+    "cografya": "Istanbul and Anatolia (notably Kastamonu), Ottoman Empire",
+    "kapsam": "Ottoman / Turkey",
+    "eksenler": [
+      "Patriarchy and the Female Body",
+      "Class Divide and Poverty"
+    ],
+    "ozet": "Beginning with the opening of the Midwifery Class at the Imperial Medical School in 1842–1843, the Ottoman state's medicalization of childbirth steadily shifted obstetric authority toward male physicians while medical journals disparaged traditional female midwives as 'ignorant hags.' During late-century syphilis campaigns (the 1884 Sixth Municipal District regulation and the 1915 Regulation on Venereal Diseases), sex workers and impoverished women were subjected to compulsory weekly police-medical examinations and confinement, whereas male clients remained largely exempt from mandatory registration and stigma.",
+    "iktidar_faili_ve_mekanizma": "Modernizing Ottoman population and public health bureaucracies operating through gendered and class-stratified police-medical surveillance.",
+    "silinen_isimler": [
+      "Traditional Ottoman midwives anonymized in medical print as 'unlicensed hags'",
+      "Impoverished women recorded only as clinical or police categories in venereal hospital ledgers"
+    ],
+    "arastirma_notu_adsizlik": "State archives typically classified these women not by personal biography, but under administrative risk categories such as 'engaged in prostitution' or 'unlicensed midwife.'",
+    "direnis_ve_karsi_bellek": "Traditional midwives sustained community-based care networks across neighborhoods, while late-Ottoman women's periodicals voiced growing demands for women's medical education and bodily dignity.",
+    "bugunku_izi": "Contemporary debates on obstetric violence and critiques of disproportionate surveillance over women's bodies in sexual health policies.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "Ottoman obstetric reforms and anti-syphilis campaigns also addressed urgent public health needs such as maternal mortality and epidemic transmission; this case illustrates how medical modernization and patriarchal control were historically intertwined rather than mutually exclusive.",
+    "kaynaklar": [
+      {
+        "tur": "Academic Book",
+        "referans": "Gülhan Balsoy, The Politics of Reproduction in Ottoman Society, 1838–1900 (Pickering & Chatto, 2013; Turkish ed.: Kahraman Doktor İhtiyar Acuzeye Karşı)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Tuba Demirci & Selçuk Akşin Somel, 'Women's Bodies, Demography, and Public Health: Abortion Policy and Perspectives in the Ottoman Empire of the Nineteenth Century', Journal of the History of Sexuality, 17(3), 2008"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "1915 Regulation on the Prevention of Venereal Diseases (Emraz-ı Zühreviyenin Men-i Sirayeti Nizamnamesi) & 1921 Syphilis Prevention Law (Düstur / Grand National Assembly Records)"
+      }
+    ]
+  },
+  {
+    "id": "anarcha-betsey-lucy-1845",
+    "baslik": "Anarcha, Betsey, and Lucy: Enslaved Bodies Behind Modern Gynecology",
+    "donem": "1845–1849",
+    "yil_siralama": 1845,
+    "cografya": "Montgomery, Alabama, USA",
+    "kapsam": "Global",
+    "eksenler": [
+      "Racism and Colonialism",
+      "Patriarchy and the Female Body"
+    ],
+    "ozet": "Often celebrated as the 'Father of Modern Gynecology,' surgeon J. Marion Sims developed his surgical repair for vesicovaginal fistula—and the prototype of the modern speculum—through repeated experimental operations on enslaved Black women. Even after ether anesthesia entered clinical use in 1846, Sims relied on the racist myth that Black people felt less physical pain, operating on Anarcha approximately 30 times without anesthesia between 1845 and 1849.",
+    "iktidar_faili_ve_mekanizma": "Chattel slavery law, under which surgical experimentation proceeded through contractual arrangements with enslavers rather than the women's own consent.",
+    "silinen_isimler": [
+      "Anarcha",
+      "Betsey",
+      "Lucy",
+      "Other enslaved women operated on in Sims's clinic whose names were never recorded"
+    ],
+    "arastirma_notu_adsizlik": "Sims's autobiography mentions only the first names of Anarcha, Betsey, and Lucy; their surnames and the identities of other women in his hospital were omitted from the historical record.",
+    "direnis_ve_karsi_bellek": "The women sustained one another through post-operative care and survival solidarity. In April 2018, following years of advocacy by Black feminist historians and activists, Sims's statue was removed from New York's Central Park and memorial initiatives honoring the 'Mothers of Gynecology' were established.",
+    "bugunku_izi": "False beliefs regarding higher pain thresholds among Black patients continue to surface in medical training surveys and disparities in clinical pain management.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "Primary documentation of the surgeries derives almost exclusively from Sims's own medical articles and autobiography; no written first-person testimony from Anarcha, Betsey, or Lucy survives.",
+    "kaynaklar": [
+      {
+        "tur": "Academic Book",
+        "referans": "Deirdre Cooper Owens, Medical Bondage: Race, Gender, and the Origins of American Gynecology (University of Georgia Press, 2017)"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "Harriet A. Washington, Medical Apartheid (Doubleday, 2006)"
+      },
+      {
+        "tur": "Documentary",
+        "referans": "Remembering Anarcha (Dir. Josh Carples, 2021)"
+      }
+    ]
+  },
+  {
+    "id": "itaatsizligin-tibbilesmesi-1851",
+    "baslik": "Drapetomania and Hysteria: Pathologizing Resistance as Disease",
+    "donem": "19th Century – Mid-20th Century",
+    "yil_siralama": 1851,
+    "cografya": "United States and Europe",
+    "kapsam": "Global",
+    "eksenler": [
+      "Racism and Colonialism",
+      "Patriarchy and the Female Body"
+    ],
+    "ozet": "Medical authority has repeatedly invented or deployed diagnostic labels to suppress social disobedience. In 1851, Southern U.S. physician Samuel A. Cartwright coined 'drapetomania' to classify enslaved Black people who fled bondage as mentally ill, prescribing whipping as a 'cure.' Across the 19th and 20th centuries, women who defied patriarchal norms or demanded autonomy were routinely labeled 'hysterical,' confined to asylums, and subjected to electroshock or lobotomy.",
+    "iktidar_faili_ve_mekanizma": "The weaponization of psychiatric and clinical diagnostic authority to depoliticize resistance to slavery and patriarchal domestic order.",
+    "silinen_isimler": [
+      "Freedom-seeking enslaved people branded as psychiatric patients",
+      "Women confined to psychiatric institutions for domestic or political defiance"
+    ],
+    "direnis_ve_karsi_bellek": "19th-century Black abolitionist intellectuals publicly ridiculed and dismantled Cartwright's claims in their own era; in the 1970s, feminist health movements and LGBTQ+ activists challenged psychiatric stigma, leading to the removal of homosexuality from the DSM (1973) and 'hysteria' from the DSM-III (1980).",
+    "bugunku_izi": "Ongoing critical psychiatry efforts to strip mental health diagnostics of cultural, racial, gender, and political bias.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "Drapetomania was published in pro-slavery Southern medical journals and drew sharp criticism from Northern physicians even in 1851; it was never a consensus diagnosis across all of Western medicine.",
+    "kaynaklar": [
+      {
+        "tur": "Primary Archive",
+        "referans": "Samuel A. Cartwright, 'Report on the Diseases and Physical Peculiarities of the Negro Race', New Orleans Medical and Surgical Journal (1851)"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "Harriet A. Washington, Medical Apartheid (2006)"
+      }
+    ]
+  },
+  {
+    "id": "toptasi-bimarhanesi-1873",
+    "baslik": "Toptaşı Asylum: Mental Illness, Poverty, and Confinement in the Late Ottoman Empire",
+    "donem": "1873–1927",
+    "yil_siralama": 1873,
+    "cografya": "Istanbul, Ottoman Empire / Republic of Turkey",
+    "kapsam": "Ottoman / Turkey",
+    "eksenler": [
+      "Disability and Eugenics",
+      "Class Divide and Poverty"
+    ],
+    "ozet": "When the Süleymaniye Asylum relocated to Toptaşı in Üsküdar in 1873, it marked the institutional birth of modern psychiatry in the Ottoman Empire. Despite chief physician Luigi Mongeri's landmark reforms abolishing physical chains and advocating humane care, chronic underfunding, imperial wars, and severe overcrowding turned Toptaşı into a harsh space of confinement for destitute and abandoned patients until its 1927 transfer to Bakırköy.",
+    "iktidar_faili_ve_mekanizma": "Institutional confinement systems isolating impoverished and socially marginalized mental health patients amid wartime scarcity.",
+    "silinen_isimler": [
+      "Destitute and unclaimed psychiatric patients who died inside Toptaşı Asylum"
+    ],
+    "arastirma_notu_adsizlik": "Institutional registers typically logged only the referring authority and brief clinical descriptors, erasing patients' personal histories.",
+    "direnis_ve_karsi_bellek": "Luigi Mongeri's humane reform movement against physical restraint, echoed today by patient-rights advocacy and community-based mental healthcare models.",
+    "bugunku_izi": "Combating mental health stigma and reinforcing transparent legal safeguards around involuntary psychiatric admission.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "Severe living conditions at Toptaşı reflected not only institutional neglect, but also broader late-Ottoman fiscal collapse, mass wartime displacement, and supply shortages.",
+    "kaynaklar": [
+      {
+        "tur": "Academic Book",
+        "referans": "Fatih Artvinli, Delilik, Siyaset ve Toplum: Toptaşı Bimarhanesi (1873–1927) (Boğaziçi University Press)"
+      },
+      {
+        "tur": "Primary Archive",
+        "referans": "Presidency of State Archives – Ottoman Archives (BOA), Ministry of Interior (Dahiliye) and Municipal Asylum Records"
+      }
+    ]
+  },
+  {
+    "id": "osmanli-savas-esirleri-seydibesir-1914",
+    "baslik": "Ottoman WWI Prisoners of War: Captivity Trauma and the Seydibeşir Archival Test",
+    "donem": "1914–1921",
+    "yil_siralama": 1914,
+    "cografya": "Siberia (Krasnoyarsk) and Egypt (Sidi Bishr / Seydibeşir)",
+    "kapsam": "Ottoman / Turkey",
+    "eksenler": [
+      "Prisoners of War and State Violence"
+    ],
+    "ozet": "Tens of thousands of Ottoman soldiers held in Russian and British POW camps during World War I endured severe malnutrition, epidemics, and 'barbed-wire disease' (captivity psychosis). Upon repatriation, nationalist-medical discourse often framed their psychological trauma as moral weakness or 'national degeneration' rather than a right to care. Meanwhile, the widely circulated popular claim that British authorities deliberately blinded 15,000 Ottoman POWs in cresol baths at Seydibeşir is not corroborated by historical archives.",
+    "iktidar_faili_ve_mekanizma": "Harsh wartime camp neglect combined with post-war nationalist medical narratives that suppressed soldiers' trauma memory.",
+    "silinen_isimler": [
+      "Rank-and-file Ottoman POWs who struggled with captivity trauma and disease in Siberia and Egypt"
+    ],
+    "direnis_ve_karsi_bellek": "POWs created handwritten camp newspapers, theater productions, and literacy circles to preserve their mental resilience and collective memory.",
+    "bugunku_izi": "Recognizing wartime psychological trauma without stigma and grounding public historical memory in primary archival evidence rather than unverified rumor.",
+    "kanit_seviyesi": "Myth vs. Archive Investigation",
+    "belirsizlik_ve_sinir": "No primary archival evidence supports a deliberate blinding experiment at Seydibeşir. 1921 Turkish Parliamentary debates, Red Crescent records, and scholarly histories show that widespread eye damage stemmed from endemic trachoma, severe nutritional deficiencies (vitamin A deficiency causing night blindness and niacin/vitamin B3 deficiency causing pellagra), and overly harsh disinfection practices.",
+    "kaynaklar": [
+      {
+        "tur": "Academic Book",
+        "referans": "Yücel Yanıkdağ, Healing the Nation: Prisoners of War, Medicine and Nationalism in Turkey, 1914–1939 (Edinburgh University Press, 2013; Turkish ed.: Millete Deva Olmak, Tarih Vakfı Yurt Yayınları)"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "Grand National Assembly of Turkey (TBMM) Parliamentary Minutes (1921 sessions on Egyptian POW camps)"
+      }
+    ]
+  },
+  {
+    "id": "erzurum-tifus-etigi-tartismasi-1915",
+    "baslik": "The 1915 Erzurum Typhus Vaccine Controversy: Internal Ethical Dissent in Wartime Medicine",
+    "donem": "1915–1916",
+    "yil_siralama": 1915,
+    "cografya": "Erzurum (Eastern Front), Ottoman Empire",
+    "kapsam": "Ottoman / Turkey",
+    "eksenler": [
+      "Prisoners of War and State Violence"
+    ],
+    "ozet": "Amid a devastating typhus epidemic decimating the Ottoman Third Army on the Eastern Front, military physicians Dr. Tevfik Sağlam (via 60°C heat inactivation) and Dr. Reşat Rıza pursued inactivated (safe) typhus vaccines. During the same crisis, Prof. Dr. Hamdi Suat (Aknar)—a founding figure of modern Turkish pathology who also tested cold inactivation (-16°C)—injected uninactivated typhus-infected blood into condemned prisoners in Erzurum and Erzincan and published his findings in Germany in 1916, sparking fierce scientific and ethical opposition from fellow Ottoman military doctors three decades before the Nuremberg Code.",
+    "iktidar_faili_ve_mekanizma": "The risk that wartime epidemic urgency overrides patient safety and the boundaries of consent.",
+    "silinen_isimler": [
+      "Unnamed condemned prisoners, soldiers, and civilians subjected to uninactivated typhus inoculations during the 1915 Erzurum and Erzincan epidemic"
+    ],
+    "direnis_ve_karsi_bellek": "Ottoman Third Army medical leadership and clinicians such as Dr. Tevfik Sağlam openly challenged a colleague's hazardous methods even under extreme wartime collapse, insisting on inactivated, safer vaccination standards.",
+    "bugunku_izi": "The principle that research ethics and patient safety must never be suspended, even during wars or public health emergencies.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "This episode belongs to a fundamentally different historical context than ideological extermination camps (Nazi Germany / Unit 731): it occurred in 1915 frontline conditions prior to international bioethical codes and was actively contested from within the Ottoman medical corps itself.",
+    "kaynaklar": [
+      {
+        "tur": "Primary Archive",
+        "referans": "Tevfik Sağlam, Büyük Harpte 3. Orduda Sıhhi Hizmet (1941); Hamdi Suat, 'Über die Ergebnisse der Immunisierungsversuche gegen Typhus exanthematicus', Zeitschrift für Hygiene und Infektionskrankheiten, 82(2), 1916, 235–242"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Şeref Etker, archival studies on the Erzurum typhus vaccine and Dr. Hamdi Suat in Osmanlı Bilimi Araştırmaları and Tıp Tarihi Araştırmaları"
+      }
+    ]
+  },
+  {
+    "id": "dr-safiye-ali-direnis-1923",
+    "baslik": "Dr. Safiye Ali: Counter-Memory Against Male-Dominated Medical Bureaucracy",
+    "donem": "1923–1952",
+    "yil_siralama": 1923,
+    "cografya": "Istanbul, Republic of Turkey",
+    "kapsam": "Ottoman / Turkey",
+    "eksenler": [
+      "Patriarchy and the Female Body",
+      "Class Divide and Poverty"
+    ],
+    "ozet": "Barred from Istanbul's Darülfünun Faculty of Medicine because women were not yet admitted, Safiye Ali studied medicine at the University of Würzburg in Germany and became Turkey's first licensed female physician in 1923. Facing institutional exclusion and lower consultation fees as a woman physician from male medical peers and society, she dedicated her practice at the Süt Damlası (Drop of Milk) clinic to impoverished mothers and infants while campaigning for women's equal access to medical education.",
+    "iktidar_faili_ve_mekanizma": "Institutional and bureaucratic patriarchy excluding women from medical education and professional authority.",
+    "silinen_isimler": [
+      "Dr. Safiye Ali (a pioneering physician long underrepresented in standard curricula)",
+      "Working-class Istanbul mothers cared for at the Süt Damlası clinic"
+    ],
+    "direnis_ve_karsi_bellek": "A foundational figure of counter-memory in Turkish medicine, linking women's professional emancipation directly to maternal-child healthcare for low-income families.",
+    "bugunku_izi": "Ongoing efforts toward gender equity in medical leadership, surgical specialties, and community-oriented maternal healthcare.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "Safiye Ali's career and advocacy are thoroughly documented through contemporary press, Child Protection Society (Himaye-i Etfal) archives, and family records.",
+    "kaynaklar": [
+      {
+        "tur": "Academic Book",
+        "referans": "Nuran Yıldırım, Türkiye'nin İlk Kadın Doktoru Safiye Ali (Tarih Vakfı Yurt Yayınları)"
+      }
+    ]
+  },
+  {
+    "id": "kuresel-ojeni-ve-aktion-t4-1927",
+    "baslik": "Global Eugenics, Compulsory Sterilization, and Aktion T4: Disability Memory",
+    "donem": "1927–1975",
+    "yil_siralama": 1927,
+    "cografya": "United States, Sweden, Germany, and Europe",
+    "kapsam": "Global",
+    "eksenler": [
+      "Disability and Eugenics",
+      "Class Divide and Poverty",
+      "Prisoners of War and State Violence"
+    ],
+    "ozet": "Twentieth-century eugenics was not confined to totalitarian regimes; it commanded mainstream medical and legal backing in democratic states. Following the U.S. Supreme Court's 1927 Buck v. Bell ruling, more than 60,000 Americans—disproportionately poor women, disabled people, and minorities—were forcibly sterilized. In Sweden, legislation in force from 1934 to 1975 resulted in tens of thousands of sterilizations, many carried out under institutional or welfare coercion. Nazi Germany carried eugenic logic to systematic murder: under the physician-run Aktion T4 program (1939–1941), approximately 70,000 disabled adults and children were murdered.",
+    "iktidar_faili_ve_mekanizma": "States, courts, and medical boards stripping disabled and impoverished individuals of reproductive autonomy and the right to life in the name of 'biological improvement.'",
+    "silinen_isimler": [
+      "Carrie Buck (subject of Buck v. Bell)",
+      "Approximately 70,000 disabled people and children murdered under Aktion T4",
+      "Tens of thousands of impoverished women and Roma sterilized in the U.S. and Sweden"
+    ],
+    "direnis_ve_karsi_bellek": "Public and family protests against Aktion T4; the Swedish government's official inquiry (1997–2000) and state compensation program (1999) for survivors; and the 2006 UN Convention on the Rights of Persons with Disabilities affirming bodily autonomy.",
+    "bugunku_izi": "Disability-rights bioethics guarding against the return of 'unworthy life' frameworks in genetic screening and modern biotechnology.",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "belirsizlik_ve_sinir": "Following the official halt of Aktion T4 in 1941, decentralized 'wild euthanasia' (starvation and overdoses) brought total disabled victims under Nazi rule above 200,000. Swedish inquiry reports carefully distinguish explicit legal compulsion from coerced consent tied to welfare or institutional release.",
+    "kaynaklar": [
+      {
+        "tur": "Academic Book",
+        "referans": "Henry Friedlander, The Origins of Nazi Genocide: From Euthanasia to the Final Solution (University of North Carolina Press, 1995)"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "Buck v. Bell, 274 U.S. 200 (1927); Swedish Government Commission Report on Sterilizations (SOU 2000:20)"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "Paul Weindling, Health, Race and German Politics between National Unification and Nazism (Cambridge University Press, 1989)"
+      }
+    ]
+  },
+  {
+    "id": "erken-cumhuriyet-ojeni-tartismasi-1930",
+    "baslik": "Eugenic Discourse in Early Republican Turkey: Global Currents and Legal Boundaries",
+    "donem": "1930–1939",
+    "yil_siralama": 1930,
+    "cografya": "Istanbul and Ankara, Republic of Turkey",
+    "kapsam": "Ottoman / Turkey",
+    "eksenler": [
+      "Disability and Eugenics"
+    ],
+    "ozet": "During the 1930s, when eugenics was mainstream across the U.S., Britain, and Scandinavia, prominent Turkish physicians such as Mazhar Osman and Fahrettin Kerim Gökay actively debated 'racial hygiene' and 'healthy generations' in medical journals and congresses. The 1930 Public Hygiene Law mandated premarital medical exams. Crucially, however—and in stark contrast to the United States, Sweden, or Nazi Germany—Turkey never enacted or implemented compulsory state sterilization laws.",
+    "iktidar_faili_ve_mekanizma": "Biopolitical discourse in a young nation-state recovering from war casualties, positioning medicine as the arbiter of the 'fit citizen.'",
+    "silinen_isimler": [
+      "Disabled and chronically ill citizens discussed in medical debates as 'unfit for marriage' without a voice in policy"
+    ],
+    "direnis_ve_karsi_bellek": "Compulsory sterilization proposals failed to gain legislative traction; Republican public health remained centered predominantly on infectious disease eradication and maternal-child welfare ('positive' public health).",
+    "bugunku_izi": "Balancing public health goals with individual privacy, disability rights, and reproductive freedom under human rights law.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "Comparative nuance: This entry does not equate early Republican medicine with totalitarian eugenics regimes; rather, it documents how 1930s global medical discourse echoed in Turkey and highlights the clear legal limits it never crossed.",
+    "kaynaklar": [
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Ayça Alemdaroğlu, 'Politics of the Body and Eugenic Discourse in Early Republican Turkey', Body & Society, 11(3), 2005, 61–76"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "Public Hygiene Law No. 1593 (Umumi Hıfzıssıhha Kanunu, 1930); 1930s National Turkish Medical Congresses & İstanbul Seririyatı"
+      }
+    ]
+  },
+  {
+    "id": "tuskegee-frengi-deneyi-1932",
+    "baslik": "The Tuskegee Syphilis Study: Forty Years of Withheld Treatment",
+    "donem": "1932–1972",
+    "yil_siralama": 1932,
+    "cografya": "Macon County, Alabama, USA",
+    "kapsam": "Global",
+    "eksenler": [
+      "Racism and Colonialism",
+      "Class Divide and Poverty"
+    ],
+    "ozet": "Under the pretense of treating 'bad blood,' the U.S. Public Health Service tracked 399 impoverished Black sharecroppers with latent syphilis (alongside 201 controls) for four decades. Even after penicillin became the established cure in the 1940s, researchers deliberately withheld treatment and obstructed participants from receiving care elsewhere in order to observe the fatal progression of the disease.",
+    "iktidar_faili_ve_mekanizma": "Federal public health bureaucracy exploiting poverty and racial segregation through deceptive promises of free exams and burial stipends.",
+    "silinen_isimler": [
+      "Herman Shaw",
+      "Charlie Pollard",
+      "600 Black sharecroppers enrolled in the study, along with affected spouses and children"
+    ],
+    "direnis_ve_karsi_bellek": "After years of internal dissent, public health investigator Peter Buxtun leaked the files to Associated Press journalist Jean Heller in 1972, forcing the study's end. Survivors' legal advocacy culminated in a formal U.S. Presidential apology in 1997, where survivor Herman Shaw spoke on behalf of the men.",
+    "bugunku_izi": "The 1974 National Research Act, mandatory Institutional Review Boards (IRBs), and the 1979 Belmont Report establishing Respect for Persons, Beneficence, and Justice.",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "belirsizlik_ve_sinir": "The study is exhaustively documented in federal agency archives and the 1973 U.S. Senate hearings.",
+    "kaynaklar": [
+      {
+        "tur": "Academic Book",
+        "referans": "James H. Jones, Bad Blood: The Tuskegee Syphilis Experiment (Free Press, 1981 / 1993)"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "The Belmont Report (National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research, 1979)"
+      },
+      {
+        "tur": "Documentary",
+        "referans": "The Deadly Deception (PBS / NOVA, 1993)"
+      }
+    ]
+  },
+  {
+    "id": "ravensbruck-ve-birim-731",
+    "baslik": "Ravensbrück Women's Camp and Unit 731: Wartime Medical Violence and the Politics of Impunity",
+    "donem": "1935–1947",
+    "yil_siralama": 1942,
+    "cografya": "Ravensbrück (Germany) and Pingfang / Harbin (Manchuria)",
+    "kapsam": "Global",
+    "eksenler": [
+      "Prisoners of War and State Violence",
+      "Patriarchy and the Female Body"
+    ],
+    "ozet": "During World War II, wartime regimes turned clinical medicine into an instrument of military violence. At the Ravensbrück women's concentration camp, Nazi physicians deliberately inflicted deep leg wounds packed with bacteria, glass, and wood splinters on 74 Polish women prisoners to test sulfonamide antibiotics. Concurrently, Imperial Japan's Unit 731 referred to Chinese, Korean, and Russian captives as 'logs' (maruta), subjecting them to live vivisections, frostbite experiments, and biological weapons testing. While Nazi doctors stood trial at Nuremberg, Unit 731's leaders received U.S. immunity from prosecution in exchange for their biological warfare data.",
+    "iktidar_faili_ve_mekanizma": "Totalitarian wartime camp systems followed by early Cold War international impunity traded for scientific data.",
+    "silinen_isimler": [
+      "Jadwiga Dzido",
+      "74 Polish women prisoners subjected to experiments at Ravensbrück (derogatorily called 'Rabbits')",
+      "Thousands of unnamed Chinese, Korean, and Russian captives logged only by number at Unit 731"
+    ],
+    "arastirma_notu_adsizlik": "Because Unit 731 dynamited its facilities and burned records in August 1945, the identities of the vast majority of its victims remain unrecovered.",
+    "direnis_ve_karsi_bellek": "Ravensbrück prisoners smuggled secret letters written in urine and clandestine photographs of their wounds out of the camp; survivor Jadwiga Dzido displayed her scarred leg before the Nuremberg Doctors' Trial (1946–1947), securing key testimony.",
+    "bugunku_izi": "Article 1 of the 1947 Nuremberg Code, the cornerstone of international bioethics: 'The voluntary consent of the human subject is absolutely essential.'",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "belirsizlik_ve_sinir": "Nuremberg trial archives are extraordinarily detailed; Unit 731's exact death toll is reported in scholarly ranges due to the Japanese military's 1945 destruction of primary records.",
+    "kaynaklar": [
+      {
+        "tur": "Primary Archive",
+        "referans": "Harvard Law School Nuremberg Trials Project – Medical Case (United States v. Karl Brandt et al., 1946–1947)"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "Paul Weindling, Victims and Survivors of Nazi Human Experiments (Bloomsbury, 2014)"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "Sheldon H. Harris, Factories of Death: Japanese Biological Warfare, 1932–1945, and the American Cover-Up (Routledge, 1994 / 2002)"
+      }
+    ]
+  },
+  {
+    "id": "guatemala-frengi-deneyleri-1946",
+    "baslik": "The Guatemala Experiments and the 2010 Official Apology: Confronting State Archives",
+    "donem": "1946–1948 (Uncovered & Apology: 2010)",
+    "yil_siralama": 1946,
+    "cografya": "Guatemala (Joint U.S. Public Health Service Study)",
+    "kapsam": "Global",
+    "eksenler": [
+      "Racism and Colonialism",
+      "Prisoners of War and State Violence",
+      "Disability and Eugenics"
+    ],
+    "ozet": "In the very years the Nuremberg Doctors' Trial was underway (1946–1948), a U.S. Public Health Service team led by Dr. John Charles Cutler—operating with Guatemalan institutional cooperation—intentionally infected prisoners, soldiers, sex workers, and psychiatric hospital patients with syphilis and gonorrhea without consent to test penicillin prophylaxis. Buried in archives for over half a century, the study was uncovered by historian Susan Reverby in 2010.",
+    "iktidar_faili_ve_mekanizma": "Cross-border research asymmetry turning institutionalized populations (prisoners and psychiatric patients) into non-consensual subjects via inter-state protocols.",
+    "silinen_isimler": [
+      "Over 1,300 Guatemalan psychiatric patients, prisoners, soldiers, and sex workers"
+    ],
+    "direnis_ve_karsi_bellek": "Historian Susan Reverby's archival discovery prompted a formal U.S. government apology to Guatemala in October 2010 and the Presidential Bioethics Commission's landmark report 'Ethically Impossible' (2011), reviewing international research protections.",
+    "bugunku_izi": "The mandate that internationally funded research must afford host-country participants ethical protections at least equal to those guaranteed in the sponsoring country.",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "belirsizlik_ve_sinir": "Surviving archival files were comprehensively examined by the U.S. Presidential Bioethics Commission, though tracking all long-term outcomes and surviving descendants decades later remained incomplete.",
+    "kaynaklar": [
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "Presidential Commission for the Study of Bioethical Issues (PCSBI), 'Ethically Impossible': STD Research in Guatemala from 1946 to 1948 (2011)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Susan M. Reverby, 'Normal Exposure and Inoculation Syphilis: A PHS Tuskegee Doctor in Guatemala, 1946–1948', Journal of Policy History, 23(1), 2011"
+      }
+    ]
+  },
+  {
+    "id": "henrietta-lacks-ve-porto-riko-hapi",
+    "baslik": "Henrietta Lacks (HeLa) and the Puerto Rico Birth Control Pill Trials",
+    "donem": "1951–1956",
+    "yil_siralama": 1951,
+    "cografya": "Baltimore (USA) and Río Piedras (Puerto Rico)",
+    "kapsam": "Global",
+    "eksenler": [
+      "Racism and Colonialism",
+      "Patriarchy and the Female Body",
+      "Pharmaceutical Industry and the Global South"
+    ],
+    "ozet": "In 1951, cervical cancer cells were taken without consent from Henrietta Lacks in a racially segregated ward at Johns Hopkins Hospital; as the first immortal human cell line (HeLa), they enabled the polio vaccine, cancer therapies, and modern biotechnology while her family remained unaware for decades. Five years later, the first oral contraceptive (Enovid) was field-tested on low-income women in colonial Puerto Rico without full disclosure of its experimental status; severe side effects were dismissed and three deaths during the trial went unautopsied.",
+    "iktidar_faili_ve_mekanizma": "Segregated charity wards, looser regulatory oversight in colonial territories, and the commercialization of human biological material without consent.",
+    "silinen_isimler": [
+      "Henrietta Lacks",
+      "Low-income women in the Río Piedras housing project and three unnamed women who died during the trial"
+    ],
+    "direnis_ve_karsi_bellek": "Decades of legal and ethical advocacy by the Lacks family—yielding the 2013 NIH HeLa genome data-access agreement and a 2023 legal settlement—alongside 1970s feminist health collectives (Our Bodies, Ourselves) that won mandatory side-effect disclosures on oral contraceptive packaging.",
+    "bugunku_izi": "Informed consent for biobanking and biospecimens, genomic privacy governance, and equitable oversight of cross-border clinical trials.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "Written consent for leftover clinical tissue was not legally required in the U.S. in 1951; the core ethical breach lay in keeping the Lacks family uninformed for decades while an industry profited and they lacked basic health insurance.",
+    "kaynaklar": [
+      {
+        "tur": "Academic Book",
+        "referans": "Rebecca Skloot, The Immortal Life of Henrietta Lacks (Crown, 2010)"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "Laura Briggs, Reproducing Empire: Race, Sex, Science, and U.S. Imperialism in Puerto Rico (University of California Press, 2002)"
+      },
+      {
+        "tur": "Documentary",
+        "referans": "The Way of All Flesh (BBC, Dir. Adam Curtis, 1997)"
+      }
+    ]
+  },
+  {
+    "id": "willowbrook-ve-beecher-ifsasi-1956",
+    "baslik": "The Willowbrook Hepatitis Study and Dr. Henry Beecher's Whistleblowing from Within",
+    "donem": "1956–1970",
+    "yil_siralama": 1956,
+    "cografya": "New York and Boston, USA",
+    "kapsam": "Global",
+    "eksenler": [
+      "Disability and Eugenics",
+      "Class Divide and Poverty"
+    ],
+    "ozet": "At New York's Willowbrook State School for children with intellectual disabilities, researchers intentionally infected children with hepatitis virus to study vaccine development, pressuring desperate parents by linking admission to research consent. In 1966, Harvard anesthesiologist Dr. Henry K. Beecher published a watershed exposé in the New England Journal of Medicine documenting 22 unethical clinical studies—including Willowbrook—sparking modern bioethics reform from inside the medical profession.",
+    "iktidar_faili_ve_mekanizma": "Institutional care dependency and public-service scarcity turning parental desperation into coerced research consent.",
+    "silinen_isimler": [
+      "Children with intellectual disabilities institutionalized at Willowbrook State School"
+    ],
+    "direnis_ve_karsi_bellek": "Dr. Henry K. Beecher's courageous internal whistleblowing in 1966, alongside disability-rights advocates who exposed Willowbrook's inhumane conditions and secured strict protections for pediatric research.",
+    "bugunku_izi": "Modern rules restricting research involving children or individuals with limited decision-making capacity to direct benefit or minimal risk under independent ethics review.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "Investigators argued at the time that hepatitis was already endemic inside the overcrowded facility; modern bioethics firmly rejected that rationale as incapable of justifying deliberate infection or conditional admission.",
+    "kaynaklar": [
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Henry K. Beecher, 'Ethics and Clinical Research', New England Journal of Medicine, 274(24), 1966, 1354–1360"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "David J. Rothman & Sheila M. Rothman, The Willowbrook Wars (Harper & Row, 1984)"
+      }
+    ]
+  },
+  {
+    "id": "talidomid-ve-frances-kelsey-1957",
+    "baslik": "The Thalidomide Tragedy and Dr. Frances Kelsey's Scientific Stand",
+    "donem": "1957–1962",
+    "yil_siralama": 1957,
+    "cografya": "Europe, Australia, Canada, Japan, and the USA",
+    "kapsam": "Global",
+    "eksenler": [
+      "Patriarchy and the Female Body",
+      "Pharmaceutical Industry and the Global South"
+    ],
+    "ozet": "Marketed across more than 40 countries in the late 1950s as a 'completely safe' sedative and morning-sickness remedy without adequate fetal safety testing, thalidomide caused severe limb malformations in roughly 10,000 newborns worldwide and thousands of pregnancy losses. In the United States, FDA reviewer Dr. Frances Oldham Kelsey withstood intense commercial pressure, repeatedly blocking approval for lack of rigorous safety data and averting a nationwide disaster.",
+    "iktidar_faili_ve_mekanizma": "Weak pre-market drug regulation, insufficient research on pregnancy physiology, and aggressive commercial timelines.",
+    "silinen_isimler": [
+      "Approximately 10,000 infants affected globally by thalidomide and women who experienced pregnancy loss"
+    ],
+    "direnis_ve_karsi_bellek": "Dr. Frances Oldham Kelsey's evidence-based persistence, together with clinical warnings from Australian obstetrician William McBride and German pediatrician Widukind Lenz, catalyzed the 1962 Kefauver-Harris Amendments establishing modern drug safety and pharmacovigilance.",
+    "bugunku_izi": "Multi-phase clinical safety testing, pregnancy safety frameworks, independent regulatory agencies, and post-marketing pharmacovigilance systems.",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "belirsizlik_ve_sinir": "In an unintended aftermath of thalidomide, the FDA's 1977 protective guideline barred women of childbearing potential from early-phase trials, contributing to decades of sex-based dosing data gaps.",
+    "kaynaklar": [
+      {
+        "tur": "Primary Archive",
+        "referans": "U.S. FDA History Archives – Frances Oldham Kelsey and the Kefauver-Harris Drug Amendments of 1962"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "Trent Stephens & Rock Brynner, Dark Remedy: The Impact of Thalidomide and Its Revival as a Vital Medicine (Perseus, 2001)"
+      }
+    ]
+  },
+  {
+    "id": "ilac-dozlari-genetik-ve-klinik-formuller",
+    "baslik": "The Default Human Norm: Drug Dosing, Genomic Data, and Race-Based Clinical Formulas",
+    "donem": "1977–2023",
+    "yil_siralama": 2019,
+    "cografya": "Global Clinical Standards",
+    "kapsam": "Global",
+    "eksenler": [
+      "Patriarchy and the Female Body",
+      "Racism and Colonialism",
+      "Contemporary Technology and Data Bias"
+    ],
+    "ozet": "Modern medicine long calibrated its baseline around Western, light-skinned male physiology. Following the 1977 exclusion of women of childbearing potential from early drug trials, many medications were dosed for male metabolism; in 2013 the FDA halved the recommended dose of zolpidem for women, and a 2020 study documented significant sex-based pharmacokinetic differences and higher adverse drug reaction rates in women across 86 approved drugs. Globally, roughly 78% of participants in genome-wide association studies (GWAS) have been of European ancestry, while race-adjustment coefficients in kidney (eGFR) and lung (spirometry) formulas historically delayed care and transplant access for Black patients.",
+    "iktidar_faili_ve_mekanizma": "Narrow historical clinical sampling, Eurocentric biobanks, and race-based clinical correction factors rooted in outdated assumptions.",
+    "silinen_isimler": [
+      "Women patients experiencing avoidable adverse drug reactions under male-calibrated dosing",
+      "Black patients delayed on kidney transplant waitlists by race-adjusted eGFR equations",
+      "Non-European populations underrepresented in global genomic databases"
+    ],
+    "direnis_ve_karsi_bellek": "The 1993 NIH Revitalization Act and 2022 U.S. FDORA diversity action plan mandates; medical societies formally removing race adjustments from eGFR (2021) and spirometry (2023); and inclusive biobank initiatives such as NIH's 'All of Us.'",
+    "bugunku_izi": "These findings are not an argument against medicine, but a scientific mandate for safe, ethical, and representative inclusion of women and diverse populations in clinical research.",
+    "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
+    "belirsizlik_ve_sinir": "Regulators, academia, and pharmaceutical developers have expanded diversity frameworks over the past decade, yet legacy drugs and historical datasets mean representational gaps are closing only gradually.",
+    "kaynaklar": [
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "I. Zucker & B. J. Prendergast, 'Sex differences in pharmacokinetics predict adverse drug reactions in women', Biology of Sex Differences, 11(32), 2020"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "G. Sirugo, S. M. Williams & S. A. Tishkoff, 'The Missing Diversity in Human Genetic Studies', Cell, 177(1), 2019, 26–31"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "C. Delgado et al. (NKF-ASN Task Force), JASN/AJKD (2021); N. R. Bhakta et al. (ATS Official Statement on Race and Spirometry), AJRCCM (2023)"
+      }
+    ]
+  },
+  {
+    "id": "bugunun-karanlik-odalari-veri-onyargisi",
+    "baslik": "Today's Blind Spots: Bias in Medical Devices, Textbooks, and Healthcare Algorithms",
+    "donem": "1993–Present",
+    "yil_siralama": 2020,
+    "cografya": "Global",
+    "kapsam": "Global",
+    "eksenler": [
+      "Contemporary Technology and Data Bias",
+      "Racism and Colonialism",
+      "Patriarchy and the Female Body"
+    ],
+    "ozet": "Historical defaults resurface in 21st-century hardware and software. A 2018 analysis revealed that only 4.5% of skin-tone imagery in major U.S. medical textbooks represented darker skin tones. In 2019, a widely deployed healthcare algorithm managing millions of patients was shown in Science to systematically underestimate Black patients' illness severity because it used healthcare spending as a proxy for need. In 2020, a New England Journal of Medicine study demonstrated that fingertip pulse oximeters missed occult hypoxemia nearly three times as often in Black patients as in white patients.",
+    "iktidar_faili_ve_mekanizma": "Medical devices calibrated on narrow cohorts, homogeneous educational visual atlases, and AI models trained on historically unequal health-expenditure data.",
+    "silinen_isimler": [
+      "Women whose heart attacks are diagnosed late due to male-centered symptom models",
+      "Darker-skinned patients experiencing delayed dermatological diagnosis or missed hypoxemia"
+    ],
+    "direnis_ve_karsi_bellek": "Medical student Malone Mukwende's creation of the open-access 'Mind the Gap' (2020) handbook of clinical signs on darker skin tones, alongside regulatory initiatives auditing AI and pulse oximeter equity.",
+    "bugunku_izi": "Recognizing that health technologies are never 'neutral code or hardware,' and enforcing representative validation before clinical deployment.",
+    "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
+    "belirsizlik_ve_sinir": "Reported rates reflect the specific peer-reviewed cohorts cited; bias magnitudes vary across device manufacturers, clinical settings, and geographic populations.",
+    "kaynaklar": [
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "M. W. Sjoding et al., 'Racial Bias in Pulse Oximetry Measurement', New England Journal of Medicine (NEJM), 383, 2020, 2477–2478"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Z. Obermeyer et al., 'Dissecting racial bias in an algorithm used to manage the health of populations', Science, 366(6464), 2019, 447–453"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "P. Louie & R. Wilkes, 'Representations of race and skin tone in medical textbook imagery', Social Science & Medicine, 202, 2018, 38–42"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "Caroline Criado Perez, Invisible Women (2019)"
+      }
+    ]
+  },
+  {
+    "id": "faz-1-profesyonel-gonulluler-ve-etik-ihraci",
+    "baslik": "Contemporary Clinical Trial Ecology: Economic Vulnerability, Globalization, and Ethics Standards",
+    "donem": "1990s–Present",
+    "yil_siralama": 2020,
+    "cografya": "USA, Europe, Global South, and Conflict Zones",
+    "kapsam": "Global",
+    "eksenler": [
+      "Class Divide and Poverty",
+      "Pharmaceutical Industry and the Global South",
+      "Prisoners of War and State Violence"
+    ],
+    "ozet": "Under International Good Clinical Practice (ICH-GCP, 1996) and independent ethics boards, modern clinical research is governed far more rigorously than in the past. Yet structural inequalities persist in subtler forms: most high-risk Phase I toxicity trials occur in the U.S. and Western Europe, where sociological studies document a disproportionate reliance on uninsured, low-income, and minority 'professional volunteers.' Large-scale Phase II/III trials shifted rapidly to the Global South and Eastern Europe from the 1990s onward (including early crises such as the 1996 Kano meningitis controversy in Nigeria), raising 'ethics dumping' and post-trial access concerns. In active war zones, meanwhile, the primary medical violence is not secret commercial testing, but attacks on hospitals and the blockade of essential medicines and vaccines.",
+    "iktidar_faili_ve_mekanizma": "Economic precarity narrowing the practical freedom of 'voluntary participation,' cross-country regulatory asymmetries, and the failure to protect healthcare infrastructure in conflict zones.",
+    "silinen_isimler": [
+      "Economically precarious volunteers enrolling serially in Phase I clinics under anonymized codes",
+      "Global South trial participants unable to afford approved therapies after a trial concludes",
+      "Civilians in conflict zones deprived of basic vaccines, medications, and emergency care"
+    ],
+    "arastirma_notu_adsizlik": "Participant anonymity is an essential privacy safeguard, yet the absence of transparent socioeconomic reporting can obscure patterns of economic vulnerability.",
+    "direnis_ve_karsi_bellek": "ICH-GCP global standards (1996), the EU-backed TRUST Code (2018) banning ethics dumping, Declaration of Helsinki Article 34 (post-trial access), patient-group co-design of protocols, and WHO/MSF monitoring of attacks on healthcare in conflict zones.",
+    "bugunku_izi": "Not rejecting clinical trials, but ensuring uniform global ethical oversight, local research capacity building, post-trial access, and fair participation across all stakeholders.",
+    "kanit_seviyesi": "Myth vs. Archive Investigation",
+    "belirsizlik_ve_sinir": "Popular claims that pharmaceutical firms conduct secret first-in-human trials inside active war zones are not supported by regulatory practice or data-integrity requirements. In the 1996 Kano meningitis dispute, a 2009 compensation settlement was reached without an admission of legal liability.",
+    "kaynaklar": [
+      {
+        "tur": "Academic Book",
+        "referans": "Jill A. Fisher, Adverse Events: Race, Inequality, and the Testing of New Pharmaceuticals (NYU Press, 2020)"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "Adriana Petryna, When Experiments Travel: Clinical Trials and the Global Search for Human Subjects (Princeton University Press, 2009)"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "ICH-GCP (E6, 1996); TRUST Global Code of Conduct (2018); WHO Surveillance System for Attacks on Health Care (SSA)"
+      }
+    ]
+  },
+  {
+    "id": "10-90-acigi-ve-asi-adaletsizligi",
+    "baslik": "Whose Diseases Get Researched? The 10/90 Gap and Global Access Tensions",
+    "donem": "1999–Present",
+    "yil_siralama": 2021,
+    "cografya": "Global North – Global South Axis",
+    "kapsam": "Global",
+    "eksenler": [
+      "Pharmaceutical Industry and the Global South",
+      "Class Divide and Poverty"
+    ],
+    "ozet": "Global biomedical R&D does not align proportionally with global disease burden: between 2000 and 2011, only 4% of newly approved drugs and vaccines targeted neglected diseases affecting low-income populations. The COVID-19 pandemic highlighted both the extraordinary speed of modern vaccine science and the stark access divide between high- and low-income nations, exposing deep policy tensions between patent-funded innovation and emergency global access mechanisms such as technology transfer and temporary intellectual property waivers.",
+    "iktidar_faili_ve_mekanizma": "Market-size-driven R&D incentives, high-income country advance purchasing during pandemics, and uneven geographic distribution of manufacturing capacity.",
+    "silinen_isimler": [
+      "Low-income citizens dying from preventable neglected tropical diseases",
+      "Frontline healthcare workers and civilians in low-income countries who faced prolonged delays in pandemic vaccine access"
+    ],
+    "direnis_ve_karsi_bellek": "Multi-stakeholder public-private-civil initiatives such as the Drugs for Neglected Diseases initiative (DNDi) and the UN-backed Medicines Patent Pool (MPP), expanding non-profit R&D and voluntary licensing.",
+    "bugunku_izi": "Designing a sustainable global health architecture that funds breakthrough innovation while embedding regional manufacturing, technology transfer, and tiered pricing for equitable access.",
+    "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
+    "belirsizlik_ve_sinir": "The 10/90 ratio serves as a historical benchmark; although public-private partnerships and voluntary licensing have expanded funding for neglected diseases over the past two decades, structural R&D disparities remain significant.",
+    "kaynaklar": [
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "B. Pedrique et al., 'The drug and vaccine landscape for neglected diseases (2000–11): a systematic assessment', The Lancet Global Health, 1(6), 2013, e371–e379"
+      },
+      {
+        "tur": "Primary Archive",
+        "referans": "Global Forum for Health Research, The 10/90 Report (1999); Medicines Patent Pool & DNDi Impact Reports; WTO TRIPS Policy Debates (2020–2022)"
+      }
+    ]
+  },
+  {
+    "id": "nadir-hastaliklar-yetim-ilac-paradoksu",
+    "baslik": "Rare ('Orphan') Diseases: From Public Funding to Private Monopolies, Pricing, and Access",
+    "donem": "1983–Present",
+    "yil_siralama": 2022,
+    "cografya": "Global (USA, Europe, and Middle-/Low-Income Countries Including Turkey)",
+    "kapsam": "Global",
+    "eksenler": [
+      "Pharmaceutical Industry and the Global South",
+      "Class Divide and Poverty",
+      "Racism and Colonialism",
+      "Disability and Eugenics"
+    ],
+    "ozet": "More than 90% of the 6,000–7,000 known rare diseases still lack an approved treatment because small patient populations rarely constitute profitable markets. Even within rare-disease research, funding reflects racial and economic disparities: a 2020 JAMA Network Open study showed that Sickle Cell Disease (affecting predominantly Black patients in the U.S.) receives far less per-patient federal and foundation funding than Cystic Fibrosis (predominantly white patients), despite being three times as prevalent. While Orphan Drug legislation (1983 U.S. / 2000 EU) unlocked hundreds of new therapies, it also exposed a structural paradox: foundational discoveries for many advanced gene therapies (including in areas like SMA) rely heavily on public grants and philanthropic patient-foundation funding, yet late-stage licensing and acquisitions produce private market exclusivities and 'value-based' multi-million-dollar prices detached from manufacturing cost.",
+    "iktidar_faili_ve_mekanizma": "An intellectual property pipeline where public and charitable actors absorb early scientific risk while private exclusivity sets opaque prices, creating severe bargaining asymmetry and fiscal pressure on middle-income public reimbursement budgets via confidential managed-entry agreements and public pressure.",
+    "silinen_isimler": [
+      "Ultra-rare disease patients with no active clinical trials due to insufficient commercial market size",
+      "Families in middle- and low-income countries forced into personal crowdfunding campaigns to reach high-cost therapies"
+    ],
+    "arastirma_notu_adsizlik": "Incomplete national rare-disease registries across many low- and middle-income countries leave undiagnosed patients uncounted in health statistics.",
+    "direnis_ve_karsi_bellek": "Rare-disease patient coalitions advocating for universal newborn screening, affordability clauses attached to publicly funded discoveries, pricing transparency, and cross-country joint procurement.",
+    "bugunku_izi": "Forging transparent public-interest pricing and access frameworks that sustain high-risk biomedical innovation without overwhelming public healthcare budgets in middle-income countries.",
+    "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
+    "belirsizlik_ve_sinir": "High clinical failure rates and late-stage development costs in rare diseases are genuine; the policy critique targets not innovation itself, but the conversion of publicly and philanthropically seeded discoveries into opaque monopoly pricing that strains public access.",
+    "kaynaklar": [
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "F. Farooq et al., 'Comparison of US Federal and Foundation Funding of Research for Sickle Cell Disease and Cystic Fibrosis', JAMA Network Open, 3(3), 2020, e201737"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "E. G. Cleary et al., 'Contribution of NIH funding to new drug approvals 2010–2016', PNAS, 115(10), 2018; R. K. Nayak, J. Avorn & A. S. Kesselheim, BMJ, 367, 2019, l5766"
+      },
+      {
+        "tur": "Primary Archive",
+        "referans": "OECD Health Working Papers – Performance-Based Managed Entry Agreements & Pharmaceutical Pricing Transparency; U.S. Orphan Drug Act (1983); EC Regulation 141/2000"
+      }
+    ]
+  }
+]

@@ -1,0 +1,149 @@
+{
+  "ismi_geri_verilenler": [
+    {
+      "id": "anarcha-betsey-lucy",
+      "isim": "Anarcha, Betsey ve Lucy",
+      "rol_etiketi": "Bedel Ödeyen / Tanık",
+      "donem": "1845–1849",
+      "cografya": "Alabama, ABD",
+      "resmi_tarihin_golgesi": "Tıp tarihi ve heykeller yüzyılı aşkın süre yalnızca cerrah J. Marion Sims'i 'Modern Jinekolojinin Babası' olarak andı.",
+      "geri_kazanilan_hafiza": "Fistül cerrahisi ve spekulumun geliştirilmesinde anestezisiz tekrarlanan ameliyatlara maruz kalan, ameliyat sonrası birbirlerine bakarak hayatta kalan bu üç siyah kadın, bugün feminist tıp tarihçiliğinde 'Jinekolojinin Anneleri' olarak anılmaktadır.",
+      "bagli_vaka_id": "anarcha-betsey-lucy-1845"
+    },
+    {
+      "id": "dr-safiye-ali",
+      "isim": "Dr. Safiye Ali",
+      "rol_etiketi": "Direniş ve Karşı-Bellek",
+      "donem": "1894–1952",
+      "cografya": "İstanbul, Türkiye",
+      "resmi_tarihin_golgesi": "Darülfünun Tıp Fakültesi'nin kapıları kadınlara kapalıydı; mezuniyetinden sonra da erkek egemen tıp bürokrasisinde mesleki dışlanmayla karşılaştı.",
+      "geri_kazanilan_hafiza": "Almanya'da tıp okuyarak 1923'te Türkiye'nin icazet alan ilk kadın hekimi oldu. Süt Damlası Bakımevi'nde yoksul anne ve bebekler için sahada çalışarak hem sınıf hem toplumsal cinsiyet eşitsizliğine karşı kurucu bir direniş hafızası bıraktı.",
+      "bagli_vaka_id": "dr-safiye-ali-direnis-1923"
+    },
+    {
+      "id": "jadwiga-dzido",
+      "isim": "Jadwiga Dzido",
+      "rol_etiketi": "Bedel Ödeyen / Tanık",
+      "donem": "1918–1985",
+      "cografya": "Ravensbrück / Nürnberg, Almanya",
+      "resmi_tarihin_golgesi": "Nazi SS hekimleri Ravensbrück'teki 74 Polonyalı kadın mahkûmu insandışılaştırarak 'Tavşanlar' diye adlandırdı.",
+      "geri_kazanilan_hafiza": "Bacağında kasıtlı açılan ve enfekte edilen yara nedeniyle kalıcı hasar alan Polonyalı direnişçi Jadwiga Dzido, 1946'da Nürnberg Doktorlar Davası'nda bacağını mahkeme heyetine göstererek doğrudan tanıklık etti ve Nürnberg Kodu'nun doğuşuna giden kanıt zincirini kurdu.",
+      "bagli_vaka_id": "ravensbruck-ve-birim-731"
+    },
+    {
+      "id": "henrietta-lacks",
+      "isim": "Henrietta Lacks",
+      "rol_etiketi": "Bedel Ödeyen / Tanık",
+      "donem": "1920–1951",
+      "cografya": "Baltimore, ABD",
+      "resmi_tarihin_golgesi": "Biyomedikal literatür on yıllar boyunca hücrelerini yalnızca 'HeLa' koduyla andı; ailesi 1970'lere kadar durumdan habersiz kaldı.",
+      "geri_kazanilan_hafiza": "Kanser tedavisi sırasında izinsiz alınan hücreleri çocuk felci aşısından modern kanser araştırmalarına kadar sayısız buluşun temelini oluşturdu. Ailesinin on yıllar süren mücadelesi biyobankalarda rıza ve genetik mahremiyet standartlarını dönüştürdü.",
+      "bagli_vaka_id": "henrietta-lacks-ve-porto-riko-hapi"
+    },
+    {
+      "id": "frances-oldham-kelsey",
+      "isim": "Dr. Frances Oldham Kelsey",
+      "rol_etiketi": "İhbarcı / Etik Direniş",
+      "donem": "1914–2015",
+      "cografya": "Washington D.C., ABD",
+      "resmi_tarihin_golgesi": "İlaç şirketinin yoğun ticari baskısı ve 'Avrupa'da zaten güvenli sayılıyor' argümanıyla hızlı onay bekleniyordu.",
+      "geri_kazanilan_hafiza": "FDA inceleme uzmanı olarak Talidomid'in gebelikte güvenliğine dair yeterli bilimsel veri sunulmadığını savunup onayı defalarca reddetti; binlerce bebeğin ağır uzuv anomalisiyle doğmasını önledi ve 1962 ABD ilaç güvenliği reformunun önünü açtı.",
+      "bagli_vaka_id": "talidomid-ve-frances-kelsey-1957"
+    },
+    {
+      "id": "henry-k-beecher",
+      "isim": "Dr. Henry K. Beecher",
+      "rol_etiketi": "İhbarcı / Etik Direniş",
+      "donem": "1904–1976",
+      "cografya": "Boston, ABD",
+      "resmi_tarihin_golgesi": "Nürnberg Kodu sonrası Batılı pek çok tıp kurumu, etik ihlallerin yalnızca savaş suçlarıyla sınırlı olduğu varsayımıyla iç denetimi ihmal ediyordu.",
+      "geri_kazanilan_hafiza": "Harvardlı anestezist olarak 1966'da New England Journal of Medicine'da kendi meslektaşlarının yürüttüğü 22 etik dışı araştırmayı ifşa etti; tıp biliminin kendi içinden etik öz-eleştiri üretebilmesinin ve bağımsız etik kurulların yolunu açtı.",
+      "bagli_vaka_id": "willowbrook-ve-beecher-ifsasi-1956"
+    },
+    {
+      "id": "herman-shaw-ve-peter-buxtun",
+      "isim": "Herman Shaw ve Peter Buxtun",
+      "rol_etiketi": "İhbarcı / Etik Direniş",
+      "donem": "1972–1997",
+      "cografya": "Alabama / San Francisco, ABD",
+      "resmi_tarihin_golgesi": "ABD Halk Sağlığı Servisi, Tuskegee Frengi Deneyi'ni 40 yıl boyunca akademik dergilerde açıkça yayımlamasına rağmen kurum içi denetim işlemedi.",
+      "geri_kazanilan_hafiza": "Halk sağlığı çalışanı Peter Buxtun belgeleri 1972'de basına sızdırarak çalışmayı durdurdu; deneyden sağ kurtulan Herman Shaw ise 1997'de devlet adına resmi özür dilenirken hayatta kalanlar adına konuşarak hafızanın yüzü oldu.",
+      "bagli_vaka_id": "tuskegee-frengi-deneyi-1932"
+    },
+    {
+      "id": "malone-mukwende",
+      "isim": "Malone Mukwende",
+      "rol_etiketi": "Direniş ve Karşı-Bellek",
+      "donem": "2020–Günümüz",
+      "cografya": "Londra, Birleşik Krallık",
+      "resmi_tarihin_golgesi": "Tıp fakültesi ders kitaplarındaki dermatoloji görsellerinin ezici çoğunluğu açık ten tonlarına göre hazırlanmıştı.",
+      "geri_kazanilan_hafiza": "Henüz ikinci sınıf tıp öğrencisiyken koyu ten tonlarında klinik belirtilerin nasıl göründüğünü belgeleyen açık erişimli 'Mind the Gap' el kitabını hazırlayarak küresel tıp eğitiminde temsil dönüşümünü tetikledi.",
+      "bagli_vaka_id": "bugunun-karanlik-odalari-veri-onyargisi"
+    }
+  ],
+  "arsivsel_sessizlik": [
+    {
+      "id": "sessizlik-iskenderiye",
+      "cerceve_etiketi": "[ İSİM KAYITLI DEĞİL ]",
+      "donem_ve_yer": "Antik İskenderiye, MÖ ~280",
+      "baslik": "İskenderiye Hapishanelerinden Alınan Adsız Mahkûmlar",
+      "adini_neden_bilmiyoruz": "Tarih, sinir sistemini ve damarları ilk kez tanımlayan hekimler Herophilos ve Erasistratos'un adlarını iki bin yıl boyunca korudu. Romalı yazar Celsus'un aktarımına göre kralların hapishanelerinden bu araştırmalar için teslim edilen mahkûmların ise ne adları ne de hangi suçla yargılandıkları tek bir papirüse geçirildi.",
+      "kayit_turu": "İkincil Antik Aktarım (Celsus, De Medicina)",
+      "bagli_vaka_id": "antik-cag-beden-hiyerarsisi"
+    },
+    {
+      "id": "sessizlik-osmanli-kadinlar",
+      "cerceve_etiketi": "[ KATEGORİ: 'FUHUŞLA İŞTİGAL EDEN' / 'GAYRİ DİPLOMALI KABİLE' ]",
+      "donem_ve_yer": "İstanbul ve Anadolu, 1884–1921",
+      "baslik": "Osmanlı Frengi ve Bimarhane Kayıtlarındaki Adsız Kadınlar",
+      "adini_neden_bilmiyoruz": "Geç Osmanlı sıhhiye ve zabtiye evrakları, zorunlu haftalık muayenelere alınan yoksul kadınları ve meslekten dışlanan geleneksel ebeleri bireysel yaşam öyküleriyle değil, yalnızca denetlenmesi gereken birer 'risk kategorisi' olarak kaydetti. Onların sesi arşivlere çoğunlukla yalnızca şikâyet dilekçelerinin satır aralarından sızabildi.",
+      "kayit_turu": "Osmanlı Arşivi (BOA) ve Mevzuat Kayıtları",
+      "bagli_vaka_id": "osmanli-ebelik-ve-frengi-denetimi"
+    },
+    {
+      "id": "sessizlik-aktion-t4-ve-ojeni",
+      "cerceve_etiketi": "[ DOSYA MÜHÜRLENDİ — 'YAŞAMA DEĞER GÖRÜLMEDİ' ]",
+      "donem_ve_yer": "Almanya, ABD ve İsveç, 1927–1975",
+      "baslik": "Aktion T4 ve Zorunlu Kısırlaştırmaların Engelli ve Yoksul Kurbanları",
+      "adini_neden_bilmiyoruz": "20. yüzyılın öjeni politikaları, engelli bireyleri ve yoksul kadınları tıbbi kurulların karar defterlerinde birer 'toplumsal yük' satırına indirgedi. Aktion T4'te ailelere sahte ölüm belgeleri gönderildi; demokratik ülkelerdeki kısırlaştırma dosyaları ise on yıllar boyunca gizlilik damgasıyla kapatıldı.",
+      "kayit_turu": "Mahkeme, Devlet Komisyonu ve Arşiv Kayıtları (Friedlander, 1995; SOU 2000:20)",
+      "bagli_vaka_id": "kuresel-ojeni-ve-aktion-t4-1927"
+    },
+    {
+      "id": "sessizlik-birim-731",
+      "cerceve_etiketi": "[ İSİM SİLİNDİ — YALNIZCA NUMARA ]",
+      "donem_ve_yer": "Pingfang / Harbin, Mançurya, 1935–1945",
+      "baslik": "Birim 731'in 'Maruta' (Kütük) Numaraları",
+      "adini_neden_bilmiyoruz": "Japon ordusu, esir kampını gizlemek için tesise 'kereste fabrikası', içerideki Çinli, Koreli ve Rus esirlere ise maruta ('kütük') dedi. 1945 Ağustos'unda kamp havaya uçuruldu, belgeler yakıldı ve sorumlulara biyolojik veri karşılığında dokunulmazlık verildi. Bu boş çerçeve yalnızca işkencenin değil, uluslararası cezasızlığın da izidir.",
+      "kayit_turu": "Savaş Sonrası Soruşturma Belgeleri ve Sheldon H. Harris Arşivi",
+      "bagli_vaka_id": "ravensbruck-ve-birim-731"
+    },
+    {
+      "id": "sessizlik-porto-riko",
+      "cerceve_etiketi": "[ OTOPSİ YAPILMADI ]",
+      "donem_ve_yer": "Rio Piedras, Porto Riko, 1956",
+      "baslik": "Rio Piedras Konut Projesinde Ölen Üç Kadın",
+      "adini_neden_bilmiyoruz": "İlk doğum kontrol hapı (Enovid) denemeleri sırasında hayatını kaybeden üç Porto Rikolu kadının ölümleri, araştırmacılar tarafından ilaçla ilişkisiz görülerek otopsi yapılmadan kapatıldı. Milyonlarca kadının hayatını değiştiren bir ilacın ilk saha raporlarında bu üç kadın yalnızca birer dipnot istatistiği olarak kaldı.",
+      "kayit_turu": "Saha Araştırması Kayıtları ve Laura Briggs (Reproducing Empire)",
+      "bagli_vaka_id": "henrietta-lacks-ve-porto-riko-hapi"
+    },
+    {
+      "id": "sessizlik-faz-1-gonullusu",
+      "cerceve_etiketi": "[ KOD: SAĞLIKLI GÖNÜLLÜ #042 ]",
+      "donem_ve_yer": "Çağdaş Faz I Araştırma Klinikleri, 21. Yüzyıl",
+      "baslik": "Bugünün 'Profesyonel Gönüllüsü'",
+      "adini_neden_bilmiyoruz": "Bu kişi yasal olarak 'aydınlatılmış onam' imzaladı ve gizlilik nedeniyle kimliği saklı tutuluyor. Ancak sosyolojik araştırmalar, yüksek gelirli ülkelerdeki erken evre toksisite deneylerinin sessiz işgücünü çoğu zaman sağlık sigortasından yoksun, düzenli işi olmayan yoksul ve azınlık bireylerin oluşturduğunu gösteriyor. Rıza kâğıt üzerinde özgürdür; yoksulluk ise seçimi daraltır.",
+      "kayit_turu": "Güncel Etnografik ve Sosyolojik Literatür (Fisher, 2020; Abadie, 2010)",
+      "bagli_vaka_id": "faz-1-profesyonel-gonulluler-ve-etik-ihraci"
+    },
+    {
+      "id": "sessizlik-pazar-disi-hastalar",
+      "cerceve_etiketi": "[ TİCARİ PAZAR BÜYÜKLÜĞÜ YETERSİZ ]",
+      "donem_ve_yer": "Küresel Güney ve Nadir Hastalık Kayıtları, 21. Yüzyıl",
+      "baslik": "Yetim ve İhmal Edilmiş Hastalıkların 'Pazar Dışı' Hastaları",
+      "adini_neden_bilmiyoruz": "İhmal edilmiş tropikal hastalıklara yakalanan milyonlarca yoksul yurttaş veya hakkında hiçbir klinik araştırma başlatılmamış ultra-nadir hastalık sahipleri, modern biyomedikal Ar-Ge bilançolarında 'kârlı pazar' oluşturmadıkları için görünmez kalır. Birçoğu doğru tanı bile alamadan, adı ulusal kayıt sistemlerine geçmeden yaşamını yitirir.",
+      "kayit_turu": "Küresel Ar-Ge ve Nadir Hastalık Literatürü (Pedrique vd., 2013; Farooq vd., 2020)",
+      "bagli_vaka_id": "nadir-hastaliklar-yetim-ilac-paradoksu"
+    }
+  ]
+}

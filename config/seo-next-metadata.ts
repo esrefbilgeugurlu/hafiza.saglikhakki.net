@@ -1,0 +1,116 @@
+// Next.js App Router Bilingual SEO, hreflang, Open Graph & JSON-LD Template
+// Domain: https://hafiza.saglikhakki.net
+
+import type { Metadata } from "next";
+import type { Locale } from "../types/archive";
+import siteConfig from "../data/site-config.json";
+
+export function buildLocaleMetadata(
+  locale: Locale,
+  routePath = "",
+  overrides?: { title?: string; description?: string }
+): Metadata {
+  const seo = siteConfig.seo[locale];
+  const base = siteConfig.seo.canonical_base;
+  const trUrl = `${base}/tr${routePath}`;
+  const enUrl = `${base}/en${routePath}`;
+  const currentUrl = locale === "tr" ? trUrl : enUrl;
+  const resolvedTitle = overrides?.title
+    ? seo.meta_title_template.replace("%s", overrides.title)
+    : seo.default_title;
+  const resolvedDescription = overrides?.description ?? seo.default_description;
+
+  return {
+    metadataBase: new URL(base),
+    title: overrides?.title
+      ? overrides.title
+      : {
+          default: seo.default_title,
+          template: seo.meta_title_template,
+        },
+    description: resolvedDescription,
+    keywords: seo.keywords,
+    authors: [
+      {
+        name: siteConfig.kurumsal_kimlik.yurutucu_kurum.ad[locale],
+        url: siteConfig.kurumsal_kimlik.yurutucu_kurum.web,
+      },
+    ],
+    alternates: {
+      canonical: currentUrl,
+      languages: {
+        "tr-TR": trUrl,
+        "en-US": enUrl,
+        "x-default": trUrl,
+      },
+    },
+    openGraph: {
+      type: "website",
+      locale: locale === "tr" ? "tr_TR" : "en_US",
+      alternateLocale: locale === "tr" ? ["en_US"] : ["tr_TR"],
+      url: currentUrl,
+      siteName: siteConfig.proje.kisa_ad[locale],
+      title: resolvedTitle,
+      description: resolvedDescription,
+      images: [
+        {
+          url: seo.og_image,
+          width: 1200,
+          height: 630,
+          alt: resolvedTitle,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: resolvedTitle,
+      description: resolvedDescription,
+      images: [seo.og_image],
+    },
+    icons: {
+      icon: "/logos/favicon-512.png",
+      apple: "/logos/favicon-512.png",
+    },
+    robots: {
+      index: true,
+      follow: true,
+    },
+  };
+}
+
+export function buildJsonLd(locale: Locale) {
+  const base = siteConfig.seo.canonical_base;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": `${base}/#website`,
+        url: `${base}/${locale}`,
+        name: siteConfig.proje.kisa_ad[locale],
+        description: siteConfig.seo[locale].default_description,
+        inLanguage: locale === "tr" ? "tr-TR" : "en-US",
+        publisher: { "@id": "https://saglikhakki.net/#organization" },
+      },
+      {
+        "@type": "NGO",
+        "@id": "https://saglikhakki.net/#organization",
+        name: siteConfig.kurumsal_kimlik.yurutucu_kurum.ad[locale],
+        url: "https://saglikhakki.net",
+        logo: `${base}/logos/saglik-hakki-dernegi-light.png`,
+      },
+      {
+        "@type": "Dataset",
+        name:
+          locale === "tr"
+            ? "Tıbbın Hafızası – Doğrulanmış Tıp Tarihi ve Biyoetik Vaka Arşivi"
+            : "Memory of Medicine – Verified Medical History & Bioethics Case Archive",
+        description: siteConfig.seo[locale].default_description,
+        url: `${base}/${locale}/atlas`,
+        license: "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        inLanguage: ["tr-TR", "en-US"],
+        creator: { "@id": "https://saglikhakki.net/#organization" },
+      },
+    ],
+  };
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "spekulum",
+    "nesne_adi": "Vajinal Spekulum",
+    "gorunen_yuz": "Modern jinekolojik muayenenin en temel tanı aleti.",
+    "gizli_fatura": "Tasarımı, 1845-1849 yılları arasında Alabama'da köleleştirilmiş siyah kadınlar Anarcha, Betsey ve Lucy üzerinde anestezisiz tekrarlanan cerrahi müdahalelerle geliştirildi.",
+    "bagli_vaka_id": "anarcha-betsey-lucy-1845"
+  },
+  {
+    "id": "hucre-kabi",
+    "nesne_adi": "Hücre Kültürü Kabı (HeLa)",
+    "gorunen_yuz": "Çocuk felci aşısı, kanser tedavileri ve modern biyoteknolojinin laboratuvar temeli.",
+    "gizli_fatura": "1951'de Henrietta Lacks'ten kendisinin ve ailesinin rızası alınmadan elde edildi; küresel endüstri büyürken ailesi on yıllarca durumdan habersiz kaldı.",
+    "bagli_vaka_id": "henrietta-lacks-ve-porto-riko-hapi"
+  },
+  {
+    "id": "dogum-kontrol-hapi",
+    "nesne_adi": "Doğum Kontrol Hapı Kutusu",
+    "gorunen_yuz": "20. yüzyılda üreme özerkliğini dönüştüren ilaç.",
+    "gizli_fatura": "İlk büyük saha denemeleri 1956'da Porto Riko'daki yoksul kadınlar üzerinde ilacın deneysel statüsü ve riskleri tam açıklanmadan yürütüldü.",
+    "bagli_vaka_id": "henrietta-lacks-ve-porto-riko-hapi"
+  },
+  {
+    "id": "antibiyotik-sisesi",
+    "nesne_adi": "Sülfonamid / Antibiyotik Şişesi",
+    "gorunen_yuz": "Savaş yarası enfeksiyonlarına karşı hayat kurtaran tedavi.",
+    "gizli_fatura": "Etkinliğini test etmek için Ravensbrück kadın kampında 74 Polonyalı kadın mahkûmun bacaklarında kasıtlı enfekte yaralar açıldı; direnişleri Nürnberg Kodu'na giden yolu açtı.",
+    "bagli_vaka_id": "ravensbruck-ve-birim-731"
+  },
+  {
+    "id": "nabiz-oksimetresi",
+    "nesne_adi": "Parmak Tipi Nabız Oksimetresi",
+    "gorunen_yuz": "Saniyeler içinde kandaki oksijen doygunluğunu ölçen evrensel cihaz.",
+    "gizli_fatura": "Ağırlıklı olarak açık ten tonlarına göre kalibre edildiği için koyu tenli hastalarda gizli oksijen düşüklüğünü daha yüksek oranda gözden kaçırdığı 2020'de NEJM'de kanıtlandı.",
+    "bagli_vaka_id": "bugunun-karanlik-odalari-veri-onyargisi"
+  },
+  {
+    "id": "onam-formu",
+    "nesne_adi": "Aydınlatılmış Onam Formu",
+    "gorunen_yuz": "Bugün her hastanın tıbbi işlem ve araştırma öncesi imzaladığı rutin belge.",
+    "gizli_fatura": "Kâğıttan bir bürokrasi değil; Nürnberg Doktorlar Davası (1947), Tuskegee ifşası (1972) ve Belmont Raporu'nun (1979) bedel ödenerek kazanılmış tarihsel mirasıdır.",
+    "bagli_vaka_id": "tuskegee-frengi-deneyi-1932"
+  },
+  {
+    "id": "yetim-ilac-flakonu",
+    "nesne_adi": "Yetim İlaç / Gen Tedavisi Flakonu",
+    "gorunen_yuz": "Nadir genetik hastalıklarda hayat kurtaran yüksek teknolojili modern tedavi.",
+    "gizli_fatura": "Tanımlı 6.000-7.000 nadir hastalığın yüzde 90'ından fazlası 'küçük pazar' sayıldığı için hâlâ tedavisizdir; geliştirilen yetim ilaçlar ise tekel fiyatlaması nedeniyle yoksul ve orta gelirli aileleri erişim krizine sürükler.",
+    "bagli_vaka_id": "nadir-hastaliklar-yetim-ilac-paradoksu"
+  }
+]

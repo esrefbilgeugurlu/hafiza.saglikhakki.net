@@ -1,0 +1,52 @@
+{
+  "ana_sayfa_scrollytelling": [
+    {
+      "sahne": 1,
+      "etiket": "OPENING QUESTION",
+      "baslik": "Medicine advanced for humanity. Who paid the unseen price?",
+      "metin": "Medical history is commonly told as a linear story of white-coated pioneers and triumphant breakthroughs. Yet stepping into the archives reveals another truth: behind many life-saving instruments, medicines, and ethical codes stand people whose consent was bypassed, whose names were erased, and whose bodies were treated as expendable."
+    },
+    {
+      "sahne": 2,
+      "etiket": "COLONIZING THE BODY",
+      "baslik": "Free citizen and slave. Male baseline and female body. Captive and state power.",
+      "metin": "From Hammurabi's stone tablets to 19th-century Alabama, from Ottoman birthing rooms to World War II prison camps, medicine never stood outside power. The politics of each era decided whose pain counted, whose body defined the 'standard human,' and who became an object of inquiry."
+    },
+    {
+      "sahne": 3,
+      "etiket": "GLOBAL TO LOCAL",
+      "baslik": "This is neither a distant past nor someone else's geography.",
+      "metin": "Anarcha in Alabama and the traditional Ottoman midwife dismissed as an 'ignorant hag'; Polish women prisoners at Ravensbrück and Ottoman WWI captives whose trauma was silenced; Henrietta Lacks in 1951 and today's pulse oximeter misreading darker skin all belong to a shared historical continuum."
+    },
+    {
+      "sahne": 4,
+      "etiket": "ARCHIVAL DISCIPLINE",
+      "baslik": "Every line rests on documentation; every claim carries a source.",
+      "metin": "This archive rejects sensationalism and unverified rumor. Every entry is anchored in primary records, legal transcripts, and peer-reviewed scholarship. Wherever archives fall silent, records are lost, or popular myth clashes with evidence, those limits are laid bare."
+    },
+    {
+      "sahne": 5,
+      "etiket": "INCLUSIVE MANIFESTO",
+      "baslik": "Not against medicine—standing with memory for a more just medicine.",
+      "metin": "Opening medicine's memory does not reject science or vaccines; it calls for science that moves forward without excluding, objectifying, or shifting hidden burdens onto the vulnerable. Patient rights, informed consent, and modern bioethics did not descend from above—they are the legacy of those who endured, testified, and resisted."
+    }
+  ],
+  "metodoloji_ilkeleri": [
+    {
+      "baslik": "Three-Tier Evidence Standard",
+      "aciklama": "Every case is verified through primary archives or legal texts, peer-reviewed scholarship, and documented historical press where relevant. Uncorroborated claims are excluded."
+    },
+    {
+      "baslik": "Epistemological Transparency (Myth vs. Archive)",
+      "aciklama": "Where primary sources are lost (Ancient Alexandria) or popular narratives diverge from archives (Seydibeşir POW claims, rumors of commercial Phase I trials in active war zones), explicit 'Uncertainty & Archival Limits' boxes clarify the record."
+    },
+    {
+      "baslik": "Refusing Trauma Pornography",
+      "aciklama": "No graphic photographs of medical violence or suffering are displayed. Visual storytelling relies on everyday medical objects, public-domain archival illustrations, and typographic 'Archival Silence' frames."
+    },
+    {
+      "baslik": "Pro-Science Critical Framework",
+      "aciklama": "This platform stands firmly with evidence-based medicine, vaccination, and ethical clinical research—working to make healthcare transparent, representative, and accessible to all."
+    }
+  ]
+}

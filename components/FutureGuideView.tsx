@@ -1,0 +1,169 @@
+"use client";
+
+import React from "react";
+import { CheckCircle2, Printer, ShieldCheck } from "lucide-react";
+import type { GelecekRehberVerisi, Locale } from "@/types/archive";
+import type { UiStrings } from "@/lib/archive-data";
+
+export function FutureGuideView({
+  data,
+  locale,
+  ui,
+}: {
+  data: GelecekRehberVerisi;
+  locale: Locale;
+  ui: UiStrings;
+}) {
+  return (
+    <div className="space-y-12">
+      {/* Manifesto Summary */}
+      <section className="print-hide-when-card rounded-md border-l-4 border-l-[var(--navy)] border border-[var(--border)] bg-[var(--surface)] p-6 sm:p-8">
+        <div className="font-mono-code text-xs font-semibold uppercase tracking-wider text-[var(--navy)]">
+          {locale === "tr"
+            ? "BİLİM YANLISI ELEŞTİREL ÇERÇEVE"
+            : "PRO-SCIENCE CRITICAL FRAMEWORK"}
+        </div>
+        <p className="mt-3 font-serif-display text-xl leading-relaxed text-[var(--ink)] sm:text-2xl">
+          {data.manifesto_ozet}
+        </p>
+      </section>
+
+      {/* Exploitation vs Exclusion Bridge */}
+      <section className="print-hide-when-card space-y-4">
+        <h2 className="font-serif-display text-2xl font-semibold text-[var(--ink)]">
+          {locale === "tr"
+            ? "Sömürü mü, Dışlanma mı? İkili Tarihsel Asimetri"
+            : "Exploitation or Exclusion? A Dual Historical Asymmetry"}
+        </h2>
+
+        <div className="grid gap-6 md:grid-cols-2">
+          {data.dislanma_vs_somuru_koprusu.map((item, idx) => (
+            <article
+              key={idx}
+              className="flex flex-col justify-between rounded-md border border-[var(--border)] bg-[var(--surface)] p-6"
+            >
+              <div>
+                <span className="font-mono-code text-xs font-semibold uppercase tracking-wider text-[var(--burgundy)]">
+                  0{idx + 1}
+                </span>
+                <h3 className="mt-2 font-serif-display text-xl font-semibold text-[var(--ink)]">
+                  {item.baslik}
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-[var(--ink)]/90">
+                  {item.aciklama}
+                </p>
+
+                <div className="mt-4 rounded border border-[var(--border)] bg-[var(--bg)] p-3.5 text-xs leading-relaxed">
+                  <span className="font-mono-code font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
+                    {locale === "tr" ? "Tarihsel Örnek: " : "Historical Pattern: "}
+                  </span>
+                  <span>{item.tarihsel_ornek}</span>
+                </div>
+              </div>
+
+              <div className="mt-4 rounded border border-[var(--green)]/35 bg-[var(--green)]/5 p-3.5 text-xs leading-relaxed">
+                <span className="font-mono-code font-semibold uppercase tracking-wider text-[var(--green)]">
+                  {locale === "tr"
+                    ? "Güncel Çözüm İlkesi: "
+                    : "Contemporary Principle: "}
+                </span>
+                <span>{item.guncel_cozum_ilkesi}</span>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      {/* 4-Stakeholder Agenda */}
+      <section className="print-hide-when-card space-y-4">
+        <h2 className="font-serif-display text-2xl font-semibold text-[var(--ink)]">
+          {locale === "tr"
+            ? "Çok Paydaşlı Adil Tıp Gündemi"
+            : "Multi-Stakeholder Equitable Healthcare Agenda"}
+        </h2>
+
+        <div className="grid gap-5 md:grid-cols-2">
+          {data.cok_paydasli_gundem.map((row, idx) => (
+            <article
+              key={idx}
+              className="rounded-md border border-[var(--border)] bg-[var(--surface)] p-6"
+            >
+              <div className="font-mono-code text-xs font-semibold uppercase tracking-wider text-[var(--navy)]">
+                {row.paydas}
+              </div>
+              <p className="mt-2.5 text-sm leading-relaxed text-[var(--ink)]">
+                {row.temel_sorumluluk}
+              </p>
+              <div className="mt-4 border-t border-[var(--border)] pt-3 text-xs leading-relaxed text-[var(--ink-muted)]">
+                <span className="font-mono-code font-semibold text-[var(--green)]">
+                  {locale === "tr" ? "Somut İyi Örnek: " : "Concrete Benchmark: "}
+                </span>
+                <span>{row.somut_iyi_ornek}</span>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      {/* Printable 5 Informed Consent Questions Card */}
+      <section className="print-only-card rounded-md border-2 border-[var(--navy)] bg-[var(--surface)] p-6 sm:p-8">
+        <div className="flex flex-wrap items-start justify-between gap-4 border-b border-[var(--border)] pb-5">
+          <div>
+            <div className="inline-flex items-center gap-2 font-mono-code text-xs font-semibold uppercase tracking-wider text-[var(--navy)]">
+              <ShieldCheck className="h-4 w-4" aria-hidden="true" />
+              <span>
+                {locale === "tr"
+                  ? "GENÇLER VE HASTALAR İÇİN CEP KARTI"
+                  : "POCKET GUIDE FOR YOUTH & PATIENTS"}
+              </span>
+            </div>
+            <h2 className="mt-2 font-serif-display text-2xl font-semibold text-[var(--ink)] sm:text-3xl">
+              {locale === "tr"
+                ? "Aydınlatılmış Onam İçin 5 Temel Soru"
+                : "5 Essential Questions for Informed Consent"}
+            </h2>
+            <p className="mt-1 font-mono-code text-xs text-[var(--ink-muted)]">
+              hafiza.saglikhakki.net · Sağlık Hakkı Derneği
+            </p>
+          </div>
+
+          <button
+            type="button"
+            onClick={() => window.print()}
+            className="no-print inline-flex items-center gap-2 rounded bg-[var(--navy-solid)] px-4 py-2 text-xs font-medium text-[#F5F2EB] transition-opacity hover:opacity-90"
+          >
+            <Printer className="h-4 w-4" aria-hidden="true" />
+            <span>{ui.labels.print_consent_card}</span>
+          </button>
+        </div>
+
+        <ol className="mt-6 space-y-4">
+          {data.gencler_icin_onam_rehberi.map((q) => (
+            <li
+              key={q.sira}
+              className="rounded border border-[var(--border)] bg-[var(--bg)] p-4"
+            >
+              <div className="flex items-start gap-3">
+                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[var(--navy-solid)] font-mono-code text-xs font-bold text-[#F5F2EB]">
+                  {q.sira}
+                </span>
+                <div>
+                  <h3 className="font-serif-display text-lg font-semibold leading-snug text-[var(--ink)]">
+                    {q.soru}
+                  </h3>
+                  <p className="mt-1.5 flex items-start gap-1.5 text-sm leading-relaxed text-[var(--ink-muted)]">
+                    <CheckCircle2
+                      className="mt-0.5 h-4 w-4 shrink-0 text-[var(--green)]"
+                      aria-hidden="true"
+                    />
+                    <span>{q.neden_onemli}</span>
+                  </p>
+                </div>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+    </div>
+  );
+}

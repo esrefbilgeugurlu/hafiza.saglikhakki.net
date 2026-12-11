@@ -1,0 +1,63 @@
+import React from "react";
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { buildLocaleMetadata } from "@/config/seo-next-metadata";
+import {
+  getEtikCizelge,
+  getUiStrings,
+  getVakalar,
+  isValidLocale,
+} from "@/lib/archive-data";
+import { EthicsTimeline } from "@/components/EthicsTimeline";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  if (!isValidLocale(locale)) return {};
+  return buildLocaleMetadata(locale, "/direnis", {
+    title: locale === "tr" ? "Direniş & Etik Çizelgesi" : "Resistance & Ethics Timeline",
+  });
+}
+
+export default async function DirenisPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  if (!isValidLocale(locale)) notFound();
+
+  const milestones = getEtikCizelge(locale);
+  const vakalar = getVakalar(locale);
+  const ui = getUiStrings(locale);
+
+  return (
+    <div className="space-y-8">
+      <header className="max-w-3xl space-y-3">
+        <span className="font-mono-code text-xs uppercase tracking-wider text-[var(--green)]">
+          {locale === "tr" ? "SERGİ ODASI 04 · 1947–2023" : "EXHIBITION GALLERY 04 · 1947–2023"}
+        </span>
+        <h1 className="font-serif-display text-3xl font-semibold tracking-tight text-[var(--ink)] sm:text-4xl">
+          {locale === "tr"
+            ? "Direniş, İfşa ve Biyoetik Dönüm Noktaları"
+            : "Resistance, Whistleblowing & Bioethical Milestones"}
+        </h1>
+        <p className="text-base leading-relaxed text-[var(--ink-muted)]">
+          {locale === "tr"
+            ? "Bugün sahip olduğumuz hasta hakları ve araştırma etiği kuralları kendiliğinden oluşmadı. Tanıklıklar, içeriden gelen hekim itirazları ve hasta örgütlenmeleriyle kazanılan 13 tarihsel dönüm noktasını inceleyin."
+            : "Modern patient rights and clinical research protections did not emerge automatically. Explore 13 historical milestones won through survivor testimony, internal physician dissent, and patient advocacy."}
+        </p>
+      </header>
+
+      <EthicsTimeline
+        milestones={milestones}
+        vakalar={vakalar}
+        locale={locale}
+        ui={ui}
+      />
+    </div>
+  );
+}

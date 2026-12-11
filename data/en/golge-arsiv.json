@@ -1,0 +1,149 @@
+{
+  "ismi_geri_verilenler": [
+    {
+      "id": "anarcha-betsey-lucy",
+      "isim": "Anarcha, Betsey, and Lucy",
+      "rol_etiketi": "Subject / Witness",
+      "donem": "1845–1849",
+      "cografya": "Alabama, USA",
+      "resmi_tarihin_golgesi": "For over a century, medical textbooks and monuments honored only surgeon J. Marion Sims as the 'Father of Modern Gynecology.'",
+      "geri_kazanilan_hafiza": "Subjected to repeated unanesthetized surgeries that produced fistula repair and the speculum—and caring for one another to survive—these three Black women are recognized by feminist historians today as the 'Mothers of Gynecology.'",
+      "bagli_vaka_id": "anarcha-betsey-lucy-1845"
+    },
+    {
+      "id": "dr-safiye-ali",
+      "isim": "Dr. Safiye Ali",
+      "rol_etiketi": "Resistance & Counter-Memory",
+      "donem": "1894–1952",
+      "cografya": "Istanbul, Turkey",
+      "resmi_tarihin_golgesi": "Istanbul's Faculty of Medicine barred female students, and male medical authorities resisted her practice even after graduation.",
+      "geri_kazanilan_hafiza": "Trained in Germany, she became Turkey's first licensed female physician in 1923. Through the Süt Damlası clinic for impoverished mothers and infants, she forged a lasting legacy uniting gender equality with social medicine.",
+      "bagli_vaka_id": "dr-safiye-ali-direnis-1923"
+    },
+    {
+      "id": "jadwiga-dzido",
+      "isim": "Jadwiga Dzido",
+      "rol_etiketi": "Subject / Witness",
+      "donem": "1918–1985",
+      "cografya": "Ravensbrück / Nuremberg, Germany",
+      "resmi_tarihin_golgesi": "SS physicians dehumanized the 74 Polish women subjected to experimental infections at Ravensbrück as 'Rabbits.'",
+      "geri_kazanilan_hafiza": "Permanently injured by a deliberately infected leg wound, Polish resistance member Jadwiga Dzido displayed her scars before the Nuremberg Doctors' Trial in 1946, helping establish the evidentiary foundation of the Nuremberg Code.",
+      "bagli_vaka_id": "ravensbruck-ve-birim-731"
+    },
+    {
+      "id": "henrietta-lacks",
+      "isim": "Henrietta Lacks",
+      "rol_etiketi": "Subject / Witness",
+      "donem": "1920–1951",
+      "cografya": "Baltimore, USA",
+      "resmi_tarihin_golgesi": "Biomedical literature referred to her cells solely by the code 'HeLa' for decades while her family remained unaware.",
+      "geri_kazanilan_hafiza": "Cells taken without consent during her cancer treatment powered breakthroughs from polio vaccines to oncology. Her family's decades-long advocacy transformed standards for biospecimen consent and genomic privacy.",
+      "bagli_vaka_id": "henrietta-lacks-ve-porto-riko-hapi"
+    },
+    {
+      "id": "frances-oldham-kelsey",
+      "isim": "Dr. Frances Oldham Kelsey",
+      "rol_etiketi": "Whistleblower / Ethical Dissent",
+      "donem": "1914–2015",
+      "cografya": "Washington, D.C., USA",
+      "resmi_tarihin_golgesi": "Intense commercial pressure demanded swift approval on the premise that thalidomide was already sold across Europe.",
+      "geri_kazanilan_hafiza": "As an FDA reviewer, she repeatedly blocked thalidomide for lacking rigorous pregnancy safety evidence, sparing thousands of U.S. infants from severe malformations and driving the 1962 drug safety overhaul.",
+      "bagli_vaka_id": "talidomid-ve-frances-kelsey-1957"
+    },
+    {
+      "id": "henry-k-beecher",
+      "isim": "Dr. Henry K. Beecher",
+      "rol_etiketi": "Whistleblower / Ethical Dissent",
+      "donem": "1904–1976",
+      "cografya": "Boston, USA",
+      "resmi_tarihin_golgesi": "After Nuremberg, many Western medical institutions assumed ethical abuses belonged solely to wartime regimes and neglected internal oversight.",
+      "geri_kazanilan_hafiza": "As a Harvard anesthesiologist, he exposed 22 unethical clinical studies by his own peers in the New England Journal of Medicine (1966), demonstrating medicine's capacity for internal self-correction and catalyzing independent ethics boards.",
+      "bagli_vaka_id": "willowbrook-ve-beecher-ifsasi-1956"
+    },
+    {
+      "id": "herman-shaw-ve-peter-buxtun",
+      "isim": "Herman Shaw and Peter Buxtun",
+      "rol_etiketi": "Whistleblower / Ethical Dissent",
+      "donem": "1972–1997",
+      "cografya": "Alabama / San Francisco, USA",
+      "resmi_tarihin_golgesi": "The U.S. Public Health Service published reports on the Tuskegee Study in medical journals for 40 years without institutional intervention.",
+      "geri_kazanilan_hafiza": "Whistleblower Peter Buxtun leaked the files to the press in 1972 to halt the study; survivor Herman Shaw stood at the 1997 formal Presidential apology to speak for the men whose trust had been betrayed.",
+      "bagli_vaka_id": "tuskegee-frengi-deneyi-1932"
+    },
+    {
+      "id": "malone-mukwende",
+      "isim": "Malone Mukwende",
+      "rol_etiketi": "Resistance & Counter-Memory",
+      "donem": "2020–Present",
+      "cografya": "London, United Kingdom",
+      "resmi_tarihin_golgesi": "Standard medical textbooks overwhelmingly depicted dermatological signs exclusively on light skin.",
+      "geri_kazanilan_hafiza": "As a second-year medical student, he authored the open-access handbook 'Mind the Gap,' documenting clinical signs on darker skin tones and catalyzing global reform in medical education.",
+      "bagli_vaka_id": "bugunun-karanlik-odalari-veri-onyargisi"
+    }
+  ],
+  "arsivsel_sessizlik": [
+    {
+      "id": "sessizlik-iskenderiye",
+      "cerceve_etiketi": "[ NAME UNRECORDED ]",
+      "donem_ve_yer": "Ancient Alexandria, c. 280 BCE",
+      "baslik": "Unnamed Prisoners from Alexandrian Royal Jails",
+      "adini_neden_bilmiyoruz": "History preserved the names of Herophilus and Erasistratus—pioneers of vascular and nervous anatomy—for over two millennia. Yet of the condemned prisoners reportedly handed over from royal jails for their studies, not a single personal name survived on papyrus.",
+      "kayit_turu": "Secondary Classical Transmission (Celsus, De Medicina)",
+      "bagli_vaka_id": "antik-cag-beden-hiyerarsisi"
+    },
+    {
+      "id": "sessizlik-osmanli-kadinlar",
+      "cerceve_etiketi": "[ CATEGORY: 'PROSTITUTE' / 'UNLICENSED MIDWIFE' ]",
+      "donem_ve_yer": "Istanbul and Anatolia, 1884–1921",
+      "baslik": "Unnamed Women in Ottoman Syphilis and Asylum Ledgers",
+      "adini_neden_bilmiyoruz": "Late-Ottoman sanitary and police records registered impoverished women subjected to mandatory examinations and marginalized traditional midwives not as individuals, but as administrative risk categories. Their voices survive mostly between the lines of petitions.",
+      "kayit_turu": "Ottoman State Archives (BOA) & Legislative Records",
+      "bagli_vaka_id": "osmanli-ebelik-ve-frengi-denetimi"
+    },
+    {
+      "id": "sessizlik-aktion-t4-ve-ojeni",
+      "cerceve_etiketi": "[ FILE SEALED — DEEMED 'UNWORTHY OF LIFE' ]",
+      "donem_ve_yer": "Germany, USA, and Sweden, 1927–1975",
+      "baslik": "Disabled and Impoverished Victims of Aktion T4 and Compulsory Sterilization",
+      "adini_neden_bilmiyoruz": "Twentieth-century eugenic boards reduced disabled individuals and poor women to lines of 'social burden' in administrative ledgers. Under Aktion T4, families received falsified death certificates; in democratic nations, sterilization files remained sealed for decades.",
+      "kayit_turu": "Court, State Commission & Archival Records (Friedlander, 1995; SOU 2000:20)",
+      "bagli_vaka_id": "kuresel-ojeni-ve-aktion-t4-1927"
+    },
+    {
+      "id": "sessizlik-birim-731",
+      "cerceve_etiketi": "[ NAME ERASED — NUMBER ONLY ]",
+      "donem_ve_yer": "Pingfang / Harbin, Manchuria, 1935–1945",
+      "baslik": "The 'Maruta' (Log) Numbers of Unit 731",
+      "adini_neden_bilmiyoruz": "Disguising the facility as a lumber mill, Imperial Japan's Unit 731 called its Chinese, Korean, and Russian captives maruta ('logs'). In August 1945, the camp was blown up, records burned, and its leaders granted immunity for biological data. This empty frame marks both atrocity and international impunity.",
+      "kayit_turu": "Post-War Investigation Records & Sheldon H. Harris Archive",
+      "bagli_vaka_id": "ravensbruck-ve-birim-731"
+    },
+    {
+      "id": "sessizlik-porto-riko",
+      "cerceve_etiketi": "[ NO AUTOPSY PERFORMED ]",
+      "donem_ve_yer": "Río Piedras, Puerto Rico, 1956",
+      "baslik": "Three Women Who Died During the Río Piedras Pill Trial",
+      "adini_neden_bilmiyoruz": "The deaths of three Puerto Rican women during the first oral contraceptive (Enovid) field trial were dismissed by investigators as unrelated without autopsies. In the early clinical reports of a landmark drug, these three women remained anonymous footnotes.",
+      "kayit_turu": "Field Trial Records & Laura Briggs (Reproducing Empire)",
+      "bagli_vaka_id": "henrietta-lacks-ve-porto-riko-hapi"
+    },
+    {
+      "id": "sessizlik-faz-1-gonullusu",
+      "cerceve_etiketi": "[ CODE: HEALTHY VOLUNTEER #042 ]",
+      "donem_ve_yer": "Contemporary Phase I Research Clinics, 21st Century",
+      "baslik": "Today's 'Professional Volunteer'",
+      "adini_neden_bilmiyoruz": "This individual legally signed an informed consent form, and confidentiality rightly shields their identity. Yet ethnographic research reveals that the quiet workforce of early toxicity trials in wealthy nations disproportionately consists of uninsured, economically precarious, and minority adults. Consent is free on paper; poverty narrows the choice.",
+      "kayit_turu": "Contemporary Sociological Literature (Fisher, 2020; Abadie, 2010)",
+      "bagli_vaka_id": "faz-1-profesyonel-gonulluler-ve-etik-ihraci"
+    },
+    {
+      "id": "sessizlik-pazar-disi-hastalar",
+      "cerceve_etiketi": "[ INSUFFICIENT COMMERCIAL MARKET ]",
+      "donem_ve_yer": "Global South & Rare Disease Registries, 21st Century",
+      "baslik": "'Off-Market' Patients of Neglected and Ultra-Rare Diseases",
+      "adini_neden_bilmiyoruz": "Millions living with neglected tropical diseases and patients with ultra-rare conditions lacking any clinical trials remain invisible on commercial R&D balance sheets. Many pass away without an accurate diagnosis, never entering national health registries.",
+      "kayit_turu": "Global R&D & Rare Disease Literature (Pedrique et al., 2013; Farooq et al., 2020)",
+      "bagli_vaka_id": "nadir-hastaliklar-yetim-ilac-paradoksu"
+    }
+  ]
+}

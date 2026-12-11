@@ -1,0 +1,52 @@
+{
+  "ana_sayfa_scrollytelling": [
+    {
+      "sahne": 1,
+      "etiket": "AÇILIŞ SORUSU",
+      "baslik": "Tıp hepimiz için gelişti. Peki bedelini kim ödedi?",
+      "metin": "Modern tıp tarihi genellikle beyaz önlüklü öncülerin ve parlak buluşların çizgisel hikâyesi olarak anlatılır. Oysa arşivlerin karanlık odalarına indiğimizde bambaşka bir gerçekle karşılaşırız: Bugün hayatımızı kurtaran pek çok cihazın, ilacın ve etik kuralın arkasında rızası alınmamış, adı kayıtlardan silinmiş ve 'gözden çıkarılabilir' sayılmış bedenler vardır."
+    },
+    {
+      "sahne": 2,
+      "etiket": "BEDENİN SÖMÜRGELEŞTİRİLMESİ",
+      "baslik": "Özgür yurttaş ile köle. Erkek normu ile kadın bedeni. Savaş esiri ile devlet aklı.",
+      "metin": "Hammurabi'nin taş tabletlerinden 19. yüzyıl Alabama'sına, Osmanlı'nın doğum odalarından 2. Dünya Savaşı'nın esir kamplarına kadar tıp, içinde doğduğu iktidar ilişkilerinden hiç bağımsız olmadı. Kimin acısının gerçek sayılacağına, kimin bedeninin 'standart insan' kabul edileceğine ve kimin yalnızca bir inceleme nesnesi olacağına çağın siyasi gücü karar verdi."
+    },
+    {
+      "sahne": 3,
+      "etiket": "KÜRESELDEN YERELE",
+      "baslik": "Bu hikâye yalnızca 'uzak bir geçmişin' ya da 'başka kıtaların' hikâyesi değil.",
+      "metin": "Alabama'daki Anarcha ile Osmanlı'da 'cahil acuze' diye dışlanan geleneksel ebe; Ravensbrück'teki Polonyalı kadın mahkûm ile 1. Dünya Savaşı esir kamplarında travması görmezden gelinen Osmanlı eri; 1951'deki Henrietta Lacks ile bugün koyu ten tonunu okumakta zorlanan nabız oksimetresi aynı tarihsel eksenin parçalarıdır."
+    },
+    {
+      "sahne": 4,
+      "etiket": "ARŞİV DİSİPLİNİ",
+      "baslik": "Her satır bir belgeye, her iddia bir kaynağa dayanır.",
+      "metin": "Bu platform sansasyonel öyküler ya da doğrulanmamış söylentiler üretmez. Her vaka birincil arşiv kayıtları, mahkeme tutanakları ve hakemli akademik literatürle sunulur. Arşivin sustuğu, belgelerin eksik kaldığı ya da popüler söylentinin gerçekle çeliştiği her yer okura açıkça gösterilir."
+    },
+    {
+      "sahne": 5,
+      "etiket": "KAPSAYICI MANİFESTO",
+      "baslik": "Bu sergi tıbba karşı değil; daha adil bir tıp için hafızanın yanındadır.",
+      "metin": "Tıbbın hafızasını açmak, bilimi ya da aşıyı reddetmek için değil; bilimin kimseyi dışlamadan, kimseyi nesneleştirmeden ve kimsenin omzuna gizli bir fatura yüklemeden ilerleyebilmesi içindir. Bugün sahip olduğumuz hasta hakları, aydınlatılmış onam formları ve etik kurallar gökten inmedi — direnenlerin, tanıklık edenlerin ve ses çıkaranların mirasıdır."
+    }
+  ],
+  "metodoloji_ilkeleri": [
+    {
+      "baslik": "Üç Katmanlı Kanıt Standardı",
+      "aciklama": "Platformdaki her vaka birincil arşiv/mahkeme/mevzuat kaydı, hakemli akademik literatür ve varsa doğrulanmış dönem basını ile eşleştirilir. Kaynağı doğrulanamayan hiçbir iddia metne alınmaz."
+    },
+    {
+      "baslik": "Epistemolojik Şeffaflık (Arşiv vs. Söylenti)",
+      "aciklama": "Birincil belgelerin kayıp olduğu Antik Çağ aktarımları (İskenderiye) veya popüler söylentilerin arşiv belgeleriyle çeliştiği vakalar (Seydibeşir, savaş bölgelerinde gizli Faz I deneyleri iddiası) 'Belirsizlik ve Sınır' kutularıyla açıkça işaretlenir."
+    },
+    {
+      "baslik": "Travma Pornosundan Kaçınma",
+      "aciklama": "Mağdurları dijital alanda yeniden nesneleştirecek tıbbi şiddet ve şok fotoğrafları kullanılmaz. Görsel anlatı nesneler, kamu malı çizimler, belge taramaları ve 'Arşivsel Sessizlik' boş çerçeveleri üzerinden kurulur."
+    },
+    {
+      "baslik": "Bilim Yanlısı Eleştirel Çerçeve",
+      "aciklama": "Bu arşiv modern tıbba, aşılara veya klinik araştırmalara karşı değil; sağlık biliminin tüm insanları kapsayacak biçimde etik, şeffaf ve adil işlemesi için oluşturulmuştur."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "manifesto_ozet": "Opening the memory of medicine is not an argument against science, vaccines, or clinical research. It is a shared commitment to ensuring that medical knowledge is produced and shared equitably—without excluding anyone or exploiting social and economic vulnerability.",
+  "dislanma_vs_somuru_koprusu": [
+    {
+      "baslik": "Historical and Economic Exploitation (Non-Consensual or Precarious Participation)",
+      "aciklama": "Marginalized groups—enslaved people, prisoners of war, disabled individuals, and low-income workers—bearing the highest risks in non-consensual or early-stage studies without sharing in the resulting benefits.",
+      "tarihsel_ornek": "Anarcha, Tuskegee, Ravensbrück, Guatemala, and contemporary serial Phase I enrollment driven by economic precarity.",
+      "guncel_cozum_ilkesi": "Independent ethics review, non-coercive participation safeguards, and enforceable post-trial access to proven treatments."
+    },
+    {
+      "baslik": "Data and Representational Exclusion (Omission from Standard Research)",
+      "aciklama": "The same historically marginalized populations—especially women, older adults, and non-European communities—being underrepresented in the standard clinical trials, textbooks, and datasets that determine dosing, diagnostics, and AI.",
+      "tarihsel_ornek": "1977–1993 exclusion of women from early trials (zolpidem), 78% European ancestry in GWAS biobanks, and pulse oximeter disparities.",
+      "guncel_cozum_ilkesi": "Mandatory clinical trial diversity action plans (FDORA 2022), inclusive medical curricula (Mind the Gap), and equity validation for devices and algorithms."
+    }
+  ],
+  "cok_paydasli_gundem": [
+    {
+      "paydas": "Public Authorities & Regulators",
+      "temel_sorumluluk": "Attach pricing transparency and equitable access conditions to publicly funded biomedical discoveries, and mandate representative validation for medical devices and clinical AI.",
+      "somut_iyi_ornek": "U.S. FDORA (2022) clinical trial diversity plans, EU joint pharmaceutical procurement, and comprehensive national rare-disease registries."
+    },
+    {
+      "paydas": "Academia & Medical Education",
+      "temel_sorumluluk": "Embed medical history and bioethics into core clinical curricula rather than electives, and standardize diverse skin tones and sex-sensitive clinical signs in teaching atlases.",
+      "somut_iyi_ornek": "Race-neutral eGFR (2021) and spirometry (2023) reforms, the open-access 'Mind the Gap' handbook, and NIH's 'All of Us' inclusive biobank."
+    },
+    {
+      "paydas": "Pharmaceutical & Health-Tech Ecosystem",
+      "temel_sorumluluk": "Partner with patient organizations early in trial design, and expand tiered pricing, voluntary licensing, and technology transfer across low- and middle-income countries.",
+      "somut_iyi_ornek": "ICH-GCP (1996) global quality baselines, Medicines Patent Pool (MPP) voluntary licenses, and DNDi public-private-civil R&D partnerships."
+    },
+    {
+      "paydas": "Civil Society, Patient Coalitions & Youth",
+      "temel_sorumluluk": "Keep historical memory active, strengthen public health literacy, counter unverified rumors with evidence, and keep patient rights and equitable access on the public agenda.",
+      "somut_iyi_ornek": "International rare-disease patient networks, youth memory fellowships, and open-access digital bioethics archives."
+    }
+  ],
+  "gencler_icin_onam_rehberi": [
+    {
+      "sira": 1,
+      "soru": "Is this procedure or intervention standard clinical care, or an investigational research study?",
+      "neden_onemli": "Knowing the boundary between routine therapy and experimental research is the bedrock of informed consent."
+    },
+    {
+      "sira": 2,
+      "soru": "What are the known risks, side effects, and my alternative options if I decline?",
+      "neden_onemli": "Genuine consent requires plain-language clarity not only on potential benefits, but equally on uncertainties and alternatives."
+    },
+    {
+      "sira": 3,
+      "soru": "Will my personal health data or biological samples (blood, tissue, genetic data) be stored or reused for future purposes?",
+      "neden_onemli": "A direct lesson from Henrietta Lacks's legacy, protecting bodily and data sovereignty in the era of biobanks and digital health."
+    },
+    {
+      "sira": 4,
+      "soru": "If I decline or withdraw midway, will my access to regular medical care be affected in any way?",
+      "neden_onemli": "From the Nuremberg Code to national Patient Rights laws, every ethical framework guarantees the right to withdraw without penalty."
+    },
+    {
+      "sira": 5,
+      "soru": "Has this study been approved by an independent ethics board, and what coverage applies in case of injury?",
+      "neden_onemli": "Independent ethical oversight and participant insurance are non-negotiable safety shields in modern clinical research."
+    }
+  ]
+}

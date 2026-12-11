@@ -1,0 +1,205 @@
+[
+  {
+    "id": "nurnberg-kodu-1947",
+    "yil": 1947,
+    "donem_etiketi": "1947",
+    "belge_adi": "The Nuremberg Code",
+    "kurum_veya_kaynak": "Nuremberg Military Tribunal (Doctors' Trial)",
+    "kategori": "International Ethics Code",
+    "tetikleyen_tarihsel_baglam": "Non-consensual human experiments in Nazi concentration camps—including Ravensbrück—and direct courtroom testimony by survivors such as Jadwiga Dzido.",
+    "temel_kazanim": "Established a ten-point international framework for human research ethics, declaring in Article 1 that voluntary informed consent is 'absolutely essential' and affirming the right to withdraw at any time.",
+    "sinirlilik_ve_guncel_gerilim": "Lacking immediate domestic statutory force, it was long dismissed by many Western researchers as relevant only to Nazi crimes, allowing studies like Tuskegee and Willowbrook to continue for decades.",
+    "bagli_vaka_idler": [
+      "ravensbruck-ve-birim-731"
+    ],
+    "referans": "Trials of War Criminals before the Nuernberg Military Tribunals under Control Council Law No. 10, Vol. 2 (1949), pp. 181–182"
+  },
+  {
+    "id": "kefauver-harris-1962",
+    "yil": 1962,
+    "donem_etiketi": "1962",
+    "belge_adi": "Kefauver-Harris Drug Amendments",
+    "kurum_veya_kaynak": "U.S. Congress & FDA",
+    "kategori": "Legislation / Regulation",
+    "tetikleyen_tarihsel_baglam": "The global thalidomide disaster and FDA reviewer Dr. Frances Oldham Kelsey's refusal to clear the drug without rigorous safety evidence.",
+    "temel_kazanim": "Required pharmaceutical manufacturers to prove both safety and efficacy through robust clinical evidence prior to marketing, mandating informed consent in investigational drug studies and adverse-event reporting.",
+    "sinirlilik_ve_guncel_gerilim": "As Western regulatory hurdles tightened, multinational clinical trials increasingly globalized into regions with lower costs and uneven regulatory capacity.",
+    "bagli_vaka_idler": [
+      "talidomid-ve-frances-kelsey-1957"
+    ],
+    "referans": "Drug Amendments of 1962 (Kefauver-Harris Amendments), Public Law 87-781, U.S. FDA History Archives"
+  },
+  {
+    "id": "helsinki-bildirgesi-1964",
+    "yil": 1964,
+    "donem_etiketi": "1964 (Continuously Revised)",
+    "belge_adi": "Declaration of Helsinki",
+    "kurum_veya_kaynak": "World Medical Association (WMA)",
+    "kategori": "International Ethics Code",
+    "tetikleyen_tarihsel_baglam": "The need to adapt Nuremberg principles to clinical research and protect vulnerable groups (children, institutionalized patients, low-income communities).",
+    "temel_kazanim": "Mandated independent ethics committee review, placed individual well-being above scientific or societal interests, and in modern revisions established post-trial access principles (Article 34).",
+    "sinirlilik_ve_guncel_gerilim": "Legal enforceability depends on national adoption; post-trial access to newly proven therapies remains frequently unrealized in resource-constrained settings.",
+    "bagli_vaka_idler": [
+      "willowbrook-ve-beecher-ifsasi-1956",
+      "faz-1-profesyonel-gonulluler-ve-etik-ihraci"
+    ],
+    "referans": "World Medical Association (WMA), Declaration of Helsinki – Ethical Principles for Medical Research Involving Human Subjects (1964 & current revisions)"
+  },
+  {
+    "id": "dsm-reformlari-1973-1980",
+    "yil": 1973,
+    "donem_etiketi": "1973–1980",
+    "belge_adi": "Psychiatric Diagnostic Reforms (DSM-II & DSM-III)",
+    "kurum_veya_kaynak": "American Psychiatric Association (APA)",
+    "kategori": "Clinical Standard Reform",
+    "tetikleyen_tarihsel_baglam": "Collective advocacy by feminist health movements and LGBTQ+ activists challenging psychiatric categories that pathologized gender nonconformity and resistance.",
+    "temel_kazanim": "Removed homosexuality from the diagnostic manual of mental disorders (1973) and retired the centuries-old stigmatizing diagnosis of 'hysteria / hysterical neurosis' in DSM-III (1980).",
+    "sinirlilik_ve_guncel_gerilim": "Despite formal removal, gendered dismissal of women's chronic pain as 'psychosomatic' has not fully vanished from clinical practice.",
+    "bagli_vaka_idler": [
+      "itaatsizligin-tibbilesmesi-1851"
+    ],
+    "referans": "American Psychiatric Association, DSM-II 7th Printing Decision (1973) & DSM-III (1980)"
+  },
+  {
+    "id": "belmont-raporu-1979",
+    "yil": 1979,
+    "donem_etiketi": "1974–1979",
+    "belge_adi": "National Research Act & The Belmont Report",
+    "kurum_veya_kaynak": "U.S. National Commission for the Protection of Human Subjects",
+    "kategori": "International Ethics Code",
+    "tetikleyen_tarihsel_baglam": "Peter Buxtun's 1972 Tuskegee whistleblowing, Dr. Henry Beecher's 1966 NEJM exposé of 22 unethical studies, and U.S. Senate hearings.",
+    "temel_kazanim": "Mandated Institutional Review Boards (IRBs) in 1974 and articulated the three pillars of modern bioethics in 1979: Respect for Persons, Beneficence, and Justice (fair distribution of research burdens and benefits).",
+    "sinirlilik_ve_guncel_gerilim": "Despite formal endorsement of the Justice principle, economically vulnerable populations continue to shoulder a disproportionate share of early-phase Phase I toxicity testing.",
+    "bagli_vaka_idler": [
+      "tuskegee-frengi-deneyi-1932",
+      "willowbrook-ve-beecher-ifsasi-1956",
+      "faz-1-profesyonel-gonulluler-ve-etik-ihraci"
+    ],
+    "referans": "National Research Act (1974); The Belmont Report (April 18, 1979)"
+  },
+  {
+    "id": "yetim-ilac-yasasi-1983-2000",
+    "yil": 1983,
+    "donem_etiketi": "1983 (U.S.) / 2000 (EU)",
+    "belge_adi": "Orphan Drug Legislation (U.S. Orphan Drug Act & EU Reg. 141/2000)",
+    "kurum_veya_kaynak": "U.S. Congress & European Parliament",
+    "kategori": "Legislation / Regulation",
+    "tetikleyen_tarihsel_baglam": "Grassroots advocacy by rare-disease patients and family coalitions (such as NORD) confronting commercial neglect of small-market conditions.",
+    "temel_kazanim": "Introduced tax credits, regulatory guidance, and market exclusivity (7 years in the U.S., 10 years in the EU), spurring hundreds of life-changing rare-disease therapies.",
+    "sinirlilik_ve_guncel_gerilim": "The 'orphan drug paradox': market exclusivity enabled multi-million-dollar pricing that strains public healthcare systems, while over 90% of rare diseases remain without approved treatments.",
+    "bagli_vaka_idler": [
+      "nadir-hastaliklar-yetim-ilac-paradoksu"
+    ],
+    "referans": "U.S. Orphan Drug Act (Public Law 97-414, 1983); Regulation (EC) No 141/2000"
+  },
+  {
+    "id": "nih-revitalization-act-1993",
+    "yil": 1993,
+    "donem_etiketi": "1993",
+    "belge_adi": "NIH Revitalization Act (Mandatory Clinical Trial Inclusion)",
+    "kurum_veya_kaynak": "U.S. Congress & National Institutes of Health (NIH)",
+    "kategori": "Legislation / Regulation",
+    "tetikleyen_tarihsel_baglam": "Decades of dosing and diagnostic blind spots caused by the systematic exclusion of women of childbearing potential and racial minorities from clinical trials.",
+    "temel_kazanim": "Legally mandated the inclusion of women and minority groups in NIH-funded clinical research along with subgroup outcome analyses.",
+    "sinirlilik_ve_guncel_gerilim": "Directly bound federal grants rather than all private trials; correcting legacy male-calibrated dosing (such as zolpidem in 2013) took decades, and genomic databases remain heavily Eurocentric.",
+    "bagli_vaka_idler": [
+      "ilac-dozlari-genetik-ve-klinik-formuller",
+      "bugunun-karanlik-odalari-veri-onyargisi"
+    ],
+    "referans": "National Institutes of Health Revitalization Act of 1993 (Public Law 103-43)"
+  },
+  {
+    "id": "ich-gcp-1996",
+    "yil": 1996,
+    "donem_etiketi": "1996 (Continuously Revised)",
+    "belge_adi": "Good Clinical Practice Guideline (ICH-GCP)",
+    "kurum_veya_kaynak": "International Council for Harmonisation (Regulators & Industry)",
+    "kategori": "Global Research Ethics",
+    "tetikleyen_tarihsel_baglam": "The globalization of clinical trials required harmonized international standards for participant safety, informed consent, and data integrity.",
+    "temel_kazanim": "Established a shared global quality and ethical baseline for designing, auditing, ethics-reviewing, and transparently reporting human clinical trials.",
+    "sinirlilik_ve_guncel_gerilim": "While robust on technical compliance and data integrity, GCP alone cannot resolve upstream socioeconomic vulnerability or downstream post-trial drug affordability.",
+    "bagli_vaka_idler": [
+      "faz-1-profesyonel-gonulluler-ve-etik-ihraci"
+    ],
+    "referans": "International Council for Harmonisation (ICH), Guideline for Good Clinical Practice E6 (1996; E6(R2)/E6(R3) revisions)"
+  },
+  {
+    "id": "turkiye-hasta-haklari-yonetmeligi-1998",
+    "yil": 1998,
+    "donem_etiketi": "1998",
+    "belge_adi": "Turkey's Patient Rights Regulation",
+    "kurum_veya_kaynak": "Ministry of Health of the Republic of Turkey",
+    "kategori": "National Law / Patient Rights",
+    "tetikleyen_tarihsel_baglam": "Moving beyond historically paternalistic clinical hierarchies and aligning Turkish healthcare law with international patient-rights declarations (Lisbon 1981, Amsterdam 1994).",
+    "temel_kazanim": "Codified patients' rights to medical information, informed consent prior to interventions, refusal of treatment, privacy, and strict protection against non-consensual medical research.",
+    "sinirlilik_ve_guncel_gerilim": "High patient volume, brief consultation times, and disparities in health literacy can reduce informed consent in practice from genuine dialogue to a rushed signature.",
+    "bagli_vaka_idler": [
+      "osmanli-ebelik-ve-frengi-denetimi",
+      "toptasi-bimarhanesi-1873",
+      "erzurum-tifus-etigi-tartismasi-1915"
+    ],
+    "referans": "Hasta Hakları Yönetmeliği, Official Gazette of the Republic of Turkey, August 1, 1998, No. 23420 (as amended)"
+  },
+  {
+    "id": "guatemala-resmi-ozur-ve-pcsbi-2010",
+    "yil": 2010,
+    "donem_etiketi": "2010–2011",
+    "belge_adi": "Guatemala Experiments Apology & 'Ethically Impossible' Report",
+    "kurum_veya_kaynak": "U.S. Administration & Presidential Bioethics Commission (PCSBI)",
+    "kategori": "Global Research Ethics",
+    "tetikleyen_tarihsel_baglam": "Historian Susan Reverby's 2010 archival discovery of the 1946–1948 non-consensual STD inoculation experiments in Guatemala.",
+    "temel_kazanim": "Marked a rare state acknowledgment and formal apology for cross-border medical human-rights violations, accompanied by comprehensive recommendations to strengthen global research safeguards.",
+    "sinirlilik_ve_guncel_gerilim": "While powerful as historical reckoning, civil compensation lawsuits filed by survivors and descendants encountered sovereign immunity barriers.",
+    "bagli_vaka_idler": [
+      "guatemala-frengi-deneyleri-1946"
+    ],
+    "referans": "PCSBI, 'Ethically Impossible': STD Research in Guatemala from 1946 to 1948 (2011)"
+  },
+  {
+    "id": "hela-genom-anlasmasi-2013",
+    "yil": 2013,
+    "donem_etiketi": "2013",
+    "belge_adi": "HeLa Genome Data Access Agreement",
+    "kurum_veya_kaynak": "U.S. National Institutes of Health (NIH) & the Lacks Family",
+    "kategori": "Global Research Ethics",
+    "tetikleyen_tarihsel_baglam": "Ethical outcry following the 2013 public release of the full HeLa cell genome without informing or consulting Henrietta Lacks's living relatives.",
+    "temel_kazanim": "Granted two Lacks family representatives voting seats on the NIH working group reviewing HeLa genome access requests and required formal acknowledgment of Henrietta Lacks in resulting publications.",
+    "sinirlilik_ve_guncel_gerilim": "Applies specifically to NIH-controlled HeLa genomic data and does not establish a universal legal or benefit-sharing mechanism for historical biospecimens.",
+    "bagli_vaka_idler": [
+      "henrietta-lacks-ve-porto-riko-hapi"
+    ],
+    "referans": "K. L. Hudson & F. S. Collins, 'Biospecimen policy: Family matters', Nature, 500, 2013, 141–142"
+  },
+  {
+    "id": "trust-kodu-2018",
+    "yil": 2018,
+    "donem_etiketi": "2018",
+    "belge_adi": "TRUST Global Code of Conduct (Countering Ethics Dumping)",
+    "kurum_veya_kaynak": "EU Horizon 2020 TRUST Consortium",
+    "kategori": "Global Research Ethics",
+    "tetikleyen_tarihsel_baglam": "Exporting research practices to low-income settings that would be rejected by ethics boards in high-income countries ('ethics dumping') and excluding local communities from benefits.",
+    "temel_kazanim": "Established 23 binding principles anchored in Fairness, Respect, Care, and Honesty for research in resource-poor settings, adopted as a reference code by the European Commission.",
+    "sinirlilik_ve_guncel_gerilim": "Strong leverage in publicly funded European research, but limited binding enforcement across private multinational contract research networks.",
+    "bagli_vaka_idler": [
+      "faz-1-profesyonel-gonulluler-ve-etik-ihraci",
+      "10-90-acigi-ve-asi-adaletsizligi"
+    ],
+    "referans": "TRUST Global Code of Conduct for Research in Resource-Poor Settings (2018)"
+  },
+  {
+    "id": "irksal-katsayilarin-kaldirilmasi-2021-2023",
+    "yil": 2021,
+    "donem_etiketi": "2021 & 2023",
+    "belge_adi": "Removal of Race Adjustments from Clinical Formulas (eGFR & Spirometry)",
+    "kurum_veya_kaynak": "NKF-ASN Task Force (2021) & American Thoracic Society – ATS (2023)",
+    "kategori": "Clinical Standard Reform",
+    "tetikleyen_tarihsel_baglam": "Research led by medical students, clinicians, and epidemiologists proving that legacy race coefficients delayed kidney transplant listing and pulmonary care for Black patients.",
+    "temel_kazanim": "Formally retired race-based adjustment factors from estimated glomerular filtration rate (eGFR, 2021) and pulmonary spirometry reference standards (2023), transitioning to race-neutral equations.",
+    "sinirlilik_ve_guncel_gerilim": "Addressing embedded bias in hardware calibration (pulse oximeters) and clinical AI algorithms remains an active regulatory frontier.",
+    "bagli_vaka_idler": [
+      "ilac-dozlari-genetik-ve-klinik-formuller",
+      "bugunun-karanlik-odalari-veri-onyargisi"
+    ],
+    "referans": "C. Delgado et al. (NKF-ASN Task Force), AJKD/JASN (2021); N. R. Bhakta et al. (ATS Official Statement), AJRCCM (2023)"
+  }
+]

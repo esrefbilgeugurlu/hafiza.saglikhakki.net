@@ -1,0 +1,205 @@
+[
+  {
+    "id": "nurnberg-kodu-1947",
+    "yil": 1947,
+    "donem_etiketi": "1947",
+    "belge_adi": "Nürnberg Kodu",
+    "kurum_veya_kaynak": "Nürnberg Askeri Mahkemesi (Doktorlar Davası)",
+    "kategori": "Uluslararası Etik Kod",
+    "tetikleyen_tarihsel_baglam": "2. Dünya Savaşı'nda Nazi toplama kamplarında —Ravensbrück kadın kampı dahil— yürütülen rıza dışı insan deneyleri ve sağ kalan mahkûmların (Jadwiga Dzido gibi) mahkeme tanıklıkları.",
+    "temel_kazanim": "10 maddelik uluslararası araştırma etiği çerçevesini kurdu. 1. maddesiyle 'insan deneğinin gönüllü ve aydınlatılmış rızasının mutlak şart olduğunu' ve deneğin deneyi istediği an sonlandırma hakkını kayda geçirdi.",
+    "sinirlilik_ve_guncel_gerilim": "Doğrudan bağlayıcı bir ulusal yasa olmadığı için ABD ve Avrupa'daki pek çok araştırmacı tarafından 'yalnızca Nazi suçları için geçerli' görüldü; Tuskegee ve Willowbrook gibi etik dışı çalışmalar on yıllar boyunca devam etti.",
+    "bagli_vaka_idler": [
+      "ravensbruck-ve-birim-731"
+    ],
+    "referans": "Trials of War Criminals before the Nuernberg Military Tribunals under Control Council Law No. 10, Vol. 2 (1949), pp. 181-182"
+  },
+  {
+    "id": "kefauver-harris-1962",
+    "yil": 1962,
+    "donem_etiketi": "1962",
+    "belge_adi": "Kefauver-Harris İlaç Güvenliği Değişikliği",
+    "kurum_veya_kaynak": "ABD Kongresi ve FDA",
+    "kategori": "Yasal Düzenleme / Mevzuat",
+    "tetikleyen_tarihsel_baglam": "Talidomid faciası ve FDA inceleme uzmanı Dr. Frances Oldham Kelsey'nin ticari baskılara direnerek ilacın ABD onayını engellemesi.",
+    "temel_kazanim": "İlaç şirketlerine bir ürünü piyasaya sürmeden önce yalnızca güvenliğini değil, bilimsel kanıtlarla etkinliğini de kanıtlama yükümlülüğü getirdi; deneysel ilaçlarda hasta onamını ve yan etki bildirimini zorunlu kıldı.",
+    "sinirlilik_ve_guncel_gerilim": "Batı'da ruhsatlandırma denetimleri sıkılaştıkça, çokuluslu ilaç şirketleri ilerleyen on yıllarda klinik deneyleri denetimin daha zayıf ve maliyetin daha düşük olduğu Küresel Güney ülkelerine kaydırmaya başladı.",
+    "bagli_vaka_idler": [
+      "talidomid-ve-frances-kelsey-1957"
+    ],
+    "referans": "Drug Amendments of 1962 (Kefauver-Harris Amendments), Public Law 87-781, U.S. FDA History Archives"
+  },
+  {
+    "id": "helsinki-bildirgesi-1964",
+    "yil": 1964,
+    "donem_etiketi": "1964 (Sürekli Güncellenen)",
+    "belge_adi": "Helsinki Bildirgesi",
+    "kurum_veya_kaynak": "Dünya Tabipler Birliği (WMA)",
+    "kategori": "Uluslararası Etik Kod",
+    "tetikleyen_tarihsel_baglam": "Nürnberg ilkelerinin klinik tıp pratiğine ve tedavi amaçlı araştırmalara uyarlanması ihtiyacı ile kırılgan grupların (çocuklar, engelliler, yoksullar) korunması zorunluluğu.",
+    "temel_kazanim": "Araştırma protokollerinin bağımsız etik kurullarca onaylanmasını, bireyin esenliğinin bilim ve toplum çıkarının üstünde tutulmasını ve güncel revizyonlarda deney sonrası etkili tedaviye erişim ilkesini (Madde 34) tanımladı.",
+    "sinirlilik_ve_guncel_gerilim": "Hukuki yaptırım gücü ulusal mevzuatlara entegrasyonuna bağlıdır; özellikle düşük gelirli ülkelerde yürütülen Faz III çalışmalarında 'deney sonrası erişim' maddesi pratikte sıkça ihlal edilmektedir.",
+    "bagli_vaka_idler": [
+      "willowbrook-ve-beecher-ifsasi-1956",
+      "faz-1-profesyonel-gonulluler-ve-etik-ihraci"
+    ],
+    "referans": "World Medical Association (WMA), Declaration of Helsinki – Ethical Principles for Medical Research Involving Human Subjects (1964 ve güncel revizyonlar)"
+  },
+  {
+    "id": "dsm-reformlari-1973-1980",
+    "yil": 1973,
+    "donem_etiketi": "1973–1980",
+    "belge_adi": "Psikiyatrik Tanı Reformları (DSM-II ve DSM-III Değişiklikleri)",
+    "kurum_veya_kaynak": "Amerikan Psikiyatri Birliği (APA)",
+    "kategori": "Klinik Standart Reformu",
+    "tetikleyen_tarihsel_baglam": "Feminist sağlık hareketinin ve LGBTQ+ aktivistlerinin, toplumsal norm dışılığını ve itaatsizliği psikiyatrik hastalık olarak kodlayan tanı sistemine karşı yürüttüğü kolektif mücadele.",
+    "temel_kazanim": "1973'te eşcinsellik ruhsal bozukluk listesinden (DSM-II) çıkarıldı; 1980'de yayımlanan DSM-III ile yüzyıllardır kadınları damgalamak için kullanılan 'histeri / histerik nevroz' kategorisi tanı sınıflamasından kaldırıldı.",
+    "sinirlilik_ve_guncel_gerilim": "Resmi tanı kitaplarından silinmesine karşın kadınların kronik ağrı ve bedensel şikâyetlerinin 'psikosomatik' veya 'abartılı' diye küçümsenmesi klinik pratikte bütünüyle ortadan kalkmamıştır.",
+    "bagli_vaka_idler": [
+      "itaatsizligin-tibbilesmesi-1851"
+    ],
+    "referans": "American Psychiatric Association, DSM-II 7th Printing Decision (1973) & DSM-III (1980)"
+  },
+  {
+    "id": "belmont-raporu-1979",
+    "yil": 1979,
+    "donem_etiketi": "1974–1979",
+    "belge_adi": "Ulusal Araştırma Yasası ve Belmont Raporu",
+    "kurum_veya_kaynak": "ABD Biyomedikal ve Davranışsal Araştırma Deneklerini Koruma Ulusal Komisyonu",
+    "kategori": "Uluslararası Etik Kod",
+    "tetikleyen_tarihsel_baglam": "Peter Buxtun'un 1972'de Tuskegee Frengi Deneyi'ni basına ifşa etmesi, Henry Beecher'ın 1966'da Willowbrook dahil 22 etik dışı çalışmayı yayımlaması ve ABD Senatosu soruşturmaları.",
+    "temel_kazanim": "1974'te Kurumsal Etik Kurulları (IRB) zorunlu hale getirdi; 1979 Belmont Raporu ile modern biyoetiğin üç temel ilkesini belirledi: Kişiye Saygı (özerklik ve onam), Yararlılık (zarar vermeme) ve Adalet (araştırmanın yükü ile faydasının adil dağılımı).",
+    "sinirlilik_ve_guncel_gerilim": "Adalet ilkesi yazılı olarak kabul edilmesine karşın, yüksek gelirli ülkelerdeki Faz I deneylerinde ekonomik çaresizlik içindeki yoksul ve azınlık bireylerin orantısız biçimde yük üstlenmesi (profesyonel gönüllülük) sürmektedir.",
+    "bagli_vaka_idler": [
+      "tuskegee-frengi-deneyi-1932",
+      "willowbrook-ve-beecher-ifsasi-1956",
+      "faz-1-profesyonel-gonulluler-ve-etik-ihraci"
+    ],
+    "referans": "National Research Act (1974); The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research (18 Nisan 1979)"
+  },
+  {
+    "id": "yetim-ilac-yasasi-1983-2000",
+    "yil": 1983,
+    "donem_etiketi": "1983 (ABD) / 2000 (AB)",
+    "belge_adi": "Yetim İlaç Düzenlemeleri (Orphan Drug Act ve AB 141/2000)",
+    "kurum_veya_kaynak": "ABD Kongresi ve Avrupa Parlamentosu",
+    "kategori": "Yasal Düzenleme / Mevzuat",
+    "tetikleyen_tarihsel_baglam": "Ticari kârlılığı düşük görüldüğü için ilaç şirketlerince terk edilen nadir hastalık hastalarının ve aile örgütlerinin (NORD gibi) yoğun kamuoyu baskısı.",
+    "temel_kazanim": "Nadir hastalıklara yönelik ilaç geliştiren kurumlara vergi indirimleri, klinik danışmanlık ve pazar münhasırlığı (ABD'de 7 yıl, AB'de 10 yıl) tanıyarak yüzlerce yeni nadir hastalık tedavisinin geliştirilmesini sağladı.",
+    "sinirlilik_ve_guncel_gerilim": "'Yetim ilaç paradoksu': Pazar tekeli, gen tedavileri ve biyolojik ilaçların milyon dolarlık fiyatlara çıkmasına yol açtı; tanımlı nadir hastalıkların yüzde 90'ından fazlasında hâlâ onaylı tedavi bulunmuyor ve fonlar sosyoekonomik/ırksal olarak eşitsiz dağılıyor.",
+    "bagli_vaka_idler": [
+      "nadir-hastaliklar-yetim-ilac-paradoksu"
+    ],
+    "referans": "U.S. Orphan Drug Act (Public Law 97-414, 1983); Regulation (EC) No 141/2000 of the European Parliament and of the Council"
+  },
+  {
+    "id": "nih-revitalization-act-1993",
+    "yil": 1993,
+    "donem_etiketi": "1993",
+    "belge_adi": "NIH Yeniden Canlandırma Yasası (Klinik Araştırmalarda Temsil Zorunluluğu)",
+    "kurum_veya_kaynak": "ABD Kongresi ve Ulusal Sağlık Enstitüleri (NIH)",
+    "kategori": "Yasal Düzenleme / Mevzuat",
+    "tetikleyen_tarihsel_baglam": "1977 FDA kılavuzu sonrasında doğurganlık çağındaki kadınların ve etnik azınlıkların klinik araştırmalardan sistematik biçimde dışlanması sonucu ortaya çıkan tanı ve dozaj eşitsizlikleri.",
+    "temel_kazanim": "NIH tarafından fonlanan tüm klinik çalışmalara kadınların ve azınlık gruplarının dahil edilmesini ve sonuçların cinsiyet/grup bazında alt analizlerinin yapılmasını yasal zorunluluk haline getirdi.",
+    "sinirlilik_ve_guncel_gerilim": "Yalnızca federal fonlu araştırmaları doğrudan bağladı; 1993 öncesinde erkek fizyolojisine göre dozlanan ilaçların (örneğin Zolpidem'in 2013'teki doz indirimi) düzeltilmesi on yıllar aldı ve genetik veritabanlarındaki (GWAS) Avrupa ağırlığı henüz kapanmadı.",
+    "bagli_vaka_idler": [
+      "ilac-dozlari-genetik-ve-klinik-formuller",
+      "bugunun-karanlik-odalari-veri-onyargisi"
+    ],
+    "referans": "National Institutes of Health Revitalization Act of 1993 (Public Law 103-43)"
+  },
+  {
+    "id": "ich-gcp-1996",
+    "yil": 1996,
+    "donem_etiketi": "1996 (Sürekli Güncellenen)",
+    "belge_adi": "İyi Klinik Uygulamalar Kılavuzu (ICH-GCP)",
+    "kurum_veya_kaynak": "Uluslararası Uyum Konseyi (ICH – Düzenleyici Otoriteler ve İlaç Endüstrisi)",
+    "kategori": "Küresel Araştırma Etiği",
+    "tetikleyen_tarihsel_baglam": "Klinik araştırmaların küreselleşmesiyle birlikte farklı ülkelerde hasta güvenliği, aydınlatılmış onam ve veri bütünlüğü standartlarının ortaklaştırılması ihtiyacı.",
+    "temel_kazanim": "Dünya genelinde yeni ilaç ve tedavi araştırmalarının tasarlanması, bağımsız etik kurullarca denetlenmesi, gönüllü haklarının korunması ve şeffaf raporlanması için uluslararası ortak kalite ve etik standardı kurdu.",
+    "sinirlilik_ve_guncel_gerilim": "Teknik protokol ve veri güvenliğini güçlü biçimde güvenceye almasına karşın, sosyoekonomik kırılganlık (profesyonel gönüllülük) veya deney sonrası ilaca erişim gibi yapısal adalet sorunlarını tek başına çözememektedir.",
+    "bagli_vaka_idler": [
+      "faz-1-profesyonel-gonulluler-ve-etik-ihraci"
+    ],
+    "referans": "International Council for Harmonisation (ICH), Guideline for Good Clinical Practice E6 (1996 ve E6(R2)/E6(R3) revizyonları)"
+  },
+  {
+    "id": "turkiye-hasta-haklari-yonetmeligi-1998",
+    "yil": 1998,
+    "donem_etiketi": "1998",
+    "belge_adi": "Türkiye Hasta Hakları Yönetmeliği",
+    "kurum_veya_kaynak": "T.C. Sağlık Bakanlığı",
+    "kategori": "Yerel Mevzuat / Hasta Hakları",
+    "tetikleyen_tarihsel_baglam": "Osmanlı'dan Cumhuriyet'e paternalist hekim-hasta ilişkisinin, kapatılma pratiklerinin ve rıza dışı tıbbi müdahale tartışmalarının aşılması ile uluslararası hasta hakları bildirgelerine (Lizbon 1981, Amsterdam 1994) uyum süreci.",
+    "temel_kazanim": "Hastanın bilgi isteme, tıbbi müdahale öncesi aydınlatılmış rıza verme, tedaviyi reddetme, mahremiyet ve 'rızası olmadan hiçbir tıbbi araştırmaya konu edilememe' haklarını Türkiye hukukunda açıkça düzenledi.",
+    "sinirlilik_ve_guncel_gerilim": "Aşırı hasta yoğunluğu, kısa muayene süreleri ve sağlık okuryazarlığı eşitsizlikleri nedeniyle aydınlatılmış onam sahada zaman zaman gerçek bir diyalog yerine rutin bir imza prosedürüne indirgenebilmektedir.",
+    "bagli_vaka_idler": [
+      "osmanli-ebelik-ve-frengi-denetimi",
+      "toptasi-bimarhanesi-1873",
+      "erzurum-tifus-etigi-tartismasi-1915"
+    ],
+    "referans": "Hasta Hakları Yönetmeliği, T.C. Resmî Gazete, Tarih: 01.08.1998, Sayı: 23420 (ve güncel değişiklikler)"
+  },
+  {
+    "id": "guatemala-resmi-ozur-ve-pcsbi-2010",
+    "yil": 2010,
+    "donem_etiketi": "2010–2011",
+    "belge_adi": "Guatemala Deneyleri Resmi Özrü ve 'Ethically Impossible' Raporu",
+    "kurum_veya_kaynak": "ABD Yönetimi ve Başkanlık Biyoetik Konuları Çalışma Komisyonu (PCSBI)",
+    "kategori": "Küresel Araştırma Etiği",
+    "tetikleyen_tarihsel_baglam": "1946–1948 arasında Guatemala'da yürütülen rıza dışı frengi deneylerinin 2010 yılında tarihçi Susan Reverby tarafından arşivlerden ortaya çıkarılması.",
+    "temel_kazanim": "Bir devletin kendi arşivindeki sınır ötesi tıbbi insan hakları ihlalini resmen kabul ederek özür dilemesi ve uluslararası fonlu araştırmalarda yerel topluluk korumasını güçlendiren kapsamlı reform önerilerinin yayımlanması.",
+    "sinirlilik_ve_guncel_gerilim": "Tarihsel yüzleşme ve özür güçlü bir hafıza adımı olsa da hayatta kalanlar ve aileleri için açılan hukuki tazminat süreçleri egemen dokunulmazlık engellerine takılmıştır.",
+    "bagli_vaka_idler": [
+      "guatemala-frengi-deneyleri-1946"
+    ],
+    "referans": "PCSBI, 'Ethically Impossible': STD Research in Guatemala from 1946 to 1948 (2011)"
+  },
+  {
+    "id": "hela-genom-anlasmasi-2013",
+    "yil": 2013,
+    "donem_etiketi": "2013",
+    "belge_adi": "HeLa Genom Veri Erişim Anlaşması",
+    "kurum_veya_kaynak": "ABD Ulusal Sağlık Enstitüleri (NIH) ve Lacks Ailesi",
+    "kategori": "Küresel Araştırma Etiği",
+    "tetikleyen_tarihsel_baglam": "1951'de Henrietta Lacks'ten izinsiz alınan hücrelerin tam genom dizisinin 2013'te ailesinin izni ve haberi olmadan kamuya açık biçimde yayımlanmasının yarattığı etik tepki.",
+    "temel_kazanim": "Lacks ailesinin iki temsilcisinin, HeLa genom verilerine erişim başvurularını onaylayan NIH çalışma grubunda doğrudan söz hakkına sahip olması ve bilimsel yayınlarda Henrietta Lacks'e açık teşekkür edilmesi kararlaştırıldı.",
+    "sinirlilik_ve_guncel_gerilim": "Anlaşma yalnızca NIH kontrolündeki HeLa genom verileri için geçerlidir; geçmişte izinsiz alınmış diğer biyolojik materyaller veya ticari kâr paylaşımı için evrensel bir hukuki tazminat mekanizması kurmaz.",
+    "bagli_vaka_idler": [
+      "henrietta-lacks-ve-porto-riko-hapi"
+    ],
+    "referans": "K. L. Hudson & F. S. Collins, 'Biospecimen policy: Family matters', Nature, 500, 2013, 141-142"
+  },
+  {
+    "id": "trust-kodu-2018",
+    "yil": 2018,
+    "donem_etiketi": "2018",
+    "belge_adi": "TRUST Küresel Davranış Kodu (Ethics Dumping Karşıtı Çerçeve)",
+    "kurum_veya_kaynak": "Avrupa Birliği Horizon 2020 TRUST Konsorsiyumu",
+    "kategori": "Küresel Araştırma Etiği",
+    "tetikleyen_tarihsel_baglam": "Yüksek gelirli ülkelerdeki kurumların kendi ülkelerinde etik onay alamayacak araştırmaları düşük gelirli coğrafyalara ihraç etmesi ('ethics dumping') ve yerel toplulukların araştırma faydalarından dışlanması.",
+    "temel_kazanim": "Kaynakları kısıtlı bölgelerde yürütülen tüm uluslararası araştırmalar için Adalet, Saygı, Özen ve Dürüstlük temelli 23 maddelik bağlayıcı etik ilkeler oluşturdu; Avrupa Komisyonu fonlarında referans belge olarak benimsendi.",
+    "sinirlilik_ve_guncel_gerilim": "Kamu fonlu Avrupa projelerinde güçlü bir referans olsa da özel ilaç şirketlerinin küresel tedarik ve sözleşmeli araştırma kuruluşları (CRO) ağı üzerinde evrensel yaptırım gücü sınırlıdır.",
+    "bagli_vaka_idler": [
+      "faz-1-profesyonel-gonulluler-ve-etik-ihraci",
+      "10-90-acigi-ve-asi-adaletsizligi"
+    ],
+    "referans": "TRUST Global Code of Conduct for Research in Resource-Poor Settings (2018)"
+  },
+  {
+    "id": "irksal-katsayilarin-kaldirilmasi-2021-2023",
+    "yil": 2021,
+    "donem_etiketi": "2021 & 2023",
+    "belge_adi": "Klinik Formüllerden Irk Katsayılarının Kaldırılması (eGFR ve Spirometri)",
+    "kurum_veya_kaynak": "NKF-ASN Görev Gücü (2021) ve Amerikan Toraks Derneği - ATS (2023)",
+    "kategori": "Klinik Standart Reformu",
+    "tetikleyen_tarihsel_baglam": "Tıp öğrencileri, klinisyenler ve araştırmacıların, kölelik dönemi önyargılarından miras kalan ırksal düzeltme katsayılarının siyah hastaların böbrek nakli ve solunum tedavisine erişimini geciktirdiğini kanıtlayan çalışmaları.",
+    "temel_kazanim": "2021'de böbrek fonksiyonu (eGFR) hesabından, 2023'te ise solunum fonksiyon testlerinden (spirometri) ırka dayalı referans düzeltmeleri resmen kaldırılarak ırktan bağımsız yeni standartlara geçildi.",
+    "sinirlilik_ve_guncel_gerilim": "Tıbbi cihaz kalibrasyonlarındaki (nabız oksimetresi) ve sağlık yönetiminde kullanılan yapay zekâ algoritmalarındaki tarihsel veri önyargılarının giderilmesi hâlâ devam eden bir düzenleyici mücadele alanıdır.",
+    "bagli_vaka_idler": [
+      "ilac-dozlari-genetik-ve-klinik-formuller",
+      "bugunun-karanlik-odalari-veri-onyargisi"
+    ],
+    "referans": "C. Delgado et al. (NKF-ASN Task Force), AJKD/JASN (2021); N. R. Bhakta et al. (ATS Official Statement), AJRCCM (2023)"
+  }
+]

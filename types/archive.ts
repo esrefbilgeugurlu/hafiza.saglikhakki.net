@@ -1,0 +1,102 @@
+// Tıbbın Hafızası / Memory of Medicine (hafiza.saglikhakki.net)
+// Bilingual (TR / EN) Single Source of Truth TypeScript Schema
+
+export type Locale = "tr" | "en";
+
+export interface Kaynak {
+  tur: string;
+  referans: string;
+}
+
+export interface Vaka {
+  id: string;
+  baslik: string;
+  donem: string;
+  yil_siralama: number;
+  cografya: string;
+  kapsam: string; // "Küresel" | "Osmanlı / Türkiye" (TR) or "Global" | "Ottoman / Turkey" (EN)
+  eksenler: string[];
+  ozet: string;
+  iktidar_faili_ve_mekanizma: string;
+  silinen_isimler: string[];
+  arastirma_notu_adsizlik?: string;
+  direnis_ve_karsi_bellek: string;
+  bugunku_izi: string;
+  kanit_seviyesi: string;
+  belirsizlik_ve_sinir: string;
+  kaynaklar: Kaynak[];
+}
+
+export interface NesneKarti {
+  id: string;
+  nesne_adi: string;
+  gorunen_yuz: string;
+  gizli_fatura: string;
+  bagli_vaka_id: string;
+}
+
+export interface IsmiGeriVerilenKayit {
+  id: string;
+  isim: string;
+  rol_etiketi: string;
+  donem: string;
+  cografya: string;
+  resmi_tarihin_golgesi: string;
+  geri_kazanilan_hafiza: string;
+  bagli_vaka_id: string;
+}
+
+export interface ArsivselSessizlikKarti {
+  id: string;
+  cerceve_etiketi: string;
+  donem_ve_yer: string;
+  baslik: string;
+  adini_neden_bilmiyoruz: string;
+  kayit_turu: string;
+  bagli_vaka_id: string;
+}
+
+export interface GolgeArsivVerisi {
+  ismi_geri_verilenler: IsmiGeriVerilenKayit[];
+  arsivsel_sessizlik: ArsivselSessizlikKarti[];
+}
+
+export interface EtikBelge {
+  id: string;
+  yil: number;
+  donem_etiketi: string;
+  belge_adi: string;
+  kurum_veya_kaynak: string;
+  kategori: string;
+  tetikleyen_tarihsel_baglam: string;
+  temel_kazanim: string;
+  sinirlilik_ve_guncel_gerilim: string;
+  bagli_vaka_idler: string[];
+  referans: string;
+}
+
+export interface KavramsalKopruMaddesi {
+  baslik: string;
+  aciklama: string;
+  tarihsel_ornek: string;
+  guncel_cozum_ilkesi: string;
+}
+
+export interface PaydasSorumlulugu {
+  paydas: string;
+  temel_sorumluluk: string;
+  somut_iyi_ornek: string;
+}
+
+export interface OnamSorusu {
+  sira: number;
+  soru: string;
+  neden_onemli: string;
+}
+
+export interface GelecekRehberVerisi {
+  manifesto_ozet: string;
+  dislanma_vs_somuru_koprusu: KavramsalKopruMaddesi[];
+  cok_paydasli_gundem: PaydasSorumlulugu[];
+  gencler_icin_onam_rehberi: OnamSorusu[];
+}

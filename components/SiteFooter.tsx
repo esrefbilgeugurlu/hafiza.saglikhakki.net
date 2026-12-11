@@ -1,0 +1,139 @@
+"use client";
+
+import React from "react";
+import Link from "next/link";
+import { ExternalLink, Mail, ShieldCheck } from "lucide-react";
+import type { Locale } from "@/types/archive";
+import type { SiteConfig, UiStrings } from "@/lib/archive-data";
+import { useTheme } from "./ThemeProvider";
+
+export function SiteFooter({
+  locale,
+  ui,
+  siteConfig,
+}: {
+  locale: Locale;
+  ui: UiStrings;
+  siteConfig: SiteConfig;
+}) {
+  const { theme, mounted } = useTheme();
+  const org = siteConfig.kurumsal_kimlik.yurutucu_kurum;
+  const program = siteConfig.kurumsal_kimlik.program_ve_destek;
+  const license = siteConfig.kurumsal_kimlik.lisans;
+
+  const shLogoSrc =
+    mounted && theme === "dark" ? org.logo_koyu_zemin : org.logo_acik_zemin;
+
+  return (
+    <footer className="no-print mt-16 border-t border-[var(--border)] bg-[var(--surface)]">
+      <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+        {/* Partner & Lead Organization Logos */}
+        <div className="flex flex-col justify-between gap-6 border-b border-[var(--border)] pb-8 md:flex-row md:items-center">
+          <div className="flex flex-wrap items-center gap-6">
+            <a
+              href={org.web}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center rounded p-1 transition-opacity hover:opacity-85"
+              title={org.ad[locale]}
+            >
+              <img
+                src={shLogoSrc}
+                alt={org.alt_metin[locale]}
+                className="h-9 w-auto object-contain"
+              />
+            </a>
+
+            <span
+              className="hidden h-8 w-px bg-[var(--border)] sm:inline-block"
+              aria-hidden="true"
+            />
+
+            <a
+              href={siteConfig.proje.program_baglantisi}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center rounded bg-[#FAF8F3] px-3 py-1.5 ring-1 ring-[var(--border)] transition-opacity hover:opacity-85"
+              title={program.program_adi[locale]}
+            >
+              <img
+                src={program.logo_hafiza_ve_genclik_yerel}
+                alt={program.program_adi[locale]}
+                className="h-8 w-auto object-contain"
+              />
+            </a>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2 text-xs">
+            <a
+              href={`mailto:${org.eposta}?subject=${encodeURIComponent(
+                locale === "tr"
+                  ? "Tıbbın Hafızası — Kaynak Önerisi / Düzeltme"
+                  : "Memory of Medicine — Source Suggestion / Correction"
+              )}`}
+              className="inline-flex items-center gap-1.5 rounded border border-[var(--navy)]/40 bg-[var(--bg)] px-3 py-1.5 font-medium text-[var(--navy)] transition-colors hover:bg-[var(--navy-solid)] hover:text-[#F5F2EB]"
+            >
+              <Mail className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>{ui.labels.suggest_correction}</span>
+            </a>
+
+            <Link
+              href={`/${locale}/gizlilik`}
+              className="inline-flex items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--bg)] px-3 py-1.5 font-medium text-[var(--ink-muted)] transition-colors hover:border-[var(--ink)] hover:text-[var(--ink)]"
+            >
+              <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>{ui.labels.privacy_link}</span>
+            </Link>
+          </div>
+        </div>
+
+        {/* Disclaimer & Metadata Row */}
+        <div className="mt-6 grid gap-6 md:grid-cols-3 md:items-start">
+          <p className="text-xs leading-relaxed text-[var(--ink-muted)] md:col-span-2">
+            {program.footer_destek_notu[locale]}
+          </p>
+
+          <div className="flex flex-col gap-2 text-xs text-[var(--ink-muted)] md:items-end">
+            <div className="flex flex-wrap items-center gap-3">
+              <a
+                href={org.web}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 hover:text-[var(--navy)]"
+              >
+                <span>saglikhakki.net</span>
+                <ExternalLink className="h-3 w-3" aria-hidden="true" />
+              </a>
+              <a
+                href={siteConfig.proje.program_baglantisi}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 hover:text-[var(--navy)]"
+              >
+                <span>hafizavegenclik.org</span>
+                <ExternalLink className="h-3 w-3" aria-hidden="true" />
+              </a>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-2 font-mono-code text-[11px]">
+              <a
+                href="https://creativecommons.org/licenses/by-nc-sa/4.0/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded border border-[var(--border)] px-2 py-0.5 hover:border-[var(--navy)] hover:text-[var(--navy)]"
+              >
+                {license}
+              </a>
+              <Link
+                href={`/${locale}/gizlilik`}
+                className="hover:text-[var(--navy)]"
+              >
+                {ui.labels.colophon_link}
+              </Link>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}

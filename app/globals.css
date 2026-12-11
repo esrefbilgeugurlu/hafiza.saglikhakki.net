@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #f5f2eb;
+  --surface: #faf8f3;
+  --surface-muted: #ece8de;
+  --ink: #1c1b18;
+  --ink-muted: #524e46;
+  --border: #d6d0c4;
+  --navy: #13294b;
+  --navy-solid: #13294b;
+  --archive-blue: #2b4c6f;
+  --burgundy: #8c2d2d;
+  --green: #3a5a40;
+  --amber-border: #9a5b13;
+  --amber-bg: #f6ecd9;
+}
+
+.dark {
+  --bg: #141311;
+  --surface: #1c1b18;
+  --surface-muted: #24221e;
+  --ink: #eae6dd;
+  --ink-muted: #b3ada2;
+  --border: #302e29;
+  --navy: #8db4e2;
+  --navy-solid: #13294b;
+  --archive-blue: #6fa0ce;
+  --burgundy: #d96b6b;
+  --green: #79ad82;
+  --amber-border: #d99b4e;
+  --amber-bg: #261f14;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--ink);
+    min-height: 100vh;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background-color: var(--navy-solid);
+    color: #f5f2eb;
+  }
+}
+
+.font-serif-display {
+  font-family: var(--font-newsreader), Georgia, "Times New Roman", serif;
+}
+
+.font-mono-code {
+  font-family: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Museum editorial hairline dividers */
+.archival-rule {
+  border-color: var(--border);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+/* Print stylesheet: standalone clean 1-page Informed Consent Card on /[locale]/gelecek */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #1c1b18 !important;
+  }
+
+  .no-print,
+  header,
+  footer,
+  nav {
+    display: none !important;
+  }
+
+  .print-only-card {
+    display: block !important;
+    border: 1.5px solid #13294b !important;
+    background: #ffffff !important;
+    color: #1c1b18 !important;
+    padding: 20px !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+
+  .print-hide-when-card {
+    display: none !important;
+  }
+}

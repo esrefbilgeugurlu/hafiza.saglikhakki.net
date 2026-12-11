@@ -1,0 +1,66 @@
+import React from "react";
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { buildLocaleMetadata } from "@/config/seo-next-metadata";
+import {
+  getAggregatedBibliography,
+  getEditoryalMetinler,
+  getUiStrings,
+  getVakalar,
+  isValidLocale,
+} from "@/lib/archive-data";
+import { MethodologyView } from "@/components/MethodologyView";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  if (!isValidLocale(locale)) return {};
+  return buildLocaleMetadata(locale, "/metodoloji", {
+    title: locale === "tr" ? "Metodoloji & Kaynakça" : "Methodology & Sources",
+  });
+}
+
+export default async function MetodolojiPage({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}) {
+  const { locale } = await params;
+  if (!isValidLocale(locale)) notFound();
+
+  const editoryal = getEditoryalMetinler(locale);
+  const vakalar = getVakalar(locale);
+  const citations = getAggregatedBibliography(locale);
+  const ui = getUiStrings(locale);
+
+  return (
+    <div className="space-y-8">
+      <header className="max-w-3xl space-y-3">
+        <span className="font-mono-code text-xs uppercase tracking-wider text-[var(--archive-blue)]">
+          {locale === "tr" ? "EPİSTEMOLOJİK ŞEFFAFLIK" : "EPISTEMOLOGICAL TRANSPARENCY"}
+        </span>
+        <h1 className="font-serif-display text-3xl font-semibold tracking-tight text-[var(--ink)] sm:text-4xl">
+          {locale === "tr"
+            ? "Arşiv Metodolojisi, Sınırlar ve Toplu Kaynakça"
+            : "Archival Methodology, Limits & Master Bibliography"}
+        </h1>
+        <p className="text-base leading-relaxed text-[var(--ink-muted)]">
+          {locale === "tr"
+            ? "Her satırın nasıl doğrulandığını, birincil belgesi kayıp veya popüler söylentiyle çelişen vakaların nasıl işaretlendiğini ve 22 vaka ile 13 biyoetik belgesinin tüm akademik kaynakçasını burada inceleyebilirsiniz."
+            : "Inspect how every entry is verified, how lost primary records or unverified rumors are flagged, and search the complete academic bibliography across all 22 cases and 13 milestones."}
+        </p>
+      </header>
+
+      <MethodologyView
+        principles={editoryal.metodoloji_ilkeleri}
+        vakalar={vakalar}
+        citations={citations}
+        locale={locale}
+        ui={ui}
+      />
+    </div>
+  );
+}

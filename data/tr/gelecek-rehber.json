@@ -1,0 +1,66 @@
+{
+  "manifesto_ozet": "Tıbbın karanlık odalarını açmak bilime, aşıya ya da klinik araştırmalara karşı çıkmak değil; bilimin kimseyi dışlamadan, kimseyi ekonomik ya da toplumsal kırılganlığı üzerinden nesneleştirmeden herkes için adil biçimde üretilmesi ve paylaşılması için ortak sorumluluk almaktır.",
+  "dislanma_vs_somuru_koprusu": [
+    {
+      "baslik": "Tarihsel ve Ekonomik Sömürü (Rıza Dışı veya Kırılgan Katılım)",
+      "aciklama": "Toplumda güçsüz bırakılmış grupların (köleler, savaş esirleri, engelliler, yoksullar), araştırmanın doğrudan faydasını görmeden en yüksek riski taşıyan erken dönem veya rıza dışı çalışmalara konu edilmesi.",
+      "tarihsel_ornek": "Anarcha, Tuskegee, Ravensbrück, Guatemala ve günümüzde ekonomik güvencesizlik altındaki tekrarlı Faz I katılımı.",
+      "guncel_cozum_ilkesi": "Bağımsız etik kurul denetimi, zorlayıcı olmayan adil katılım koşulları ve araştırma sonrası tedaviye erişim güvencesi."
+    },
+    {
+      "baslik": "Veri ve Temsil Dışlanması (Kapsayıcı Araştırmalarda Yok Sayılma)",
+      "aciklama": "Aynı grupların —özellikle kadınların, yaşlıların ve Avrupa dışı nüfusların— ilaç dozajını, tanı cihazlarını ve yapay zekâ modellerini belirleyen standart klinik çalışmalara ve ders kitaplarına yeterince dahil edilmemesi.",
+      "tarihsel_ornek": "1977–1993 arası kadınların erken faz denemelerden dışlanması (Zolpidem), GWAS verilerinde yüzde 78 Avrupa ağırlığı ve nabız oksimetresi sapmaları.",
+      "guncel_cozum_ilkesi": "Klinik araştırmalarda zorunlu çeşitlilik eylem planları (FDORA 2022), kapsayıcı tıp eğitimi (Mind the Gap) ve ırk/cinsiyet önyargısından arındırılmış cihaz ve algoritma denetimi."
+    }
+  ],
+  "cok_paydasli_gundem": [
+    {
+      "paydas": "Kamu ve Düzenleyici Otoriteler",
+      "temel_sorumluluk": "Kamu fonlarıyla desteklenen temel biyomedikal keşiflerin patent ve lisans süreçlerine şeffaflık ve erişilebilir fiyat ilkeleri eklemek; cihaz ve yapay zekâ onaylarında temsiliyet testlerini zorunlu kılmak.",
+      "somut_iyi_ornek": "ABD FDORA (2022) klinik araştırma çeşitlilik planları, AB ortak ilaç satın alma girişimleri ve ulusal nadir hastalık kayıt sistemleri."
+    },
+    {
+      "paydas": "Akademi ve Tıp Eğitimi",
+      "temel_sorumluluk": "Tıp tarihi ve biyoetiği müfredatın yan dersi olmaktan çıkarıp çekirdek eğitime almak; ders kitaplarında farklı cilt tonları ve cinsiyete duyarlı semptom temsillerini standartlaştırmak.",
+      "somut_iyi_ornek": "Klinik formüllerden ırk katsayılarının kaldırılması (NKF-ASN 2021, ATS 2023), 'Mind the Gap' açık erişim dermatoloji rehberi ve NIH 'All of Us' kapsayıcı biyobankası."
+    },
+    {
+      "paydas": "İlaç ve Sağlık Teknolojisi Ekosistemi",
+      "temel_sorumluluk": "Klinik araştırma tasarımlarına hasta örgütlerini erken aşamada ortak etmek; düşük ve orta gelirli ülkelerde kademeli fiyatlandırma, gönüllü lisanslama ve teknoloji transferi modellerini genişletmek.",
+      "somut_iyi_ornek": "ICH-GCP (1996) küresel kalite standartları, Medicines Patent Pool (MPP) gönüllü lisans anlaşmaları ve DNDi kamu-özel-STK Ar-Ge ortaklıkları."
+    },
+    {
+      "paydas": "Sivil Toplum, Hasta Örgütleri ve Gençlik",
+      "temel_sorumluluk": "Hafızayı canlı tutmak, sağlık okuryazarlığını yaygınlaştırmak, doğrulanmamış söylentilerle mücadele ederken hasta haklarını ve adil erişimi kamusal gündemde tutmak.",
+      "somut_iyi_ornek": "Uluslararası nadir hastalık hasta ağları, gençlik hafıza programları ve açık erişimli dijital biyoetik arşivleri."
+    }
+  ],
+  "gencler_icin_onam_rehberi": [
+    {
+      "sira": 1,
+      "soru": "Bu işlem veya çalışma standart bir tedavi mi, yoksa henüz test edilen bir araştırma mı?",
+      "neden_onemli": "Klinik tedavi ile bilimsel araştırma arasındaki sınırı bilmek, aydınlatılmış rızanın en temel şartıdır."
+    },
+    {
+      "sira": 2,
+      "soru": "Bilinen riskler, yan etkiler ve bu seçeneği reddedersem alternatif tedavilerim nelerdir?",
+      "neden_onemli": "Gerçek rıza yalnızca olası faydaların değil, belirsizliklerin ve alternatiflerin de anlaşılır bir dille açıklanmasıyla kurulur."
+    },
+    {
+      "sira": 3,
+      "soru": "Kişisel sağlık verilerim ve biyolojik örneklerim (kan, doku, genetik veri) gelecekte başka amaçlarla kullanılacak mı?",
+      "neden_onemli": "Henrietta Lacks vakasından miras kalan bu soru, biyobanka ve dijital sağlık çağında veri mahremiyetini korur."
+    },
+    {
+      "sira": 4,
+      "soru": "Katılmayı reddedersem veya süreç ortasında vazgeçersem mevcut sağlık hizmetime erişimim etkilenecek mi?",
+      "neden_onemli": "Nürnberg Kodu'ndan Türkiye Hasta Hakları Yönetmeliği'ne kadar tüm etik belgeler, hiçbir hak kaybı yaşamadan çekilme özgürlüğünü güvenceye alır."
+    },
+    {
+      "sira": 5,
+      "soru": "Araştırma bağımsız bir etik kurul tarafından onaylandı mı ve bir zarar durumunda hangi güvence geçerli?",
+      "neden_onemli": "Bağımsız etik kurul onayı ve katılımcı sigortası, modern klinik araştırmaların vazgeçilmez güvenlik kalkanıdır."
+    }
+  ]
+}

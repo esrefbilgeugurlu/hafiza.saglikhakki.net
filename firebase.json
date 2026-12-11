@@ -1,0 +1,15 @@
+{
+  "apphosting": {
+    "backendId": "hafiza-saglikhakki",
+    "rootDir": ".",
+    "ignore": [
+      "node_modules",
+      ".git",
+      ".next",
+      ".env.local",
+      ".env*.local",
+      "firebase-debug.log",
+      "firebase-debug.*.log"
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "tr": {
+    "lang_name": "Türkçe",
+    "switch_lang_label": "EN",
+    "switch_lang_aria": "Switch to English",
+    "theme_toggle_aria": "Tema değiştir (Açık / Koyu Arşiv)",
+    "nav": [
+      {
+        "yol": "",
+        "etiket": "Giriş"
+      },
+      {
+        "yol": "/nesneler",
+        "etiket": "Nesnelerin Faturası"
+      },
+      {
+        "yol": "/golge-arsiv",
+        "etiket": "Gölge Arşiv"
+      },
+      {
+        "yol": "/atlas",
+        "etiket": "Zaman & Mekân Atlası"
+      },
+      {
+        "yol": "/direnis",
+        "etiket": "Direniş & Etik"
+      },
+      {
+        "yol": "/gelecek",
+        "etiket": "Adil Tıp & Haklar"
+      },
+      {
+        "yol": "/metodoloji",
+        "etiket": "Metodoloji & Kaynakça"
+      }
+    ],
+    "content_advisory": {
+      "etiket": "İçerik Notu",
+      "metin": "Bu arşiv tıbbi şiddet, ırkçılık, öjeni ve savaş esareti tarihini belgeler. Şok edici veya grafik şiddet fotoğrafları içermez.",
+      "kapat": "Anladım"
+    },
+    "drawer_tabs": {
+      "iktidar": "İktidar İlişkisi",
+      "isimler": "Silinen İsimler",
+      "direnis": "Direniş & Karşı-Bellek",
+      "bugun_kaynak": "Bugünkü İzler & Kaynaklar"
+    },
+    "labels": {
+      "inspect_archive": "Arşiv Dosyasını İncele",
+      "close": "Kapat",
+      "evidence_level": "Kanıt Seviyesi",
+      "uncertainty_box": "Belirsizlik ve Arşiv Sınırı",
+      "myth_vs_archive_box": "Arşiv Ne Diyor, Söylenti / Sınır Ne Diyor?",
+      "sources": "Doğrulanmış Kaynaklar",
+      "reclaimed_tab": "İsmi Geri Verilenler",
+      "silence_tab": "Arşivsel Sessizlik (Adsızlar)",
+      "why_unknown": "Bu kişinin adını neden bilmiyoruz?",
+      "shadow_of_history": "Resmî Tarihin Gölgesi",
+      "reclaimed_memory": "Geri Kazanılan Hafıza",
+      "filter_all": "Tümü",
+      "filter_scope": "Coğrafi Kapsam",
+      "filter_axis": "İktidar Ekseni",
+      "search_placeholder": "Vaka, isim, dönem veya kaynak ara...",
+      "related_cases": "İlgili Arşiv Dosyaları",
+      "print_consent_card": "5 Onam Sorusunu Yazdır / PDF Kaydet",
+      "privacy_link": "Gizlilik (Çerezsiz)",
+      "colophon_link": "Künye & İletişim",
+      "suggest_correction": "Kaynak Öner / Düzeltme Bildir"
+    }
+  },
+  "en": {
+    "lang_name": "English",
+    "switch_lang_label": "TR",
+    "switch_lang_aria": "Türkçeye geç",
+    "theme_toggle_aria": "Toggle theme (Light / Dark Archive)",
+    "nav": [
+      {
+        "yol": "",
+        "etiket": "Home"
+      },
+      {
+        "yol": "/nesneler",
+        "etiket": "Hidden Cost of Objects"
+      },
+      {
+        "yol": "/golge-arsiv",
+        "etiket": "Shadow Archive"
+      },
+      {
+        "yol": "/atlas",
+        "etiket": "Time & Space Atlas"
+      },
+      {
+        "yol": "/direnis",
+        "etiket": "Resistance & Ethics"
+      },
+      {
+        "yol": "/gelecek",
+        "etiket": "Equitable Medicine"
+      },
+      {
+        "yol": "/metodoloji",
+        "etiket": "Methodology & Sources"
+      }
+    ],
+    "content_advisory": {
+      "etiket": "Content Advisory",
+      "metin": "This archive documents histories of medical coercion, racism, eugenics, and war captivity. No graphic or shocking photographs are displayed.",
+      "kapat": "Understood"
+    },
+    "drawer_tabs": {
+      "iktidar": "Power & Mechanism",
+      "isimler": "Erased Names",
+      "direnis": "Resistance & Counter-Memory",
+      "bugun_kaynak": "Today's Traces & Sources"
+    },
+    "labels": {
+      "inspect_archive": "Open Archival File",
+      "close": "Close",
+      "evidence_level": "Evidence Level",
+      "uncertainty_box": "Uncertainty & Archival Limits",
+      "myth_vs_archive_box": "What the Archive Says vs. Myth / Limits",
+      "sources": "Verified Sources",
+      "reclaimed_tab": "Reclaimed Names",
+      "silence_tab": "Archival Silence (The Unnamed)",
+      "why_unknown": "Why do we not know their names?",
+      "shadow_of_history": "Shadow of Official History",
+      "reclaimed_memory": "Reclaimed Memory",
+      "filter_all": "All",
+      "filter_scope": "Geographic Scope",
+      "filter_axis": "Axis of Power",
+      "search_placeholder": "Search cases, names, eras, or citations...",
+      "related_cases": "Linked Archival Files",
+      "print_consent_card": "Print / Save 5 Consent Questions",
+      "privacy_link": "Privacy (Cookieless)",
+      "colophon_link": "Colophon & Contact",
+      "suggest_correction": "Suggest a Source / Report Correction"
+    }
+  }
+}
