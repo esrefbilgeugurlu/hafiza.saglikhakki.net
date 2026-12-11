@@ -5,12 +5,15 @@ import {
   AlertTriangle,
   ArrowUpDown,
   ArrowUpRight,
+  LayoutGrid,
+  List,
   MapPin,
   RotateCcw,
   Search,
 } from "lucide-react";
 import type { Locale, Vaka } from "@/types/archive";
 import {
+  getAllCaseMedia,
   isSpecialTransparencyCase,
   type UiStrings,
 } from "@/lib/archive-data";
@@ -31,6 +34,9 @@ export function AtlasArchive({
   const [axis, setAxis] = useState<string>("ALL");
   const [evidence, setEvidence] = useState<string>("ALL");
   const [sortOrder, setSortOrder] = useState<"asc" | "desc">("asc");
+  const [viewMode, setViewMode] = useState<"grid" | "timeline">("grid");
+
+  const mediaMap = useMemo(() => getAllCaseMedia(), []);
 
   const scopes = useMemo(
     () => Array.from(new Set(vakalar.map((v) => v.kapsam))),
@@ -95,7 +101,7 @@ export function AtlasArchive({
   return (
     <div className="space-y-6">
       {/* Filter & Search Bar */}
-      <div className="rounded-md border border-[var(--border)] bg-[var(--surface)] p-5 space-y-4">
+      <div className="rounded-md border border-[var(--border)] bg-[var(--surface)] p-4 sm:p-5 space-y-4">
         <div className="grid gap-3 md:grid-cols-12">
           <div className="relative md:col-span-6">
             <Search
@@ -181,7 +187,7 @@ export function AtlasArchive({
           ))}
         </div>
 
-        {/* Result Count & Chronology Toggle */}
+        {/* Result Count, View Mode & Chronology Toggle */}
         <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[var(--border)] pt-3 text-xs">
           <div className="flex items-center gap-3 font-mono-code text-[var(--ink-muted)]">
             <span>
@@ -201,79 +207,186 @@ export function AtlasArchive({
             )}
           </div>
 
-          <button
-            type="button"
-            onClick={() =>
-              setSortOrder((prev) => (prev === "asc" ? "desc" : "asc"))
-            }
-            className="inline-flex items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--bg)] px-2.5 py-1 font-mono-code text-[11px] font-medium text-[var(--ink)] hover:border-[var(--navy)]"
-          >
-            <ArrowUpDown className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>
-              {sortOrder === "asc"
-                ? locale === "tr"
-                  ? "Kronolojik (Eskiden Yeniye)"
-                  : "Chronological (Oldest First)"
-                : locale === "tr"
-                  ? "Kronolojik (Yeniden Eskiye)"
-                  : "Reverse Chronological (Newest First)"}
-            </span>
-          </button>
+          <div className="flex flex-wrap items-center gap-2">
+            <div className="inline-flex rounded border border-[var(--border)] bg-[var(--bg)] p-0.5">
+              <button
+                type="button"
+                onClick={() => setViewMode("grid")}
+                className={`inline-flex items-center gap-1 rounded px-2 py-1 font-mono-code text-[11px] transition-colors ${
+                  viewMode === "grid"
+                    ? "bg-[var(--navy-solid)] text-[#F5F2EB]"
+                    : "text-[var(--ink-muted)] hover:text-[var(--ink)]"
+                }`}
+              >
+                <LayoutGrid className="h-3 w-3" aria-hidden="true" />
+                <span>{locale === "tr" ? "Kart" : "Grid"}</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => setViewMode("timeline")}
+                className={`inline-flex items-center gap-1 rounded px-2 py-1 font-mono-code text-[11px] transition-colors ${
+                  viewMode === "timeline"
+                    ? "bg-[var(--navy-solid)] text-[#F5F2EB]"
+                    : "text-[var(--ink-muted)] hover:text-[var(--ink)]"
+                }`}
+              >
+                <List className="h-3 w-3" aria-hidden="true" />
+                <span>{locale === "tr" ? "Zaman Tüneli" : "Timeline"}</span>
+              </button>
+            </div>
+
+            <button
+              type="button"
+              onClick={() =>
+                setSortOrder((prev) => (prev === "asc" ? "desc" : "asc"))
+              }
+              className="inline-flex items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--bg)] px-2.5 py-1 font-mono-code text-[11px] font-medium text-[var(--ink)] hover:border-[var(--navy)]"
+            >
+              <ArrowUpDown className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>
+                {sortOrder === "asc"
+                  ? locale === "tr"
+                    ? "Eskiden Yeniye"
+                    : "Oldest First"
+                  : locale === "tr"
+                    ? "Yeniden Eskiye"
+                    : "Newest First"}
+              </span>
+            </button>
+          </div>
         </div>
       </div>
 
-      {/* Case Grid */}
+      {/* Cases Output */}
       {filtered.length === 0 ? (
         <div className="rounded-md border border-dashed border-[var(--border)] bg-[var(--surface)] p-10 text-center text-sm text-[var(--ink-muted)]">
           {locale === "tr"
             ? "Seçili filtrelerle eşleşen arşiv dosyası bulunamadı."
             : "No archival files match your active filters."}
         </div>
+      ) : viewMode === "timeline" ? (
+        <ol className="relative space-y-4 border-l-2 border-[var(--navy)]/30 pl-5 sm:pl-7">
+          {filtered.map((vaka) => {
+            const media = mediaMap[vaka.id];
+            const isSpecial = isSpecialTransparencyCase(vaka);
+            return (
+              <li key={vaka.id} className="relative">
+                <span
+                  aria-hidden="true"
+                  className="absolute -left-[27px] top-5 h-3 w-3 rounded-full border-2 border-[var(--navy)] bg-[var(--bg)] sm:-left-[35px]"
+                />
+                <article className="flex flex-col gap-4 rounded-md border border-[var(--border)] bg-[var(--surface)] p-5 transition-colors hover:border-[var(--navy)] sm:flex-row sm:items-start sm:justify-between">
+                  <div className="min-w-0 flex-1 space-y-2">
+                    <div className="flex flex-wrap items-center gap-2 font-mono-code text-[11px]">
+                      <span className="rounded bg-[var(--surface-muted)] px-2 py-0.5 font-semibold text-[var(--ink)]">
+                        {vaka.donem}
+                      </span>
+                      <span className="rounded border border-[var(--border)] px-2 py-0.5 text-[var(--ink-muted)]">
+                        {vaka.kapsam}
+                      </span>
+                      <span
+                        className={`inline-flex items-center gap-1 ${
+                          isSpecial
+                            ? "text-[var(--amber-border)]"
+                            : "text-[var(--archive-blue)]"
+                        }`}
+                      >
+                        {isSpecial && (
+                          <AlertTriangle className="h-3 w-3 shrink-0" aria-hidden="true" />
+                        )}
+                        <span>{vaka.kanit_seviyesi}</span>
+                      </span>
+                    </div>
+                    <h2 className="font-serif-display text-xl font-semibold text-[var(--ink)]">
+                      {vaka.baslik}
+                    </h2>
+                    <p className="text-sm leading-relaxed text-[var(--ink)]/85">
+                      {vaka.ozet}
+                    </p>
+                    <button
+                      type="button"
+                      onClick={() => openCase(vaka.id)}
+                      className="inline-flex items-center gap-1.5 rounded bg-[var(--navy-solid)] px-3 py-1.5 text-xs font-medium text-[#F5F2EB] transition-opacity hover:opacity-90"
+                    >
+                      <span>{ui.labels.inspect_archive}</span>
+                      <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                    </button>
+                  </div>
+                  {media && (
+                    <div className="h-36 w-full shrink-0 overflow-hidden rounded border border-[var(--border)] bg-[var(--bg)] sm:h-28 sm:w-40">
+                      <img
+                        src={media.src}
+                        alt={media.caption[locale]}
+                        className="h-full w-full object-cover"
+                      />
+                    </div>
+                  )}
+                </article>
+              </li>
+            );
+          })}
+        </ol>
       ) : (
         <div className="grid gap-5 md:grid-cols-2">
           {filtered.map((vaka) => {
             const isSpecial = isSpecialTransparencyCase(vaka);
+            const media = mediaMap[vaka.id];
             return (
               <article
                 key={vaka.id}
-                className="flex flex-col justify-between rounded-md border border-[var(--border)] bg-[var(--surface)] p-6 transition-colors hover:border-[var(--navy)]"
+                className="flex flex-col justify-between overflow-hidden rounded-md border border-[var(--border)] bg-[var(--surface)] transition-colors hover:border-[var(--navy)]"
               >
                 <div>
-                  <div className="flex flex-wrap items-center justify-between gap-2 font-mono-code text-[11px]">
-                    <span className="rounded bg-[var(--surface-muted)] px-2 py-0.5 font-semibold text-[var(--ink)]">
-                      {vaka.donem}
-                    </span>
-                    <span className="rounded border border-[var(--border)] px-2 py-0.5 text-[var(--ink-muted)]">
-                      {vaka.kapsam}
-                    </span>
-                  </div>
-
-                  <h2 className="mt-3 font-serif-display text-xl font-semibold leading-snug text-[var(--ink)]">
-                    {vaka.baslik}
-                  </h2>
-
-                  <div className="mt-2 flex items-center gap-1.5 font-mono-code text-xs text-[var(--ink-muted)]">
-                    <MapPin className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                    <span>{vaka.cografya}</span>
-                  </div>
-
-                  <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-[var(--ink)]/85">
-                    {vaka.ozet}
-                  </p>
-
-                  <div className="mt-3 flex flex-wrap gap-1.5">
-                    {vaka.eksenler.map((ax) => (
-                      <span
-                        key={ax}
-                        className="rounded-full border border-[var(--burgundy)]/30 bg-[var(--burgundy)]/5 px-2 py-0.5 text-[11px] font-medium text-[var(--burgundy)]"
-                      >
-                        {ax}
+                  {media && (
+                    <div className="relative h-40 w-full overflow-hidden border-b border-[var(--border)] bg-[var(--surface-muted)]">
+                      <img
+                        src={media.src}
+                        alt={media.caption[locale]}
+                        className="h-full w-full object-cover"
+                      />
+                      <span className="absolute bottom-2 right-2 rounded bg-[#141311]/75 px-2 py-0.5 font-mono-code text-[10px] text-[#F5F2EB]">
+                        {media.year}
                       </span>
-                    ))}
+                    </div>
+                  )}
+
+                  <div className="p-5 sm:p-6">
+                    <div className="flex flex-wrap items-center justify-between gap-2 font-mono-code text-[11px]">
+                      <span className="rounded bg-[var(--surface-muted)] px-2 py-0.5 font-semibold text-[var(--ink)]">
+                        {vaka.donem}
+                      </span>
+                      <span className="rounded border border-[var(--border)] px-2 py-0.5 text-[var(--ink-muted)]">
+                        {vaka.kapsam}
+                      </span>
+                    </div>
+
+                    <h2 className="mt-3 font-serif-display text-xl font-semibold leading-snug text-[var(--ink)]">
+                      {vaka.baslik}
+                    </h2>
+
+                    <div className="mt-2 flex items-center gap-1.5 font-mono-code text-xs text-[var(--ink-muted)]">
+                      <MapPin className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                      <span>{vaka.cografya}</span>
+                    </div>
+
+                    <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-[var(--ink)]/85">
+                      {vaka.ozet}
+                    </p>
+
+                    <div className="mt-3 flex flex-wrap gap-1.5">
+                      {vaka.eksenler.map((ax) => (
+                        <span
+                          key={ax}
+                          className="rounded-full border border-[var(--burgundy)]/30 bg-[var(--burgundy)]/5 px-2 py-0.5 text-[11px] font-medium text-[var(--burgundy)]"
+                        >
+                          {ax}
+                        </span>
+                      ))}
+                    </div>
                   </div>
                 </div>
 
-                <div className="mt-5 flex flex-wrap items-center justify-between gap-2 border-t border-[var(--border)] pt-4">
+                <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[var(--border)] px-5 py-4 sm:px-6">
                   <span
                     className={`inline-flex items-center gap-1 font-mono-code text-[11px] ${
                       isSpecial

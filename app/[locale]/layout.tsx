@@ -3,6 +3,9 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { buildJsonLd, buildLocaleMetadata } from "@/config/seo-next-metadata";
 import {
+  getEtikCizelge,
+  getGolgeArsiv,
+  getNesneler,
   getSiteConfig,
   getUiStrings,
   getVakalar,
@@ -44,6 +47,9 @@ export default async function LocaleLayout({
   const siteConfig = getSiteConfig();
   const ui = getUiStrings(locale);
   const vakalar = getVakalar(locale);
+  const nesneler = getNesneler(locale);
+  const golgeArsiv = getGolgeArsiv(locale);
+  const etikCizelge = getEtikCizelge(locale);
   const jsonLd = buildJsonLd(locale);
 
   return (
@@ -52,12 +58,19 @@ export default async function LocaleLayout({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <div className="flex min-h-screen flex-col" lang={locale}>
+      <div className="flex min-h-screen flex-col overflow-x-clip" lang={locale}>
         <ContentAdvisory ui={ui} />
         <SiteHeader locale={locale} ui={ui} siteConfig={siteConfig} />
 
-        <CaseDrawerProvider locale={locale} ui={ui} vakalar={vakalar}>
-          <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-10 sm:px-6">
+        <CaseDrawerProvider
+          locale={locale}
+          ui={ui}
+          vakalar={vakalar}
+          nesneler={nesneler}
+          golgeArsiv={golgeArsiv}
+          etikCizelge={etikCizelge}
+        >
+          <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 sm:px-6 sm:py-10">
             {children}
           </main>
           <CaseDrawer />

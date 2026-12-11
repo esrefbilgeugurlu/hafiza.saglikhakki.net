@@ -1,30 +1,53 @@
 "use client";
 
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
+import Link from "next/link";
 import {
   AlertTriangle,
+  ArrowLeft,
+  ArrowRight,
   BookOpen,
+  ExternalLink,
   FileSearch,
+  Frame,
   MapPin,
   Scale,
   ShieldAlert,
   Sparkles,
+  UserCheck,
   UserX,
   X,
 } from "lucide-react";
 import { useCaseDrawer } from "./CaseDrawerContext";
-import { isSpecialTransparencyCase } from "@/lib/archive-data";
+import {
+  getCaseMedia,
+  getOpenArchiveLinks,
+  isSpecialTransparencyCase,
+} from "@/lib/archive-data";
+import { ObjectIllustration } from "./ObjectIllustration";
 
 type TabKey = "iktidar" | "isimler" | "direnis" | "bugun_kaynak";
 
 export function CaseDrawer() {
-  const { activeCase, closeCase, locale, ui } = useCaseDrawer();
+  const {
+    activeCase,
+    openCase,
+    closeCase,
+    locale,
+    ui,
+    vakalar,
+    nesneler,
+    golgeArsiv,
+    etikCizelge,
+  } = useCaseDrawer();
   const [activeTab, setActiveTab] = useState<TabKey>("iktidar");
   const closeButtonRef = useRef<HTMLButtonElement | null>(null);
+  const scrollContainerRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     if (activeCase) {
       setActiveTab("iktidar");
+      scrollContainerRef.current?.scrollTo({ top: 0 });
       document.body.style.overflow = "hidden";
       const timer = setTimeout(() => {
         closeButtonRef.current?.focus();
@@ -49,9 +72,36 @@ export function CaseDrawer() {
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, [activeCase, closeCase]);
 
+  const sortedCases = useMemo(
+    () => [...vakalar].sort((a, b) => a.yil_siralama - b.yil_siralama),
+    [vakalar]
+  );
+
   if (!activeCase) return null;
 
   const isSpecial = isSpecialTransparencyCase(activeCase);
+  const media = getCaseMedia(activeCase.id);
+  const openArchives = getOpenArchiveLinks(activeCase);
+
+  const matchedReclaimed = golgeArsiv.ismi_geri_verilenler.filter(
+    (item) => item.bagli_vaka_id === activeCase.id
+  );
+  const matchedSilence = golgeArsiv.arsivsel_sessizlik.filter(
+    (item) => item.bagli_vaka_id === activeCase.id
+  );
+  const matchedMilestones = etikCizelge.filter((m) =>
+    m.bagli_vaka_idler.includes(activeCase.id)
+  );
+  const matchedObjects = nesneler.filter(
+    (obj) => obj.bagli_vaka_id === activeCase.id
+  );
+
+  const currentIdx = sortedCases.findIndex((v) => v.id === activeCase.id);
+  const prevCase = currentIdx > 0 ? sortedCases[currentIdx - 1] : null;
+  const nextCase =
+    currentIdx >= 0 && currentIdx < sortedCases.length - 1
+      ? sortedCases[currentIdx + 1]
+      : null;
 
   const tabs: { key: TabKey; label: string; icon: React.ReactNode }[] = [
     {
@@ -91,15 +141,15 @@ export function CaseDrawer() {
 
       <aside className="relative z-10 flex h-full w-full max-w-2xl flex-col border-l border-[var(--border)] bg-[var(--bg)] text-[var(--ink)] shadow-2xl">
         {/* Top Archive Bar */}
-        <div className="flex items-center justify-between border-b border-[var(--border)] bg-[var(--surface)] px-5 py-3.5 sm:px-7">
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="font-mono-code text-[11px] uppercase tracking-wider text-[var(--ink-muted)]">
+        <div className="flex items-center justify-between gap-2 border-b border-[var(--border)] bg-[var(--surface)] px-4 py-3 sm:px-7">
+          <div className="flex min-w-0 flex-wrap items-center gap-2">
+            <span className="truncate font-mono-code text-[11px] uppercase tracking-wider text-[var(--ink-muted)]">
               {activeCase.id}
             </span>
-            <span className="text-[var(--border)]">•</span>
+            <span className="hidden text-[var(--border)] sm:inline">•</span>
             <span className="inline-flex items-center gap-1 rounded border border-[var(--archive-blue)]/40 bg-[var(--archive-blue)]/10 px-2 py-0.5 font-mono-code text-[11px] font-medium text-[var(--archive-blue)]">
-              <FileSearch className="h-3 w-3" aria-hidden="true" />
-              {activeCase.kanit_seviyesi}
+              <FileSearch className="h-3 w-3 shrink-0" aria-hidden="true" />
+              <span>{activeCase.kanit_seviyesi}</span>
             </span>
           </div>
 
@@ -107,7 +157,7 @@ export function CaseDrawer() {
             ref={closeButtonRef}
             type="button"
             onClick={closeCase}
-            className="inline-flex items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--bg)] px-2.5 py-1.5 text-xs font-medium text-[var(--ink)] transition-colors hover:border-[var(--navy)] hover:text-[var(--navy)] focus:outline-none focus:ring-2 focus:ring-[var(--navy)]"
+            className="inline-flex shrink-0 items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--bg)] px-2.5 py-1.5 text-xs font-medium text-[var(--ink)] transition-colors hover:border-[var(--navy)] hover:text-[var(--navy)] focus:outline-none focus:ring-2 focus:ring-[var(--navy)]"
             aria-label={ui.labels.close}
           >
             <X className="h-4 w-4" aria-hidden="true" />
@@ -116,15 +166,18 @@ export function CaseDrawer() {
         </div>
 
         {/* Scrollable Content */}
-        <div className="flex-1 overflow-y-auto px-5 py-6 sm:px-7">
+        <div
+          ref={scrollContainerRef}
+          className="flex-1 overflow-y-auto px-4 py-5 sm:px-7 sm:py-6"
+        >
           {/* Meta Chips */}
           <div className="mb-3 flex flex-wrap items-center gap-2 font-mono-code text-xs text-[var(--ink-muted)]">
             <span className="rounded bg-[var(--surface-muted)] px-2 py-0.5 font-medium text-[var(--ink)]">
               {activeCase.donem}
             </span>
             <span className="inline-flex items-center gap-1">
-              <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
-              {activeCase.cografya}
+              <MapPin className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              <span>{activeCase.cografya}</span>
             </span>
             <span className="rounded border border-[var(--border)] px-2 py-0.5">
               {activeCase.kapsam}
@@ -150,6 +203,30 @@ export function CaseDrawer() {
             ))}
           </div>
 
+          {/* Verified Archival Visual Plate (when available) */}
+          {media && (
+            <figure className="mt-5 overflow-hidden rounded-md border border-[var(--border)] bg-[var(--surface)]">
+              <div className="max-h-60 w-full overflow-hidden bg-[var(--surface-muted)]">
+                <img
+                  src={media.src}
+                  alt={media.caption[locale]}
+                  className="h-full max-h-60 w-full object-cover"
+                />
+              </div>
+              <figcaption className="space-y-1 border-t border-[var(--border)] p-3 text-xs">
+                <p className="leading-relaxed text-[var(--ink)]">
+                  {media.caption[locale]}
+                </p>
+                <div className="flex flex-wrap items-center justify-between gap-2 font-mono-code text-[10px] text-[var(--ink-muted)]">
+                  <span>{media.source}</span>
+                  <span>
+                    {media.year} · {media.license}
+                  </span>
+                </div>
+              </figcaption>
+            </figure>
+          )}
+
           {/* Summary */}
           <p className="mt-5 text-[15px] leading-relaxed text-[var(--ink)]/95">
             {activeCase.ozet}
@@ -167,7 +244,7 @@ export function CaseDrawer() {
               {isSpecial ? (
                 <>
                   <AlertTriangle
-                    className="h-4 w-4 text-[var(--amber-border)]"
+                    className="h-4 w-4 shrink-0 text-[var(--amber-border)]"
                     aria-hidden="true"
                   />
                   <span className="text-[var(--amber-border)]">
@@ -177,7 +254,7 @@ export function CaseDrawer() {
               ) : (
                 <>
                   <ShieldAlert
-                    className="h-4 w-4 text-[var(--archive-blue)]"
+                    className="h-4 w-4 shrink-0 text-[var(--archive-blue)]"
                     aria-hidden="true"
                   />
                   <span className="text-[var(--archive-blue)]">
@@ -222,13 +299,13 @@ export function CaseDrawer() {
           </div>
 
           {/* Tab Panels */}
-          <div className="mt-5 rounded-md border border-[var(--border)] bg-[var(--surface)] p-5">
+          <div className="mt-5 rounded-md border border-[var(--border)] bg-[var(--surface)] p-4 sm:p-5">
             {activeTab === "iktidar" && (
               <div
                 role="tabpanel"
                 id="panel-iktidar"
                 aria-labelledby="tab-iktidar"
-                className="space-y-3"
+                className="space-y-4"
               >
                 <div className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--burgundy)]">
                   {ui.drawer_tabs.iktidar}
@@ -236,6 +313,43 @@ export function CaseDrawer() {
                 <p className="text-[15px] leading-relaxed text-[var(--ink)]">
                   {activeCase.iktidar_faili_ve_mekanizma}
                 </p>
+
+                {matchedObjects.length > 0 && (
+                  <div className="border-t border-[var(--border)] pt-4 space-y-2.5">
+                    <div className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
+                      {locale === "tr"
+                        ? "Bu Vaka ile İlişkili Gündelik Nesne"
+                        : "Linked Everyday Medical Object"}
+                    </div>
+                    {matchedObjects.map((obj) => (
+                      <div
+                        key={obj.id}
+                        className="flex flex-col gap-3 rounded border border-[var(--border)] bg-[var(--bg)] p-3.5 sm:flex-row sm:items-center"
+                      >
+                        <div className="shrink-0 text-[var(--navy)]">
+                          <ObjectIllustration id={obj.id} />
+                        </div>
+                        <div className="space-y-1 text-xs">
+                          <div className="font-serif-display text-base font-semibold text-[var(--ink)]">
+                            {obj.nesne_adi}
+                          </div>
+                          <p className="leading-relaxed text-[var(--ink)]/90">
+                            {obj.gizli_fatura}
+                          </p>
+                          <Link
+                            href={`/${locale}/nesneler`}
+                            onClick={closeCase}
+                            className="inline-block pt-1 font-mono-code text-[11px] text-[var(--navy)] hover:underline"
+                          >
+                            {locale === "tr"
+                              ? "Nesneler galerisinde incele →"
+                              : "View in Objects gallery →"}
+                          </Link>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
               </div>
             )}
 
@@ -244,24 +358,26 @@ export function CaseDrawer() {
                 role="tabpanel"
                 id="panel-isimler"
                 aria-labelledby="tab-isimler"
-                className="space-y-4"
+                className="space-y-5"
               >
-                <div className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
-                  {ui.drawer_tabs.isimler}
+                <div>
+                  <div className="mb-2.5 font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
+                    {ui.drawer_tabs.isimler}
+                  </div>
+                  <ul className="space-y-2">
+                    {activeCase.silinen_isimler.map((isim, idx) => (
+                      <li
+                        key={idx}
+                        className="flex items-start gap-2.5 rounded border border-dashed border-[var(--border)] bg-[var(--bg)] px-3.5 py-2.5 text-sm leading-relaxed"
+                      >
+                        <span className="mt-0.5 font-mono-code text-xs text-[var(--ink-muted)]">
+                          {String(idx + 1).padStart(2, "0")}
+                        </span>
+                        <span>{isim}</span>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
-                <ul className="space-y-2">
-                  {activeCase.silinen_isimler.map((isim, idx) => (
-                    <li
-                      key={idx}
-                      className="flex items-start gap-2.5 rounded border border-dashed border-[var(--border)] bg-[var(--bg)] px-3.5 py-2.5 text-sm leading-relaxed"
-                    >
-                      <span className="mt-0.5 font-mono-code text-xs text-[var(--ink-muted)]">
-                        {String(idx + 1).padStart(2, "0")}
-                      </span>
-                      <span>{isim}</span>
-                    </li>
-                  ))}
-                </ul>
 
                 {activeCase.arastirma_notu_adsizlik && (
                   <div className="rounded border border-[var(--border)] bg-[var(--surface-muted)]/60 p-3.5 text-xs leading-relaxed text-[var(--ink-muted)]">
@@ -273,6 +389,92 @@ export function CaseDrawer() {
                     {activeCase.arastirma_notu_adsizlik}
                   </div>
                 )}
+
+                {/* Cross-linked Reclaimed Names from Shadow Archive */}
+                {matchedReclaimed.length > 0 && (
+                  <div className="border-t border-[var(--border)] pt-4 space-y-3">
+                    <div className="flex items-center gap-1.5 font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--green)]">
+                      <UserCheck className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>
+                        {locale === "tr"
+                          ? "Gölge Arşiv: İsmi Geri Verilenler"
+                          : "Shadow Archive: Reclaimed Names"}
+                      </span>
+                    </div>
+                    {matchedReclaimed.map((person) => (
+                      <div
+                        key={person.id}
+                        className="rounded border border-[var(--green)]/35 bg-[var(--green)]/5 p-3.5 text-xs space-y-1.5"
+                      >
+                        <div className="flex flex-wrap items-center justify-between gap-2">
+                          <span className="font-serif-display text-base font-semibold text-[var(--ink)]">
+                            {person.isim}
+                          </span>
+                          <span className="font-mono-code text-[10px] text-[var(--green)]">
+                            {person.rol_etiketi} · {person.donem}
+                          </span>
+                        </div>
+                        <p className="leading-relaxed text-[var(--ink-muted)]">
+                          <strong className="text-[var(--ink)]">
+                            {ui.labels.shadow_of_history}:{" "}
+                          </strong>
+                          {person.resmi_tarihin_golgesi}
+                        </p>
+                        <p className="leading-relaxed text-[var(--ink)]">
+                          <strong className="text-[var(--green)]">
+                            {ui.labels.reclaimed_memory}:{" "}
+                          </strong>
+                          {person.geri_kazanilan_hafiza}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                )}
+
+                {/* Cross-linked Archival Silence Frames */}
+                {matchedSilence.length > 0 && (
+                  <div className="border-t border-[var(--border)] pt-4 space-y-3">
+                    <div className="flex items-center gap-1.5 font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--burgundy)]">
+                      <Frame className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>
+                        {locale === "tr"
+                          ? "Gölge Arşiv: Arşivsel Sessizlik Çerçevesi"
+                          : "Shadow Archive: Archival Silence Frame"}
+                      </span>
+                    </div>
+                    {matchedSilence.map((frame) => (
+                      <div
+                        key={frame.id}
+                        className="rounded border border-dashed border-[var(--burgundy)]/45 bg-[var(--bg)] p-3.5 text-xs space-y-1.5"
+                      >
+                        <div className="font-mono-code text-[11px] font-semibold text-[var(--burgundy)]">
+                          {frame.cerceve_etiketi}
+                        </div>
+                        <div className="font-serif-display text-base font-semibold text-[var(--ink)]">
+                          {frame.baslik}
+                        </div>
+                        <p className="leading-relaxed text-[var(--ink)]/90">
+                          {frame.adini_neden_bilmiyoruz}
+                        </p>
+                        <div className="font-mono-code text-[10px] text-[var(--archive-blue)]">
+                          {frame.kayit_turu}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
+
+                <div className="pt-1">
+                  <Link
+                    href={`/${locale}/golge-arsiv`}
+                    onClick={closeCase}
+                    className="font-mono-code text-xs text-[var(--navy)] hover:underline"
+                  >
+                    {locale === "tr"
+                      ? "Tüm Gölge Arşiv anıtını aç →"
+                      : "Open full Shadow Archive memorial →"}
+                  </Link>
+                </div>
               </div>
             )}
 
@@ -281,7 +483,7 @@ export function CaseDrawer() {
                 role="tabpanel"
                 id="panel-direnis"
                 aria-labelledby="tab-direnis"
-                className="space-y-3"
+                className="space-y-4"
               >
                 <div className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--green)]">
                   {ui.drawer_tabs.direnis}
@@ -289,6 +491,46 @@ export function CaseDrawer() {
                 <p className="text-[15px] leading-relaxed text-[var(--ink)]">
                   {activeCase.direnis_ve_karsi_bellek}
                 </p>
+
+                {matchedMilestones.length > 0 && (
+                  <div className="border-t border-[var(--border)] pt-4 space-y-3">
+                    <div className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--green)]">
+                      {locale === "tr"
+                        ? "Bu Vakadan Doğan Etik / Hukuki Dönüm Noktaları"
+                        : "Bioethical & Legal Milestones Linked to This Case"}
+                    </div>
+                    {matchedMilestones.map((m) => (
+                      <div
+                        key={m.id}
+                        className="rounded border border-[var(--green)]/30 bg-[var(--bg)] p-3.5 text-xs space-y-1.5"
+                      >
+                        <div className="flex flex-wrap items-center justify-between gap-2 font-mono-code">
+                          <span className="rounded bg-[var(--green)]/15 px-2 py-0.5 font-semibold text-[var(--green)]">
+                            {m.donem_etiketi}
+                          </span>
+                          <span className="text-[var(--ink-muted)]">
+                            {m.kurum_veya_kaynak}
+                          </span>
+                        </div>
+                        <div className="font-serif-display text-base font-semibold text-[var(--ink)]">
+                          {m.belge_adi}
+                        </div>
+                        <p className="leading-relaxed text-[var(--ink)]/90">
+                          {m.temel_kazanim}
+                        </p>
+                      </div>
+                    ))}
+                    <Link
+                      href={`/${locale}/direnis`}
+                      onClick={closeCase}
+                      className="inline-block font-mono-code text-xs text-[var(--navy)] hover:underline"
+                    >
+                      {locale === "tr"
+                        ? "Tüm 13 Etik Dönüm Noktasını incele →"
+                        : "Explore all 13 Bioethics Milestones →"}
+                    </Link>
+                  </div>
+                )}
               </div>
             )}
 
@@ -328,9 +570,78 @@ export function CaseDrawer() {
                     ))}
                   </ul>
                 </div>
+
+                {/* Curated Open Digital Archive Portals */}
+                <div className="border-t border-[var(--border)] pt-4">
+                  <div className="mb-2.5 font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--navy)]">
+                    {locale === "tr"
+                      ? "Birincil Araştırma İçin Açık Arşiv Kapıları"
+                      : "Open Digital Archive Portals for Further Research"}
+                  </div>
+                  <ul className="space-y-2">
+                    {openArchives.map((portal) => (
+                      <li key={portal.url}>
+                        <a
+                          href={portal.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="flex items-start justify-between gap-2 rounded border border-[var(--border)] bg-[var(--bg)] p-2.5 text-xs transition-colors hover:border-[var(--navy)]"
+                        >
+                          <div>
+                            <div className="font-semibold text-[var(--navy)]">
+                              {portal.name}
+                            </div>
+                            <div className="mt-0.5 text-[var(--ink-muted)]">
+                              {portal.note[locale]}
+                            </div>
+                          </div>
+                          <ExternalLink
+                            className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[var(--navy)]"
+                            aria-hidden="true"
+                          />
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </div>
             )}
           </div>
+        </div>
+
+        {/* Sticky Chronological Prev/Next Case Footer */}
+        <div className="flex items-center justify-between gap-2 border-t border-[var(--border)] bg-[var(--surface)] px-4 py-3 sm:px-7">
+          {prevCase ? (
+            <button
+              type="button"
+              onClick={() => openCase(prevCase.id)}
+              className="inline-flex min-w-0 max-w-[48%] items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--bg)] px-3 py-1.5 text-xs font-medium text-[var(--ink)] transition-colors hover:border-[var(--navy)] hover:text-[var(--navy)]"
+            >
+              <ArrowLeft className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              <span className="truncate">
+                {locale === "tr" ? "Önceki: " : "Prev: "}
+                {prevCase.donem}
+              </span>
+            </button>
+          ) : (
+            <span />
+          )}
+
+          {nextCase ? (
+            <button
+              type="button"
+              onClick={() => openCase(nextCase.id)}
+              className="inline-flex min-w-0 max-w-[48%] items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--bg)] px-3 py-1.5 text-xs font-medium text-[var(--ink)] transition-colors hover:border-[var(--navy)] hover:text-[var(--navy)]"
+            >
+              <span className="truncate">
+                {locale === "tr" ? "Sonraki: " : "Next: "}
+                {nextCase.donem}
+              </span>
+              <ArrowRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+            </button>
+          ) : (
+            <span />
+          )}
         </div>
       </aside>
     </div>

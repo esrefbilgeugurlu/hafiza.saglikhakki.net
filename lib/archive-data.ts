@@ -9,6 +9,7 @@ import type {
 
 import siteConfig from "@/data/site-config.json";
 import i18nUi from "@/data/i18n-ui.json";
+import archiveMedia from "@/data/archive-media.json";
 
 import vakalarTr from "@/data/tr/vakalar.json";
 import nesnelerTr from "@/data/tr/nesneler.json";
@@ -39,6 +40,26 @@ export interface MethodologyPrinciple {
 export interface EditoryalMetinlerVerisi {
   ana_sayfa_scrollytelling: ScrollytellingScene[];
   metodoloji_ilkeleri: MethodologyPrinciple[];
+}
+
+export interface ArchiveMediaEntry {
+  src: string;
+  year: string;
+  source: string;
+  license: string;
+  caption: {
+    tr: string;
+    en: string;
+  };
+}
+
+export interface OpenArchivePortal {
+  name: string;
+  url: string;
+  note: {
+    tr: string;
+    en: string;
+  };
 }
 
 export type UiStrings = (typeof i18nUi)["tr"];
@@ -95,6 +116,110 @@ export function getEditoryalMetinler(locale: Locale): EditoryalMetinlerVerisi {
   return (
     locale === "tr" ? editoryalMetinlerTr : editoryalMetinlerEn
   ) as EditoryalMetinlerVerisi;
+}
+
+export function getCaseMedia(caseId: string): ArchiveMediaEntry | null {
+  const map = archiveMedia.cases as Record<string, ArchiveMediaEntry>;
+  return map[caseId] ?? null;
+}
+
+export function getAllCaseMedia(): Record<string, ArchiveMediaEntry> {
+  return archiveMedia.cases as Record<string, ArchiveMediaEntry>;
+}
+
+export function getShadowMedia(shadowId: string): ArchiveMediaEntry | null {
+  const map = archiveMedia.shadows as Record<string, ArchiveMediaEntry>;
+  return map[shadowId] ?? null;
+}
+
+export function getMilestoneMedia(milestoneId: string): ArchiveMediaEntry | null {
+  const map = archiveMedia.milestones as Record<string, ArchiveMediaEntry>;
+  return map[milestoneId] ?? null;
+}
+
+export function getObjectMedia(objectId: string): ArchiveMediaEntry | null {
+  const map = archiveMedia.objects as Record<string, ArchiveMediaEntry>;
+  return map[objectId] ?? null;
+}
+
+export function getOpenArchiveLinks(vaka: Vaka): OpenArchivePortal[] {
+  const portals: OpenArchivePortal[] = [];
+  const isOttoman =
+    vaka.kapsam.includes("Osmanlı") || vaka.kapsam.includes("Ottoman");
+
+  if (isOttoman) {
+    portals.push(
+      {
+        name: "SALT Araştırma",
+        url: "https://archives.saltresearch.org",
+        note: {
+          tr: "Geç Osmanlı ve erken Cumhuriyet sağlık, hastane ve basın arşivleri",
+          en: "Late Ottoman & early Republican medical, hospital, and press archives",
+        },
+      },
+      {
+        name: "DergiPark",
+        url: "https://dergipark.org.tr",
+        note: {
+          tr: "Osmanlı Bilimi Araştırmaları, Lokman Hekim ve Türkiye Biyoetik Dergisi",
+          en: "Turkish peer-reviewed medical history & bioethics journals",
+        },
+      },
+      {
+        name: "TBMM Zabıt Cerideleri",
+        url: "https://www.tbmm.gov.tr",
+        note: {
+          tr: "1921 esir müzakereleri ve sağlık mevzuatı tutanakları",
+          en: "1921 parliamentary debates and public health legislative transcripts",
+        },
+      }
+    );
+  } else {
+    if (
+      vaka.id === "ravensbruck-ve-birim-731" ||
+      vaka.id === "kuresel-ojeni-ve-aktion-t4-1927"
+    ) {
+      portals.push(
+        {
+          name: "Harvard Nuremberg Trials Project",
+          url: "https://nuremberg.law.harvard.edu",
+          note: {
+            tr: "Doktorlar Davası (Medical Case) birincil tutanak ve kanıt belgeleri",
+            en: "Primary transcripts and evidence exhibits from the Nuremberg Medical Case",
+          },
+        },
+        {
+          name: "USHMM Collections",
+          url: "https://www.ushmm.org",
+          note: {
+            tr: "Aktion T4 ve Ravensbrück kurban kayıtları ve tanıklık arşivleri",
+            en: "Archival records and survivor testimonies on Aktion T4 and Ravensbrück",
+          },
+        }
+      );
+    }
+
+    portals.push(
+      {
+        name: "Wellcome Collection",
+        url: "https://wellcomecollection.org",
+        note: {
+          tr: "Açık lisanslı tıp tarihi gravürleri, el yazmaları ve belgeler",
+          en: "Open-access historical medical engravings, manuscripts, and archives",
+        },
+      },
+      {
+        name: "PubMed Central (PMC)",
+        url: "https://www.ncbi.nlm.nih.gov/pmc/",
+        note: {
+          tr: "Açık erişimli hakemli tıp etiği, farmakoloji ve klinik eşitlik makaleleri",
+          en: "Open-access peer-reviewed bioethics, pharmacology, and health equity studies",
+        },
+      }
+    );
+  }
+
+  return portals;
 }
 
 export function isSpecialTransparencyCase(vaka: Vaka): boolean {

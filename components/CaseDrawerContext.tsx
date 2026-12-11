@@ -9,7 +9,13 @@ import React, {
   useState,
 } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import type { Locale, Vaka } from "@/types/archive";
+import type {
+  EtikBelge,
+  GolgeArsivVerisi,
+  Locale,
+  NesneKarti,
+  Vaka,
+} from "@/types/archive";
 import type { UiStrings } from "@/lib/archive-data";
 
 interface CaseDrawerContextValue {
@@ -19,6 +25,9 @@ interface CaseDrawerContextValue {
   locale: Locale;
   ui: UiStrings;
   vakalar: Vaka[];
+  nesneler: NesneKarti[];
+  golgeArsiv: GolgeArsivVerisi;
+  etikCizelge: EtikBelge[];
 }
 
 const CaseDrawerContext = createContext<CaseDrawerContextValue | null>(null);
@@ -48,11 +57,17 @@ export function CaseDrawerProvider({
   locale,
   ui,
   vakalar,
+  nesneler,
+  golgeArsiv,
+  etikCizelge,
   children,
 }: {
   locale: Locale;
   ui: UiStrings;
   vakalar: Vaka[];
+  nesneler: NesneKarti[];
+  golgeArsiv: GolgeArsivVerisi;
+  etikCizelge: EtikBelge[];
   children: React.ReactNode;
 }) {
   const router = useRouter();
@@ -90,7 +105,17 @@ export function CaseDrawerProvider({
 
   return (
     <CaseDrawerContext.Provider
-      value={{ activeCase, openCase, closeCase, locale, ui, vakalar }}
+      value={{
+        activeCase,
+        openCase,
+        closeCase,
+        locale,
+        ui,
+        vakalar,
+        nesneler,
+        golgeArsiv,
+        etikCizelge,
+      }}
     >
       <Suspense fallback={null}>
         <CaseDrawerSync vakalar={vakalar} onResolveId={setActiveId} />

@@ -2,18 +2,22 @@ import React from "react";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { ArrowRight, BookOpen, Compass, Frame, Scale } from "lucide-react";
+import { ArrowDown, ArrowRight, BookOpen, Compass, Frame, Scale } from "lucide-react";
 import { buildLocaleMetadata } from "@/config/seo-next-metadata";
 import {
   getEditoryalMetinler,
   getEtikCizelge,
+  getGelecekRehber,
   getGolgeArsiv,
   getNesneler,
   getSiteConfig,
+  getUiStrings,
   getVakalar,
   isValidLocale,
 } from "@/lib/archive-data";
 import { HomeScrollytelling } from "@/components/HomeScrollytelling";
+import { HomeHeroMedia } from "@/components/HomeHeroMedia";
+import { ChronologicalTimeline } from "@/components/ChronologicalTimeline";
 
 export async function generateMetadata({
   params,
@@ -34,11 +38,13 @@ export default async function HomePage({
   if (!isValidLocale(locale)) notFound();
 
   const siteConfig = getSiteConfig();
+  const ui = getUiStrings(locale);
   const editoryal = getEditoryalMetinler(locale);
   const vakalar = getVakalar(locale);
   const nesneler = getNesneler(locale);
   const golge = getGolgeArsiv(locale);
   const etik = getEtikCizelge(locale);
+  const gelecek = getGelecekRehber(locale);
 
   const pillars = [
     {
@@ -85,91 +91,113 @@ export default async function HomePage({
 
   return (
     <div className="space-y-12">
-      {/* Museum Editorial Hero */}
-      <section className="rounded-md border border-[var(--border)] bg-[var(--surface)] p-7 sm:p-10">
-        <div className="flex flex-wrap items-center gap-2 font-mono-code text-xs uppercase tracking-wider text-[var(--navy)]">
-          <span>
-            {locale === "tr"
-              ? "SAĞLIK HAKKI DERNEĞİ · HAFIZA VE GENÇLİK PROGRAMI"
-              : "RIGHT TO HEALTH ASSOCIATION · MEMORY & YOUTH PROGRAM"}
-          </span>
-        </div>
-
-        <h1 className="mt-4 max-w-4xl font-serif-display text-4xl font-semibold leading-tight tracking-tight text-[var(--ink)] sm:text-5xl">
-          {siteConfig.proje.kisa_ad[locale]}
-        </h1>
-
-        <p className="mt-4 max-w-3xl text-base leading-relaxed text-[var(--ink-muted)] sm:text-lg">
-          {siteConfig.proje.alt_baslik[locale]}
-        </p>
-
-        {/* Archive Metrics */}
-        <div className="mt-8 grid grid-cols-2 gap-3 border-y border-[var(--border)] py-5 sm:grid-cols-4">
-          <div>
-            <div className="font-mono-code text-2xl font-semibold text-[var(--navy)]">
-              {vakalar.length}
+      {/* Museum Editorial Hero — 2-Column Layout with Main Message & Archival Visuals */}
+      <section className="rounded-md border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-8 lg:p-10">
+        <div className="grid gap-8 lg:grid-cols-12 lg:items-start">
+          {/* Left Column: Core Narrative & Main Message */}
+          <div className="space-y-5 lg:col-span-7">
+            <div className="font-mono-code text-[11px] uppercase tracking-wider text-[var(--navy)]">
+              {locale === "tr"
+                ? "SAĞLIK HAKKI DERNEĞİ · HAFIZA VE GENÇLİK PROGRAMI"
+                : "RIGHT TO HEALTH ASSOCIATION · MEMORY & YOUTH PROGRAM"}
             </div>
-            <div className="text-xs text-[var(--ink-muted)]">
-              {locale === "tr" ? "Doğrulanmış Vaka" : "Verified Cases"}
+
+            <h1 className="font-serif-display text-3xl font-semibold leading-tight tracking-tight text-[var(--ink)] sm:text-5xl">
+              {siteConfig.proje.kisa_ad[locale]}
+            </h1>
+
+            <p className="text-base leading-relaxed text-[var(--ink-muted)] sm:text-lg">
+              {siteConfig.proje.alt_baslik[locale]}
+            </p>
+
+            {/* Main Message Callout (At-a-Glance Answer) */}
+            <div className="rounded-md border-l-4 border-l-[var(--burgundy)] border border-[var(--border)] bg-[var(--bg)] p-4 sm:p-5">
+              <div className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--burgundy)]">
+                {locale === "tr" ? "ANA MESAJ" : "CORE MESSAGE"}
+              </div>
+              <p className="mt-1.5 text-sm leading-relaxed text-[var(--ink)] sm:text-[15px]">
+                {gelecek.manifesto_ozet}
+              </p>
+            </div>
+
+            {/* Archive Metrics */}
+            <div className="grid grid-cols-2 gap-3 border-y border-[var(--border)] py-4 sm:grid-cols-4">
+              <div>
+                <div className="font-mono-code text-2xl font-semibold text-[var(--navy)]">
+                  {vakalar.length}
+                </div>
+                <div className="text-xs text-[var(--ink-muted)]">
+                  {locale === "tr" ? "Doğrulanmış Vaka" : "Verified Cases"}
+                </div>
+              </div>
+              <div>
+                <div className="font-mono-code text-2xl font-semibold text-[var(--burgundy)]">
+                  {nesneler.length}
+                </div>
+                <div className="text-xs text-[var(--ink-muted)]">
+                  {locale === "tr" ? "Tıbbi Nesne" : "Medical Objects"}
+                </div>
+              </div>
+              <div>
+                <div className="font-mono-code text-2xl font-semibold text-[var(--ink)]">
+                  {golge.ismi_geri_verilenler.length} + {golge.arsivsel_sessizlik.length}
+                </div>
+                <div className="text-xs text-[var(--ink-muted)]">
+                  {locale === "tr" ? "Gölge Arşiv" : "Shadow Archive"}
+                </div>
+              </div>
+              <div>
+                <div className="font-mono-code text-2xl font-semibold text-[var(--green)]">
+                  {etik.length}
+                </div>
+                <div className="text-xs text-[var(--ink-muted)]">
+                  {locale === "tr" ? "Etik Dönüm Noktası" : "Ethics Milestones"}
+                </div>
+              </div>
+            </div>
+
+            {/* Hero CTAs */}
+            <div className="flex flex-wrap gap-2.5">
+              <a
+                href="#zaman-tuneli"
+                className="inline-flex items-center gap-2 rounded bg-[var(--navy-solid)] px-4 py-2.5 text-sm font-medium text-[#F5F2EB] transition-opacity hover:opacity-90"
+              >
+                <span>
+                  {locale === "tr" ? "Zaman Tüneline Bak" : "View Timeline"}
+                </span>
+                <ArrowDown className="h-4 w-4" aria-hidden="true" />
+              </a>
+
+              <Link
+                href={`/${locale}/atlas`}
+                className="inline-flex items-center gap-2 rounded border border-[var(--border)] bg-[var(--bg)] px-4 py-2.5 text-sm font-medium text-[var(--ink)] transition-colors hover:border-[var(--navy)] hover:text-[var(--navy)]"
+              >
+                <span>
+                  {locale === "tr" ? "Arşiv Atlası" : "Case Atlas"}
+                </span>
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+
+              <Link
+                href={`/${locale}/gelecek`}
+                className="inline-flex items-center gap-2 rounded border border-[var(--green)]/40 bg-[var(--green)]/10 px-4 py-2.5 text-sm font-medium text-[var(--green)] transition-colors hover:bg-[var(--green)] hover:text-[#F5F2EB]"
+              >
+                <span>
+                  {locale === "tr" ? "5 Onam Sorusu" : "5 Consent Questions"}
+                </span>
+              </Link>
             </div>
           </div>
-          <div>
-            <div className="font-mono-code text-2xl font-semibold text-[var(--burgundy)]">
-              {nesneler.length}
-            </div>
-            <div className="text-xs text-[var(--ink-muted)]">
-              {locale === "tr" ? "Tıbbi Nesne" : "Medical Objects"}
-            </div>
-          </div>
-          <div>
-            <div className="font-mono-code text-2xl font-semibold text-[var(--ink)]">
-              {golge.ismi_geri_verilenler.length} + {golge.arsivsel_sessizlik.length}
-            </div>
-            <div className="text-xs text-[var(--ink-muted)]">
-              {locale === "tr" ? "Gölge Arşiv Kaydı" : "Shadow Archive Entries"}
-            </div>
-          </div>
-          <div>
-            <div className="font-mono-code text-2xl font-semibold text-[var(--green)]">
-              {etik.length}
-            </div>
-            <div className="text-xs text-[var(--ink-muted)]">
-              {locale === "tr" ? "Etik Dönüm Noktası" : "Bioethics Milestones"}
-            </div>
-          </div>
-        </div>
 
-        {/* Hero CTAs */}
-        <div className="mt-7 flex flex-wrap gap-3">
-          <Link
-            href={`/${locale}/atlas`}
-            className="inline-flex items-center gap-2 rounded bg-[var(--navy-solid)] px-5 py-2.5 text-sm font-medium text-[#F5F2EB] transition-opacity hover:opacity-90"
-          >
-            <span>
-              {locale === "tr" ? "Arşiv Atlasına Gir" : "Explore the Case Atlas"}
-            </span>
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
-          </Link>
-
-          <Link
-            href={`/${locale}/nesneler`}
-            className="inline-flex items-center gap-2 rounded border border-[var(--border)] bg-[var(--bg)] px-5 py-2.5 text-sm font-medium text-[var(--ink)] transition-colors hover:border-[var(--navy)] hover:text-[var(--navy)]"
-          >
-            <span>
-              {locale === "tr" ? "Nesnelerin Faturasını Gör" : "Inspect Everyday Objects"}
-            </span>
-          </Link>
-
-          <Link
-            href={`/${locale}/gelecek`}
-            className="inline-flex items-center gap-2 rounded border border-[var(--green)]/40 bg-[var(--green)]/10 px-5 py-2.5 text-sm font-medium text-[var(--green)] transition-colors hover:bg-[var(--green)] hover:text-[#F5F2EB]"
-          >
-            <span>
-              {locale === "tr" ? "5 Onam Sorusu Rehberi" : "5 Informed Consent Questions"}
-            </span>
-          </Link>
+          {/* Right Column: Editorial Museum Plate & Clickable Archival Clippings */}
+          <div className="lg:col-span-5">
+            <HomeHeroMedia locale={locale} />
+          </div>
         </div>
       </section>
+
+      {/* At-a-Glance Interactive Chronological Timeline */}
+      <ChronologicalTimeline vakalar={vakalar} locale={locale} ui={ui} />
 
       {/* 5-Scene Scrollytelling */}
       <HomeScrollytelling

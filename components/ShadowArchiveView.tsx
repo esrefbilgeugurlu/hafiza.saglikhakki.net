@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import { ArrowUpRight, FileText, Frame, UserCheck } from "lucide-react";
 import type { GolgeArsivVerisi, Locale } from "@/types/archive";
-import type { UiStrings } from "@/lib/archive-data";
+import { getShadowMedia, type UiStrings } from "@/lib/archive-data";
 import { useCaseDrawer } from "./CaseDrawerContext";
 
 type ShadowTab = "reclaimed" | "silence";
@@ -66,58 +66,74 @@ export function ShadowArchiveView({
       {/* Tab 1: Reclaimed Names (8) */}
       {tab === "reclaimed" && (
         <div role="tabpanel" className="grid gap-6 md:grid-cols-2">
-          {data.ismi_geri_verilenler.map((person) => (
-            <article
-              key={person.id}
-              className="flex flex-col justify-between rounded-md border border-[var(--border)] bg-[var(--surface)] p-6"
-            >
-              <div>
-                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)] pb-3">
-                  <span className="rounded border border-[var(--green)]/40 bg-[var(--green)]/10 px-2.5 py-0.5 font-mono-code text-[11px] font-medium text-[var(--green)]">
-                    {person.rol_etiketi}
-                  </span>
-                  <span className="font-mono-code text-xs text-[var(--ink-muted)]">
-                    {person.donem} · {person.cografya}
-                  </span>
-                </div>
-
-                <h2 className="mt-4 font-serif-display text-2xl font-semibold text-[var(--ink)]">
-                  {person.isim}
-                </h2>
-
-                <div className="mt-4 space-y-4">
-                  <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-3.5">
-                    <div className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
-                      {ui.labels.shadow_of_history}
-                    </div>
-                    <p className="mt-1 text-sm leading-relaxed text-[var(--ink)]/85">
-                      {person.resmi_tarihin_golgesi}
-                    </p>
+          {data.ismi_geri_verilenler.map((person) => {
+            const media = getShadowMedia(person.id);
+            return (
+              <article
+                key={person.id}
+                className="flex flex-col justify-between rounded-md border border-[var(--border)] bg-[var(--surface)] p-6"
+              >
+                <div>
+                  <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)] pb-3">
+                    <span className="rounded border border-[var(--green)]/40 bg-[var(--green)]/10 px-2.5 py-0.5 font-mono-code text-[11px] font-medium text-[var(--green)]">
+                      {person.rol_etiketi}
+                    </span>
+                    <span className="font-mono-code text-xs text-[var(--ink-muted)]">
+                      {person.donem} · {person.cografya}
+                    </span>
                   </div>
 
-                  <div className="rounded border border-[var(--green)]/30 bg-[var(--green)]/5 p-3.5">
-                    <div className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--green)]">
-                      {ui.labels.reclaimed_memory}
+                  {media && (
+                    <figure className="mt-4 overflow-hidden rounded border border-[var(--border)] bg-[var(--bg)]">
+                      <img
+                        src={media.src}
+                        alt={media.caption[locale]}
+                        className="h-44 w-full object-cover object-top"
+                      />
+                      <figcaption className="border-t border-[var(--border)] px-3 py-1.5 font-mono-code text-[10px] text-[var(--ink-muted)]">
+                        {media.caption[locale]} ({media.source})
+                      </figcaption>
+                    </figure>
+                  )}
+
+                  <h2 className="mt-4 font-serif-display text-2xl font-semibold text-[var(--ink)]">
+                    {person.isim}
+                  </h2>
+
+                  <div className="mt-4 space-y-4">
+                    <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-3.5">
+                      <div className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
+                        {ui.labels.shadow_of_history}
+                      </div>
+                      <p className="mt-1 text-sm leading-relaxed text-[var(--ink)]/85">
+                        {person.resmi_tarihin_golgesi}
+                      </p>
                     </div>
-                    <p className="mt-1 text-sm leading-relaxed text-[var(--ink)]">
-                      {person.geri_kazanilan_hafiza}
-                    </p>
+
+                    <div className="rounded border border-[var(--green)]/30 bg-[var(--green)]/5 p-3.5">
+                      <div className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--green)]">
+                        {ui.labels.reclaimed_memory}
+                      </div>
+                      <p className="mt-1 text-sm leading-relaxed text-[var(--ink)]">
+                        {person.geri_kazanilan_hafiza}
+                      </p>
+                    </div>
                   </div>
                 </div>
-              </div>
 
-              <div className="mt-5 flex justify-end border-t border-[var(--border)] pt-4">
-                <button
-                  type="button"
-                  onClick={() => openCase(person.bagli_vaka_id)}
-                  className="inline-flex items-center gap-1.5 rounded bg-[var(--navy-solid)] px-3 py-1.5 text-xs font-medium text-[#F5F2EB] transition-opacity hover:opacity-90"
-                >
-                  <span>{ui.labels.inspect_archive}</span>
-                  <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                </button>
-              </div>
-            </article>
-          ))}
+                <div className="mt-5 flex justify-end border-t border-[var(--border)] pt-4">
+                  <button
+                    type="button"
+                    onClick={() => openCase(person.bagli_vaka_id)}
+                    className="inline-flex items-center gap-1.5 rounded bg-[var(--navy-solid)] px-3 py-1.5 text-xs font-medium text-[#F5F2EB] transition-opacity hover:opacity-90"
+                  >
+                    <span>{ui.labels.inspect_archive}</span>
+                    <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  </button>
+                </div>
+              </article>
+            );
+          })}
         </div>
       )}
 

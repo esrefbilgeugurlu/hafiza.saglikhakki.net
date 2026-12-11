@@ -89,7 +89,7 @@ export function SiteHeader({
         {/* Brand Wordmark */}
         <Link
           href={`/${locale}`}
-          className="group flex items-center gap-2.5 focus:outline-none"
+          className="group flex min-w-0 items-center gap-2.5 focus:outline-none"
         >
           <span
             aria-hidden="true"
@@ -97,13 +97,8 @@ export function SiteHeader({
           >
             {locale === "tr" ? "TH" : "MM"}
           </span>
-          <span className="flex flex-col">
-            <span className="font-serif-display text-lg font-semibold leading-none tracking-tight text-[var(--ink)]">
-              {projectTitle}
-            </span>
-            <span className="mt-0.5 hidden font-mono-code text-[10px] uppercase tracking-wider text-[var(--ink-muted)] sm:block">
-              hafiza.saglikhakki.net
-            </span>
+          <span className="truncate font-serif-display text-base font-semibold leading-none tracking-tight text-[var(--ink)] sm:text-lg">
+            {projectTitle}
           </span>
         </Link>
 

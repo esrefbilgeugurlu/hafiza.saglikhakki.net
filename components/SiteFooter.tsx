@@ -29,18 +29,18 @@ export function SiteFooter({
       <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
         {/* Partner & Lead Organization Logos */}
         <div className="flex flex-col justify-between gap-6 border-b border-[var(--border)] pb-8 md:flex-row md:items-center">
-          <div className="flex flex-wrap items-center gap-6">
+          <div className="flex flex-wrap items-center gap-5 sm:gap-7">
             <a
               href={org.web}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center rounded p-1 transition-opacity hover:opacity-85"
+              className="inline-flex items-center py-1 transition-opacity hover:opacity-85"
               title={org.ad[locale]}
             >
               <img
                 src={shLogoSrc}
                 alt={org.alt_metin[locale]}
-                className="h-9 w-auto object-contain"
+                className="h-9 w-auto object-contain sm:h-10"
               />
             </a>
 
@@ -53,13 +53,13 @@ export function SiteFooter({
               href={siteConfig.proje.program_baglantisi}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center rounded bg-[#FAF8F3] px-3 py-1.5 ring-1 ring-[var(--border)] transition-opacity hover:opacity-85"
+              className="inline-flex items-center py-1 transition-opacity hover:opacity-85"
               title={program.program_adi[locale]}
             >
               <img
                 src={program.logo_hafiza_ve_genclik_yerel}
                 alt={program.program_adi[locale]}
-                className="h-8 w-auto object-contain"
+                className="h-9 w-auto object-contain sm:h-10 dark:invert dark:opacity-90"
               />
             </a>
           </div>

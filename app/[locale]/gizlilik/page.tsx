@@ -1,7 +1,7 @@
 import React from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { ExternalLink, Mail, Scale, ShieldCheck, Users } from "lucide-react";
+import { Compass, ExternalLink, Mail, Scale, ShieldCheck, Users } from "lucide-react";
 import { buildLocaleMetadata } from "@/config/seo-next-metadata";
 import { getSiteConfig, isValidLocale } from "@/lib/archive-data";
 
@@ -39,10 +39,55 @@ export default async function GizlilikPage({
         </span>
         <h1 className="font-serif-display text-3xl font-semibold tracking-tight text-[var(--ink)] sm:text-4xl">
           {locale === "tr"
-            ? "Çerezsiz Gizlilik Politikası, Lisans ve Künye"
-            : "Cookieless Privacy Notice, License & Colophon"}
+            ? "Çalışmanın Amacı, Künye ve Çerezsiz Gizlilik"
+            : "Purpose, Colophon & Cookieless Privacy"}
         </h1>
       </header>
+
+      {/* Purpose of This Study */}
+      <section className="rounded-md border-l-4 border-l-[var(--navy)] border border-[var(--border)] bg-[var(--surface)] p-6 space-y-4">
+        <div className="flex items-center gap-2 font-mono-code text-xs font-semibold uppercase tracking-wider text-[var(--navy)]">
+          <Compass className="h-4 w-4" aria-hidden="true" />
+          <span>
+            {locale === "tr"
+              ? "Bu Çalışma Neyi Amaçlıyor?"
+              : "What Is the Purpose of This Archive?"}
+          </span>
+        </div>
+
+        <p className="text-sm leading-relaxed text-[var(--ink)] sm:text-[15px]">
+          {locale === "tr"
+            ? "Tıbbın Hafızası, modern tıp tarihini yalnızca buluşların çizgisel hikâyesi olarak anlatan resmî anlatının ötesine geçerek; Antik Çağ'dan 21. yüzyıla, küresel arşivlerden Osmanlı ve Cumhuriyet dönemi Türkiye tıp tarihine uzanan 22 belgeli vakayı bir araya getirir. Amacımız bilime, aşıya ya da klinik araştırmalara karşı çıkmak değil; bedeni güçsüzleştiren tarihsel eşitsizliklerle yüzleşerek aydınlatılmış onamın, hasta haklarının ve herkes için adil erişimin kamusal hafızasını güçlendirmektir."
+            : "Memory of Medicine looks beyond linear narratives of scientific triumph to bring together 22 verified cases bridging global medical history and Ottoman-Turkish archives from Antiquity to the 21st century. Rather than opposing science, vaccines, or clinical research, this project confronts historical asymmetries in bodily autonomy to strengthen public memory around informed consent, patient rights, and equitable access to care."}
+        </p>
+
+        <ul className="grid gap-3 pt-1 text-xs text-[var(--ink-muted)] sm:grid-cols-3">
+          <li className="rounded border border-[var(--border)] bg-[var(--bg)] p-3.5 leading-relaxed">
+            <strong className="block font-mono-code text-[11px] uppercase tracking-wider text-[var(--burgundy)]">
+              {locale === "tr" ? "Kanıt & Şeffaflık" : "Evidence & Limits"}
+            </strong>
+            {locale === "tr"
+              ? "Her vaka birincil arşiv, mevzuat veya hakemli literatüre dayanır; kayıp kayıtlar ve doğrulanmamış söylentiler açıkça ayrılır."
+              : "Every entry rests on primary archives, statutes, or peer-reviewed scholarship, separating lost records and rumors from evidence."}
+          </li>
+          <li className="rounded border border-[var(--border)] bg-[var(--bg)] p-3.5 leading-relaxed">
+            <strong className="block font-mono-code text-[11px] uppercase tracking-wider text-[var(--green)]">
+              {locale === "tr" ? "Görsel Etik" : "Visual Ethics"}
+            </strong>
+            {locale === "tr"
+              ? "Şiddet veya vahşet görüntülerine yer verilmez; anlatı müze nesneleri, tarihî belgeler ve boş anıt çerçeveleriyle kurulur."
+              : "No graphic violence is displayed; storytelling relies on historical documents, museum objects, and typographic silence frames."}
+          </li>
+          <li className="rounded border border-[var(--border)] bg-[var(--bg)] p-3.5 leading-relaxed">
+            <strong className="block font-mono-code text-[11px] uppercase tracking-wider text-[var(--navy)]">
+              {locale === "tr" ? "Açık Eğitim Kaynağı" : "Open Education"}
+            </strong>
+            {locale === "tr"
+              ? "Gençlik atölyeleri, sağlık öğrencileri ve araştırmacılar için CC BY-NC-SA 4.0 lisansıyla ücretsiz ve çerezsiz sunulur."
+              : "Published under CC BY-NC-SA 4.0 without cookies or tracking as an open resource for youth workshops, students, and researchers."}
+          </li>
+        </ul>
+      </section>
 
       <div className="grid gap-6 md:grid-cols-2">
         {/* Privacy / KVKK */}
