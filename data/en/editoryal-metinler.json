@@ -114,6 +114,13 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "December 11, 2026",
+      "surum": "v1.5",
+      "baslik": "40-Dossier Citation Audit, Primary Document Showcase, Pre-Filled Archive Search & Geographic Map",
+      "aciklama": "Audited source-tier consistency across all 40 dossiers and added claim-to-source attribution notes to every citation; expanded Dalkon Shield with Tatum et al. (1975) and CDC (1983) while refining its relation to the 1976 Medical Device Amendments; added BOA archival records, Şeref Etker's scholarship, and an accurate clinic caption to Pioneer Women Physicians; added 1891 and 1894 Prussian precursors ahead of the 1900 directive; standardized Ottoman vs. Republican Turkish scope tags; launched a 12-record Primary Document Showcase, case-specific pre-populated archive search links, and an interactive geographic map in the Atlas.",
+      "bagli_vaka_id": "des-ve-dalkon-shield-kadin-sagligi-1953"
+    },
+    {
+      "tarih": "December 11, 2026",
       "surum": "v1.3",
       "baslik": "1885 Ottoman Vaccination Rules, 1900 Prussian Directive & 2022 Lübeck Review",
       "aciklama": "Clarified the scope distinction between the 9-article May 1885 and 25-article July 1894 Ottoman vaccination regulations; added the Dec 29, 1900 Prussian Directive (Vollmann & Winau, BMJ 1996) to the Ethics Timeline; distinguished historically cited 72 Lübeck infant deaths from 67 confirmed tuberculosis deaths in the 2022 ERR review.",

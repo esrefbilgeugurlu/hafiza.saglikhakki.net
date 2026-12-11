@@ -28,6 +28,7 @@ import {
   classifySourceTier,
   extractPubMedUrl,
   formatMediaDateLabel,
+  getBirincilBelgelerByVakaId,
   getCaseMedia,
   getOpenArchiveLinks,
   getSourceTierBadgeLabel,
@@ -91,7 +92,8 @@ export function CaseDrawer() {
 
   const isSpecial = isSpecialTransparencyCase(activeCase);
   const media = getCaseMedia(activeCase.id);
-  const openArchives = getOpenArchiveLinks(activeCase);
+  const openArchives = getOpenArchiveLinks(activeCase, locale);
+  const matchedPrimaryDocs = getBirincilBelgelerByVakaId(locale, activeCase.id);
   const primarySourceCount = activeCase.kaynaklar.filter(
     (k) => classifySourceTier(k.tur) === "primary"
   ).length;
@@ -716,11 +718,62 @@ export function CaseDrawer() {
                           <p className="mt-1.5 leading-relaxed text-[var(--ink)]/90">
                             {src.referans}
                           </p>
+                          {src.kanit_notu && (
+                            <p className="mt-1.5 rounded bg-[var(--surface)] px-2.5 py-1.5 text-xs leading-relaxed text-[var(--ink-muted)]">
+                              <strong className="font-mono-code text-[10px] uppercase tracking-wider text-[var(--navy)]">
+                                {locale === "tr" ? "Dayanak: " : "Supports: "}
+                              </strong>
+                              {src.kanit_notu}
+                            </p>
+                          )}
                         </li>
                       );
                     })}
                   </ul>
                 </div>
+
+                {/* Linked Primary Archival Documents */}
+                {matchedPrimaryDocs.length > 0 && (
+                  <div className="border-t border-[var(--border)] pt-4">
+                    <div className="mb-2.5 font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--green)]">
+                      {locale === "tr"
+                        ? "Doğrudan Bağlı Birincil Belge Seçkisi"
+                        : "Linked Primary Archival Document"}
+                    </div>
+                    <div className="space-y-2.5">
+                      {matchedPrimaryDocs.map((doc) => (
+                        <div
+                          key={doc.id}
+                          className="rounded border border-[var(--green)]/35 bg-[var(--green)]/5 p-3 text-xs space-y-1.5"
+                        >
+                          <div className="flex flex-wrap items-center justify-between gap-2">
+                            <span className="font-mono-code text-[10px] font-semibold uppercase tracking-wider text-[var(--green)]">
+                              {doc.belge_turu} · {doc.tarih}
+                            </span>
+                            <a
+                              href={doc.acik_erisim_url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1 font-mono-code text-[11px] font-medium text-[var(--navy)] hover:underline"
+                            >
+                              <span>{doc.acik_erisim_etiketi}</span>
+                              <ExternalLink className="h-3 w-3" aria-hidden="true" />
+                            </a>
+                          </div>
+                          <div className="font-serif-display text-sm font-semibold text-[var(--ink)]">
+                            {doc.baslik}
+                          </div>
+                          <p className="font-mono-code text-[10px] text-[var(--ink-muted)]">
+                            {doc.arsiv_kunyesi}
+                          </p>
+                          <p className="leading-relaxed text-[var(--ink)]/90">
+                            {doc.ozgun_hukum_veya_ozet}
+                          </p>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
 
                 {/* Curated Open Digital Archive Portals */}
                 <div className="border-t border-[var(--border)] pt-4">
@@ -738,12 +791,18 @@ export function CaseDrawer() {
                           rel="noopener noreferrer"
                           className="flex items-start justify-between gap-2 rounded border border-[var(--border)] bg-[var(--bg)] p-2.5 text-xs transition-colors hover:border-[var(--navy)]"
                         >
-                          <div>
+                          <div className="space-y-1">
                             <div className="font-semibold text-[var(--navy)]">
                               {portal.name}
                             </div>
-                            <div className="mt-0.5 text-[var(--ink-muted)]">
+                            <div className="text-[var(--ink-muted)]">
                               {portal.note[locale]}
+                            </div>
+                            <div className="inline-flex flex-wrap items-center gap-1 rounded bg-[var(--surface-muted)] px-2 py-0.5 font-mono-code text-[10px] text-[var(--ink)]">
+                              <span className="font-semibold text-[var(--burgundy)]">
+                                {locale === "tr" ? "Otomatik Arama:" : "Pre-filled Query:"}
+                              </span>
+                              <span>{portal.queryLabel[locale]}</span>
                             </div>
                           </div>
                           <ExternalLink

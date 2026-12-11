@@ -62,8 +62,8 @@ export default async function HomePage({
     {
       href: `/${locale}/nesneler`,
       icon: <BookOpen className="h-5 w-5 text-[var(--burgundy)]" aria-hidden="true" />,
-      badge: `${nesneler.length}`,
-      title: locale === "tr" ? "Nesnelerin Gizli Faturası" : "Hidden Cost of Objects",
+      badge: locale === "tr" ? `${nesneler.length} Tıbbi Nesne` : `${nesneler.length} Medical Objects`,
+      title: locale === "tr" ? "Tıbbi Nesneler: Gizli Tarihler" : "Medical Objects: Hidden Histories",
       desc:
         locale === "tr"
           ? `Spekulumdan toz maskesine ve nabız oksimetresine ${nesneler.length} gündelik tıbbi nesnenin ardındaki belgeli hafızayı keşfedin.`
@@ -82,12 +82,12 @@ export default async function HomePage({
     {
       href: `/${locale}/atlas`,
       icon: <Compass className="h-5 w-5 text-[var(--archive-blue)]" aria-hidden="true" />,
-      badge: `${vakalar.length}`,
+      badge: locale === "tr" ? `${vakalar.length} Dosya · Harita` : `${vakalar.length} Dossiers · Map`,
       title: locale === "tr" ? "Zaman & Mekân Atlası" : "Time & Space Atlas",
       desc:
         locale === "tr"
-          ? `MÖ 1750'den günümüze, küreselden Osmanlı ve Türkiye'ye ${vakalar.length} doğrulanmış vakanın aranabilir arşivi.`
-          : `Searchable archive of ${vakalar.length} verified cases spanning 1750 BCE to the present, from global history to Ottoman-Turkish archives.`,
+          ? `MÖ 1750'den günümüze, küreselden Osmanlı ve Türkiye'ye ${vakalar.length} belgeli tarihsel vaka dosyasının aranabilir ve haritalı arşivi.`
+          : `Searchable archive and interactive geographic map of ${vakalar.length} documented historical case dossiers spanning 1750 BCE to the present.`,
     },
     {
       href: `/${locale}/direnis`,
@@ -102,10 +102,10 @@ export default async function HomePage({
     {
       href: `/${locale}/gelecek`,
       icon: <ShieldCheck className="h-5 w-5 text-[var(--green)]" aria-hidden="true" />,
-      badge: locale === "tr" ? "Rehber · 5 Soru" : "Guide · 5 Questions",
+      badge: locale === "tr" ? "Politika & Cep Kartı" : "Policy & Pocket Card",
       title:
         locale === "tr"
-          ? "Adil Tıp ve Aydınlatılmış Onam Soruları"
+          ? "Adil Tıp ve Aydınlatılmış Onam için Beş Soru"
           : "Five Questions for Equitable Healthcare and Informed Consent",
       desc:
         locale === "tr"
@@ -172,7 +172,9 @@ export default async function HomePage({
                   {vakalar.length}
                 </div>
                 <div className="text-xs text-[var(--ink-muted)]">
-                  {locale === "tr" ? "Belgeli Vaka Dosyası" : "Documented Case Dossiers"}
+                  {locale === "tr"
+                    ? "Belgeli Tarihsel Vaka Dosyası"
+                    : "Documented Historical Case Dossiers"}
                 </div>
               </Link>
               <Link

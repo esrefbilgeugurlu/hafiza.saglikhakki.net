@@ -6,6 +6,20 @@ export type Locale = "tr" | "en";
 export interface Kaynak {
   tur: string;
   referans: string;
+  kanit_notu?: string;
+}
+
+export interface BirincilBelgeKaydi {
+  id: string;
+  baslik: string;
+  tarih: string;
+  arsiv_kunyesi: string;
+  belge_turu: string;
+  ozgun_hukum_veya_ozet: string;
+  destekledigi_iddia: string;
+  acik_erisim_url: string;
+  acik_erisim_etiketi: string;
+  bagli_vaka_id: string;
 }
 
 export interface Vaka {

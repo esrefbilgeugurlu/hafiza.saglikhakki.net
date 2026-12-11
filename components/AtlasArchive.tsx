@@ -8,6 +8,7 @@ import {
   ArrowUpRight,
   LayoutGrid,
   List,
+  Map as MapIcon,
   MapPin,
   RotateCcw,
   Search,
@@ -17,10 +18,12 @@ import type { Locale, Vaka } from "@/types/archive";
 import {
   formatMediaCardBadge,
   getAllCaseMedia,
+  isRegionalOttomanOrTurkey,
   isSpecialTransparencyCase,
   type UiStrings,
 } from "@/lib/archive-data";
 import { getMediaFraming } from "@/lib/media-framing";
+import { AtlasGeoMap } from "./AtlasGeoMap";
 import { useCaseDrawer } from "./CaseDrawerContext";
 import { useImageLightbox } from "./ImageLightboxContext";
 
@@ -40,7 +43,7 @@ export function AtlasArchive({
   const [axis, setAxis] = useState<string>("ALL");
   const [evidence, setEvidence] = useState<string>("ALL");
   const [sortOrder, setSortOrder] = useState<"asc" | "desc">("asc");
-  const [viewMode, setViewMode] = useState<"grid" | "timeline">("grid");
+  const [viewMode, setViewMode] = useState<"grid" | "timeline" | "map">("grid");
 
   const mediaMap = useMemo(() => getAllCaseMedia(), []);
 
@@ -63,7 +66,11 @@ export function AtlasArchive({
     const q = query.trim().toLocaleLowerCase(locale === "tr" ? "tr-TR" : "en-US");
 
     const list = vakalar.filter((v) => {
-      if (scope !== "ALL" && v.kapsam !== scope) return false;
+      if (scope === "REGION_ALL") {
+        if (!isRegionalOttomanOrTurkey(v.kapsam)) return false;
+      } else if (scope !== "ALL" && v.kapsam !== scope) {
+        return false;
+      }
       if (axis !== "ALL" && !v.eksenler.includes(axis)) return false;
       if (evidence !== "ALL" && v.kanit_seviyesi !== evidence) return false;
       if (!q) return true;
@@ -133,6 +140,11 @@ export function AtlasArchive({
             >
               <option value="ALL">
                 {ui.labels.filter_scope}: {ui.labels.filter_all}
+              </option>
+              <option value="REGION_ALL">
+                {locale === "tr"
+                  ? "Osmanlı & Türkiye (Tümü)"
+                  : "Ottoman & Turkey (All Eras)"}
               </option>
               {scopes.map((s) => (
                 <option key={s} value={s}>
@@ -239,6 +251,18 @@ export function AtlasArchive({
                 <List className="h-3 w-3" aria-hidden="true" />
                 <span>{locale === "tr" ? "Zaman Tüneli" : "Timeline"}</span>
               </button>
+              <button
+                type="button"
+                onClick={() => setViewMode("map")}
+                className={`inline-flex items-center gap-1 rounded px-2 py-1 font-mono-code text-[11px] transition-colors ${
+                  viewMode === "map"
+                    ? "bg-[var(--navy-solid)] text-[#F5F2EB]"
+                    : "text-[var(--ink-muted)] hover:text-[var(--ink)]"
+                }`}
+              >
+                <MapIcon className="h-3 w-3" aria-hidden="true" />
+                <span>{locale === "tr" ? "Harita" : "Map"}</span>
+              </button>
             </div>
 
             <button
@@ -270,6 +294,13 @@ export function AtlasArchive({
             ? "Seçili filtrelerle eşleşen arşiv dosyası bulunamadı."
             : "No archival files match your active filters."}
         </div>
+      ) : viewMode === "map" ? (
+        <AtlasGeoMap
+          filteredCases={filtered}
+          allCases={vakalar}
+          locale={locale}
+          ui={ui}
+        />
       ) : viewMode === "timeline" ? (
         <ol className="relative space-y-4 border-l-2 border-[var(--navy)]/30 pl-5 sm:pl-7">
           {filtered.map((vaka) => {

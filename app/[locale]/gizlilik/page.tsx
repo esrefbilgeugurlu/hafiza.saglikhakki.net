@@ -76,8 +76,8 @@ export default async function GizlilikPage({
 
         <p className="text-sm leading-relaxed text-[var(--ink)] sm:text-[15px]">
           {locale === "tr"
-            ? `Tıbbın Hafızası; tıp tarihinin bilimsel ilerlemelerini, etik ihlallerini, adı unutulan öznelerini ve insan hakları mücadelesini birlikte inceleyerek, Antik Çağ'dan 21. yüzyıla küresel arşivlerden Osmanlı ve Cumhuriyet dönemi Türkiye tıp tarihine uzanan ${caseCount} belgeli vakayı bir araya getirir. Amacımız bilime, aşıya ya da klinik araştırmalara karşı çıkmak değil; aydınlatılmış onamın, hasta haklarının ve herkes için adil erişimin kamusal hafızasını güçlendirmektir.`
-            : `Memory of Medicine examines scientific advances alongside ethical violations, erased subjects, and human rights struggles across ${caseCount} verified cases bridging global medical history and Ottoman-Turkish archives from Antiquity to the 21st century. Rather than opposing science, vaccines, or clinical research, it strengthens public memory around informed consent, patient rights, and equitable access to care.`}
+            ? `Tıbbın Hafızası; tıp tarihinin bilimsel ilerlemelerini, etik ihlallerini, adı unutulan öznelerini ve insan hakları mücadelesini birlikte inceleyerek, Antik Çağ'dan 21. yüzyıla küresel arşivlerden Osmanlı ve Cumhuriyet dönemi Türkiye tıp tarihine uzanan ${caseCount} belgeli tarihsel vaka dosyasını bir araya getirir. Amacımız bilime, aşıya ya da klinik araştırmalara karşı çıkmak değil; aydınlatılmış onamın, hasta haklarının ve herkes için adil erişimin kamusal hafızasını güçlendirmektir.`
+            : `Memory of Medicine examines scientific advances alongside ethical violations, erased subjects, and human rights struggles across ${caseCount} documented historical case dossiers bridging global medical history and Ottoman-Turkish archives from Antiquity to the 21st century. Rather than opposing science, vaccines, or clinical research, it strengthens public memory around informed consent, patient rights, and equitable access to care.`}
         </p>
 
         <ul className="grid gap-3 pt-1 text-xs text-[var(--ink-muted)] sm:grid-cols-3">

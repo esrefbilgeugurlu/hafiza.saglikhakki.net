@@ -1,4 +1,5 @@
 import type {
+  BirincilBelgeKaydi,
   EtikBelge,
   GelecekRehberVerisi,
   GlossaryTerm,
@@ -21,6 +22,7 @@ import etikCizelgeTr from "@/data/tr/etik-cizelge.json";
 import gelecekRehberTr from "@/data/tr/gelecek-rehber.json";
 import editoryalMetinlerTr from "@/data/tr/editoryal-metinler.json";
 import sunumTr from "@/data/tr/sunum.json";
+import birincilBelgelerTr from "@/data/tr/birincil-belgeler.json";
 
 import vakalarEn from "@/data/en/vakalar.json";
 import nesnelerEn from "@/data/en/nesneler.json";
@@ -29,6 +31,7 @@ import etikCizelgeEn from "@/data/en/etik-cizelge.json";
 import gelecekRehberEn from "@/data/en/gelecek-rehber.json";
 import editoryalMetinlerEn from "@/data/en/editoryal-metinler.json";
 import sunumEn from "@/data/en/sunum.json";
+import birincilBelgelerEn from "@/data/en/birincil-belgeler.json";
 
 export interface ScrollytellingScene {
   sahne: number;
@@ -69,6 +72,10 @@ export interface ArchiveMediaEntry {
 export interface OpenArchivePortal {
   name: string;
   url: string;
+  queryLabel: {
+    tr: string;
+    en: string;
+  };
   note: {
     tr: string;
     en: string;
@@ -82,6 +89,7 @@ export interface AggregatedCitation {
   id: string;
   tur: string;
   referans: string;
+  kanit_notu?: string;
   sourceKind: "case" | "milestone";
   linkedId: string;
   linkedTitle: string;
@@ -135,6 +143,30 @@ export function getSunum(locale: Locale): SunumVerisi {
   return (locale === "tr" ? sunumTr : sunumEn) as SunumVerisi;
 }
 
+export function getBirincilBelgeler(locale: Locale): BirincilBelgeKaydi[] {
+  return (locale === "tr"
+    ? birincilBelgelerTr
+    : birincilBelgelerEn) as BirincilBelgeKaydi[];
+}
+
+export function getBirincilBelgelerByVakaId(
+  locale: Locale,
+  vakaId: string
+): BirincilBelgeKaydi[] {
+  return getBirincilBelgeler(locale).filter(
+    (doc) => doc.bagli_vaka_id === vakaId
+  );
+}
+
+export function isRegionalOttomanOrTurkey(kapsam: string): boolean {
+  return (
+    kapsam.includes("Osmanlı") ||
+    kapsam.includes("Ottoman") ||
+    kapsam.includes("Türkiye") ||
+    kapsam.includes("Turkey")
+  );
+}
+
 export function getCaseMedia(caseId: string): ArchiveMediaEntry | null {
   const map = archiveMedia.cases as Record<string, ArchiveMediaEntry>;
   return map[caseId] ?? null;
@@ -159,97 +191,406 @@ export function getObjectMedia(objectId: string): ArchiveMediaEntry | null {
   return map[objectId] ?? null;
 }
 
-export function getOpenArchiveLinks(vaka: Vaka): OpenArchivePortal[] {
-  const portals: OpenArchivePortal[] = [];
-  const isOttoman =
-    vaka.kapsam.includes("Osmanlı") || vaka.kapsam.includes("Ottoman");
+interface CaseArchiveQueryConfig {
+  pubmed: string;
+  dergipark?: { tr: string; en: string };
+  salt?: string;
+  tbmm?: string;
+  mevzuatNo?: { no: string; tertip: string; labelTr: string; labelEn: string };
+  wellcome?: string;
+  nuremberg?: string;
+  ushmm?: string;
+  nara?: string;
+  whoIris?: string;
+  internetArchive?: string;
+}
 
-  if (isOttoman) {
-    portals.push(
-      {
-        name: "SALT Araştırma",
-        url: "https://archives.saltresearch.org",
-        note: {
-          tr: "Geç Osmanlı ve erken Cumhuriyet sağlık, hastane ve basın arşivleri",
-          en: "Late Ottoman & early Republican medical, hospital, and press archives",
-        },
-      },
-      {
+const CASE_ARCHIVE_QUERIES: Record<string, CaseArchiveQueryConfig> = {
+  "antik-cag-beden-hiyerarsisi": {
+    pubmed: "Hammurabi medicine Herophilus Alexandria ethics",
+    wellcome: "Hammurabi ancient medicine dissection",
+    internetArchive: "Celsus De Medicina vivisection Alexandria",
+  },
+  "osmanli-cerrahi-riza-senetleri-1524": {
+    pubmed: "25827701 OR (Bursa consent Sharia 1524)",
+    dergipark: { tr: "cerrahi rıza senedi şeriyye sicili", en: "Ottoman surgical consent deed Sharia court" },
+    salt: "şeriyye sicili tabip cerrah",
+  },
+  "ingiltere-anatomi-yasasi-1832": {
+    pubmed: "Anatomy Act 1832 workhouse dissection",
+    wellcome: "Anatomy Act 1832",
+    internetArchive: "Anatomy Act 1832 2 & 3 Will IV c 75",
+  },
+  "osmanli-ebelik-ve-frengi-denetimi": {
+    pubmed: "Ottoman syphilis midwifery public health Kastamonu",
+    dergipark: { tr: "Osmanlı ebelik frengi nizamnamesi", en: "Ottoman midwifery syphilis regulation" },
+    tbmm: "Frengi",
+    salt: "frengi hastanesi ebelik",
+  },
+  "anarcha-betsey-lucy-1845": {
+    pubmed: "Anarcha Betsey Lucy Sims fistula ethics",
+    wellcome: "vesicovaginal fistula Marion Sims",
+    internetArchive: "Marion Sims The Story of My Life fistula",
+  },
+  "itaatsizligin-tibbilesmesi-1851": {
+    pubmed: "drapetomania Cartwright slavery hysteria Salpetriere",
+    wellcome: "Salpetriere Charcot hysteria",
+    internetArchive: "Cartwright Diseases and Physical Peculiarities 1851",
+  },
+  "toptasi-bimarhanesi-1873": {
+    pubmed: "Toptasi mental hospital Ottoman psychiatry",
+    dergipark: { tr: "Toptaşı Bimarhanesi Bakırköy", en: "Toptasi mental asylum Ottoman psychiatry" },
+    salt: "Toptaşı Bimarhanesi Mazhar Osman",
+  },
+  "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892": {
+    pubmed: "Ottoman smallpox vaccination Telkihhane Hifzissihha",
+    dergipark: { tr: "Telkihhane çiçek aşısı nizamnamesi", en: "Telkihhane Ottoman smallpox vaccination" },
+    salt: "Telkihhane çiçek aşısı Hıfzıssıhha",
+    tbmm: "Hıfzıssıhha",
+  },
+  "somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906": {
+    pubmed: "Lomidine Cameroon Atoxyl sleeping sickness colonial medicine",
+    wellcome: "sleeping sickness trypanosomiasis atoxyl",
+    whoIris: "trypanosomiasis pentamidine Cameroon",
+  },
+  "osmanli-savas-esirleri-seydibesir-1914": {
+    pubmed: "Ottoman prisoners of war Sidi Bishr Krasnoyarsk trachoma",
+    dergipark: { tr: "Seydibeşir esir kampı trahom", en: "Sidi Bishr Ottoman POW trachoma" },
+    tbmm: "Seydibeşir",
+    salt: "Mısır esir kampı Seydibeşir",
+  },
+  "erzurum-tifus-etigi-tartismasi-1915": {
+    pubmed: "Tevfik Saglam typhus human experimentation 1915 Ottoman",
+    dergipark: { tr: "Erzurum tifüs Tevfik Sağlam Hamdi Suat", en: "Erzurum typhus vaccine experiment 1915" },
+    salt: "Tevfik Sağlam tifüs aşısı",
+  },
+  "dr-safiye-ali-direnis-1923": {
+    pubmed: "Safiye Ali women physicians Turkey Sut Damlasi",
+    dergipark: { tr: "Safiye Ali Zaruhi Kavalcıyan kadın hekim", en: "Safiye Ali Kavalciyan pioneer women physicians" },
+    salt: "Safiye Ali Süt Damlası",
+    tbmm: "kadın tabip Darülfünun",
+  },
+  "kuresel-ojeni-ve-aktion-t4-1927": {
+    pubmed: "Buck v Bell forced sterilization Aktion T4 eugenics",
+    nuremberg: "euthanasia T4 Karl Brandt",
+    ushmm: "Aktion T4 euthanasia program",
+  },
+  "erken-cumhuriyet-ojeni-tartismasi-1930": {
+    pubmed: "eugenics early Republican Turkey Umumi Hifzissihha",
+    dergipark: { tr: "erken Cumhuriyet öjeni Umumi Hıfzıssıhha", en: "early Republican Turkey eugenics" },
+    mevzuatNo: {
+      no: "1593",
+      tertip: "3",
+      labelTr: "1593 Sayılı Umumi Hıfzıssıhha Kanunu",
+      labelEn: "Law No. 1593 on Public Hygiene",
+    },
+    tbmm: "Umumi Hıfzıssıhha",
+  },
+  "lubeck-bcg-ve-elixir-sulfanilamide-1930": {
+    pubmed: "35768132 OR 8973235 OR (Elixir Sulfanilamide 1937)",
+    wellcome: "Lubeck BCG disaster 1930",
+    internetArchive: "Elixir Sulfanilamide 1937 FDA report",
+  },
+  "tuskegee-frengi-deneyi-1932": {
+    pubmed: "Tuskegee syphilis study Belmont Report ethics",
+    nara: "Tuskegee Syphilis Study",
+    internetArchive: "Belmont Report 1979 HEW",
+  },
+  "lobotomi-ve-vipeholm-engellilik-1935": {
+    pubmed: "Vipeholm dental caries study OR Rosemary Kennedy lobotomy ethics",
+    wellcome: "prefrontal lobotomy leucotomy",
+    internetArchive: "Vipeholm dental caries study 1954",
+  },
+  "ravensbruck-ve-birim-731": {
+    pubmed: "Ravensbruck sulfonamide experiments OR Unit 731 Harbin ethics",
+    nuremberg: "Ravensbruck Jadwiga Dzido sulfanilamide",
+    ushmm: "Ravensbruck medical experiments",
+  },
+  "kanada-yerli-yatili-okul-beslenme-deneyleri-1942": {
+    pubmed: "Ian Mosby nutritional experiments Canadian residential schools",
+    internetArchive: "Truth and Reconciliation Commission Canada nutrition experiments",
+    whoIris: "Indigenous nutrition child health inequality",
+  },
+  "insan-radyasyon-deneyleri-achre-1945": {
+    pubmed: "Advisory Committee Human Radiation Experiments Fernald Vanderbilt",
+    nara: "Advisory Committee Human Radiation Experiments",
+    internetArchive: "ACHRE Final Report 1995",
+  },
+  "guatemala-frengi-deneyleri-1946": {
+    pubmed: "Reverby Guatemala syphilis study 1946 Ethically Impossible",
+    nara: "Guatemala STD Inoculation Study 1946",
+    internetArchive: "Ethically Impossible STD Research Guatemala 2011",
+  },
+  "henrietta-lacks-ve-porto-riko-hapi": {
+    pubmed: "Henrietta Lacks HeLa consent OR Puerto Rico Enovid Pincus trial",
+    nara: "Nelson Pill Hearings 1970 oral contraceptives",
+    internetArchive: "Henrietta Lacks HeLa tissue culture Gey 1952",
+  },
+  "holmesburg-hapishanesi-deneyleri-1951": {
+    pubmed: "Holmesburg Prison Kligman human experimentation 45 CFR 46",
+    nara: "prisoner research 45 CFR 46 Subpart C",
+    internetArchive: "Holmesburg Prison medical experiments",
+  },
+  "des-ve-dalkon-shield-kadin-sagligi-1953": {
+    pubmed: "1172860 OR Herbst clear-cell adenocarcinoma DES OR Dalkon Shield MMWR 1983",
+    nara: "Medical Device Amendments 1976 Dalkon Shield",
+    internetArchive: "MMWR 1983 Elevated Risk Pelvic Inflammatory Disease Dalkon Shield",
+  },
+  "willowbrook-ve-beecher-ifsasi-1956": {
+    pubmed: "Henry Beecher Ethics and Clinical Research 1966 OR Willowbrook hepatitis Krugman",
+    nara: "Willowbrook State School consent decree",
+    internetArchive: "Willowbrook Wars Rothman Beecher 1966",
+  },
+  "talidomid-ve-frances-kelsey-1957": {
+    pubmed: "Frances Kelsey thalidomide Kefauver-Harris 1962",
+    nara: "Frances Oldham Kelsey FDA thalidomide",
+    wellcome: "thalidomide tragedy congenital",
+  },
+  "nusret-fisek-sagligin-sosyallestirilmesi-1961": {
+    pubmed: "Nusret Fisek socialization health services Turkey 224",
+    dergipark: { tr: "Nusret Fişek 224 sayılı kanun sosyalleştirme", en: "Nusret Fisek Law 224 socialization Turkey" },
+    mevzuatNo: {
+      no: "224",
+      tertip: "4",
+      labelTr: "224 Sayılı Sosyalleştirme Kanunu",
+      labelEn: "Law No. 224 (Socialization of Health Services)",
+    },
+    tbmm: "Sağlık Hizmetlerinin Sosyalleştirilmesi",
+  },
+  "jewish-chronic-disease-hospital-kanser-deneyi-1963": {
+    pubmed: "Jewish Chronic Disease Hospital cancer cell Southam Langer 1964",
+    nara: "Hyman v Jewish Chronic Disease Hospital 1965",
+    internetArchive: "Jay Katz Experimentation with Human Beings 1972",
+  },
+  "interseks-cerrahileri-ve-david-reimer-1967": {
+    pubmed: "Diamond Sigmundson 1997 David Reimer intersex surgery ethics",
+    whoIris: "intersex human rights medical interventions",
+    internetArchive: "Malta Gender Identity Sex Characteristics Act 2015",
+  },
+  "yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973": {
+    pubmed: "Jane Lawrence Indian Health Service sterilization OR Madrigal v Quilligan",
+    nara: "GAO Investigation Indian Health Service sterilization 1976",
+    internetArchive: "Peru anticoncepcion quirurgica Defensoria del Pueblo",
+  },
+  "cuzzam-damgalamasi-ve-turkan-saylan-1976": {
+    pubmed: "Aytekin Saylan Leprosy Review 1988 Turkey Bakirkoy",
+    dergipark: { tr: "Türkan Saylan cüzzam Bakırköy miskinler", en: "Turkan Saylan leprosy Turkey stigma" },
+    salt: "Bakırköy cüzzam Türkan Saylan",
+  },
+  "hiv-aids-act-up-ve-hasta-devrimi-1987": {
+    pubmed: "ACT UP clinical trials accelerated approval HIV activism",
+    whoIris: "Doha Declaration TRIPS public health medicines access",
+    internetArchive: "ACT UP FDA protest 1988 Impure Science",
+  },
+  "havasupai-kabilesi-genetik-onam-davasi-1990": {
+    pubmed: "20538622 OR (Havasupai biobank genetic consent)",
+    nara: "Havasupai Tribe Arizona Board of Regents genetic",
+    internetArchive: "Havasupai Hart Sobraske Investigative Report 2003",
+  },
+  "silikozis-ve-kot-taslama-iscileri-2005": {
+    pubmed: "Akgun silicosis denim sandblasters European Respiratory Journal 2008",
+    dergipark: { tr: "kot taşlama silikozis işçileri", en: "denim sandblasting silicosis Turkey" },
+    mevzuatNo: {
+      no: "6111",
+      tertip: "5",
+      labelTr: "6111 Sayılı Kanun (Silikozis Aylığı Düzenlemesi)",
+      labelEn: "Law No. 6111 (Silicosis Disability Pension Provisions)",
+    },
+    tbmm: "kot kumlama silikozis",
+  },
+  "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014": {
+    pubmed: "Semmelweis childbed fever OR maternal mortality disparities WHO disrespectful childbirth",
+    whoIris: "prevention elimination disrespect abuse facility-based childbirth",
+    wellcome: "Ignaz Semmelweis childbed fever Vienna",
+  },
+  "ilac-dozlari-genetik-ve-klinik-formuller": {
+    pubmed: "Zucker Prendergast sex differences pharmacokinetics OR eGFR spirometry race",
+    whoIris: "sex gender representation clinical trials",
+    internetArchive: "NKF ASN Task Force race eGFR 2021",
+  },
+  "bugunun-karanlik-odalari-veri-onyargisi": {
+    pubmed: "Sjoding pulse oximetry racial bias NEJM OR Obermeyer healthcare algorithm Science",
+    whoIris: "artificial intelligence ethics equity health",
+    internetArchive: "Criado Perez Invisible Women medical bias",
+  },
+  "faz-1-profesyonel-gonulluler-ve-etik-ihraci": {
+    pubmed: "Fisher Adverse Events Phase I healthy volunteers OR TRUST code ethics dumping",
+    whoIris: "Surveillance System Attacks on Health Care clinical trial ethics",
+    internetArchive: "TRUST Global Code of Conduct equitable research partnerships",
+  },
+  "10-90-acigi-ve-asi-adaletsizligi": {
+    pubmed: "Pedrique neglected diseases Lancet Global Health OR 10/90 gap vaccine equity",
+    whoIris: "neglected tropical diseases R&D gap TRIPS vaccine equity",
+    internetArchive: "Global Forum for Health Research 10/90 Report",
+  },
+  "nadir-hastaliklar-yetim-ilac-paradoksu": {
+    pubmed: "Farooq sickle cell cystic fibrosis funding JAMA Network Open OR Cleary NIH orphan drugs",
+    whoIris: "orphan drugs rare diseases pricing transparency",
+    internetArchive: "Orphan Drug Act 1983 rare disease access",
+  },
+};
+
+export function getOpenArchiveLinks(
+  vaka: Vaka,
+  locale: Locale = "tr"
+): OpenArchivePortal[] {
+  const portals: OpenArchivePortal[] = [];
+  const q = CASE_ARCHIVE_QUERIES[vaka.id] ?? {
+    pubmed: `${vaka.baslik} ethics consent`,
+  };
+  const regional = isRegionalOttomanOrTurkey(vaka.kapsam);
+
+  if (regional) {
+    if (q.dergipark) {
+      const term = q.dergipark[locale];
+      portals.push({
         name: "DergiPark",
-        url: "https://dergipark.org.tr",
+        url: `https://dergipark.org.tr/${locale}/search?q=${encodeURIComponent(term)}&section=articles`,
+        queryLabel: { tr: term, en: term },
         note: {
-          tr: "Osmanlı Bilimi Araştırmaları, Lokman Hekim ve Türkiye Biyoetik Dergisi",
-          en: "Turkish peer-reviewed medical history & bioethics journals",
+          tr: "Türkçe ve İngilizce hakemli tıp tarihi ve biyoetik makalelerinde otomatik arama",
+          en: "Pre-filtered search in Turkish & international medical history journals",
         },
-      },
-      {
-        name: "TBMM Zabıt Cerideleri",
-        url: "https://www.tbmm.gov.tr",
-        note: {
-          tr: "1921 esir müzakereleri ve sağlık mevzuatı tutanakları",
-          en: "1921 parliamentary debates and public health legislative transcripts",
-        },
-      },
-      {
-        name: "T.C. Cumhurbaşkanlığı Devlet Arşivleri",
-        url: "https://www.devletarsivleri.gov.tr",
-        note: {
-          tr: "Osmanlı Arşivi (BOA) sıhhiye, bimarhane ve nizamname belgeleri",
-          en: "Presidency of State Archives Ottoman sanitary, asylum, and decree catalogs",
-        },
-      },
-      {
-        name: "Mevzuat Bilgi Sistemi (Resmî Gazete)",
-        url: "https://www.mevzuat.gov.tr",
-        note: {
-          tr: "1593 Umumi Hıfzıssıhha, 224 Sayılı Kanun, 6111 Sayılı Kanun ve Hasta Hakları Yönetmeliği",
-          en: "Official Gazette texts: Law No. 1593, Law No. 224, Law No. 6111, and Patient Rights Regulation",
-        },
-      }
-    );
-  } else {
-    if (
-      vaka.id === "ravensbruck-ve-birim-731" ||
-      vaka.id === "kuresel-ojeni-ve-aktion-t4-1927"
-    ) {
-      portals.push(
-        {
-          name: "Harvard Nuremberg Trials Project",
-          url: "https://nuremberg.law.harvard.edu",
-          note: {
-            tr: "Doktorlar Davası (Medical Case) birincil tutanak ve kanıt belgeleri",
-            en: "Primary transcripts and evidence exhibits from the Nuremberg Medical Case",
-          },
-        },
-        {
-          name: "USHMM Collections",
-          url: "https://www.ushmm.org",
-          note: {
-            tr: "Aktion T4 ve Ravensbrück kurban kayıtları ve tanıklık arşivleri",
-            en: "Archival records and survivor testimonies on Aktion T4 and Ravensbrück",
-          },
-        }
-      );
+      });
     }
 
-    portals.push(
-      {
-        name: "Wellcome Collection",
-        url: "https://wellcomecollection.org",
+    if (q.salt) {
+      portals.push({
+        name: "SALT Araştırma",
+        url: `https://archives.saltresearch.org/simple-search?query=${encodeURIComponent(q.salt)}`,
+        queryLabel: { tr: q.salt, en: q.salt },
         note: {
-          tr: "Açık lisanslı tıp tarihi gravürleri, el yazmaları ve belgeler",
-          en: "Open-access historical medical engravings, manuscripts, and archives",
+          tr: "Geç Osmanlı ve Cumhuriyet dönemi sağlık, hastane ve basın arşivlerinde sorgu",
+          en: "Query late Ottoman & Republican medical, hospital, and press collections",
         },
+      });
+    }
+
+    if (q.tbmm) {
+      portals.push({
+        name: "TBMM Açık Erişim & Zabıtlar",
+        url: `https://acikerisim.tbmm.gov.tr/simple-search?query=${encodeURIComponent(q.tbmm)}`,
+        queryLabel: { tr: q.tbmm, en: q.tbmm },
+        note: {
+          tr: "Meclis tutanakları, sağlık yasama raporları ve tarihî zabıtlarda doğrudan arama",
+          en: "Direct repository query across Turkish Parliamentary transcripts & reports",
+        },
+      });
+    }
+
+    if (q.mevzuatNo) {
+      portals.push({
+        name: "Mevzuat Bilgi Sistemi (Resmî Gazete)",
+        url: `https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=${q.mevzuatNo.no}&MevzuatTur=1&MevzuatTertip=${q.mevzuatNo.tertip}`,
+        queryLabel: { tr: q.mevzuatNo.labelTr, en: q.mevzuatNo.labelEn },
+        note: {
+          tr: "İlgili kanunun yürürlükteki Resmî Gazete metnine doğrudan bağlantı",
+          en: "Direct Official Gazette link to the consolidated statutory text",
+        },
+      });
+    }
+
+    portals.push({
+      name: "PubMed Central (PMC)",
+      url: `https://pmc.ncbi.nlm.nih.gov/search/?term=${encodeURIComponent(q.pubmed)}`,
+      queryLabel: { tr: q.pubmed, en: q.pubmed },
+      note: {
+        tr: "Uluslararası açık erişimli tıp tarihi ve halk sağlığı literatüründe otomatik sorgu",
+        en: "Pre-filled search across open-access full-text medical history studies",
       },
-      {
-        name: "PubMed Central (PMC)",
-        url: "https://www.ncbi.nlm.nih.gov/pmc/",
+    });
+  } else {
+    if (q.nuremberg) {
+      portals.push({
+        name: "Harvard Nuremberg Trials Project",
+        url: `https://nuremberg.law.harvard.edu/search?q=${encodeURIComponent(q.nuremberg)}`,
+        queryLabel: { tr: q.nuremberg, en: q.nuremberg },
         note: {
-          tr: "Açık erişimli hakemli tıp etiği, farmakoloji ve klinik eşitlik makaleleri",
-          en: "Open-access peer-reviewed bioethics, pharmacology, and health equity studies",
+          tr: "Doktorlar Davası birincil tutanak ve delil belgelerinde dosya odaklı arama",
+          en: "Case-specific query inside Nuremberg Medical Case trial transcripts & exhibits",
         },
-      }
-    );
+      });
+    }
+
+    if (q.ushmm) {
+      portals.push({
+        name: "USHMM Collections",
+        url: `https://collections.ushmm.org/search/?q=${encodeURIComponent(q.ushmm)}`,
+        queryLabel: { tr: q.ushmm, en: q.ushmm },
+        note: {
+          tr: "Aktion T4 ve kamp deneylerine dair arşiv kayıtlarında otomatik sorgu",
+          en: "Targeted archive query for Aktion T4 and camp experiment records",
+        },
+      });
+    }
+
+    if (q.nara) {
+      portals.push({
+        name: "U.S. National Archives (NARA)",
+        url: `https://catalog.archives.gov/search?q=${encodeURIComponent(q.nara)}`,
+        queryLabel: { tr: q.nara, en: q.nara },
+        note: {
+          tr: "ABD federal komisyon raporları, mahkeme kayıtları ve kamu sağlığı belgeleri",
+          en: "Pre-filled federal commission, court docket, and agency catalog search",
+        },
+      });
+    }
+
+    if (q.whoIris) {
+      portals.push({
+        name: "WHO IRIS Document Repository",
+        url: `https://iris.who.int/discover?query=${encodeURIComponent(q.whoIris)}`,
+        queryLabel: { tr: q.whoIris, en: q.whoIris },
+        note: {
+          tr: "Dünya Sağlık Örgütü politika belgeleri ve bildirgelerinde otomatik arama",
+          en: "Pre-filled search across official World Health Organization archives",
+        },
+      });
+    }
+
+    if (q.wellcome) {
+      portals.push({
+        name: "Wellcome Collection",
+        url: `https://wellcomecollection.org/works?query=${encodeURIComponent(q.wellcome)}`,
+        queryLabel: { tr: q.wellcome, en: q.wellcome },
+        note: {
+          tr: "Açık lisanslı tıp tarihi gravürleri, el yazmaları ve belgelerinde arama",
+          en: "Targeted query across open-access historical medical works & manuscripts",
+        },
+      });
+    }
+
+    if (q.internetArchive && !q.nara && !q.ushmm) {
+      portals.push({
+        name: "Internet Archive",
+        url: `https://archive.org/search?query=${encodeURIComponent(q.internetArchive)}`,
+        queryLabel: { tr: q.internetArchive, en: q.internetArchive },
+        note: {
+          tr: "Tarihî raporlar, meclis tutanakları ve açık dijital kitaplarda arama",
+          en: "Pre-filled search across historical reports and digitized sourcebooks",
+        },
+      });
+    }
+
+    portals.push({
+      name: "PubMed (NIH / NLM)",
+      url: `https://pubmed.ncbi.nlm.nih.gov/?term=${encodeURIComponent(q.pubmed)}`,
+      queryLabel: { tr: q.pubmed, en: q.pubmed },
+      note: {
+        tr: "Bu vaka dosyasıyla eşleşen hakemli makalelerde ve PMID kayıtlarında otomatik arama",
+        en: "Pre-filled search for peer-reviewed literature & PMIDs linked to this dossier",
+      },
+    });
+
+    portals.push({
+      name: "PubMed Central (PMC)",
+      url: `https://pmc.ncbi.nlm.nih.gov/search/?term=${encodeURIComponent(q.pubmed)}`,
+      queryLabel: { tr: q.pubmed, en: q.pubmed },
+      note: {
+        tr: "Tam metin açık erişimli biyomedikal tarih ve etik makalelerinde sorgu",
+        en: "Full-text open-access bioethics and clinical history article search",
+      },
+    });
   }
 
   return portals;
@@ -357,6 +698,7 @@ export function getAggregatedBibliography(locale: Locale): AggregatedCitation[] 
         id: `case-${vaka.id}-${idx}`,
         tur: k.tur,
         referans: k.referans,
+        kanit_notu: k.kanit_notu,
         sourceKind: "case",
         linkedId: vaka.id,
         linkedTitle: vaka.baslik,

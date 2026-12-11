@@ -118,8 +118,8 @@ export function buildJsonLd(locale: Locale) {
         "@type": "Dataset",
         name:
           locale === "tr"
-            ? "Tıbbın Hafızası – Doğrulanmış Tıp Tarihi ve Biyoetik Vaka Arşivi"
-            : "Memory of Medicine – Verified Medical History & Bioethics Case Archive",
+            ? "Tıbbın Hafızası – Belgeli Tıp Tarihi ve Biyoetik Vaka Arşivi"
+            : "Memory of Medicine – Documented Medical History & Bioethics Case Archive",
         description: siteConfig.seo[locale].default_description,
         url: `${base}/${locale}/atlas`,
         license: "https://creativecommons.org/licenses/by-nc-sa/4.0/",

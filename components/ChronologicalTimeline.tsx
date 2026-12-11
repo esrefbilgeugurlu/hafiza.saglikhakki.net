@@ -3,7 +3,11 @@
 import React, { useMemo, useRef, useState } from "react";
 import { ArrowUpRight, Clock, MapPin } from "lucide-react";
 import type { Locale, Vaka } from "@/types/archive";
-import { getAllCaseMedia, type UiStrings } from "@/lib/archive-data";
+import {
+  getAllCaseMedia,
+  isRegionalOttomanOrTurkey,
+  type UiStrings,
+} from "@/lib/archive-data";
 import { getMediaFraming } from "@/lib/media-framing";
 import { useCaseDrawer } from "./CaseDrawerContext";
 
@@ -33,8 +37,17 @@ export function ChronologicalTimeline({
   );
 
   const scopes = useMemo(
-    () => Array.from(new Set(vakalar.map((v) => v.kapsam))),
-    [vakalar]
+    () => [
+      {
+        value: "REGION_ALL",
+        label: locale === "tr" ? "Osmanlı & Türkiye" : "Ottoman & Turkey",
+      },
+      {
+        value: locale === "tr" ? "Küresel" : "Global",
+        label: locale === "tr" ? "Küresel" : "Global",
+      },
+    ],
+    [locale]
   );
 
   const eras: { key: EraKey; label: string; range: [number, number] }[] = [
@@ -86,7 +99,11 @@ export function ChronologicalTimeline({
         if (v.yil_siralama < activeRange[0] || v.yil_siralama > activeRange[1]) {
           return false;
         }
-        if (scope !== "ALL" && v.kapsam !== scope) return false;
+        if (scope === "REGION_ALL") {
+          if (!isRegionalOttomanOrTurkey(v.kapsam)) return false;
+        } else if (scope !== "ALL" && v.kapsam !== scope) {
+          return false;
+        }
         return true;
       }),
     [sortedCases, activeRange, scope]
@@ -139,19 +156,19 @@ export function ChronologicalTimeline({
           </button>
           {scopes.map((s) => (
             <button
-              key={s}
+              key={s.value}
               type="button"
               onClick={() => {
-                setScope(s === scope ? "ALL" : s);
+                setScope(s.value === scope ? "ALL" : s.value);
                 setExpanded(false);
               }}
               className={`rounded border px-2.5 py-1 font-mono-code text-xs transition-colors ${
-                scope === s
+                scope === s.value
                   ? "border-[var(--navy)] bg-[var(--navy-solid)] text-[#F5F2EB]"
                   : "border-[var(--border)] bg-[var(--surface)] text-[var(--ink-muted)] hover:text-[var(--ink)]"
               }`}
             >
-              {s}
+              {s.label}
             </button>
           ))}
         </div>

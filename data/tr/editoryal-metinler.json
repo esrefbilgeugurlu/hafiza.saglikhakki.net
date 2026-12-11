@@ -114,6 +114,13 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "11 Aralık 2026",
+      "surum": "v1.5",
+      "baslik": "40 Dosya Kaynakça Denetimi, Birincil Belge Seçkisi, Otomatik Arşiv Sorguları ve Coğrafi Sağlık Haritası",
+      "aciklama": "Tüm 40 vaka dosyasındaki kaynakça sınıflandırmaları denetlendi ve her kaynağa desteklediği iddiayı gösteren dayanak notu (kanit_notu) eklendi; Dalkon Shield dosyasına Tatum (1975) ile CDC (1983) çalışmaları eklenip 1976 yasası bağlamı dengelendi; Öncü Kadın Hekimler dosyasına BOA İ.SH. (1896) ve Şeref Etker (2012/2021) makaleleri ile Safiye Ali fotoğraf alt yazısı revizyonu işlendi; 1900 Prusya Yönergesi'ne 1891 ve 1894 öncülleri eklendi; Osmanlı ve Türkiye Cumhuriyeti kapsam etiketleri ayrıştırıldı; 12 özgün yasa/sicil belgesinden oluşan Birincil Belge Seçkisi, vaka bazlı otomatik arşiv arama bağlantıları ve Zaman & Mekân Atlası içine interaktif coğrafi harita eklendi.",
+      "bagli_vaka_id": "des-ve-dalkon-shield-kadin-sagligi-1953"
+    },
+    {
+      "tarih": "11 Aralık 2026",
       "surum": "v1.3",
       "baslik": "1885 Osmanlı Aşı Düzenlemesi, 1900 Prusya Yönergesi ve 2022 Lübeck Revizyonu",
       "aciklama": "Aşı Hafızası dosyasına 30 Mayıs 1885 tarihli 9 maddelik düzenleme ile 21 Temmuz 1894 tarihli 25 maddelik nizamname arasındaki kapsam farkı işlendi; Etik Çizelgesi'ne 29 Aralık 1900 Prusya Yönergesi (Vollmann & Winau, BMJ 1996) eklendi; 1930 Lübeck BCG faciasında tarihsel 72 ölüm aktarımı ile 2022 ERR değerlendirmesindeki 67 tüberküloz ölümü ayrıştırıldı.",

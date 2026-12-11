@@ -1,8 +1,23 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
-import { AlertTriangle, ArrowUpRight, BookMarked, BookOpen, ExternalLink, History, Search } from "lucide-react";
-import type { GlossaryTerm, Locale, RevisionLogEntry, Vaka } from "@/types/archive";
+import {
+  AlertTriangle,
+  ArrowUpRight,
+  BookMarked,
+  BookOpen,
+  ExternalLink,
+  FileText,
+  History,
+  Search,
+} from "lucide-react";
+import type {
+  BirincilBelgeKaydi,
+  GlossaryTerm,
+  Locale,
+  RevisionLogEntry,
+  Vaka,
+} from "@/types/archive";
 import {
   classifySourceTier,
   extractPubMedUrl,
@@ -18,6 +33,7 @@ export function MethodologyView({
   principles,
   glossary,
   revisionLog,
+  primaryDocs,
   vakalar,
   citations,
   locale,
@@ -26,6 +42,7 @@ export function MethodologyView({
   principles: MethodologyPrinciple[];
   glossary: GlossaryTerm[];
   revisionLog: RevisionLogEntry[];
+  primaryDocs: BirincilBelgeKaydi[];
   vakalar: Vaka[];
   citations: AggregatedCitation[];
   locale: Locale;
@@ -191,6 +208,93 @@ export function MethodologyView({
         </section>
       )}
 
+      {/* Primary Historical Document Showcase */}
+      {primaryDocs.length > 0 && (
+        <section id="birincil-belgeler" className="space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-2">
+              <FileText className="h-5 w-5 text-[var(--green)]" aria-hidden="true" />
+              <h2 className="font-serif-display text-2xl font-semibold text-[var(--ink)]">
+                {locale === "tr"
+                  ? `Birincil Belge Seçkisi (${primaryDocs.length} Özgün Kayıt)`
+                  : `Primary Archival Document Showcase (${primaryDocs.length} Records)`}
+              </h2>
+            </div>
+            <span className="font-mono-code text-xs text-[var(--ink-muted)]">
+              {locale === "tr"
+                ? "Kanun · Sicil · Genelge · Mahkeme Kararı"
+                : "Statutes · Registers · Directives · Judgments"}
+            </span>
+          </div>
+
+          <p className="text-xs leading-relaxed text-[var(--ink-muted)] sm:text-sm">
+            {locale === "tr"
+              ? "Bibliyografya listesinin ötesinde, vaka iddialarının dayandığı özgün yasa maddeleri, kadı sicilleri, bakanlık genelgeleri ve mahkeme hükümlerinden seçilen birincil belgeler."
+              : "Moving beyond secondary bibliography lists: verified statutory clauses, Sharia court deeds, ministerial directives, and judicial holdings that substantiate core claims across the archive."}
+          </p>
+
+          <div className="grid gap-4 md:grid-cols-2">
+            {primaryDocs.map((doc) => (
+              <article
+                key={doc.id}
+                className="flex flex-col justify-between rounded-md border border-[var(--border)] bg-[var(--surface)] p-5 space-y-3"
+              >
+                <div className="space-y-2">
+                  <div className="flex flex-wrap items-center justify-between gap-2 font-mono-code text-[11px]">
+                    <span className="rounded border border-[var(--green)]/35 bg-[var(--green)]/10 px-2 py-0.5 font-semibold text-[var(--green)]">
+                      {doc.belge_turu}
+                    </span>
+                    <span className="text-[var(--ink-muted)]">{doc.tarih}</span>
+                  </div>
+
+                  <h3 className="font-serif-display text-lg font-semibold leading-snug text-[var(--ink)]">
+                    {doc.baslik}
+                  </h3>
+
+                  <div className="font-mono-code text-[11px] text-[var(--ink-muted)]">
+                    {doc.arsiv_kunyesi}
+                  </div>
+
+                  <p className="text-xs leading-relaxed text-[var(--ink)]/90 sm:text-sm">
+                    {doc.ozgun_hukum_veya_ozet}
+                  </p>
+
+                  <div className="rounded bg-[var(--bg)] p-2.5 text-xs leading-relaxed text-[var(--ink-muted)]">
+                    <strong className="font-mono-code text-[10px] uppercase tracking-wider text-[var(--navy)]">
+                      {locale === "tr"
+                        ? "Desteklediği Tarihsel İddia: "
+                        : "Substantiated Claim: "}
+                    </strong>
+                    {doc.destekledigi_iddia}
+                  </div>
+                </div>
+
+                <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[var(--border)] pt-3">
+                  <a
+                    href={doc.acik_erisim_url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 font-mono-code text-[11px] font-medium text-[var(--navy)] hover:underline"
+                  >
+                    <span>{doc.acik_erisim_etiketi}</span>
+                    <ExternalLink className="h-3 w-3" aria-hidden="true" />
+                  </a>
+
+                  <button
+                    type="button"
+                    onClick={() => openCase(doc.bagli_vaka_id)}
+                    className="inline-flex items-center gap-1 rounded border border-[var(--navy)]/35 bg-[var(--bg)] px-2.5 py-1 text-xs font-medium text-[var(--navy)] transition-colors hover:bg-[var(--navy-solid)] hover:text-[#F5F2EB]"
+                  >
+                    <span>{ui.labels.inspect_archive}</span>
+                    <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+                  </button>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* Bilingual Concept & Historical Terminology Glossary */}
       {glossary.length > 0 && (
         <section className="space-y-4">
@@ -336,6 +440,14 @@ export function MethodologyView({
                   <p className="text-sm leading-relaxed text-[var(--ink)]">
                     {item.referans}
                   </p>
+                  {item.kanit_notu && (
+                    <p className="text-xs leading-relaxed text-[var(--ink-muted)]">
+                      <strong className="font-mono-code text-[10px] uppercase tracking-wider text-[var(--navy)]">
+                        {locale === "tr" ? "Dayanak: " : "Supports: "}
+                      </strong>
+                      {item.kanit_notu}
+                    </p>
+                  )}
                 </div>
 
                 {item.linkedCaseIds.length > 0 && (

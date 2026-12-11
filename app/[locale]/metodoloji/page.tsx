@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { buildLocaleMetadata } from "@/config/seo-next-metadata";
 import {
   getAggregatedBibliography,
+  getBirincilBelgeler,
   getEditoryalMetinler,
   getEtikCizelge,
   getUiStrings,
@@ -42,6 +43,7 @@ export default async function MetodolojiPage({
   const vakalar = getVakalar(locale);
   const milestones = getEtikCizelge(locale);
   const citations = getAggregatedBibliography(locale);
+  const primaryDocs = getBirincilBelgeler(locale);
   const ui = getUiStrings(locale);
 
   return (
@@ -66,6 +68,7 @@ export default async function MetodolojiPage({
         principles={editoryal.metodoloji_ilkeleri}
         glossary={editoryal.kavramlar_sozlugu ?? []}
         revisionLog={editoryal.guncelleme_gunlugu ?? []}
+        primaryDocs={primaryDocs}
         vakalar={vakalar}
         citations={citations}
         locale={locale}
