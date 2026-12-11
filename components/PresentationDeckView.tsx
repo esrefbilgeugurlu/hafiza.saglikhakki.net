@@ -107,7 +107,9 @@ export function PresentationDeckView({
             }`}
           >
             <LayoutGrid className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>{locale === "tr" ? "Tüm Slaytlar" : "All 16 Slides"}</span>
+            <span>
+              {locale === "tr" ? `Tüm Slaytlar (${total})` : `All ${total} Slides`}
+            </span>
           </button>
 
           <button

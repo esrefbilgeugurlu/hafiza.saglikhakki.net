@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import { ArrowUpRight, FileText, Frame, UserCheck, ZoomIn } from "lucide-react";
 import type { GolgeArsivVerisi, Locale } from "@/types/archive";
-import { getShadowMedia, type UiStrings } from "@/lib/archive-data";
+import { formatMediaDateLabel, getShadowMedia, type UiStrings } from "@/lib/archive-data";
 import { useCaseDrawer } from "./CaseDrawerContext";
 import { useImageLightbox } from "./ImageLightboxContext";
 
@@ -94,8 +94,8 @@ export function ShadowArchiveView({
                             src: media.src,
                             alt: media.caption[locale],
                             caption: media.caption[locale],
-                            source: media.source,
-                            year: media.year,
+                            source: media.source[locale],
+                            year: media.year[locale],
                             license: media.license,
                           })
                         }
@@ -117,7 +117,13 @@ export function ShadowArchiveView({
                         </span>
                       </button>
                       <figcaption className="border-t border-[var(--border)] px-3 py-1.5 font-mono-code text-[10px] text-[var(--ink-muted)]">
-                        {media.caption[locale]} ({media.source})
+                        {media.caption[locale]} ·{" "}
+                        {formatMediaDateLabel(
+                          media.year[locale],
+                          media.source[locale],
+                          locale
+                        )}{" "}
+                        · {media.source[locale]}
                       </figcaption>
                     </figure>
                   )}

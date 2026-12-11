@@ -19,8 +19,8 @@
       ]
     },
     "alt_baslik": {
-      "tr": "Bedenin Tarihsel Sömürüsünden Adil Tıbba Açık Erişimli Bir Dijital Hafıza Mekânı",
-      "en": "An Open-Access Digital Archive from the Historical Exploitation of Bodies to Equitable Healthcare"
+      "tr": "Tıp Tarihinde Bilimsel İlerlemeler, Etik İhlaller, Unutulan Yaşamlar ve İnsan Hakları Mücadelesi",
+      "en": "A Digital Archive of Medical Progress, Ethical Violations, Forgotten Lives, and Human Rights Struggles"
     },
     "alan_adi": "https://hafiza.saglikhakki.net",
     "varsayilan_dil": "tr",
@@ -33,6 +33,10 @@
   "kurumsal_kimlik": {
     "yurutucu_kurum": {
       "ad": {
+        "tr": "Sağlık Hakkı Derneği",
+        "en": "Health Right Association"
+      },
+      "resmi_dernek_notu": {
         "tr": "Sağlık Hakkı Derneği",
         "en": "Health Right Association (Sağlık Hakkı Derneği)"
       },
@@ -53,8 +57,12 @@
         "en": "Memory and Youth Program"
       },
       "kurum_adi": {
-        "tr": "Hafıza Merkezi (Hakikat Adalet ve Hafıza Çalışmaları Derneği)",
-        "en": "Truth Justice Memory Center (Truth Justice and Memory Studies Association)"
+        "tr": "Hafıza Merkezi",
+        "en": "Truth Justice Memory Center"
+      },
+      "kurum_resmi_dernek_adi": {
+        "tr": "Hakikat Adalet ve Hafıza Çalışmaları Derneği",
+        "en": "Truth Justice and Memory Studies Association"
       },
       "program_web": "https://hafizavegenclik.org/",
       "kurum_web": "https://hakikatadalethafiza.org/",
@@ -62,8 +70,8 @@
       "logo_hafiza_ve_genclik_kaynak_url": "https://hafizavegenclik.org/storage/settings/November2024/WGqboeKxN2tAof1YVUpe.png",
       "logo_hafiza_merkezi_yerel": "/logos/hafiza-merkezi.svg",
       "footer_destek_notu": {
-        "tr": "Bu dijital hafıza mekânı, Sağlık Hakkı Derneği tarafından Hafıza Merkezi'nin (Hakikat Adalet ve Hafıza Çalışmaları Derneği) Hafıza ve Gençlik Programı kapsamında geliştirilmiştir. İçeriklerden yalnızca proje yürütücüleri sorumludur; destekleyici kurumların resmi görüşlerini yansıtmaz.",
-        "en": "This digital memory space was developed by the Health Right Association within the Memory and Youth Program of the Truth Justice Memory Center (Truth Justice and Memory Studies Association). Responsibility for the content rests solely with the project authors and does not necessarily reflect the official views of supporting institutions."
+        "tr": "Bu dijital hafıza mekânı, Sağlık Hakkı Derneği tarafından Hafıza Merkezi'nin Hafıza ve Gençlik Programı kapsamında geliştirilmiştir. İçeriklerden yalnızca proje yürütücüleri sorumludur; destekleyici kurumların resmî görüşlerini yansıtmaz.",
+        "en": "This digital memory space was developed by the Health Right Association within the Memory and Youth Program of the Truth Justice Memory Center. Responsibility for the content rests solely with the project team and does not necessarily reflect the official views of supporting institutions."
       }
     },
     "kunye_taslak": {
@@ -87,7 +95,7 @@
     "tr": {
       "meta_title_template": "%s | Tıbbın Hafızası – Sağlık Hakkı Derneği",
       "default_title": "Tıbbın Hafızası | Beden, İktidar ve Adil Tıp İçin Dijital Arşiv",
-      "default_description": "Antik Çağ'dan 21. yüzyıla, küreselden Osmanlı ve Türkiye'ye: Tıp tarihinde silinen isimleri, rıza mücadelesini ve bugünün sağlık eşitliği gündemini birincil arşivlerle inceleyen iki dilli dijital hafıza mekânı.",
+      "default_description": "Antik Çağ'dan 21. yüzyıla küresel ve Osmanlı-Türkiye tıp tarihinde bilimsel ilerlemeleri, etik ihlalleri, unutulan yaşamları ve insan hakları mücadelesini belgelerle inceleyen açık erişimli dijital arşiv.",
       "og_image": "/logos/og-cover-tr-1200x630.png",
       "keywords": [
         "tıp tarihi",
@@ -116,7 +124,7 @@
     "en": {
       "meta_title_template": "%s | Memory of Medicine – Health Right Association",
       "default_title": "Memory of Medicine | Digital Archive on Bodies, Power, and Equitable Healthcare",
-      "default_description": "From Antiquity to the 21st century, global and Ottoman-Turkish history: a bilingual open-access archive documenting erased names, informed consent struggles, and contemporary health equity.",
+      "default_description": "An open-access bilingual archive documenting medical advances, ethical violations, forgotten lives, and human rights struggles across global and Ottoman-Turkish history from Antiquity to the 21st century.",
       "og_image": "/logos/og-cover-en-1200x630.png",
       "keywords": [
         "history of medicine",

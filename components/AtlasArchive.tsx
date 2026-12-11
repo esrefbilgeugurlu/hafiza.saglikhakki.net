@@ -333,8 +333,8 @@ export function AtlasArchive({
                             src: media.src,
                             alt: media.caption[locale],
                             caption: media.caption[locale],
-                            source: media.source,
-                            year: media.year,
+                            source: media.source[locale],
+                            year: media.year[locale],
                             license: media.license,
                           })
                         }
@@ -387,8 +387,8 @@ export function AtlasArchive({
                             src: media.src,
                             alt: media.caption[locale],
                             caption: media.caption[locale],
-                            source: media.source,
-                            year: media.year,
+                            source: media.source[locale],
+                            year: media.year[locale],
                             license: media.license,
                           })
                         }
@@ -410,7 +410,7 @@ export function AtlasArchive({
                           }`}
                         />
                         <span className="absolute bottom-2 left-2 rounded bg-[#141311]/80 px-2 py-0.5 font-mono-code text-[10px] text-[#F5F2EB]">
-                          {formatMediaCardBadge(media.year, media.source, locale)}
+                          {formatMediaCardBadge(media.year[locale], media.source[locale], locale)}
                         </span>
                         <span className="absolute bottom-2 right-2 inline-flex items-center gap-1 rounded bg-[#141311]/75 px-2 py-0.5 font-mono-code text-[10px] text-[#F5F2EB] transition-colors group-hover:bg-[#13294B]">
                           <ZoomIn className="h-3 w-3" aria-hidden="true" />

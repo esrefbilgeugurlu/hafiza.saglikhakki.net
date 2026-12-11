@@ -113,8 +113,8 @@ export function MainMessageManifesto({
         </div>
         <h2 className="mt-2 max-w-4xl font-serif-display text-2xl font-semibold leading-snug text-[var(--ink)] sm:text-3xl">
           {locale === "tr"
-            ? "Bilime ya da modern tıbba karşı değil; kimsenin 'gözden çıkarılabilir' sayılmadığı, rızaya dayalı ve kapsayıcı bir tıp için hafızanın yanındayız."
-            : "Not against science or modern medicine—standing with memory for consensual, transparent, and inclusive healthcare where no body is expendable."}
+            ? "Tıbbın ilerleme tarihini rıza, kapsayıcılık ve adalet sorumluluğuyla birlikte okuyarak kimsenin dışarıda bırakılmadığı bir sağlık sistemi kurmak."
+            : "Reading medical progress alongside consent, inclusion, and accountability so that no population is treated as expendable."}
         </h2>
         <p className="mt-3 max-w-3xl text-sm leading-relaxed text-[var(--ink-muted)] sm:text-[15px]">
           {gelecek.manifesto_ozet}
@@ -139,8 +139,8 @@ export function MainMessageManifesto({
                     : "From Memory of Exploitation & Exclusion to Equitable Medicine",
                 source:
                   locale === "tr"
-                    ? "Tıbbın Hafızası Müze Gravürü"
-                    : "Memory of Medicine Editorial Plate",
+                    ? "Tıbbın Hafızası Editoryal Gravürü"
+                    : "Memory of Medicine — Editorial Plate",
                 year: "CC BY-NC-SA 4.0",
               })
             }

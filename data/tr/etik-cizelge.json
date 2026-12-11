@@ -1,14 +1,30 @@
 [
   {
+    "id": "prusya-insan-deneyleri-yonergesi-1900",
+    "yil": 1900,
+    "donem_etiketi": "1900",
+    "belge_adi": "Prusya İnsan Üzerinde Tıbbi Müdahaleler Yönergesi",
+    "kurum_veya_kaynak": "Prusya Din, Eğitim ve Sağlık İşleri Bakanlığı",
+    "kategori": "Yasal Düzenleme / Mevzuat",
+    "tetikleyen_tarihsel_baglam": "Dermatolog Prof. Albert Neisser'in 1898'de yayımlanan çalışmasında, rızası alınmayan genç hastalar ve seks işçilerine frengi serumu enjekte ettiğinin ortaya çıkması üzerine başlayan kamuoyu ve parlamento tepkisi.",
+    "temel_kazanim": "Tıbbi teşhis, tedavi ve bağışıklama dışındaki bilimsel müdahalelerde hastanın yeterli bilgilendirme sonrası açık rızasının (Einwilligung) tıbbi kayda geçirilmesini şart koşan ve reşit olmayanlar ile karar yeterliliği bulunmayanlar üzerindeki deneyleri yasaklayan en erken resmî devlet düzenlemesi oldu.",
+    "sinirlilik_ve_guncel_gerilim": "Yalnızca Prusya hastanelerini bağlayan bakanlık genelgesi niteliğindeydi; ceza yaptırımı zayıf olduğu için 1931 Weimar yönergesiyle daha ayrıntılı çerçeveyle yeniden düzenlenmesi gerekti.",
+    "bagli_vaka_idler": [
+      "lubeck-bcg-ve-elixir-sulfanilamide-1930",
+      "osmanli-ebelik-ve-frengi-denetimi"
+    ],
+    "referans": "Prussian Minister of Religious, Educational and Medical Affairs Directive (29 Aralık 1900); J. Vollmann & R. Winau, 'Informed consent in human experimentation before the Nuremberg code', BMJ, 313(7070), 1996, 1445-1449 (PMID: 8973235)"
+  },
+  {
     "id": "reich-insan-deneyleri-yonergesi-1931",
     "yil": 1931,
     "donem_etiketi": "1931",
     "belge_adi": "Alman İmparatorluk İnsan Deneyleri Yönergesi (Reichsrundschreiben / Richtlinien)",
     "kurum_veya_kaynak": "Alman İçişleri Bakanlığı (Reichsgesundheitsamt)",
-    "kategori": "Uluslararası Etik Kod",
-    "tetikleyen_tarihsel_baglam": "1930 Lübeck BCG verem aşısı kontaminasyon faciası (72 bebeğin ölümü) ve öncesinde yürütülen rızasız klinik denemelere yönelik parlamenter ve hukuki tepkiler.",
-    "temel_kazanim": "Nürnberg Kodu'ndan 16 yıl önce ilk kez açık aydınlatılmış onam, hayvan deneyleriyle ön hazırlık zorunluluğu, ölmekte olan hastalarda deney yasağı ve ekonomik/sosyal kırılganlık istismarının reddi ilkelerini resmî devlet yönergesine geçirdi.",
-    "sinirlilik_ve_guncel_gerilim": "Yönerge 1931'de yürürlüğe girmesine karşın Nazi rejimi altında açıkça çiğnendi; demokratik ve hukuk devleti güvenceleri olmadan yazılı kuralların kendi başına yeterli olamayacağının en acı tarihsel kanıtıdır.",
+    "kategori": "Yasal Düzenleme / Mevzuat",
+    "tetikleyen_tarihsel_baglam": "1930 Lübeck BCG verem aşısı kontaminasyon faciası (tarihsel kaynaklarda 72 bebek ölümü; 2022 patoloji yeniden değerlendirmesinde tüberküloza bağlı 67 ölüm) ve Weimar döneminde rızasız klinik denemelere yönelik parlamenter tepkiler.",
+    "temel_kazanim": "1900 Prusya Yönergesi'ni tüm Weimar Almanyası'na genişleterek yeni tedavi (Heilbehandlung) ile bilimsel deney arasındaki sınırı çizdi; açık aydınlatılmış onam, hayvan deneyleriyle ön hazırlık, ölmekte olan hastalarda deney yasağı ve ekonomik/sosyal kırılganlık istismarının reddini kurumsallaştırdı.",
+    "sinirlilik_ve_guncel_gerilim": "Yönerge 1931'de yürürlüğe girmesine karşın Nazi rejimi altında açıkça çiğnendi; demokratik ve hukuk devleti güvenceleri olmadan yazılı düzenlemelerin kendi başına yeterli olamayacağının en acı tarihsel kanıtıdır.",
     "bagli_vaka_idler": [
       "lubeck-bcg-ve-elixir-sulfanilamide-1930",
       "ravensbruck-ve-birim-731"
@@ -38,8 +54,8 @@
     "belge_adi": "Nürnberg Kodu",
     "kurum_veya_kaynak": "Nürnberg Askeri Mahkemesi (Doktorlar Davası)",
     "kategori": "Uluslararası Etik Kod",
-    "tetikleyen_tarihsel_baglam": "2. Dünya Savaşı'nda Nazi toplama kamplarında —Ravensbrück kadın kampı dahil— yürütülen rıza dışı insan deneyleri ve sağ kalan mahkûmların (Jadwiga Dzido gibi) mahkeme tanıklıkları.",
-    "temel_kazanim": "10 maddelik uluslararası araştırma etiği çerçevesini kurdu. 1. maddesiyle 'insan deneğinin gönüllü ve aydınlatılmış rızasının mutlak şart olduğunu' ve deneğin deneyi istediği an sonlandırma hakkını kayda geçirdi.",
+    "tetikleyen_tarihsel_baglam": "2. Dünya Savaşı'nda Nazi toplama kamplarında —Ravensbrück kadın kampı dahil— yürütülen rıza dışı insan deneyleri ve sağ kalan mahkûmların (Jadwiga Dzido gibi) Doktorlar Davası'nda sunduğu kapsamlı mahkeme kanıtları.",
+    "temel_kazanim": "1947 Doktorlar Davası kararı içinde 10 maddelik uluslararası araştırma etiği çerçevesini formüle etti. 1. maddesiyle 'insan deneğinin gönüllü ve aydınlatılmış rızasının mutlak şart olduğunu' ve deneğin deneyi istediği an sonlandırma hakkını kayda geçirdi.",
     "sinirlilik_ve_guncel_gerilim": "Doğrudan bağlayıcı bir ulusal yasa olmadığı için ABD ve Avrupa'daki pek çok araştırmacı tarafından 'yalnızca Nazi suçları için geçerli' görüldü; Tuskegee ve Willowbrook gibi etik dışı çalışmalar on yıllar boyunca devam etti.",
     "bagli_vaka_idler": [
       "ravensbruck-ve-birim-731"

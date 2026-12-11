@@ -36,6 +36,8 @@ function buildHtml(locale) {
   const logoHg = imgDataUri("/logos/hafiza-ve-genclik.png");
   const projectEmblem = imgDataUri("/logos/project-emblem.svg");
 
+  const totalSlides = sunum.slaytlar.length;
+
   const slideHtml = sunum.slaytlar
     .map((s) => {
       const isDark = s.tema === "koyu";
@@ -61,7 +63,7 @@ function buildHtml(locale) {
         .join("");
 
       const logosHtml =
-        s.sira === 1 || s.sira === 16
+        s.sira === 1 || s.sira === totalSlides
           ? `<div class="cover-logos">
                <img src="${logoShDark}" alt="Sağlık Hakkı Derneği" class="logo-sh" />
                <span class="logo-sep"></span>
@@ -85,7 +87,7 @@ function buildHtml(locale) {
         <div class="slide-inner">
           <div class="header-row">
             <div class="kicker">${escapeHtml(s.bolum_etiketi)}</div>
-            <div class="counter">${slideNum} / 16</div>
+            <div class="counter">${slideNum} / ${totalSlides}</div>
           </div>
 
           <div class="title-block ${hasImage ? "title-tight" : ""}">
@@ -95,7 +97,13 @@ function buildHtml(locale) {
           </div>
 
           <div class="body-grid ${hasImage ? "two-col" : "one-col"}">
-            <div class="cards ${!hasImage && s.maddeler.length >= 3 ? "cards-multi" : ""}">
+            <div class="cards ${
+              !hasImage && s.maddeler.length >= 4
+                ? "cards-grid-2col"
+                : !hasImage && s.maddeler.length >= 3
+                  ? "cards-multi"
+                  : ""
+            }">
               ${bulletsHtml}
             </div>
             ${
@@ -291,6 +299,12 @@ function buildHtml(locale) {
     gap: 12px;
     align-content: center;
   }
+  .cards-grid-2col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    align-content: center;
+  }
   .card {
     border: 1px solid #D6D0C4;
     border-left: 4px solid #13294B;
@@ -454,12 +468,16 @@ function generatePdf(locale, outFileName) {
     { stdio: "inherit" }
   );
 
+  const sunum = JSON.parse(
+    fs.readFileSync(path.join(ROOT, `data/${locale}/sunum.json`), "utf8")
+  );
+  const expectedPages = sunum.slaytlar.length;
   const raw = fs.readFileSync(outPdf).toString("latin1");
   const pages = (raw.match(/\/Type\s*\/Page\b(?!s)/g) || []).length;
   const bytes = fs.statSync(outPdf).size;
   console.log(`Generated ${outPdf}: ${bytes} bytes, detected pages=${pages}`);
-  if (pages !== 16) {
-    throw new Error(`Expected exactly 16 pages in ${outPdf}, got ${pages}`);
+  if (pages !== expectedPages) {
+    throw new Error(`Expected exactly ${expectedPages} pages in ${outPdf}, got ${pages}`);
   }
 }
 

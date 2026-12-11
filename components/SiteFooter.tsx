@@ -156,7 +156,7 @@ export function SiteFooter({
                 <span>
                   {locale === "tr"
                     ? "Hafıza ve Gençlik Programı"
-                    : "Memory & Youth Program"}
+                    : "Memory and Youth Program"}
                 </span>
                 <ExternalLink className="h-3 w-3" aria-hidden="true" />
               </a>

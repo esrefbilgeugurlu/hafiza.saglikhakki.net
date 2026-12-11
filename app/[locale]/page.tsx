@@ -96,18 +96,21 @@ export default async function HomePage({
       title: locale === "tr" ? "Direniş & Biyoetik Çizelgesi" : "Resistance & Ethics Timeline",
       desc:
         locale === "tr"
-          ? `1931 Alman İnsan Deneyleri Yönergesi'nden 2023 klinik formül reformlarına ${etik.length} etik ve hukuki dönüm noktası.`
-          : `${etik.length} bioethical and legal turning points from the 1931 Research Guidelines and 1947 Nuremberg Code to 2023 race-neutral clinical formulas.`,
+          ? `1900 Prusya Yönergesi ve 1931 Alman Düzenlemesinden 2023 klinik formül reformlarına ${etik.length} etik ve hukuki dönüm noktası.`
+          : `${etik.length} bioethical and legal milestones from the 1900 Prussian Directive and 1947 Nuremberg Code to 2023 race-neutral clinical formulas.`,
     },
     {
       href: `/${locale}/gelecek`,
       icon: <ShieldCheck className="h-5 w-5 text-[var(--green)]" aria-hidden="true" />,
-      badge: locale === "tr" ? "5 Soru" : "5 Questions",
-      title: locale === "tr" ? "Adil Tıp & 5 Onam Sorusu" : "Equitable Medicine & Consent",
+      badge: locale === "tr" ? "Rehber · 5 Soru" : "Guide · 5 Questions",
+      title:
+        locale === "tr"
+          ? "Adil Tıp ve Aydınlatılmış Onam Soruları"
+          : "Five Questions for Equitable Healthcare and Informed Consent",
       desc:
         locale === "tr"
           ? "Çok paydaşlı çözüm gündemi ve gençler ile hastalar için yazdırılabilir 5 soruluk Aydınlatılmış Onam cep kartı."
-          : "Multi-stakeholder equity agenda and printable 5-question Informed Consent pocket card for youth and patients.",
+          : "Multi-stakeholder equity agenda and printable five-question Informed Consent pocket card for youth and patients.",
     },
     {
       href: `/${locale}/sunum`,
@@ -116,8 +119,8 @@ export default async function HomePage({
       title: locale === "tr" ? "Proje Sunumu & PDF Paketi" : "Project Deck & PDF Briefing",
       desc:
         locale === "tr"
-          ? "Atölye, ders ve sivil toplum sunumları için 16 slaytlık etkileşimli Türkçe ve İngilizce sunumu inceleyin veya PDF indirin."
-          : "Explore or download the 16-slide bilingual TR & EN PDF presentation decks built for workshops and briefings.",
+          ? `Atölye, üniversite dersi ve sivil toplum buluşmaları için kavramsal çerçeve, vaka sentezi ve adil tıp önerilerini kapsayan ${sunum.slaytlar.length} slaytlık sunum ve PDF paketi.`
+          : `Explore or download the ${sunum.slaytlar.length}-slide TR & EN presentation decks structured for workshops, classrooms, and civil-society briefings.`,
     },
   ];
 
@@ -131,7 +134,7 @@ export default async function HomePage({
             <div className="font-mono-code text-[11px] uppercase tracking-wider text-[var(--navy)]">
               {locale === "tr"
                 ? "SAĞLIK HAKKI DERNEĞİ · HAFIZA MERKEZİ – HAFIZA VE GENÇLİK PROGRAMI"
-                : "HEALTH RIGHT ASSOCIATION · HAFIZA MERKEZİ – MEMORY & YOUTH PROGRAM"}
+                : "HEALTH RIGHT ASSOCIATION · TRUTH JUSTICE MEMORY CENTER – MEMORY AND YOUTH PROGRAM"}
             </div>
 
             <h1 className="font-serif-display text-3xl font-semibold leading-tight tracking-tight text-[var(--ink)] sm:text-5xl">
@@ -169,7 +172,7 @@ export default async function HomePage({
                   {vakalar.length}
                 </div>
                 <div className="text-xs text-[var(--ink-muted)]">
-                  {locale === "tr" ? "Doğrulanmış Vaka" : "Verified Cases"}
+                  {locale === "tr" ? "Belgeli Vaka Dosyası" : "Documented Case Dossiers"}
                 </div>
               </Link>
               <Link
@@ -244,7 +247,9 @@ export default async function HomePage({
               >
                 <Presentation className="h-4 w-4" aria-hidden="true" />
                 <span>
-                  {locale === "tr" ? "16 Slaytlı Sunum (PDF)" : "16-Slide Deck (PDF)"}
+                  {locale === "tr"
+                    ? `${sunum.slaytlar.length} Slaytlı Sunum (PDF)`
+                    : `${sunum.slaytlar.length}-Slide Deck (PDF)`}
                 </span>
               </Link>
             </div>

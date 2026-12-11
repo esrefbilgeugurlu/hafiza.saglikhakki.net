@@ -30,6 +30,8 @@ export interface Vaka {
 export interface NesneKarti {
   id: string;
   nesne_adi: string;
+  donem: string;
+  cografya: string;
   gorunen_yuz: string;
   gizli_fatura: string;
   bagli_vaka_id: string;
@@ -106,6 +108,14 @@ export interface GlossaryTerm {
   donem_veya_baglam: string;
   aciklama: string;
   bagli_vaka_id: string;
+}
+
+export interface RevisionLogEntry {
+  tarih: string;
+  surum: string;
+  baslik: string;
+  aciklama: string;
+  bagli_vaka_id?: string;
 }
 
 export interface SunumMadde {

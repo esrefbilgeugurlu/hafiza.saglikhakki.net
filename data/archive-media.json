@@ -2,8 +2,14 @@
   "cases": {
     "antik-cag-beden-hiyerarsisi": {
       "src": "/archive-media/hammurabi-louvre.jpg",
-      "year": "c. 1750 BCE",
-      "source": "Musée du Louvre (Sb 8) · Fotoğraf: Fred Romero / Wikimedia Commons",
+      "year": {
+        "tr": "MÖ ~1750",
+        "en": "c. 1750 BCE"
+      },
+      "source": {
+        "tr": "Musée du Louvre (Sb 8) · Fotoğraf: Fred Romero / Wikimedia Commons",
+        "en": "Musée du Louvre (Sb 8) · Photo: Fred Romero / Wikimedia Commons"
+      },
       "license": "CC BY 2.0",
       "caption": {
         "tr": "Hammurabi Kanunları Steli (Louvre Sb 8) — Özgür yurttaş ile kölenin tıbbi müdahale ve ceza ölçütlerini ayıran yazılı hukuk metni.",
@@ -12,8 +18,14 @@
     },
     "ingiltere-anatomi-yasasi-1832": {
       "src": "/archive-media/london-workhouse-wellcome.jpg",
-      "year": "19th Century",
-      "source": "Wellcome Collection (V0012981)",
+      "year": {
+        "tr": "19. Yüzyıl",
+        "en": "19th Century"
+      },
+      "source": {
+        "tr": "Wellcome Collection (V0012981)",
+        "en": "Wellcome Collection (V0012981)"
+      },
       "license": "CC BY 4.0",
       "caption": {
         "tr": "Londra Düşkünler Evi (Workhouse) gravürü — 1832 Anatomi Yasası sonrası sahipsiz yoksulların bedenleri anatomi okullarına devredildi.",
@@ -22,8 +34,14 @@
     },
     "osmanli-ebelik-ve-frengi-denetimi": {
       "src": "/archive-media/mektebi-tibbiye-haydarpasa.jpg",
-      "year": "1842–1921",
-      "source": "Haydarpaşa Mekteb-i Tıbbiye-i Şahane / Wikimedia Commons",
+      "year": {
+        "tr": "1842–1921",
+        "en": "1842–1921"
+      },
+      "source": {
+        "tr": "Haydarpaşa Mekteb-i Tıbbiye-i Şahane / Wikimedia Commons",
+        "en": "Haydarpaşa Mekteb-i Tıbbiye-i Şahane / Wikimedia Commons"
+      },
       "license": "Public Domain / No Restrictions",
       "caption": {
         "tr": "Mekteb-i Tıbbiye-i Şahane tarihî binası (Haydarpaşa) — Doğumun erkek hekimler lehine kurumsallaşması ve geç Osmanlı sıhhi denetim dönemi.",
@@ -32,8 +50,14 @@
     },
     "toptasi-bimarhanesi-1873": {
       "src": "/archive-media/atik-valide-toptasi.jpg",
-      "year": "1873–1927",
-      "source": "Üsküdar Atik Valide Külliyesi · Fotoğraf: Hugh Laurence / Wikimedia Commons",
+      "year": {
+        "tr": "1873–1927",
+        "en": "1873–1927"
+      },
+      "source": {
+        "tr": "Üsküdar Atik Valide Külliyesi · Fotoğraf: Hugh Laurence / Wikimedia Commons",
+        "en": "Atik Valide Complex, Üsküdar · Photo: Hugh Laurence / Wikimedia Commons"
+      },
       "license": "CC BY-SA 4.0",
       "caption": {
         "tr": "Toptaşı Bimarhanesi'ne ev sahipliği yapan Üsküdar Atik Valide Külliyesi — Osmanlı'da modern psikiyatrinin kurumsal başlangıcı.",
@@ -42,8 +66,14 @@
     },
     "osmanli-savas-esirleri-seydibesir-1914": {
       "src": "/archive-media/sidi-bishr-archive.jpg",
-      "year": "1914–1921",
-      "source": "Bibliothèque nationale de France (BnF) / Wikimedia Commons",
+      "year": {
+        "tr": "1914–1921",
+        "en": "1914–1921"
+      },
+      "source": {
+        "tr": "Bibliothèque nationale de France (BnF) / Wikimedia Commons",
+        "en": "Bibliothèque nationale de France (BnF) / Wikimedia Commons"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "İskenderiye, Sidi Bişr (Seydibeşir) tarihî kartpostalı — 1. Dünya Savaşı Osmanlı esir kampları ve arşivsel belge incelemesi.",
@@ -52,8 +82,14 @@
     },
     "dr-safiye-ali-direnis-1923": {
       "src": "/archive-media/safiye-ali-sut-damlasi.png",
-      "year": "1920s",
-      "source": "Tarihî Dönem Fotoğrafı / Wikimedia Commons",
+      "year": {
+        "tr": "1920'ler",
+        "en": "1920s"
+      },
+      "source": {
+        "tr": "Tarihî Dönem Fotoğrafı / Wikimedia Commons",
+        "en": "Historical Photograph / Wikimedia Commons"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "Dr. Safiye Ali ve Dr. Besim Ömer Paşa Süt Damlası Bakımevi'nde — Türkiye'nin ilk kadın hekiminin anne ve çocuk sağlığı mücadelesi.",
@@ -62,8 +98,14 @@
     },
     "kuresel-ojeni-ve-aktion-t4-1927": {
       "src": "/archive-media/carrie-buck-1924.jpg",
-      "year": "1924",
-      "source": "Historical Archive / Wikimedia Commons",
+      "year": {
+        "tr": "1924",
+        "en": "1924"
+      },
+      "source": {
+        "tr": "Historical Archive / Wikimedia Commons",
+        "en": "Historical Archive / Wikimedia Commons"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "Carrie Buck ve kızı Emma (1924) — ABD Yüksek Mahkemesi'nin 1927 tarihli zorunlu kısırlaştırma kararının (Buck v. Bell) öznesi.",
@@ -72,8 +114,14 @@
     },
     "lobotomi-ve-vipeholm-engellilik-1935": {
       "src": "/archive-media/rosemary-kennedy-portrait.png",
-      "year": "1938",
-      "source": "Dorothy Wilding (Kennedy Family Collection) / Wikimedia Commons",
+      "year": {
+        "tr": "1938",
+        "en": "1938"
+      },
+      "source": {
+        "tr": "Dorothy Wilding (Kennedy Family Collection) / Wikimedia Commons",
+        "en": "Dorothy Wilding (Kennedy Family Collection) / Wikimedia Commons"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "Rosemary Kennedy — 1941'de ailesinin onayıyla uygulanan prefrontal lobotomi sonrası ömür boyu konuşma ve hareket yetisini kaybetti.",
@@ -82,8 +130,14 @@
     },
     "ravensbruck-ve-birim-731": {
       "src": "/archive-media/nuremberg-doctors-trial-judges.jpg",
-      "year": "1946–1947",
-      "source": "U.S. National Archives / USHMM",
+      "year": {
+        "tr": "1946–1947",
+        "en": "1946–1947"
+      },
+      "source": {
+        "tr": "U.S. National Archives / USHMM",
+        "en": "U.S. National Archives / USHMM"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "Nürnberg Doktorlar Davası (1946–1947) mahkeme heyeti — Tanıklıkların sonucunda 10 maddelik Nürnberg Kodu ilan edildi.",
@@ -92,8 +146,14 @@
     },
     "insan-radyasyon-deneyleri-achre-1945": {
       "src": "/archive-media/fernald-state-school.jpg",
-      "year": "1946–1953",
-      "source": "Walter E. Fernald State School Archive / Wikimedia Commons",
+      "year": {
+        "tr": "1946–1953",
+        "en": "1946–1953"
+      },
+      "source": {
+        "tr": "Walter E. Fernald State School Archive / Wikimedia Commons",
+        "en": "Walter E. Fernald State School Archive / Wikimedia Commons"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "Walter E. Fernald Devlet Okulu (Massachusetts) — Soğuk Savaş döneminde zihinsel engelli çocuklara radyoaktif izotoplu tahıl verilen kurum.",
@@ -102,8 +162,14 @@
     },
     "henrietta-lacks-ve-porto-riko-hapi": {
       "src": "/archive-media/hela-cells-fluorescence.jpg",
-      "year": "1951–1956",
-      "source": "Mikrografi: 8x57is / Wikimedia Commons",
+      "year": {
+        "tr": "1951–1956",
+        "en": "1951–1956"
+      },
+      "source": {
+        "tr": "Mikrografi: 8x57is / Wikimedia Commons",
+        "en": "Micrograph: 8x57is / Wikimedia Commons"
+      },
       "license": "CC BY-SA 4.0",
       "caption": {
         "tr": "Canlı HeLa hücrelerinin çok renkli floresan mikroskop görüntüsü — Rızasız alınan doku biyomedikal bilimin temel taşlarından birine dönüştü.",
@@ -112,8 +178,14 @@
     },
     "holmesburg-hapishanesi-deneyleri-1951": {
       "src": "/archive-media/holmesburg-prison.jpg",
-      "year": "1951–1974",
-      "source": "Philadelphia Historical Archive / Wikimedia Commons",
+      "year": {
+        "tr": "1951–1974",
+        "en": "1951–1974"
+      },
+      "source": {
+        "tr": "Philadelphia Historical Archive / Wikimedia Commons",
+        "en": "Philadelphia Historical Archive / Wikimedia Commons"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "Holmesburg Hapishanesi (Philadelphia) — 1951–1974 arasında çoğunluğu yoksul ve siyah mahkûmlar üzerinde yürütülen deneylerin mekânı.",
@@ -122,8 +194,14 @@
     },
     "des-ve-dalkon-shield-kadin-sagligi-1953": {
       "src": "/archive-media/dalkon-shield-1971.jpg",
-      "year": "c. 1971",
-      "source": "U.S. FDA History Archives / Wikimedia Commons",
+      "year": {
+        "tr": "yak. 1971",
+        "en": "c. 1971"
+      },
+      "source": {
+        "tr": "U.S. FDA History Archives / Wikimedia Commons",
+        "en": "U.S. FDA History Archives / Wikimedia Commons"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "Dalkon Shield rahim içi aracı (yak. 1971) — Tıbbi cihazlarda ön onay denetimi bulunmadığı dönemde binlerce kadında ağır enfeksiyon ve kısırlığa yol açtı.",
@@ -132,8 +210,14 @@
     },
     "willowbrook-ve-beecher-ifsasi-1956": {
       "src": "/archive-media/willowbrook-nypl.jpg",
-      "year": "1956–1970",
-      "source": "New York Public Library (NYPL b15279351-105038)",
+      "year": {
+        "tr": "1956–1970",
+        "en": "1956–1970"
+      },
+      "source": {
+        "tr": "New York Public Library (NYPL b15279351-105038)",
+        "en": "New York Public Library (NYPL b15279351-105038)"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "Willowbrook Devlet Okulu arşiv fotoğrafı (NYPL) — Kurumsal kapatılma ve Dr. Henry Beecher'ın 1966 tarihli içeriden etik ifşası.",
@@ -142,8 +226,14 @@
     },
     "talidomid-ve-frances-kelsey-1957": {
       "src": "/archive-media/frances-kelsey-fda-1962.jpg",
-      "year": "1962",
-      "source": "U.S. FDA History Archives",
+      "year": {
+        "tr": "1962",
+        "en": "1962"
+      },
+      "source": {
+        "tr": "U.S. FDA History Archives",
+        "en": "U.S. FDA History Archives"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "Dr. Frances Oldham Kelsey, 1962'de ABD Başkanı John F. Kennedy'den Seçkin Federal Sivil Hizmet Ödülü alırken.",
@@ -152,8 +242,14 @@
     },
     "hiv-aids-act-up-ve-hasta-devrimi-1987": {
       "src": "/archive-media/act-up-fda-1988.jpg",
-      "year": "1988",
-      "source": "U.S. FDA History Archives (4898662239)",
+      "year": {
+        "tr": "1988",
+        "en": "1988"
+      },
+      "source": {
+        "tr": "U.S. FDA History Archives (4898662239)",
+        "en": "U.S. FDA History Archives (4898662239)"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "ACT UP aktivistlerinin 1988 FDA önündeki HIV/AIDS klinik araştırma ve tedavi erişimi eylemi.",
@@ -162,8 +258,14 @@
     },
     "bugunun-karanlik-odalari-veri-onyargisi": {
       "src": "/archive-media/pulse-oximeter-clinical.png",
-      "year": "2011 / NEJM 2020",
-      "source": "Fotoğraf: Thinkpaul / Wikimedia Commons",
+      "year": {
+        "tr": "2011 / NEJM 2020",
+        "en": "2011 / NEJM 2020"
+      },
+      "source": {
+        "tr": "Fotoğraf: Thinkpaul / Wikimedia Commons",
+        "en": "Photo: Thinkpaul / Wikimedia Commons"
+      },
       "license": "CC BY-SA 3.0",
       "caption": {
         "tr": "Parmak tipi nabız oksimetresi — 2020 NEJM çalışması koyu tenli hastalarda gizli hipokseminin yaklaşık 3 kat sık kaçırıldığını belgeledi.",
@@ -172,8 +274,14 @@
     },
     "anarcha-betsey-lucy-1845": {
       "src": "/archive-media/sims-empty-pedestal-cp.jpg",
-      "year": "2018–2021",
-      "source": "Central Park · Fotoğraf: Jim.henderson / Wikimedia Commons",
+      "year": {
+        "tr": "2018–2021",
+        "en": "2018–2021"
+      },
+      "source": {
+        "tr": "Central Park · Fotoğraf: Jim.henderson / Wikimedia Commons",
+        "en": "Central Park · Photo: Jim.henderson / Wikimedia Commons"
+      },
       "license": "CC BY 4.0",
       "caption": {
         "tr": "New York Central Park'ta 2018'de kaldırılan J. Marion Sims heykelinin boş kaidesi — Anarcha, Betsey ve Lucy'nin geri çağrılan hafızasının simgesi.",
@@ -182,8 +290,14 @@
     },
     "itaatsizligin-tibbilesmesi-1851": {
       "src": "/archive-media/salpetriere-brouillet-1887.jpg",
-      "year": "1887",
-      "source": "André Brouillet (Salpêtrière Clinical Lesson) / Wikimedia Commons",
+      "year": {
+        "tr": "1887",
+        "en": "1887"
+      },
+      "source": {
+        "tr": "André Brouillet (Salpêtrière Clinical Lesson) / Wikimedia Commons",
+        "en": "André Brouillet (Salpêtrière Clinical Lesson) / Wikimedia Commons"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "Salpêtrière Kliniği dersi (André Brouillet, 1887) — Toplumsal norm dışılığının ve kadın öznelliğinin 19. yüzyılda 'histeri' olarak tıbbileştirilmesi.",
@@ -192,8 +306,14 @@
     },
     "somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906": {
       "src": "/archive-media/trypanosoma-brucei-sem.jpg",
-      "year": "1906–1954",
-      "source": "Sue Vaughan / Wellcome Collection (t5y24wrt)",
+      "year": {
+        "tr": "1906–1954",
+        "en": "1906–1954"
+      },
+      "source": {
+        "tr": "Sue Vaughan / Wellcome Collection (t5y24wrt)",
+        "en": "Sue Vaughan / Wellcome Collection (t5y24wrt)"
+      },
       "license": "CC BY 4.0",
       "caption": {
         "tr": "Afrika uyku hastalığı etkeni Trypanosoma brucei elektron mikroskop görüntüsü — Sömürge dönemindeki zorunlu Atoxyl ve Lomidine kampanyalarının arka planı.",
@@ -202,18 +322,30 @@
     },
     "erzurum-tifus-etigi-tartismasi-1915": {
       "src": "/archive-media/plate-erzurum-1915-ethics.png",
-      "year": "1915–1916",
-      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "year": {
+        "tr": "1915–1916",
+        "en": "1915–1916"
+      },
+      "source": {
+        "tr": "Tıbbın Hafızası Editoryal Gravürü",
+        "en": "Memory of Medicine — Editorial Plate"
+      },
       "license": "CC BY-NC-SA 4.0",
       "caption": {
-        "tr": "Doğu Cephesi salgın tıbbı ve kurum içi etik tartışmayı simgeleyen müze gravürü (özel editoryal illüstrasyon).",
+        "tr": "Doğu Cephesi salgın tıbbı ve kurum içi etik tartışmayı simgeleyen müze gravürü.",
         "en": "Editorial museum engraving representing 1915 Eastern Front typhus vaccine ethics and internal medical dissent."
       }
     },
     "erken-cumhuriyet-ojeni-tartismasi-1930": {
       "src": "/archive-media/ankara-hifzissihha-1930s.jpg",
-      "year": "1935",
-      "source": "Library of Congress Matson Collection (matpc.16732)",
+      "year": {
+        "tr": "1935",
+        "en": "1935"
+      },
+      "source": {
+        "tr": "Library of Congress Matson Collection (matpc.16732)",
+        "en": "Library of Congress Matson Collection (matpc.16732)"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "Ankara Merkez Hıfzıssıhha Enstitüsü (1930'lar, LOC Arşivi) — Erken Cumhuriyet'in kurumsal halk sağlığı yapılanması ve öjeni tartışmalarının tarihsel bağlamı.",
@@ -222,18 +354,30 @@
     },
     "tuskegee-frengi-deneyi-1932": {
       "src": "/archive-media/plate-tuskegee-belmont.png",
-      "year": "1932–1979",
-      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "year": {
+        "tr": "1932–1979",
+        "en": "1932–1979"
+      },
+      "source": {
+        "tr": "Tıbbın Hafızası Editoryal Gravürü",
+        "en": "Memory of Medicine — Editorial Plate"
+      },
       "license": "CC BY-NC-SA 4.0",
       "caption": {
-        "tr": "Tuskegee Frengi Deneyi ve 1979 Belmont Raporu ilkelerini simgeleyen müze gravürü (özel editoryal illüstrasyon).",
+        "tr": "Tuskegee Frengi Deneyi ve 1979 Belmont Raporu ilkelerini simgeleyen müze gravürü.",
         "en": "Editorial museum engraving symbolizing the withholding of penicillin in Tuskegee and the birth of the 1979 Belmont Report."
       }
     },
     "kanada-yerli-yatili-okul-beslenme-deneyleri-1942": {
       "src": "/archive-media/amos-residential-school-canada.png",
-      "year": "c. 1955",
-      "source": "National Centre for Truth and Reconciliation (NCTR) Archives / Wikimedia Commons",
+      "year": {
+        "tr": "yak. 1955",
+        "en": "c. 1955"
+      },
+      "source": {
+        "tr": "National Centre for Truth and Reconciliation (NCTR) Archives / Wikimedia Commons",
+        "en": "National Centre for Truth and Reconciliation (NCTR) Archives / Wikimedia Commons"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "Kanada yerli yatılı okul arşiv fotoğrafı — 2013'te belgelenen rızasız beslenme araştırmalarının yürütüldüğü kurumsal yatılı okul sistemi.",
@@ -242,8 +386,14 @@
     },
     "guatemala-frengi-deneyleri-1946": {
       "src": "/archive-media/guatemala-ethically-impossible-2011.jpg",
-      "year": "2011",
-      "source": "U.S. Presidential Commission for the Study of Bioethical Issues",
+      "year": {
+        "tr": "2011",
+        "en": "2011"
+      },
+      "source": {
+        "tr": "U.S. Presidential Commission for the Study of Bioethical Issues",
+        "en": "U.S. Presidential Commission for the Study of Bioethical Issues"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "2010 resmi özrünün ardından yayımlanan ABD Başkanlık Biyoetik Komisyonu 'Ethically Impossible' (2011) raporunun kapağı.",
@@ -252,28 +402,46 @@
     },
     "interseks-cerrahileri-ve-david-reimer-1967": {
       "src": "/archive-media/plate-intersex-autonomy.png",
-      "year": "1950s–2015",
-      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "year": {
+        "tr": "1950'ler–2015",
+        "en": "1950s–2015"
+      },
+      "source": {
+        "tr": "Tıbbın Hafızası Editoryal Gravürü",
+        "en": "Memory of Medicine — Editorial Plate"
+      },
       "license": "CC BY-NC-SA 4.0",
       "caption": {
-        "tr": "Cerrahi ölçü aletlerinin kenara bırakılışını ve bedensel özerkliği simgeleyen müze gravürü (özel editoryal illüstrasyon).",
+        "tr": "Cerrahi ölçü aletlerinin kenara bırakılışını ve bedensel özerkliği simgeleyen müze gravürü.",
         "en": "Editorial museum engraving symbolizing bodily autonomy and the critique of non-consensual infant normalizing surgeries."
       }
     },
     "yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973": {
       "src": "/archive-media/plate-reproductive-justice.png",
-      "year": "1973–2000",
-      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "year": {
+        "tr": "1973–2000",
+        "en": "1973–2000"
+      },
+      "source": {
+        "tr": "Tıbbın Hafızası Editoryal Gravürü",
+        "en": "Memory of Medicine — Editorial Plate"
+      },
       "license": "CC BY-NC-SA 4.0",
       "caption": {
-        "tr": "Yerli dokuma motifi, kırılan kurumsal mühür ve üreme adaleti terazisini simgeleyen müze gravürü (özel editoryal illüstrasyon).",
+        "tr": "Yerli dokuma motifi, kırılan kurumsal mühür ve üreme adaleti terazisini simgeleyen müze gravürü.",
         "en": "Editorial museum engraving combining Indigenous weaving geometry, a broken institutional seal, and scales of reproductive justice."
       }
     },
     "cuzzam-damgalamasi-ve-turkan-saylan-1976": {
       "src": "/archive-media/turkan-saylan-portrait.jpg",
-      "year": "2018",
-      "source": "Fotoğraf: Nedim Ardoğa / Wikimedia Commons",
+      "year": {
+        "tr": "2018",
+        "en": "2018"
+      },
+      "source": {
+        "tr": "Fotoğraf: Nedim Ardoğa / Wikimedia Commons",
+        "en": "Photo: Nedim Ardoğa / Wikimedia Commons"
+      },
       "license": "CC BY-SA 4.0",
       "caption": {
         "tr": "Prof. Dr. Türkan Saylan anıt büstü — Cüzzamlı hastaların tecrit damgasını bilimsel tedavi ve sosyal dayanışmayla yıkan öncü hekim.",
@@ -282,8 +450,14 @@
     },
     "silikozis-ve-kot-taslama-iscileri-2005": {
       "src": "/archive-media/silicosis-ilo-radiograph.jpg",
-      "year": "2005–2011",
-      "source": "ILO International Classification of Radiographs / Wikimedia Commons",
+      "year": {
+        "tr": "2005–2011",
+        "en": "2005–2011"
+      },
+      "source": {
+        "tr": "ILO International Classification of Radiographs / Wikimedia Commons",
+        "en": "ILO International Classification of Radiographs / Wikimedia Commons"
+      },
       "license": "CC0",
       "caption": {
         "tr": "Uluslararası Çalışma Örgütü (ILO) silikozis radyografi standardı — Türkiye'de kot taşlama işçileri ve hekimlerin 2009 yasağını kazandıran mücadelesi.",
@@ -292,8 +466,14 @@
     },
     "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014": {
       "src": "/archive-media/ignaz-semmelweis-1860.jpg",
-      "year": "1860 / 2014–2019",
-      "source": "Jenő Doby engraving / Wikimedia Commons",
+      "year": {
+        "tr": "1860 / 2014–2019",
+        "en": "1860 / 2014–2019"
+      },
+      "source": {
+        "tr": "Jenő Doby gravürü / Wikimedia Commons",
+        "en": "Jenő Doby engraving / Wikimedia Commons"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "Ignaz Semmelweis (1860) — Lohusa hummasında el hijyeni kanıtından bugünün DSÖ Saygılı Anne Bakımı ve anne ölümü eşitliği mücadelesine.",
@@ -302,8 +482,14 @@
     },
     "ilac-dozlari-genetik-ve-klinik-formuller": {
       "src": "/archive-media/plate-default-human-norm.png",
-      "year": "1977–2023",
-      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "year": {
+        "tr": "1977–2023",
+        "en": "1977–2023"
+      },
+      "source": {
+        "tr": "Tıbbın Hafızası Editoryal Gravürü",
+        "en": "Memory of Medicine — Editorial Plate"
+      },
       "license": "CC BY-NC-SA 4.0",
       "caption": {
         "tr": "Tek tip 'varsayılan insan' çerçevesinin çeşitli bedenlere, genetik çeşitliliğe ve cinsiyete duyarlı dozlara açılışını simgeleyen müze gravürü.",
@@ -312,28 +498,46 @@
     },
     "faz-1-profesyonel-gonulluler-ve-etik-ihraci": {
       "src": "/archive-media/plate-clinical-trial-ecology.png",
-      "year": "1990s–Present",
-      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "year": {
+        "tr": "1990'lar–Günümüz",
+        "en": "1990s–Present"
+      },
+      "source": {
+        "tr": "Tıbbın Hafızası Editoryal Gravürü",
+        "en": "Memory of Medicine — Editorial Plate"
+      },
       "license": "CC BY-NC-SA 4.0",
       "caption": {
-        "tr": "Küresel klinik araştırma ekolojisini, gönüllü güvenliğini ve TRUST Kodu korumasını simgeleyen müze gravürü (özel editoryal illüstrasyon).",
+        "tr": "Küresel klinik araştırma ekolojisini, gönüllü güvenliğini ve TRUST Kodu korumasını simgeleyen müze gravürü.",
         "en": "Editorial museum engraving depicting the global ecology of clinical trials and ethical safeguards under the TRUST Code."
       }
     },
     "10-90-acigi-ve-asi-adaletsizligi": {
       "src": "/archive-media/plate-10-90-vaccine-equity.png",
-      "year": "1999–Present",
-      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "year": {
+        "tr": "1999–Günümüz",
+        "en": "1999–Present"
+      },
+      "source": {
+        "tr": "Tıbbın Hafızası Editoryal Gravürü",
+        "en": "Memory of Medicine — Editorial Plate"
+      },
       "license": "CC BY-NC-SA 4.0",
       "caption": {
-        "tr": "Küresel hastalık yükü ile Ar-Ge ve aşı dağılımı arasındaki asimetriyi simgeleyen müze gravürü (özel editoryal illüstrasyon).",
+        "tr": "Küresel hastalık yükü ile Ar-Ge ve aşı dağılımı arasındaki asimetriyi simgeleyen müze gravürü.",
         "en": "Editorial museum engraving depicting the 10/90 R&D gap and the imperative for equitable global vaccine manufacturing."
       }
     },
     "nadir-hastaliklar-yetim-ilac-paradoksu": {
       "src": "/archive-media/plate-orphan-drug-access.png",
-      "year": "1983–Present",
-      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "year": {
+        "tr": "1983–Günümüz",
+        "en": "1983–Present"
+      },
+      "source": {
+        "tr": "Tıbbın Hafızası Editoryal Gravürü",
+        "en": "Memory of Medicine — Editorial Plate"
+      },
       "license": "CC BY-NC-SA 4.0",
       "caption": {
         "tr": "Kamu fonlarıyla başlayan genetik tedavi keşiflerinin yüksek fiyat duvarlarını aşarak erişime kavuşmasını simgeleyen müze gravürü.",
@@ -342,18 +546,30 @@
     },
     "osmanli-cerrahi-riza-senetleri-1524": {
       "src": "/archive-media/plate-ottoman-consent-deeds.png",
-      "year": "1524–1677",
-      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "year": {
+        "tr": "1524–1677",
+        "en": "1524–1677"
+      },
+      "source": {
+        "tr": "Tıbbın Hafızası Editoryal Gravürü",
+        "en": "Memory of Medicine — Editorial Plate"
+      },
       "license": "CC BY-NC-SA 4.0",
       "caption": {
-        "tr": "Osmanlı şer'iyye sicillerindeki cerrahi rıza senetlerini (hüccet-i şer'iyye) simgeleyen müze gravürü (özel editoryal illüstrasyon).",
+        "tr": "Osmanlı şer'iyye sicillerindeki cerrahi rıza senetlerini (hüccet-i şer'iyye) simgeleyen müze gravürü.",
         "en": "Editorial museum engraving symbolizing 16th–17th-century Ottoman sharia court surgical consent deeds (rıza senetleri)."
       }
     },
     "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892": {
       "src": "/archive-media/plate-ottoman-vaccine-telkihhane.png",
-      "year": "1717–1928",
-      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "year": {
+        "tr": "1717–1928",
+        "en": "1717–1928"
+      },
+      "source": {
+        "tr": "Tıbbın Hafızası Editoryal Gravürü",
+        "en": "Memory of Medicine — Editorial Plate"
+      },
       "license": "CC BY-NC-SA 4.0",
       "caption": {
         "tr": "Yerel kadın aşıcılardan Telkihhâne-i Şâhâne ve Hıfzıssıhha'ya uzanan Osmanlı-Cumhuriyet aşı hafızasını simgeleyen müze gravürü.",
@@ -362,8 +578,14 @@
     },
     "lubeck-bcg-ve-elixir-sulfanilamide-1930": {
       "src": "/archive-media/plate-lubeck-elixir-safety.png",
-      "year": "1930–1938",
-      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "year": {
+        "tr": "1930–1938",
+        "en": "1930–1938"
+      },
+      "source": {
+        "tr": "Tıbbın Hafızası Editoryal Gravürü",
+        "en": "Memory of Medicine — Editorial Plate"
+      },
       "license": "CC BY-NC-SA 4.0",
       "caption": {
         "tr": "1930 Lübeck BCG kontaminasyonu ve 1937 Elixir Sulfanilamide sonrası kurulan ilaç güvenliği denetimini simgeleyen müze gravürü.",
@@ -372,18 +594,30 @@
     },
     "nusret-fisek-sagligin-sosyallestirilmesi-1961": {
       "src": "/archive-media/plate-nusret-fisek-224.png",
-      "year": "1961–1983",
-      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "year": {
+        "tr": "1961–1983",
+        "en": "1961–1983"
+      },
+      "source": {
+        "tr": "Tıbbın Hafızası Editoryal Gravürü",
+        "en": "Memory of Medicine — Editorial Plate"
+      },
       "license": "CC BY-NC-SA 4.0",
       "caption": {
-        "tr": "224 sayılı Kanun ve Prof. Dr. Nusret Fişek öncülüğündeki kır sağlık ocağı modelini simgeleyen müze gravürü (özel editoryal illüstrasyon).",
+        "tr": "224 sayılı Kanun ve Prof. Dr. Nusret Fişek öncülüğündeki kır sağlık ocağı modelini simgeleyen müze gravürü.",
         "en": "Editorial museum engraving portraying rural community clinics (sağlık ocakları) under Turkey's 1961 Law No. 224."
       }
     },
     "jewish-chronic-disease-hospital-kanser-deneyi-1963": {
       "src": "/archive-media/plate-jcdh-consent-1963.png",
-      "year": "1963–1966",
-      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "year": {
+        "tr": "1963–1966",
+        "en": "1963–1966"
+      },
+      "source": {
+        "tr": "Tıbbın Hafızası Editoryal Gravürü",
+        "en": "Memory of Medicine — Editorial Plate"
+      },
       "license": "CC BY-NC-SA 4.0",
       "caption": {
         "tr": "1963 Brooklyn vakasında hasta dosyalarının açıklanmasını ve bağımsız etik kurul denetimini simgeleyen müze gravürü.",
@@ -392,8 +626,14 @@
     },
     "havasupai-kabilesi-genetik-onam-davasi-1990": {
       "src": "/archive-media/plate-havasupai-biobank-dna.png",
-      "year": "1990–2010",
-      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "year": {
+        "tr": "1990–2010",
+        "en": "1990–2010"
+      },
+      "source": {
+        "tr": "Tıbbın Hafızası Editoryal Gravürü",
+        "en": "Memory of Medicine — Editorial Plate"
+      },
       "license": "CC BY-NC-SA 4.0",
       "caption": {
         "tr": "Havasupai Kabilesi davası ve yerli halkların kademeli genetik onam ile biyolojik örnek egemenliğini simgeleyen müze gravürü.",
@@ -404,8 +644,14 @@
   "shadows": {
     "dr-safiye-ali": {
       "src": "/archive-media/safiye-ali-sut-damlasi.png",
-      "year": "1920s",
-      "source": "Tarihî Dönem Fotoğrafı / Wikimedia Commons",
+      "year": {
+        "tr": "1920'ler",
+        "en": "1920s"
+      },
+      "source": {
+        "tr": "Tarihî Dönem Fotoğrafı / Wikimedia Commons",
+        "en": "Historical Photograph / Wikimedia Commons"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "Dr. Safiye Ali ve Dr. Besim Ömer Paşa Süt Damlası Bakımevi'nde.",
@@ -414,8 +660,14 @@
     },
     "rosemary-kennedy": {
       "src": "/archive-media/rosemary-kennedy-portrait.png",
-      "year": "1938",
-      "source": "Dorothy Wilding (Kennedy Family Collection) / Wikimedia Commons",
+      "year": {
+        "tr": "1938",
+        "en": "1938"
+      },
+      "source": {
+        "tr": "Dorothy Wilding (Kennedy Family Collection) / Wikimedia Commons",
+        "en": "Dorothy Wilding (Kennedy Family Collection) / Wikimedia Commons"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "Rosemary Kennedy (1918–2005) — 1941 rıza dışı lobotomi vakasının sembol ismi.",
@@ -424,8 +676,14 @@
     },
     "frances-oldham-kelsey": {
       "src": "/archive-media/frances-kelsey-fda-1962.jpg",
-      "year": "1962",
-      "source": "U.S. FDA History Archives",
+      "year": {
+        "tr": "1962",
+        "en": "1962"
+      },
+      "source": {
+        "tr": "U.S. FDA History Archives",
+        "en": "U.S. FDA History Archives"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "Dr. Frances Oldham Kelsey, FDA onay direnişi sonrası 1962 ödül töreninde.",
@@ -434,8 +692,14 @@
     },
     "anarcha-betsey-lucy": {
       "src": "/archive-media/sims-empty-pedestal-cp.jpg",
-      "year": "2018",
-      "source": "Central Park · Fotoğraf: Jim.henderson / Wikimedia Commons",
+      "year": {
+        "tr": "2018",
+        "en": "2018"
+      },
+      "source": {
+        "tr": "Central Park · Fotoğraf: Jim.henderson / Wikimedia Commons",
+        "en": "Central Park · Photo: Jim.henderson / Wikimedia Commons"
+      },
       "license": "CC BY 4.0",
       "caption": {
         "tr": "Central Park'ta heykeli kaldırılan J. Marion Sims'in boş kaidesi (2018).",
@@ -444,8 +708,14 @@
     },
     "herman-shaw-ve-peter-buxtun": {
       "src": "/archive-media/plate-tuskegee-belmont.png",
-      "year": "1972–1997",
-      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "year": {
+        "tr": "1972–1997",
+        "en": "1972–1997"
+      },
+      "source": {
+        "tr": "Tıbbın Hafızası Editoryal Gravürü",
+        "en": "Memory of Medicine — Editorial Plate"
+      },
       "license": "CC BY-NC-SA 4.0",
       "caption": {
         "tr": "Peter Buxtun'un ifşası ve Herman Shaw'ın tanıklığı sonrası kurulan etik denetim.",
@@ -454,8 +724,14 @@
     },
     "prof-dr-turkan-saylan": {
       "src": "/archive-media/turkan-saylan-portrait.jpg",
-      "year": "2018",
-      "source": "Fotoğraf: Nedim Ardoğa / Wikimedia Commons",
+      "year": {
+        "tr": "2018",
+        "en": "2018"
+      },
+      "source": {
+        "tr": "Fotoğraf: Nedim Ardoğa / Wikimedia Commons",
+        "en": "Photo: Nedim Ardoğa / Wikimedia Commons"
+      },
       "license": "CC BY-SA 4.0",
       "caption": {
         "tr": "Prof. Dr. Türkan Saylan anıt büstü.",
@@ -464,8 +740,14 @@
     },
     "prof-dr-nusret-fisek": {
       "src": "/archive-media/plate-nusret-fisek-224.png",
-      "year": "1961–1983",
-      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "year": {
+        "tr": "1961–1983",
+        "en": "1961–1983"
+      },
+      "source": {
+        "tr": "Tıbbın Hafızası Editoryal Gravürü",
+        "en": "Memory of Medicine — Editorial Plate"
+      },
       "license": "CC BY-NC-SA 4.0",
       "caption": {
         "tr": "224 sayılı Kanun ve Sağlık Ocağı modelini simgeleyen müze gravürü.",
@@ -474,8 +756,14 @@
     },
     "carletta-tilousi-ve-havasupai": {
       "src": "/archive-media/plate-havasupai-biobank-dna.png",
-      "year": "1990–2010",
-      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "year": {
+        "tr": "1990–2010",
+        "en": "1990–2010"
+      },
+      "source": {
+        "tr": "Tıbbın Hafızası Editoryal Gravürü",
+        "en": "Memory of Medicine — Editorial Plate"
+      },
       "license": "CC BY-NC-SA 4.0",
       "caption": {
         "tr": "Carletta Tilousi ve Havasupai Kabilesi'nin genetik veri egemenliği mücadelesini simgeleyen müze gravürü.",
@@ -486,8 +774,14 @@
   "milestones": {
     "nurnberg-kodu-1947": {
       "src": "/archive-media/nuremberg-doctors-trial-judges.jpg",
-      "year": "1946–1947",
-      "source": "U.S. National Archives / USHMM",
+      "year": {
+        "tr": "1946–1947",
+        "en": "1946–1947"
+      },
+      "source": {
+        "tr": "U.S. National Archives / USHMM",
+        "en": "U.S. National Archives / USHMM"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "Nürnberg Doktorlar Davası (1946–1947) mahkeme heyeti.",
@@ -496,8 +790,14 @@
     },
     "kefauver-harris-1962": {
       "src": "/archive-media/frances-kelsey-fda-1962.jpg",
-      "year": "1962",
-      "source": "U.S. FDA History Archives",
+      "year": {
+        "tr": "1962",
+        "en": "1962"
+      },
+      "source": {
+        "tr": "U.S. FDA History Archives",
+        "en": "U.S. FDA History Archives"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "Dr. Frances Kelsey ve 1962 İlaç Güvenliği Değişikliği dönemi.",
@@ -506,8 +806,14 @@
     },
     "tibbi-cihaz-yasasi-1976": {
       "src": "/archive-media/dalkon-shield-1971.jpg",
-      "year": "1976",
-      "source": "U.S. FDA History Archives",
+      "year": {
+        "tr": "1976",
+        "en": "1976"
+      },
+      "source": {
+        "tr": "U.S. FDA History Archives",
+        "en": "U.S. FDA History Archives"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "Dalkon Shield krizi sonrası 1976 Tıbbi Cihaz Değişiklikleri yasalaştı.",
@@ -516,8 +822,14 @@
     },
     "mahkum-koruma-subpart-c-1978": {
       "src": "/archive-media/holmesburg-prison.jpg",
-      "year": "1978",
-      "source": "Historical Archive / Wikimedia Commons",
+      "year": {
+        "tr": "1978",
+        "en": "1978"
+      },
+      "source": {
+        "tr": "Historical Archive / Wikimedia Commons",
+        "en": "Historical Archive / Wikimedia Commons"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "Holmesburg Hapishanesi deneylerinin ardından 45 CFR 46 Subpart C koruma kuralları yürürlüğe girdi.",
@@ -526,8 +838,14 @@
     },
     "doha-bildirgesi-2001": {
       "src": "/archive-media/act-up-fda-1988.jpg",
-      "year": "1988–2001",
-      "source": "U.S. FDA History Archives",
+      "year": {
+        "tr": "1988–2001",
+        "en": "1988–2001"
+      },
+      "source": {
+        "tr": "U.S. FDA History Archives",
+        "en": "U.S. FDA History Archives"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "ACT UP ve TAC aktivizmi küresel ilaç erişimi ve Doha Bildirgesi'nin yolunu açtı.",
@@ -536,8 +854,14 @@
     },
     "belmont-raporu-1979": {
       "src": "/archive-media/plate-tuskegee-belmont.png",
-      "year": "1979",
-      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "year": {
+        "tr": "1979",
+        "en": "1979"
+      },
+      "source": {
+        "tr": "Tıbbın Hafızası Editoryal Gravürü",
+        "en": "Memory of Medicine — Editorial Plate"
+      },
       "license": "CC BY-NC-SA 4.0",
       "caption": {
         "tr": "1979 Belmont Raporu: Kişiye Saygı, Yararlılık ve Adalet ilkeleri.",
@@ -546,8 +870,14 @@
     },
     "guatemala-resmi-ozur-ve-pcsbi-2010": {
       "src": "/archive-media/guatemala-ethically-impossible-2011.jpg",
-      "year": "2010–2011",
-      "source": "U.S. PCSBI Archive",
+      "year": {
+        "tr": "2010–2011",
+        "en": "2010–2011"
+      },
+      "source": {
+        "tr": "U.S. PCSBI Archive",
+        "en": "U.S. PCSBI Archive"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "2011 Başkanlık Biyoetik Komisyonu 'Ethically Impossible' raporu.",
@@ -556,8 +886,14 @@
     },
     "turkiye-kot-kumlama-yasagi-2009": {
       "src": "/archive-media/silicosis-ilo-radiograph.jpg",
-      "year": "2009–2011",
-      "source": "ILO Silicosis Standard / Wikimedia Commons",
+      "year": {
+        "tr": "2009–2011",
+        "en": "2009–2011"
+      },
+      "source": {
+        "tr": "ILO Silicosis Standard / Wikimedia Commons",
+        "en": "ILO Silicosis Standard / Wikimedia Commons"
+      },
       "license": "CC0",
       "caption": {
         "tr": "2009 kot kumlama yasağı ve 6111 sayılı Kanun ile silikozis işçilerine maluliyet hakkı.",
@@ -566,8 +902,14 @@
     },
     "dso-saygili-dogum-bildirgesi-2014": {
       "src": "/archive-media/ignaz-semmelweis-1860.jpg",
-      "year": "2014",
-      "source": "Ignaz Semmelweis / Wikimedia Commons",
+      "year": {
+        "tr": "2014",
+        "en": "2014"
+      },
+      "source": {
+        "tr": "Ignaz Semmelweis / Wikimedia Commons",
+        "en": "Ignaz Semmelweis / Wikimedia Commons"
+      },
       "license": "Public Domain",
       "caption": {
         "tr": "Semmelweis'ten 2014 DSÖ Saygılı Anne ve Doğum Bakımı Bildirgesi'ne.",
@@ -576,8 +918,14 @@
     },
     "reich-insan-deneyleri-yonergesi-1931": {
       "src": "/archive-media/plate-lubeck-elixir-safety.png",
-      "year": "1931",
-      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "year": {
+        "tr": "1931",
+        "en": "1931"
+      },
+      "source": {
+        "tr": "Tıbbın Hafızası Editoryal Gravürü",
+        "en": "Memory of Medicine — Editorial Plate"
+      },
       "license": "CC BY-NC-SA 4.0",
       "caption": {
         "tr": "Lübeck faciası sonrası yayımlanan 1931 İnsan Deneyleri Yönergesi (Richtlinien).",
@@ -586,8 +934,14 @@
     },
     "abd-fdc-ilac-guvenligi-yasasi-1938": {
       "src": "/archive-media/plate-lubeck-elixir-safety.png",
-      "year": "1938",
-      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "year": {
+        "tr": "1938",
+        "en": "1938"
+      },
+      "source": {
+        "tr": "Tıbbın Hafızası Editoryal Gravürü",
+        "en": "Memory of Medicine — Editorial Plate"
+      },
       "license": "CC BY-NC-SA 4.0",
       "caption": {
         "tr": "Elixir Sulfanilamide felaketinin ardından kabul edilen 1938 Gıda, İlaç ve Kozmetik Yasası.",
@@ -596,20 +950,48 @@
     },
     "turkiye-224-sosyallestirme-kanunu-1961": {
       "src": "/archive-media/plate-nusret-fisek-224.png",
-      "year": "1961",
-      "source": "Tıbbın Hafızası Müze Gravürü / Ed. Plate",
+      "year": {
+        "tr": "1961",
+        "en": "1961"
+      },
+      "source": {
+        "tr": "Tıbbın Hafızası Editoryal Gravürü",
+        "en": "Memory of Medicine — Editorial Plate"
+      },
       "license": "CC BY-NC-SA 4.0",
       "caption": {
         "tr": "1961 tarihli 224 Sayılı Sağlık Hizmetlerinin Sosyalleştirilmesi Hakkında Kanun.",
         "en": "Turkey's 1961 Law No. 224 establishing universal rural community health centers."
+      }
+    },
+    "prusya-insan-deneyleri-yonergesi-1900": {
+      "src": "/archive-media/plate-lubeck-elixir-safety.png",
+      "year": {
+        "tr": "1900",
+        "en": "1900"
+      },
+      "source": {
+        "tr": "Tıbbın Hafızası Editoryal Gravürü",
+        "en": "Memory of Medicine — Editorial Plate"
+      },
+      "license": "CC BY-NC-SA 4.0",
+      "caption": {
+        "tr": "Albert Neisser vakası sonrası yayımlanan 1900 Prusya İnsan Araştırmaları Yönergesi.",
+        "en": "1900 Prussian Directive on human experimentation issued after the Neisser scandal."
       }
     }
   },
   "objects": {
     "dogum-kontrol-hapi": {
       "src": "/archive-media/enovid-1960-bottle.jpg",
-      "year": "1960",
-      "source": "Science History Institute / DPLA (Wikimedia Commons)",
+      "year": {
+        "tr": "1960",
+        "en": "1960"
+      },
+      "source": {
+        "tr": "Science History Institute / DPLA (Wikimedia Commons)",
+        "en": "Science History Institute / DPLA (Wikimedia Commons)"
+      },
       "license": "CC BY 4.0",
       "caption": {
         "tr": "Enovid 10 mg oral kontraseptif şişesi (tarihî müze örneği).",

@@ -3,7 +3,7 @@
     {
       "id": "anarcha-betsey-lucy",
       "isim": "Anarcha, Betsey, and Lucy",
-      "rol_etiketi": "Subject / Witness",
+      "rol_etiketi": "Affected Subject / Witness",
       "donem": "1845–1849",
       "cografya": "Alabama, USA",
       "resmi_tarihin_golgesi": "For over a century, medical textbooks and monuments honored only surgeon J. Marion Sims as the 'Father of Modern Gynecology.'",
@@ -23,17 +23,17 @@
     {
       "id": "jadwiga-dzido",
       "isim": "Jadwiga Dzido",
-      "rol_etiketi": "Subject / Witness",
+      "rol_etiketi": "Affected Subject / Witness",
       "donem": "1918–1985",
       "cografya": "Ravensbrück / Nuremberg, Germany",
       "resmi_tarihin_golgesi": "SS physicians dehumanized the 74 Polish women subjected to experimental infections at Ravensbrück as 'Rabbits.'",
-      "geri_kazanilan_hafiza": "Permanently injured by a deliberately infected leg wound, Polish resistance member Jadwiga Dzido displayed her scars before the Nuremberg Doctors' Trial in 1946, helping establish the evidentiary foundation of the Nuremberg Code.",
+      "geri_kazanilan_hafiza": "Permanently injured by a deliberately infected leg wound, Polish resistance member Jadwiga Dzido displayed her scars before the Nuremberg Doctors' Trial in 1946, providing crucial evidence in the proceedings that produced the Nuremberg Code.",
       "bagli_vaka_id": "ravensbruck-ve-birim-731"
     },
     {
       "id": "henrietta-lacks",
       "isim": "Henrietta Lacks",
-      "rol_etiketi": "Subject / Witness",
+      "rol_etiketi": "Affected Subject / Witness",
       "donem": "1920–1951",
       "cografya": "Baltimore, USA",
       "resmi_tarihin_golgesi": "Biomedical literature referred to her cells solely by the code 'HeLa' for decades while her family remained unaware.",
@@ -83,7 +83,7 @@
     {
       "id": "rosemary-kennedy",
       "isim": "Rosemary Kennedy",
-      "rol_etiketi": "Subject / Witness",
+      "rol_etiketi": "Affected Subject / Witness",
       "donem": "1918–2005",
       "cografya": "Washington, D.C. / Wisconsin, USA",
       "resmi_tarihin_golgesi": "Her 1941 lobotomy was concealed from the public for decades behind family privacy and psychiatric claims.",
@@ -93,7 +93,7 @@
     {
       "id": "ebb-cade",
       "isim": "Ebb Cade",
-      "rol_etiketi": "Subject / Witness",
+      "rol_etiketi": "Affected Subject / Witness",
       "donem": "1892–1953",
       "cografya": "Oak Ridge, Tennessee, USA",
       "resmi_tarihin_golgesi": "Classified Manhattan Project files erased his name under the experiment code 'HP-12' (Human Product-12).",
@@ -133,7 +133,7 @@
     {
       "id": "dr-shalon-irving",
       "isim": "Dr. Shalon Irving",
-      "rol_etiketi": "Bore the Cost / Witness",
+      "rol_etiketi": "Affected Subject / Witness",
       "donem": "1980–2017",
       "cografya": "Atlanta, Georgia, United States",
       "resmi_tarihin_golgesi": "Despite her dual doctorate, CDC public health expertise, and continuous follow-up, her postpartum hypertension and pain warnings were repeatedly brushed aside.",
@@ -153,7 +153,7 @@
     {
       "id": "carletta-tilousi-ve-havasupai",
       "isim": "Carletta Tilousi & Members of the Havasupai Tribe",
-      "rol_etiketi": "Bore the Cost / Witness",
+      "rol_etiketi": "Affected Subject / Witness",
       "donem": "1990–2010",
       "cografya": "Supai / Arizona, USA",
       "resmi_tarihin_golgesi": "Blood samples donated for Type 2 diabetes research were repurposed under vague broad consent language for unapproved studies on schizophrenia, inbreeding, and migration.",

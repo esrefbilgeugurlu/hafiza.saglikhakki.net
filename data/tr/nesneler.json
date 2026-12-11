@@ -2,34 +2,44 @@
   {
     "id": "spekulum",
     "nesne_adi": "Vajinal Spekulum",
+    "donem": "1845–1849",
+    "cografya": "Montgomery, Alabama, ABD",
     "gorunen_yuz": "Modern jinekolojik muayenenin en temel tanı aleti.",
-    "gizli_fatura": "Tasarımı, Aralık 1845'ten 1849'a kadar Alabama'da köleleştirilmiş siyah kadınlar Anarcha, Betsey ve Lucy üzerinde tekrarlanan cerrahi müdahalelerle geliştirildi; eter anestezisi Ekim 1846'dan sonra kullanıma girmesine rağmen ameliyatlar anestezisiz sürdürüldü.",
+    "gizli_fatura": "Prototipi, Aralık 1845'ten 1849'a kadar Alabama'da köleleştirilmiş siyah kadınlar Anarcha, Betsey ve Lucy üzerinde tekrarlanan cerrahi müdahalelerle geliştirildi; eter anestezisi Ekim 1846'dan sonra kullanıma girmesine karşın ameliyatlar anestezisiz sürdürüldü.",
     "bagli_vaka_id": "anarcha-betsey-lucy-1845"
   },
   {
     "id": "hucre-kabi",
     "nesne_adi": "Hücre Kültürü Kabı (HeLa)",
+    "donem": "1951",
+    "cografya": "Baltimore, Maryland, ABD",
     "gorunen_yuz": "Çocuk felci aşısı, kanser tedavileri ve modern biyoteknolojinin laboratuvar temeli.",
-    "gizli_fatura": "1951'de Henrietta Lacks'ten kendisinin ve ailesinin rızası alınmadan elde edildi; küresel endüstri büyürken ailesi on yıllarca durumdan habersiz kaldı.",
+    "gizli_fatura": "1951'de Johns Hopkins Hastanesi'nde Henrietta Lacks'ten alınan tümör dokusu kendisinin ve ailesinin izni ve bilgisi olmadan çoğaltıldı; hücre hattı küresel ölçekte yayılırken ailesi sonraki kullanımlardan on yıllarca habersiz bırakıldı.",
     "bagli_vaka_id": "henrietta-lacks-ve-porto-riko-hapi"
   },
   {
     "id": "dogum-kontrol-hapi",
     "nesne_adi": "Doğum Kontrol Hapı Kutusu",
+    "donem": "1956",
+    "cografya": "Río Piedras, Porto Riko",
     "gorunen_yuz": "20. yüzyılda üreme özerkliğini dönüştüren ilaç.",
-    "gizli_fatura": "İlk büyük saha denemeleri 1956'da Porto Riko'daki yoksul kadınlar üzerinde ilacın deneysel statüsü ve riskleri tam açıklanmadan yürütüldü; çalışma sırasında yaşamını yitiren üç kadına otopsi yapılmadı.",
+    "gizli_fatura": "İlk büyük ölçekli oral kontraseptif (Enovid) saha denemesi 1956'da Porto Riko'daki yoksul kadınlar üzerinde ilacın deneysel niteliği ve yan etki riskleri yeterince açıklanmadan yürütüldü; çalışma sırasındaki üç ölüm otopsi yapılmadan kayda geçti (Briggs, 2002; Marks, 2001).",
     "bagli_vaka_id": "henrietta-lacks-ve-porto-riko-hapi"
   },
   {
     "id": "antibiyotik-sisesi",
     "nesne_adi": "Sülfonamid / Antibiyotik Şişesi",
+    "donem": "1942–1947",
+    "cografya": "Ravensbrück / Nürnberg, Almanya",
     "gorunen_yuz": "Savaş yarası enfeksiyonlarına karşı hayat kurtaran tedavi.",
-    "gizli_fatura": "Etkinliğini test etmek için Ravensbrück kadın kampında 74 Polonyalı kadın mahkûmun bacaklarında kasıtlı enfekte yaralar açıldı; direnişleri Nürnberg Kodu'na giden yolu açtı.",
+    "gizli_fatura": "Etkinliğini test etmek için Ravensbrück kadın kampında 74 Polonyalı kadın mahkûmun bacaklarında kasıtlı enfekte yaralar açıldı; sağ kalanların Doktorlar Davası'ndaki tanıklıkları kanıt zincirinin temelini oluşturdu ve 1947 mahkeme kararında Nürnberg Kodu ilan edildi.",
     "bagli_vaka_id": "ravensbruck-ve-birim-731"
   },
   {
     "id": "nabiz-oksimetresi",
     "nesne_adi": "Parmak Tipi Nabız Oksimetresi",
+    "donem": "2020",
+    "cografya": "Küresel Klinik Standartlar",
     "gorunen_yuz": "Saniyeler içinde kandaki oksijen doygunluğunu ölçen evrensel cihaz.",
     "gizli_fatura": "Ağırlıklı olarak açık ten tonlarına göre kalibre edildiği için koyu tenli hastalarda gizli oksijen düşüklüğünü daha yüksek oranda gözden kaçırdığı 2020'de NEJM'de kanıtlandı.",
     "bagli_vaka_id": "bugunun-karanlik-odalari-veri-onyargisi"
@@ -37,28 +47,36 @@
   {
     "id": "onam-formu",
     "nesne_adi": "Aydınlatılmış Onam Formu",
+    "donem": "1900–1998",
+    "cografya": "Küresel ve Ulusal Tıp Hukuku",
     "gorunen_yuz": "Bugün her hastanın tıbbi işlem ve araştırma öncesi imzaladığı rutin belge.",
-    "gizli_fatura": "Kâğıttan bir bürokrasi değil; Nürnberg Doktorlar Davası (1947), Tuskegee ifşası (1972) ve Belmont Raporu'nun (1979) bedel ödenerek kazanılmış tarihsel mirasıdır.",
+    "gizli_fatura": "1900 Prusya Yönergesi, Nürnberg Kodu (1947), Beecher İfşası (1966), Tuskegee sonrası Belmont Raporu (1979) ve Türkiye Hasta Hakları Yönetmeliği (1998) ile bedeli ağır ödenerek kazanılmış etik ve hukuki güvence belgesidir.",
     "bagli_vaka_id": "tuskegee-frengi-deneyi-1932"
   },
   {
     "id": "yetim-ilac-flakonu",
     "nesne_adi": "Yetim İlaç / Gen Tedavisi Flakonu",
+    "donem": "1983–Günümüz",
+    "cografya": "Küresel İlaç Erişimi",
     "gorunen_yuz": "Nadir genetik hastalıklarda hayat kurtaran yüksek teknolojili modern tedavi.",
-    "gizli_fatura": "Tanımlı 6.000-7.000 nadir hastalığın yüzde 90'ından fazlası 'küçük pazar' sayıldığı için hâlâ tedavisizdir; geliştirilen yetim ilaçlar ise tekel fiyatlaması nedeniyle yoksul ve orta gelirli aileleri erişim krizine sürükler.",
+    "gizli_fatura": "Tanımlı 6.000–7.000 nadir hastalığın yüzde 90'ından fazlası küçük pazar hacmi gerekçesiyle tedavisiz kalırken, geliştirilen yetim ilaçların tekel fiyatlaması kamu bütçelerini ve hastaların erişimini zorlamaktadır.",
     "bagli_vaka_id": "nadir-hastaliklar-yetim-ilac-paradoksu"
   },
   {
     "id": "rahim-ici-arac-dalkon",
-    "nesne_adi": "Rahim İçi Araç (Dalkon Shield, ~1971)",
-    "gorunen_yuz": "1970'lerde milyonlarca kadına 'güvenli ve modern doğum kontrolü' vaadiyle sunulan tıbbi cihaz.",
-    "gizli_fatura": "ABD'de tıbbi cihazlar için satış öncesi zorunlu klinik etkinlik ve güvenlik onayı henüz yokken piyasaya sürüldü; çok lifli ipi bakterileri rahim içine taşıyarak ağır pelvik enfeksiyonlara, kısırlığa ve ölümlere yol açtıktan sonra 1976 Tıbbi Cihaz Değişiklikleri yasasını tetikledi.",
+    "nesne_adi": "Rahim İçi Araç (Dalkon Shield)",
+    "donem": "1970–1976",
+    "cografya": "ABD ve Küresel Pazar",
+    "gorunen_yuz": "1970'lerin başında milyonlarca kadına güvenli ve modern doğum kontrolü vaadiyle sunulan tıbbi cihaz.",
+    "gizli_fatura": "Tıbbi cihazlar için ön klinik güvenlik onayı bulunmadığı 1970–1971 döneminde piyasaya sürüldü; tasarım özellikleri (çok lifli ip yapısının mikrobiyal geçişi kolaylaştırması dâhil), eksiltilen risk uyarıları ve yetersiz denetim binlerce kadında ağır pelvik enfeksiyon, kısırlık ve can kaybına yol açarak 1976 Tıbbi Cihaz Yasası'nı tetikledi.",
     "bagli_vaka_id": "des-ve-dalkon-shield-kadin-sagligi-1953"
   },
   {
     "id": "toz-maskesi-silikozis",
     "nesne_adi": "Silika Kumlama ve Toz Maskesi",
-    "gorunen_yuz": "Endüstriyel atölyelerde sıradan iş güvenliği ekipmanı ve moda üretiminde kot eskitme işlemi.",
+    "donem": "2005–2011",
+    "cografya": "İstanbul, Erzurum ve Bingöl, Türkiye",
+    "gorunen_yuz": "Endüstriyel atölyelerde temel iş güvenliği ekipmanı ve tekstil üretiminde kot eskitme işlemi.",
     "gizli_fatura": "Türkiye'de 2000'lerde havalandırmasız ve kayıt dışı kot taşlama atölyelerinde çalışan genç işçiler koruyucu maske ve sosyal güvenlik kaydı olmadan silika tozuna maruz kalarak akut silikozise yakalandı; işçi ve hekim dayanışmasıyla 2009'da dünyada ilk ulusal yasak kazanıldı.",
     "bagli_vaka_id": "silikozis-ve-kot-taslama-iscileri-2005"
   }

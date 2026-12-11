@@ -275,8 +275,8 @@ export default async function CaseDetailPage({
           src={media.src}
           alt={media.caption[locale]}
           caption={media.caption[locale]}
-          source={media.source}
-          year={media.year}
+          source={media.source[locale]}
+          year={media.year[locale]}
           license={media.license}
           locale={locale}
         />

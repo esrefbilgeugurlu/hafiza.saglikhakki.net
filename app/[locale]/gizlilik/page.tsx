@@ -15,7 +15,7 @@ import {
 } from "lucide-react";
 import { BrandMark } from "@/components/BrandMark";
 import { buildLocaleMetadata } from "@/config/seo-next-metadata";
-import { getSiteConfig, getVakalar, isValidLocale } from "@/lib/archive-data";
+import { getSiteConfig, getSunum, getVakalar, isValidLocale } from "@/lib/archive-data";
 
 export async function generateMetadata({
   params,
@@ -44,6 +44,7 @@ export default async function GizlilikPage({
 
   const cfg = getSiteConfig();
   const caseCount = getVakalar(locale).length;
+  const slideCount = getSunum(locale).slaytlar.length;
   const org = cfg.kurumsal_kimlik.yurutucu_kurum;
   const program = cfg.kurumsal_kimlik.program_ve_destek;
   const kunye = cfg.kurumsal_kimlik.kunye_taslak;
@@ -218,7 +219,7 @@ export default async function GizlilikPage({
               {locale === "tr" ? "Yürütücü Kurum" : "Lead Organization"}
             </dt>
             <dd className="mt-1 text-sm font-medium text-[var(--ink)]">
-              {org.ad[locale]}
+              {org.resmi_dernek_notu[locale]}
             </dd>
           </div>
 
@@ -233,7 +234,9 @@ export default async function GizlilikPage({
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 text-[var(--navy)] hover:underline"
               >
-                <span>{program.kurum_adi[locale]}</span>
+                <span>
+                  {program.kurum_adi[locale]} ({program.kurum_resmi_dernek_adi[locale]})
+                </span>
                 <ExternalLink className="h-3 w-3" aria-hidden="true" />
               </a>
               <span aria-hidden="true">—</span>
@@ -292,12 +295,14 @@ export default async function GizlilikPage({
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
             <div>
               <span className="font-mono-code text-[11px] uppercase tracking-wider text-[var(--navy)]">
-                {locale === "tr" ? "PROJE SUNUM PAKETİ · 16 SLAYT" : "PROJECT BRIEFING DECK · 16 SLIDES"}
+                {locale === "tr"
+                  ? `PROJE SUNUM PAKETİ · ${slideCount} SLAYT`
+                  : `PROJECT BRIEFING DECK · ${slideCount} SLIDES`}
               </span>
               <p className="mt-1 text-xs leading-relaxed text-[var(--ink-muted)]">
                 {locale === "tr"
-                  ? "Projenin kapsamını, arşiv doğrulama ilkesini ve temel bulgularını özetleyen Türkçe ve İngilizce PDF sunumlarını açık erişimle indirebilirsiniz."
-                  : "Browse online or download the open-access 16-slide Turkish and English PDF decks summarizing the archive's scope, verification standard, and key findings."}
+                  ? `Projenin kavramsal çerçevesini, tarihsel vaka sentezini ve adil tıp önerilerini bir arada sunan ${slideCount} slaytlık Türkçe ve İngilizce PDF sunumlarını açık erişimle indirebilirsiniz.`
+                  : `Browse online or download the open-access ${slideCount}-slide Turkish and English PDF decks covering the project's conceptual framework, historical synthesis, and equitable healthcare recommendations.`}
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-2 shrink-0">
@@ -373,8 +378,8 @@ export default async function GizlilikPage({
             <BrandMark className="h-28 w-28 sm:h-32 sm:w-32" />
             <p className="text-center font-mono-code text-[11px] text-[var(--ink-muted)]">
               {locale === "tr"
-                ? "Dil bağımsız arşiv mührü"
-                : "Language-independent archival seal"}
+                ? "Arşiv Mührü · Vektörel Simge"
+                : "Archival Seal · Vector Emblem"}
             </p>
             <a
               href="/logos/project-emblem.svg"
@@ -392,8 +397,8 @@ export default async function GizlilikPage({
           <div className="flex-1 space-y-4">
             <p className="text-sm leading-relaxed text-[var(--ink)]">
               {locale === "tr"
-                ? "Tıbbın Hafızası / Memory of Medicine amblemi, hem Türkçe hem İngilizce yayınlarda harf veya kısaltmaya bağlı kalmadan aynı anlamı taşıyan evrensel bir hafıza mührü olarak tasarlandı. Amblemdeki her biçim ve renk, arşivin temel ilkelerini temsil eder:"
-                : "The Tıbbın Hafızası / Memory of Medicine emblem was designed as a language-independent archival seal carrying the same meaning across both Turkish and English editions without relying on initials. Each form and color reflects a core principle of the archive:"}
+                ? "Tıbbın Hafızası amblemi, arşivin temel misyonunu evrensel bir görsel mühür halinde özetler. Amblemdeki her biçim ve renk, projenin tarihsel ve etik yaklaşımını temsil eder:"
+                : "The Memory of Medicine emblem condenses the archive's core mission into a unified visual seal. Each geometric form and color reflects a guiding pillar of the project:"}
             </p>
 
             <div className="grid gap-3 sm:grid-cols-2">

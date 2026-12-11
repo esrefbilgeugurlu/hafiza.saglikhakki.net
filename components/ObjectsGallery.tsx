@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useState } from "react";
 import { ArrowUpRight, Eye, EyeOff } from "lucide-react";
 import type { Locale, NesneKarti, Vaka } from "@/types/archive";
 import type { UiStrings } from "@/lib/archive-data";
@@ -9,23 +9,17 @@ import { ObjectIllustration } from "./ObjectIllustration";
 
 export function ObjectsGallery({
   nesneler,
-  vakalar,
   locale,
   ui,
 }: {
   nesneler: NesneKarti[];
-  vakalar: Vaka[];
+  vakalar?: Vaka[];
   locale: Locale;
   ui: UiStrings;
 }) {
   const { openCase } = useCaseDrawer();
   const [revealedIds, setRevealedIds] = useState<Record<string, boolean>>(() =>
     Object.fromEntries(nesneler.map((n) => [n.id, true]))
-  );
-
-  const vakaMap = useMemo(
-    () => new Map<string, Vaka>(vakalar.map((v) => [v.id, v])),
-    [vakalar]
   );
 
   const toggleCard = (id: string) => {
@@ -77,7 +71,6 @@ export function ObjectsGallery({
       <div className="grid gap-6 md:grid-cols-2">
         {nesneler.map((item, idx) => {
           const isRevealed = Boolean(revealedIds[item.id]);
-          const linkedCase = vakaMap.get(item.bagli_vaka_id);
           return (
             <article
               key={item.id}
@@ -147,11 +140,7 @@ export function ObjectsGallery({
 
               <div className="mt-5 flex flex-wrap items-center justify-between gap-2 border-t border-[var(--border)] pt-4">
                 <span className="font-mono-code text-[11px] text-[var(--ink-muted)]">
-                  {linkedCase
-                    ? `${linkedCase.donem} · ${linkedCase.cografya}`
-                    : locale === "tr"
-                      ? "Arşiv Dosyası"
-                      : "Archival Dossier"}
+                  {item.donem} · {item.cografya}
                 </span>
                 <button
                   type="button"

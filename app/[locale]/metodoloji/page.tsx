@@ -65,6 +65,7 @@ export default async function MetodolojiPage({
       <MethodologyView
         principles={editoryal.metodoloji_ilkeleri}
         glossary={editoryal.kavramlar_sozlugu ?? []}
+        revisionLog={editoryal.guncelleme_gunlugu ?? []}
         vakalar={vakalar}
         citations={citations}
         locale={locale}

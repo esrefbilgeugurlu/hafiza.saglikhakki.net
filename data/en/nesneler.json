@@ -2,6 +2,8 @@
   {
     "id": "spekulum",
     "nesne_adi": "Vaginal Speculum",
+    "donem": "1845–1849",
+    "cografya": "Montgomery, Alabama, USA",
     "gorunen_yuz": "One of the most routine diagnostic instruments in modern gynecology.",
     "gizli_fatura": "Its prototype was developed between December 1845 and 1849 in Alabama through repeated unanesthetized surgeries on enslaved Black women Anarcha, Betsey, and Lucy—continuing without anesthesia even after ether entered public surgical use in October 1846.",
     "bagli_vaka_id": "anarcha-betsey-lucy-1845"
@@ -9,27 +11,35 @@
   {
     "id": "hucre-kabi",
     "nesne_adi": "Cell Culture Dish (HeLa)",
+    "donem": "1951",
+    "cografya": "Baltimore, Maryland, USA",
     "gorunen_yuz": "A foundational laboratory tool behind the polio vaccine, cancer therapies, and modern biotechnology.",
-    "gizli_fatura": "Taken in 1951 from Henrietta Lacks without her or her family's consent; a global industry grew while her relatives remained uninformed for decades.",
+    "gizli_fatura": "In 1951 at Johns Hopkins Hospital, tumor tissue from Henrietta Lacks was cultured into the immortal HeLa line without her consent or knowledge; her family remained uninformed of its global distribution and commercial use for decades.",
     "bagli_vaka_id": "henrietta-lacks-ve-porto-riko-hapi"
   },
   {
     "id": "dogum-kontrol-hapi",
     "nesne_adi": "Oral Contraceptive Pack",
+    "donem": "1956",
+    "cografya": "Río Piedras, Puerto Rico",
     "gorunen_yuz": "A 20th-century medication that transformed reproductive autonomy.",
-    "gizli_fatura": "Its first large-scale field trials were conducted in 1956 on low-income women in Puerto Rico without full disclosure of its experimental status and risks; three participants who died during the trial were not autopsied.",
+    "gizli_fatura": "The first large-scale oral contraceptive (Enovid) field trial was run in 1956 among low-income women in Puerto Rico without full disclosure of experimental risks; three deaths occurring during the trial went unautopsied (Briggs, 2002; Marks, 2001).",
     "bagli_vaka_id": "henrietta-lacks-ve-porto-riko-hapi"
   },
   {
     "id": "antibiyotik-sisesi",
     "nesne_adi": "Sulfonamide / Antibiotic Vial",
+    "donem": "1942–1947",
+    "cografya": "Ravensbrück / Nuremberg, Germany",
     "gorunen_yuz": "Life-saving antibacterial therapy against wound infections.",
-    "gizli_fatura": "To test its efficacy, Nazi physicians intentionally inflicted infected leg wounds on 74 Polish women prisoners at Ravensbrück; their testimony paved the way for the Nuremberg Code.",
+    "gizli_fatura": "Nazi physicians deliberately inflicted infected leg wounds on 74 Polish women prisoners at Ravensbrück to test sulfonamides; survivors' courtroom testimonies supplied crucial evidence at the 1946–1947 Doctors' Trial, whose judgment formulated the Nuremberg Code.",
     "bagli_vaka_id": "ravensbruck-ve-birim-731"
   },
   {
     "id": "nabiz-oksimetresi",
     "nesne_adi": "Fingertip Pulse Oximeter",
+    "donem": "2020",
+    "cografya": "Global Clinical Standards",
     "gorunen_yuz": "A ubiquitous clinical sensor measuring blood oxygen saturation within seconds.",
     "gizli_fatura": "Calibrated predominantly on lighter skin tones, it was proven in NEJM (2020) to miss occult hypoxemia at significantly higher rates in darker-skinned patients.",
     "bagli_vaka_id": "bugunun-karanlik-odalari-veri-onyargisi"
@@ -37,27 +47,35 @@
   {
     "id": "onam-formu",
     "nesne_adi": "Informed Consent Form",
+    "donem": "1900–1998",
+    "cografya": "Global & National Medical Law",
     "gorunen_yuz": "A routine document signed before clinical procedures and research studies today.",
-    "gizli_fatura": "Not mere paperwork, but a hard-won historical legacy forged from the Nuremberg Doctors' Trial (1947), the Tuskegee exposé (1972), and the Belmont Report (1979).",
+    "gizli_fatura": "Rather than routine hospital paperwork, it embodies legal and ethical protections won through the 1900 Prussian Directive, Nuremberg Code (1947), Beecher's exposé (1966), the Belmont Report (1979), and national patient rights codes.",
     "bagli_vaka_id": "tuskegee-frengi-deneyi-1932"
   },
   {
     "id": "yetim-ilac-flakonu",
     "nesne_adi": "Orphan Drug / Gene Therapy Vial",
+    "donem": "1983–Present",
+    "cografya": "Global Medicines Access",
     "gorunen_yuz": "Cutting-edge therapy offering life-saving hope for rare genetic conditions.",
-    "gizli_fatura": "Over 90% of 6,000–7,000 rare diseases remain untreated as 'too small a market,' while approved orphan therapies often carry monopoly prices straining public health budgets.",
+    "gizli_fatura": "Over 90% of 6,000–7,000 rare diseases remain untreated as commercially unattractive markets, while approved orphan therapies frequently carry monopoly prices straining public health budgets.",
     "bagli_vaka_id": "nadir-hastaliklar-yetim-ilac-paradoksu"
   },
   {
     "id": "rahim-ici-arac-dalkon",
-    "nesne_adi": "Intrauterine Device (Dalkon Shield, c. 1971)",
-    "gorunen_yuz": "Medical device marketed in the 1970s as modern, safe non-hormonal contraception.",
-    "gizli_fatura": "Released before federal premarket approval existed for medical devices; its multifilament tail wicked bacteria into the uterus, causing severe pelvic sepsis, infertility, and deaths—directly catalyzing the 1976 U.S. Medical Device Amendments.",
+    "nesne_adi": "Intrauterine Device (Dalkon Shield)",
+    "donem": "1970–1976",
+    "cografya": "United States and Global Markets",
+    "gorunen_yuz": "A contraceptive device marketed in the early 1970s as a safe, modern option.",
+    "gizli_fatura": "Launched in 1970–1971 before premarket approval existed for medical devices; structural flaws (including a multifilament tail implicated in bacterial wicking), understated risk warnings, and weak oversight produced severe pelvic infections, infertility, and deaths, driving the 1976 Medical Device Amendments.",
     "bagli_vaka_id": "des-ve-dalkon-shield-kadin-sagligi-1953"
   },
   {
     "id": "toz-maskesi-silikozis",
     "nesne_adi": "Respirator & Silica Sandblasting Nozzle",
+    "donem": "2005–2011",
+    "cografya": "Istanbul, Erzurum, and Bingöl, Turkey",
     "gorunen_yuz": "Standard occupational dust protection and textile finishing hardware in global garment workshops.",
     "gizli_fatura": "In 2000s Turkey, young uninsured workers in unventilated workshops sandblasted denim without proper respirators, triggering fatal acute silicosis until joint worker-physician advocacy won the world's first national ban in 2009.",
     "bagli_vaka_id": "silikozis-ve-kot-taslama-iscileri-2005"

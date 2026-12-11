@@ -28,7 +28,7 @@
       "sahne": 5,
       "etiket": "KAPSAYICI MANİFESTO",
       "baslik": "Bu sergi tıbba karşı değil; daha adil bir tıp için hafızanın yanındadır.",
-      "metin": "Tıbbın hafızasını açmak, bilimi ya da aşıyı reddetmek için değil; bilimin kimseyi dışlamadan, kimseyi nesneleştirmeden ve kimsenin omzuna gizli bir fatura yüklemeden ilerleyebilmesi içindir. Bugün sahip olduğumuz hasta hakları, aydınlatılmış onam formları ve etik kurallar gökten inmedi — direnenlerin, tanıklık edenlerin ve ses çıkaranların mirasıdır."
+      "metin": "Tıbbın hafızasını açmak, bilimin kimseyi dışlamadan, kimseyi nesneleştirmeden ve kimsenin omzuna gizli bir fatura yüklemeden ilerlemesini savunmaktır. Bugün sahip olduğumuz hasta hakları, aydınlatılmış onam formları ve etik kurallar tarihsel tanıklıkların, içeriden yükselen hekim itirazlarının ve hak mücadelelerinin ortak kazanımıdır."
     }
   ],
   "metodoloji_ilkeleri": [
@@ -65,7 +65,7 @@
     {
       "terim": "Telkihhâne-i Şâhâne ve Hıfzıssıhha",
       "donem_veya_baglam": "1892–1930'lar (Osmanlı / Erken Cumhuriyet)",
-      "aciklama": "Telkihhâne-i Şâhâne, 1892'de İstanbul'da yerli ve standardize çiçek aşısı üretmek üzere kurulan Aşıhane'dir; Hıfzıssıhha (halk sağlığı ve koruyucu hekimlik) ise salgınlara karşı kamusal aşı, serum ve sıhhi koruma sistemini tanımlar.",
+      "aciklama": "Telkihhâne-i Şâhâne, 1892'de İstanbul'da yerli ve standardize çiçek aşısı üretmek üzere kurulan Aşıhane'dir; Hıfzıssıhha (halk sağlığı ve koruyucu hekimlik) ise 1885/1894 Çiçek Aşısı Nizamnameleri ve 1928 Refik Saydam Enstitüsü ile kurumsallaşan kamusal aşı, serum ve sıhhi koruma sistemini tanımlar.",
       "bagli_vaka_id": "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892"
     },
     {
@@ -109,6 +109,36 @@
       "donem_veya_baglam": "1977 Dışlaması → 2023 Klinik Formül Reformları",
       "aciklama": "Tıbbi cihazların (nabız oksimetresi), ilaç dozlarının (Zolpidem), genomik veri tabanlarının (%78 Avrupa) ve sağlık yapay zekâlarının dar ve erkek-egemen referans örneklemlerle kurulması sonucu diğer gruplarda sistematik tanı ve tedavi hatası üretmesidir.",
       "bagli_vaka_id": "ilac-dozlari-genetik-ve-klinik-formuller"
+    }
+  ],
+  "guncelleme_gunlugu": [
+    {
+      "tarih": "11 Aralık 2026",
+      "surum": "v1.3",
+      "baslik": "1885 Osmanlı Aşı Düzenlemesi, 1900 Prusya Yönergesi ve 2022 Lübeck Revizyonu",
+      "aciklama": "Aşı Hafızası dosyasına 30 Mayıs 1885 tarihli 9 maddelik düzenleme ile 21 Temmuz 1894 tarihli 25 maddelik nizamname arasındaki kapsam farkı işlendi; Etik Çizelgesi'ne 29 Aralık 1900 Prusya Yönergesi (Vollmann & Winau, BMJ 1996) eklendi; 1930 Lübeck BCG faciasında tarihsel 72 ölüm aktarımı ile 2022 ERR değerlendirmesindeki 67 tüberküloz ölümü ayrıştırıldı.",
+      "bagli_vaka_id": "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892"
+    },
+    {
+      "tarih": "11 Aralık 2026",
+      "surum": "v1.3",
+      "baslik": "Nesne Tarihleri, Semmelweis Verileri ve Kurumsal İsim Standardizasyonu",
+      "aciklama": "Tıbbi Nesneler bölümünde HeLa (1951 · Baltimore) ve oral kontraseptif (1956 · Río Piedras) tarih-mekân etiketleri ayrıldı; Dalkon Shield zaman aralığı (1970–1976) ve çok etkenli mekanizması netleştirildi; Semmelweis 1847 klinik ölüm oranları (98,4 vs. 36,2) eklendi; Havasupai kaynakçasına 2003 Hart & Sobraske raporu ve 2010 uzlaşma metni eklendi.",
+      "bagli_vaka_id": "havasupai-kabilesi-genetik-onam-davasi-1990"
+    },
+    {
+      "tarih": "11 Aralık 2026",
+      "surum": "v1.2",
+      "baslik": "Altı Yeni Vaka Dosyası ve Tarihsel Ayrıştırmalar (34 → 40 Vaka)",
+      "aciklama": "1524–1677 Osmanlı cerrahi rıza senetleri, Osmanlı-Cumhuriyet aşı hafızası, Lübeck/Elixir güvenliği, 224 sayılı Kanun ve Nusret Fişek, 1963 Brooklyn JCDH ve Havasupai dosyaları eklendi; Erzurum 1915 üç kanıt katmanına ayrıldı, Erken Cumhuriyet öjeni sınırına 1936 TCK 3038 sayılı Kanun eklendi ve İrini Anna Polidi ile Zaruhi Kavalcıyan kadın hekim tarihine işlendi.",
+      "bagli_vaka_id": "erzurum-tifus-etigi-tartismasi-1915"
+    },
+    {
+      "tarih": "10 Aralık 2026",
+      "surum": "v1.0",
+      "baslik": "İlk Arşiv Yayını ve Temel Metodoloji Standardı",
+      "aciklama": "Üç katmanlı kanıt standardı, Gölge Arşiv ve Belirsizlik/Sınır kutuları ile 34 vakalık ilk iki dilli sürüm yayımlandı.",
+      "bagli_vaka_id": "osmanli-savas-esirleri-seydibesir-1914"
     }
   ]
 }

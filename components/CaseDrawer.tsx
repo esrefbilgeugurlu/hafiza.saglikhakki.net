@@ -251,8 +251,8 @@ export function CaseDrawer() {
                     src: media.src,
                     alt: media.caption[locale],
                     caption: media.caption[locale],
-                    source: media.source,
-                    year: media.year,
+                    source: media.source[locale],
+                    year: media.year[locale],
                     license: media.license,
                   })
                 }
@@ -278,10 +278,14 @@ export function CaseDrawer() {
                   {media.caption[locale]}
                 </p>
                 <div className="flex flex-wrap items-center justify-between gap-2 font-mono-code text-[10px] text-[var(--ink-muted)]">
-                  <span>{media.source}</span>
+                  <span>{media.source[locale]}</span>
                   <span>
-                    {formatMediaDateLabel(media.year, media.source, locale)} ·{" "}
-                    {media.license}
+                    {formatMediaDateLabel(
+                      media.year[locale],
+                      media.source[locale],
+                      locale
+                    )}{" "}
+                    · {media.license}
                   </span>
                 </div>
               </figcaption>
@@ -777,8 +781,8 @@ export function CaseDrawer() {
                   </div>
                   <p className="mt-1 leading-relaxed text-[var(--ink)]/90">
                     {locale === "tr"
-                      ? "Bu arşiv tıbba karşı değil; rızayı, erişimi ve temsiliyet eşitliğini güçlendirmek içindir."
-                      : "This archive does not oppose medicine—it exists to strengthen informed consent, representation, and equitable care."}
+                      ? "Bu arşiv; tıp eğitiminde ve sağlık politikalarında rızayı, ilaca erişimi ve temsiliyet eşitliğini güçlendirmek için hazırlanmıştır."
+                      : "This archive exists to strengthen informed consent, equitable access, and clinical representation."}
                   </p>
                   <Link
                     href={`/${locale}/gelecek`}

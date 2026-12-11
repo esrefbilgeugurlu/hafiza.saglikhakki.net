@@ -28,7 +28,7 @@
       "sahne": 5,
       "etiket": "INCLUSIVE MANIFESTO",
       "baslik": "Not against medicine—standing with memory for a more just medicine.",
-      "metin": "Opening medicine's memory does not reject science or vaccines; it calls for science that moves forward without excluding, objectifying, or shifting hidden burdens onto the vulnerable. Patient rights, informed consent, and modern bioethics did not descend from above—they are the legacy of those who endured, testified, and resisted."
+      "metin": "Opening medicine's memory upholds science advancing without excluding, objectifying, or shifting hidden burdens onto vulnerable populations. Patient rights, informed consent, and modern research protections were built through survivor testimony, clinician dissent, and public accountability."
     }
   ],
   "metodoloji_ilkeleri": [
@@ -65,7 +65,7 @@
     {
       "terim": "Telkihhâne-i Şâhâne & Hıfzıssıhha",
       "donem_veya_baglam": "1892–1930s (Ottoman / Early Republic)",
-      "aciklama": "Founded in Istanbul in 1892 under Dr. Hüseyin Remzi Bey, Telkihhâne-i Şâhâne was the Ottoman Imperial Smallpox Vaccination Institute producing domestic vaccine; 'hıfzıssıhha' refers to public hygiene and state-led preventive immunization infrastructure.",
+      "aciklama": "Founded in Istanbul in 1892 under Dr. Hüseyin Remzi Bey, Telkihhâne-i Şâhâne was the Ottoman Imperial Smallpox Vaccination Institute producing domestic vaccine; 'hıfzıssıhha' encompasses the public-hygiene and immunization apparatus built through the 1885/1894 vaccination regulations and the 1928 Refik Saydam Hygiene Institute.",
       "bagli_vaka_id": "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892"
     },
     {
@@ -109,6 +109,36 @@
       "donem_veya_baglam": "1977 Exclusion → 2023 Clinical Formula Reforms",
       "aciklama": "How calibrating clinical devices (pulse oximeters), dosing regimens (zolpidem), genomic biobanks (78% European), and healthcare AI around narrow male or light-skinned cohorts produces measurable diagnostic and treatment errors for everyone else.",
       "bagli_vaka_id": "ilac-dozlari-genetik-ve-klinik-formuller"
+    }
+  ],
+  "guncelleme_gunlugu": [
+    {
+      "tarih": "December 11, 2026",
+      "surum": "v1.3",
+      "baslik": "1885 Ottoman Vaccination Rules, 1900 Prussian Directive & 2022 Lübeck Review",
+      "aciklama": "Clarified the scope distinction between the 9-article May 1885 and 25-article July 1894 Ottoman vaccination regulations; added the Dec 29, 1900 Prussian Directive (Vollmann & Winau, BMJ 1996) to the Ethics Timeline; distinguished historically cited 72 Lübeck infant deaths from 67 confirmed tuberculosis deaths in the 2022 ERR review.",
+      "bagli_vaka_id": "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892"
+    },
+    {
+      "tarih": "December 11, 2026",
+      "surum": "v1.3",
+      "baslik": "Object Date Separation, Semmelweis Rates & Havasupai Primary Records",
+      "aciklama": "Separated object metadata for HeLa (1951 · Baltimore) and the Enovid pill trial (1956 · Río Piedras); refined Dalkon Shield dating (1970–1976) and multi-factor accountability; added Semmelweis's 1847 maternal mortality rates (98.4 vs. 36.2 per 1,000 births); added the 2003 Hart & Sobraske report and 2010 settlement to Havasupai citations.",
+      "bagli_vaka_id": "havasupai-kabilesi-genetik-onam-davasi-1990"
+    },
+    {
+      "tarih": "December 11, 2026",
+      "surum": "v1.2",
+      "baslik": "Six New Historical Dossiers & Evidentiary Refinements (34 → 40 Cases)",
+      "aciklama": "Added 1524–1677 Ottoman surgical consent deeds, Ottoman-Republican vaccine memory, Lübeck/Elixir safety milestones, Law No. 224 & Nusret Fişek, 1963 Brooklyn JCDH, and Havasupai; separated Erzurum 1915 evidentiary tiers, added the 1936 Penal Code (Law No. 3038) limit, and incorporated İrini Anna Polidi and Zaruhi Kavalcıyan.",
+      "bagli_vaka_id": "erzurum-tifus-etigi-tartismasi-1915"
+    },
+    {
+      "tarih": "December 10, 2026",
+      "surum": "v1.0",
+      "baslik": "Initial Bilingual Archive Launch & Three-Tier Verification Model",
+      "aciklama": "Published initial 34-case bilingual archive featuring Shadow Archive memorial frames, uncertainty notices, and everyday medical objects.",
+      "bagli_vaka_id": "osmanli-savas-esirleri-seydibesir-1914"
     }
   ]
 }

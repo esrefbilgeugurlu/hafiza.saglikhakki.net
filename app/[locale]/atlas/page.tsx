@@ -17,8 +17,8 @@ export async function generateMetadata({
     title: locale === "tr" ? "Zaman & Mekân Atlası" : "Time & Space Atlas",
     description:
       locale === "tr"
-        ? `MÖ 1750'den günümüze, küresel tıp tarihinden Osmanlı ve Türkiye arşivlerine ${vakalar.length} doğrulanmış vakanın iktidar eksenine ve kanıt seviyesine göre aranabilir atlası.`
-        : `Searchable bilingual atlas of ${vakalar.length} verified cases spanning 1750 BCE to the present across global and Ottoman-Turkish medical history.`,
+        ? `MÖ 1750'den günümüze, küresel tıp tarihinden Osmanlı ve Türkiye arşivlerine ${vakalar.length} belgeli vaka dosyasının iktidar eksenine ve kanıt seviyesine göre aranabilir atlası.`
+        : `Searchable bilingual atlas of ${vakalar.length} documented case dossiers spanning 1750 BCE to the present across global and Ottoman-Turkish medical history.`,
   });
 }
 
@@ -48,8 +48,8 @@ export default async function AtlasPage({
         </h1>
         <p className="text-base leading-relaxed text-[var(--ink-muted)]">
           {locale === "tr"
-            ? `Antik Çağ'dan günümüze küresel ve Osmanlı/Türkiye tıp tarihinden ${vakalar.length} belgeli vaka. Her dosyayı coğrafi kapsam, iktidar ekseni, kanıt seviyesi veya anahtar sözcükle filtreleyip tam arşiv çekmecesini açabilirsiniz.`
-            : `${vakalar.length} documented cases spanning global and Ottoman-Turkish medical history from Antiquity to the present. Filter by geographic scope, axis of power, evidence tier, or keyword to inspect any full archival dossier.`}
+            ? `Antik Çağ'dan günümüze küresel ve Osmanlı/Türkiye tıp tarihinden ${vakalar.length} belgeli vaka dosyası. Her dosyayı coğrafi kapsam, iktidar ekseni, kanıt seviyesi veya anahtar sözcükle filtreleyip tam arşiv çekmecesini açabilirsiniz.`
+            : `${vakalar.length} documented case dossiers spanning global and Ottoman-Turkish medical history from Antiquity to the present. Filter by geographic scope, axis of power, evidence tier, or keyword to inspect any full archival dossier.`}
         </p>
       </header>
 

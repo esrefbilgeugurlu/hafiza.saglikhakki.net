@@ -353,8 +353,8 @@ export function SiteSearchModal({
               </div>
               <p className="pt-1 text-xs text-[var(--ink-muted)]">
                 {locale === "tr"
-                  ? `${vakalar.length} belgeli vaka, ${nesneler.length} müze nesnesi, gölge arşiv kayıtları ve etik çizelgesi içinde anında arama yapılır (tamamen tarayıcı içi, çerezsiz).`
-                  : `Instant client-side, cookieless search across ${vakalar.length} documented cases, ${nesneler.length} museum objects, shadow archive records, and ethics milestones.`}
+                  ? `${vakalar.length} belgeli vaka dosyası, ${nesneler.length} müze nesnesi, gölge arşiv kayıtları ve etik çizelgesi içinde anında arama yapılır (tamamen tarayıcı içi, çerezsiz).`
+                  : `Instant client-side, cookieless search across ${vakalar.length} documented case dossiers, ${nesneler.length} museum objects, shadow archive records, and ethics milestones.`}
               </p>
             </div>
           ) : matches.length === 0 ? (

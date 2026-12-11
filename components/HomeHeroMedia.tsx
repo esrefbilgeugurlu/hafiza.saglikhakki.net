@@ -10,7 +10,8 @@ import { useImageLightbox } from "./ImageLightboxContext";
 interface FeaturedClip {
   caseId: string;
   src: string;
-  year: string;
+  yearTr: string;
+  yearEn: string;
   titleTr: string;
   titleEn: string;
 }
@@ -19,28 +20,32 @@ const FEATURED_CLIPS: FeaturedClip[] = [
   {
     caseId: "dr-safiye-ali-direnis-1923",
     src: "/archive-media/safiye-ali-sut-damlasi.png",
-    year: "1923",
+    yearTr: "1923",
+    yearEn: "1923",
     titleTr: "Dr. Safiye Ali — Süt Damlası",
     titleEn: "Dr. Safiye Ali — Süt Damlası",
   },
   {
     caseId: "cuzzam-damgalamasi-ve-turkan-saylan-1976",
     src: "/archive-media/turkan-saylan-portrait.jpg",
-    year: "1976",
+    yearTr: "1976",
+    yearEn: "1976",
     titleTr: "Prof. Dr. Türkan Saylan",
     titleEn: "Prof. Dr. Türkan Saylan",
   },
   {
     caseId: "talidomid-ve-frances-kelsey-1957",
     src: "/archive-media/frances-kelsey-fda-1962.jpg",
-    year: "1962",
+    yearTr: "1962",
+    yearEn: "1962",
     titleTr: "Dr. Frances Kelsey (FDA)",
     titleEn: "Dr. Frances Kelsey (FDA)",
   },
   {
     caseId: "antik-cag-beden-hiyerarsisi",
     src: "/archive-media/hammurabi-louvre.jpg",
-    year: "~MÖ 1750",
+    yearTr: "MÖ ~1750",
+    yearEn: "c. 1750 BCE",
     titleTr: "Hammurabi Kanunları",
     titleEn: "Code of Hammurabi",
   },
@@ -68,8 +73,8 @@ export function HomeHeroMedia({ locale }: { locale: Locale }) {
               caption: heroAlt,
               source:
                 locale === "tr"
-                  ? "Tıbbın Hafızası Müze Gravürü"
-                  : "Memory of Medicine Editorial Plate",
+                  ? "Tıbbın Hafızası Editoryal Gravürü"
+                  : "Memory of Medicine — Editorial Plate",
               year: "CC BY-NC-SA 4.0",
             })
           }
@@ -125,7 +130,7 @@ export function HomeHeroMedia({ locale }: { locale: Locale }) {
               </div>
               <div className="min-w-0 flex-1">
                 <div className="flex items-center justify-between gap-1 font-mono-code text-[10px] text-[var(--ink-muted)]">
-                  <span>{clip.year}</span>
+                  <span>{locale === "tr" ? clip.yearTr : clip.yearEn}</span>
                   <ArrowUpRight
                     className="h-3 w-3 shrink-0 text-[var(--navy)] opacity-75 group-hover:opacity-100"
                     aria-hidden="true"

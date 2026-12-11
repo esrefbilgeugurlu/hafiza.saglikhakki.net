@@ -5,6 +5,7 @@ import type {
   GolgeArsivVerisi,
   Locale,
   NesneKarti,
+  RevisionLogEntry,
   SunumVerisi,
   Vaka,
 } from "@/types/archive";
@@ -45,12 +46,19 @@ export interface EditoryalMetinlerVerisi {
   ana_sayfa_scrollytelling: ScrollytellingScene[];
   metodoloji_ilkeleri: MethodologyPrinciple[];
   kavramlar_sozlugu?: GlossaryTerm[];
+  guncelleme_gunlugu?: RevisionLogEntry[];
 }
 
 export interface ArchiveMediaEntry {
   src: string;
-  year: string;
-  source: string;
+  year: {
+    tr: string;
+    en: string;
+  };
+  source: {
+    tr: string;
+    en: string;
+  };
   license: string;
   caption: {
     tr: string;
@@ -302,7 +310,12 @@ export function extractPubMedUrl(referans: string): string | null {
 }
 
 export function isEditorialPlateSource(source: string): boolean {
-  return source.includes("Müze Gravürü") || source.includes("Ed. Plate");
+  return (
+    source.includes("Editoryal Gravür") ||
+    source.includes("Müze Gravürü") ||
+    source.includes("Editorial Plate") ||
+    source.includes("Ed. Plate")
+  );
 }
 
 export function formatMediaDateLabel(
@@ -312,8 +325,8 @@ export function formatMediaDateLabel(
 ): string {
   if (isEditorialPlateSource(source)) {
     return locale === "tr"
-      ? `Temsilî Dönem (Gravür): ${year}`
-      : `Depicted Era (Plate): ${year}`;
+      ? `Temsilî Dönem: ${year}`
+      : `Depicted Historical Period: ${year}`;
   }
   return locale === "tr"
     ? `Görsel Tarihi: ${year}`
@@ -326,7 +339,9 @@ export function formatMediaCardBadge(
   locale: Locale
 ): string {
   if (isEditorialPlateSource(source)) {
-    return locale === "tr" ? `Gravür · ${year}` : `Plate · ${year}`;
+    return locale === "tr"
+      ? `Temsilî Dönem · ${year}`
+      : `Depicted Era · ${year}`;
   }
   return locale === "tr" ? `Görsel: ${year}` : `Photo: ${year}`;
 }

@@ -116,8 +116,8 @@ export function ChronologicalTimeline({
           </h2>
           <p className="mt-1.5 max-w-2xl text-sm text-[var(--ink-muted)]">
             {locale === "tr"
-              ? `${vakalar.length} belgeli vakayı dönemlere göre bir bakışta tarayın; herhangi bir kartı tıklayarak tam arşiv dosyasını, silinen isimleri ve kaynakları açın.`
-              : `Scan all ${vakalar.length} verified cases across eras at a glance; click any entry to open its full archival dossier, erased names, and primary citations.`}
+              ? `${vakalar.length} belgeli vaka dosyasını dönemlere göre bir bakışta tarayın; herhangi bir kartı tıklayarak tam arşiv dosyasını, silinen isimleri ve kaynakları açın.`
+              : `Scan all ${vakalar.length} documented case dossiers across eras at a glance; click any entry to open its full archival dossier, erased names, and citations.`}
           </p>
         </div>
 

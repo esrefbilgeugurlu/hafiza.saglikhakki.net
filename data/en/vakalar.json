@@ -57,7 +57,7 @@
     "direnis_ve_karsi_bellek": "Archival scholarship by legal and medical historians (Ömür Şaylıgil & Hilmi Özden, 2014, among others) recovering early patient-surgeon agreements and challenging Eurocentric timelines that start consent history solely in the 20th century.",
     "bugunku_izi": "Ensuring written consent functions as transparent patient autonomy and dialogue (as codified in Turkey's 1998 Patient Rights Regulation) rather than defensive liability waivers shielding institutions.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Crucial legal distinction: While 16th- and 17th-century Ottoman rıza senetleri documented patient agreement, procedure scope, and fee terms, their primary legal purpose was releasing surgeons from Islamic blood-money (diyet) liability—so they are historical precursors rather than equivalents of modern autonomous informed consent.",
+    "belirsizlik_ve_sinir": "Although 16th- and 17th-century Ottoman rıza senetleri documented patient agreement, procedure scope, and fee terms, their primary legal purpose was releasing surgeons from Islamic blood-money (diyet) liability—marking them as historical precursors rather than equivalents of modern autonomous informed consent.",
     "kaynaklar": [
       {
         "tur": "Peer-Reviewed Article",
@@ -258,10 +258,10 @@
       "Provincial Ottoman and early Republican vaccination officers and laboratory staff"
     ],
     "arastirma_notu_adsizlik": "While elite observers Timoni, Pilarino, and Montagu were recorded by name in European academies, the elderly women actually performing inoculations in Edirne remained anonymous.",
-    "direnis_ve_karsi_bellek": "Dr. Hüseyin Remzi Bey institutionalizing domestic smallpox vaccine production in 1892, successive Ottoman Smallpox Regulations (1894, 1904, 1915), and universal free immunization in the Republic drastically curbing smallpox mortality.",
-    "bugunku_izi": "Rather than feeding vaccine skepticism, this dossier affirms the life-saving value of transparent domestic public vaccine manufacturing and free, equitable immunization programs.",
+    "direnis_ve_karsi_bellek": "The nine-article Ottoman Vaccination Regulation of May 30, 1885 mandated free smallpox vaccination and certificates (aşı şehadetnamesi) for schoolchildren, civil servants, soldiers, and police; after Dr. Hüseyin Remzi Bey established domestic vaccine manufacturing at Telkihhâne-i Şâhâne in 1892, the twenty-five-article Regulation of July 21, 1894 extended mandatory immunization to newborns within six months with monetary fines, followed by 1904/1915 expansions and free Republican campaigns curbing smallpox outbreaks.",
+    "bugunku_izi": "Underscores the public-health value of transparent domestic vaccine production and free, community-grounded immunization programs.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Historiographical correction: While popular accounts occasionally claim the Ottomans passed the 'world's first compulsory vaccination law in 1885,' primary Düstur legal collections and research by Prof. Dr. Nuran Yıldırım establish that the formal Ottoman Smallpox Vaccination Regulations were enacted in 1894, 1904, and 1915.",
+    "belirsizlik_ve_sinir": "The May 1885 regulation required vaccination and certification for targeted groups—notably schoolchildren, recruits, and state employees—rather than imposing universal population-wide compulsion, which was expanded under the 25-article Regulation of 1894. Popular claims calling the 1885 Ottoman code 'the world's first mandatory vaccination law' should not be stated as settled legal priority without comparative international statutes (such as Britain's 1853 Vaccination Act).",
     "kaynaklar": [
       {
         "tur": "Academic Book",
@@ -269,7 +269,7 @@
       },
       {
         "tur": "Legislation / Transcript",
-        "referans": "Düstur: Ottoman Smallpox Vaccination Regulations (1894, 1904, 1915); Central Hygiene Institute Law No. 1267 (Official Gazette, May 27, 1928)"
+        "referans": "Düstur: Ottoman Smallpox Vaccination Regulations of May 30, 1885 (9 articles), July 21, 1894 (25 articles), 1904, and 1915; Central Hygiene Institute Law No. 1267 (Official Gazette, May 27, 1928)"
       },
       {
         "tur": "Primary Archive",
@@ -402,7 +402,7 @@
     "direnis_ve_karsi_bellek": "Multi-ethnic and multi-generational counter-memory uniting İrini Anna Polidi, Zaruhi Kavalcıyan, Safiye Ali, and the 1922 Darülfünun women students who broke open medical education.",
     "bugunku_izi": "Gender equity in medical leadership alongside historical recognition of both minority and Republican pioneer women physicians.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Historiographical nuance: Because definitions of 'first woman doctor' vary between earning a foreign diploma, receiving an exceptional imperial permit, or holding full Republican clinic licensure, this archive documents Polidi (1896), Kavalcıyan (1903), the 1922 Darülfünun cohort, and Safiye Ali (1923) together.",
+    "belirsizlik_ve_sinir": "Because definitions of the 'first woman physician' shift across earning a foreign medical degree, holding an exceptional imperial permit, or obtaining unrestricted Republican licensure, this dossier documents Polidi (1896), Kavalcıyan (1903), the 1922 Darülfünun cohort, and Safiye Ali (1923) as a shared trajectory.",
     "kaynaklar": [
       {
         "tur": "Academic Book",
@@ -470,7 +470,7 @@
     "direnis_ve_karsi_bellek": "Statutory rejection of compulsory sterilization; Republican health policy remained centered primarily on infectious disease control and maternal-child welfare ('positive' public health).",
     "bugunku_izi": "Balancing public health goals with disability rights, privacy, and reproductive autonomy under human rights law.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Comparative nuance: This dossier neither equates early Republican medicine with forced-sterilization regimes nor overlooks the reality of Law No. 1593 marriage restrictions, anthropometric debates, and psychiatric stigma—documenting both the legal ceiling (Law No. 3038) and discursive pressures side by side.",
+    "belirsizlik_ve_sinir": "Early Republican Turkey differed legally from forced-sterilization states via Law No. 3038 (1936), yet Law No. 1593 marriage restrictions, anthropometric debates, and psychiatric stigma remain plainly visible in archival Congress records; both the statutory boundary and medicalized rhetoric are documented side by side.",
     "kaynaklar": [
       {
         "tur": "Peer-Reviewed Article",
@@ -497,20 +497,24 @@
       "Class Divide and Poverty",
       "Pharmaceutical Industry and the Global South"
     ],
-    "ozet": "Modern pharmacovigilance and clinical safety oversight emerged from two landmark regulatory failures. [Lübeck · 1930]: In Lübeck, Germany, oral BCG tuberculosis vaccine lots accidentally cross-contaminated in a local laboratory with virulent human tubercle bacilli (the Kiel strain) were given to 251 newborns, killing 72 infants and prompting the 1931 German Reich Guidelines on Human Experimentation (Richtlinien). [United States · 1937]: Seven years later, S.E. Massengill Co. marketed 'Elixir Sulfanilamide' dissolved in toxic antifreeze solvent diethylene glycol without toxicity testing; over 100 deaths (many of them children) directly drove passage of the 1938 U.S. Federal Food, Drug, and Cosmetic Act requiring premarket safety proof.",
+    "ozet": "Modern pharmacovigilance and clinical safety oversight emerged from two landmark regulatory failures. [Lübeck · 1930]: In Lübeck, Germany, oral BCG tuberculosis vaccine lots accidentally cross-contaminated in a local laboratory with virulent human tubercle bacilli (the Kiel strain) were given to 251 newborns; widely cited in historical accounts as 72 infant deaths, a 2022 pathological reassessment established 67 confirmed tuberculosis deaths, prompting the February 28, 1931 German Reich Guidelines on Human Experimentation (Richtlinien). [United States · 1937]: Seven years later, S.E. Massengill Co. marketed 'Elixir Sulfanilamide' dissolved in toxic diethylene glycol without toxicity testing; over 100 deaths drove passage of the 1938 U.S. Federal Food, Drug, and Cosmetic Act requiring premarket safety proof.",
     "iktidar_faili_ve_mekanizma": "Unchecked laboratory cross-contamination (Lübeck) and an unregulated commercial drug market lacking mandatory premarket animal and toxicity testing (1937 U.S.).",
     "silinen_isimler": [
-      "251 newborns given contaminated oral BCG vaccine in 1930 Lübeck, including 72 infants who died",
+      "251 newborns given contaminated oral BCG vaccine in 1930 Lübeck (72 deaths cited historically; 67 tuberculosis deaths confirmed in 2022)",
       "Over 100 children and adults poisoned by diethylene glycol in the 1937 Elixir Sulfanilamide disaster"
     ],
-    "direnis_ve_karsi_bellek": "The Lübeck trial producing the 1931 Richtlinien ethics code; nationwide FDA field inspectors tracing lethal Elixir bottles in 1937 alongside bereaved families' letters to Congress winning the 1938 FD&C Act.",
-    "bugunku_izi": "Demonstrates not anti-vaccine or anti-medicine skepticism, but why independent batch quality control, Good Manufacturing Practices (GMP), and mandatory premarket safety approval are indispensable.",
+    "direnis_ve_karsi_bellek": "The Lübeck trial driving the 1931 Richtlinien ethics code; nationwide FDA field inspectors tracing lethal Elixir bottles in 1937 alongside bereaved families' letters to Congress winning the 1938 FD&C Act.",
+    "bugunku_izi": "Demonstrates why independent batch quality control, Good Manufacturing Practices (GMP), and mandatory premarket safety approval are indispensable to trustworthy medicine.",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
-    "belirsizlik_ve_sinir": "Courts established that the Lübeck tragedy stemmed from local laboratory cross-contamination rather than intrinsic flaws in BCG itself; both disasters are presented with distinct dates and geographies to contrast manufacturing failure with regulatory gaps.",
+    "belirsizlik_ve_sinir": "Judicial inquiries and the 2022 clinical reassessment confirm that the Lübeck tragedy resulted from local laboratory cross-contamination rather than intrinsic BCG vaccine pathogenicity; both the historical total (72) and tuberculosis-confirmed toll (67) are reported distinctly.",
     "kaynaklar": [
       {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Peter R. Donald, Stefan H. E. Kaufmann et al., 'Pathogenesis of tuberculosis: the 1930 Lübeck disaster revisited', European Respiratory Review, 31(164), 2022, 220046 (PMID: 35768132)"
+      },
+      {
         "tur": "Legislation / Transcript",
-        "referans": "Reich Ministry of the Interior Richtlinien on Human Experimentation (Feb 28, 1931); U.S. Federal Food, Drug, and Cosmetic Act of 1938 (Public Law 75-717)"
+        "referans": "Prussian Directive (1900); Reich Ministry of the Interior Richtlinien (Feb 28, 1931); U.S. Federal Food, Drug, and Cosmetic Act of 1938 (Public Law 75-717)"
       },
       {
         "tur": "Primary Archive",
@@ -616,7 +620,7 @@
       "Thousands of unnamed Chinese, Korean, and Russian captives logged only by number at Unit 731"
     ],
     "arastirma_notu_adsizlik": "Because Unit 731 dynamited its facilities and burned records in August 1945, the identities of the vast majority of its victims remain unrecovered.",
-    "direnis_ve_karsi_bellek": "Ravensbrück prisoners smuggled secret letters written in urine and clandestine photographs of their wounds out of the camp; survivor Jadwiga Dzido displayed her scarred leg before the Nuremberg Doctors' Trial (1946–1947), securing key testimony.",
+    "direnis_ve_karsi_bellek": "Ravensbrück prisoners smuggled secret letters written in urine and clandestine photographs of their wounds out of the camp; Jadwiga Dzido and fellow survivors delivered crucial courtroom testimony at the Nuremberg Doctors' Trial (1946–1947), whose verdict formulated the Nuremberg Code.",
     "bugunku_izi": "Article 1 of the 1947 Nuremberg Code, the cornerstone of international bioethics: 'The voluntary consent of the human subject is absolutely essential.'",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "belirsizlik_ve_sinir": "Nuremberg trial archives are extraordinarily detailed; Unit 731's exact death toll is reported in scholarly ranges due to the Japanese military's 1945 destruction of primary records.",
@@ -1120,7 +1124,11 @@
       },
       {
         "tur": "Legislation / Transcript",
-        "referans": "Havasupai Tribe v. Arizona Board of Regents, 220 Ariz. 214, 204 P.3d 1063 (Ariz. Ct. App. 2008); 2010 Settlement Agreement"
+        "referans": "Havasupai Tribe v. Arizona Board of Regents, 220 Ariz. 214, 204 P.3d 1063 (Ariz. Ct. App. 2008); Settlement Agreement & Release (Arizona Board of Regents / Havasupai Tribe, April 20, 2010)"
+      },
+      {
+        "tur": "Primary Archive",
+        "referans": "Stephen Hart & Keith Sobraske, Investigative Report Concerning the Medical Genetics Project at Havasupai (Prepared for the Arizona Board of Regents, 2003)"
       }
     ]
   },
@@ -1173,17 +1181,17 @@
       "Racism and Colonialism",
       "Class Divide and Poverty"
     ],
-    "ozet": "At Vienna General Hospital in 1847, Ignaz Semmelweis proved that maternal deaths from childbed fever in the physicians' First Clinic were nearly triple those of the midwives' Second Clinic due to unwashed hands, yet was ostracized by the medical establishment. Nearly two centuries later, ignoring or minimizing women's voices during pregnancy and birth remains fatal. The WHO's 2014 statement condemned disrespect and abuse during facility-based childbirth as a human rights violation. A 2019 CDC MMWR report documented that Black and Indigenous women in the United States died from pregnancy-related causes at 3.2 and 2.3 times the rate of white women—even with college degrees—symbolized by CDC health-equity epidemiologist Dr. Shalon Irving's 2017 postpartum death after her repeated symptom warnings were dismissed.",
+    "ozet": "At Vienna General Hospital in 1847, Ignaz Semmelweis observed that maternal mortality from puerperal fever in the physicians' First Clinic (98.4 per 1,000 births) was nearly triple that of the midwives' Second Clinic (36.2 per 1,000 births); following his May 1847 introduction of chlorinated-lime handwashing, deaths fell sharply—providing strong clinical evidence of hand-borne transmission even though he faced institutional ostracism. Nearly two centuries later, dismissing women's symptom reports remains fatal. The WHO's 2014 statement recognized disrespect in childbirth as a human-rights issue, while a 2019 CDC MMWR report documented that Black and Indigenous mothers in the U.S. died from pregnancy-related causes at 3.2 and 2.3 times the rate of white women (symbolized by CDC epidemiologist Dr. Shalon Irving's 2017 death).",
     "iktidar_faili_ve_mekanizma": "Hierarchical clinical authority, non-consensual obstetric interventions, and implicit bias leading clinicians to dismiss pain and postpartum warning signs among Black, Indigenous, and low-income mothers.",
     "silinen_isimler": [
       "Impoverished women who died from preventable puerperal fever in 19th-century hospital wards",
       "Dr. Shalon Irving (1980–2017, CDC health-equity epidemiologist)",
-      "Millions of women subjected to unconsented obstetric procedures or delayed postpartum diagnosis"
+      "Women subjected to unconsented obstetric interventions or delayed postpartum diagnosis"
     ],
     "direnis_ve_karsi_bellek": "Semmelweis's empirical fight for hand hygiene; legal recognition of 'obstetric violence' across Latin America; Wanda Irving's Dr. Shalon's Maternal Action Project; and WHO's 2014 Respectful Maternity Care framework.",
     "bugunku_izi": "Pairing lifesaving clinical obstetrics with respectful listening, explicit consent, the CDC 'Hear Her' warning-sign standard, and systemic reform to close preventable racial and class gaps in maternal survival.",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
-    "belirsizlik_ve_sinir": "Modern hospital obstetrics dramatically lowered overall maternal mortality worldwide; archiving this issue does not oppose hospital childbirth, but insists that technical care fails when consent and attentive listening are unequally distributed.",
+    "belirsizlik_ve_sinir": "Modern hospital obstetrics dramatically reduced maternal mortality worldwide; Semmelweis's 1847 clinical data and the 2019 CDC study demonstrate that technical emergency capacity succeeds only when paired with attentive listening, consent, and equitable care.",
     "kaynaklar": [
       {
         "tur": "Legislation / Transcript",
@@ -1219,7 +1227,7 @@
       "Non-European populations underrepresented in global genomic databases"
     ],
     "direnis_ve_karsi_bellek": "The 1993 NIH Revitalization Act and 2022 U.S. FDORA diversity action plan mandates; medical societies formally removing race adjustments from eGFR (2021) and spirometry (2023); and inclusive biobank initiatives such as NIH's 'All of Us.'",
-    "bugunku_izi": "These findings are not an argument against medicine, but a scientific mandate for safe, ethical, and representative inclusion of women and diverse populations in clinical research.",
+    "bugunku_izi": "Provides the scientific basis for mandatory demographic representation and sex-aware dosing across clinical trials.",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
     "belirsizlik_ve_sinir": "Regulators, academia, and pharmaceutical developers have expanded diversity frameworks over the past decade, yet legacy drugs and historical datasets mean representational gaps are closing only gradually.",
     "kaynaklar": [

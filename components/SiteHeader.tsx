@@ -274,8 +274,8 @@ export function SiteHeader({
               <Download className="h-3.5 w-3.5" aria-hidden="true" />
               <span>
                 {locale === "tr"
-                  ? "Proje Sunumunu İndir (PDF · 16 Slayt)"
-                  : "Download Presentation (PDF · 16 Slides)"}
+                  ? "Proje Sunumunu İndir (PDF · 18 Slayt)"
+                  : "Download Presentation (PDF · 18 Slides)"}
               </span>
             </a>
           </div>

@@ -3,7 +3,7 @@
 import React, { useMemo, useState } from "react";
 import { ArrowUpRight, BookMarked, ZoomIn } from "lucide-react";
 import type { EtikBelge, Locale, Vaka } from "@/types/archive";
-import { getMilestoneMedia, type UiStrings } from "@/lib/archive-data";
+import { formatMediaDateLabel, getMilestoneMedia, type UiStrings } from "@/lib/archive-data";
 import { getMediaFraming } from "@/lib/media-framing";
 import { useCaseDrawer } from "./CaseDrawerContext";
 import { useImageLightbox } from "./ImageLightboxContext";
@@ -114,8 +114,8 @@ export function EthicsTimeline({
                               src: media.src,
                               alt: media.caption[locale],
                               caption: media.caption[locale],
-                              source: media.source,
-                              year: media.year,
+                              source: media.source[locale],
+                              year: media.year[locale],
                               license: media.license,
                             })
                           }
@@ -142,7 +142,12 @@ export function EthicsTimeline({
                           </span>
                         </button>
                         <figcaption className="border-t border-[var(--border)] px-2.5 py-1 font-mono-code text-[10px] text-[var(--ink-muted)]">
-                          {media.year} · {media.source}
+                          {formatMediaDateLabel(
+                            media.year[locale],
+                            media.source[locale],
+                            locale
+                          )}{" "}
+                          · {media.source[locale]}
                         </figcaption>
                       </figure>
                     );

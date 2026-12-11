@@ -1,14 +1,30 @@
 [
   {
+    "id": "prusya-insan-deneyleri-yonergesi-1900",
+    "yil": 1900,
+    "donem_etiketi": "1900",
+    "belge_adi": "Prussian Directive on Human Experimentation",
+    "kurum_veya_kaynak": "Prussian Ministry for Religious, Educational, and Medical Affairs",
+    "kategori": "Legislation / Regulation",
+    "tetikleyen_tarihsel_baglam": "Public and parliamentary outcry after dermatologist Albert Neisser's 1898 publication revealed he had injected cell-free syphilis serum into uninformed hospitalized patients and sex workers without consent.",
+    "temel_kazanim": "Became the earliest formal state directive governing non-therapeutic human research—mandating prior risk disclosure, unambiguous informed consent (Einwilligung) documented in medical records, and prohibiting experiments on minors or legally incompetent persons.",
+    "sinirlilik_ve_guncel_gerilim": "Bound Prussian public clinics via ministerial circular with weak criminal enforcement, leading to a broader national revision in 1931.",
+    "bagli_vaka_idler": [
+      "lubeck-bcg-ve-elixir-sulfanilamide-1930",
+      "osmanli-ebelik-ve-frengi-denetimi"
+    ],
+    "referans": "Prussian Minister of Religious, Educational and Medical Affairs Directive (Dec 29, 1900); J. Vollmann & R. Winau, 'Informed consent in human experimentation before the Nuremberg code', BMJ, 313(7070), 1996, 1445–1449 (PMID: 8973235)"
+  },
+  {
     "id": "reich-insan-deneyleri-yonergesi-1931",
     "yil": 1931,
     "donem_etiketi": "1931",
     "belge_adi": "German Reich Guidelines on Human Experimentation (Richtlinien)",
     "kurum_veya_kaynak": "German Reich Ministry of the Interior",
-    "kategori": "International Ethics Code",
-    "tetikleyen_tarihsel_baglam": "The 1930 Lübeck BCG tuberculosis vaccine contamination tragedy (72 infant deaths) and legislative scrutiny of earlier non-consensual clinical studies.",
-    "temel_kazanim": "Sixteen years before Nuremberg, formally codified explicit informed consent, mandatory prior animal testing, protection of dying patients, and prohibition of exploiting socioeconomic vulnerability.",
-    "sinirlilik_ve_guncel_gerilim": "Despite remaining formally on the books, the guidelines were systematically violated under the Nazi regime—proving written ethics codes collapse without democratic oversight and rule of law.",
+    "kategori": "Legislation / Regulation",
+    "tetikleyen_tarihsel_baglam": "The 1930 Lübeck BCG contamination disaster (72 deaths commonly cited historically; 67 tuberculosis deaths confirmed in a 2022 clinical reassessment) and Weimar legislative scrutiny of non-consensual clinical studies.",
+    "temel_kazanim": "Expanded upon the 1900 Prussian Directive across Weimar Germany, distinguishing innovative therapy from scientific experimentation and codifying explicit consent, prior animal testing, protection of dying patients, and bans on exploiting economic vulnerability.",
+    "sinirlilik_ve_guncel_gerilim": "Despite remaining formally on the books, the guidelines were systematically violated under the Nazi regime—demonstrating that written regulations fail without democratic accountability and rule of law.",
     "bagli_vaka_idler": [
       "lubeck-bcg-ve-elixir-sulfanilamide-1930",
       "ravensbruck-ve-birim-731"
@@ -38,8 +54,8 @@
     "belge_adi": "The Nuremberg Code",
     "kurum_veya_kaynak": "Nuremberg Military Tribunal (Doctors' Trial)",
     "kategori": "International Ethics Code",
-    "tetikleyen_tarihsel_baglam": "Non-consensual human experiments in Nazi concentration camps—including Ravensbrück—and direct courtroom testimony by survivors such as Jadwiga Dzido.",
-    "temel_kazanim": "Established a ten-point international framework for human research ethics, declaring in Article 1 that voluntary informed consent is 'absolutely essential' and affirming the right to withdraw at any time.",
+    "tetikleyen_tarihsel_baglam": "Non-consensual human experiments in Nazi concentration camps—including Ravensbrück—whose survivors (such as Jadwiga Dzido) delivered critical courtroom evidence at the Nuremberg Doctors' Trial.",
+    "temel_kazanim": "Formulated within the 1947 Nuremberg Doctors' Trial judgment as a ten-point international research-ethics framework, declaring voluntary informed consent 'absolutely essential' (Article 1) and affirming the right to withdraw.",
     "sinirlilik_ve_guncel_gerilim": "Lacking immediate domestic statutory force, it was long dismissed by many Western researchers as relevant only to Nazi crimes, allowing studies like Tuskegee and Willowbrook to continue for decades.",
     "bagli_vaka_idler": [
       "ravensbruck-ve-birim-731"
@@ -52,7 +68,7 @@
     "donem_etiketi": "1961",
     "belge_adi": "Law No. 224 on the Socialization of Health Services (Turkey)",
     "kurum_veya_kaynak": "Grand National Assembly of Turkey & Ministry of Health (Architect: Prof. Dr. Nusret Fişek)",
-    "kategori": "Domestic Law / Patient Rights",
+    "kategori": "National Law / Patient Rights",
     "tetikleyen_tarihsel_baglam": "Severe rural-urban inequities leaving Anatolian villages outside preventive primary care and facing high preventable maternal and infant mortality.",
     "temel_kazanim": "Seventeen years before the 1978 WHO Alma-Ata Declaration, enshrined universal free primary care through neighborhood clinics (sağlık ocakları) and rural health houses staffed by multidisciplinary teams.",
     "sinirlilik_ve_guncel_gerilim": "Chronic budget constraints and later market-oriented health financing reforms generated persistent tensions between preventive primary care and performance-driven hospital volume.",
@@ -257,7 +273,7 @@
     "donem_etiketi": "2009–2011",
     "belge_adi": "Turkey's Denim Sandblasting Ban & Law No. 6111 Silicosis Disability Entitlement",
     "kurum_veya_kaynak": "Turkish Ministry of Health (Circular 2009/24) & Grand National Assembly (Law No. 6111)",
-    "kategori": "Domestic Law / Patient Rights",
+    "kategori": "National Law / Patient Rights",
     "tetikleyen_tarihsel_baglam": "Clinical and public documentation by Turkish chest physicians (Dr. Metin Akgün, Prof. Dr. Zeki Kılıçaslan, TTB) and the Denim Sandblasters Solidarity Committee exposing acute silicosis among uninsured garment workers.",
     "temel_kazanim": "On March 27, 2009 Turkey became the first country globally to ban silica sandblasting in textiles; on February 25, 2011 Law No. 6111 granted monthly disability pensions and health coverage even to previously uninsured workers.",
     "sinirlilik_ve_guncel_gerilim": "Supply chains risked shifting sandblasting to poorly regulated countries abroad, while worker advocates continue to call for full occupational-disease insurance recognition beyond means-tested Law No. 2022 pensions.",
