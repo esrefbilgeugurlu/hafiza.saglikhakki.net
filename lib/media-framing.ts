@@ -21,6 +21,62 @@ const MEDIA_FRAMING_MAP: Record<string, MediaFraming> = {
     focalPoint: "50% 50%",
     cardFit: "contain",
   },
+  "/archive-media/elixir-sulfanilamide-fda-1937.jpg": {
+    focalPoint: "50% 50%",
+    cardFit: "contain",
+  },
+  "/archive-media/sabuncuoglu-cerrahiyyet-1465.jpg": {
+    focalPoint: "50% 50%",
+    cardFit: "contain",
+  },
+  "/archive-media/tuskegee-nara-blood-draw.jpg": {
+    focalPoint: "55% 24%",
+    cardFit: "cover",
+  },
+  "/archive-media/nusret-fisek-archive.jpg": {
+    focalPoint: "48% 24%",
+    cardFit: "cover",
+  },
+  "/archive-media/refik-saydam-1920s.jpg": {
+    focalPoint: "50% 18%",
+    cardFit: "contain",
+  },
+  "/archive-media/el-tor-quarantine-loc.jpg": {
+    focalPoint: "50% 38%",
+    cardFit: "cover",
+  },
+  "/archive-media/ottoman-red-crescent-ww1-loc.jpg": {
+    focalPoint: "45% 48%",
+    cardFit: "cover",
+  },
+  "/archive-media/bombay-plague-hospital-1897.jpg": {
+    focalPoint: "48% 42%",
+    cardFit: "cover",
+  },
+  "/archive-media/serbsky-institute-moscow.jpg": {
+    focalPoint: "50% 42%",
+    cardFit: "cover",
+  },
+  "/archive-media/soma-mine-2014.jpg": {
+    focalPoint: "45% 58%",
+    cardFit: "cover",
+  },
+  "/archive-media/havasupai-supai-village-1938-nps.jpg": {
+    focalPoint: "40% 62%",
+    cardFit: "cover",
+  },
+  "/archive-media/who-covax-ghana-2021.jpg": {
+    focalPoint: "52% 45%",
+    cardFit: "cover",
+  },
+  "/archive-media/sickle-cell-smear-micrograph.jpg": {
+    focalPoint: "50% 50%",
+    cardFit: "cover",
+  },
+  "/archive-media/brooklyn-jewish-hospital.jpg": {
+    focalPoint: "50% 45%",
+    cardFit: "cover",
+  },
 
   // Cover thumbnails with curated focal coordinates so faces, monuments, and focal subjects stay centered
   "/archive-media/frances-kelsey-fda-1962.jpg": {

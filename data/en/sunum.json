@@ -7,10 +7,10 @@
       "sira": 1,
       "bolum_etiketi": "PART I · INTRODUCTION & FRAMEWORK",
       "baslik": "Memory of Medicine: An Archive of Bodies, Power & Consent",
-      "alt_baslik": "40 documented case dossiers, 9 material objects, 27 shadow archive records, and 24 ethics milestones spanning Antiquity to 21st-century algorithms.",
+      "alt_baslik": "45 documented case dossiers, 9 material objects, 27 shadow archive records, and 24 ethics milestones spanning Antiquity to 21st-century algorithms.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "40 Documented Case Dossiers",
+        "45 Documented Case Dossiers",
         "1900–2023 Ethics Timeline",
         "Bilingual TR & EN Open Archive"
       ],
@@ -217,25 +217,25 @@
       "sira": 7,
       "bolum_etiketi": "PART II · HISTORICAL SYNTHESIS",
       "baslik": "Ottoman & Republican Public Health Infrastructure",
-      "alt_baslik": "Between 1885 and 1961, vaccination statutes, domestic vaccine institutes, wartime ethical dissent, and primary care socialization shaped Anatolia's public health legacy.",
+      "alt_baslik": "Between 1838 and 1961, quarantine lazarettos, smallpox statutes, domestic vaccine institutes, malaria campaigns, wartime dissent, and primary care socialization shaped Anatolia's public health legacy.",
       "tema": "acik",
       "vurgulu_metrikler": [
-        "1885 (9 Art.) → 1894 (25 Art.)",
-        "1892 Telkihhâne & 1928 Hıfzıssıhha",
+        "1838 Lazarettos & 1892 Telkihhâne",
+        "1926 Malaria/Trachoma & 1928 Institute",
         "1961 · Law No. 224"
       ],
       "maddeler": [
         {
-          "baslik": "Smallpox Regulations & Telkihhâne",
-          "aciklama": "The 1885 (9-article) and expanded 1894 (25-article) Ottoman smallpox regulations alongside the 1892 Telkihhâne-i Şâhâne built domestic vaccine production."
+          "baslik": "Quarantine Lazarettos & Smallpox Regulations",
+          "aciklama": "From 1838 Ottoman quarantine stations (Urla, Sinop, El-Tor) to the 1885 (9-art.) and 1894 (25-art.) vaccination statutes and 1892 Telkihhâne-i Şâhâne."
         },
         {
           "baslik": "Erzurum 1915 Typhus Ethics Debate",
           "aciklama": "During World War I typhus inoculation controversies in Erzurum, Dr. Tevfik Sağlam and Dr. Süleyman Numan documented refusal of non-consensual human trials."
         },
         {
-          "baslik": "Nusret Fişek & Law No. 224",
-          "aciklama": "Building on the 1928 Refik Saydam Hıfzıssıhha Institute, Turkey's 1961 Law No. 224 organized rural health clinics to turn care from charity into an equal civic entitlement."
+          "baslik": "Malaria Campaigns, 1933 Reform & Law No. 224",
+          "aciklama": "Early Republican malaria/trachoma eradication (1926) and the 1933 University purge preceded Nusret Fişek's 1961 Law No. 224 universalizing rural clinics."
         }
       ],
       "alt_not": "Ottoman and Republican health institutions demonstrate an independent regional trajectory of vaccine production and public-health ethics.",
@@ -244,8 +244,10 @@
         "alt": "Visual plate illustrating the 1892 Telkihhâne-i Şâhâne vaccine production house and Ottoman vaccination statutes"
       },
       "bagli_vaka_idler": [
+        "osmanli-karantina-ve-tahaffuzhaneler-1838",
         "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892",
         "erzurum-tifus-etigi-tartismasi-1915",
+        "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926",
         "nusret-fisek-sagligin-sosyallestirilmesi-1961"
       ]
     },
@@ -258,7 +260,7 @@
       "vurgulu_metrikler": [
         "Dr. Safiye Ali (1923)",
         "Prof. Dr. Türkan Saylan (1976)",
-        "Sandblasting Ban (2005–2009)"
+        "Silicosis, Asbestos & Soma (1986–2014)"
       ],
       "maddeler": [
         {
@@ -270,8 +272,8 @@
           "aciklama": "By replacing forced isolation with outreach, housing, and outpatient follow-up in Bakırköy, Saylan showed how medical care defeats social stigma."
         },
         {
-          "baslik": "2005–2009 Denim Sandblasting Silicosis",
-          "aciklama": "Physicians, unions, and young migrant workers documented fatal silica lung damage in informal workshops, winning Turkey's 2009 sandblasting ban."
+          "baslik": "Environmental Secrecy, Mining & Workers' Struggles",
+          "aciklama": "1986 Chernobyl data secrecy, Dilovası cancer research censorship (Onur Hamzaoğlu), Zonguldak/Soma (2014) disasters, and the 2009 denim sandblasting ban anchor occupational justice."
         }
       ],
       "alt_not": "Early pioneers Dr. Fatma Rezan, Dr. Suat Giz, Dr. Sabiha Süleyman, Dr. İffet Naim, and Dr. Fitnat Celal entered Istanbul's medical faculty in 1922.",
@@ -282,6 +284,7 @@
       "bagli_vaka_idler": [
         "dr-safiye-ali-direnis-1923",
         "cuzzam-damgalamasi-ve-turkan-saylan-1976",
+        "turkiye-maden-asbest-ve-cevre-sagligi-1986",
         "silikozis-ve-kot-taslama-iscileri-2005"
       ]
     },
@@ -323,18 +326,18 @@
     {
       "sira": 10,
       "bolum_etiketi": "PART II · HISTORICAL SYNTHESIS",
-      "baslik": "Colonial Africa & Wartime Atrocities (1906–1946)",
-      "alt_baslik": "Where legal accountability was suspended—in colonial campaigns and concentration camps—human bodies became experimental laboratories without recourse.",
+      "baslik": "Colonial Africa, British India & Wartime Atrocities (1897–1954)",
+      "alt_baslik": "Where legal accountability was suspended—in colonial plague camps, campaigns, and concentration camps—human bodies became experimental laboratories without recourse.",
       "tema": "acik",
       "vurgulu_metrikler": [
+        "1897 Bombay & 1902 Mulkowal",
         "Lomidine / Atoxyl (1906–1954)",
-        "Ravensbrück → Nuremberg 1947",
-        "Unit 731 / Harbin"
+        "Ravensbrück & Unit 731"
       ],
       "maddeler": [
         {
-          "baslik": "Colonial Sleeping Sickness Campaigns",
-          "aciklama": "Compulsory Atoxyl injections (causing optic-nerve blindness) and mass Lomidine campaigns in Cameroon (Gribi 1954) left hundreds dead or permanently injured."
+          "baslik": "British India Plague Act & Colonial Sleeping Sickness",
+          "aciklama": "India's 1897 Epidemic Diseases Act (compulsory inspection, 1902 Mulkowal vaccine tragedy) and compulsory Atoxyl/Lomidine injections in Central Africa and Cameroon."
         },
         {
           "baslik": "Ravensbrück & the Nuremberg Verdict",
@@ -351,6 +354,7 @@
         "alt": "Judges presiding over the 1946–1947 Nuremberg Doctors' Trial"
       },
       "bagli_vaka_idler": [
+        "britanya-hindistani-veba-kamplari-1897",
         "somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906",
         "ravensbruck-ve-birim-731"
       ]
@@ -372,15 +376,15 @@
           "aciklama": "US Buck v. Bell (1927) upheld compulsory sterilization while Nazi Aktion T4 murdered disabled citizens; parallel 1930s Turkish eugenics debates remained contested."
         },
         {
-          "baslik": "Custodial & Public-School Trials",
-          "aciklama": "Rosemary Kennedy's lobotomy, Sweden's Vipeholm sugar caries trials, Canadian Indigenous school starvation studies, and Willowbrook hepatitis infections."
+          "baslik": "Custodial Trials & Soviet Punitive Psychiatry",
+          "aciklama": "Sweden's Vipeholm sugar trials, Canadian Indigenous school nutrition studies, Willowbrook hepatitis inoculations, and Soviet Serbsky Institute 'sluggish schizophrenia' detentions (1960–1989)."
         },
         {
           "baslik": "From JCDH (1963) & Beecher to Belmont",
           "aciklama": "The 1963 Jewish Chronic Disease Hospital cancer-cell case, Beecher's 1966 exposé, Tuskegee/Guatemala, and ACHRE built modern IRBs and the 1979 Belmont Report."
         }
       ],
-      "alt_not": "Guatemala (1946–1948) and Tuskegee (1932–1972) proved that statutory ethics codes fail whenever vulnerable populations lack enforcement power.",
+      "alt_not": "Guatemala (1946–1948), Tuskegee (1932–1972), and Soviet punitive psychiatry proved that statutory ethics codes fail whenever vulnerable populations lack enforcement power.",
       "gorsel": {
         "src": "/archive-media/plate-jcdh-consent-1963.png",
         "alt": "Illustration of the 1963 Jewish Chronic Disease Hospital consent case and rise of IRB review"
@@ -389,6 +393,7 @@
         "kuresel-ojeni-ve-aktion-t4-1927",
         "lobotomi-ve-vipeholm-engellilik-1935",
         "tuskegee-frengi-deneyi-1932",
+        "sovyet-cezalandirici-psikiyatrisi-1960",
         "jewish-chronic-disease-hospital-kanser-deneyi-1963"
       ]
     },
@@ -539,7 +544,7 @@
     {
       "sira": 16,
       "bolum_etiketi": "PART III · CONCLUSION & EQUITABLE CARE AGENDA",
-      "baslik": "Conclusion & Synthesis: 4 Core Lessons from 40 Dossiers",
+      "baslik": "Conclusion & Synthesis: 4 Core Lessons from 45 Dossiers",
       "alt_baslik": "Across centuries and continents, four structural patterns consistently separate coercive clinical power from trustworthy, equitable medicine.",
       "tema": "acik",
       "vurgulu_metrikler": [
@@ -630,7 +635,7 @@
         },
         {
           "baslik": "Explore the Full Digital Exhibition",
-          "aciklama": "Browse all 40 dossiers, the Atlas of Time & Space, the Shadow Archive, and the Equitable Care guide at hafiza.saglikhakki.net."
+          "aciklama": "Browse all 45 dossiers, the Atlas of Time & Space, the Shadow Archive, and the Equitable Care guide at hafiza.saglikhakki.net."
         }
       ],
       "alt_not": "Health Right Association · Truth Justice Memory Center – Memory and Youth Program · bilgi@saglikhakki.net · hafiza.saglikhakki.net",

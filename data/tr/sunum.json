@@ -7,10 +7,10 @@
       "sira": 1,
       "bolum_etiketi": "BÖLÜM I · GİRİŞ VE KAVRAMSAL ÇERÇEVE",
       "baslik": "Tıbbın Hafızası: Beden, İktidar ve Onam Arşivi",
-      "alt_baslik": "Antik çağdan 21. yüzyıl algoritmalarına uzanan 40 belgeli vaka, 9 nesne, 27 gölge arşiv kaydı ve 24 etik dönüm noktası.",
+      "alt_baslik": "Antik çağdan 21. yüzyıl algoritmalarına uzanan 45 belgeli vaka, 9 nesne, 27 gölge arşiv kaydı ve 24 etik dönüm noktası.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "40 Belgeli Vaka Dosyası",
+        "45 Belgeli Vaka Dosyası",
         "1900–2023 Etik Çizelgesi",
         "TR & EN Açık Erişim Arşivi"
       ],
@@ -217,25 +217,25 @@
       "sira": 7,
       "bolum_etiketi": "BÖLÜM II · TARİHSEL İNCELEME",
       "baslik": "Osmanlı ve Cumhuriyet'te Kamu Sağlığı Hafızası",
-      "alt_baslik": "Kurumsal altyapı ile bireysel hak dengesi, 1885–1961 yılları arasında Anadolu'da aşı mevzuatından sosyalleştirmeye uzanan bir miras bıraktı.",
+      "alt_baslik": "Kurumsal altyapı ile bireysel hak dengesi, 1838–1961 yılları arasında karantina tahaffuzhanelerinden aşı mevzuatına, sıtma mücadelesinden sosyalleştirmeye uzanan bir miras bıraktı.",
       "tema": "acik",
       "vurgulu_metrikler": [
-        "1885 (9 Md.) → 1894 (25 Md.)",
-        "1892 Telkihhâne & 1928 Hıfzıssıhha",
+        "1838 Tahaffuzhaneler & 1892 Telkihhâne",
+        "1926 Sıtma/Trahom & 1928 Hıfzıssıhha",
         "1961 · 224 Sayılı Kanun"
       ],
       "maddeler": [
         {
-          "baslik": "Aşı Nizamnameleri ve Telkihhâne",
-          "aciklama": "1885 tarihli 9 maddelik ve 1894 tarihli kapsamlı 25 maddelik çiçek aşısı nizamnameleri ile 1892 Telkihhâne-i Şâhâne yerel aşı üretimi geleneğini başlattı."
+          "baslik": "Tahaffuzhaneler, Aşı Nizamnameleri ve Telkihhâne",
+          "aciklama": "1838 karantina meclisleri (Urla, Sinop, El-Tor) ile 1885 (9 md.) ve 1894 (25 md.) çiçek aşısı nizamnameleri yerel halk sağlığı mevzuatını kurdu."
         },
         {
           "baslik": "Erzurum 1915 Tifüs Etiği",
           "aciklama": "Birinci Dünya Savaşı'nda tifüse karşı insan deneyi tartışmasında Dr. Tevfik Sağlam ve Dr. Süleyman Numan rızasız deneye direnen hekim etiğini belgeledi."
         },
         {
-          "baslik": "Nusret Fişek ve Sağlık Ocakları",
-          "aciklama": "1928 Refik Saydam Hıfzıssıhha Enstitüsü'nün devamında 1961 tarihli 224 Sayılı Kanun, sağlık hizmetini ticari meta olmaktan çıkarıp kamusal hakka yaklaştırdı."
+          "baslik": "Sıtma/Trahom Kampanyaları, 1933 Reformu ve 224 Sayılı Kanun",
+          "aciklama": "1926 sıtma-trahom seferberliği ve 1933 üniversite tasfiyesi sonrasındaki kurumsallaşma, 1961'de Nusret Fişek'in 224 Sayılı Sosyalleştirme Kanunu ile sağlık ocaklarını kurdu."
         }
       ],
       "alt_not": "Türkiye'nin kamucu tıp birikimi, küresel biyoetik tarihinde kendi özgün direniş ve kurumsallaşma çizgisine sahiptir.",
@@ -244,8 +244,10 @@
         "alt": "Telkihhâne-i Şâhâne aşı üretimi ve Osmanlı aşı nizamnamelerini anlatan görsel"
       },
       "bagli_vaka_idler": [
+        "osmanli-karantina-ve-tahaffuzhaneler-1838",
         "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892",
         "erzurum-tifus-etigi-tartismasi-1915",
+        "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926",
         "nusret-fisek-sagligin-sosyallestirilmesi-1961"
       ]
     },
@@ -258,7 +260,7 @@
       "vurgulu_metrikler": [
         "Dr. Safiye Ali (1923)",
         "Prof. Dr. Türkan Saylan (1976)",
-        "Kot Taşlama Yasakları (2005–2009)"
+        "Silikozis, Asbest & Soma (1986–2014)"
       ],
       "maddeler": [
         {
@@ -270,8 +272,8 @@
           "aciklama": "Hastaları tecrit ve damgalamadan arındıran Bakırköy Cüzzam Merkezi ve Cüzzamla Savaş Derneği modeli, toplum temelli rehabilitasyonu kanıtladı."
         },
         {
-          "baslik": "2005–2009 Kot Taşlama Silikozisi",
-          "aciklama": "Kayıt dışı atölyelerde solunan silis tozunun yol açtığı genç işçi ölümlerinin belgelenmesi, Türkiye'de kot taşlama işleminin yasaklanmasını sağladı."
+          "baslik": "Çevre, Maden, Asbest ve Kot Taşlama Direnişleri",
+          "aciklama": "1986 Çernobil veri gizliliği, Dilovası kanser incelemesi baskısı (Onur Hamzaoğlu), Zonguldak/Soma (2014) işçi sağlığı ve 2005–2009 kot taşlama yasağı halk sağlığı savunusunun mihenk taşlarıdır."
         }
       ],
       "alt_not": "Dr. Fatma Rezan, Dr. Suat Giz, Dr. Sabiha Süleyman, Dr. İffet Naim ve Dr. Fitnat Celal 1922 kuşağının parçasıydı.",
@@ -282,6 +284,7 @@
       "bagli_vaka_idler": [
         "dr-safiye-ali-direnis-1923",
         "cuzzam-damgalamasi-ve-turkan-saylan-1976",
+        "turkiye-maden-asbest-ve-cevre-sagligi-1986",
         "silikozis-ve-kot-taslama-iscileri-2005"
       ]
     },
@@ -323,18 +326,18 @@
     {
       "sira": 10,
       "bolum_etiketi": "BÖLÜM II · TARİHSEL İNCELEME",
-      "baslik": "Sömürge Coğrafyaları ve Savaş Tıbbı Suçları (1906–1946)",
-      "alt_baslik": "Hukuki korumanın askıya alındığı sömürge toprakları ve toplama kampları, modern tıbbın en karanlık deney alanlarına dönüştü.",
+      "baslik": "Sömürge Coğrafyaları ve Savaş Tıbbı Suçları (1897–1954)",
+      "alt_baslik": "Hukuki korumanın askıya alındığı sömürge karantinaları, kolonyal seferler ve toplama kampları, modern tıbbın en karanlık deney alanlarına dönüştü.",
       "tema": "acik",
       "vurgulu_metrikler": [
+        "1897 Bombay & 1902 Mulkowal",
         "Lomidine / Atoxyl (1906–1954)",
-        "Ravensbrück → Nürnberg 1947",
-        "Birim 731 / Harbin"
+        "Ravensbrück & Birim 731"
       ],
       "maddeler": [
         {
-          "baslik": "Sömürge Uyku Hastalığı Deneyleri",
-          "aciklama": "Orta Afrika'da zorunlu Atoxyl (körlük yan etkili) ve Kamerun'da (1954 Gribi) kitlesel Lomidine enjeksiyonları yüzlerce ölüm ve nekroz bıraktı."
+          "baslik": "1897 Hindistan Veba Kampları ve Sömürge Afrika'sı",
+          "aciklama": "Britanya Hindistanı'nın 1897 Salgın Yasası (zorunlu tarama, 1902 Mulkowal aşı kontaminasyonu) ile Orta Afrika ve Kamerun'daki zorunlu Atoxyl/Lomidine enjeksiyonları."
         },
         {
           "baslik": "Ravensbrück ve Nürnberg Kararı",
@@ -351,6 +354,7 @@
         "alt": "1946-1947 Nürnberg Doktorlar Davası yargılama heyeti"
       },
       "bagli_vaka_idler": [
+        "britanya-hindistani-veba-kamplari-1897",
         "somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906",
         "ravensbruck-ve-birim-731"
       ]
@@ -372,15 +376,15 @@
           "aciklama": "ABD'de 1927 Buck v. Bell kararının meşrulaştırdığı zorla kısırlaştırmalar ve Almanya'da engellileri hedef alan Aktion T4 öjeni ideolojisinin uç noktalarıydı."
         },
         {
-          "baslik": "Kurumsal Kapatılma Deneyleri",
-          "aciklama": "Rosemary Kennedy lobotomisi, İsveç Vipeholm şeker-çürük deneyi, Kanada yerli okulu açlık deneyleri ve Willowbrook'taki rızasız hepatit aşılamaları."
+          "baslik": "Kurumsal Kapatılma ve Cezalandırıcı Psikiyatri",
+          "aciklama": "Vipeholm şeker deneyi, Kanada yerli okulu çalışmaları, Willowbrook hepatit enfeksiyonları ve SSCB Serbsky Enstitüsü'ndeki 'yavaş seyirli şizofreni' politik kapatmaları (1960–1989)."
         },
         {
           "baslik": "1963 JCDH → Beecher → Belmont (1979)",
           "aciklama": "Jewish Chronic Disease Hospital davası, Henry Beecher'ın 1966 ifşası, Tuskegee/Guatemala ve ACHRE raporları Etik Kurul (IRB) ile Belmont Raporu'nu kurdu."
         }
       ],
-      "alt_not": "Guatemala (1946–1948) ve Tuskegee (1932–1972) skandalları, demokratik ülkelerde dahi kamusal finansmanla yürütülen hak ihlallerini belgeledi.",
+      "alt_not": "Guatemala (1946–1948), Tuskegee (1932–1972) ve Sovyet cezalandırıcı psikiyatrisi, kurumsal denetim olmadan yasal güvencelerin çöktüğünü gösterdi.",
       "gorsel": {
         "src": "/archive-media/plate-jcdh-consent-1963.png",
         "alt": "1963 JCDH kanser hücresi enjeksiyonu davası ve etik kurul denetimi doğuşu"
@@ -389,6 +393,7 @@
         "kuresel-ojeni-ve-aktion-t4-1927",
         "lobotomi-ve-vipeholm-engellilik-1935",
         "tuskegee-frengi-deneyi-1932",
+        "sovyet-cezalandirici-psikiyatrisi-1960",
         "jewish-chronic-disease-hospital-kanser-deneyi-1963"
       ]
     },
@@ -539,7 +544,7 @@
     {
       "sira": 16,
       "bolum_etiketi": "BÖLÜM III · SONUÇ VE ADİL TIP GÜNDEMİ",
-      "baslik": "Sonuç ve Sentez: 40 Dosyadan Çıkan 4 Temel Ders",
+      "baslik": "Sonuç ve Sentez: 45 Dosyadan Çıkan 4 Temel Ders",
       "alt_baslik": "Farklı yüzyıl ve kıtalardan derlenen vakalar, tıp tarihi boyunca kendini tekrarlayan dört yapısal kırılmayı ve çözüm yönünü ortaya koyar.",
       "tema": "acik",
       "vurgulu_metrikler": [
@@ -630,7 +635,7 @@
         },
         {
           "baslik": "Dijital Sergiyi Keşfedin",
-          "aciklama": "Tüm 40 dosyaya, kronolojik Zaman & Mekân Atlası'na, Gölge Arşiv'e ve Adil Tıp rehberine hafiza.saglikhakki.net adresinden erişebilirsiniz."
+          "aciklama": "Tüm 45 dosyaya, kronolojik Zaman & Mekân Atlası'na, Gölge Arşiv'e ve Adil Tıp rehberine hafiza.saglikhakki.net adresinden erişebilirsiniz."
         }
       ],
       "alt_not": "Sağlık Hakkı Derneği · Hafıza Merkezi – Hafıza ve Gençlik Programı · bilgi@saglikhakki.net · hafiza.saglikhakki.net",

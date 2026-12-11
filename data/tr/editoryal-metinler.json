@@ -113,6 +113,13 @@
   ],
   "guncelleme_gunlugu": [
     {
+      "tarih": "12 Aralık 2026",
+      "surum": "v1.6",
+      "baslik": "5 Yeni Tarihsel Dosya (40 → 45 Vaka), %100 Doğrulanmış Kaynak URL'leri, 14 Gerçek Arşiv Fotoğrafı & Çoklu Pin / Yazdırma Araçları",
+      "aciklama": "Arşive Osmanlı Tahaffuzhaneleri (1838), Britanya Hindistanı Veba Kampları ve Mulkowal (1897–1902), Erken Cumhuriyet Sıtma/Trahom Mücadelesi ve 1933 Reformu (1926), Sovyet Cezalandırıcı Psikiyatrisi (1960–1989) ve Türkiye Maden, Asbest, Çernobil ve Dilovası Çevre Sağlığı (1986–2014) dosyaları eklendi. 45 vaka dosyasındaki 125 kaynağın ve 24 etik dönüm noktasının %100'üne doğrulanmış PMID/DOI/resmî arşiv bağlantısı eklendi; 14 gerçek kamu malı/Commons arşiv fotoğrafı entegre edilerek vaka görsellerinin 40/45'i otantik fotoğraflara geçirildi. Haritaya 14 çoklu saha dosyası için ikincil pinler, zoom/pan ve URL ile paylaşılan filtre durumu eklendi; her vaka sayfasına APA/Chicago/BibTeX kaynak kopyalama ve A4 PDF/Yazdır aracı eklendi.",
+      "bagli_vaka_id": "sovyet-cezalandirici-psikiyatrisi-1960"
+    },
+    {
       "tarih": "11 Aralık 2026",
       "surum": "v1.5",
       "baslik": "40 Dosya Kaynakça Denetimi, Birincil Belge Seçkisi, Otomatik Arşiv Sorguları ve Coğrafi Sağlık Haritası",

@@ -1,7 +1,16 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
-import { ArrowUpRight, Compass, Globe2, Landmark, MapPin } from "lucide-react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
+import {
+  ArrowUpRight,
+  Compass,
+  Globe2,
+  Landmark,
+  MapPin,
+  RotateCcw,
+  ZoomIn,
+  ZoomOut,
+} from "lucide-react";
 import type { Locale, Vaka } from "@/types/archive";
 import type { UiStrings } from "@/lib/archive-data";
 import { isRegionalOttomanOrTurkey } from "@/lib/archive-data";
@@ -15,6 +24,56 @@ import { useCaseDrawer } from "./CaseDrawerContext";
 
 type MapProjection = "world" | "region";
 
+interface PlacedMarker {
+  id: string;
+  vaka: Vaka;
+  x: number;
+  y: number;
+  site: string;
+  regional: boolean;
+  isSecondary: boolean;
+}
+
+interface ViewCenter {
+  x: number;
+  y: number;
+}
+
+const MIN_ZOOM = 1;
+const MAX_ZOOM = 4.5;
+
+const WORLD_PRESETS: {
+  id: string;
+  label: { tr: string; en: string };
+  zoom: number;
+  center: ViewCenter;
+}[] = [
+  {
+    id: "world",
+    label: { tr: "Tüm Dünya", en: "Full World" },
+    zoom: 1,
+    center: { x: 500, y: 250 },
+  },
+  {
+    id: "europe",
+    label: { tr: "Avrupa & Akdeniz", en: "Europe & Med." },
+    zoom: 2.8,
+    center: { x: 545, y: 145 },
+  },
+  {
+    id: "namerica",
+    label: { tr: "Kuzey Amerika", en: "North America" },
+    zoom: 2.5,
+    center: { x: 245, y: 165 },
+  },
+  {
+    id: "asiaafrica",
+    label: { tr: "Asya & Afrika", en: "Asia & Africa" },
+    zoom: 2.1,
+    center: { x: 655, y: 235 },
+  },
+];
+
 function projectWorld(lat: number, lng: number): [number, number] {
   return [((lng + 180) / 360) * 1000, ((90 - lat) / 180) * 500];
 }
@@ -27,19 +86,41 @@ function projectRegion(lat: number, lng: number): [number, number] {
   ];
 }
 
+function inRegionBounds(lat: number, lng: number): boolean {
+  const b = geoPaths.region.bounds;
+  return lng >= b.minLng && lng <= b.maxLng && lat >= b.minLat && lat <= b.maxLat;
+}
+
+function clampCenter(
+  center: ViewCenter,
+  zoom: number,
+  mapHeight: number
+): ViewCenter {
+  const vw = 1000 / zoom;
+  const vh = mapHeight / zoom;
+  return {
+    x: Math.max(vw / 2, Math.min(1000 - vw / 2, center.x)),
+    y: Math.max(vh / 2, Math.min(mapHeight - vh / 2, center.y)),
+  };
+}
+
 export function AtlasGeoMap({
   filteredCases,
   allCases,
   locale,
   ui,
+  initialMapMode = "world",
+  onMapModeChange,
 }: {
   filteredCases: Vaka[];
   allCases: Vaka[];
   locale: Locale;
   ui: UiStrings;
+  initialMapMode?: MapProjection;
+  onMapModeChange?: (mode: MapProjection) => void;
 }) {
   const { openCase } = useCaseDrawer();
-  const [mapMode, setMapMode] = useState<MapProjection>("world");
+  const [mapMode, setMapMode] = useState<MapProjection>(initialMapMode);
   const [showHeritage, setShowHeritage] = useState(true);
   const [selectedCaseId, setSelectedCaseId] = useState<string>(
     filteredCases[0]?.id ?? allCases[0]?.id ?? ""
@@ -47,160 +128,418 @@ export function AtlasGeoMap({
   const [selectedHeritage, setSelectedHeritage] =
     useState<RegionalHeritageSite | null>(null);
 
+  const [zoom, setZoom] = useState<number>(1);
+  const [center, setCenter] = useState<ViewCenter>({
+    x: 500,
+    y: initialMapMode === "world" ? 250 : 270,
+  });
+
+  const svgRef = useRef<SVGSVGElement | null>(null);
+  const dragRef = useRef<{
+    active: boolean;
+    pointerId: number | null;
+    startClientX: number;
+    startClientY: number;
+    startCenter: ViewCenter;
+    moved: boolean;
+  }>({
+    active: false,
+    pointerId: null,
+    startClientX: 0,
+    startClientY: 0,
+    startCenter: { x: 500, y: 250 },
+    moved: false,
+  });
+  const [isDragging, setIsDragging] = useState(false);
+
+  const mapHeight = mapMode === "world" ? 500 : 540;
+
+  useEffect(() => {
+    if (initialMapMode !== mapMode) {
+      setMapMode(initialMapMode);
+      setZoom(1);
+      setCenter({ x: 500, y: initialMapMode === "world" ? 250 : 270 });
+      setSelectedHeritage(null);
+    }
+  }, [initialMapMode, mapMode]);
+
+  const switchMapMode = (nextMode: MapProjection) => {
+    setMapMode(nextMode);
+    setSelectedHeritage(null);
+    setZoom(1);
+    setCenter({ x: 500, y: nextMode === "world" ? 250 : 270 });
+    onMapModeChange?.(nextMode);
+  };
+
+  const applyZoom = (nextZoomRaw: number, targetCenter?: ViewCenter) => {
+    const nextZoom = Math.max(
+      MIN_ZOOM,
+      Math.min(MAX_ZOOM, Number(nextZoomRaw.toFixed(2)))
+    );
+    const nextCenter = clampCenter(targetCenter ?? center, nextZoom, mapHeight);
+    setZoom(nextZoom);
+    setCenter(nextCenter);
+  };
+
+  const resetView = () => {
+    setZoom(1);
+    setCenter({ x: 500, y: mapHeight / 2 });
+  };
+
   const filteredIds = useMemo(
     () => new Set(filteredCases.map((c) => c.id)),
     [filteredCases]
   );
 
   const visibleMarkers = useMemo(() => {
-    const base =
-      mapMode === "region"
-        ? filteredCases.filter((c) => {
-            const coord = CASE_COORDINATES[c.id];
-            if (!coord) return false;
-            const b = geoPaths.region.bounds;
-            return (
-              coord.lng >= b.minLng &&
-              coord.lng <= b.maxLng &&
-              coord.lat >= b.minLat &&
-              coord.lat <= b.maxLat
-            );
-          })
-        : filteredCases;
+    const placed: PlacedMarker[] = [];
 
-    const placed: {
-      vaka: Vaka;
-      x: number;
-      y: number;
-      site: string;
-      regional: boolean;
-    }[] = [];
+    const pushPin = (
+      id: string,
+      vaka: Vaka,
+      lat: number,
+      lng: number,
+      site: string,
+      isSecondary: boolean
+    ) => {
+      if (mapMode === "region" && !inRegionBounds(lat, lng)) {
+        return;
+      }
 
-    base.forEach((vaka) => {
-      const coord = CASE_COORDINATES[vaka.id];
-      if (!coord) return;
       let [x, y] =
         mapMode === "world"
-          ? projectWorld(coord.lat, coord.lng)
-          : projectRegion(coord.lat, coord.lng);
+          ? projectWorld(lat, lng)
+          : projectRegion(lat, lng);
 
       // Gentle deterministic spiral decluster when markers overlap closely
       let attempts = 0;
       while (
-        placed.some((p) => Math.hypot(p.x - x, p.y - y) < 11) &&
+        placed.some((p) => Math.hypot(p.x - x, p.y - y) < 10) &&
         attempts < 8
       ) {
         const angle = (attempts * Math.PI) / 4;
-        const dist = 10 + attempts * 1.5;
+        const dist = 9 + attempts * 1.4;
         x += Math.cos(angle) * dist;
         y += Math.sin(angle) * dist;
         attempts++;
       }
 
       placed.push({
+        id,
         vaka,
-        x: Math.max(14, Math.min(986, x)),
-        y: Math.max(14, Math.min((mapMode === "world" ? 500 : 540) - 14, y)),
-        site: coord.site[locale],
+        x: Math.max(12, Math.min(988, x)),
+        y: Math.max(12, Math.min(mapHeight - 12, y)),
+        site,
         regional: isRegionalOttomanOrTurkey(vaka.kapsam),
+        isSecondary,
+      });
+    };
+
+    filteredCases.forEach((vaka) => {
+      const coord = CASE_COORDINATES[vaka.id];
+      if (!coord) return;
+
+      pushPin(
+        `${vaka.id}-primary`,
+        vaka,
+        coord.lat,
+        coord.lng,
+        coord.site[locale],
+        false
+      );
+
+      coord.secondary?.forEach((sec, idx) => {
+        pushPin(
+          `${vaka.id}-sec-${idx}`,
+          vaka,
+          sec.lat,
+          sec.lng,
+          sec.site[locale],
+          true
+        );
       });
     });
 
     return placed;
-  }, [filteredCases, mapMode, locale]);
+  }, [filteredCases, mapMode, mapHeight, locale]);
+
+  const uniqueVisibleCases = useMemo(() => {
+    const seen = new Set<string>();
+    const list: Vaka[] = [];
+    for (const marker of visibleMarkers) {
+      if (!seen.has(marker.vaka.id)) {
+        seen.add(marker.vaka.id);
+        list.push(marker.vaka);
+      }
+    }
+    return list;
+  }, [visibleMarkers]);
 
   const activeCase = useMemo(() => {
     if (selectedCaseId && filteredIds.has(selectedCaseId)) {
       return filteredCases.find((c) => c.id === selectedCaseId) ?? null;
     }
-    return filteredCases[0] ?? allCases[0] ?? null;
-  }, [selectedCaseId, filteredIds, filteredCases, allCases]);
+    return uniqueVisibleCases[0] ?? filteredCases[0] ?? allCases[0] ?? null;
+  }, [selectedCaseId, filteredIds, filteredCases, uniqueVisibleCases, allCases]);
 
   const activeCoord = activeCase ? CASE_COORDINATES[activeCase.id] : null;
+
+  const activeCaseMarkers = useMemo(() => {
+    if (!activeCase || selectedHeritage) return null;
+    const casePins = visibleMarkers.filter((m) => m.vaka.id === activeCase.id);
+    const primaryPin = casePins.find((m) => !m.isSecondary) ?? null;
+    const secondaryPins = casePins.filter((m) => m.isSecondary);
+    if (!primaryPin || secondaryPins.length === 0) return null;
+    return { primaryPin, secondaryPins };
+  }, [activeCase, selectedHeritage, visibleMarkers]);
+
+  const vw = 1000 / zoom;
+  const vh = mapHeight / zoom;
+  const clampedCenter = clampCenter(center, zoom, mapHeight);
+  const vx = clampedCenter.x - vw / 2;
+  const vy = clampedCenter.y - vh / 2;
+
+  const markerScale = 1 / Math.pow(zoom, 0.55);
+
+  const handlePointerDown = (e: React.PointerEvent<SVGSVGElement>) => {
+    if (zoom <= 1 || e.button !== 0) return;
+    dragRef.current = {
+      active: true,
+      pointerId: e.pointerId,
+      startClientX: e.clientX,
+      startClientY: e.clientY,
+      startCenter: clampedCenter,
+      moved: false,
+    };
+  };
+
+  const handlePointerMove = (e: React.PointerEvent<SVGSVGElement>) => {
+    const drag = dragRef.current;
+    if (!drag.active || !svgRef.current) return;
+    const dxPx = e.clientX - drag.startClientX;
+    const dyPx = e.clientY - drag.startClientY;
+    if (!drag.moved && Math.hypot(dxPx, dyPx) < 4) return;
+
+    if (!drag.moved) {
+      drag.moved = true;
+      setIsDragging(true);
+      try {
+        svgRef.current.setPointerCapture(e.pointerId);
+      } catch {
+        // Ignore if pointer capture is unsupported
+      }
+    }
+
+    const rect = svgRef.current.getBoundingClientRect();
+    if (rect.width <= 0 || rect.height <= 0) return;
+    const svgDx = (dxPx / rect.width) * vw;
+    const svgDy = (dyPx / rect.height) * vh;
+
+    setCenter(
+      clampCenter(
+        {
+          x: drag.startCenter.x - svgDx,
+          y: drag.startCenter.y - svgDy,
+        },
+        zoom,
+        mapHeight
+      )
+    );
+  };
+
+  const endDrag = (e: React.PointerEvent<SVGSVGElement>) => {
+    if (!dragRef.current.active) return;
+    if (dragRef.current.moved && svgRef.current) {
+      try {
+        svgRef.current.releasePointerCapture(e.pointerId);
+      } catch {
+        // Ignore release errors
+      }
+    }
+    dragRef.current.active = false;
+    setIsDragging(false);
+    // Defer resetting moved briefly so click handler on child marker isn't triggered after a drag
+    setTimeout(() => {
+      dragRef.current.moved = false;
+    }, 30);
+  };
+
+  const selectPin = (vakaId: string) => {
+    if (dragRef.current.moved) return;
+    setSelectedHeritage(null);
+    setSelectedCaseId(vakaId);
+  };
 
   return (
     <div className="space-y-4">
       {/* Map Header Controls */}
-      <div className="flex flex-wrap items-center justify-between gap-3 rounded-md border border-[var(--border)] bg-[var(--surface)] p-4">
-        <div className="flex flex-wrap items-center gap-2">
-          <button
-            type="button"
-            onClick={() => {
-              setMapMode("world");
-              setSelectedHeritage(null);
-            }}
-            className={`inline-flex items-center gap-1.5 rounded px-3 py-1.5 text-xs font-medium transition-colors ${
-              mapMode === "world"
-                ? "bg-[var(--navy-solid)] text-[#F5F2EB]"
-                : "border border-[var(--border)] bg-[var(--bg)] text-[var(--ink-muted)] hover:text-[var(--ink)]"
-            }`}
-          >
-            <Globe2 className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>
-              {locale === "tr"
-                ? `Dünya Haritası (${filteredCases.length})`
-                : `World Map (${filteredCases.length})`}
-            </span>
-          </button>
-
-          <button
-            type="button"
-            onClick={() => {
-              setMapMode("region");
-              setSelectedHeritage(null);
-            }}
-            className={`inline-flex items-center gap-1.5 rounded px-3 py-1.5 text-xs font-medium transition-colors ${
-              mapMode === "region"
-                ? "bg-[var(--navy-solid)] text-[#F5F2EB]"
-                : "border border-[var(--border)] bg-[var(--bg)] text-[var(--ink-muted)] hover:text-[var(--ink)]"
-            }`}
-          >
-            <Compass className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>
-              {locale === "tr"
-                ? "Osmanlı & Türkiye Odak Haritası"
-                : "Ottoman & Turkey Focus"}
-            </span>
-          </button>
-
-          {mapMode === "region" && (
-            <label className="ml-1 inline-flex cursor-pointer items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--bg)] px-2.5 py-1 text-[11px] font-medium text-[var(--ink-muted)]">
-              <input
-                type="checkbox"
-                checked={showHeritage}
-                onChange={(e) => setShowHeritage(e.target.checked)}
-                className="accent-[var(--green)]"
-              />
+      <div className="space-y-3 rounded-md border border-[var(--border)] bg-[var(--surface)] p-4">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={() => switchMapMode("world")}
+              className={`inline-flex items-center gap-1.5 rounded px-3 py-1.5 text-xs font-medium transition-colors ${
+                mapMode === "world"
+                  ? "bg-[var(--navy-solid)] text-[#F5F2EB]"
+                  : "border border-[var(--border)] bg-[var(--bg)] text-[var(--ink-muted)] hover:text-[var(--ink)]"
+              }`}
+            >
+              <Globe2 className="h-3.5 w-3.5" aria-hidden="true" />
               <span>
                 {locale === "tr"
-                  ? "Darüşşifa / Tahaffuzhane / Enstitü Mirası"
-                  : "Darüşşifa, Quarantine & Institute Landmarks"}
+                  ? `Dünya Haritası (${filteredCases.length})`
+                  : `World Map (${filteredCases.length})`}
               </span>
-            </label>
-          )}
+            </button>
+
+            <button
+              type="button"
+              onClick={() => switchMapMode("region")}
+              className={`inline-flex items-center gap-1.5 rounded px-3 py-1.5 text-xs font-medium transition-colors ${
+                mapMode === "region"
+                  ? "bg-[var(--navy-solid)] text-[#F5F2EB]"
+                  : "border border-[var(--border)] bg-[var(--bg)] text-[var(--ink-muted)] hover:text-[var(--ink)]"
+              }`}
+            >
+              <Compass className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>
+                {locale === "tr"
+                  ? "Osmanlı & Türkiye Odak Haritası"
+                  : "Ottoman & Turkey Focus"}
+              </span>
+            </button>
+
+            {mapMode === "region" && (
+              <label className="ml-1 inline-flex cursor-pointer items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--bg)] px-2.5 py-1 text-[11px] font-medium text-[var(--ink-muted)]">
+                <input
+                  type="checkbox"
+                  checked={showHeritage}
+                  onChange={(e) => setShowHeritage(e.target.checked)}
+                  className="accent-[var(--green)]"
+                />
+                <span>
+                  {locale === "tr"
+                    ? "Darüşşifa / Tahaffuzhane / Enstitü Mirası"
+                    : "Darüşşifa, Quarantine & Institute Landmarks"}
+                </span>
+              </label>
+            )}
+          </div>
+
+          {/* Zoom Controls */}
+          <div className="flex flex-wrap items-center gap-1.5">
+            <span className="mr-1 font-mono-code text-[11px] text-[var(--ink-muted)]">
+              {zoom.toFixed(1)}×
+            </span>
+            <button
+              type="button"
+              onClick={() => applyZoom(zoom * 1.4)}
+              disabled={zoom >= MAX_ZOOM}
+              aria-label={locale === "tr" ? "Yakınlaştır" : "Zoom in"}
+              className="inline-flex items-center gap-1 rounded border border-[var(--border)] bg-[var(--bg)] px-2 py-1 font-mono-code text-[11px] text-[var(--ink)] hover:border-[var(--navy)] disabled:opacity-40"
+            >
+              <ZoomIn className="h-3.5 w-3.5" aria-hidden="true" />
+            </button>
+            <button
+              type="button"
+              onClick={() => applyZoom(zoom / 1.4)}
+              disabled={zoom <= MIN_ZOOM}
+              aria-label={locale === "tr" ? "Uzaklaştır" : "Zoom out"}
+              className="inline-flex items-center gap-1 rounded border border-[var(--border)] bg-[var(--bg)] px-2 py-1 font-mono-code text-[11px] text-[var(--ink)] hover:border-[var(--navy)] disabled:opacity-40"
+            >
+              <ZoomOut className="h-3.5 w-3.5" aria-hidden="true" />
+            </button>
+            {zoom > 1 && (
+              <button
+                type="button"
+                onClick={resetView}
+                className="inline-flex items-center gap-1 rounded border border-[var(--border)] bg-[var(--bg)] px-2 py-1 font-mono-code text-[11px] text-[var(--ink-muted)] hover:border-[var(--navy)] hover:text-[var(--ink)]"
+              >
+                <RotateCcw className="h-3 w-3" aria-hidden="true" />
+                <span>{locale === "tr" ? "Sıfırla" : "Reset"}</span>
+              </button>
+            )}
+          </div>
         </div>
 
-        <div className="flex flex-wrap items-center gap-3 font-mono-code text-[11px] text-[var(--ink-muted)]">
-          <span className="inline-flex items-center gap-1.5">
-            <span className="h-2.5 w-2.5 rounded-full bg-[var(--navy-solid)] border border-[#F5F2EB]" />
-            <span>{locale === "tr" ? "Küresel Vaka" : "Global Dossier"}</span>
-          </span>
-          <span className="inline-flex items-center gap-1.5">
-            <span className="h-2.5 w-2.5 rounded-full bg-[var(--burgundy)] border border-[#F5F2EB]" />
-            <span>
+        {/* Regional Presets & Legend Row */}
+        <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[var(--border)] pt-2.5">
+          {mapMode === "world" ? (
+            <div className="flex flex-wrap items-center gap-1.5">
+              <span className="font-mono-code text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">
+                {locale === "tr" ? "Bölge Odak:" : "Focus:"}
+              </span>
+              {WORLD_PRESETS.map((preset) => {
+                const isActive =
+                  Math.abs(zoom - preset.zoom) < 0.25 &&
+                  Math.hypot(
+                    clampedCenter.x - preset.center.x,
+                    clampedCenter.y - preset.center.y
+                  ) < 60;
+                return (
+                  <button
+                    key={preset.id}
+                    type="button"
+                    onClick={() => applyZoom(preset.zoom, preset.center)}
+                    className={`rounded border px-2 py-0.5 font-mono-code text-[10px] transition-colors ${
+                      isActive
+                        ? "border-[var(--navy)] bg-[var(--navy-solid)] text-[#F5F2EB]"
+                        : "border-[var(--border)] bg-[var(--bg)] text-[var(--ink-muted)] hover:text-[var(--ink)]"
+                    }`}
+                  >
+                    {preset.label[locale]}
+                  </button>
+                );
+              })}
+              {zoom > 1 && (
+                <span className="ml-1 text-[10px] text-[var(--ink-muted)]">
+                  {locale === "tr"
+                    ? "(Haritayı sürükleyerek kaydırabilirsiniz)"
+                    : "(Drag map to pan)"}
+                </span>
+              )}
+            </div>
+          ) : (
+            <div className="text-[11px] text-[var(--ink-muted)]">
               {locale === "tr"
-                ? "Osmanlı / Türkiye Dosyası"
-                : "Ottoman / Turkey Dossier"}
-            </span>
-          </span>
-          {mapMode === "region" && showHeritage && (
+                ? zoom > 1
+                  ? "Osmanlı ve Türkiye odaklı görünüm — haritayı sürükleyerek kaydırabilirsiniz."
+                  : "Osmanlı, Kızıldeniz/El-Tor ve Cumhuriyet Türkiye'si vaka ve kurum mirası konumları."
+                : zoom > 1
+                  ? "Ottoman & Turkey focus view — drag map to pan."
+                  : "Ottoman, Red Sea/El-Tor, and Republican Turkey archival sites and heritage landmarks."}
+            </div>
+          )}
+
+          <div className="flex flex-wrap items-center gap-3 font-mono-code text-[11px] text-[var(--ink-muted)]">
             <span className="inline-flex items-center gap-1.5">
-              <span className="h-2.5 w-2.5 rotate-45 bg-[var(--green)] border border-[#F5F2EB]" />
+              <span className="h-2.5 w-2.5 rounded-full border border-[#F5F2EB] bg-[var(--navy-solid)]" />
+              <span>{locale === "tr" ? "Küresel Vaka" : "Global Dossier"}</span>
+            </span>
+            <span className="inline-flex items-center gap-1.5">
+              <span className="h-2.5 w-2.5 rounded-full border border-[#F5F2EB] bg-[var(--burgundy)]" />
               <span>
-                {locale === "tr" ? "Sağlık Mirası Noktası" : "Health Heritage Site"}
+                {locale === "tr"
+                  ? "Osmanlı / Türkiye"
+                  : "Ottoman / Turkey"}
               </span>
             </span>
-          )}
+            <span className="inline-flex items-center gap-1.5">
+              <span className="h-2.5 w-2.5 rounded-full border border-dashed border-[var(--navy)] bg-transparent" />
+              <span>
+                {locale === "tr" ? "İkincil Saha" : "Secondary Site"}
+              </span>
+            </span>
+            {mapMode === "region" && showHeritage && (
+              <span className="inline-flex items-center gap-1.5">
+                <span className="h-2.5 w-2.5 rotate-45 border border-[#F5F2EB] bg-[var(--green)]" />
+                <span>
+                  {locale === "tr" ? "Sağlık Mirası" : "Health Heritage"}
+                </span>
+              </span>
+            )}
+          </div>
         </div>
       </div>
 
@@ -208,25 +547,34 @@ export function AtlasGeoMap({
       <div className="grid gap-5 lg:grid-cols-12">
         <div className="overflow-hidden rounded-md border border-[var(--border)] bg-[var(--surface)] lg:col-span-8">
           <svg
-            viewBox={`0 0 1000 ${mapMode === "world" ? 500 : 540}`}
+            ref={svgRef}
+            viewBox={`${vx.toFixed(2)} ${vy.toFixed(2)} ${vw.toFixed(2)} ${vh.toFixed(2)}`}
             role="img"
             aria-label={
               locale === "tr"
                 ? "Tıbbın Hafızası Coğrafi Vaka Haritası"
                 : "Memory of Medicine Geographic Case Map"
             }
-            className="block h-auto w-full bg-[var(--surface-muted)]"
+            onPointerDown={handlePointerDown}
+            onPointerMove={handlePointerMove}
+            onPointerUp={endDrag}
+            onPointerCancel={endDrag}
+            className={`block h-auto w-full select-none bg-[var(--surface-muted)] ${
+              zoom > 1
+                ? isDragging
+                  ? "cursor-grabbing"
+                  : "cursor-grab"
+                : ""
+            }`}
           >
             {/* Subtle Cartographic Grid */}
-            <g stroke="var(--border)" strokeWidth="0.6" strokeDasharray="3 4">
+            <g
+              stroke="var(--border)"
+              strokeWidth={0.6 * markerScale}
+              strokeDasharray={`${3 * markerScale} ${4 * markerScale}`}
+            >
               {[125, 250, 375, 500, 625, 750, 875].map((x) => (
-                <line
-                  key={`vx-${x}`}
-                  x1={x}
-                  y1={0}
-                  x2={x}
-                  y2={mapMode === "world" ? 500 : 540}
-                />
+                <line key={`vx-${x}`} x1={x} y1={0} x2={x} y2={mapHeight} />
               ))}
               {[100, 200, 300, 400].map((y) => (
                 <line key={`hz-${y}`} x1={0} y1={y} x2={1000} y2={y} />
@@ -238,7 +586,7 @@ export function AtlasGeoMap({
               <g
                 fill="var(--bg)"
                 stroke="var(--border)"
-                strokeWidth="0.9"
+                strokeWidth={0.9 * markerScale}
                 fillRule="evenodd"
               >
                 {geoPaths.world.paths.map((d, i) => (
@@ -255,8 +603,32 @@ export function AtlasGeoMap({
                       d={c.d}
                       fill={isTr ? "var(--bg)" : "var(--surface)"}
                       stroke={isTr ? "var(--navy)" : "var(--border)"}
-                      strokeWidth={isTr ? "1.3" : "0.8"}
+                      strokeWidth={(isTr ? 1.3 : 0.8) * markerScale}
                       opacity={isTr ? 1 : 0.72}
+                    />
+                  );
+                })}
+              </g>
+            )}
+
+            {/* Connecting Arcs for Active Multi-Site Case */}
+            {activeCaseMarkers && (
+              <g>
+                {activeCaseMarkers.secondaryPins.map((secPin) => {
+                  const stroke = activeCaseMarkers.primaryPin.regional
+                    ? "var(--burgundy)"
+                    : "var(--navy)";
+                  return (
+                    <line
+                      key={`arc-${secPin.id}`}
+                      x1={activeCaseMarkers.primaryPin.x}
+                      y1={activeCaseMarkers.primaryPin.y}
+                      x2={secPin.x}
+                      y2={secPin.y}
+                      stroke={stroke}
+                      strokeWidth={1.6 * markerScale}
+                      strokeDasharray={`${4 * markerScale} ${3 * markerScale}`}
+                      opacity="0.65"
                     />
                   );
                 })}
@@ -269,6 +641,7 @@ export function AtlasGeoMap({
               REGIONAL_HEALTH_LANDMARKS.map((site) => {
                 const [sx, sy] = projectRegion(site.lat, site.lng);
                 const isSelected = selectedHeritage?.id === site.id;
+                const size = (isSelected ? 13 : 10) * markerScale;
                 return (
                   <g
                     key={site.id}
@@ -276,7 +649,10 @@ export function AtlasGeoMap({
                     role="button"
                     tabIndex={0}
                     aria-label={site.name[locale]}
-                    onClick={() => setSelectedHeritage(site)}
+                    onClick={() => {
+                      if (dragRef.current.moved) return;
+                      setSelectedHeritage(site);
+                    }}
                     onKeyDown={(e) => {
                       if (e.key === "Enter" || e.key === " ") {
                         e.preventDefault();
@@ -287,65 +663,76 @@ export function AtlasGeoMap({
                   >
                     <title>{site.name[locale]}</title>
                     <rect
-                      x={isSelected ? -7 : -5.5}
-                      y={isSelected ? -7 : -5.5}
-                      width={isSelected ? 14 : 11}
-                      height={isSelected ? 14 : 11}
+                      x={-size / 2}
+                      y={-size / 2}
+                      width={size}
+                      height={size}
                       transform="rotate(45)"
                       fill="var(--green)"
                       stroke="#F5F2EB"
-                      strokeWidth="1.5"
+                      strokeWidth={1.4 * markerScale}
                     />
                   </g>
                 );
               })}
 
-            {/* Case Pins */}
+            {/* Case Pins (Primary + Secondary) */}
             {visibleMarkers.map((m) => {
               const isSelected =
                 !selectedHeritage && activeCase?.id === m.vaka.id;
-              const radius = isSelected ? 8.5 : 5.5;
+              const baseR = m.isSecondary
+                ? isSelected
+                  ? 6.4
+                  : 4.1
+                : isSelected
+                  ? 8.5
+                  : 5.5;
+              const radius = baseR * markerScale;
               const fill = m.regional
                 ? "var(--burgundy)"
                 : "var(--navy-solid)";
               return (
                 <g
-                  key={m.vaka.id}
+                  key={m.id}
                   transform={`translate(${m.x}, ${m.y})`}
                   role="button"
                   tabIndex={0}
-                  aria-label={`${m.vaka.baslik} (${m.vaka.donem})`}
-                  onClick={() => {
-                    setSelectedHeritage(null);
-                    setSelectedCaseId(m.vaka.id);
-                  }}
+                  aria-label={`${m.vaka.baslik} · ${m.site} (${m.vaka.donem})`}
+                  onClick={() => selectPin(m.vaka.id)}
                   onKeyDown={(e) => {
                     if (e.key === "Enter" || e.key === " ") {
                       e.preventDefault();
-                      setSelectedHeritage(null);
-                      setSelectedCaseId(m.vaka.id);
+                      selectPin(m.vaka.id);
                     }
                   }}
                   className="cursor-pointer focus:outline-none"
                 >
                   <title>
-                    {m.vaka.baslik} · {m.vaka.donem}
+                    {m.vaka.baslik} · {m.site} ({m.vaka.donem})
                   </title>
                   {isSelected && (
                     <circle
-                      r={14}
+                      r={(m.isSecondary ? 10.5 : 13.5) * markerScale}
                       fill="none"
                       stroke={fill}
-                      strokeWidth="1.5"
-                      opacity="0.55"
+                      strokeWidth={1.4 * markerScale}
+                      strokeDasharray={
+                        m.isSecondary
+                          ? `${2.5 * markerScale} ${2 * markerScale}`
+                          : undefined
+                      }
+                      opacity="0.65"
                     />
                   )}
                   <circle
                     r={radius}
-                    fill={fill}
-                    stroke="#F5F2EB"
-                    strokeWidth="1.6"
+                    fill={m.isSecondary ? "#F5F2EB" : fill}
+                    stroke={m.isSecondary ? fill : "#F5F2EB"}
+                    strokeWidth={1.6 * markerScale}
                   />
+                  {m.isSecondary && (
+                    <circle r={radius * 0.48} fill={fill} />
+                  )}
                 </g>
               );
             })}
@@ -398,9 +785,30 @@ export function AtlasGeoMap({
               </h3>
 
               <div className="flex items-start gap-1.5 text-xs text-[var(--ink-muted)]">
-                <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[var(--burgundy)]" aria-hidden="true" />
+                <MapPin
+                  className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[var(--burgundy)]"
+                  aria-hidden="true"
+                />
                 <span>{activeCoord?.site[locale] ?? activeCase.cografya}</span>
               </div>
+
+              {activeCoord?.secondary && activeCoord.secondary.length > 0 && (
+                <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-2.5">
+                  <div className="mb-1.5 font-mono-code text-[10px] font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
+                    {locale === "tr"
+                      ? `Bağlı İkincil Sahalar (${activeCoord.secondary.length})`
+                      : `Linked Secondary Sites (${activeCoord.secondary.length})`}
+                  </div>
+                  <ul className="space-y-1 text-[11px] leading-snug text-[var(--ink)]/90">
+                    {activeCoord.secondary.map((sec, idx) => (
+                      <li key={idx} className="flex items-start gap-1.5">
+                        <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--navy)]" />
+                        <span>{sec.site[locale]}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
 
               <p className="line-clamp-5 text-xs leading-relaxed text-[var(--ink)]/90 sm:text-sm">
                 {activeCase.ozet}
@@ -427,8 +835,8 @@ export function AtlasGeoMap({
 
           <div className="mt-5 border-t border-[var(--border)] pt-3 text-[11px] leading-relaxed text-[var(--ink-muted)]">
             {locale === "tr"
-              ? `Gösterilen işaret: ${visibleMarkers.length} dosya. Noktaları tıklayarak yerel tarihî mekân bilgisini ve arşiv dosyasını açabilirsiniz.`
-              : `Plotted markers: ${visibleMarkers.length} dossiers. Select any pin to inspect historical coordinates and open its archival file.`}
+              ? `Haritada ${uniqueVisibleCases.length} dosya, toplam ${visibleMarkers.length} coğrafi işaret gösteriliyor.`
+              : `${uniqueVisibleCases.length} dossiers (${visibleMarkers.length} total geographic pins) plotted.`}
           </div>
         </aside>
       </div>
@@ -441,15 +849,16 @@ export function AtlasGeoMap({
             : "Plotted Archival Locations"}
         </div>
         <div className="flex flex-wrap gap-1.5">
-          {visibleMarkers.map((m) => {
-            const active = !selectedHeritage && activeCase?.id === m.vaka.id;
+          {uniqueVisibleCases.map((vaka) => {
+            const active = !selectedHeritage && activeCase?.id === vaka.id;
+            const secCount = CASE_COORDINATES[vaka.id]?.secondary?.length ?? 0;
             return (
               <button
-                key={m.vaka.id}
+                key={vaka.id}
                 type="button"
                 onClick={() => {
                   setSelectedHeritage(null);
-                  setSelectedCaseId(m.vaka.id);
+                  setSelectedCaseId(vaka.id);
                 }}
                 className={`rounded border px-2 py-1 text-left font-mono-code text-[11px] transition-colors ${
                   active
@@ -457,7 +866,9 @@ export function AtlasGeoMap({
                     : "border-[var(--border)] bg-[var(--bg)] text-[var(--ink-muted)] hover:border-[var(--navy)] hover:text-[var(--ink)]"
                 }`}
               >
-                {m.vaka.donem} · {m.vaka.cografya.split("(")[0].split(",")[0].trim()}
+                {vaka.donem} ·{" "}
+                {vaka.cografya.split("(")[0].split(",")[0].trim()}
+                {secCount > 0 ? ` (+${secCount})` : ""}
               </button>
             );
           })}

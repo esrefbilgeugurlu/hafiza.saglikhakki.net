@@ -90,6 +90,8 @@ export interface AggregatedCitation {
   tur: string;
   referans: string;
   kanit_notu?: string;
+  url?: string;
+  url_etiketi?: string;
   sourceKind: "case" | "milestone";
   linkedId: string;
   linkedTitle: string;
@@ -428,6 +430,32 @@ const CASE_ARCHIVE_QUERIES: Record<string, CaseArchiveQueryConfig> = {
     whoIris: "orphan drugs rare diseases pricing transparency",
     internetArchive: "Orphan Drug Act 1983 rare disease access",
   },
+  "osmanli-karantina-ve-tahaffuzhaneler-1838": {
+    pubmed: "Ottoman quarantine plague cholera Meclis-i Tahaffuz",
+    dergipark: { tr: "Osmanlı karantina tahaffuzhane Klazomen", en: "Ottoman quarantine lazaretto Urla" },
+    salt: "karantina tahaffuzhane Urla Kamaran",
+  },
+  "britanya-hindistani-veba-kamplari-1897": {
+    pubmed: "Epidemic Diseases Act 1897 Bombay plague Haffkine Mulkowal",
+    wellcome: "Bombay plague 1897 hospital Haffkine",
+    internetArchive: "Indian Plague Commission Report 1898",
+  },
+  "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926": {
+    pubmed: "malaria early Turkish republic Evered OR 1933 Istanbul university medical refugees",
+    dergipark: { tr: "sıtma mücadelesi trahom 1933 üniversite reformu", en: "malaria trachoma early Republican Turkey" },
+    salt: "sıtma mücadelesi trahom Refik Saydam",
+    tbmm: "Sıtma Mücadelesi",
+  },
+  "sovyet-cezalandirici-psikiyatrisi-1960": {
+    pubmed: "19892821 OR (Soviet political abuse psychiatry sluggish schizophrenia)",
+    wellcome: "Soviet psychiatry Serbsky Bukovsky",
+    internetArchive: "Russia Political Hospitals Bloch Reddaway Declaration of Hawaii",
+  },
+  "turkiye-maden-asbest-ve-cevre-sagligi-1986": {
+    pubmed: "32282287 OR (Turkey asbestos mesothelioma Dilovasi Soma mine)",
+    dergipark: { tr: "asbest mezotelyoma Soma maden Dilovası Çernobil", en: "Turkey asbestos mesothelioma coal mining occupational health" },
+    tbmm: "Soma Maden Kazası",
+  },
 };
 
 export function getOpenArchiveLinks(
@@ -650,6 +678,31 @@ export function extractPubMedUrl(referans: string): string | null {
   return match ? `https://pubmed.ncbi.nlm.nih.gov/${match[1]}/` : null;
 }
 
+export function resolveCitationLink(
+  src: { referans: string; url?: string; url_etiketi?: string },
+  locale: Locale
+): { url: string; label: string } | null {
+  if (src.url && /^https?:\/\//i.test(src.url)) {
+    return {
+      url: src.url,
+      label:
+        src.url_etiketi?.trim() ||
+        (src.url.includes("pubmed.ncbi.nlm.nih.gov")
+          ? "PubMed"
+          : src.url.includes("doi.org")
+            ? "DOI"
+            : locale === "tr"
+              ? "Kaynak Linki"
+              : "Source Record"),
+    };
+  }
+  const pm = extractPubMedUrl(src.referans);
+  if (pm) {
+    return { url: pm, label: "PubMed" };
+  }
+  return null;
+}
+
 export function isEditorialPlateSource(source: string): boolean {
   return (
     source.includes("Editoryal Gravür") ||
@@ -699,6 +752,8 @@ export function getAggregatedBibliography(locale: Locale): AggregatedCitation[] 
         tur: k.tur,
         referans: k.referans,
         kanit_notu: k.kanit_notu,
+        url: k.url,
+        url_etiketi: k.url_etiketi,
         sourceKind: "case",
         linkedId: vaka.id,
         linkedTitle: vaka.baslik,
@@ -713,6 +768,8 @@ export function getAggregatedBibliography(locale: Locale): AggregatedCitation[] 
       id: `milestone-${doc.id}`,
       tur: doc.kategori,
       referans: doc.referans,
+      url: doc.url,
+      url_etiketi: doc.url_etiketi,
       sourceKind: "milestone",
       linkedId: doc.id,
       linkedTitle: doc.belge_adi,

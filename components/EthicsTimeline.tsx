@@ -1,9 +1,14 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
-import { ArrowUpRight, BookMarked, ZoomIn } from "lucide-react";
+import { ArrowUpRight, BookMarked, ExternalLink, ZoomIn } from "lucide-react";
 import type { EtikBelge, Locale, Vaka } from "@/types/archive";
-import { formatMediaDateLabel, getMilestoneMedia, type UiStrings } from "@/lib/archive-data";
+import {
+  formatMediaDateLabel,
+  getMilestoneMedia,
+  resolveCitationLink,
+  type UiStrings,
+} from "@/lib/archive-data";
 import { getMediaFraming } from "@/lib/media-framing";
 import { useCaseDrawer } from "./CaseDrawerContext";
 import { useImageLightbox } from "./ImageLightboxContext";
@@ -203,10 +208,27 @@ export function EthicsTimeline({
                     ))}
                   </div>
 
-                  <span className="inline-flex items-center gap-1.5 font-mono-code text-[11px] text-[var(--ink-muted)]">
-                    <BookMarked className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                    <span>{item.referans}</span>
-                  </span>
+                  <div className="flex flex-wrap items-center gap-2 font-mono-code text-[11px] text-[var(--ink-muted)]">
+                    <span className="inline-flex items-center gap-1.5">
+                      <BookMarked className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                      <span>{item.referans}</span>
+                    </span>
+                    {(() => {
+                      const link = resolveCitationLink(item, locale);
+                      if (!link) return null;
+                      return (
+                        <a
+                          href={link.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 rounded border border-[var(--border)] bg-[var(--bg)] px-2 py-0.5 font-medium text-[var(--navy)] hover:border-[var(--navy)] hover:underline"
+                        >
+                          <span>{link.label}</span>
+                          <ExternalLink className="h-3 w-3" aria-hidden="true" />
+                        </a>
+                      );
+                    })()}
+                  </div>
                 </div>
               </article>
             </li>

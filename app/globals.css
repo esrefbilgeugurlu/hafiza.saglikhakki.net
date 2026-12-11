@@ -84,7 +84,7 @@
   border-radius: 4px;
 }
 
-/* Print stylesheet: standalone clean 1-page Informed Consent Card on /[locale]/gelecek */
+/* Print stylesheet: clean A4 output for Informed Consent Card and standalone Case Dossiers */
 @media print {
   @page {
     size: A4 portrait;
@@ -98,10 +98,17 @@
   }
 
   .no-print,
-  header,
+  header.no-print,
   footer,
   nav {
     display: none !important;
+  }
+
+  main article,
+  main section {
+    break-inside: avoid-page;
+    background: #ffffff !important;
+    border-color: #d6d0c4 !important;
   }
 
   .print-only-card {

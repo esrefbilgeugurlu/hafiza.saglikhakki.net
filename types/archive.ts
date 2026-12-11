@@ -7,6 +7,8 @@ export interface Kaynak {
   tur: string;
   referans: string;
   kanit_notu?: string;
+  url?: string;
+  url_etiketi?: string;
 }
 
 export interface BirincilBelgeKaydi {
@@ -89,6 +91,8 @@ export interface EtikBelge {
   sinirlilik_ve_guncel_gerilim: string;
   bagli_vaka_idler: string[];
   referans: string;
+  url?: string;
+  url_etiketi?: string;
 }
 
 export interface KavramsalKopruMaddesi {

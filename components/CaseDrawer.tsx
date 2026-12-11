@@ -24,15 +24,16 @@ import {
 } from "lucide-react";
 import { useCaseDrawer } from "./CaseDrawerContext";
 import { useImageLightbox } from "./ImageLightboxContext";
+import { CaseCitationAndPrintBar } from "./CaseCitationAndPrintBar";
 import {
   classifySourceTier,
-  extractPubMedUrl,
   formatMediaDateLabel,
   getBirincilBelgelerByVakaId,
   getCaseMedia,
   getOpenArchiveLinks,
   getSourceTierBadgeLabel,
   isSpecialTransparencyCase,
+  resolveCitationLink,
 } from "@/lib/archive-data";
 import { ObjectIllustration } from "./ObjectIllustration";
 
@@ -242,6 +243,8 @@ export function CaseDrawer() {
               </span>
             ))}
           </div>
+
+          <CaseCitationAndPrintBar vaka={activeCase} locale={locale} isDrawer />
 
           {/* Verified Archival Visual Plate (when available) */}
           {media && (
@@ -679,7 +682,7 @@ export function CaseDrawer() {
                   <ul className="space-y-2.5">
                     {activeCase.kaynaklar.map((src, idx) => {
                       const tier = classifySourceTier(src.tur);
-                      const pubmedUrl = extractPubMedUrl(src.referans);
+                      const citationLink = resolveCitationLink(src, locale);
                       const tierCls =
                         tier === "primary"
                           ? "border-[var(--green)]/35 bg-[var(--green)]/10 text-[var(--green)]"
@@ -703,14 +706,14 @@ export function CaseDrawer() {
                                 {src.tur}
                               </span>
                             </div>
-                            {pubmedUrl && (
+                            {citationLink && (
                               <a
-                                href={pubmedUrl}
+                                href={citationLink.url}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="inline-flex items-center gap-1 font-mono-code text-[11px] font-medium text-[var(--navy)] hover:underline"
                               >
-                                <span>PubMed</span>
+                                <span>{citationLink.label}</span>
                                 <ExternalLink className="h-3 w-3" aria-hidden="true" />
                               </a>
                             )}

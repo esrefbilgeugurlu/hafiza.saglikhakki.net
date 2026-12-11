@@ -23,7 +23,6 @@ import {
 import { buildLocaleMetadata } from "@/config/seo-next-metadata";
 import {
   classifySourceTier,
-  extractPubMedUrl,
   getBirincilBelgelerByVakaId,
   getCaseMedia,
   getEtikCizelge,
@@ -37,7 +36,9 @@ import {
   getVakalar,
   isSpecialTransparencyCase,
   isValidLocale,
+  resolveCitationLink,
 } from "@/lib/archive-data";
+import { CaseCitationAndPrintBar } from "@/components/CaseCitationAndPrintBar";
 import { ObjectIllustration } from "@/components/ObjectIllustration";
 import { ZoomableArchiveFigure } from "@/components/ZoomableArchiveFigure";
 
@@ -269,6 +270,8 @@ export default async function CaseDetailPage({
         <p className="pt-2 text-base leading-relaxed text-[var(--ink)]/95">
           {vaka.ozet}
         </p>
+
+        <CaseCitationAndPrintBar vaka={vaka} locale={locale} />
       </header>
 
       {/* Archival Plate */}
@@ -561,7 +564,7 @@ export default async function CaseDetailPage({
           <ul className="space-y-2.5">
             {vaka.kaynaklar.map((src, idx) => {
               const tier = classifySourceTier(src.tur);
-              const pubmedUrl = extractPubMedUrl(src.referans);
+              const citationLink = resolveCitationLink(src, locale);
               const tierCls =
                 tier === "primary"
                   ? "border-[var(--green)]/35 bg-[var(--green)]/10 text-[var(--green)]"
@@ -585,14 +588,14 @@ export default async function CaseDetailPage({
                         {src.tur}
                       </span>
                     </div>
-                    {pubmedUrl && (
+                    {citationLink && (
                       <a
-                        href={pubmedUrl}
+                        href={citationLink.url}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="inline-flex items-center gap-1 font-mono-code text-[11px] font-medium text-[var(--navy)] hover:underline"
                       >
-                        <span>PubMed</span>
+                        <span>{citationLink.label}</span>
                         <ExternalLink className="h-3 w-3" aria-hidden="true" />
                       </a>
                     )}

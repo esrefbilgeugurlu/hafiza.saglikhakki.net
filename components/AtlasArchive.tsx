@@ -1,12 +1,15 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
+import { usePathname, useSearchParams } from "next/navigation";
 import {
   AlertTriangle,
   ArrowUpDown,
   ArrowUpRight,
+  Check,
   LayoutGrid,
+  Link2,
   List,
   Map as MapIcon,
   MapPin,
@@ -38,12 +41,8 @@ export function AtlasArchive({
 }) {
   const { openCase } = useCaseDrawer();
   const { openLightbox } = useImageLightbox();
-  const [query, setQuery] = useState("");
-  const [scope, setScope] = useState<string>("ALL");
-  const [axis, setAxis] = useState<string>("ALL");
-  const [evidence, setEvidence] = useState<string>("ALL");
-  const [sortOrder, setSortOrder] = useState<"asc" | "desc">("asc");
-  const [viewMode, setViewMode] = useState<"grid" | "timeline" | "map">("grid");
+  const searchParams = useSearchParams();
+  const pathname = usePathname();
 
   const mediaMap = useMemo(() => getAllCaseMedia(), []);
 
@@ -61,6 +60,97 @@ export function AtlasArchive({
     () => Array.from(new Set(vakalar.map((v) => v.kanit_seviyesi))).sort(),
     [vakalar]
   );
+
+  const parseViewParam = (v: string | null): "grid" | "timeline" | "map" =>
+    v === "timeline" || v === "map" ? v : "grid";
+
+  const parseMapParam = (m: string | null): "world" | "region" =>
+    m === "region" ? "region" : "world";
+
+  const parseSortParam = (s: string | null): "asc" | "desc" =>
+    s === "desc" ? "desc" : "asc";
+
+  const parseScopeParam = (s: string | null): string => {
+    if (s === "REGION_ALL") return "REGION_ALL";
+    if (s && scopes.includes(s)) return s;
+    return "ALL";
+  };
+
+  const parseAxisParam = (a: string | null): string =>
+    a && axes.includes(a) ? a : "ALL";
+
+  const parseEvidenceParam = (e: string | null): string =>
+    e && evidenceLevels.includes(e) ? e : "ALL";
+
+  const [query, setQuery] = useState<string>(
+    () => searchParams.get("q") ?? ""
+  );
+  const [scope, setScope] = useState<string>(() =>
+    parseScopeParam(searchParams.get("scope"))
+  );
+  const [axis, setAxis] = useState<string>(() =>
+    parseAxisParam(searchParams.get("axis"))
+  );
+  const [evidence, setEvidence] = useState<string>(() =>
+    parseEvidenceParam(searchParams.get("evidence"))
+  );
+  const [sortOrder, setSortOrder] = useState<"asc" | "desc">(() =>
+    parseSortParam(searchParams.get("sort"))
+  );
+  const [viewMode, setViewMode] = useState<"grid" | "timeline" | "map">(() =>
+    parseViewParam(searchParams.get("view"))
+  );
+  const [mapMode, setMapMode] = useState<"world" | "region">(() =>
+    parseMapParam(searchParams.get("map"))
+  );
+  const [copiedLink, setCopiedLink] = useState(false);
+
+  const searchStr = searchParams.toString();
+  const lastWrittenSearchRef = useRef<string | null>(null);
+
+  useEffect(() => {
+    if (lastWrittenSearchRef.current === searchStr) return;
+    lastWrittenSearchRef.current = searchStr;
+    setQuery(searchParams.get("q") ?? "");
+    setScope(parseScopeParam(searchParams.get("scope")));
+    setAxis(parseAxisParam(searchParams.get("axis")));
+    setEvidence(parseEvidenceParam(searchParams.get("evidence")));
+    setSortOrder(parseSortParam(searchParams.get("sort")));
+    setViewMode(parseViewParam(searchParams.get("view")));
+    setMapMode(parseMapParam(searchParams.get("map")));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [searchStr]);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams();
+    if (viewMode !== "grid") params.set("view", viewMode);
+    if (viewMode === "map" && mapMode !== "world") params.set("map", mapMode);
+    if (scope !== "ALL") params.set("scope", scope);
+    if (axis !== "ALL") params.set("axis", axis);
+    if (evidence !== "ALL") params.set("evidence", evidence);
+    if (sortOrder !== "asc") params.set("sort", sortOrder);
+    const trimmedQ = query.trim();
+    if (trimmedQ) params.set("q", trimmedQ);
+
+    const qs = params.toString();
+    if (lastWrittenSearchRef.current !== qs) {
+      lastWrittenSearchRef.current = qs;
+      const nextUrl = qs ? `${pathname}?${qs}` : pathname;
+      window.history.replaceState(null, "", nextUrl);
+    }
+  }, [viewMode, mapMode, scope, axis, evidence, sortOrder, query, pathname]);
+
+  const copyShareUrl = async () => {
+    if (typeof window === "undefined") return;
+    try {
+      await navigator.clipboard.writeText(window.location.href);
+      setCopiedLink(true);
+      setTimeout(() => setCopiedLink(false), 2000);
+    } catch {
+      // Ignore clipboard failure
+    }
+  };
 
   const filtered = useMemo(() => {
     const q = query.trim().toLocaleLowerCase(locale === "tr" ? "tr-TR" : "en-US");
@@ -283,6 +373,28 @@ export function AtlasArchive({
                     : "Newest First"}
               </span>
             </button>
+
+            <button
+              type="button"
+              onClick={copyShareUrl}
+              className="inline-flex items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--bg)] px-2.5 py-1 font-mono-code text-[11px] font-medium text-[var(--ink-muted)] transition-colors hover:border-[var(--navy)] hover:text-[var(--ink)]"
+            >
+              {copiedLink ? (
+                <>
+                  <Check className="h-3.5 w-3.5 text-[var(--green)]" aria-hidden="true" />
+                  <span className="text-[var(--green)]">
+                    {locale === "tr" ? "Kopyalandı" : "Copied"}
+                  </span>
+                </>
+              ) : (
+                <>
+                  <Link2 className="h-3.5 w-3.5" aria-hidden="true" />
+                  <span>
+                    {locale === "tr" ? "Görünümü Paylaş" : "Copy View Link"}
+                  </span>
+                </>
+              )}
+            </button>
           </div>
         </div>
       </div>
@@ -300,6 +412,8 @@ export function AtlasArchive({
           allCases={vakalar}
           locale={locale}
           ui={ui}
+          initialMapMode={mapMode}
+          onMapModeChange={setMapMode}
         />
       ) : viewMode === "timeline" ? (
         <ol className="relative space-y-4 border-l-2 border-[var(--navy)]/30 pl-5 sm:pl-7">

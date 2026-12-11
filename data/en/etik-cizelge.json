@@ -13,7 +13,9 @@
       "lubeck-bcg-ve-elixir-sulfanilamide-1930",
       "osmanli-ebelik-ve-frengi-denetimi"
     ],
-    "referans": "Prussian Minister of Religious, Educational and Medical Affairs Directive (Dec 29, 1900); J. Vollmann & R. Winau, 'Informed consent in human experimentation before the Nuremberg code', BMJ, 313(7070), 1996, 1445–1449 (PMID: 8973235)"
+    "referans": "Prussian Minister of Religious, Educational and Medical Affairs Directive (Dec 29, 1900); J. Vollmann & R. Winau, 'Informed consent in human experimentation before the Nuremberg code', BMJ, 313(7070), 1996, 1445–1449 (PMID: 8973235)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8973235/",
+    "url_etiketi": "PubMed"
   },
   {
     "id": "reich-insan-deneyleri-yonergesi-1931",
@@ -29,7 +31,9 @@
       "lubeck-bcg-ve-elixir-sulfanilamide-1930",
       "ravensbruck-ve-birim-731"
     ],
-    "referans": "Reichsminister des Innern, Richtlinien für neuartige Heilbehandlung und für die Vornahme wissenschaftlicher Versuche am Menschen (Feb 28, 1931)"
+    "referans": "Reichsminister des Innern, Richtlinien für neuartige Heilbehandlung und für die Vornahme wissenschaftlicher Versuche am Menschen (Feb 28, 1931)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1113813/",
+    "url_etiketi": "PMC Full Text"
   },
   {
     "id": "abd-fdc-ilac-guvenligi-yasasi-1938",
@@ -45,7 +49,9 @@
       "lubeck-bcg-ve-elixir-sulfanilamide-1930",
       "talidomid-ve-frances-kelsey-1957"
     ],
-    "referans": "Federal Food, Drug, and Cosmetic Act of 1938, Public Law 75-717, U.S. FDA History Archives"
+    "referans": "Federal Food, Drug, and Cosmetic Act of 1938, Public Law 75-717, U.S. FDA History Archives",
+    "url": "https://www.fda.gov/files/about%20fda/published/The-Sulfanilamide-Disaster.pdf",
+    "url_etiketi": "FDA Official PDF"
   },
   {
     "id": "nurnberg-kodu-1947",
@@ -60,7 +66,9 @@
     "bagli_vaka_idler": [
       "ravensbruck-ve-birim-731"
     ],
-    "referans": "Trials of War Criminals before the Nuernberg Military Tribunals under Control Council Law No. 10, Vol. 2 (1949), pp. 181–182"
+    "referans": "Trials of War Criminals before the Nuernberg Military Tribunals under Control Council Law No. 10, Vol. 2 (1949), pp. 181–182",
+    "url": "https://nuremberg.law.harvard.edu/",
+    "url_etiketi": "Harvard Nuremberg"
   },
   {
     "id": "turkiye-224-sosyallestirme-kanunu-1961",
@@ -76,7 +84,9 @@
       "nusret-fisek-sagligin-sosyallestirilmesi-1961",
       "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892"
     ],
-    "referans": "Law No. 224 (Sağlık Hizmetlerinin Sosyalleştirilmesi Hakkında Kanun, Jan 5, 1961; Official Gazette Jan 12, 1961, No. 10705)"
+    "referans": "Law No. 224 (Sağlık Hizmetlerinin Sosyalleştirilmesi Hakkında Kanun, Jan 5, 1961; Official Gazette Jan 12, 1961, No. 10705)",
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=224&MevzuatTur=1&MevzuatTertip=4",
+    "url_etiketi": "Official Statute"
   },
   {
     "id": "kefauver-harris-1962",
@@ -91,7 +101,9 @@
     "bagli_vaka_idler": [
       "talidomid-ve-frances-kelsey-1957"
     ],
-    "referans": "Drug Amendments of 1962 (Kefauver-Harris Amendments), Public Law 87-781, U.S. FDA History Archives"
+    "referans": "Drug Amendments of 1962 (Kefauver-Harris Amendments), Public Law 87-781, U.S. FDA History Archives",
+    "url": "https://catalog.archives.gov/search?q=Kefauver+Harris+Drug+Amendments+1962",
+    "url_etiketi": "US National Archives"
   },
   {
     "id": "helsinki-bildirgesi-1964",
@@ -107,7 +119,9 @@
       "willowbrook-ve-beecher-ifsasi-1956",
       "faz-1-profesyonel-gonulluler-ve-etik-ihraci"
     ],
-    "referans": "World Medical Association (WMA), Declaration of Helsinki – Ethical Principles for Medical Research Involving Human Subjects (1964 & current revisions)"
+    "referans": "World Medical Association (WMA), Declaration of Helsinki – Ethical Principles for Medical Research Involving Human Subjects (1964 & current revisions)",
+    "url": "https://www.wma.net/policies-post/wma-declaration-of-helsinki/",
+    "url_etiketi": "WMA Official Text"
   },
   {
     "id": "dsm-reformlari-1973-1980",
@@ -122,7 +136,9 @@
     "bagli_vaka_idler": [
       "itaatsizligin-tibbilesmesi-1851"
     ],
-    "referans": "American Psychiatric Association, DSM-II 7th Printing Decision (1973) & DSM-III (1980)"
+    "referans": "American Psychiatric Association, DSM-II 7th Printing Decision (1973) & DSM-III (1980)",
+    "url": "https://www.psychiatry.org/psychiatrists/practice/dsm",
+    "url_etiketi": "APA Archive"
   },
   {
     "id": "tibbi-cihaz-yasasi-1976",
@@ -138,7 +154,9 @@
       "des-ve-dalkon-shield-kadin-sagligi-1953",
       "bugunun-karanlik-odalari-veri-onyargisi"
     ],
-    "referans": "Medical Device Amendments of 1976, Public Law 94-295, U.S. FDA History Archives"
+    "referans": "Medical Device Amendments of 1976, Public Law 94-295, U.S. FDA History Archives",
+    "url": "https://www.congress.gov/bill/94th-congress/house-bill/11124",
+    "url_etiketi": "US Congress Statute"
   },
   {
     "id": "mahkum-koruma-subpart-c-1978",
@@ -153,7 +171,9 @@
     "bagli_vaka_idler": [
       "holmesburg-hapishanesi-deneyleri-1951"
     ],
-    "referans": "U.S. Department of Health, Education, and Welfare, 45 CFR 46 Subpart C (Federal Register, Vol. 43, 1978)"
+    "referans": "U.S. Department of Health, Education, and Welfare, 45 CFR 46 Subpart C (Federal Register, Vol. 43, 1978)",
+    "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-46/subpart-C",
+    "url_etiketi": "US Federal Code"
   },
   {
     "id": "belmont-raporu-1979",
@@ -171,7 +191,9 @@
       "jewish-chronic-disease-hospital-kanser-deneyi-1963",
       "faz-1-profesyonel-gonulluler-ve-etik-ihraci"
     ],
-    "referans": "National Research Act (1974); The Belmont Report (April 18, 1979)"
+    "referans": "National Research Act (1974); The Belmont Report (April 18, 1979)",
+    "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html",
+    "url_etiketi": "HHS / Belmont"
   },
   {
     "id": "yetim-ilac-yasasi-1983-2000",
@@ -186,7 +208,9 @@
     "bagli_vaka_idler": [
       "nadir-hastaliklar-yetim-ilac-paradoksu"
     ],
-    "referans": "U.S. Orphan Drug Act (Public Law 97-414, 1983); Regulation (EC) No 141/2000"
+    "referans": "U.S. Orphan Drug Act (Public Law 97-414, 1983); Regulation (EC) No 141/2000",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32000R0141",
+    "url_etiketi": "EUR-Lex / US Act"
   },
   {
     "id": "nih-revitalization-act-1993",
@@ -202,7 +226,9 @@
       "ilac-dozlari-genetik-ve-klinik-formuller",
       "bugunun-karanlik-odalari-veri-onyargisi"
     ],
-    "referans": "National Institutes of Health Revitalization Act of 1993 (Public Law 103-43)"
+    "referans": "National Institutes of Health Revitalization Act of 1993 (Public Law 103-43)",
+    "url": "https://www.congress.gov/bill/103rd-congress/senate-bill/1",
+    "url_etiketi": "US Congress Statute"
   },
   {
     "id": "achre-radyasyon-raporu-1995",
@@ -217,7 +243,9 @@
     "bagli_vaka_idler": [
       "insan-radyasyon-deneyleri-achre-1945"
     ],
-    "referans": "Advisory Committee on Human Radiation Experiments (ACHRE), Final Report (U.S. GPO, 1995)"
+    "referans": "Advisory Committee on Human Radiation Experiments (ACHRE), Final Report (U.S. GPO, 1995)",
+    "url": "https://bioethicsarchive.georgetown.edu/achre/",
+    "url_etiketi": "ACHRE Archive"
   },
   {
     "id": "ich-gcp-1996",
@@ -232,7 +260,9 @@
     "bagli_vaka_idler": [
       "faz-1-profesyonel-gonulluler-ve-etik-ihraci"
     ],
-    "referans": "International Council for Harmonisation (ICH), Guideline for Good Clinical Practice E6 (1996; E6(R2)/E6(R3) revisions)"
+    "referans": "International Council for Harmonisation (ICH), Guideline for Good Clinical Practice E6 (1996; E6(R2)/E6(R3) revisions)",
+    "url": "https://www.ich.org/page/efficacy-guidelines",
+    "url_etiketi": "ICH Official Guideline"
   },
   {
     "id": "turkiye-hasta-haklari-yonetmeligi-1998",
@@ -249,7 +279,9 @@
       "toptasi-bimarhanesi-1873",
       "erzurum-tifus-etigi-tartismasi-1915"
     ],
-    "referans": "Hasta Hakları Yönetmeliği, Official Gazette of the Republic of Turkey, August 1, 1998, No. 23420 (as amended)"
+    "referans": "Hasta Hakları Yönetmeliği, Official Gazette of the Republic of Turkey, August 1, 1998, No. 23420 (as amended)",
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4847&MevzuatTur=7&MevzuatTertip=5",
+    "url_etiketi": "Official Regulation"
   },
   {
     "id": "doha-bildirgesi-2001",
@@ -265,7 +297,9 @@
       "hiv-aids-act-up-ve-hasta-devrimi-1987",
       "10-90-acigi-ve-asi-adaletsizligi"
     ],
-    "referans": "World Trade Organization, Declaration on the TRIPS Agreement and Public Health, WT/MIN(01)/DEC/2 (November 14, 2001)"
+    "referans": "World Trade Organization, Declaration on the TRIPS Agreement and Public Health, WT/MIN(01)/DEC/2 (November 14, 2001)",
+    "url": "https://www.wto.org/english/thewto_e/minist_e/min01_e/mindecl_trips_e.htm",
+    "url_etiketi": "WTO Doha Text"
   },
   {
     "id": "turkiye-kot-kumlama-yasagi-2009",
@@ -280,7 +314,9 @@
     "bagli_vaka_idler": [
       "silikozis-ve-kot-taslama-iscileri-2005"
     ],
-    "referans": "Turkish Ministry of Health Circular No. 2009/24 (27 March 2009); Law No. 6111 (Official Gazette 25 Feb 2011, No. 27857)"
+    "referans": "Turkish Ministry of Health Circular No. 2009/24 (27 March 2009); Law No. 6111 (Official Gazette 25 Feb 2011, No. 27857)",
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6111&MevzuatTur=1&MevzuatTertip=5",
+    "url_etiketi": "Official Statute"
   },
   {
     "id": "guatemala-resmi-ozur-ve-pcsbi-2010",
@@ -295,7 +331,9 @@
     "bagli_vaka_idler": [
       "guatemala-frengi-deneyleri-1946"
     ],
-    "referans": "PCSBI, 'Ethically Impossible': STD Research in Guatemala from 1946 to 1948 (2011)"
+    "referans": "PCSBI, 'Ethically Impossible': STD Research in Guatemala from 1946 to 1948 (2011)",
+    "url": "https://bioethicsarchive.georgetown.edu/pcsbi/",
+    "url_etiketi": "PCSBI Official Report"
   },
   {
     "id": "hela-genom-anlasmasi-2013",
@@ -311,7 +349,9 @@
       "henrietta-lacks-ve-porto-riko-hapi",
       "havasupai-kabilesi-genetik-onam-davasi-1990"
     ],
-    "referans": "K. L. Hudson & F. S. Collins, 'Biospecimen policy: Family matters', Nature, 500, 2013, 141–142"
+    "referans": "K. L. Hudson & F. S. Collins, 'Biospecimen policy: Family matters', Nature, 500, 2013, 141–142",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23925224/",
+    "url_etiketi": "PubMed (Nature)"
   },
   {
     "id": "dso-saygili-dogum-bildirgesi-2014",
@@ -327,7 +367,9 @@
       "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014",
       "osmanli-ebelik-ve-frengi-denetimi"
     ],
-    "referans": "WHO, 'The prevention and elimination of disrespect and abuse during facility-based childbirth' (WHO/RHR/14.23, 2014)"
+    "referans": "WHO, 'The prevention and elimination of disrespect and abuse during facility-based childbirth' (WHO/RHR/14.23, 2014)",
+    "url": "https://iris.who.int/handle/10665/134588",
+    "url_etiketi": "WHO IRIS"
   },
   {
     "id": "malta-interseks-yasasi-2015",
@@ -342,7 +384,9 @@
     "bagli_vaka_idler": [
       "interseks-cerrahileri-ve-david-reimer-1967"
     ],
-    "referans": "Malta Gender Identity, Gender Expression and Sex Characteristics Act (Act XI of 2015)"
+    "referans": "Malta Gender Identity, Gender Expression and Sex Characteristics Act (Act XI of 2015)",
+    "url": "https://legislation.mt/",
+    "url_etiketi": "Malta Legislation"
   },
   {
     "id": "trust-kodu-2018",
@@ -358,7 +402,9 @@
       "faz-1-profesyonel-gonulluler-ve-etik-ihraci",
       "10-90-acigi-ve-asi-adaletsizligi"
     ],
-    "referans": "TRUST Global Code of Conduct for Research in Resource-Poor Settings (2018)"
+    "referans": "TRUST Global Code of Conduct for Research in Resource-Poor Settings (2018)",
+    "url": "https://www.globalcodeofconduct.org/",
+    "url_etiketi": "TRUST Code"
   },
   {
     "id": "irksal-katsayilarin-kaldirilmasi-2021-2023",
@@ -374,6 +420,8 @@
       "ilac-dozlari-genetik-ve-klinik-formuller",
       "bugunun-karanlik-odalari-veri-onyargisi"
     ],
-    "referans": "C. Delgado et al. (NKF-ASN Task Force), AJKD/JASN (2021); N. R. Bhakta et al. (ATS Official Statement), AJRCCM (2023)"
+    "referans": "C. Delgado et al. (NKF-ASN Task Force), AJKD/JASN (2021); N. R. Bhakta et al. (ATS Official Statement), AJRCCM (2023)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36973004/",
+    "url_etiketi": "PubMed (ATS/NKF)"
   }
 ]

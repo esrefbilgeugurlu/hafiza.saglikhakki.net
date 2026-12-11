@@ -1,11 +1,15 @@
-export interface CaseCoordinate {
+export interface CoordinatePin {
   lat: number;
   lng: number;
   site: {
     tr: string;
     en: string;
   };
+}
+
+export interface CaseCoordinate extends CoordinatePin {
   regionHighlight?: boolean;
+  secondary?: CoordinatePin[];
 }
 
 export interface RegionalHeritageSite {
@@ -32,9 +36,19 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
     lat: 32.5,
     lng: 44.4,
     site: {
-      tr: "Babil & İskenderiye (Mezopotamya / Doğu Akdeniz)",
-      en: "Babylon & Alexandria (Mesopotamia / Eastern Mediterranean)",
+      tr: "Babil & Mezopotamya (Hammurabi Kanunları)",
+      en: "Babylon & Mesopotamia (Code of Hammurabi)",
     },
+    secondary: [
+      {
+        lat: 31.2,
+        lng: 29.92,
+        site: {
+          tr: "İskenderiye Okulu, Mısır (Herophilos / Erasistratos)",
+          en: "Alexandria, Egypt (Herophilus / Erasistratus)",
+        },
+      },
+    ],
   },
   "osmanli-cerrahi-riza-senetleri-1524": {
     lat: 40.18,
@@ -44,6 +58,16 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
       en: "Bursa Sharia Court & Anatolian Kadı Registers",
     },
     regionHighlight: true,
+    secondary: [
+      {
+        lat: 37.87,
+        lng: 32.49,
+        site: {
+          tr: "Konya & Üsküdar Şer'iyye Rıza Senetleri",
+          en: "Konya & Üsküdar Sharia Consent Registers",
+        },
+      },
+    ],
   },
   "ingiltere-anatomi-yasasi-1832": {
     lat: 51.51,
@@ -52,6 +76,33 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
       tr: "Londra Parlamento & Düşkünler Evleri (İngiltere)",
       en: "London Workhouses & Parliament (United Kingdom)",
     },
+  },
+  "osmanli-karantina-ve-tahaffuzhaneler-1838": {
+    lat: 38.36,
+    lng: 26.79,
+    site: {
+      tr: "Urla (Klazomen) Tahaffuzhanesi, İzmir",
+      en: "Urla (Klazomenai) Maritime Lazaretto, Izmir",
+    },
+    regionHighlight: true,
+    secondary: [
+      {
+        lat: 28.24,
+        lng: 33.62,
+        site: {
+          tr: "El-Tor & Kamaran Kızıldeniz Hac Karantina İstasyonları",
+          en: "El-Tor & Kamaran Red Sea Pilgrimage Quarantine Stations",
+        },
+      },
+      {
+        lat: 42.02,
+        lng: 35.15,
+        site: {
+          tr: "Sinop Karadeniz Tahaffuzhanesi",
+          en: "Sinop Black Sea Quarantine Station",
+        },
+      },
+    ],
   },
   "osmanli-ebelik-ve-frengi-denetimi": {
     lat: 41.38,
@@ -74,9 +125,19 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
     lat: 29.95,
     lng: -90.07,
     site: {
-      tr: "New Orleans (ABD Güneyi) & Paris Salpêtrière",
-      en: "New Orleans (U.S. South) & Paris Salpêtrière",
+      tr: "New Orleans (ABD Güneyi)",
+      en: "New Orleans (U.S. South)",
     },
+    secondary: [
+      {
+        lat: 48.84,
+        lng: 2.36,
+        site: {
+          tr: "Paris Salpêtrière Hastanesi (Fransa)",
+          en: "Salpêtrière Hospital, Paris (France)",
+        },
+      },
+    ],
   },
   "toptasi-bimarhanesi-1873": {
     lat: 41.02,
@@ -88,30 +149,78 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
     regionHighlight: true,
   },
   "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892": {
-    lat: 41.18,
-    lng: 28.88,
+    lat: 41.03,
+    lng: 28.98,
     site: {
-      tr: "Telkihhâne-i Şâhâne · İstanbul / Edirne / Ankara",
-      en: "Telkihhâne-i Şâhâne · Istanbul / Edirne / Ankara",
+      tr: "Telkihhâne-i Şâhâne · İstanbul",
+      en: "Telkihhâne-i Şâhâne · Istanbul",
     },
     regionHighlight: true,
+    secondary: [
+      {
+        lat: 39.93,
+        lng: 32.85,
+        site: {
+          tr: "Ankara Refik Saydam Hıfzıssıhha Müessesesi (1928)",
+          en: "Ankara Refik Saydam Hygiene Institute (1928)",
+        },
+      },
+    ],
+  },
+  "britanya-hindistani-veba-kamplari-1897": {
+    lat: 19.07,
+    lng: 72.88,
+    site: {
+      tr: "Bombay (Mumbai) & Poona, Britanya Hindistanı",
+      en: "Bombay (Mumbai) & Poona, British India",
+    },
+    secondary: [
+      {
+        lat: 31.1,
+        lng: 75.15,
+        site: {
+          tr: "Mulkowal / Pencap (1902 Aşı Faciası)",
+          en: "Mulkowal / Punjab (1902 Contamination Tragedy)",
+        },
+      },
+    ],
   },
   "somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906": {
     lat: 3.85,
     lng: 11.5,
     site: {
-      tr: "Kamerun (Gribi) & Sese Adaları (Orta/Doğu Afrika)",
-      en: "Cameroon (Gribi) & Ssese Islands (Central/East Africa)",
+      tr: "Kamerun (Gribi 1954 Lomidine Kampanyası)",
+      en: "Cameroon (Gribi 1954 Lomidine Campaign)",
     },
+    secondary: [
+      {
+        lat: -0.32,
+        lng: 32.29,
+        site: {
+          tr: "Victoria Gölü Sese Adaları (1906–1907 Atoxyl Seferi)",
+          en: "Ssese Islands, Lake Victoria (1906–1907 Atoxyl Expedition)",
+        },
+      },
+    ],
   },
   "osmanli-savas-esirleri-seydibesir-1914": {
     lat: 31.26,
     lng: 30.0,
     site: {
-      tr: "Seydibeşir / Sidi Bişr (İskenderiye) & Krasnoyarsk",
-      en: "Sidi Bishr (Alexandria) & Krasnoyarsk",
+      tr: "Seydibeşir / Sidi Bişr, İskenderiye (Mısır)",
+      en: "Sidi Bishr, Alexandria (Egypt)",
     },
     regionHighlight: true,
+    secondary: [
+      {
+        lat: 56.01,
+        lng: 92.85,
+        site: {
+          tr: "Krasnoyarsk Esir Kampı, Sibirya",
+          en: "Krasnoyarsk POW Camp, Siberia",
+        },
+      },
+    ],
   },
   "erzurum-tifus-etigi-tartismasi-1915": {
     lat: 39.9,
@@ -123,28 +232,67 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
     regionHighlight: true,
   },
   "dr-safiye-ali-direnis-1923": {
-    lat: 40.82,
-    lng: 29.35,
+    lat: 40.99,
+    lng: 28.94,
     site: {
-      tr: "İstanbul Süt Damlası & Adapazarı / İzmit",
-      en: "Istanbul Süt Damlası Clinic & Adapazarı / İzmit",
+      tr: "İstanbul Süt Damlası & Darülfünun Tıp Fakültesi",
+      en: "Istanbul Süt Damlası Clinic & Medical Faculty",
     },
     regionHighlight: true,
+    secondary: [
+      {
+        lat: 40.77,
+        lng: 30.4,
+        site: {
+          tr: "Adapazarı (Dr. Zaruhi Kavalcıyan)",
+          en: "Adapazarı (Dr. Zaruhi Kavalcıyan)",
+        },
+      },
+    ],
+  },
+  "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926": {
+    lat: 37.0,
+    lng: 35.32,
+    site: {
+      tr: "Adana (Çukurova Sıtma Mücadelesi Enstitüsü)",
+      en: "Adana (Çukurova Malaria Control Institute)",
+    },
+    regionHighlight: true,
+    secondary: [
+      {
+        lat: 37.76,
+        lng: 38.28,
+        site: {
+          tr: "Adıyaman & Malatya Trahom Dispanserleri",
+          en: "Adıyaman & Malatya Trachoma Dispensaries",
+        },
+      },
+    ],
   },
   "kuresel-ojeni-ve-aktion-t4-1927": {
     lat: 52.52,
     lng: 13.4,
     site: {
-      tr: "Berlin (Tiergartenstraße 4) & Virginia (Buck v. Bell)",
-      en: "Berlin (Tiergartenstraße 4) & Virginia (Buck v. Bell)",
+      tr: "Berlin (Tiergartenstraße 4, Aktion T4)",
+      en: "Berlin (Tiergartenstraße 4, Aktion T4)",
     },
+    secondary: [
+      {
+        lat: 37.54,
+        lng: -77.44,
+        site: {
+          tr: "Virginia / ABD (Buck v. Bell, 1927)",
+          en: "Virginia / USA (Buck v. Bell, 1927)",
+        },
+      },
+    ],
   },
   "erken-cumhuriyet-ojeni-tartismasi-1930": {
     lat: 39.93,
     lng: 32.85,
     site: {
-      tr: "Ankara (Hıfzıssıhha) & İstanbul Tıp Kongreleri",
-      en: "Ankara (Public Hygiene) & Istanbul Medical Congresses",
+      tr: "Ankara (1593 Umumi Hıfzıssıhha) & İstanbul Kongreleri",
+      en: "Ankara (Public Hygiene Law) & Istanbul Congresses",
     },
     regionHighlight: true,
   },
@@ -152,9 +300,19 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
     lat: 53.87,
     lng: 10.69,
     site: {
-      tr: "Lübeck (Almanya) & 1937 ABD İlaç Faciası",
-      en: "Lübeck (Germany) & 1937 U.S. Elixir Crisis",
+      tr: "Lübeck, Almanya (1930 BCG Faciası)",
+      en: "Lübeck, Germany (1930 BCG Disaster)",
     },
+    secondary: [
+      {
+        lat: 36.6,
+        lng: -82.19,
+        site: {
+          tr: "Bristol, Tennessee / ABD (1937 Elixir Sulfanilamide)",
+          en: "Bristol, Tennessee / USA (1937 Elixir Sulfanilamide)",
+        },
+      },
+    ],
   },
   "tuskegee-frengi-deneyi-1932": {
     lat: 32.42,
@@ -168,17 +326,37 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
     lat: 55.7,
     lng: 13.21,
     site: {
-      tr: "Vipeholm Hastanesi (Lund, İsveç) & Lizbon / ABD",
-      en: "Vipeholm Hospital (Lund, Sweden) & Lisbon / USA",
+      tr: "Vipeholm Hastanesi (Lund, İsveç)",
+      en: "Vipeholm Hospital (Lund, Sweden)",
     },
+    secondary: [
+      {
+        lat: 38.9,
+        lng: -77.04,
+        site: {
+          tr: "Washington D.C. & Lizbon (Prefrontal Lobotomi)",
+          en: "Washington, D.C. & Lisbon (Prefrontal Lobotomy)",
+        },
+      },
+    ],
   },
   "ravensbruck-ve-birim-731": {
     lat: 53.19,
     lng: 13.16,
     site: {
-      tr: "Ravensbrück (Almanya) & Pingfang / Harbin (Mançurya)",
-      en: "Ravensbrück (Germany) & Pingfang / Harbin (Manchuria)",
+      tr: "Ravensbrück Kampı, Almanya",
+      en: "Ravensbrück Camp, Germany",
     },
+    secondary: [
+      {
+        lat: 45.61,
+        lng: 126.63,
+        site: {
+          tr: "Pingfang / Harbin, Mançurya (Birim 731)",
+          en: "Pingfang / Harbin, Manchuria (Unit 731)",
+        },
+      },
+    ],
   },
   "kanada-yerli-yatili-okul-beslenme-deneyleri-1942": {
     lat: 55.8,
@@ -208,9 +386,19 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
     lat: 39.29,
     lng: -76.59,
     site: {
-      tr: "Baltimore, Maryland (ABD) & Río Piedras (Porto Riko)",
-      en: "Baltimore, Maryland (USA) & Río Piedras (Puerto Rico)",
+      tr: "Baltimore, Maryland, ABD (HeLa)",
+      en: "Baltimore, Maryland, USA (HeLa)",
     },
+    secondary: [
+      {
+        lat: 18.4,
+        lng: -66.05,
+        site: {
+          tr: "Río Piedras, Porto Riko (1956 Enovid Deneyi)",
+          en: "Río Piedras, Puerto Rico (1956 Enovid Trial)",
+        },
+      },
+    ],
   },
   "holmesburg-hapishanesi-deneyleri-1951": {
     lat: 40.04,
@@ -224,8 +412,8 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
     lat: 41.88,
     lng: -87.63,
     site: {
-      tr: "Chicago / Boston / Washington D.C. (ABD Düzenleme Merkezi)",
-      en: "Chicago / Boston / Washington, D.C. (U.S. Clinical & FDA Hub)",
+      tr: "Chicago (Dieckmann DES) & Boston / Washington D.C. (Dalkon Shield)",
+      en: "Chicago (Dieckmann DES) & Boston / Washington, D.C. (Dalkon Shield)",
     },
   },
   "willowbrook-ve-beecher-ifsasi-1956": {
@@ -240,16 +428,44 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
     lat: 38.9,
     lng: -77.04,
     site: {
-      tr: "Washington D.C. (FDA) & Avrupa / Küresel İlaç Pazarı",
-      en: "Washington, D.C. (FDA) & Europe / Global Markets",
+      tr: "Washington D.C. (FDA)",
+      en: "Washington, D.C. (FDA)",
     },
+    secondary: [
+      {
+        lat: 50.77,
+        lng: 6.23,
+        site: {
+          tr: "Stolberg / Almanya & Avrupa Talidomid Krizi",
+          en: "Stolberg / Germany & European Thalidomide Crisis",
+        },
+      },
+    ],
+  },
+  "sovyet-cezalandirici-psikiyatrisi-1960": {
+    lat: 55.74,
+    lng: 37.6,
+    site: {
+      tr: "Moskova (Serbsky Enstitüsü), SSCB",
+      en: "Moscow (Serbsky Institute), USSR",
+    },
+    secondary: [
+      {
+        lat: 50.45,
+        lng: 30.52,
+        site: {
+          tr: "Kiev (Dr. Semyon Gluzman & Psikhushka İfşası)",
+          en: "Kyiv (Dr. Semyon Gluzman & Counter-Diagnosis)",
+        },
+      },
+    ],
   },
   "nusret-fisek-sagligin-sosyallestirilmesi-1961": {
     lat: 38.75,
     lng: 41.49,
     site: {
-      tr: "Muş Pilot Bölgesi & Ankara (Sosyalleştirilmiş Sağlık Ocakları)",
-      en: "Muş Pilot Province & Ankara (Socialized Primary Care)",
+      tr: "Muş Pilot Bölgesi & Ankara (224 Sayılı Kanun)",
+      en: "Muş Pilot Province & Ankara (Law No. 224)",
     },
     regionHighlight: true,
   },
@@ -265,34 +481,91 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
     lat: 49.9,
     lng: -97.14,
     site: {
-      tr: "Winnipeg (Kanada) / Baltimore & Malta (2015 Yasası)",
-      en: "Winnipeg (Canada) / Baltimore & Malta (2015 Act)",
+      tr: "Winnipeg (Kanada) & Baltimore (ABD)",
+      en: "Winnipeg (Canada) & Baltimore (USA)",
     },
+    secondary: [
+      {
+        lat: 35.9,
+        lng: 14.51,
+        site: {
+          tr: "Valletta, Malta (2015 Çocuk Koruma Yasası)",
+          en: "Valletta, Malta (2015 Bodily Integrity Act)",
+        },
+      },
+    ],
   },
   "yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973": {
     lat: -12.05,
     lng: -77.04,
     site: {
-      tr: "Peru And Bölgesi & ABD (Los Angeles / Yerli Bölgeleri)",
-      en: "Andean Peru & U.S. (Los Angeles / IHS Regions)",
+      tr: "And Bölgesi, Peru (1996–2000)",
+      en: "Andean Peru (1996–2000)",
     },
+    secondary: [
+      {
+        lat: 34.06,
+        lng: -118.21,
+        site: {
+          tr: "Los Angeles (Madrigal v. Quilligan) & ABD IHS Bölgeleri",
+          en: "Los Angeles (Madrigal v. Quilligan) & U.S. IHS Regions",
+        },
+      },
+    ],
   },
   "cuzzam-damgalamasi-ve-turkan-saylan-1976": {
     lat: 40.98,
     lng: 28.86,
     site: {
-      tr: "Bakırköy Cüzzam Merkezi (İstanbul) & Anadolu Saha Taramaları",
-      en: "Bakırköy Leprosy Center (Istanbul) & Anatolian Field Surveys",
+      tr: "Bakırköy Cüzzam Merkezi (İstanbul) & Van / Anadolu",
+      en: "Bakırköy Leprosy Center (Istanbul) & Van / Anatolia",
     },
     regionHighlight: true,
+  },
+  "turkiye-maden-asbest-ve-cevre-sagligi-1986": {
+    lat: 39.19,
+    lng: 27.61,
+    site: {
+      tr: "Soma Maden Havzası, Manisa",
+      en: "Soma Coal Mining Basin, Manisa",
+    },
+    regionHighlight: true,
+    secondary: [
+      {
+        lat: 41.45,
+        lng: 31.79,
+        site: {
+          tr: "Zonguldak Taşkömürü Havzası & Karadeniz Kıyısı",
+          en: "Zonguldak Coal Basin & Black Sea Coast",
+        },
+      },
+      {
+        lat: 40.79,
+        lng: 29.53,
+        site: {
+          tr: "Dilovası (Kocaeli) & Eskişehir Kırsal Asbest Sahaları",
+          en: "Dilovası (Kocaeli) & Anatolian Asbestos Studies",
+        },
+      },
+    ],
   },
   "hiv-aids-act-up-ve-hasta-devrimi-1987": {
     lat: 40.73,
     lng: -74.0,
     site: {
-      tr: "New York (ACT UP / FDA Eylemi) & Güney Afrika (TAC)",
-      en: "New York (ACT UP / FDA Protest) & South Africa (TAC)",
+      tr: "New York (ACT UP / FDA Eylemi)",
+      en: "New York (ACT UP / FDA Protest)",
     },
+    secondary: [
+      {
+        lat: -33.92,
+        lng: 18.42,
+        site: {
+          tr: "Cape Town, Güney Afrika (TAC Erişim Davaları)",
+          en: "Cape Town, South Africa (TAC Access Litigation)",
+        },
+      },
+    ],
   },
   "havasupai-kabilesi-genetik-onam-davasi-1990": {
     lat: 36.24,
@@ -315,8 +588,8 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
     lat: 48.21,
     lng: 16.37,
     site: {
-      tr: "Viyana Tarihsel Kökeni · Küresel DSÖ & Doğum Klinikleri",
-      en: "Historical Vienna Roots · Global WHO & Maternity Wards",
+      tr: "Viyana (Semmelweis) & Küresel DSÖ Standartları",
+      en: "Vienna (Semmelweis) & Global WHO Standards",
     },
   },
   "ilac-dozlari-genetik-ve-klinik-formuller": {
@@ -339,8 +612,8 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
     lat: 12.0,
     lng: 8.52,
     site: {
-      tr: "Kano (Nijerya) · Doğu Avrupa & Küresel Faz I Klinikleri",
-      en: "Kano (Nigeria) · Eastern Europe & Global Trial Corridors",
+      tr: "Kano (Nijerya) · Küresel Güney & Faz I Klinikleri",
+      en: "Kano (Nigeria) · Global South & Phase I Clinics",
     },
   },
   "10-90-acigi-ve-asi-adaletsizligi": {
@@ -396,7 +669,7 @@ export const REGIONAL_HEALTH_LANDMARKS: RegionalHeritageSite[] = [
       tr: "Osmanlı Meclis-i Tahaffuz dönemi uluslararası karantina, kolera dezenfeksiyonu ve liman sağlığı mirası.",
       en: "Historic Ottoman quarantine complex anchoring maritime epidemic control and vaccine statutes.",
     },
-    linkedCaseId: "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892",
+    linkedCaseId: "osmanli-karantina-ve-tahaffuzhaneler-1838",
   },
   {
     id: "landmark-haydarpasa",
@@ -453,6 +726,24 @@ export const REGIONAL_HEALTH_LANDMARKS: RegionalHeritageSite[] = [
     linkedCaseId: "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892",
   },
   {
+    id: "landmark-adana-sitma",
+    lat: 37.0,
+    lng: 35.32,
+    name: {
+      tr: "Adana Sıtma Mücadelesi Enstitüsü (1926)",
+      en: "Adana Malaria Control Institute (1926)",
+    },
+    category: {
+      tr: "Cumhuriyet Halk Sağlığı",
+      en: "Republican Public Health",
+    },
+    note: {
+      tr: "839 Sayılı Sıtma Mücadelesi Kanunu sonrası Çukurova saha teşkilatı ve ücretsiz kinin dağıtım merkezi.",
+      en: "Regional anti-malaria headquarters operating under Turkey's 1926 Law No. 839.",
+    },
+    linkedCaseId: "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926",
+  },
+  {
     id: "landmark-mus",
     lat: 38.75,
     lng: 41.49,
@@ -469,5 +760,23 @@ export const REGIONAL_HEALTH_LANDMARKS: RegionalHeritageSite[] = [
       en: "First province implementing Turkey's Law No. 224 rural health-clinic socialization model.",
     },
     linkedCaseId: "nusret-fisek-sagligin-sosyallestirilmesi-1961",
+  },
+  {
+    id: "landmark-soma",
+    lat: 39.19,
+    lng: 27.61,
+    name: {
+      tr: "Soma & Zonguldak İşçi Sağlığı Hafızası",
+      en: "Soma & Zonguldak Occupational Health Memory",
+    },
+    category: {
+      tr: "İşçi Sağlığı & Güvenlik",
+      en: "Occupational Health & Safety",
+    },
+    note: {
+      tr: "Maden ocaklarındaki taşeronlaşma, pnömokonyoz ve 13 Mayıs 2014 Soma faciası mücadelesi.",
+      en: "Site of coal-mining pneumoconiosis struggles and the May 13, 2014 Soma mine disaster.",
+    },
+    linkedCaseId: "turkiye-maden-asbest-ve-cevre-sagligi-1986",
   },
 ];

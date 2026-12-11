@@ -26,17 +26,23 @@
       {
         "tur": "Birincil Arşiv",
         "referans": "Hammurabi Kanunları (Maddeler 215-223); Platon, Yasalar (Nomoi, Kitap IV, 720c-e); Celsus, De Medicina (Prooemium)",
-        "kanit_notu": "Hammurabi §§ 218–220 cerrahi hata yaptırımlarının köle vs. özgür statü farkını, Platon ve Celsus ise beden hiyerarşisi tartışmasını destekler."
+        "kanit_notu": "Hammurabi §§ 218–220 cerrahi hata yaptırımlarının köle vs. özgür statü farkını, Platon ve Celsus ise beden hiyerarşisi tartışmasını destekler.",
+        "url": "https://collections.louvre.fr/en/ark:/53355/cl010174436",
+        "url_etiketi": "Louvre Arşivi"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "Heinrich von Staden, Herophilus: The Art of Medicine in Early Alexandria (Cambridge University Press, 1989)",
-        "kanit_notu": "İskenderiye dönemi insan diseksiyonu ve mahkûmlar üzerindeki erken müdahalelere dair günümüze ulaşan ikincil antik aktarımları inceler."
+        "kanit_notu": "İskenderiye dönemi insan diseksiyonu ve mahkûmlar üzerindeki erken müdahalelere dair günümüze ulaşan ikincil antik aktarımları inceler.",
+        "url": "https://search.worldcat.org/search?q=Heinrich+von+Staden+Herophilus+Cambridge+1989",
+        "url_etiketi": "WorldCat Kaydı"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "Thomas Laqueur, Making Sex: Body and Gender from the Greeks to Freud (Harvard University Press, 1990)",
-        "kanit_notu": "Antik tıpta bedenin erkek-normatif 'tek cinsiyet' hiyerarşisi içinde kavramsallaştırılmasını belgeler."
+        "kanit_notu": "Antik tıpta bedenin erkek-normatif 'tek cinsiyet' hiyerarşisi içinde kavramsallaştırılmasını belgeler.",
+        "url": "https://search.worldcat.org/search?q=Thomas+Laqueur+Making+Sex+Harvard+1990",
+        "url_etiketi": "WorldCat Kaydı"
       }
     ]
   },
@@ -65,12 +71,16 @@
       {
         "tur": "Hakemli Makale",
         "referans": "Ömür Şaylıgil & Hilmi Özden, 'A written consent form dating back to 1524 in Bursa Şer'iye (Sharia Court) records and a proposal of a new start date for consent forms', Annals of Saudi Medicine, 34(6), 2014, 475-480 (PMID: 25827701)",
-        "kanit_notu": "24 Ağustos 1524 tarihli Bursa şer'iyye sicili rıza senedinin tam metin çözümlemesini ve küresel onam tarihiyle karşılaştırmasını kanıtlar."
+        "kanit_notu": "24 Ağustos 1524 tarihli Bursa şer'iyye sicili rıza senedinin tam metin çözümlemesini ve küresel onam tarihiyle karşılaştırmasını kanıtlar.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25827701/",
+        "url_etiketi": "PubMed"
       },
       {
         "tur": "Birincil Arşiv",
         "referans": "Bursa Şer'iyye Sicilleri A-40/221a (24 Ağustos 1524 / 26 Zilkade 930); Üsküdar, Konya ve İstanbul 17. Yüzyıl Şer'iyye Sicilleri Cerrahi Rıza Senetleri",
-        "kanit_notu": "16. ve 17. yüzyıl kadı mahkemelerinde müdahale öncesi yazılı hasta rızasının ve şahitli sorumluluk kaydının tutulduğunu doğrular."
+        "kanit_notu": "16. ve 17. yüzyıl kadı mahkemelerinde müdahale öncesi yazılı hasta rızasının ve şahitli sorumluluk kaydının tutulduğunu doğrular.",
+        "url": "https://www.devletarsivleri.gov.tr/",
+        "url_etiketi": "Devlet Arşivleri"
       }
     ]
   },
@@ -98,12 +108,62 @@
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "Anatomy Act 1832 (2 & 3 Will. 4 c. 75), UK Parliament Archives",
-        "kanit_notu": "Sahipsiz kalan yoksul düşkünler evi (workhouse) sakinlerinin bedenlerinin diseksiyona devredilmesine izin veren yasa maddesini belgeler."
+        "kanit_notu": "Sahipsiz kalan yoksul düşkünler evi (workhouse) sakinlerinin bedenlerinin diseksiyona devredilmesine izin veren yasa maddesini belgeler.",
+        "url": "https://www.legislation.gov.uk/ukpga/Will4/2-3/75/contents",
+        "url_etiketi": "UK Legislation"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "Ruth Richardson, Death, Dissection and the Destitute (Routledge & Kegan Paul, 1987)",
-        "kanit_notu": "1832 Yasası'nın toplumsal sınıf etkilerini, mezar soygunculuğu krizini ve yoksulluk korkusunu arşiv kayıtlarıyla çözümler."
+        "kanit_notu": "1832 Yasası'nın toplumsal sınıf etkilerini, mezar soygunculuğu krizini ve yoksulluk korkusunu arşiv kayıtlarıyla çözümler.",
+        "url": "https://search.worldcat.org/search?q=Ruth+Richardson+Death+Dissection+and+the+Destitute",
+        "url_etiketi": "WorldCat Kaydı"
+      }
+    ]
+  },
+  {
+    "id": "osmanli-karantina-ve-tahaffuzhaneler-1838",
+    "baslik": "Osmanlı Karantina Teşkilatı ve Tahaffuzhaneler (1838–1914)",
+    "donem": "1838–1914",
+    "yil_siralama": 1838,
+    "cografya": "Urla (Klazomen), İstanbul (Kavaklar), Sinop ve Kamaran / El-Tor Tahaffuzhaneleri",
+    "kapsam": "Osmanlı",
+    "eksenler": [
+      "Sınıf Ayrımı ve Yoksulluk",
+      "Irkçılık ve Sömürgecilik"
+    ],
+    "ozet": "1838'de Meclis-i Tahaffuz'un kurulması ve 1840 Karantina Nizamnamesi ile Osmanlı Devleti veba ve kolera salgınlarına karşı kalıcı liman karantina istasyonları (tahaffuzhaneler) örgütledi. Urla (Klazomen), Sinop, Kavaklar ve Kızıldeniz'deki Kamaran/El-Tor kompleksleri salgın kırımını sınırlamakta kritik rol oynadı; ancak uluslararası sıhhiye meclislerinin güç dengeleri içinde zorunlu karantina beklemesi, eşya etüvü, ücretli geçiş ve uzun süreli tecrit yükü en ağır biçimde yoksul hacıların, göçmenlerin ve deniz emekçilerinin sırtına bindi.",
+    "iktidar_faili_ve_mekanizma": "Uluslararası Karantina Meclisi baskıları ile Osmanlı sıhhiye idaresinin kamusal salgın denetimini yoksul yolcular, hacılar ve göçmen topluluklar üzerinde eşitsiz zorunluluklar ve karantina vergileriyle uygulaması.",
+    "silinen_isimler": [
+      "Kamaran, El-Tor ve Klazomen tahaffuzhanelerinde haftalarca tutulan adsız hacılar ve göçmen aileler",
+      "Karantina etüv ve tecrit binalarında korumasız çalışan erken dönem Osmanlı sıhhiye memurları ve hekimleri"
+    ],
+    "arastirma_notu_adsizlik": "Tahaffuzhane defterleri genellikle gemi tonajı, yolcu adedi ve tahsil edilen rüsum miktarını kaydederken sıradan yolcuların deneyimlerini kayda geçirmez.",
+    "direnis_ve_karsi_bellek": "İstanbul ve Anadolu limanlarında zorunlu ceset muayenesi ve keyfî karantina sürelerine karşı yükselen toplumsal itirazlar; yerli Osmanlı hekimlerinin uluslararası sıhhiye meclisindeki kapitülasyon ayrıcalıklarına karşı yürüttüğü egemenlik ve halk sağlığı mücadelesi.",
+    "bugunku_izi": "Salgın dönemlerinde karantina ve seyahat kısıtlamalarının bilimsel gerekliliğinin yanı sıra sosyal destek, barınma güvencesi ve eşit uygulanabilirlikle desteklenmesi zorunluluğu.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "Osmanlı karantinaları salgın hastalıkların yayılımını azaltmada somut başarı göstermiştir; arşiv tartışması karantinanın kendisinden ziyade sosyoekonomik yükün ve uluslararası müdahalenin nasıl dağıtıldığı üzerinedir.",
+    "kaynaklar": [
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "Devlet Arşivleri Başkanlığı Osmanlı Arşivi (BOA), Meclis-i Tahaffuz (1838) kuruluş iradesi, 1840 Karantina Nizamnamesi ve Hicaz Sıhhiye İdaresi kayıtları",
+        "kanit_notu": "1838 Meclis-i Tahaffuz kuruluşunu, 1840 Karantina Nizamnamesi hükümlerini ve liman tahaffuzhane düzenlemelerini doğrular.",
+        "url": "https://www.devletarsivleri.gov.tr/",
+        "url_etiketi": "Devlet Arşivleri"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Birsen Bulmuş, Plague, Quarantines and Geopolitics in the Ottoman Empire (Edinburgh University Press, 2012, DOI: 10.1515/9781474423397)",
+        "kanit_notu": "Osmanlı karantina siyasetini, sıhhiye meclisi jeopolitiğini ve veba salgınlarındaki idari dönüşümü belgeler.",
+        "url": "https://doi.org/10.1515/9781474423397",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Gülden Sarıyıldız, Hicaz Karantina Teşkilatı, 1865–1914 (Türk Tarih Kurumu Yayınları, 1996); Nuran Yıldırım, İstanbul'un Sağlık Tarihi (2010, Tahaffuzhaneler bölümü)",
+        "kanit_notu": "Kamaran, El-Tor, Urla Klazomen ve İstanbul tahaffuzhanelerinin işleyişini ve hacı karantinası kayıtlarını aktarır.",
+        "url": "https://dergipark.org.tr/tr/search?q=Hicaz+Karantina+Tahaffuzhane&section=articles",
+        "url_etiketi": "DergiPark"
       }
     ]
   },
@@ -133,17 +193,23 @@
       {
         "tur": "Akademik Kitap",
         "referans": "Gülhan Balsoy, Kahraman Doktor İhtiyar Acuzeye Karşı: Geç Osmanlı Doğum Politikaları (Can Yayınları)",
-        "kanit_notu": "Geç Osmanlı doğumevleri, ebelerin ruhsatlandırılması ve kadın bedeni üzerindeki tıbbi otorite mücadelesini belgeler."
+        "kanit_notu": "Geç Osmanlı doğumevleri, ebelerin ruhsatlandırılması ve kadın bedeni üzerindeki tıbbi otorite mücadelesini belgeler.",
+        "url": "https://search.worldcat.org/search?q=Gulhan+Balsoy+Kahraman+Doktor+Ihtiyar+Acuzeye+Karsi",
+        "url_etiketi": "WorldCat Kaydı"
       },
       {
         "tur": "Hakemli Makale",
         "referans": "Tuba Demirci & Selçuk Akşin Somel, 'Women's Bodies, Demography, and Public Health: Abortion Policy and Perspectives in the Ottoman Empire of the Nineteenth Century', Journal of the History of Sexuality, 17(3), 2008",
-        "kanit_notu": "19. yüzyıl Osmanlı nüfus ve üreme politikalarındaki hukuki müdahaleleri arşiv kaynaklarıyla ortaya koyar."
+        "kanit_notu": "19. yüzyıl Osmanlı nüfus ve üreme politikalarındaki hukuki müdahaleleri arşiv kaynaklarıyla ortaya koyar.",
+        "url": "https://doi.org/10.1353/sex.0.0025",
+        "url_etiketi": "DOI"
       },
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "1915 Emraz-ı Zühreviyenin Men-i Sirayeti Nizamnamesi ve 1921 Frenginin Men ve Tahdid-i Sirayeti Kanunu (Düstur / TBMM Zabıt Cerideleri)",
-        "kanit_notu": "1915 ve 1921 frengi mevzuatının zorunlu muayene, ihbar ve tecrit hükümlerinin birincil yasa dayanağını oluşturur."
+        "kanit_notu": "1915 ve 1921 frengi mevzuatının zorunlu muayene, ihbar ve tecrit hükümlerinin birincil yasa dayanağını oluşturur.",
+        "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=Frenginin+Men+ve+Tahdidi",
+        "url_etiketi": "TBMM Arşivi"
       }
     ]
   },
@@ -175,22 +241,30 @@
       {
         "tur": "Birincil Arşiv",
         "referans": "J. Marion Sims, 'On the treatment of vesico-vaginal fistula', American Journal of the Medical Sciences, 23, 1852, 59-82; J. Marion Sims, The Story of My Life (D. Appleton & Co., 1884)",
-        "kanit_notu": "J. Marion Sims'in 1852 tarihli klinik raporunu ve 1884 anılarında anestezi olmaksızın uyguladığı ameliyatları kendi beyanıyla belgeler."
+        "kanit_notu": "J. Marion Sims'in 1852 tarihli klinik raporunu ve 1884 anılarında anestezi olmaksızın uyguladığı ameliyatları kendi beyanıyla belgeler.",
+        "url": "https://doi.org/10.1097/00000441-185201000-00004",
+        "url_etiketi": "DOI (1852)"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "Deirdre Cooper Owens, Medical Bondage: Race, Gender, and the Origins of American Gynecology (University of Georgia Press, 2017)",
-        "kanit_notu": "Anarcha, Betsey ve Lucy ile diğer köleleştirilmiş kadınların jinekoloji tarihindeki belirleyici emeğini ve rıza yokluğunu kanıtlar."
+        "kanit_notu": "Anarcha, Betsey ve Lucy ile diğer köleleştirilmiş kadınların jinekoloji tarihindeki belirleyici emeğini ve rıza yokluğunu kanıtlar.",
+        "url": "https://doi.org/10.2307/j.ctt1pwt69x",
+        "url_etiketi": "DOI"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "Harriet A. Washington, Medical Apartheid (Doubleday, 2006)",
-        "kanit_notu": "Kölelik dönemindeki tıbbi deney örüntülerini 19. yüzyıl ABD güneyindeki hastane kayıtlarıyla ilişkilendirir."
+        "kanit_notu": "Kölelik dönemindeki tıbbi deney örüntülerini 19. yüzyıl ABD güneyindeki hastane kayıtlarıyla ilişkilendirir.",
+        "url": "https://search.worldcat.org/search?q=Harriet+Washington+Medical+Apartheid",
+        "url_etiketi": "WorldCat Kaydı"
       },
       {
         "tur": "Belgesel",
         "referans": "Remembering Anarcha (Yön. Josh Carples, 2021)",
-        "kanit_notu": "Montgomery'deki Anarcha, Betsey ve Lucy anma girişimini ve toplumsal karşı-hafıza mücadelesini görsel tanıklıkla aktarır."
+        "kanit_notu": "Montgomery'deki Anarcha, Betsey ve Lucy anma girişimini ve toplumsal karşı-hafıza mücadelesini görsel tanıklıkla aktarır.",
+        "url": "https://www.imdb.com/find/?q=Remembering+Anarcha",
+        "url_etiketi": "Belgesel Kaydı"
       }
     ]
   },
@@ -219,12 +293,16 @@
       {
         "tur": "Birincil Arşiv",
         "referans": "Samuel A. Cartwright, 'Report on the Diseases and Physical Peculiarities of the Negro Race', New Orleans Medical and Surgical Journal (1851)",
-        "kanit_notu": "Kölelerin kaçış arzusunu 'drapetomani' ve çalışma reddini 'dysaesthesia aethiopica' olarak sınıflandıran 1851 tarihli birincil metni sunar."
+        "kanit_notu": "Kölelerin kaçış arzusunu 'drapetomani' ve çalışma reddini 'dysaesthesia aethiopica' olarak sınıflandıran 1851 tarihli birincil metni sunar.",
+        "url": "https://archive.org/search?query=Cartwright+Diseases+and+Physical+Peculiarities+Negro+Race+1851",
+        "url_etiketi": "Internet Archive"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "Harriet A. Washington, Medical Apartheid (2006)",
-        "kanit_notu": "Irksallaştırılmış psikiyatrik teşhislerin 19. yüzyıldan 20. yüzyıla uzanan kurumsal devamlılığını belgeler."
+        "kanit_notu": "Irksallaştırılmış psikiyatrik teşhislerin 19. yüzyıldan 20. yüzyıla uzanan kurumsal devamlılığını belgeler.",
+        "url": "https://search.worldcat.org/search?q=Harriet+Washington+Medical+Apartheid",
+        "url_etiketi": "WorldCat Kaydı"
       }
     ]
   },
@@ -253,12 +331,16 @@
       {
         "tur": "Akademik Kitap",
         "referans": "Fatih Artvinli, Delilik, Siyaset ve Toplum: Toptaşı Bimarhanesi (1873-1927) (Boğaziçi Üniversitesi Yayınevi)",
-        "kanit_notu": "1873–1927 döneminde Toptaşı Bimarhanesi'ndeki zincir çözme reformları, aşırı kalabalık, beslenme ve hekim raporlarını belgeler."
+        "kanit_notu": "1873–1927 döneminde Toptaşı Bimarhanesi'ndeki zincir çözme reformları, aşırı kalabalık, beslenme ve hekim raporlarını belgeler.",
+        "url": "https://search.worldcat.org/search?q=Fatih+Artvinli+Delilik+Siyaset+ve+Toplum+Toptasi+Bimarhanesi",
+        "url_etiketi": "WorldCat Kaydı"
       },
       {
         "tur": "Birincil Arşiv",
         "referans": "Devlet Arşivleri Başkanlığı Osmanlı Arşivi (BOA) – Dahiliye ve Şehremaneti Bimarhane kayıtları",
-        "kanit_notu": "Bimarhanedeki hasta mevcudu, bütçe, personel ve Bakırköy'e nakil sürecine dair Osmanlı Arşivi yazışmalarını sağlar."
+        "kanit_notu": "Bimarhanedeki hasta mevcudu, bütçe, personel ve Bakırköy'e nakil sürecine dair Osmanlı Arşivi yazışmalarını sağlar.",
+        "url": "https://www.devletarsivleri.gov.tr/",
+        "url_etiketi": "Devlet Arşivleri"
       }
     ]
   },
@@ -288,17 +370,68 @@
       {
         "tur": "Akademik Kitap",
         "referans": "Nuran Yıldırım, İstanbul'un Sağlık Tarihi (İstanbul 2010 AKB Yayını) ve Türkiye'de Çiçek Aşısı Üretimi (1840-1980)",
-        "kanit_notu": "1892 Telkihhâne-i Şâhâne'nin kuruluşu, yerli çiçek aşısı üretimi ve Cumhuriyet'e devredilen kurum tarihini belgeler."
+        "kanit_notu": "1892 Telkihhâne-i Şâhâne'nin kuruluşu, yerli çiçek aşısı üretimi ve Cumhuriyet'e devredilen kurum tarihini belgeler.",
+        "url": "https://search.worldcat.org/search?q=Nuran+Yildirim+Istanbulun+Saglik+Tarihi+Cicek+Asisi",
+        "url_etiketi": "WorldCat Kaydı"
       },
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "Düstur: 30 Mayıs 1885 (9 maddelik), 21 Temmuz 1894 (25 maddelik), 1904 ve 1915 Çiçek Aşısı Nizamnameleri; 1267 Sayılı Merkez Hıfzıssıhha Müessesesi Kanunu (Resmî Gazete, 27.05.1928)",
-        "kanit_notu": "30 Mayıs 1885 (9 md.) ve 21 Temmuz 1894 (25 md.) nizamnameleri arasındaki kapsam farkını ve 1928 Hıfzıssıhha Yasası'nı doğrular."
+        "kanit_notu": "30 Mayıs 1885 (9 md.) ve 21 Temmuz 1894 (25 md.) nizamnameleri arasındaki kapsam farkını ve 1928 Hıfzıssıhha Yasası'nı doğrular.",
+        "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=Hifzissihha+1267",
+        "url_etiketi": "TBMM / Düstur"
       },
       {
         "tur": "Birincil Arşiv",
         "referans": "Emanuel Timoni & Giacomo Pilarino (Philosophical Transactions, 1714-1716); Lady Mary Wortley Montagu, Turkish Embassy Letters (1717)",
-        "kanit_notu": "Osmanlı topraklarındaki çiçek aşılama pratiğinin 1714–1717 arası Londra tıp literatürüne aktarımını birincil mektuplarla kanıtlar."
+        "kanit_notu": "Osmanlı topraklarındaki çiçek aşılama pratiğinin 1714–1717 arası Londra tıp literatürüne aktarımını birincil mektuplarla kanıtlar.",
+        "url": "https://wellcomecollection.org/works?query=Emanuel+Timoni+Montagu+smallpox",
+        "url_etiketi": "Wellcome Collection"
+      }
+    ]
+  },
+  {
+    "id": "britanya-hindistani-veba-kamplari-1897",
+    "baslik": "Britanya Hindistanı: 1897 Salgın Yasası, Zorunlu Veba Kampları ve Mulkowal Faciası",
+    "donem": "1896–1905",
+    "yil_siralama": 1897,
+    "cografya": "Bombay (Mumbai), Poona (Pune) ve Pencap (Mulkowal), Britanya Hindistanı",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Irkçılık ve Sömürgecilik",
+      "Sınıf Ayrımı ve Yoksulluk"
+    ],
+    "ozet": "1896 Bombay hıyarcıklı veba salgınının ardından Britanya sömürge yönetimi 4 Şubat 1897'de olağanüstü yetkiler tanıyan Salgın Hastalıklar Yasası'nı (Epidemic Diseases Act, 1897) çıkardı. Silahlı askerlerin ev baskınları, tren istasyonlarında kamuya açık beden muayeneleri, yoksul mahallelerin yıkımı ve zorunlu veba tecrit kampları derin toplumsal öfke yarattı. Aynı dönemde Waldemar Haffkine'in yeni veba aşısı hapishanelerde ve yoksul yerleşimlerde kitlesel olarak test edilirken, 1902'de Pencap Mulkowal'da kontamine aşı şişesinden tetanos bulaşması 19 köylünün ölümüne yol açtı.",
+    "iktidar_faili_ve_mekanizma": "Britanya sömürge yönetiminin askeri karantina baskısı, ırksal/sınıfsal ayrımcılık içeren tren-ev denetimleri ve üretim kalite denetimi eksikliğiyle birleşen kolonyal aşı kampanyaları.",
+    "silinen_isimler": [
+      "1897 Poona ve Bombay veba kamplarında rızasız tecrit ve yıkımlara maruz bırakılan yoksul kent sakinleri",
+      "1902 Mulkowal aşı kontaminasyonu faciasında yaşamını yitiren 19 Pencaplı köylü"
+    ],
+    "direnis_ve_karsi_bellek": "Hint basınının (Kesari ve Bal Gangadhar Tilak) sömürgeci karantina zorbalığını ifşa etmesi, zorunlu muayenelere karşı kitlesel grev ve mahalle dayanışması; Mulkowal sonrası sömürge laboratuvarlarında sterilite ve dolum kontrol protokollerinin sıkılaştırılması.",
+    "bugunku_izi": "1897 tarihli kolonyal Salgın Hastalıklar Yasası'nın Güney Asya hukuk sistemlerinde bıraktığı tartışmalı olağanüstü hâl mirası ve salgın müdahalelerinde halkın güvenini kazanan rıza odaklı yaklaşımın önemi.",
+    "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
+    "belirsizlik_ve_sinir": "Haffkine'in 1897 Bombay aşısı sonraki dönem veba ölümlerini düşürmekte etkili bulunmuş, ancak 1902 Mulkowal tetanos kazası seri üretim/sterilite denetimi ve sömürgeci tıbbi hesap verebilirlik krizini açığa çıkarmıştır.",
+    "kaynaklar": [
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "Government of India, The Epidemic Diseases Act, 1897 (Act No. III of 1897, 4 Şubat 1897) ve Indian Plague Commission Reports (1898–1901)",
+        "kanit_notu": "1897 Yasası'nın zorunlu muayene, tecrit ve yıkım yetkilerini ile Veba Komisyonu soruşturma tutanaklarını belgeler.",
+        "url": "https://archive.org/search?query=Indian+Plague+Commission+Epidemic+Diseases+Act+1897",
+        "url_etiketi": "Internet Archive"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "David Arnold, Colonizing the Body: State Medicine and Epidemic Disease in Nineteenth-Century India (University of California Press, 1993, DOI: 10.1525/9780520913929)",
+        "kanit_notu": "Bombay ve Poona veba kamplarındaki sömürgeci beden denetimini ve yerel direniş tepkilerini arşivlerden çözümler.",
+        "url": "https://doi.org/10.1525/9780520913929",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Pratik Chakrabarti, Bacteriology in British India: Laboratory Medicine and the Tropics (University of Rochester Press, 2012)",
+        "kanit_notu": "Waldemar Haffkine'in hapishane/saha aşı testleri ile 1902 Mulkowal kontaminasyon soruşturmasını inceler.",
+        "url": "https://doi.org/10.1515/9781580467919",
+        "url_etiketi": "DOI"
       }
     ]
   },
@@ -330,17 +463,23 @@
       {
         "tur": "Akademik Kitap",
         "referans": "Guillaume Lachenal, The Lomidine Files: The Untold Story of a Medical Disaster in Colonial Africa (Johns Hopkins University Press, 2017)",
-        "kanit_notu": "1940–1950'lerde Kamerun ve Fransız Ekvator Afrikası'ndaki zorunlu Lomidine kampanyalarını ve Gribi 1954 felaketini arşivden belgeler."
+        "kanit_notu": "1940–1950'lerde Kamerun ve Fransız Ekvator Afrikası'ndaki zorunlu Lomidine kampanyalarını ve Gribi 1954 felaketini arşivden belgeler.",
+        "url": "https://doi.org/10.1353/book.56358",
+        "url_etiketi": "DOI"
       },
       {
         "tur": "Hakemli Makale",
         "referans": "Sara Lowes & Eduardo Montero, 'The Legacy of Colonial Medicine in Central Africa', American Economic Review, 111(4), 2021, 1284-1314",
-        "kanit_notu": "Zorunlu sömürge aşı/ilaç kampanyalarının sonraki kuşaklarda yarattığı kurumsal tıbbi güvensizliği ekonometrik veriyle kanıtlar."
+        "kanit_notu": "Zorunlu sömürge aşı/ilaç kampanyalarının sonraki kuşaklarda yarattığı kurumsal tıbbi güvensizliği ekonometrik veriyle kanıtlar.",
+        "url": "https://doi.org/10.1257/aer.20180284",
+        "url_etiketi": "DOI"
       },
       {
         "tur": "Birincil Arşiv",
         "referans": "Robert Koch-Institut Historical Archives (1906–1907 East Africa Sleeping Sickness Expedition); Wolfgang U. Eckart, Medizin und Kolonialimperialismus: Deutschland 1884-1945 (1997)",
-        "kanit_notu": "1906–1907 Doğu Afrika seferinde yüksek doz Atoxyl nedeniyle yaşanan kalıcı körlük vakalarını Koch Arşivi üzerinden doğrular."
+        "kanit_notu": "1906–1907 Doğu Afrika seferinde yüksek doz Atoxyl nedeniyle yaşanan kalıcı körlük vakalarını Koch Arşivi üzerinden doğrular.",
+        "url": "https://www.rki.de/EN/Content/Institute/History/history_node.html",
+        "url_etiketi": "RKI Tarih Arşivi"
       }
     ]
   },
@@ -367,12 +506,16 @@
       {
         "tur": "Akademik Kitap",
         "referans": "Yücel Yanıkdağ, Millete Deva Olmak: Osmanlı Savaş Esirleri, Tıp ve Milliyetçilik, 1914-1939 (Tarih Vakfı Yurt Yayınları; İng. ilk baskı: Healing the Nation, Edinburgh University Press, 2013)",
-        "kanit_notu": "Krasnoyarsk ve Seydibeşir kamplarındaki esir doktorların gözlemleri, salgın hastalıklar ve popüler körlük anlatısının oluşumunu inceler."
+        "kanit_notu": "Krasnoyarsk ve Seydibeşir kamplarındaki esir doktorların gözlemleri, salgın hastalıklar ve popüler körlük anlatısının oluşumunu inceler.",
+        "url": "https://search.worldcat.org/search?q=Yucel+Yanikdag+Healing+the+Nation+Ottoman+Prisoners",
+        "url_etiketi": "WorldCat Kaydı"
       },
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "TBMM Zabıt Ceridesi (1921 yılı Mısır ve Seydibeşir esirleri oturum kayıtları)",
-        "kanit_notu": "1921 TBMM oturumlarında esirlerin dönüş sağlığı, trahom salgını ve karantina banyolarına dair meclis kayıtlarını sunar."
+        "kanit_notu": "1921 TBMM oturumlarında esirlerin dönüş sağlığı, trahom salgını ve karantina banyolarına dair meclis kayıtlarını sunar.",
+        "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=Seydibesir",
+        "url_etiketi": "TBMM Zabıtları"
       }
     ]
   },
@@ -399,17 +542,23 @@
       {
         "tur": "Birincil Arşiv",
         "referans": "Tevfik Sağlam, Büyük Harpte 3. Orduda Sıhhi Hizmet (1941); Hamdi Suat, 'Über die Ergebnisse der Immunisierungsversuche gegen Typhus exanthematicus', Zeitschrift für Hygiene und Infektionskrankheiten, 82(2), 1916, 235-242",
-        "kanit_notu": "1915 Erzurum tifüs aşısı tartışmasında Dr. Hamdi Suat'ın 1916 bildirisi ile Dr. Tevfik Sağlam'ın karşı tanıklığını karşılaştırır."
+        "kanit_notu": "1915 Erzurum tifüs aşısı tartışmasında Dr. Hamdi Suat'ın 1916 bildirisi ile Dr. Tevfik Sağlam'ın karşı tanıklığını karşılaştırır.",
+        "url": "https://doi.org/10.1007/bf02174399",
+        "url_etiketi": "DOI (1916)"
       },
       {
         "tur": "Hakemli Makale",
         "referans": "Mustafa Karatepe, 'I. Dünya Savaşı Yıllarında Tifüs Aşısının Uygulanmasında Türk Hekimlerinin Rolü', Mikrobiyoloji Bülteni, 42(2), 2008, 301-313 (PMID: 18697428)",
-        "kanit_notu": "I. Dünya Savaşı Doğu Cephesi'ndeki tifüs aşılamalarının mikrobiyolojik seyrini ve hekim tutumlarını inceler (PMID: 18697428)."
+        "kanit_notu": "I. Dünya Savaşı Doğu Cephesi'ndeki tifüs aşılamalarının mikrobiyolojik seyrini ve hekim tutumlarını inceler (PMID: 18697428).",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18697428/",
+        "url_etiketi": "PubMed"
       },
       {
         "tur": "Hakemli Makale",
         "referans": "Şeref Etker, Erzurum tifüs aşısı, 1919 soruşturması ve Dr. Hamdi Suat (Aknar) üzerine Osmanlı Bilimi Araştırmaları ve Tıp Tarihi Araştırmaları makaleleri",
-        "kanit_notu": "1919 soruşturma tutanakları, mahkeme ifadeleri ve Osmanlı tıbbi araştırma etiği tartışmalarını belgeler."
+        "kanit_notu": "1919 soruşturma tutanakları, mahkeme ifadeleri ve Osmanlı tıbbi araştırma etiği tartışmalarını belgeler.",
+        "url": "https://dergipark.org.tr/tr/search?q=%C5%9Eeref+Etker+Erzurum+tif%C3%BCs&section=articles",
+        "url_etiketi": "DergiPark"
       }
     ]
   },
@@ -440,17 +589,68 @@
       {
         "tur": "Birincil Arşiv",
         "referans": "Devlet Arşivleri Başkanlığı Osmanlı Arşivi (BOA), İ.SH. (İrade-i Sıhhiye) – Dr. İrini Anna Polidi'ye İstanbul'da tababet icrası izni (1896); İstanbul Darülfünunu Tıp Fakültesi Meclis-i Müderrisin Eylül 1922 kız öğrenci kabul kararı ve Dr. Safiye Ali'nin Mayıs 1923 Tababet İcazetnamesi",
-        "kanit_notu": "İrini Anna Polidi'nin 1896 padişah izni, 1922 Darülfünun Tıp Fakültesi kadın öğrenci kararı ve Safiye Ali'nin 1923 ruhsat kaydını doğrular."
+        "kanit_notu": "İrini Anna Polidi'nin 1896 padişah izni, 1922 Darülfünun Tıp Fakültesi kadın öğrenci kararı ve Safiye Ali'nin 1923 ruhsat kaydını doğrular.",
+        "url": "https://www.devletarsivleri.gov.tr/",
+        "url_etiketi": "Devlet Arşivleri"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "Nuran Yıldırım, Türkiye'nin İlk Kadın Doktoru Safiye Ali (Tarih Vakfı Yurt Yayınları)",
-        "kanit_notu": "Dr. Safiye Ali'nin Würzburg eğitimi, Süt Damlası Bakımevi çalışmaları ve Cumhuriyet dönemi tababet mücadelesini belgeler."
+        "kanit_notu": "Dr. Safiye Ali'nin Würzburg eğitimi, Süt Damlası Bakımevi çalışmaları ve Cumhuriyet dönemi tababet mücadelesini belgeler.",
+        "url": "https://search.worldcat.org/search?q=Nuran+Yildirim+Turkiyenin+Ilk+Kadin+Doktoru+Safiye+Ali",
+        "url_etiketi": "WorldCat Kaydı"
       },
       {
         "tur": "Hakemli Makale",
         "referans": "Şeref Etker, 'Dr. Zaruhi S. Kavalcıyan, Türkiye'nin İlk Kadın Hekimi', Hekim Sözü (İstanbul Tabip Odası), Sayı 16, 2021, 33-34 ve Cumhuriyet Bilim ve Teknoloji, Sayı 1313, 18 Mayıs 2012, s. 14",
-        "kanit_notu": "Dr. Zaruhi Kavalcıyan'ın 1903 ABD mezuniyetini ve Osmanlı hukukunda bağımsız muayenehane engelleriyle karşılaşma sürecini kanıtlar."
+        "kanit_notu": "Dr. Zaruhi Kavalcıyan'ın 1903 ABD mezuniyetini ve Osmanlı hukukunda bağımsız muayenehane engelleriyle karşılaşma sürecini kanıtlar.",
+        "url": "https://dergipark.org.tr/tr/search?q=Zaruhi+Kavalc%C4%B1yan+Safiye+Ali&section=articles",
+        "url_etiketi": "DergiPark"
+      }
+    ]
+  },
+  {
+    "id": "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926",
+    "baslik": "Erken Cumhuriyet Sıtma ve Trahom Mücadelesi ile 1933 Tıp Reformu (1925–1946)",
+    "donem": "1925–1946",
+    "yil_siralama": 1926,
+    "cografya": "Adana (Çukurova), Aydın, Adıyaman, Malatya ve Ankara / İstanbul (Türkiye)",
+    "kapsam": "Türkiye / Cumhuriyet",
+    "eksenler": [
+      "Sınıf Ayrımı ve Yoksulluk",
+      "Savaş Esirleri ve Devlet Şiddeti"
+    ],
+    "ozet": "Cumhuriyet'in ilk yıllarında Anadolu nüfusunun önemli bir kısmını kıran sıtma ve trahoma karşı Sağlık Bakanı Dr. Refik Saydam öncülüğünde 1926 tarihli 839 Sayılı Sıtma Mücadelesi Kanunu çıkarıldı; ücretsiz kinin dağıtımı, gezici trahom dispanserleri ve bataklık kurutma seferberliği başlatıldı. Ancak bu halk sağlığı başarısı, kırsal halka getirilen zorunlu kan frotisi muayenesi, bedensel angarya niteliğindeki drenaj mükellefiyetleri ve cezai yaptırımlarla birlikte yürüdü. 1933 Üniversite Reformu (2252 Sayılı Kanun) ise Nazi Almanyası'ndan kaçan Philipp Schwartz, Erich Frank, Julius Hirsch ve Rudolf Nissen gibi bilim insanlarını Türkiye tıp fakültelerine ve Hıfzıssıhha'ya kazandırarak araştırma altyapısını dönüştürdü.",
+    "iktidar_faili_ve_mekanizma": "Merkezî kamu sağlığı seferberliğinin ücretsiz tedavi ve kurum inşası sağlarken köylü nüfus üzerinde zorunlu muayene ve ücretsiz drenaj çalışma mükellefiyeti kurması.",
+    "silinen_isimler": [
+      "Adana, Aydın ve Güneydoğu Anadolu köylerinde zorunlu bataklık kurutma mükellefiyetinde çalıştırılan tarım işçileri ve köylüler",
+      "Adıyaman ve Malatya trahom hastanelerinde ücretsiz sağlık hizmeti bekleyen yoksul hastalar"
+    ],
+    "direnis_ve_karsi_bellek": "Dr. Refik Saydam, Dr. Nuri Fehmi Ayberk (trahom teşkilatı) ve 1933 sonrası göçmen bilim insanlarının Türkiye'de modern halk sağlığı, mikrobiyoloji ve ücretsiz dispanser ağını kurması; taşradaki angarya şikâyetlerinin zamanla devletçi sağlık reformlarında sivil katılım tartışmalarına evrilmesi.",
+    "bugunku_izi": "Türkiye'de sıtma ve trahomun tarihsel kontrolü; halk sağlığı seferberliklerinde zorlayıcı çalışma yükümlülükleri yerine topluluk temelli bilgilendirme ve hak güvencesi ilkesinin benimsenmesi.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "Erken Cumhuriyet sıtma ve trahom seferberliği milyonlarca yurttaşı ücretsiz tedaviye kavuşturarak ölüm ve körlük oranlarını hızla düşürmüştür; tarihsel eleştiri kırsal drenaj mükellefiyetinin yük dağılımına odaklanır.",
+    "kaynaklar": [
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "839 Sayılı Sıtma Mücadelesi Kanunu (Kabul: 13.05.1926, Resmî Gazete 02.06.1926, Sayı: 387) ve 2252 Sayılı İstanbul Darülfünunu İlgası ve Yeni Üniversite Kanunu (1933)",
+        "kanit_notu": "Zorunlu sıtma taraması, kinin dağıtımı, drenaj yükümlülüğü ve 1933 Üniversite Reformu hükümlerini kanıtlar.",
+        "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=S%C4%B1tma+M%C3%BCcadelesi+Kanunu+839",
+        "url_etiketi": "TBMM Kanun Arşivi"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Kyle T. Evered & Emine Ö. Evered, 'Governing population, public health, and malaria in the early Turkish republic', Journal of Historical Geography, 37(4), 2011, 470-487 (DOI: 10.1016/j.jhg.2011.02.002)",
+        "kanit_notu": "Çukurova ve Anadolu sıtma mücadelesinin biyopolitik boyutunu, istatistiklerini ve köylü yükümlülüklerini belgeler.",
+        "url": "https://doi.org/10.1016/j.jhg.2011.02.002",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Arnold Reisman, Turkey's Modernization: Refugees from Nazism and Atatürk's Vision (New Academia Publishing, 2006)",
+        "kanit_notu": "1933 Reformu'yla Türkiye tıp fakültelerine ve Hıfzıssıhha'ya katılan göçmen bilim insanlarının katkısını belgeler.",
+        "url": "https://search.worldcat.org/search?q=Arnold+Reisman+Turkey+Modernization+Refugees+from+Nazism",
+        "url_etiketi": "WorldCat Kaydı"
       }
     ]
   },
@@ -481,17 +681,23 @@
       {
         "tur": "Akademik Kitap",
         "referans": "Henry Friedlander, The Origins of Nazi Genocide: From Euthanasia to the Final Solution (University of North Carolina Press, 1995)",
-        "kanit_notu": "Aktion T4 kapsamında engelli çocuklar ve yetişkinlere yönelik sistematik gazlama ve tıbbi öldürme merkezlerinin işleyişini belgeler."
+        "kanit_notu": "Aktion T4 kapsamında engelli çocuklar ve yetişkinlere yönelik sistematik gazlama ve tıbbi öldürme merkezlerinin işleyişini belgeler.",
+        "url": "https://search.worldcat.org/search?q=Henry+Friedlander+Origins+of+Nazi+Genocide",
+        "url_etiketi": "WorldCat Kaydı"
       },
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "Buck v. Bell, 274 U.S. 200 (1927); Swedish Government Commission Report on Sterilizations (SOU 2000:20)",
-        "kanit_notu": "ABD 1927 Buck v. Bell kararını ve İsveç resmî komisyonunun zorla kısırlaştırma bilançosunu birincil hukuk metinleriyle kanıtlar."
+        "kanit_notu": "ABD 1927 Buck v. Bell kararını ve İsveç resmî komisyonunun zorla kısırlaştırma bilançosunu birincil hukuk metinleriyle kanıtlar.",
+        "url": "https://supreme.justia.com/cases/federal/us/274/200/",
+        "url_etiketi": "ABD Yüksek Mahkeme"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "Paul Weindling, Health, Race and German Politics between National Unification and Nazism (Cambridge University Press, 1989)",
-        "kanit_notu": "Alman halk sağlığı ve öjeni hareketinin İmparatorluk döneminden Nazi rejimine evrimini arşiv üzerinden izler."
+        "kanit_notu": "Alman halk sağlığı ve öjeni hareketinin İmparatorluk döneminden Nazi rejimine evrimini arşiv üzerinden izler.",
+        "url": "https://search.worldcat.org/search?q=Paul+Weindling+Health+Race+and+German+Politics",
+        "url_etiketi": "WorldCat Kaydı"
       }
     ]
   },
@@ -518,17 +724,23 @@
       {
         "tur": "Hakemli Makale",
         "referans": "Ayça Alemdaroğlu, 'Politics of the Body and Eugenic Discourse in Early Republican Turkey', Body & Society, 11(3), 2005, 61-76",
-        "kanit_notu": "1930'lu yıllardaki Türk öjeni tartışmalarının söylemsel içeriğini ve dönemin hekim yayınlarını inceler."
+        "kanit_notu": "1930'lu yıllardaki Türk öjeni tartışmalarının söylemsel içeriğini ve dönemin hekim yayınlarını inceler.",
+        "url": "https://doi.org/10.1177/1357034x05056191",
+        "url_etiketi": "DOI"
       },
       {
         "tur": "Hakemli Makale",
         "referans": "Murat Ergin, 'Biometrics and Anthropometrics: The Twins of Turkish Modernity', Patterns of Prejudice, 42(3), 2008, 281-304",
-        "kanit_notu": "Erken Cumhuriyet'te antropometri, biyometri ve nüfus sağlığı politikalarının sınırlarını belgeler."
+        "kanit_notu": "Erken Cumhuriyet'te antropometri, biyometri ve nüfus sağlığı politikalarının sınırlarını belgeler.",
+        "url": "https://doi.org/10.1080/00313220802204038",
+        "url_etiketi": "DOI"
       },
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "1593 Sayılı Umumi Hıfzıssıhha Kanunu Md. 122-124 (1930); 3038 Sayılı Türk Ceza Kanunu Değişikliği (Haziran 1936); 1930'lar Millî Türk Tıp Kongreleri",
-        "kanit_notu": "1593 sayılı Umumi Hıfzıssıhha Kanunu'nun evlilik öncesi muayene hükümlerini ve 1936 TCK kısırlaştırma yasağını doğrular."
+        "kanit_notu": "1593 sayılı Umumi Hıfzıssıhha Kanunu'nun evlilik öncesi muayene hükümlerini ve 1936 TCK kısırlaştırma yasağını doğrular.",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1593&MevzuatTur=1&MevzuatTertip=3",
+        "url_etiketi": "Resmî Mevzuat"
       }
     ]
   },
@@ -557,22 +769,30 @@
       {
         "tur": "Hakemli Makale",
         "referans": "Peter R. Donald, Stefan H. E. Kaufmann et al., 'Pathogenesis of tuberculosis: the 1930 Lübeck disaster revisited', European Respiratory Review, 31(164), 2022, 220046 (PMID: 35768132)",
-        "kanit_notu": "1930 Lübeck BCG faciasında tarihsel 72 ölüm sayımı ile 2022 patoloji incelemesindeki 67 doğrudan TB ölümünü ayırt eder (PMID: 35768132)."
+        "kanit_notu": "1930 Lübeck BCG faciasında tarihsel 72 ölüm sayımı ile 2022 patoloji incelemesindeki 67 doğrudan TB ölümünü ayırt eder (PMID: 35768132).",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35768132/",
+        "url_etiketi": "PubMed"
       },
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "Prussian Directive (1900); Reich Ministry of the Interior Richtlinien (28 Şubat 1931); Federal Food, Drug, and Cosmetic Act of 1938 (Public Law 75-717)",
-        "kanit_notu": "1900 Prusya, 1931 Reich Richtlinien ve 1938 ABD FD&C ilaç güvenliği yasasının yürürlük hükümlerini belgeler."
+        "kanit_notu": "1900 Prusya, 1931 Reich Richtlinien ve 1938 ABD FD&C ilaç güvenliği yasasının yürürlük hükümlerini belgeler.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8973235/",
+        "url_etiketi": "PubMed (1900/1931)"
       },
       {
         "tur": "Birincil Arşiv",
         "referans": "Carol Ballentine, 'Taste of Raspberries, Taste of Death: The 1937 Elixir Sulfanilamide Incident', FDA Consumer Magazine / FDA History Archives (1981)",
-        "kanit_notu": "1937 Elixir Sulfanilamide zehirlenmesindeki 105 ölümü ve dietilen glikol incelemelerini FDA arşivinden aktarır."
+        "kanit_notu": "1937 Elixir Sulfanilamide zehirlenmesindeki 105 ölümü ve dietilen glikol incelemelerini FDA arşivinden aktarır.",
+        "url": "https://www.fda.gov/files/about%20fda/published/The-Sulfanilamide-Disaster.pdf",
+        "url_etiketi": "FDA Resmî PDF"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "Christian Bonah, Etienne Lepicard & Volker Roelcke (eds.), La tragédie de Lübeck: vaccination, expérimentation humaine et éthique médicale (2007); Paul Weindling, Health, Race and German Politics between National Unification and Nazism, 1870-1945 (Cambridge University Press, 1989)",
-        "kanit_notu": "Lübeck mahkemesi ve 1931 Alman araştırma etiği mevzuatının oluşum bağlamını karşılaştırmalı tarih literatürüyle sunar."
+        "kanit_notu": "Lübeck mahkemesi ve 1931 Alman araştırma etiği mevzuatının oluşum bağlamını karşılaştırmalı tarih literatürüyle sunar.",
+        "url": "https://search.worldcat.org/search?q=Christian+Bonah+tragedie+de+Lubeck+vaccination",
+        "url_etiketi": "WorldCat Kaydı"
       }
     ]
   },
@@ -602,17 +822,23 @@
       {
         "tur": "Akademik Kitap",
         "referans": "James H. Jones, Bad Blood: The Tuskegee Syphilis Experiment (Free Press, 1981 / 1993)",
-        "kanit_notu": "Macon County'de 600'e yakın Siyah erkeğin (399 frengili, 201 kontrol) 40 yıl boyunca tedavisiz bırakılmasını federal arşivden belgeler."
+        "kanit_notu": "Macon County'de 600'e yakın Siyah erkeğin (399 frengili, 201 kontrol) 40 yıl boyunca tedavisiz bırakılmasını federal arşivden belgeler.",
+        "url": "https://search.worldcat.org/search?q=James+Jones+Bad+Blood+Tuskegee+Syphilis",
+        "url_etiketi": "WorldCat Kaydı"
       },
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "The Belmont Report (National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research, 1979)",
-        "kanit_notu": "Tuskegee ifşasının ardından klinik araştırma etiğini üç bağlayıcı ilkeye oturtan 1979 Belmont Raporu'nu sunar."
+        "kanit_notu": "Tuskegee ifşasının ardından klinik araştırma etiğini üç bağlayıcı ilkeye oturtan 1979 Belmont Raporu'nu sunar.",
+        "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html",
+        "url_etiketi": "HHS / Belmont"
       },
       {
         "tur": "Belgesel",
         "referans": "The Deadly Deception (PBS / NOVA, 1993)",
-        "kanit_notu": "Hayatta kalan deneklerin ve hemşire Eunice Rivers etrafındaki kurumsal yapının birincil görsel/sözlü tanıklıklarını içerir."
+        "kanit_notu": "Hayatta kalan deneklerin ve hemşire Eunice Rivers etrafındaki kurumsal yapının birincil görsel/sözlü tanıklıklarını içerir.",
+        "url": "https://www.imdb.com/find/?q=The+Deadly+Deception+NOVA+1993",
+        "url_etiketi": "Belgesel Kaydı"
       }
     ]
   },
@@ -643,17 +869,23 @@
       {
         "tur": "Akademik Kitap",
         "referans": "Mical Raz, The Lobotomy Letters: The Making of American Psychosurgery (University of Rochester Press, 2013); Jack El-Hai, The Lobotomist (Wiley, 2005)",
-        "kanit_notu": "Walter Freeman'ın buz kıracağı lobotomileri ile Rosemary Kennedy vakasındaki rıza dışı müdahale sürecini mektuplar üzerinden belgeler."
+        "kanit_notu": "Walter Freeman'ın buz kıracağı lobotomileri ile Rosemary Kennedy vakasındaki rıza dışı müdahale sürecini mektuplar üzerinden belgeler.",
+        "url": "https://search.worldcat.org/search?q=Mical+Raz+The+Lobotomy+Letters",
+        "url_etiketi": "WorldCat Kaydı"
       },
       {
         "tur": "Hakemli Makale",
         "referans": "Bo Krasse, 'The Vipeholm Dental Caries Study: Recollections and Reflections 50 Years Later', Journal of Dental Research, 80(9), 2001, 1785-1788",
-        "kanit_notu": "1945–1955 arası İsveç Vipeholm Hastanesi'nde zihinsel engelli hastalara yürütülen rızasız şeker-diş çürüğü çalışmasını inceler."
+        "kanit_notu": "1945–1955 arası İsveç Vipeholm Hastanesi'nde zihinsel engelli hastalara yürütülen rızasız şeker-diş çürüğü çalışmasını inceler.",
+        "url": "https://doi.org/10.1177/00220345010800090201",
+        "url_etiketi": "DOI"
       },
       {
         "tur": "Birincil Arşiv",
         "referans": "The Nobel Prize in Physiology or Medicine 1949 (António Egas Moniz) Archive",
-        "kanit_notu": "1949 Nobel Tıp Ödülü'nün prefrontal lökotomi gerekçesiyle António Egas Moniz'e verilişine dair resmî arşiv kaydını sunar."
+        "kanit_notu": "1949 Nobel Tıp Ödülü'nün prefrontal lökotomi gerekçesiyle António Egas Moniz'e verilişine dair resmî arşiv kaydını sunar.",
+        "url": "https://www.nobelprize.org/prizes/medicine/1949/moniz/facts/",
+        "url_etiketi": "Nobel Arşivi"
       }
     ]
   },
@@ -684,17 +916,23 @@
       {
         "tur": "Birincil Arşiv",
         "referans": "Harvard Law School Nuremberg Trials Project – Medical Case (United States v. Karl Brandt et al., 1946-1947)",
-        "kanit_notu": "Ravensbrück kampında 74 Polonyalı kadına uygulanan kemik/gazlı gangren deneylerinin 1946–1947 Doktorlar Davası delillerini ve Nürnberg Kodu'nu sunar."
+        "kanit_notu": "Ravensbrück kampında 74 Polonyalı kadına uygulanan kemik/gazlı gangren deneylerinin 1946–1947 Doktorlar Davası delillerini ve Nürnberg Kodu'nu sunar.",
+        "url": "https://nuremberg.law.harvard.edu/",
+        "url_etiketi": "Harvard Nuremberg"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "Paul Weindling, Victims and Survivors of Nazi Human Experiments (Bloomsbury, 2014)",
-        "kanit_notu": "Nazi toplama kampı kurbanlarının biyografilerini, sağ kalan sayılarını ve savaş sonrası tazminat arşivlerini doğrular."
+        "kanit_notu": "Nazi toplama kampı kurbanlarının biyografilerini, sağ kalan sayılarını ve savaş sonrası tazminat arşivlerini doğrular.",
+        "url": "https://search.worldcat.org/search?q=Paul+Weindling+Victims+and+Survivors+of+Nazi+Human+Experiments",
+        "url_etiketi": "WorldCat Kaydı"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "Sheldon H. Harris, Factories of Death: Japanese Biological Warfare, 1932-1945, and the American Cover-Up (Routledge, 1994 / 2002)",
-        "kanit_notu": "Harbin/Pingfang Birim 731 biyolojik silah ve dondurma deneylerini ve veriler karşılığı verilen ABD dokunulmazlık anlaşmasını belgeler."
+        "kanit_notu": "Harbin/Pingfang Birim 731 biyolojik silah ve dondurma deneylerini ve veriler karşılığı verilen ABD dokunulmazlık anlaşmasını belgeler.",
+        "url": "https://search.worldcat.org/search?q=Sheldon+Harris+Factories+of+Death",
+        "url_etiketi": "WorldCat Kaydı"
       }
     ]
   },
@@ -723,12 +961,16 @@
       {
         "tur": "Hakemli Makale",
         "referans": "Ian Mosby, 'Administering Colonial Science: Nutrition Research and Human Biomedical Experimentation in Aboriginal Communities and Residential Schools, 1942-1952', Histoire sociale / Social History, 46(91), 2013, 145-172",
-        "kanit_notu": "1942–1952 arasında Kanada yatılı okullarında açlık/eksik beslenmenin kasıtlı kontrol grubu olarak kullanıldığını federal arşivden ortaya çıkarır."
+        "kanit_notu": "1942–1952 arasında Kanada yatılı okullarında açlık/eksik beslenmenin kasıtlı kontrol grubu olarak kullanıldığını federal arşivden ortaya çıkarır.",
+        "url": "https://doi.org/10.1353/his.2013.0015",
+        "url_etiketi": "DOI"
       },
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "Truth and Reconciliation Commission of Canada (TRC), Final Report: Honouring the Truth, Reconciling for the Future (2015)",
-        "kanit_notu": "Kanada Hakikat ve Uzlaşma Komisyonu'nun yatılı okul beslenme deneyleri ve yerli çocuk ölümleri hakkındaki resmî tespitlerini sunar."
+        "kanit_notu": "Kanada Hakikat ve Uzlaşma Komisyonu'nun yatılı okul beslenme deneyleri ve yerli çocuk ölümleri hakkındaki resmî tespitlerini sunar.",
+        "url": "https://nctr.ca/records/reports/",
+        "url_etiketi": "Kanada TRC Arşivi"
       }
     ]
   },
@@ -760,12 +1002,16 @@
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "Advisory Committee on Human Radiation Experiments (ACHRE), Final Report (U.S. Government Printing Office, 1995)",
-        "kanit_notu": "1995 ACHRE komisyonunun Fernald (radyoaktif yulaf ezmesi), Vanderbilt (radyoaktif demir) ve plütonyum enjeksiyonu raporlarını belgeler."
+        "kanit_notu": "1995 ACHRE komisyonunun Fernald (radyoaktif yulaf ezmesi), Vanderbilt (radyoaktif demir) ve plütonyum enjeksiyonu raporlarını belgeler.",
+        "url": "https://bioethicsarchive.georgetown.edu/achre/",
+        "url_etiketi": "ACHRE Resmî Arşiv"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "Eileen Welsome, The Plutonium Files: America's Secret Medical Experiments in the Cold War (Dial Press, 1999)",
-        "kanit_notu": "Soğuk Savaş döneminde hasta ve mahkûmlara bilgisi dışında enjekte edilen radyoizotoplara ilişkin kimlik ve hastane kayıtlarını aktarır."
+        "kanit_notu": "Soğuk Savaş döneminde hasta ve mahkûmlara bilgisi dışında enjekte edilen radyoizotoplara ilişkin kimlik ve hastane kayıtlarını aktarır.",
+        "url": "https://search.worldcat.org/search?q=Eileen+Welsome+The+Plutonium+Files",
+        "url_etiketi": "WorldCat Kaydı"
       }
     ]
   },
@@ -794,12 +1040,16 @@
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "Presidential Commission for the Study of Bioethical Issues (PCSBI), 'Ethically Impossible': STD Research in Guatemala from 1946 to 1948 (2011)",
-        "kanit_notu": "2011 Beyaz Saray Biyoetik Komisyonu raporundaki 1.300'den fazla kasıtlı CYBE bulaştırma kayıtlarını ve 83 ölümü birincil defterlerden kanıtlar."
+        "kanit_notu": "2011 Beyaz Saray Biyoetik Komisyonu raporundaki 1.300'den fazla kasıtlı CYBE bulaştırma kayıtlarını ve 83 ölümü birincil defterlerden kanıtlar.",
+        "url": "https://bioethicsarchive.georgetown.edu/pcsbi/",
+        "url_etiketi": "PCSBI Resmî Rapor"
       },
       {
         "tur": "Hakemli Makale",
         "referans": "Susan M. Reverby, 'Normal Exposure and Inoculation Syphilis: A PHS Tuskegee Doctor in Guatemala, 1946-1948', Journal of Policy History, 23(1), 2011",
-        "kanit_notu": "Dr. John Cutler arşiv belgelerinin 2010'da ortaya çıkarılış sürecini ve ABD resmî özrüne giden akademik incelemeyi belgeler."
+        "kanit_notu": "Dr. John Cutler arşiv belgelerinin 2010'da ortaya çıkarılış sürecini ve ABD resmî özrüne giden akademik incelemeyi belgeler.",
+        "url": "https://doi.org/10.1017/s0898030610000291",
+        "url_etiketi": "DOI"
       }
     ]
   },
@@ -829,22 +1079,30 @@
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "G. O. Gey, W. D. Coffman & M. T. Kubicek, 'Tissue culture studies of the proliferative capacity of cervical carcinoma and normal epithelium', Cancer Research, 12, 1952, 264-265; NIH–Lacks Ailesi HeLa Genom Veri Kullanım Anlaşması (7 Ağustos 2013); ABD Senatosu Tekel Alt Komitesi (Nelson Pill Hearings), Oral Contraceptives (1970)",
-        "kanit_notu": "1952 ilk HeLa yayını, 2013 NIH–Lacks genom anlaşması ve 1970 Nelson Hap Oturumları birincil metinlerini doğrular."
+        "kanit_notu": "1952 ilk HeLa yayını, 2013 NIH–Lacks genom anlaşması ve 1970 Nelson Hap Oturumları birincil metinlerini doğrular.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23925224/",
+        "url_etiketi": "PubMed (NIH Anlaşması)"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "Rebecca Skloot, The Immortal Life of Henrietta Lacks (Crown, 2010; Türkçe: Henrietta Lacks'ın Ölümsüz Hayatı)",
-        "kanit_notu": "Henrietta Lacks'in rızasız biyopsisi ve HeLa hücre hattının ailesinden habersiz küresel ticarileşme sürecini belgeler."
+        "kanit_notu": "Henrietta Lacks'in rızasız biyopsisi ve HeLa hücre hattının ailesinden habersiz küresel ticarileşme sürecini belgeler.",
+        "url": "https://search.worldcat.org/search?q=Rebecca+Skloot+Immortal+Life+of+Henrietta+Lacks",
+        "url_etiketi": "WorldCat Kaydı"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "Laura Briggs, Reproducing Empire: Race, Sex, Science, and U.S. Imperialism in Puerto Rico (University of California Press, 2002); Lara Marks, Sexual Chemistry: A History of the Contraceptive Pill (Yale University Press, 2001)",
-        "kanit_notu": "1956 Río Piedras (Porto Riko) Enovid denemelerinde düşük gelirli kadınlarda yan etki risklerinin gizlenişini belgeler."
+        "kanit_notu": "1956 Río Piedras (Porto Riko) Enovid denemelerinde düşük gelirli kadınlarda yan etki risklerinin gizlenişini belgeler.",
+        "url": "https://search.worldcat.org/search?q=Laura+Briggs+Reproducing+Empire+Puerto+Rico",
+        "url_etiketi": "WorldCat Kaydı"
       },
       {
         "tur": "Belgesel",
         "referans": "The Way of All Flesh (BBC, Yön. Adam Curtis, 1997)",
-        "kanit_notu": "Lacks ailesinin bilimsel tanıklıklarına ve HeLa mirasının görsel arşivine yer verir."
+        "kanit_notu": "Lacks ailesinin bilimsel tanıklıklarına ve HeLa mirasının görsel arşivine yer verir.",
+        "url": "https://www.imdb.com/find/?q=The+Way+of+All+Flesh+1997+Adam+Curtis",
+        "url_etiketi": "Belgesel Kaydı"
       }
     ]
   },
@@ -874,12 +1132,16 @@
       {
         "tur": "Akademik Kitap",
         "referans": "Allen M. Hornblum, Acres of Skin: Human Experiments at Holmesburg Prison (Routledge, 1998)",
-        "kanit_notu": "1951–1974 arası Holmesburg Hapishanesi'nde Albert Kligman yönetiminde yürütülen dioksin, izotop ve kozmetik deri deneylerini belgeler."
+        "kanit_notu": "1951–1974 arası Holmesburg Hapishanesi'nde Albert Kligman yönetiminde yürütülen dioksin, izotop ve kozmetik deri deneylerini belgeler.",
+        "url": "https://search.worldcat.org/search?q=Allen+Hornblum+Acres+of+Skin+Holmesburg",
+        "url_etiketi": "WorldCat Kaydı"
       },
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "U.S. Department of Health, Education, and Welfare, 45 CFR 46 Subpart C: Additional Protections Pertaining to Biomedical and Behavioral Research Involving Prisoners as Subjects (1978)",
-        "kanit_notu": "Mahkûmlar üzerinde ticari/faz dışı araştırmaları kısıtlayan 1978 ABD 45 CFR 46 Subpart C yönetmeliğini sağlar."
+        "kanit_notu": "Mahkûmlar üzerinde ticari/faz dışı araştırmaları kısıtlayan 1978 ABD 45 CFR 46 Subpart C yönetmeliğini sağlar.",
+        "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-46/subpart-C",
+        "url_etiketi": "ABD Federal Mevzuat"
       }
     ]
   },
@@ -908,22 +1170,30 @@
       {
         "tur": "Hakemli Makale",
         "referans": "W. J. Dieckmann et al., American Journal of Obstetrics and Gynecology, 66(5), 1953; A. L. Herbst, H. Ulfelder & D. C. Poskanzer, 'Adenocarcinoma of the Vagina: Association of Maternal Stilbestrol Therapy with Tumor Appearance in Young Women', NEJM, 284(16), 1971, 878-881",
-        "kanit_notu": "DES'in 1953'te düşük önlemede etkisiz bulunduğunu (Dieckmann) ve 1971'de kız çocuklarında nadir vajinal kanser yaptığını (Herbst) kanıtlar."
+        "kanit_notu": "DES'in 1953'te düşük önlemede etkisiz bulunduğunu (Dieckmann) ve 1971'de kız çocuklarında nadir vajinal kanser yaptığını (Herbst) kanıtlar.",
+        "url": "https://doi.org/10.1056/NEJM197104222841604",
+        "url_etiketi": "DOI (NEJM 1971)"
       },
       {
         "tur": "Hakemli Makale",
         "referans": "Howard J. Tatum, Frederick H. Schmidt, D. Phillips, M. McCarty & William M. O'Leary, 'The Dalkon Shield controversy: structural and bacteriological studies of IUD tails', JAMA, 231(7), 1975, 711-717 (PMID: 1172860)",
-        "kanit_notu": "Dalkon Shield'ın çok lifli naylon ipinin kılcal etkiyle bakteri geçişine yol açma mekanizmasını inceler (PMID: 1172860)."
+        "kanit_notu": "Dalkon Shield'ın çok lifli naylon ipinin kılcal etkiyle bakteri geçişine yol açma mekanizmasını inceler (PMID: 1172860).",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1172860/",
+        "url_etiketi": "PubMed"
       },
       {
         "tur": "Birincil Arşiv",
         "referans": "Centers for Disease Control (CDC), 'Current Trends: Elevated Risk of Pelvic Inflammatory Disease among Women Using the Dalkon Shield', MMWR Morb Mortal Wkly Rep, 32(17), 1983, 221-222",
-        "kanit_notu": "Dalkon Shield kullanıcılarında diğer RİA'lara kıyasla beş kat yüksek pelvik inflamatuvar hastalık riskini epidemiyolojik olarak belgeler."
+        "kanit_notu": "Dalkon Shield kullanıcılarında diğer RİA'lara kıyasla beş kat yüksek pelvik inflamatuvar hastalık riskini epidemiyolojik olarak belgeler.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6405160/",
+        "url_etiketi": "PubMed (CDC MMWR)"
       },
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "Medical Device Amendments of 1976 (Public Law 94-295), U.S. FDA History Archives",
-        "kanit_notu": "Kalp pili krizleri ve 1975 Dalkon Shield Kongre oturumları sonrası tıbbi cihaz ön onayını getiren 1976 Yasası'nı doğrular."
+        "kanit_notu": "Kalp pili krizleri ve 1975 Dalkon Shield Kongre oturumları sonrası tıbbi cihaz ön onayını getiren 1976 Yasası'nı doğrular.",
+        "url": "https://www.congress.gov/bill/94th-congress/house-bill/11124",
+        "url_etiketi": "ABD Kongre Yasası"
       }
     ]
   },
@@ -951,17 +1221,23 @@
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "New York State Association for Retarded Children v. Carey (Willowbrook Uzlaşma Kararı), 393 F. Supp. 715 (E.D.N.Y. 1975); Saul Krugman, Joan P. Giles & Jack Hammond, 'Infectious hepatitis: evidence for two distinctive clinical, epidemiological, and immunological types of infection', JAMA, 200(5), 1967, 365-373",
-        "kanit_notu": "1975 Willowbrook federal uzlaşma mahkeme kararını ve Saul Krugman'ın 1967 JAMA hepatit deney raporunu birincil kaynak olarak sunar."
+        "kanit_notu": "1975 Willowbrook federal uzlaşma mahkeme kararını ve Saul Krugman'ın 1967 JAMA hepatit deney raporunu birincil kaynak olarak sunar.",
+        "url": "https://doi.org/10.1001/jama.1967.03120180053006",
+        "url_etiketi": "DOI (JAMA 1967)"
       },
       {
         "tur": "Hakemli Makale",
         "referans": "Henry K. Beecher, 'Ethics and Clinical Research', New England Journal of Medicine, 274(24), 1966, 1354-1360",
-        "kanit_notu": "Henry Beecher'ın 1966'da NEJM'de rızasız 22 akademik çalışmayı (Willowbrook dahil) ifşa ederek etik kurul zorunluluğunu tetiklemesini kanıtlar."
+        "kanit_notu": "Henry Beecher'ın 1966'da NEJM'de rızasız 22 akademik çalışmayı (Willowbrook dahil) ifşa ederek etik kurul zorunluluğunu tetiklemesini kanıtlar.",
+        "url": "https://doi.org/10.1056/nejm196606162742405",
+        "url_etiketi": "DOI (NEJM 1966)"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "David J. Rothman & Sheila M. Rothman, The Willowbrook Wars (Harper & Row, 1984)",
-        "kanit_notu": "Willowbrook Devlet Okulu'ndaki kurumsal ihmal, aile davaları ve engelli hakları hareketinin doğuşunu arşivler."
+        "kanit_notu": "Willowbrook Devlet Okulu'ndaki kurumsal ihmal, aile davaları ve engelli hakları hareketinin doğuşunu arşivler.",
+        "url": "https://search.worldcat.org/search?q=Rothman+The+Willowbrook+Wars",
+        "url_etiketi": "WorldCat Kaydı"
       }
     ]
   },
@@ -989,12 +1265,61 @@
       {
         "tur": "Birincil Arşiv",
         "referans": "U.S. FDA History Archives – Frances Oldham Kelsey and the Kefauver-Harris Drug Amendments of 1962",
-        "kanit_notu": "FDA inceleme görevlisi Dr. Frances Kelsey'nin 1960–1962 yazışmalarını ve 1962 Kefauver-Harris ilaç etkinlik/onam değişikliğini belgeler."
+        "kanit_notu": "FDA inceleme görevlisi Dr. Frances Kelsey'nin 1960–1962 yazışmalarını ve 1962 Kefauver-Harris ilaç etkinlik/onam değişikliğini belgeler.",
+        "url": "https://catalog.archives.gov/search?q=Frances+Oldham+Kelsey+thalidomide",
+        "url_etiketi": "ABD Ulusal Arşivi"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "Trent Stephens & Rock Brynner, Dark Remedy: The Impact of Thalidomide and Its Revival as a Vital Medicine (Perseus, 2001)",
-        "kanit_notu": "Talidomidin Avrupa ve dünya genelinde yol açtığı fokomeli krizini ve üreticinin güvenlik verilerini gizleyişini belgeler."
+        "kanit_notu": "Talidomidin Avrupa ve dünya genelinde yol açtığı fokomeli krizini ve üreticinin güvenlik verilerini gizleyişini belgeler.",
+        "url": "https://search.worldcat.org/search?q=Trent+Stephens+Rock+Brynner+Dark+Remedy+Thalidomide",
+        "url_etiketi": "WorldCat Kaydı"
+      }
+    ]
+  },
+  {
+    "id": "sovyet-cezalandirici-psikiyatrisi-1960",
+    "baslik": "Sovyetler Birliği'nde Cezalandırıcı Psikiyatri: 'Ağır Seyirli Şizofreni' ve Dr. Gluzman'ın İtirazı",
+    "donem": "1960–1989",
+    "yil_siralama": 1960,
+    "cografya": "Moskova (Serbsky Enstitüsü), Leningrad ve Kiev, SSCB",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Savaş Esirleri ve Devlet Şiddeti",
+      "Engellilik ve Öjeni"
+    ],
+    "ozet": "1960'lardan 1980'lerin sonuna dek Sovyetler Birliği'nde devlet muhalifleri, insan hakları savunucuları ve inanç grupları yargısal güvencelerden kaçınılarak psikiyatrik hastanelere (psikhushka) kapatıldı. Moskova Serbsky Enstitüsü Direktörü Andrei Snezhnevsky'nin tanımladığı belirsiz 'ağır seyirli şizofreni' (vyalotekushchaya shizofreniya) teşhisi altında 'reform takıntısı' veya 'toplum dışı muhalefet' akıl hastalığı sayılarak Vladimir Bukovsky, Natalya Gorbanevskaya ve Leonid Plyushch gibi isimlere yüksek doz haloperidol ve ağrılı sülfazin enjeksiyonları uygulandı.",
+    "iktidar_faili_ve_mekanizma": "KGB ve İçişleri Bakanlığı kontrolündeki özel psikiyatri hastaneleri; siyasi muhalefeti tanı kategorisiyle damgalayarak süresiz kapatma ve farmakolojik işkenceye maruz bırakma.",
+    "silinen_isimler": [
+      "Özel psikiyatri hastanelerinde kimyasal kapatılmaya uğrayan yüzlerce Sovyet yurttaşlık hakları savunucusu ve sıradan yurttaş",
+      "Tanı dosyaları devlet sırrı ilan edilerek adli savunma hakkı elinden alınan hastalar"
+    ],
+    "direnis_ve_karsi_bellek": "Genç Ukraynalı psikiyatr Dr. Semyon Gluzman'ın 1971'de General Pyotr Grigorenko'nun zorla yatırılmasına karşı bilimsel karşı-rapor yazması (ve bu nedenle 10 yıl kamp/sürgün cezasına çarptırılması), Bukovsky'nin psikiyatrik raporları Batı'ya kaçırması, 1977 Dünya Psikiyatri Birliği (WPA) Hawaii Bildirgesi ve 1983'te SSCB'nin WPA'dan çekilmek zorunda kalması.",
+    "bugunku_izi": "Dünya Psikiyatri Birliği Madrid Bildirgesi ve tıbbi teşhislerin hiçbir siyasi, ideolojik veya dinsel muhalefeti bastırmak amacıyla kullanılamayacağına dair bağlayıcı uluslararası biyoetik normu.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "Sovyet psikiyatrik arşivlerinin bir bölümü hâlâ tam açık değildir; hakemli tarihçiler resmî özel hastane kayıtlarıyla doğrulanan siyasi yatışların binlerce vakayı kapsadığını belgeler.",
+    "kaynaklar": [
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Robert van Voren, 'Political abuse of psychiatry—an historical overview', Schizophrenia Bulletin, 36(1), 2010, 33-35 (PMID: 19892821)",
+        "kanit_notu": "Sovyet ceza psikiyatrisinin ölçeğini, Snezhnevsky modelini ve 1977–1989 WPA reform sürecini özetler (PMID: 19892821).",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19892821/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Sidney Bloch & Peter Reddaway, Russia's Political Hospitals: The Abuse of Psychiatry in the Soviet Union (Victor Gollancz, 1977)",
+        "kanit_notu": "Serbsky Enstitüsü adli raporlarını, haloperidol/sülfazin uygulamalarını ve Vladimir Bukovsky ile Dr. Gluzman vakalarını belgeler.",
+        "url": "https://search.worldcat.org/search?q=Bloch+Reddaway+Russias+Political+Hospitals",
+        "url_etiketi": "WorldCat Kaydı"
+      },
+      {
+        "tur": "Birincil Arşiv",
+        "referans": "Vladimir Bukovsky & Semyon Gluzman, 'A Manual on Psychiatry for Dissidents' (Samizdat, 1975); World Psychiatric Association, Declaration of Hawaii (1977)",
+        "kanit_notu": "Dr. Gluzman'ın muhaliflere klinik sorguda kendilerini savunma rehberini ve 1977 WPA etik yasağını sunar.",
+        "url": "https://www.wpanet.org/current-madrid-declaration",
+        "url_etiketi": "WPA Etik Arşivi"
       }
     ]
   },
@@ -1022,12 +1347,16 @@
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "224 Sayılı Sağlık Hizmetlerinin Sosyalleştirilmesi Hakkında Kanun (Kabul: 05.01.1961, Resmî Gazete 12.01.1961, Sayı: 10705)",
-        "kanit_notu": "Sağlık ocağı modelini, koruyucu-tedavi edici bütünlüğü ve hak temelli kamusal hizmeti tanımlayan 224 Sayılı Kanun metnini sunar."
+        "kanit_notu": "Sağlık ocağı modelini, koruyucu-tedavi edici bütünlüğü ve hak temelli kamusal hizmeti tanımlayan 224 Sayılı Kanun metnini sunar.",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=224&MevzuatTur=1&MevzuatTertip=4",
+        "url_etiketi": "Resmî Mevzuat"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "Nusret H. Fişek, Halk Sağlığına Giriş (Hacettepe Üniversitesi – DSÖ Hizmet Araştırma Merkezi Yayını, 1983); TTB Nusret Fişek Halk Sağlığı Arşivi",
-        "kanit_notu": "Muş pilot bölgesinden başlayarak Anadolu kırsalında yürütülen sosyalleştirme uygulamasını ve Dr. Nusret Fişek'in kuramını belgeler."
+        "kanit_notu": "Muş pilot bölgesinden başlayarak Anadolu kırsalında yürütülen sosyalleştirme uygulamasını ve Dr. Nusret Fişek'in kuramını belgeler.",
+        "url": "https://www.ttb.org.tr/eweb/fisek/",
+        "url_etiketi": "TTB Fişek Arşivi"
       }
     ]
   },
@@ -1055,17 +1384,23 @@
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "Matter of Hyman v. Jewish Chronic Disease Hospital, 15 N.Y.2d 317 (N.Y. Ct. App. 1965); Board of Regents of the State of New York Discipline Record (1966)",
-        "kanit_notu": "New York Temyiz Mahkemesi'nin 1965 Hyman kararını ve Chester Southam'a verilen 1966 mesleki disiplin cezasını kanıtlar."
+        "kanit_notu": "New York Temyiz Mahkemesi'nin 1965 Hyman kararını ve Chester Southam'a verilen 1966 mesleki disiplin cezasını kanıtlar.",
+        "url": "https://law.justia.com/cases/new-york/court-of-appeals/1965/15-n-y-2d-317-0.html",
+        "url_etiketi": "NY Temyiz Kararı"
       },
       {
         "tur": "Hakemli Makale",
         "referans": "Elinor Langer, 'Human Experimentation: Cancer Studies at Sloan-Kettering Stir Public Debate on Medical Ethics', Science, 143(3606), 1964, 551-553",
-        "kanit_notu": "Brooklyn'deki kronik hasta yaşlılara 'deri testi' adı altında canlı HeLa kanser hücresi enjekte edilmesinin 1964 Science ifşasını sunar."
+        "kanit_notu": "Brooklyn'deki kronik hasta yaşlılara 'deri testi' adı altında canlı HeLa kanser hücresi enjekte edilmesinin 1964 Science ifşasını sunar.",
+        "url": "https://doi.org/10.1126/science.143.3606.551",
+        "url_etiketi": "DOI (Science 1964)"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "Jay Katz, Experimentation with Human Beings (Russell Sage Foundation, 1972)",
-        "kanit_notu": "JCDH davasının ABD federal aydınlatılmış onam yönetmeliklerini (1966 USPHS politikası) doğurma sürecini çözümler."
+        "kanit_notu": "JCDH davasının ABD federal aydınlatılmış onam yönetmeliklerini (1966 USPHS politikası) doğurma sürecini çözümler.",
+        "url": "https://search.worldcat.org/search?q=Jay+Katz+Experimentation+with+Human+Beings+1972",
+        "url_etiketi": "WorldCat Kaydı"
       }
     ]
   },
@@ -1094,12 +1429,16 @@
       {
         "tur": "Hakemli Makale",
         "referans": "Milton Diamond & H. Keith Sigmundson, 'Sex Reassignment at Birth: Long-term Review and Clinical Implications', Archives of Pediatrics and Adolescent Medicine, 151(3), 1997, 298-304",
-        "kanit_notu": "David Reimer ('John/Joan') vakasının klinik başarısızlığını ortaya koyarak bebeklerde normalleştirme cerrahilerini sorgulayan 1997 çalışmasını sunar."
+        "kanit_notu": "David Reimer ('John/Joan') vakasının klinik başarısızlığını ortaya koyarak bebeklerde normalleştirme cerrahilerini sorgulayan 1997 çalışmasını sunar.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9080940/",
+        "url_etiketi": "PubMed"
       },
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "Malta Gender Identity, Gender Expression and Sex Characteristics Act (2015); UN OHCHR & Council of Europe Human Rights Reports on Intersex People",
-        "kanit_notu": "Çocuklarda rızasız interseks cerrahilerini yasaklayan ilk ulusal yasa olan 2015 Malta Yasası'nı ve BM/AK insan hakları raporlarını sunar."
+        "kanit_notu": "Çocuklarda rızasız interseks cerrahilerini yasaklayan ilk ulusal yasa olan 2015 Malta Yasası'nı ve BM/AK insan hakları raporlarını sunar.",
+        "url": "https://legislation.mt/",
+        "url_etiketi": "Malta Mevzuatı"
       }
     ]
   },
@@ -1130,17 +1469,23 @@
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "U.S. Government Accountability Office (GAO), Investigation of Allegations Concerning Indian Health Service (HRD-77-3, 1976); Madrigal v. Quilligan, No. CV 75-2057-JWC (C.D. Cal. 1978)",
-        "kanit_notu": "1976 ABD GAO denetimi ile Madrigal v. Quilligan davasının İngilizce bilmeyen/Yerli kadınlardaki rızasız sterilizasyon bulgularını belgeler."
+        "kanit_notu": "1976 ABD GAO denetimi ile Madrigal v. Quilligan davasının İngilizce bilmeyen/Yerli kadınlardaki rızasız sterilizasyon bulgularını belgeler.",
+        "url": "https://www.gao.gov/products/hrd-77-3",
+        "url_etiketi": "ABD GAO Raporu"
       },
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "Defensoría del Pueblo (Perú), La aplicación de la anticoncepción quirúrgica y los derechos reproductivos; IACHR, María Mamérita Mestanza Chávez v. Peru (Case 12.191, 2003)",
-        "kanit_notu": "1996–2000 Peru'da yüz binlerce And bölgesi kadınının zorla kısırlaştırılmasına dair Ombudsman ve IACHR dosyalarını sunar."
+        "kanit_notu": "1996–2000 Peru'da yüz binlerce And bölgesi kadınının zorla kısırlaştırılmasına dair Ombudsman ve IACHR dosyalarını sunar.",
+        "url": "https://www.oas.org/en/iachr/",
+        "url_etiketi": "IACHR Kaydı"
       },
       {
         "tur": "Hakemli Makale",
         "referans": "Jane Lawrence, 'The Indian Health Service and the Sterilization of Native American Women', American Indian Quarterly, 24(3), 2000, 400-419; Elena R. Gutiérrez, Fertile Matters: The Politics of Mexican-Origin Women's Reproduction (University of Texas Press, 2008)",
-        "kanit_notu": "ABD Yerli Sağlık Servisi (IHS) ile Los Angeles hastane kayıtlarındaki demografik sterilizasyon eşitsizliğini hakemli verilerle gösterir."
+        "kanit_notu": "ABD Yerli Sağlık Servisi (IHS) ile Los Angeles hastane kayıtlarındaki demografik sterilizasyon eşitsizliğini hakemli verilerle gösterir.",
+        "url": "https://doi.org/10.1353/aiq.2000.0008",
+        "url_etiketi": "DOI"
       }
     ]
   },
@@ -1168,12 +1513,61 @@
       {
         "tur": "Birincil Arşiv",
         "referans": "Cüzzamla Savaş Derneği ve İstanbul Üniversitesi Lepra Araştırma ve Uygulama Merkezi Arşivi; International Gandhi Award Archive (1986)",
-        "kanit_notu": "Bakırköy Cüzzam Merkezi ve Cüzzamla Savaş Derneği'nin tecrit yerine toplum temelli tedavi modelini arşiv kayıtlarıyla doğrular."
+        "kanit_notu": "Bakırköy Cüzzam Merkezi ve Cüzzamla Savaş Derneği'nin tecrit yerine toplum temelli tedavi modelini arşiv kayıtlarıyla doğrular.",
+        "url": "https://leprosyhistory.org/database/archive216",
+        "url_etiketi": "Uluslararası Lepra Arşivi"
       },
       {
         "tur": "Hakemli Makale",
         "referans": "A. H. Aytekin & Türkan Saylan, 'Leprosy in Turkey' ve 'Close-contact surveys and mass-screening studies for leprosy in Turkey', Leprosy Review, 59(3), 1988, 225-234; Nuran Yıldırım, İstanbul'un Sağlık Tarihi (İstanbul 2010, Üsküdar Miskinler Tekkesi ve Bakırköy Cüzzam Pavyonu bölümü)",
-        "kanit_notu": "Prof. Dr. Türkan Saylan'ın 1988 Leprosy Review saha taramalarını ve Osmanlı Miskinler Tekkesi tarihçesini belgeler."
+        "kanit_notu": "Prof. Dr. Türkan Saylan'ın 1988 Leprosy Review saha taramalarını ve Osmanlı Miskinler Tekkesi tarihçesini belgeler.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3264376/",
+        "url_etiketi": "PubMed"
+      }
+    ]
+  },
+  {
+    "id": "turkiye-maden-asbest-ve-cevre-sagligi-1986",
+    "baslik": "Türkiye'de Maden Sağlığı, Asbest, Çernobil Şeffaflığı ve Çevre Araştırması Özgürlüğü (1986–2014)",
+    "donem": "1986–2014",
+    "yil_siralama": 1986,
+    "cografya": "Zonguldak, Karadeniz, Dilovası (Kocaeli) ve Soma (Manisa), Türkiye",
+    "kapsam": "Türkiye / Cumhuriyet",
+    "eksenler": [
+      "Sınıf Ayrımı ve Yoksulluk",
+      "Savaş Esirleri ve Devlet Şiddeti"
+    ],
+    "ozet": "İşçi ve çevre sağlığı hakkı Türkiye'de maden ocaklarından ağır sanayi havzalarına uzanan uzun bir belgesizleştirme ve şeffaflık sınavı verdi. 1986 Çernobil nükleer felaketi sonrası Karadeniz kıyısındaki radyasyon ölçümlerinin kamuoyuyla geç ve eksik paylaşılması, Kırsal Anadolu'da ak toprak kaynaklı çevresel asbest/mezotelyoma riski, Zonguldak madenlerinde taşeronlaştırma ile derinleşen pnömokonyoz ve 13 Mayıs 2014'te 301 madencinin öldüğü Soma faciası, önlenebilir iş ve çevre felaketlerini görünür kıldı. Dilovası sanayi bölgesinde anne sütü ve bebek mekonyumunda ağır metal kirliliğini belgeleyen halk sağlığı profesörü Dr. Onur Hamzaoğlu hakkında 2011'de başlatılan disiplin/yargı süreçleri ise bilimsel veri şeffaflığının önemini ortaya koydu.",
+    "iktidar_faili_ve_mekanizma": "Madenlerde taşeron ve üretim baskısı kaynaklı iş güvenliği ihmalleri, çevresel kirlilik ve radyasyon verilerinin kamuoyundan saklanması, çevre sağlığını belgeleyen hekimler üzerindeki idari/hukuki baskılar.",
+    "silinen_isimler": [
+      "13 Mayıs 2014 Soma maden faciasında yaşamını yitiren 301 maden işçisi ve taşeron ocaklarda pnömokonyoz geliştiren emekçiler",
+      "Anadolu köylerinde çevresel asbest maruziyeti ve ağır sanayi bölgelerinde kirlilik yükü taşıyan aileler"
+    ],
+    "direnis_ve_karsi_bellek": "Türk Tabipleri Birliği (TTB), göğüs hastalıkları/halk sağlığı uzmanları (Metintaş vd., Hamzaoğlu) ve maden işçisi sendikalarının bağımsız çevre ve iş sağlığı raporları üretmesi; asbest yasaklama takvimi ve Ulusal Mezotelyoma Kontrol Planı'nın hayata geçirilmesi.",
+    "bugunku_izi": "2013 Asbestle Çalışmalarda Sağlık ve Güvenlik Yönetmeliği ve bilimsel halk sağlığı bulgularını sansürsüz paylaşma özgürlüğünün temel sağlık hakkının ayrılmaz parçası sayılması.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "Çernobil sonrası Karadeniz kanser eğilimleri çok etkenli epidemiyolojik tartışma konusudur; ancak ilk dönem radyasyon verilerinin gizlenmesi ile Soma faciası ve Dilovası ağır metal bulguları resmî meclis ve hakemli tıp kayıtlarıyla sabittir.",
+    "kaynaklar": [
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "TBMM Soma Maden Kazasını Araştırma Komisyonu Raporu (Aralık 2014, Sıra Sayısı: 685) ve Asbestle Çalışmalarda Sağlık ve Güvenlik Önlemleri Yönetmeliği (RG: 25.01.2013, Sayı: 28539)",
+        "kanit_notu": "Soma'daki iş güvenliği denetim eksikliklerini, 301 işçi kaybını ve 2013 ulusal asbest yasaklarını belgeler.",
+        "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=Soma+Maden+Kazas%C4%B1",
+        "url_etiketi": "TBMM Komisyon Raporu"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Selma Metintaş, Güntülü Ak & Muzaffer Metintaş, 'Potential years of life and productivity loss due to malignant mesothelioma in Turkey', Archives of Environmental & Occupational Health, 75(7), 2020, 406-412 (PMID: 32282287)",
+        "kanit_notu": "Türkiye'de çevresel ve mesleki asbest maruziyetine bağlı mezotelyoma yükünü epidemiyolojik veriyle kanıtlar (PMID: 32282287).",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32282287/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Türk Tabipleri Birliği (TTB), Soma Maden Faciası Raporu (2014) ve Dilovası Çevre-İnsan Sağlığı Araştırmaları / Bilimsel Özerklik Bildirgeleri",
+        "kanit_notu": "Soma sonrası hekim saha raporlarını, Dilovası ağır metal bulgularını ve bilimsel veri açıklığı savunusunu belgeler.",
+        "url": "https://www.ttb.org.tr/",
+        "url_etiketi": "TTB Raporları"
       }
     ]
   },
@@ -1202,12 +1596,16 @@
       {
         "tur": "Akademik Kitap",
         "referans": "Steven Epstein, Impure Science: AIDS, Activism, and the Politics of Knowledge (University of California Press, 1996)",
-        "kanit_notu": "ACT UP aktivistlerinin 1987–1992 arasında klinik deney tasarımına ve FDA paralel erişim mekanizmalarına nasıl müdahale ettiğini belgeler."
+        "kanit_notu": "ACT UP aktivistlerinin 1987–1992 arasında klinik deney tasarımına ve FDA paralel erişim mekanizmalarına nasıl müdahale ettiğini belgeler.",
+        "url": "https://doi.org/10.1525/9780520921252",
+        "url_etiketi": "DOI"
       },
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "WTO, Declaration on the TRIPS Agreement and Public Health (Doha Declaration, WT/MIN(01)/DEC/2, 2001); Treatment Action Campaign (TAC) & FDA Parallel Track Archives",
-        "kanit_notu": "2001 DTÖ Doha Bildirgesi'ni ve Güney Afrika TAC'nin uygun fiyatlı antiretrovirallere erişim zaferini birincil belgelerle kanıtlar."
+        "kanit_notu": "2001 DTÖ Doha Bildirgesi'ni ve Güney Afrika TAC'nin uygun fiyatlı antiretrovirallere erişim zaferini birincil belgelerle kanıtlar.",
+        "url": "https://www.wto.org/english/thewto_e/minist_e/min01_e/mindecl_trips_e.htm",
+        "url_etiketi": "DTÖ Doha Metni"
       }
     ]
   },
@@ -1235,17 +1633,23 @@
       {
         "tur": "Hakemli Makale",
         "referans": "Michelle M. Mello & Leslie E. Wolf, 'The Havasupai Indian Tribe Case — Lessons for Research Involving Stored Biologic Samples', New England Journal of Medicine, 363(3), 2010, 204-207 (PMID: 20538622)",
-        "kanit_notu": "Diyabet araştırması için alınan kan örneklerinin rızasız biçimde şizofreni/soy çalışmalarında kullanımının biyobanka etiği derslerini inceler (PMID: 20538622)."
+        "kanit_notu": "Diyabet araştırması için alınan kan örneklerinin rızasız biçimde şizofreni/soy çalışmalarında kullanımının biyobanka etiği derslerini inceler (PMID: 20538622).",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20538622/",
+        "url_etiketi": "PubMed"
       },
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "Havasupai Tribe v. Arizona Board of Regents, 220 Ariz. 214, 204 P.3d 1063 (Ariz. Ct. App. 2008); Settlement Agreement between Havasupai Tribe & Arizona Board of Regents (20 Nisan 2010)",
-        "kanit_notu": "Arizona Temyiz Mahkemesi kararını (2008) ve kan örneklerinin iadesini sağlayan 20 Nisan 2010 uzlaşma anlaşmasını kanıtlar."
+        "kanit_notu": "Arizona Temyiz Mahkemesi kararını (2008) ve kan örneklerinin iadesini sağlayan 20 Nisan 2010 uzlaşma anlaşmasını kanıtlar.",
+        "url": "https://law.justia.com/cases/arizona/court-of-appeals-division-one/2008/1cacv070454.html",
+        "url_etiketi": "Arizona Temyiz Kararı"
       },
       {
         "tur": "Birincil Arşiv",
         "referans": "Stephen Hart & Keith Sobraske, Investigative Report Concerning the Medical Genetics Project at Havasupai (Arizona Board of Regents Bağımsız İnceleme Raporu, 2003)",
-        "kanit_notu": "2003 tarihli bağımsız Hart & Sobraske soruşturma raporundaki onam formu eksikliklerini ve araştırmacı yazışmalarını belgeler."
+        "kanit_notu": "2003 tarihli bağımsız Hart & Sobraske soruşturma raporundaki onam formu eksikliklerini ve araştırmacı yazışmalarını belgeler.",
+        "url": "https://archive.org/search?query=Havasupai+Hart+Sobraske+Investigative+Report+2003",
+        "url_etiketi": "Arşiv Raporu"
       }
     ]
   },
@@ -1275,17 +1679,23 @@
       {
         "tur": "Hakemli Makale",
         "referans": "Metin Akgun et al., 'An epidemic of silicosis among former denim sandblasters', European Respiratory Journal, 32(5), 2008, 1295-1303",
-        "kanit_notu": "Genç ve kayıtdışı kot kumlama işçilerinde ölümcül silikozis salgınını dünyaya duyuran 2008 Erzurum/Atatürk Üni. klinik çalışmasını sunar."
+        "kanit_notu": "Genç ve kayıtdışı kot kumlama işçilerinde ölümcül silikozis salgınını dünyaya duyuran 2008 Erzurum/Atatürk Üni. klinik çalışmasını sunar.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18579544/",
+        "url_etiketi": "PubMed"
       },
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "T.C. Sağlık Bakanlığı 27.03.2009 tarihli 2009/24 sayılı Kot Kumlama Yasağı Genelgesi; 6111 sayılı Kanun (25.02.2011, RG 27857) ile 2022 sayılı Kanun Geçici Madde 2",
-        "kanit_notu": "2009/24 sayılı kot kumlama yasağını ve sigortasız hastalara 2011'de maluliyet aylığı bağlayan 6111 sayılı Kanun'u belgeler."
+        "kanit_notu": "2009/24 sayılı kot kumlama yasağını ve sigortasız hastalara 2011'de maluliyet aylığı bağlayan 6111 sayılı Kanun'u belgeler.",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6111&MevzuatTur=1&MevzuatTertip=5",
+        "url_etiketi": "Resmî Mevzuat"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "David Rosner & Gerald Markowitz, Deadly Dust: Silicosis and the Politics of Occupational Disease in Twentieth-Century America (Princeton University Press, 1991)",
-        "kanit_notu": "Silikozisin küresel işçi sağlığı tarihi içindeki 20. yüzyıl endüstriyel gizleme örüntüleriyle karşılaştırmasını kurar."
+        "kanit_notu": "Silikozisin küresel işçi sağlığı tarihi içindeki 20. yüzyıl endüstriyel gizleme örüntüleriyle karşılaştırmasını kurar.",
+        "url": "https://doi.org/10.3998/mpub.124394",
+        "url_etiketi": "DOI"
       }
     ]
   },
@@ -1316,17 +1726,23 @@
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "World Health Organization (WHO), 'The prevention and elimination of disrespect and abuse during facility-based childbirth' (WHO/RHR/14.23, 2014)",
-        "kanit_notu": "Doğumda saygısızlık ve rızasız müdahaleleri insan hakkı ihlali sayan 2014 DSÖ küresel bildirgesini birincil belge olarak sunar."
+        "kanit_notu": "Doğumda saygısızlık ve rızasız müdahaleleri insan hakkı ihlali sayan 2014 DSÖ küresel bildirgesini birincil belge olarak sunar.",
+        "url": "https://iris.who.int/handle/10665/134588",
+        "url_etiketi": "DSÖ IRIS"
       },
       {
         "tur": "Hakemli Makale",
         "referans": "E. E. Petersen et al., 'Racial/Ethnic Disparities in Pregnancy-Related Deaths — United States, 2007–2016', CDC MMWR, 68(35), 2019, 762-765",
-        "kanit_notu": "ABD 2007–2016 verilerinde Siyah ve Yerli kadınların anne ölüm oranlarının beyaz kadınlara kıyasla 2–3 kat yüksek olduğunu kanıtlar."
+        "kanit_notu": "ABD 2007–2016 verilerinde Siyah ve Yerli kadınların anne ölüm oranlarının beyaz kadınlara kıyasla 2–3 kat yüksek olduğunu kanıtlar.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31487273/",
+        "url_etiketi": "PubMed (CDC MMWR)"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "Ignaz Semmelweis, The Etiology, Concept, and Prophylaxis of Childbed Fever (1861 / University of Wisconsin Press tercümesi, 1983); CDC 'Hear Her' Campaign & Dr. Shalon Irving Archive",
-        "kanit_notu": "Semmelweis'ın Viyana 1. ve 2. klinik karşılaştırmasını (98,4 vs 36,2) ve Dr. Shalon Irving'in dinlenmeyen doğum belirtisi vakasını belgeler."
+        "kanit_notu": "Semmelweis'ın Viyana 1. ve 2. klinik karşılaştırmasını (98,4 vs 36,2) ve Dr. Shalon Irving'in dinlenmeyen doğum belirtisi vakasını belgeler.",
+        "url": "https://wellcomecollection.org/works?query=Ignaz+Semmelweis+childbed+fever",
+        "url_etiketi": "Wellcome / Semmelweis"
       }
     ]
   },
@@ -1357,17 +1773,23 @@
       {
         "tur": "Hakemli Makale",
         "referans": "I. Zucker & B. J. Prendergast, 'Sex differences in pharmacokinetics predict adverse drug reactions in women', Biology of Sex Differences, 11(32), 2020",
-        "kanit_notu": "Zolpidem başta olmak üzere kadınlarda yüksek advers ilaç reaksiyonu oranlarını ve 70 kg erkek normunun farmakokinetik bedelini kanıtlar."
+        "kanit_notu": "Zolpidem başta olmak üzere kadınlarda yüksek advers ilaç reaksiyonu oranlarını ve 70 kg erkek normunun farmakokinetik bedelini kanıtlar.",
+        "url": "https://doi.org/10.1186/s13293-020-00308-5",
+        "url_etiketi": "DOI"
       },
       {
         "tur": "Hakemli Makale",
         "referans": "G. Sirugo, S. M. Williams & S. A. Tishkoff, 'The Missing Diversity in Human Genetic Studies', Cell, 177(1), 2019, 26-31",
-        "kanit_notu": "Genom-çapı ilişkilendirme çalışmalarının (GWAS) büyük çoğunlukla Avrupa kökenli örneklemlere dayanmasının tanısal etkisini belgeler."
+        "kanit_notu": "Genom-çapı ilişkilendirme çalışmalarının (GWAS) büyük çoğunlukla Avrupa kökenli örneklemlere dayanmasının tanısal etkisini belgeler.",
+        "url": "https://doi.org/10.1016/j.cell.2019.02.048",
+        "url_etiketi": "DOI"
       },
       {
         "tur": "Hakemli Makale",
         "referans": "C. Delgado et al. (NKF-ASN Task Force), JASN/AJKD (2021); N. R. Bhakta et al. (ATS Official Statement on Race and Spirometry), AJRCCM (2023)",
-        "kanit_notu": "Böbrek (eGFR, 2021) ve solunum (spirometri, 2023) formüllerinden ırk bazlı düzeltme katsayılarının kaldırılma gerekçesini sunar."
+        "kanit_notu": "Böbrek (eGFR, 2021) ve solunum (spirometri, 2023) formüllerinden ırk bazlı düzeltme katsayılarının kaldırılma gerekçesini sunar.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36973004/",
+        "url_etiketi": "PubMed (ATS/NKF)"
       }
     ]
   },
@@ -1397,22 +1819,30 @@
       {
         "tur": "Hakemli Makale",
         "referans": "M. W. Sjoding et al., 'Racial Bias in Pulse Oximetry Measurement', New England Journal of Medicine (NEJM), 383, 2020, 2477-2478",
-        "kanit_notu": "Koyu ten pigmentine sahip hastalarda nabız oksimetrelerinin gizli hipoksemiyi ~3 kat daha sık kaçırdığını klinik veriyle kanıtlar."
+        "kanit_notu": "Koyu ten pigmentine sahip hastalarda nabız oksimetrelerinin gizli hipoksemiyi ~3 kat daha sık kaçırdığını klinik veriyle kanıtlar.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33326721/",
+        "url_etiketi": "PubMed (NEJM)"
       },
       {
         "tur": "Hakemli Makale",
         "referans": "Z. Obermeyer et al., 'Dissecting racial bias in an algorithm used to manage the health of populations', Science, 366(6464), 2019, 447-453",
-        "kanit_notu": "Sağlık harcamasını tıbbi ihtiyaç ölçütü sanan hastane risk algoritmasının Siyah hastaları nasıl düşük öncelikli sıraladığını çözer."
+        "kanit_notu": "Sağlık harcamasını tıbbi ihtiyaç ölçütü sanan hastane risk algoritmasının Siyah hastaları nasıl düşük öncelikli sıraladığını çözer.",
+        "url": "https://doi.org/10.1126/science.aax2342",
+        "url_etiketi": "DOI (Science)"
       },
       {
         "tur": "Hakemli Makale",
         "referans": "P. Louie & R. Wilkes, 'Representations of race and skin tone in medical textbook imagery', Social Science & Medicine, 202, 2018, 38-42",
-        "kanit_notu": "Tıp ders kitaplarındaki anatomik/dermatolojik görsellerde açık ten tonlarının ezici ağırlığını nicel içerik analiziyle belgeler."
+        "kanit_notu": "Tıp ders kitaplarındaki anatomik/dermatolojik görsellerde açık ten tonlarının ezici ağırlığını nicel içerik analiziyle belgeler.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29501717/",
+        "url_etiketi": "PubMed"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "Caroline Criado Perez, Invisible Women (2019; Türkçe: Görünmez Kadınlar)",
-        "kanit_notu": "Varsayılan erkek veri boşluğunun günlük tıp ve koruyucu donanım tasarımlarındaki etkilerini derler."
+        "kanit_notu": "Varsayılan erkek veri boşluğunun günlük tıp ve koruyucu donanım tasarımlarındaki etkilerini derler.",
+        "url": "https://search.worldcat.org/search?q=Caroline+Criado+Perez+Invisible+Women",
+        "url_etiketi": "WorldCat Kaydı"
       }
     ]
   },
@@ -1444,17 +1874,23 @@
       {
         "tur": "Akademik Kitap",
         "referans": "Jill A. Fisher, Adverse Events: Race, Inequality, and the Testing of New Pharmaceuticals (NYU Press, 2020)",
-        "kanit_notu": "ABD Faz-I kliniklerinde güvencesiz ve azınlık 'profesyonel gönüllülerin' yoğunlaşmasını saha sosyolojisi bulgularıyla belgeler."
+        "kanit_notu": "ABD Faz-I kliniklerinde güvencesiz ve azınlık 'profesyonel gönüllülerin' yoğunlaşmasını saha sosyolojisi bulgularıyla belgeler.",
+        "url": "https://search.worldcat.org/search?q=Jill+Fisher+Adverse+Events+Race+Inequality+Pharmaceuticals",
+        "url_etiketi": "WorldCat Kaydı"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "Adriana Petryna, When Experiments Travel: Clinical Trials and the Global Search for Human Subjects (Princeton University Press, 2009)",
-        "kanit_notu": "1990'lardan itibaren Küresel Güney ve Doğu Avrupa'ya kaydırılan Faz II/III araştırmalarının etik ihracı dinamiklerini analiz eder."
+        "kanit_notu": "1990'lardan itibaren Küresel Güney ve Doğu Avrupa'ya kaydırılan Faz II/III araştırmalarının etik ihracı dinamiklerini analiz eder.",
+        "url": "https://search.worldcat.org/search?q=Adriana+Petryna+When+Experiments+Travel",
+        "url_etiketi": "WorldCat Kaydı"
       },
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "ICH-GCP (E6, 1996); TRUST Global Code of Conduct (2018); WHO Surveillance System for Attacks on Health Care (SSA)",
-        "kanit_notu": "1996 ICH-GCP, 2018 AB TRUST Kodu ve DSÖ çatışma bölgesi sağlık saldırıları izleme sistemini birincil belgelerle sunar."
+        "kanit_notu": "1996 ICH-GCP, 2018 AB TRUST Kodu ve DSÖ çatışma bölgesi sağlık saldırıları izleme sistemini birincil belgelerle sunar.",
+        "url": "https://www.globalcodeofconduct.org/",
+        "url_etiketi": "TRUST & ICH"
       }
     ]
   },
@@ -1483,12 +1919,16 @@
       {
         "tur": "Hakemli Makale",
         "referans": "B. Pedrique et al., 'The drug and vaccine landscape for neglected diseases (2000-11): a systematic assessment', The Lancet Global Health, 1(6), 2013, e371-e379",
-        "kanit_notu": "2000–2011 arası onaylanan 850 yeni ilaç/aşının yalnızca %4'ünün ihmal edilen hastalıklara yönelik olduğunu sistematik incelemeyle kanıtlar."
+        "kanit_notu": "2000–2011 arası onaylanan 850 yeni ilaç/aşının yalnızca %4'ünün ihmal edilen hastalıklara yönelik olduğunu sistematik incelemeyle kanıtlar.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25104602/",
+        "url_etiketi": "PubMed"
       },
       {
         "tur": "Birincil Arşiv",
         "referans": "Global Forum for Health Research, The 10/90 Report (1999); Medicines Patent Pool & DNDi Impact Reports; WTO TRIPS Policy Debates (2020-2022)",
-        "kanit_notu": "10/90 Araştırma Açığı raporunu, patent havuzu modellerini ve COVID-19 aşı patent tartışmalarındaki birincil politika metinlerini sunar."
+        "kanit_notu": "10/90 Araştırma Açığı raporunu, patent havuzu modellerini ve COVID-19 aşı patent tartışmalarındaki birincil politika metinlerini sunar.",
+        "url": "https://www.wto.org/english/thewto_e/minist_e/min01_e/mindecl_trips_e.htm",
+        "url_etiketi": "DTÖ / DNDi Arşivi"
       }
     ]
   },
@@ -1520,17 +1960,23 @@
       {
         "tur": "Hakemli Makale",
         "referans": "F. Farooq et al., 'Comparison of US Federal and Foundation Funding of Research for Sickle Cell Disease and Cystic Fibrosis', JAMA Network Open, 3(3), 2020, e201737",
-        "kanit_notu": "Kistik fibrozis ile orak hücre anemisi arasındaki federal ve vakıf Ar-Ge fonu uçurumunu 2020 karşılaştırmalı verisiyle kanıtlar."
+        "kanit_notu": "Kistik fibrozis ile orak hücre anemisi arasındaki federal ve vakıf Ar-Ge fonu uçurumunu 2020 karşılaştırmalı verisiyle kanıtlar.",
+        "url": "https://doi.org/10.1001/jamanetworkopen.2020.1737",
+        "url_etiketi": "DOI"
       },
       {
         "tur": "Hakemli Makale",
         "referans": "E. G. Cleary et al., 'Contribution of NIH funding to new drug approvals 2010-2016', PNAS, 115(10), 2018; R. K. Nayak, J. Avorn & A. S. Kesselheim, BMJ, 367, 2019, l5766",
-        "kanit_notu": "Yeni onaylanan ilaçların kritik erken keşif aşamalarının büyük bölümünün kamu (NIH) fonlarıyla yürütüldüğünü analiz eder."
+        "kanit_notu": "Yeni onaylanan ilaçların kritik erken keşif aşamalarının büyük bölümünün kamu (NIH) fonlarıyla yürütüldüğünü analiz eder.",
+        "url": "https://doi.org/10.1073/pnas.1715368115",
+        "url_etiketi": "DOI (PNAS / BMJ)"
       },
       {
         "tur": "Birincil Arşiv",
         "referans": "OECD Health Working Papers – Performance-Based Managed Entry Agreements & Pharmaceutical Pricing Transparency; U.S. Orphan Drug Act (1983); EC Regulation 141/2000",
-        "kanit_notu": "1983 ABD Yetim İlaç Yasası, AB 141/2000 Tüzüğü ve OECD fiyat şeffaflığı/erişim mekanizmalarını birincil belgelerle doğrular."
+        "kanit_notu": "1983 ABD Yetim İlaç Yasası, AB 141/2000 Tüzüğü ve OECD fiyat şeffaflığı/erişim mekanizmalarını birincil belgelerle doğrular.",
+        "url": "https://www.oecd.org/en/topics/health.html",
+        "url_etiketi": "OECD / Yetim Yasası"
       }
     ]
   }

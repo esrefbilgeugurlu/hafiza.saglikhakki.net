@@ -321,19 +321,19 @@
       }
     },
     "erzurum-tifus-etigi-tartismasi-1915": {
-      "src": "/archive-media/plate-erzurum-1915-ethics.png",
+      "src": "/archive-media/ottoman-red-crescent-ww1-loc.jpg",
       "year": {
-        "tr": "1915–1916",
-        "en": "1915–1916"
+        "tr": "1915–1917",
+        "en": "1915–1917"
       },
       "source": {
-        "tr": "Tıbbın Hafızası Editoryal Gravürü",
-        "en": "Memory of Medicine — Editorial Plate"
+        "tr": "Arşiv Fotoğrafı / Library of Congress (Matson Collection)",
+        "en": "Archival Photograph / Library of Congress (Matson Collection)"
       },
-      "license": "CC BY-NC-SA 4.0",
+      "license": "Public Domain",
       "caption": {
-        "tr": "Doğu Cephesi salgın tıbbı ve kurum içi etik tartışmayı simgeleyen müze gravürü.",
-        "en": "Editorial museum engraving representing 1915 Eastern Front typhus vaccine ethics and internal medical dissent."
+        "tr": "Birinci Dünya Savaşı sırasında Osmanlı Hilâl-i Ahmer (Kızılay) sahra hastanesi çadırları: salgın ve savaş tıbbı koşulları.",
+        "en": "Ottoman Red Crescent (Hilâl-i Ahmer) field hospital tents during World War I wartime epidemic conditions."
       }
     },
     "erken-cumhuriyet-ojeni-tartismasi-1930": {
@@ -353,19 +353,19 @@
       }
     },
     "tuskegee-frengi-deneyi-1932": {
-      "src": "/archive-media/plate-tuskegee-belmont.png",
+      "src": "/archive-media/tuskegee-nara-blood-draw.jpg",
       "year": {
-        "tr": "1932–1979",
-        "en": "1932–1979"
+        "tr": "~1953",
+        "en": "c. 1953"
       },
       "source": {
-        "tr": "Tıbbın Hafızası Editoryal Gravürü",
-        "en": "Memory of Medicine — Editorial Plate"
+        "tr": "Arşiv Fotoğrafı / U.S. National Archives (NARA)",
+        "en": "Archival Photograph / U.S. National Archives (NARA)"
       },
-      "license": "CC BY-NC-SA 4.0",
+      "license": "Public Domain",
       "caption": {
-        "tr": "Tuskegee Frengi Deneyi ve 1979 Belmont Raporu ilkelerini simgeleyen müze gravürü.",
-        "en": "Editorial museum engraving symbolizing the withholding of penicillin in Tuskegee and the birth of the 1979 Belmont Report."
+        "tr": "Tuskegee deneyi sırasında tedavi uygulanmaksızın kan örneği alınan Siyah katılımcı (U.S. National Archives).",
+        "en": "Physician drawing blood from a Black participant during the Tuskegee Syphilis Study without curative treatment (NARA)."
       }
     },
     "kanada-yerli-yatili-okul-beslenme-deneyleri-1942": {
@@ -513,51 +513,51 @@
       }
     },
     "10-90-acigi-ve-asi-adaletsizligi": {
-      "src": "/archive-media/plate-10-90-vaccine-equity.png",
+      "src": "/archive-media/who-covax-ghana-2021.jpg",
       "year": {
-        "tr": "1999–Günümüz",
-        "en": "1999–Present"
+        "tr": "2 Mart 2021",
+        "en": "March 2, 2021"
       },
       "source": {
-        "tr": "Tıbbın Hafızası Editoryal Gravürü",
-        "en": "Memory of Medicine — Editorial Plate"
+        "tr": "Belgesel Fotoğraf / WHO · COVAX Arşivi (CC BY-SA 3.0 IGO)",
+        "en": "Documentary Photograph / WHO COVAX Archive (CC BY-SA 3.0 IGO)"
       },
-      "license": "CC BY-NC-SA 4.0",
+      "license": "CC BY-SA 3.0 IGO",
       "caption": {
-        "tr": "Küresel hastalık yükü ile Ar-Ge ve aşı dağılımı arasındaki asimetriyi simgeleyen müze gravürü.",
-        "en": "Editorial museum engraving depicting the 10/90 R&D gap and the imperative for equitable global vaccine manufacturing."
+        "tr": "Gana'ya ulaşan ilk COVAX aşı şişesi (Mart 2021): küresel patent ve aşı erişim eşitsizliğinin sembolik eşiği.",
+        "en": "Healthcare worker holding one of the first COVAX vaccine vials delivered to Ghana in March 2021."
       }
     },
     "nadir-hastaliklar-yetim-ilac-paradoksu": {
-      "src": "/archive-media/plate-orphan-drug-access.png",
+      "src": "/archive-media/sickle-cell-smear-micrograph.jpg",
       "year": {
-        "tr": "1983–Günümüz",
-        "en": "1983–Present"
+        "tr": "2015",
+        "en": "2015"
       },
       "source": {
-        "tr": "Tıbbın Hafızası Editoryal Gravürü",
-        "en": "Memory of Medicine — Editorial Plate"
+        "tr": "Klinik Mikrografi / Wikimedia Commons (CC BY-SA 4.0)",
+        "en": "Clinical Micrograph / Wikimedia Commons (CC BY-SA 4.0)"
       },
-      "license": "CC BY-NC-SA 4.0",
+      "license": "CC BY-SA 4.0",
       "caption": {
-        "tr": "Kamu fonlarıyla başlayan genetik tedavi keşiflerinin yüksek fiyat duvarlarını aşarak erişime kavuşmasını simgeleyen müze gravürü.",
-        "en": "Editorial museum engraving portraying the bridge from publicly funded genetic discoveries to equitable rare-disease access."
+        "tr": "Orak hücreli anemi periferik yayma mikrografisi: nadir ve ihmal edilen genetik hastalıklarda fon ve ilaç erişim eşitsizliğinin odak noktası.",
+        "en": "Peripheral blood smear showing sickled erythrocytes in sickle cell disease, emblematic of research-funding and gene-therapy price gaps."
       }
     },
     "osmanli-cerrahi-riza-senetleri-1524": {
-      "src": "/archive-media/plate-ottoman-consent-deeds.png",
+      "src": "/archive-media/sabuncuoglu-cerrahiyyet-1465.jpg",
       "year": {
-        "tr": "1524–1677",
-        "en": "1524–1677"
+        "tr": "1465 (Nüsha)",
+        "en": "1465 Manuscript"
       },
       "source": {
-        "tr": "Tıbbın Hafızası Editoryal Gravürü",
-        "en": "Memory of Medicine — Editorial Plate"
+        "tr": "Tarihî Tıp Yazması / Wikimedia Commons",
+        "en": "Historical Medical Manuscript / Wikimedia Commons"
       },
-      "license": "CC BY-NC-SA 4.0",
+      "license": "Public Domain",
       "caption": {
-        "tr": "Osmanlı şer'iyye sicillerindeki cerrahi rıza senetlerini (hüccet-i şer'iyye) simgeleyen müze gravürü.",
-        "en": "Editorial museum engraving symbolizing 16th–17th-century Ottoman sharia court surgical consent deeds (rıza senetleri)."
+        "tr": "Şerefeddin Sabuncuoğlu'nun 1465 tarihli Cerrahiyyetü'l-Haniyye eserinden cerrahi müdahale minyatürü: Osmanlı tıbbi rıza geleneğinin çağdaşı.",
+        "en": "Surgical miniature from Şerafeddin Sabuncuoğlu's 1465 Ottoman manual Cerrahiyyetü'l-Haniyye, contemporary background to court consent deeds."
       }
     },
     "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892": {
@@ -577,67 +577,147 @@
       }
     },
     "lubeck-bcg-ve-elixir-sulfanilamide-1930": {
-      "src": "/archive-media/plate-lubeck-elixir-safety.png",
+      "src": "/archive-media/elixir-sulfanilamide-fda-1937.jpg",
       "year": {
-        "tr": "1930–1938",
-        "en": "1930–1938"
+        "tr": "1937",
+        "en": "1937"
       },
       "source": {
-        "tr": "Tıbbın Hafızası Editoryal Gravürü",
-        "en": "Memory of Medicine — Editorial Plate"
+        "tr": "Arşiv Belgesi / U.S. FDA History Office",
+        "en": "Archival Evidence / U.S. FDA History Office"
       },
-      "license": "CC BY-NC-SA 4.0",
+      "license": "Public Domain",
       "caption": {
-        "tr": "1930 Lübeck BCG kontaminasyonu ve 1937 Elixir Sulfanilamide sonrası kurulan ilaç güvenliği denetimini simgeleyen müze gravürü.",
-        "en": "Editorial museum engraving depicting premarket drug safety oversight and laboratory quality control born after 1930 Lübeck and 1937 Elixir."
+        "tr": "105 kişinin ölümüne yol açan S. E. Massengill üretimi 'Elixir Sulfanilamide' şişesi — 1938 FD&C ilaç güvenliği yasasının kanıtı.",
+        "en": "Original bottle of Massengill's toxic 'Elixir Sulfanilamide' seized by the FDA in 1937 after killing 105 patients."
       }
     },
     "nusret-fisek-sagligin-sosyallestirilmesi-1961": {
-      "src": "/archive-media/plate-nusret-fisek-224.png",
+      "src": "/archive-media/nusret-fisek-archive.jpg",
       "year": {
-        "tr": "1961–1983",
-        "en": "1961–1983"
+        "tr": "1920'ler–1930'lar",
+        "en": "1920s–1930s"
       },
       "source": {
-        "tr": "Tıbbın Hafızası Editoryal Gravürü",
-        "en": "Memory of Medicine — Editorial Plate"
+        "tr": "Aile Arşiv Fotoğrafı / Wikimedia Commons (CC BY-SA 3.0)",
+        "en": "Family Archival Photograph / Wikimedia Commons (CC BY-SA 3.0)"
       },
-      "license": "CC BY-NC-SA 4.0",
+      "license": "CC BY-SA 3.0",
       "caption": {
-        "tr": "224 sayılı Kanun ve Prof. Dr. Nusret Fişek öncülüğündeki kır sağlık ocağı modelini simgeleyen müze gravürü.",
-        "en": "Editorial museum engraving portraying rural community clinics (sağlık ocakları) under Turkey's 1961 Law No. 224."
+        "tr": "224 Sayılı Sağlık Hizmetlerinin Sosyalleştirilmesi Kanunu'nun mimarı Dr. Nusret Fişek (solda), General Hayrullah Fişek ve Hicri Fişek ile.",
+        "en": "Dr. Nusret Fişek (left), later architect of Turkey's 1961 Law No. 224 on universal health socialization, with Hayrullah and Hicri Fişek."
       }
     },
     "jewish-chronic-disease-hospital-kanser-deneyi-1963": {
-      "src": "/archive-media/plate-jcdh-consent-1963.png",
+      "src": "/archive-media/brooklyn-jewish-hospital.jpg",
       "year": {
-        "tr": "1963–1966",
-        "en": "1963–1966"
+        "tr": "Arşiv Görünümü",
+        "en": "Archival View"
       },
       "source": {
-        "tr": "Tıbbın Hafızası Editoryal Gravürü",
-        "en": "Memory of Medicine — Editorial Plate"
+        "tr": "Fotoğraf / Wikimedia Commons (Public Domain)",
+        "en": "Photograph / Wikimedia Commons (Public Domain)"
       },
-      "license": "CC BY-NC-SA 4.0",
+      "license": "Public Domain",
       "caption": {
-        "tr": "1963 Brooklyn vakasında hasta dosyalarının açıklanmasını ve bağımsız etik kurul denetimini simgeleyen müze gravürü.",
-        "en": "Editorial museum engraving symbolizing chart disclosure, internal whistleblowing, and ethics-board oversight following the 1963 Brooklyn case."
+        "tr": "Brooklyn'de yaşlı kronik hastalara rızasız canlı kanser hücresi enjeksiyonu soruşturmalarına sahne olan hastane çevresi.",
+        "en": "Historic hospital district in Brooklyn linked to the 1963 unconsented cancer-cell injection proceedings."
       }
     },
     "havasupai-kabilesi-genetik-onam-davasi-1990": {
-      "src": "/archive-media/plate-havasupai-biobank-dna.png",
+      "src": "/archive-media/havasupai-supai-village-1938-nps.jpg",
       "year": {
-        "tr": "1990–2010",
-        "en": "1990–2010"
+        "tr": "1938",
+        "en": "1938"
       },
       "source": {
-        "tr": "Tıbbın Hafızası Editoryal Gravürü",
-        "en": "Memory of Medicine — Editorial Plate"
+        "tr": "Arşiv Fotoğrafı / U.S. National Park Service (CC BY 2.0)",
+        "en": "Archival Photograph / U.S. National Park Service (CC BY 2.0)"
       },
-      "license": "CC BY-NC-SA 4.0",
+      "license": "CC BY 2.0",
       "caption": {
-        "tr": "Havasupai Kabilesi davası ve yerli halkların kademeli genetik onam ile biyolojik örnek egemenliğini simgeleyen müze gravürü.",
-        "en": "Editorial museum engraving representing the Havasupai Tribe settlement, tiered consent, and Indigenous genomic data sovereignty."
+        "tr": "Büyük Kanyon içindeki Supai Köyü (Havasupai Yerleşimi): biyobanka davasında egemenlik ve DNA onamı hakkını savunan ulus.",
+        "en": "Supai Village inside Havasupai Canyon (1938 NPS archive): the Indigenous nation that challenged unauthorized secondary DNA use."
+      }
+    },
+    "osmanli-karantina-ve-tahaffuzhaneler-1838": {
+      "src": "/archive-media/el-tor-quarantine-loc.jpg",
+      "year": {
+        "tr": "1900–1914",
+        "en": "1900–1914"
+      },
+      "source": {
+        "tr": "Arşiv Fotoğrafı / Library of Congress (Matson Collection)",
+        "en": "Archival Photograph / Library of Congress (Matson Collection)"
+      },
+      "license": "Public Domain",
+      "caption": {
+        "tr": "Kızıldeniz kıyısındaki El-Tor karantina ve tahaffuzhane istasyonu: hacı ve deniz yolcuları için tecrit yapıları.",
+        "en": "Quarantine station pavilions at El-Tor on the Red Sea coast, where pilgrims and maritime passengers underwent isolation."
+      }
+    },
+    "britanya-hindistani-veba-kamplari-1897": {
+      "src": "/archive-media/bombay-plague-hospital-1897.jpg",
+      "year": {
+        "tr": "1897",
+        "en": "1897"
+      },
+      "source": {
+        "tr": "Arşiv Fotoğrafı / Wellcome Collection (CC BY 4.0)",
+        "en": "Archival Photograph / Wellcome Collection (CC BY 4.0)"
+      },
+      "license": "CC BY 4.0",
+      "caption": {
+        "tr": "Bombay Veba Komitesi yetkililerinin 1897 salgını sırasında Sion Veba Hastanesi'ni denetlemesi.",
+        "en": "Inspectors from the Bombay Plague Committee visiting the Sion isolation hospital during the 1897 epidemic."
+      }
+    },
+    "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926": {
+      "src": "/archive-media/refik-saydam-1920s.jpg",
+      "year": {
+        "tr": "1920'ler",
+        "en": "1920s"
+      },
+      "source": {
+        "tr": "Tarihî Dönem Fotoğrafı / Wikimedia Commons",
+        "en": "Historical Photograph / Wikimedia Commons"
+      },
+      "license": "Public Domain",
+      "caption": {
+        "tr": "Sıtma ve trahom seferberliği ile Hıfzıssıhha mevzuatının mimarı Sağlık Bakanı Dr. Refik Saydam, 1920'ler.",
+        "en": "Minister of Health Dr. Refik Saydam in the 1920s, architect of Turkey's anti-malaria, trachoma, and hygiene campaigns."
+      }
+    },
+    "sovyet-cezalandirici-psikiyatrisi-1960": {
+      "src": "/archive-media/serbsky-institute-moscow.jpg",
+      "year": {
+        "tr": "2008 / Kurum: 1921+",
+        "en": "2008 / Inst: 1921+"
+      },
+      "source": {
+        "tr": "Fotoğraf / Wikimedia Commons (CC BY-SA 3.0)",
+        "en": "Photograph / Wikimedia Commons (CC BY-SA 3.0)"
+      },
+      "license": "CC BY-SA 3.0",
+      "caption": {
+        "tr": "Moskova'daki Serbsky Adli Psikiyatri Enstitüsü binası: Sovyet muhaliflerine siyasi teşhis konulan merkezlerden biri.",
+        "en": "Exterior of the Serbsky Forensic Psychiatry Institute in Moscow, central to Soviet political psychiatric diagnoses."
+      }
+    },
+    "turkiye-maden-asbest-ve-cevre-sagligi-1986": {
+      "src": "/archive-media/soma-mine-2014.jpg",
+      "year": {
+        "tr": "14 Mayıs 2014",
+        "en": "May 14, 2014"
+      },
+      "source": {
+        "tr": "Haber Fotoğrafı / Wikimedia Commons (CC BY 3.0)",
+        "en": "Documentary Photograph / Wikimedia Commons (CC BY 3.0)"
+      },
+      "license": "CC BY 3.0",
+      "caption": {
+        "tr": "301 madencinin yaşamını yitirdiği Soma maden faciasının ardından ocak çevresinde bekleyen ambulanslar ve işçi aileleri.",
+        "en": "Emergency ambulances and waiting families outside the Soma coal mine after the May 2014 disaster killing 301 miners."
       }
     }
   },

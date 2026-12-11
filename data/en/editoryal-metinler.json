@@ -113,6 +113,13 @@
   ],
   "guncelleme_gunlugu": [
     {
+      "tarih": "December 12, 2026",
+      "surum": "v1.6",
+      "baslik": "5 New Dossiers (40 → 45 Cases), 100% Direct Citation URLs, 14 Authentic Photographs & Multi-Pin / Citation Tools",
+      "aciklama": "Expanded the archive to 45 dossiers covering Ottoman Quarantine Lazarettos (1838), British India's 1897 Plague Camps & 1902 Mulkowal Tragedy, Early Republican Malaria/Trachoma Campaigns & 1933 University Reform (1926), Soviet Punitive Psychiatry (1960–1989), and Mining, Asbestos, Chernobyl & Dilovası Environmental Health in Turkey (1986–2014). Attached verified PMID/DOI/archival URLs to 100% of 125 case citations and 24 ethics milestones; integrated 14 public-domain/CC archival photographs (bringing authentic photographic coverage to 40/45 dossiers). Upgraded the Atlas with secondary multi-site pins, zoom/pan, regional presets, URL-synced shareable filters, and per-dossier APA/Chicago/BibTeX copy and A4 PDF/print formatting.",
+      "bagli_vaka_id": "sovyet-cezalandirici-psikiyatrisi-1960"
+    },
+    {
       "tarih": "December 11, 2026",
       "surum": "v1.5",
       "baslik": "40-Dossier Citation Audit, Primary Document Showcase, Pre-Filled Archive Search & Geographic Map",

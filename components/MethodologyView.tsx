@@ -20,9 +20,9 @@ import type {
 } from "@/types/archive";
 import {
   classifySourceTier,
-  extractPubMedUrl,
   getSourceTierBadgeLabel,
   isSpecialTransparencyCase,
+  resolveCitationLink,
   type AggregatedCitation,
   type MethodologyPrinciple,
   type UiStrings,
@@ -399,7 +399,7 @@ export function MethodologyView({
         <ul className="space-y-2.5">
           {filteredCitations.map((item) => {
             const tier = classifySourceTier(item.tur);
-            const pubmedUrl = extractPubMedUrl(item.referans);
+            const citationLink = resolveCitationLink(item, locale);
             const tierCls =
               tier === "primary"
                 ? "border-[var(--green)]/35 bg-[var(--green)]/10 text-[var(--green)]"
@@ -425,14 +425,14 @@ export function MethodologyView({
                     <span className="font-mono-code text-[11px] text-[var(--ink-muted)]">
                       {item.period} · {item.linkedTitle}
                     </span>
-                    {pubmedUrl && (
+                    {citationLink && (
                       <a
-                        href={pubmedUrl}
+                        href={citationLink.url}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="inline-flex items-center gap-1 font-mono-code text-[11px] font-medium text-[var(--navy)] hover:underline"
                       >
-                        <span>PubMed</span>
+                        <span>{citationLink.label}</span>
                         <ExternalLink className="h-3 w-3" aria-hidden="true" />
                       </a>
                     )}
