@@ -11,10 +11,12 @@ export function FutureGuideView({
   data,
   locale,
   ui,
+  slideCount = 20,
 }: {
   data: GelecekRehberVerisi;
   locale: Locale;
   ui: UiStrings;
+  slideCount?: number;
 }) {
   const { openLightbox } = useImageLightbox();
   return (
@@ -235,8 +237,8 @@ export function FutureGuideView({
           <div className="max-w-xl space-y-1.5">
             <span className="font-mono-code text-xs uppercase tracking-wider text-[var(--navy)]">
               {locale === "tr"
-                ? "EĞİTİM & SUNUM MATERYALİ · 16 SLAYT"
-                : "EDUCATIONAL & BRIEFING DECK · 16 SLIDES"}
+                ? `EĞİTİM & SUNUM MATERYALİ · ${slideCount} SLAYT`
+                : `EDUCATIONAL & BRIEFING DECK · ${slideCount} SLIDES`}
             </span>
             <h2 className="font-serif-display text-xl font-semibold text-[var(--ink)]">
               {locale === "tr"
@@ -245,8 +247,8 @@ export function FutureGuideView({
             </h2>
             <p className="text-sm text-[var(--ink-muted)]">
               {locale === "tr"
-                ? "Gençlik atölyelerinde, derslerde ve sivil toplum sunumlarında doğrudan kullanabileceğiniz 16 slaytlık Türkçe ve İngilizce sunumu görüntüleyin veya PDF olarak indirin."
-                : "Browse online or download the 16-slide Turkish and English presentation decks designed for youth workshops, classrooms, and civil-society briefings."}
+                ? `Gençlik atölyelerinde, derslerde ve sivil toplum sunumlarında doğrudan kullanabileceğiniz ${slideCount} slaytlık Türkçe ve İngilizce sunumu görüntüleyin veya PDF olarak indirin.`
+                : `Browse online or download the ${slideCount}-slide Turkish and English presentation decks designed for youth workshops, classrooms, and civil-society briefings.`}
             </p>
           </div>
 

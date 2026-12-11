@@ -4,19 +4,19 @@
       "sahne": 1,
       "etiket": "OPENING QUESTION",
       "baslik": "Medicine advanced for humanity. Who paid the unseen price?",
-      "metin": "Medical history is commonly told as a linear story of white-coated pioneers and triumphant breakthroughs. Yet stepping into the archives reveals another truth: behind many life-saving instruments, medicines, and ethical codes stand people whose consent was bypassed, whose names were erased, and whose bodies were treated as expendable."
+      "metin": "Medical history is commonly told as a linear story of white-coated pioneers and triumphant breakthroughs. Yet stepping into the archives reveals another truth: behind certain pivotal instruments, therapies, and ethical codes at critical turning points in medical history stand people whose consent was bypassed, whose names were erased, and whose bodies were treated as expendable."
     },
     {
       "sahne": 2,
       "etiket": "COLONIZING THE BODY",
       "baslik": "Free citizen and slave. Male baseline and female body. Captive and state power.",
-      "metin": "From Hammurabi's stone tablets to 19th-century Alabama, from colonial African sleeping-sickness camps to Ottoman birthing rooms, and from World War II prison camps to uninsured textile workshops, medicine never stood outside power. The politics of each era decided whose pain counted, whose body defined the 'standard human,' and who became an object of inquiry."
+      "metin": "From Hammurabi's stone tablets to 19th-century Alabama, from colonial African sleeping-sickness camps to Ottoman birthing rooms, and from World War II prison camps to informal (unregistered) textile workshops, medicine never stood outside power. The politics of each era decided whose pain counted, whose body defined the 'standard human,' and who became an object of inquiry."
     },
     {
       "sahne": 3,
       "etiket": "GLOBAL TO LOCAL",
       "baslik": "This is neither a distant past nor someone else's geography.",
-      "metin": "Anarcha in Alabama and the traditional Ottoman midwife dismissed as an 'ignorant hag'; Polish women prisoners at Ravensbrück and Ottoman WWI captives whose trauma was silenced; Prof. Dr. Türkan Saylan dismantling leprosy stigma in Turkey, pulmonologists standing alongside denim sandblasting workers, and today's pulse oximeter misreading darker skin all belong to a shared historical continuum."
+      "metin": "Anarcha in Alabama and the traditional Ottoman midwife dismissed as an 'ignorant hag'; Polish women prisoners at Ravensbrück and Ottoman WWI captives whose trauma was silenced; Prof. Dr. Türkan Saylan dismantling leprosy stigma in Elazığ and Istanbul, pulmonologists standing alongside denim sandblasting workers, and today's pulse oximeter misreading darker skin all belong to a shared historical continuum."
     },
     {
       "sahne": 4,
@@ -42,7 +42,7 @@
     },
     {
       "baslik": "Refusing Trauma Pornography",
-      "aciklama": "No graphic photographs of medical violence or suffering are displayed. Visual storytelling relies on everyday medical objects, public-domain archival illustrations, and typographic 'Archival Silence' frames."
+      "aciklama": "No graphic photographs of medical coercion or physical suffering are displayed. Visual storytelling relies on everyday medical objects, verified archival photographs, public-domain illustrations, document scans, and typographic 'Archival Silence' frames."
     },
     {
       "baslik": "Pro-Science Critical Framework",
@@ -101,7 +101,7 @@
     {
       "terim": "The Orphan Drug Paradox",
       "donem_veya_baglam": "1983 U.S. / 2000 EU Legislation → Present",
-      "aciklama": "Although statutory exclusivity incentives catalyzed hundreds of rare-disease therapies, over 90% of rare diseases remain untreated while many publicly seeded discoveries convert into multi-million-dollar monopolies straining public reimbursement budgets.",
+      "aciklama": "Although statutory exclusivity incentives catalyzed hundreds of rare-disease therapies, over 90% of rare diseases remain untreated while many publicly seeded discoveries convert into multi-million-dollar exclusive pricing straining public reimbursement budgets.",
       "bagli_vaka_id": "nadir-hastaliklar-yetim-ilac-paradoksu"
     },
     {
@@ -112,6 +112,13 @@
     }
   ],
   "guncelleme_gunlugu": [
+    {
+      "tarih": "December 12, 2026",
+      "surum": "v1.7",
+      "baslik": "Cross-Gallery Ecosystem Sync, Verified PMID/Media Fixes, Tone Calibration & 20-Slide Deck Upgrade",
+      "aciklama": "Integrated the 5 new dossiers into the Shadow Archive (#17: Dr. Semyon Gluzman) and Resistance & Ethics Timeline (#25–26: 1977 WPA Hawaii / 1996 Madrid Declarations and 2013 Asbestos Regulation); attached verified public-domain/CC photography to all 17/17 named Shadow Archive figures and replaced the 1963 Brooklyn JCDH image with a 1954 aerial photo of the actual hospital complex. Fixed PMIDs/PMCIDs for Donald (2022) and Vollmann & Winau (1996) plus direct WPA/Malta/Asbestos links; resolved double-date <title> metadata, empty Atlas SSR fallback, mixed-language Chicago citation, and 16/18/20 slide counts; calibrated power-axis labels and editorial phrasing; expanded the TR/EN presentation decks to 20 slides adding Multi-Stakeholder Collaboration and a formal Thank You closing slide.",
+      "bagli_vaka_id": "sovyet-cezalandirici-psikiyatrisi-1960"
+    },
     {
       "tarih": "December 12, 2026",
       "surum": "v1.6",
@@ -128,7 +135,7 @@
     },
     {
       "tarih": "December 11, 2026",
-      "surum": "v1.3",
+      "surum": "v1.4",
       "baslik": "1885 Ottoman Vaccination Rules, 1900 Prussian Directive & 2022 Lübeck Review",
       "aciklama": "Clarified the scope distinction between the 9-article May 1885 and 25-article July 1894 Ottoman vaccination regulations; added the Dec 29, 1900 Prussian Directive (Vollmann & Winau, BMJ 1996) to the Ethics Timeline; distinguished historically cited 72 Lübeck infant deaths from 67 confirmed tuberculosis deaths in the 2022 ERR review.",
       "bagli_vaka_id": "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892"

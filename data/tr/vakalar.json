@@ -123,7 +123,7 @@
   },
   {
     "id": "osmanli-karantina-ve-tahaffuzhaneler-1838",
-    "baslik": "Osmanlı Karantina Teşkilatı ve Tahaffuzhaneler (1838–1914)",
+    "baslik": "Osmanlı Karantina Teşkilatı ve Tahaffuzhaneler",
     "donem": "1838–1914",
     "yil_siralama": 1838,
     "cografya": "Urla (Klazomen), İstanbul (Kavaklar), Sinop ve Kamaran / El-Tor Tahaffuzhaneleri",
@@ -162,8 +162,8 @@
         "tur": "Akademik Kitap",
         "referans": "Gülden Sarıyıldız, Hicaz Karantina Teşkilatı, 1865–1914 (Türk Tarih Kurumu Yayınları, 1996); Nuran Yıldırım, İstanbul'un Sağlık Tarihi (2010, Tahaffuzhaneler bölümü)",
         "kanit_notu": "Kamaran, El-Tor, Urla Klazomen ve İstanbul tahaffuzhanelerinin işleyişini ve hacı karantinası kayıtlarını aktarır.",
-        "url": "https://dergipark.org.tr/tr/search?q=Hicaz+Karantina+Tahaffuzhane&section=articles",
-        "url_etiketi": "DergiPark"
+        "url": "https://search.worldcat.org/search?q=Gulden+Sariyildiz+Hicaz+Karantina+Teskilati",
+        "url_etiketi": "WorldCat / TTK"
       }
     ]
   },
@@ -178,7 +178,7 @@
       "Ataerkillik ve Kadın Bedeni",
       "Sınıf Ayrımı ve Yoksulluk"
     ],
-    "ozet": "1842-1843'te Mekteb-i Tıbbiye bünyesinde Ebelik Sınıfı'nın açılmasıyla başlayan doğumu tıbbileştirme süreci, geleneksel kadın ebeleri 'cahil acuze' olarak damgalarken doğum otoritesini erkek hekimlere aktardı. Aynı yüzyılın sonunda yayılan frengi salgınında (1884 Belediye Nizamnamesi ve 1915 Emraz-ı Zühreviye Nizamnamesi) seks işçisi ve yoksul kadınlar polis-hekim denetiminde zorunlu muayeneye tabi tutulurken, hastalığı taşıyan erkek müşteriler benzer bir denetimden muaf bırakıldı.",
+    "ozet": "1842-1843'te Mekteb-i Tıbbiye bünyesinde Ebelik Sınıfı'nın açılmasıyla başlayan doğumu tıbbileştirme süreci, geleneksel kadın ebeleri 'cahil acuze' olarak damgalarken doğum otoritesini erkek hekimlere aktardı. Aynı yüzyılın sonunda yayılan frengi salgınında (1884 Altıncı Daire-i Belediye Nizamnamesi ve 1915 Emraz-ı Zühreviye Nizamnamesi) seks işçisi ve yoksul kadınlar polis-hekim denetiminde zorunlu muayeneye tabi tutulurken, hastalığı taşıyan erkek müşteriler benzer bir denetimden muaf bırakıldı.",
     "iktidar_faili_ve_mekanizma": "Modernleşen Osmanlı devletinin nüfus ve halk sağlığı bürokrasisi; polis-tıp iş birliğiyle yürütülen cinsiyetçi ve sınıfsal sıhhi gözetim.",
     "silinen_isimler": [
       "Tıp yayınlarında 'kocakarı / acuze' diye anonimleştirilen geleneksel Osmanlı ebeleri",
@@ -401,7 +401,7 @@
       "Irkçılık ve Sömürgecilik",
       "Sınıf Ayrımı ve Yoksulluk"
     ],
-    "ozet": "1896 Bombay hıyarcıklı veba salgınının ardından Britanya sömürge yönetimi 4 Şubat 1897'de olağanüstü yetkiler tanıyan Salgın Hastalıklar Yasası'nı (Epidemic Diseases Act, 1897) çıkardı. Silahlı askerlerin ev baskınları, tren istasyonlarında kamuya açık beden muayeneleri, yoksul mahallelerin yıkımı ve zorunlu veba tecrit kampları derin toplumsal öfke yarattı. Aynı dönemde Waldemar Haffkine'in yeni veba aşısı hapishanelerde ve yoksul yerleşimlerde kitlesel olarak test edilirken, 1902'de Pencap Mulkowal'da kontamine aşı şişesinden tetanos bulaşması 19 köylünün ölümüne yol açtı.",
+    "ozet": "1896 Bombay hıyarcıklı veba salgınının ardından Britanya sömürge yönetimi 4 Şubat 1897'de olağanüstü yetkiler tanıyan Salgın Hastalıklar Yasası'nı (Epidemic Diseases Act, 1897) çıkardı. Silahlı askerlerin ev baskınları, tren istasyonlarında kamuya açık beden muayeneleri, yoksul mahallelerin yıkımı ve zorunlu veba tecrit kampları derin toplumsal öfke yarattı. Aynı dönemde Waldemar Haffkine'in yeni veba aşısı hapishanelerde ve yoksul yerleşimlerde kitlesel olarak test edilirken, 1902'de Pencap Mulkowal'da (üretim sterilite kontrolü eksikliği nedeniyle) kontamine aşı şişesinden tetanos bulaşması 19 köylünün ölümüne yol açtı.",
     "iktidar_faili_ve_mekanizma": "Britanya sömürge yönetiminin askeri karantina baskısı, ırksal/sınıfsal ayrımcılık içeren tren-ev denetimleri ve üretim kalite denetimi eksikliğiyle birleşen kolonyal aşı kampanyaları.",
     "silinen_isimler": [
       "1897 Poona ve Bombay veba kamplarında rızasız tecrit ve yıkımlara maruz bırakılan yoksul kent sakinleri",
@@ -415,7 +415,7 @@
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "Government of India, The Epidemic Diseases Act, 1897 (Act No. III of 1897, 4 Şubat 1897) ve Indian Plague Commission Reports (1898–1901)",
-        "kanit_notu": "1897 Yasası'nın zorunlu muayene, tecrit ve yıkım yetkilerini ile Veba Komisyonu soruşturma tutanaklarını belgeler.",
+        "kanit_notu": "1897 Yasası'nın zorunlu muayene, tecrit ve yıkım yetkileri ile Veba Komisyonu soruşturma tutanaklarını belgeler.",
         "url": "https://archive.org/search?query=Indian+Plague+Commission+Epidemic+Diseases+Act+1897",
         "url_etiketi": "Internet Archive"
       },
@@ -445,7 +445,7 @@
     "eksenler": [
       "Irkçılık ve Sömürgecilik",
       "Savaş Esirleri ve Devlet Şiddeti",
-      "İlaç Endüstrisi ve Küresel Güney"
+      "Ar-Ge, Fikri Mülkiyet ve Küresel Erişim"
     ],
     "ozet": "Afrika uyku hastalığı (tripanosomiyazis) salgınları sırasında sömürge tıbbı yerel halklar üzerinde zorunlu ve yüksek riskli kitlesel müdahaleler yürüttü. 1906–1907'de Nobel ödüllü bakteriyolog Robert Koch, Alman Doğu Afrikası'ndaki (Victoria Gölü Sese Adaları) kamplarda arsenik türevi Atoxyl'ün yüksek dozlarını uyguladı; tedavi pek çok hastada kalıcı optik sinir hasarı ve körlüğe yol açtı. İkinci Dünya Savaşı sonrası 1948–1954 arasında Fransız ve Belçika sömürge yönetimleri altında yürütülen ve sahada 'lomidinasyon' (altı ayda bir zorunlu toplu koruyucu pentamidin/Lomidine enjeksiyonu seferberliği) diye anılan kampanyalarda milyonlarca Afrikalı köylüye yazılı rıza aranmadan enjeksiyon yapıldı; Kasım 1954'te Kamerun'un doğusundaki Yokadouma alt bölgesine bağlı Gribi köyünde yaklaşık 300 köylüye yapılan kontamine enjeksiyonlar onlarca kişinin ölümüne ve ağır gazlı kangrene yol açtı.",
     "iktidar_faili_ve_mekanizma": "Alman ve Fransız sömürge yönetimlerinin askeri-tıbbi seferberlik ekipleri; sömürge tebaası için aydınlatılmış onamı yok sayan zorunlu kamp karantinaları ve toplu enjeksiyon rejimleri.",
@@ -611,16 +611,16 @@
   },
   {
     "id": "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926",
-    "baslik": "Erken Cumhuriyet Sıtma ve Trahom Mücadelesi ile 1933 Tıp Reformu (1925–1946)",
+    "baslik": "Erken Cumhuriyet Sıtma ve Trahom Mücadelesi ile 1933 Tıp Reformu",
     "donem": "1925–1946",
     "yil_siralama": 1926,
     "cografya": "Adana (Çukurova), Aydın, Adıyaman, Malatya ve Ankara / İstanbul (Türkiye)",
     "kapsam": "Türkiye / Cumhuriyet",
     "eksenler": [
       "Sınıf Ayrımı ve Yoksulluk",
-      "Savaş Esirleri ve Devlet Şiddeti"
+      "Kamu Sağlığı Yönetişimi ve Şeffaflık"
     ],
-    "ozet": "Cumhuriyet'in ilk yıllarında Anadolu nüfusunun önemli bir kısmını kıran sıtma ve trahoma karşı Sağlık Bakanı Dr. Refik Saydam öncülüğünde 1926 tarihli 839 Sayılı Sıtma Mücadelesi Kanunu çıkarıldı; ücretsiz kinin dağıtımı, gezici trahom dispanserleri ve bataklık kurutma seferberliği başlatıldı. Ancak bu halk sağlığı başarısı, kırsal halka getirilen zorunlu kan frotisi muayenesi, bedensel angarya niteliğindeki drenaj mükellefiyetleri ve cezai yaptırımlarla birlikte yürüdü. 1933 Üniversite Reformu (2252 Sayılı Kanun) ise Nazi Almanyası'ndan kaçan Philipp Schwartz, Erich Frank, Julius Hirsch ve Rudolf Nissen gibi bilim insanlarını Türkiye tıp fakültelerine ve Hıfzıssıhha'ya kazandırarak araştırma altyapısını dönüştürdü.",
+    "ozet": "Cumhuriyet'in ilk yıllarında Anadolu nüfusunun önemli bir kısmını kıran sıtma ve trahoma karşı Sağlık Bakanı Dr. Refik Saydam öncülüğünde 1926 tarihli 839 Sayılı Sıtma Mücadelesi Kanunu çıkarıldı; ücretsiz kinin dağıtımı, gezici trahom dispanserleri ve bataklık kurutma seferberliği başlatıldı. Ancak bu halk sağlığı başarısı, kırsal halka getirilen zorunlu kan frotisi muayenesi, ücretsiz bedenî çalışma (bataklık drenajı) mükellefiyetleri ve cezai yaptırımlarla birlikte yürüdü. 1933 Üniversite Reformu (2252 Sayılı Kanun) ise Nazi Almanyası'ndan kaçan Philipp Schwartz, Erich Frank, Julius Hirsch ve Rudolf Nissen gibi bilim insanlarını Türkiye tıp fakültelerine ve Hıfzıssıhha'ya kazandırarak araştırma altyapısını dönüştürdü.",
     "iktidar_faili_ve_mekanizma": "Merkezî kamu sağlığı seferberliğinin ücretsiz tedavi ve kurum inşası sağlarken köylü nüfus üzerinde zorunlu muayene ve ücretsiz drenaj çalışma mükellefiyeti kurması.",
     "silinen_isimler": [
       "Adana, Aydın ve Güneydoğu Anadolu köylerinde zorunlu bataklık kurutma mükellefiyetinde çalıştırılan tarım işçileri ve köylüler",
@@ -753,13 +753,13 @@
     "kapsam": "Küresel",
     "eksenler": [
       "Sınıf Ayrımı ve Yoksulluk",
-      "İlaç Endüstrisi ve Küresel Güney"
+      "Ar-Ge, Fikri Mülkiyet ve Küresel Erişim"
     ],
     "ozet": "Modern farmakovijilans ve araştırma güvenliği kuralları iki ayrı düzenleyici kırılmayla kuruldu. [Lübeck · 1930]: Almanya'nın Lübeck kentinde yeni doğan 251 bebeğe ağızdan verilen BCG verem aşısı, aynı laboratuvarda saklanan virülan insan tüberkülozu suşuyla (Kiel suşu) karıştı; tarihsel kaynaklarda 72 bebek ölümüyle anılan bu faciada 2022 tarihli patoloji değerlendirmesi tüberküloza bağlı doğrulanmış ölüm sayısını 67 olarak hesapladı ve olay 28 Şubat 1931 tarihli Alman İmparatorluk İnsan Deneyleri Yönergesi'ni (Richtlinien) doğurdu. [ABD · 1937]: S.E. Massengill şirketi, sülfanilamid antibiyotiğini toksisite testi yapmadan zehirli çözücü dietilen glikol içinde 'Elixir Sulfanilamide' adıyla piyasaya sürdü; 100'den fazla hastanın akut böbrek yetmezliğinden ölümü, ilaçların satış öncesi güvenlik kanıtı sunmasını zorunlu kılan 1938 ABD Gıda, İlaç ve Kozmetik Yasası'nı (FD&C Act) tetikledi.",
     "iktidar_faili_ve_mekanizma": "Laboratuvar üretiminde çapraz bulaşma denetimsizliği (Lübeck) ve satış öncesi zorunlu hayvan/toksisite testi bulunmayan ticari ilaç piyasası (1937 ABD).",
     "silinen_isimler": [
       "1930 Lübeck kontamine BCG serisinden etkilenen 251 yenidoğan bebek (tarihsel kayıtlarda 72 ölüm, 2022 incelemesinde tüberküloza bağlı 67 ölüm)",
-      "1937 Elixir Sulfanilamide faciasında diyetilen glikol zehirlenmesinden ölen 100'ü aşkın ABD'li çocuk ve yetişkin"
+      "1937 Elixir Sulfanilamide faciasında dietilen glikol zehirlenmesinden ölen 100'ü aşkın ABD'li çocuk ve yetişkin"
     ],
     "direnis_ve_karsi_bellek": "Lübeck davasının 1931 Richtlinien etik düzenlemesini doğurması; 1937'de öldürücü ilaç şişelerini ülke çapında tek tek toplayan FDA müfettişlerinin çabası ve acılı ailelerin Kongre'ye gönderdiği mektuplarla 1938 FD&C Yasası'nın kabulü.",
     "bugunku_izi": "Aşı üretiminde bağımsız parti/kalite kontrolünün, İyi Üretim Uygulamalarının (GMP) ve ilaçlarda ruhsat öncesi zorunlu toksisite testlerinin kamusal güvenlik açısından taşıdığı yaşamsal zorunluluğu gösterir.",
@@ -768,22 +768,22 @@
     "kaynaklar": [
       {
         "tur": "Hakemli Makale",
-        "referans": "Peter R. Donald, Stefan H. E. Kaufmann et al., 'Pathogenesis of tuberculosis: the 1930 Lübeck disaster revisited', European Respiratory Review, 31(164), 2022, 220046 (PMID: 35768132)",
-        "kanit_notu": "1930 Lübeck BCG faciasında tarihsel 72 ölüm sayımı ile 2022 patoloji incelemesindeki 67 doğrudan TB ölümünü ayırt eder (PMID: 35768132).",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/35768132/",
+        "referans": "Peter R. Donald, Stefan H. E. Kaufmann et al., 'Pathogenesis of tuberculosis: the 1930 Lübeck disaster revisited', European Respiratory Review, 31(164), 2022, 220046 (PMID: 35768133)",
+        "kanit_notu": "1930 Lübeck BCG faciasında tarihsel 72 ölüm sayımı ile 2022 patoloji incelemesindeki 67 doğrudan TB ölümünü ayırt eder (PMID: 35768133).",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35768133/",
         "url_etiketi": "PubMed"
       },
       {
         "tur": "Mevzuat / Tutanak",
-        "referans": "Prussian Directive (1900); Reich Ministry of the Interior Richtlinien (28 Şubat 1931); Federal Food, Drug, and Cosmetic Act of 1938 (Public Law 75-717)",
-        "kanit_notu": "1900 Prusya, 1931 Reich Richtlinien ve 1938 ABD FD&C ilaç güvenliği yasasının yürürlük hükümlerini belgeler.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/8973235/",
+        "referans": "Prussian Directive (1900); Reich Ministry of the Interior Richtlinien (28 Şubat 1931); Vollmann & Winau, BMJ (1996, PMID: 8973233)",
+        "kanit_notu": "1900 Prusya Yönergesi ve 1931 Reich Richtlinien etik kurallarının tarihsel metin analizini sunar (PMID: 8973233).",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8973233/",
         "url_etiketi": "PubMed (1900/1931)"
       },
       {
         "tur": "Birincil Arşiv",
-        "referans": "Carol Ballentine, 'Taste of Raspberries, Taste of Death: The 1937 Elixir Sulfanilamide Incident', FDA Consumer Magazine / FDA History Archives (1981)",
-        "kanit_notu": "1937 Elixir Sulfanilamide zehirlenmesindeki 105 ölümü ve dietilen glikol incelemelerini FDA arşivinden aktarır.",
+        "referans": "Federal Food, Drug, and Cosmetic Act of 1938 (Public Law 75-717); Carol Ballentine, 'Taste of Raspberries, Taste of Death: The 1937 Elixir Sulfanilamide Incident', U.S. FDA History Archives (1981)",
+        "kanit_notu": "1937 Elixir Sulfanilamide zehirlenmesindeki 105 ölümü ve 1938 ABD Gıda, İlaç ve Kozmetik Yasası'na (FD&C Act) giden FDA arşivini belgeler.",
         "url": "https://www.fda.gov/files/about%20fda/published/The-Sulfanilamide-Disaster.pdf",
         "url_etiketi": "FDA Resmî PDF"
       },
@@ -1063,7 +1063,7 @@
     "eksenler": [
       "Irkçılık ve Sömürgecilik",
       "Ataerkillik ve Kadın Bedeni",
-      "İlaç Endüstrisi ve Küresel Güney"
+      "Ar-Ge, Fikri Mülkiyet ve Küresel Erişim"
     ],
     "ozet": "[Baltimore · 1951]: Johns Hopkins Hastanesi'nin siyah hastalara ayrılmış koğuşunda rahim ağzı kanseri tedavisi gören Henrietta Lacks'in hücreleri kendisinden ve ailesinden izin alınmadan alındı; laboratuvarda sürekli bölünebilen ilk insan hücre hattı (HeLa) modern biyomedikal bilimin temelini oluştururken ailesi on yıllarca habersiz ve güvencesiz bırakıldı. [Río Piedras, Porto Riko · 1956]: Beş yıl sonra ilk oral kontraseptif (Enovid), ABD'deki yasal kısıtlamalar nedeniyle sömürge statüsündeki Porto Riko'da yoksul kadınlar üzerinde ilacın deneysel niteliği tam açıklanmadan denendi; ağır yan etkiler küçümsendi ve klinik çalışma sırasında ölen üç kadına otopsi yapılmadığı için ölüm nedenleri resmen araştırılmadı.",
     "iktidar_faili_ve_mekanizma": "Irksal olarak ayrılmış yoksul hastane koğuşları, sömürge topraklarında gevşek düzenleyici denetim ve biyolojik materyalin ticarileştirilmesi.",
@@ -1154,7 +1154,7 @@
     "kapsam": "Küresel",
     "eksenler": [
       "Ataerkillik ve Kadın Bedeni",
-      "İlaç Endüstrisi ve Küresel Güney"
+      "Ar-Ge, Fikri Mülkiyet ve Küresel Erişim"
     ],
     "ozet": "[DES · 1953–1971]: Sentetik östrojen DES (Dietilstilbestrol), 1953'te Dieckmann çalışmasının düşük önlemede etkisiz olduğunu kanıtlamasına rağmen yaklaşık yirmi yıl daha milyonlarca hamile kadına reçete edildi; 1971'de Herbst ve arkadaşları annesi DES kullanan genç kadınlarda nadir vajinal berrak hücreli adenokarsinom geliştiğini gösterdi. [Dalkon Shield · 1970–1976]: Aynı dönemde ön güvenlik onayı olmadan piyasaya sürülen Dalkon Shield rahim içi aracına ilişkin Tatum ve arkadaşlarının (1975) yapısal/bakteriyolojik incelemesi çok lifli naylon ipin kılcal etkiyle bakteri geçişini kolaylaştırabildiğini ortaya koydu; CDC'nin 1983 epidemiyolojik raporu ise Dalkon Shield kullanan kadınlarda diğer RİA türlerine kıyasla yaklaşık beş kat daha yüksek pelvik inflamatuvar hastalık riski saptadı.",
     "iktidar_faili_ve_mekanizma": "Tıbbi cihazlar için ön ruhsat denetiminin bulunmaması, olumsuz bilimsel kanıtların pazarlama lehine göz ardı edilmesi ve kadın üreme sağlığında güvenlik gevşekliği.",
@@ -1250,7 +1250,7 @@
     "kapsam": "Küresel",
     "eksenler": [
       "Ataerkillik ve Kadın Bedeni",
-      "İlaç Endüstrisi ve Küresel Güney"
+      "Ar-Ge, Fikri Mülkiyet ve Küresel Erişim"
     ],
     "ozet": "1950'lerin sonunda hamilelik bulantısı ve uykusuzluğa karşı 'tamamen güvenli' iddiasıyla 40'tan fazla ülkede piyasaya sürülen Talidomid, gebelikte fetüs üzerindeki etkileri yeterince test edilmediği için dünya genelinde yaklaşık 10.000 bebeğin ağır uzuv gelişimi eksikliğiyle doğmasına ve binlerce gebelik kaybına yol açtı. ABD'de ise FDA inceleme uzmanı Dr. Frances Oldham Kelsey, yoğun ticari baskılara rağmen yeterli güvenlik kanıtı bulunmadığını savunarak ilacın onayını reddetti ve ülkeyi büyük bir felaketten korudu.",
     "iktidar_faili_ve_mekanizma": "Yetersiz ruhsatlandırma denetimi, gebelik fizyolojisine yönelik bilimsel veri eksikliği ve hızlı pazarlama baskısı.",
@@ -1280,7 +1280,7 @@
   },
   {
     "id": "sovyet-cezalandirici-psikiyatrisi-1960",
-    "baslik": "Sovyetler Birliği'nde Cezalandırıcı Psikiyatri: 'Ağır Seyirli Şizofreni' ve Dr. Gluzman'ın İtirazı",
+    "baslik": "Sovyetler Birliği'nde Cezalandırıcı Psikiyatri: 'Yavaş (Sinsi) Seyirli Şizofreni' ve Dr. Gluzman'ın İtirazı",
     "donem": "1960–1989",
     "yil_siralama": 1960,
     "cografya": "Moskova (Serbsky Enstitüsü), Leningrad ve Kiev, SSCB",
@@ -1289,10 +1289,10 @@
       "Savaş Esirleri ve Devlet Şiddeti",
       "Engellilik ve Öjeni"
     ],
-    "ozet": "1960'lardan 1980'lerin sonuna dek Sovyetler Birliği'nde devlet muhalifleri, insan hakları savunucuları ve inanç grupları yargısal güvencelerden kaçınılarak psikiyatrik hastanelere (psikhushka) kapatıldı. Moskova Serbsky Enstitüsü Direktörü Andrei Snezhnevsky'nin tanımladığı belirsiz 'ağır seyirli şizofreni' (vyalotekushchaya shizofreniya) teşhisi altında 'reform takıntısı' veya 'toplum dışı muhalefet' akıl hastalığı sayılarak Vladimir Bukovsky, Natalya Gorbanevskaya ve Leonid Plyushch gibi isimlere yüksek doz haloperidol ve ağrılı sülfazin enjeksiyonları uygulandı.",
+    "ozet": "1960'lardan 1980'lerin sonuna dek Sovyetler Birliği'nde devlet muhalifleri, insan hakları savunucuları ve inanç grupları yargısal güvencelerden kaçınılarak psikiyatrik hastanelere (psikhushka) kapatıldı. Moskova Serbsky Enstitüsü Direktörü Andrei Snezhnevsky'nin tanımladığı belirsiz 'yavaş (sinsi) seyirli şizofreni' (vyalotekushchaya shizofreniya) teşhisi altında 'reform takıntısı' veya 'toplum dışı muhalefet' akıl hastalığı sayılarak Vladimir Bukovsky, Natalya Gorbanevskaya ve Leonid Plyushch gibi isimlere yüksek doz haloperidol ve ağrılı sülfazin enjeksiyonları uygulandı.",
     "iktidar_faili_ve_mekanizma": "KGB ve İçişleri Bakanlığı kontrolündeki özel psikiyatri hastaneleri; siyasi muhalefeti tanı kategorisiyle damgalayarak süresiz kapatma ve farmakolojik işkenceye maruz bırakma.",
     "silinen_isimler": [
-      "Özel psikiyatri hastanelerinde kimyasal kapatılmaya uğrayan yüzlerce Sovyet yurttaşlık hakları savunucusu ve sıradan yurttaş",
+      "Özel psikiyatri hastanelerinde kimyasal kapatılmaya uğrayan yüzlerce Sovyet insan hakları savunucusu, işçi aktivisti ve inanç grubu mensubu",
       "Tanı dosyaları devlet sırrı ilan edilerek adli savunma hakkı elinden alınan hastalar"
     ],
     "direnis_ve_karsi_bellek": "Genç Ukraynalı psikiyatr Dr. Semyon Gluzman'ın 1971'de General Pyotr Grigorenko'nun zorla yatırılmasına karşı bilimsel karşı-rapor yazması (ve bu nedenle 10 yıl kamp/sürgün cezasına çarptırılması), Bukovsky'nin psikiyatrik raporları Batı'ya kaçırması, 1977 Dünya Psikiyatri Birliği (WPA) Hawaii Bildirgesi ve 1983'te SSCB'nin WPA'dan çekilmek zorunda kalması.",
@@ -1318,8 +1318,8 @@
         "tur": "Birincil Arşiv",
         "referans": "Vladimir Bukovsky & Semyon Gluzman, 'A Manual on Psychiatry for Dissidents' (Samizdat, 1975); World Psychiatric Association, Declaration of Hawaii (1977)",
         "kanit_notu": "Dr. Gluzman'ın muhaliflere klinik sorguda kendilerini savunma rehberini ve 1977 WPA etik yasağını sunar.",
-        "url": "https://www.wpanet.org/current-madrid-declaration",
-        "url_etiketi": "WPA Etik Arşivi"
+        "url": "https://www.globalhealthrights.org/instrument/madrid-declaration-on-ethical-standards-for-psychiatric-practice/",
+        "url_etiketi": "WPA / Global Health Rights"
       }
     ]
   },
@@ -1437,8 +1437,8 @@
         "tur": "Mevzuat / Tutanak",
         "referans": "Malta Gender Identity, Gender Expression and Sex Characteristics Act (2015); UN OHCHR & Council of Europe Human Rights Reports on Intersex People",
         "kanit_notu": "Çocuklarda rızasız interseks cerrahilerini yasaklayan ilk ulusal yasa olan 2015 Malta Yasası'nı ve BM/AK insan hakları raporlarını sunar.",
-        "url": "https://legislation.mt/",
-        "url_etiketi": "Malta Mevzuatı"
+        "url": "https://legislation.mt/eli/cap/540/eng",
+        "url_etiketi": "Malta Mevzuatı (Cap. 540)"
       }
     ]
   },
@@ -1528,17 +1528,17 @@
   },
   {
     "id": "turkiye-maden-asbest-ve-cevre-sagligi-1986",
-    "baslik": "Türkiye'de Maden Sağlığı, Asbest, Çernobil Şeffaflığı ve Çevre Araştırması Özgürlüğü (1986–2014)",
+    "baslik": "Türkiye'de Maden Sağlığı, Asbest, Çernobil Şeffaflığı ve Çevre Araştırması Özgürlüğü",
     "donem": "1986–2014",
     "yil_siralama": 1986,
     "cografya": "Zonguldak, Karadeniz, Dilovası (Kocaeli) ve Soma (Manisa), Türkiye",
     "kapsam": "Türkiye / Cumhuriyet",
     "eksenler": [
       "Sınıf Ayrımı ve Yoksulluk",
-      "Savaş Esirleri ve Devlet Şiddeti"
+      "Kamu Sağlığı Yönetişimi ve Şeffaflık"
     ],
-    "ozet": "İşçi ve çevre sağlığı hakkı Türkiye'de maden ocaklarından ağır sanayi havzalarına uzanan uzun bir belgesizleştirme ve şeffaflık sınavı verdi. 1986 Çernobil nükleer felaketi sonrası Karadeniz kıyısındaki radyasyon ölçümlerinin kamuoyuyla geç ve eksik paylaşılması, Kırsal Anadolu'da ak toprak kaynaklı çevresel asbest/mezotelyoma riski, Zonguldak madenlerinde taşeronlaştırma ile derinleşen pnömokonyoz ve 13 Mayıs 2014'te 301 madencinin öldüğü Soma faciası, önlenebilir iş ve çevre felaketlerini görünür kıldı. Dilovası sanayi bölgesinde anne sütü ve bebek mekonyumunda ağır metal kirliliğini belgeleyen halk sağlığı profesörü Dr. Onur Hamzaoğlu hakkında 2011'de başlatılan disiplin/yargı süreçleri ise bilimsel veri şeffaflığının önemini ortaya koydu.",
-    "iktidar_faili_ve_mekanizma": "Madenlerde taşeron ve üretim baskısı kaynaklı iş güvenliği ihmalleri, çevresel kirlilik ve radyasyon verilerinin kamuoyundan saklanması, çevre sağlığını belgeleyen hekimler üzerindeki idari/hukuki baskılar.",
+    "ozet": "İşçi ve çevre sağlığı hakkı Türkiye'de maden ocaklarından ağır sanayi havzalarına uzanan uzun bir belgesizleştirme ve şeffaflık sınavı verdi. 1986 Çernobil nükleer felaketi sonrası Karadeniz kıyısındaki radyasyon ölçümlerinin kamuoyuyla geç ve eksik paylaşılması, kırsal Anadolu'da ak toprak kaynaklı çevresel asbest/mezotelyoma riski, Zonguldak madenlerinde taşeronlaştırma ile derinleşen pnömokonyoz ve 13 Mayıs 2014'te 301 madencinin öldüğü Soma faciası, önlenebilir iş ve çevre felaketlerini görünür kıldı. Dilovası sanayi bölgesinde anne sütü ve bebek mekonyumunda ağır metal kirliliğini belgeleyen halk sağlığı profesörü Dr. Onur Hamzaoğlu hakkında 2011'de başlatılan idari disiplin ve yargı süreçleri ise bilimsel veri şeffaflığının önemini ortaya koydu.",
+    "iktidar_faili_ve_mekanizma": "Madenlerde taşeron ve üretim baskısı kaynaklı iş güvenliği ihmalleri, çevresel kirlilik ve radyasyon ölçümlerinin kamuoyuyla geç ve eksik paylaşılması, çevre sağlığını belgeleyen hekimler üzerindeki idari/hukuki baskılar.",
     "silinen_isimler": [
       "13 Mayıs 2014 Soma maden faciasında yaşamını yitiren 301 maden işçisi ve taşeron ocaklarda pnömokonyoz geliştiren emekçiler",
       "Anadolu köylerinde çevresel asbest maruziyeti ve ağır sanayi bölgelerinde kirlilik yükü taşıyan aileler"
@@ -1556,6 +1556,13 @@
         "url_etiketi": "TBMM Komisyon Raporu"
       },
       {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "Asbestle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik (T.C. Resmî Gazete, 25 Ocak 2013, Sayı: 28539)",
+        "kanit_notu": "Türkiye'de 2013 tarihli asbest yasaklama, ortam ölçümü ve sağlık gözetimi yükümlülüklerinin resmî mevzuat metnini verir.",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2013/01/20130125-24.htm",
+        "url_etiketi": "Resmî Gazete (28539)"
+      },
+      {
         "tur": "Hakemli Makale",
         "referans": "Selma Metintaş, Güntülü Ak & Muzaffer Metintaş, 'Potential years of life and productivity loss due to malignant mesothelioma in Turkey', Archives of Environmental & Occupational Health, 75(7), 2020, 406-412 (PMID: 32282287)",
         "kanit_notu": "Türkiye'de çevresel ve mesleki asbest maruziyetine bağlı mezotelyoma yükünü epidemiyolojik veriyle kanıtlar (PMID: 32282287).",
@@ -1563,7 +1570,7 @@
         "url_etiketi": "PubMed"
       },
       {
-        "tur": "Hakemli Makale",
+        "tur": "Meslek Örgütü Raporu",
         "referans": "Türk Tabipleri Birliği (TTB), Soma Maden Faciası Raporu (2014) ve Dilovası Çevre-İnsan Sağlığı Araştırmaları / Bilimsel Özerklik Bildirgeleri",
         "kanit_notu": "Soma sonrası hekim saha raporlarını, Dilovası ağır metal bulgularını ve bilimsel veri açıklığı savunusunu belgeler.",
         "url": "https://www.ttb.org.tr/",
@@ -1579,12 +1586,12 @@
     "cografya": "ABD, Güney Afrika ve Küresel Güney",
     "kapsam": "Küresel",
     "eksenler": [
-      "İlaç Endüstrisi ve Küresel Güney",
+      "Ar-Ge, Fikri Mülkiyet ve Küresel Erişim",
       "Sınıf Ayrımı ve Yoksulluk",
       "Irkçılık ve Sömürgecilik"
     ],
     "ozet": "HIV/AIDS salgınının ilk yıllarında devlet ihmali, damgalama ve katı plasebo kuralları hastaları ölümcül bir bekleyişe mahkûm etti; kadınlar, yoksullar ve siyah hastalar klinik çalışmalardan dışlandı. 1987'de kurulan ACT UP, bilimsel protokolleri doğrudan inceleyip FDA önünde eylemler yaparak 'Paralel İzlek' (Parallel Track) erişimini ve hastaların araştırma tasarımına ortak edilmesini kazandı. 2001'de ise Güney Afrika'daki Treatment Action Campaign (TAC) ve küresel sivil toplum, 39 çokuluslu ilaç şirketinin Güney Afrika'ya açtığı patent davasını geri çekmesini sağlayarak DTÖ Doha Bildirgesi'nin yolunu açtı.",
-    "iktidar_faili_ve_mekanizma": "Salgının başındaki kurumsal ayrımcılık, hastaları karar süreçlerinden dışlayan bürokratik araştırma kalıpları ve salgın anında hayat kurtarıcı ilaçları erişilmez kılan patent tekelleri.",
+    "iktidar_faili_ve_mekanizma": "Salgının başındaki kurumsal ayrımcılık, hastaları karar süreçlerinden dışlayan bürokratik araştırma kalıpları ve salgın anında hayat kurtarıcı ilaçları erişilmez kılan katı fikri mülkiyet kısıtları ve erişim engelleri.",
     "silinen_isimler": [
       "Salgının ilk on yılında klinik araştırmalardan dışlanan ve tedaviye erişemeden ölen milyonlarca HIV pozitif birey"
     ],
@@ -1716,7 +1723,7 @@
     "silinen_isimler": [
       "1847 Viyana Genel Hastanesi Birinci Kliniği'nde önlenebilir lohusa hummasıyla ölen yoksul anneler",
       "Dr. Shalon Irving (1980–2017, CDC epidemiyoloğu)",
-      "Doğum sırasında onaysız epizyotomi, zorbalık veya geç tanı yaşayan kadınlar"
+      "Doğum sırasında tıbbi gereklilik açıklaması ve onamı olmaksızın uygulanan rutin müdahalelere, saygısızlığa veya geç tanıya maruz kalan kadınlar"
     ],
     "direnis_ve_karsi_bellek": "Semmelweis'in el hijyeni gözlemiyle başlattığı kurumsal mücadele; Latin Amerika'da 'obstetrik şiddet' kavramının yasalara girmesi; Wanda Irving'in kurduğu 'Dr. Shalon's Maternal Action Project' ve DSÖ'nün 2014 'Saygılı Anne Bakımı' bildirgesi.",
     "bugunku_izi": "Modern obstetrik ve jinekolojide klinik güvenliği saygılı dinleme, aydınlatılmış onam, doğum sonrası uyarı işaretlerinin ciddiyetle izlenmesi (CDC 'Hear Her' kampanyası) ve ırksal/sınıfsal eşitlikle birleştirme gerekliliği.",
@@ -1855,7 +1862,7 @@
     "kapsam": "Küresel",
     "eksenler": [
       "Sınıf Ayrımı ve Yoksulluk",
-      "İlaç Endüstrisi ve Küresel Güney",
+      "Ar-Ge, Fikri Mülkiyet ve Küresel Erişim",
       "Savaş Esirleri ve Devlet Şiddeti"
     ],
     "ozet": "1996'da yürürlüğe giren İyi Klinik Uygulamalar (ICH-GCP) ve bağımsız etik kurullar sayesinde modern klinik araştırmalar tarihsel dönemle kıyaslanmayacak ölçüde sıkı kurallara bağlanmıştır. Buna karşın yapısal eşitsizlikler farklı biçimlerde sürer: En erken toksisite çalışmalarının (Faz I) büyük bölümü ABD ve Batı Avrupa'da yürütülse de katılımcı havuzunda ekonomik güvencesizliği yüksek bireylerin orantısız yer aldığı belgelenmiştir. Faz II/III araştırmalarının 1990'lardan itibaren Küresel Güney'e ve Doğu Avrupa'ya yayılması (1996 Nijerya Kano menenjit tartışması gibi erken dönem krizleri dahil) 'etik ihracı' ve deney sonrası tedaviye erişim sorularını doğurmuştur. Aktif savaş bölgelerinde ise ticari ilaç deneyleri değil, hastanelerin zarar görmesi ve temel sağlık tedarikinin kesilmesi temel insani krizdir.",
@@ -1902,7 +1909,7 @@
     "cografya": "Küresel Kuzey – Küresel Güney Ekseni",
     "kapsam": "Küresel",
     "eksenler": [
-      "İlaç Endüstrisi ve Küresel Güney",
+      "Ar-Ge, Fikri Mülkiyet ve Küresel Erişim",
       "Sınıf Ayrımı ve Yoksulluk"
     ],
     "ozet": "Küresel sağlık araştırmalarının yönü hastalık yüküyle orantılı dağılmaz: 2000–2011 arasında dünyada onaylanan yeni ilaç ve aşıların yalnızca yüzde 4'ü yoksul coğrafyaları vuran ihmal edilmiş tropikal hastalıklara yönelikti. COVID-19 pandemisi, rekor hızda geliştirilen hayat kurtarıcı aşılara karşın yüksek ve düşük gelirli ülkeler arasındaki erişim uçurumunu ve inovasyonu finanse eden fikri mülkiyet (patent) sistemi ile acil küresel erişim (teknoloji transferi / TRIPS muafiyeti) arasındaki derin politika gerilimini görünür kıldı.",
@@ -1934,19 +1941,19 @@
   },
   {
     "id": "nadir-hastaliklar-yetim-ilac-paradoksu",
-    "baslik": "Nadir ('Yetim') Hastalıklar: Kamu Fonundan Özel Tekele, Fiyatlama ve Erişim Krizi",
+    "baslik": "Nadir ('Yetim') Hastalıklar: Kamu Keşfi, Pazar Münhasırlığı ve Sürdürülebilir Erişim Dengesi",
     "donem": "1983–Günümüz",
     "yil_siralama": 2022,
     "cografya": "Küresel (ABD, Avrupa ve Türkiye Dahil Orta/Düşük Gelirli Ülkeler)",
     "kapsam": "Küresel",
     "eksenler": [
-      "İlaç Endüstrisi ve Küresel Güney",
+      "Ar-Ge, Fikri Mülkiyet ve Küresel Erişim",
       "Sınıf Ayrımı ve Yoksulluk",
       "Irkçılık ve Sömürgecilik",
       "Engellilik ve Öjeni"
     ],
-    "ozet": "Tanımlanmış yaklaşık 6.000–7.000 nadir hastalığın yüzde 90'ından fazlasında hâlâ onaylı tedavi yoktur. Araştırma kaynakları da eşit dağılmaz: 2020'de yayımlanan çalışma, ABD'de siyah nüfusta yaygın olan Orak Hücre Anemisi'nin, beyaz nüfusta yaygın olan Kistik Fibrozis'ten üç kat sık görülmesine rağmen hasta başına çok daha az federal ve vakıf fonu aldığını gösterdi. Yetim ilaç teşvik yasaları (1983 ABD / 2000 AB) yüzlerce yeni tedaviyi mümkün kılarken, önemli bir yapısal gerilim doğurdu: Pek çok ileri gen tedavisinin (SMA gibi alanlar dahil) ilk temel bilimsel keşifleri kamu fonları ve hasta vakıflarının bağışlarıyla finanse edilmesine karşın, geç aşama lisanslama ve satın almalarla oluşan özel pazar tekelleri, üretim maliyetinden kopuk 'değer temelli' milyon dolarlık fiyatlara yol açmaktadır.",
-    "iktidar_faili_ve_mekanizma": "Erken aşama riskini kamu ve hayırseverlerin üstlenip ticari tekeli özel piyasanın topladığı fikri mülkiyet akışı; gizli indirim anlaşmaları (managed entry agreements) ve kamuoyu baskısı üzerinden ulusal geri ödeme bütçelerinde oluşan ağır mali pazarlık asimetrisi.",
+    "ozet": "Tanımlanmış yaklaşık 6.000–7.000 nadir hastalığın yüzde 90'ından fazlasında hâlâ onaylı tedavi yoktur. Araştırma kaynakları da eşit dağılmaz: 2020'de yayımlanan çalışma, ABD'de siyah nüfusta yaygın olan Orak Hücre Anemisi'nin, beyaz nüfusta yaygın olan Kistik Fibrozis'ten üç kat sık görülmesine rağmen hasta başına çok daha az federal ve vakıf fonu aldığını gösterdi. Yetim ilaç teşvik yasaları (1983 ABD / 2000 AB) yüzlerce yeni tedaviyi mümkün kılarken, önemli bir yapısal gerilim doğurdu: Pek çok ileri gen tedavisinin (SMA gibi alanlar dahil) ilk temel bilimsel keşifleri kamu fonları ve hasta vakıflarının bağışlarıyla finanse edilmesine karşın, geç aşama lisanslama ve satın almalarla oluşan pazar münhasırlığı, üretim maliyetinden kopuk 'değer temelli' milyon dolarlık fiyatlara yol açmaktadır.",
+    "iktidar_faili_ve_mekanizma": "Erken aşama riskini kamu ve hayırseverlerin üstlenip pazar münhasırlığı getirilerinin özel piyasa elinde yoğunlaştığı fikri mülkiyet akışı; gizli indirim anlaşmaları (managed entry agreements) ve kamuoyu baskısı üzerinden ulusal geri ödeme bütçelerinde oluşan ağır mali pazarlık asimetrisi.",
     "silinen_isimler": [
       "Pazar büyüklüğü yetersiz görüldüğü için hakkında klinik çalışma başlatılmamış ultra-nadir hastalık hastaları",
       "Orta ve düşük gelirli ülkelerde yüksek maliyetli tedavilere erişim için bireysel bağış kampanyalarına ve hukuki süreçlere mecbur kalan aileler"
@@ -1955,7 +1962,7 @@
     "direnis_ve_karsi_bellek": "Uluslararası nadir hastalık hasta örgütlerinin yenidoğan taramalarının yaygınlaştırılması, kamu fonlu keşiflere 'erişilebilir fiyat' şartı eklenmesi, fiyat şeffaflığı ve ülkeler arası ortak satın alma (joint procurement) mekanizmaları için yürüttüğü savunuculuk.",
     "bugunku_izi": "Yüksek riskli biyomedikal inovasyonu finanse etme zorunluluğu ile orta gelirli ülkelerin (Türkiye dahil) kamu sağlık bütçelerinin sürdürülebilirliği arasında şeffaf, kamusal çıkarı gözeten yeni fiyatlama ve erişim sözleşmeleri kurmak.",
     "kanit_seviyesi": "Hakemli Güncel Bilimsel Makale",
-    "belirsizlik_ve_sinir": "Yetim ilaç geliştirme süreçlerinde klinik başarısızlık riski ve geç aşama geliştirme maliyetleri gerçektir; bu nedenle buradaki eleştiri inovasyonun kendisine değil, kamu/vakıf destekli temel araştırmaların şeffaf olmayan tekel fiyatlarına dönüşmesine ve kamu bütçeleri üzerindeki erişim baskısına yöneliktir.",
+    "belirsizlik_ve_sinir": "Yetim ilaç geliştirme süreçlerinde klinik başarısızlık riski ve geç aşama geliştirme maliyetleri gerçektir; bu nedenle buradaki eleştiri inovasyonun kendisine değil, kamu/vakıf destekli temel araştırmaların münhasırlık döneminde şeffaf olmayan yüksek fiyatlamaya dönüşmesine ve kamu bütçeleri üzerindeki erişim baskısına yöneliktir.",
     "kaynaklar": [
       {
         "tur": "Hakemli Makale",

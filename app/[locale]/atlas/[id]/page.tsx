@@ -66,7 +66,9 @@ export async function generateMetadata({
     vaka.ozet.length > 165 ? `${vaka.ozet.slice(0, 162).trim()}...` : vaka.ozet;
 
   return buildLocaleMetadata(locale, `/atlas/${vaka.id}`, {
-    title: `${vaka.baslik} (${vaka.donem})`,
+    title: vaka.baslik.includes(vaka.donem)
+      ? vaka.baslik
+      : `${vaka.baslik} (${vaka.donem})`,
     description: shortDesc,
     ogImage: media?.src,
     ogType: "article",

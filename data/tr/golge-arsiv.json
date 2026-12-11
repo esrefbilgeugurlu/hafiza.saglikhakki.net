@@ -71,6 +71,16 @@
       "bagli_vaka_id": "tuskegee-frengi-deneyi-1932"
     },
     {
+      "id": "dr-semyon-gluzman",
+      "isim": "Dr. Semyon Gluzman",
+      "rol_etiketi": "İhbarcı / Etik Direniş",
+      "donem": "1971–1983",
+      "cografya": "Kiev / Perm, SSCB (Ukrayna)",
+      "resmi_tarihin_golgesi": "Sovyet adli psikiyatrisi, siyasi muhalefeti 'yavaş (sinsi) seyirli şizofreni' tanısıyla damgalayarak muhalifleri mahkeme güvencesi olmadan özel psikiyatri hastanelerine (psikhushka) kapatıyor, hekimlerden devlet kararlarına koşulsuz itaat bekliyordu.",
+      "geri_kazanilan_hafiza": "Henüz 25 yaşındaki Ukraynalı psikiyatr Dr. Semyon Gluzman, 1971'de zorla yatırılan General Pyotr Grigorenko'nun ruh sağlığının yerinde olduğunu kanıtlayan bağımsız bir karşı-rapor hazırladı. Bu mesleki itiraz nedeniyle 7 yıl çalışma kampı ve 3 yıl sürgüne mahkûm edildi; cezaevinde Vladimir Bukovsky ile birlikte muhalifler için gizli 'Muhalifler İçin Psikiyatri El Kitabı'nı (Samizdat, 1975) yazarak psikiyatrinin siyasi araçsallaştırılmasına karşı küresel direnişin simgesi oldu.",
+      "bagli_vaka_id": "sovyet-cezalandirici-psikiyatrisi-1960"
+    },
+    {
       "id": "malone-mukwende",
       "isim": "Malone Mukwende",
       "rol_etiketi": "Direniş ve Karşı-Bellek",
@@ -117,7 +127,7 @@
       "donem": "1987–2001",
       "cografya": "New York, ABD & Cape Town, Güney Afrika",
       "resmi_tarihin_golgesi": "Hastalar yalnızca ilaç şirketlerinin ve bürokrasinin kararlarını bekleyen pasif alıcılar olarak görülüyordu.",
-      "geri_kazanilan_hafiza": "ACT UP klinik araştırma tasarımında hastaya söz hakkı kazandırdı; Zackie Achmat ve TAC ise 2001'de 39 ilaç devinin Güney Afrika'ya açtığı patent davasını düşürterek Doha Bildirgesi'ne giden yolu açtı.",
+      "geri_kazanilan_hafiza": "ACT UP klinik araştırma tasarımında hastaya söz hakkı kazandırdı; Zackie Achmat ve TAC ise 2001'de 39 çokuluslu ilaç şirketinin Güney Afrika'ya açtığı patent davasını düşürterek Doha Bildirgesi'ne giden yolu açtı.",
       "bagli_vaka_id": "hiv-aids-act-up-ve-hasta-devrimi-1987"
     },
     {

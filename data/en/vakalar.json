@@ -51,7 +51,7 @@
     "baslik": "Surgical Consent Deeds in Ottoman Sharia Court Records (Hüccet-i Şer'iyye / Rıza Senedi)",
     "donem": "1524–1677",
     "yil_siralama": 1524,
-    "cografya": "Bursa, Istanbul/Üsküdar, Konya, Gaziantep, and Tripoli, Ottoman Empire",
+    "cografya": "Bursa, Istanbul/Üsküdar, Konya, Gaziantep, and Tripoli (Trablusşam / Ottoman Syria), Ottoman Empire",
     "kapsam": "Ottoman Empire",
     "eksenler": [
       "Class Divide and Poverty",
@@ -123,7 +123,7 @@
   },
   {
     "id": "osmanli-karantina-ve-tahaffuzhaneler-1838",
-    "baslik": "Ottoman Quarantine Administration & Maritime Lazarettos (1838–1914)",
+    "baslik": "Ottoman Quarantine Administration & Maritime Lazarettos",
     "donem": "1838–1914",
     "yil_siralama": 1838,
     "cografya": "Urla (Klazomenai), Istanbul (Kavaklar), Sinop & Kamaran / El-Tor Quarantine Stations",
@@ -132,7 +132,7 @@
       "Class Divide and Poverty",
       "Racism and Colonialism"
     ],
-    "ozet": "With the creation of the Quarantine Council (Meclis-i Tahaffuz) in 1838 and the 1840 Quarantine Regulation, the Ottoman state built permanent maritime lazarettos against plague and cholera. Complexes at Urla (Klazomenai), Sinop, Istanbul's Kavaklar, and Kamaran/El-Tor on the Red Sea curbed major outbreaks, yet geopolitical pressures on international sanitary boards placed disproportionate quarantine waiting periods, disinfection fees, and prolonged detention on impoverished Hajj pilgrims, displaced migrants, and maritime workers.",
+    "ozet": "With the creation of the Quarantine Council (Meclis-i Tahaffuz) in 1838 and the 1840 Quarantine Regulation, the Ottoman state built permanent maritime lazarettos against plague and cholera. Complexes at Urla (Klazomenai), Sinop, Istanbul's Kavaklar, and Kamaran/El-Tor on the Red Sea curbed major outbreaks, yet geopolitical pressures on international sanitary boards placed disproportionate quarantine waiting periods, mandatory steam-disinfection of belongings, passage fees, and prolonged detention on impoverished Hajj pilgrims, displaced migrants, and maritime workers.",
     "iktidar_faili_ve_mekanizma": "International sanitary council diplomacy combined with Ottoman quarantine governance imposing unequal isolation costs, luggage disinfection fees, and coercive detention on poor travelers and pilgrims.",
     "silinen_isimler": [
       "Unnamed Hajj pilgrims and displaced families held for weeks inside Kamaran, El-Tor, and Klazomenai lazarettos",
@@ -162,8 +162,8 @@
         "tur": "Academic Book",
         "referans": "Gülden Sarıyıldız, Hicaz Karantina Teşkilatı, 1865–1914 (TTK, 1996); Nuran Yıldırım, İstanbul'un Sağlık Tarihi (2010, Lazarettos section)",
         "kanit_notu": "Provides archival operating records for Kamaran, El-Tor, Urla Klazomenai, and Istanbul maritime stations.",
-        "url": "https://dergipark.org.tr/tr/search?q=Hicaz+Karantina+Tahaffuzhane&section=articles",
-        "url_etiketi": "DergiPark"
+        "url": "https://search.worldcat.org/search?q=Gulden+Sariyildiz+Hicaz+Karantina+Teskilati",
+        "url_etiketi": "WorldCat / TTK"
       }
     ]
   },
@@ -401,13 +401,13 @@
       "Racism and Colonialism",
       "Class Divide and Poverty"
     ],
-    "ozet": "Following the 1896 Bombay bubonic plague outbreak, British colonial authorities enacted the sweeping Epidemic Diseases Act of February 4, 1897. Armed house-to-house searches, humiliating public strip-inspections at railway stations, demolition of working-class tenements, and forced segregation camps provoked fierce public opposition. Simultaneously, Waldemar Haffkine tested early anti-plague vaccines in colonial prisons and poor neighborhoods, and in 1902 tetanus contamination in a vaccine bottle at Mulkowal, Punjab killed 19 villagers.",
+    "ozet": "Following the 1896 Bombay bubonic plague outbreak, British colonial authorities enacted the sweeping Epidemic Diseases Act of February 4, 1897. Armed house-to-house searches, humiliating public strip-inspections at railway stations, demolition of working-class tenements, and forced segregation camps provoked fierce public opposition. Simultaneously, Waldemar Haffkine tested early anti-plague vaccines in colonial prisons and poor neighborhoods, and in 1902 tetanus contamination in a vaccine bottle at Mulkowal, Punjab (due to manufacturing sterility lapses) killed 19 villagers.",
     "iktidar_faili_ve_mekanizma": "Militarized colonial epidemic policing, racially stratified inspection checkpoints, slum demolition, and early mass inoculation campaigns lacking strict manufacturing sterility oversight.",
     "silinen_isimler": [
       "Working-class Bombay and Poona residents subjected to armed home searches and forced camp segregation in 1897",
       "19 Punjab villagers killed by contaminated vaccine batch in the 1902 Mulkowal tragedy"
     ],
-    "direnis_ve_karsi_bellek": "Indian nationalist and community newspapers (notably Kesari) exposing coercive searches, neighborhood strikes halting humiliating railway examinations, and post-Mulkowal reforms tightening bacteriological sterility standards.",
+    "direnis_ve_karsi_bellek": "Indian nationalist and community newspapers (notably Kesari and Bal Gangadhar Tilak) exposing coercive searches, neighborhood strikes halting humiliating railway examinations, and post-Mulkowal reforms tightening bacteriological sterility standards.",
     "bugunku_izi": "The enduring legal debate across South Asia over emergency powers rooted in the 1897 Act and the principle that epidemic control collapses without community trust and consent.",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "belirsizlik_ve_sinir": "Haffkine's plague vaccine achieved genuine mortality reduction in later field trials, yet the 1902 Mulkowal tetanus outbreak exposed critical gaps in colonial laboratory quality assurance and transparency.",
@@ -445,7 +445,7 @@
     "eksenler": [
       "Racism and Colonialism",
       "Prisoners of War and State Violence",
-      "Pharmaceutical Industry and the Global South"
+      "R&D, Intellectual Property and Global Access"
     ],
     "ozet": "During colonial sleeping-sickness (trypanosomiasis) epidemics, European imperial medicine ran coercive, high-risk mass campaigns. In 1906–1907, Nobel laureate Robert Koch administered high-dose arsenic (Atoxyl) in internment-like camps on the Ssese Islands in German East Africa, blinding many patients through optic nerve toxicity. After WWII (1948–1954), French and Belgian colonial medical teams conducted 'lomidinization'—compulsory six-monthly mass preventive pentamidine (Lomidine) injection sweeps—requiring written consent from Europeans while forcibly injecting millions of African villagers; in November 1954, contaminated prophylactic Lomidine injections administered to roughly 300 villagers in Gribi (Yokadouma subdivision, eastern French Cameroon) caused fulminant gas gangrene and dozens of deaths.",
     "iktidar_faili_ve_mekanizma": "German and French colonial military-medical mobilization teams using compulsory quarantine camps and non-consensual mass injection sweeps over colonized subjects.",
@@ -611,23 +611,23 @@
   },
   {
     "id": "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926",
-    "baslik": "Early Republican Malaria & Trachoma Campaigns and the 1933 Medical Reform (1925–1946)",
+    "baslik": "Early Republican Malaria & Trachoma Campaigns and the 1933 Medical Reform",
     "donem": "1925–1946",
     "yil_siralama": 1926,
     "cografya": "Adana (Çukurova), Aydın, Adıyaman, Malatya & Ankara / Istanbul, Turkey",
     "kapsam": "Turkey / Republic",
     "eksenler": [
       "Class Divide and Poverty",
-      "Prisoners of War and State Violence"
+      "Public Health Governance and Transparency"
     ],
-    "ozet": "To confront endemic malaria and trachoma devastating Anatolia's early Republican population, Health Minister Dr. Refik Saydam enacted Law No. 839 on Malaria Control in May 1926, rolling out free quinine, regional trachoma hospitals, and marsh-drainage campaigns. Alongside major public-health gains, rural villagers faced compulsory blood-smear screening and unpaid corvée labor obligations for swamp drainage. The 1933 University Reform (Law No. 2252) also brought refugee German-Jewish medical scholars—including Philipp Schwartz, Erich Frank, Julius Hirsch, and Rudolf Nissen—into Turkish medical faculties and hygiene institutes.",
+    "ozet": "To confront endemic malaria and trachoma devastating Anatolia's early Republican population, Health Minister Dr. Refik Saydam enacted Law No. 839 on Malaria Control in May 1926, rolling out free quinine, regional trachoma hospitals, and marsh-drainage campaigns. Alongside major public-health gains, rural villagers faced compulsory blood-smear screening and unpaid corvée labor obligations for swamp drainage. The 1933 University Reform (Law No. 2252) also brought émigré medical scholars fleeing Nazi Germany (many of Jewish heritage)—including Philipp Schwartz, Erich Frank, Julius Hirsch, and Rudolf Nissen—into Turkish medical faculties and hygiene institutes.",
     "iktidar_faili_ve_mekanizma": "Top-down public-health mobilization pairing free clinic care and scientific infrastructure with compulsory rural examinations and uncompensated swamp-drainage labor levies.",
     "silinen_isimler": [
       "Rural agricultural workers and villagers conscripted into compulsory marsh-drainage labor in Çukurova and Aydın",
       "Impoverished trachoma patients treated in crowded Southeastern Anatolian clinics in Adıyaman and Malatya"
     ],
     "direnis_ve_karsi_bellek": "Dr. Refik Saydam, trachoma organizer Dr. Nuri Fehmi Ayberk, and post-1933 refugee scientists institutionalizing free community health services while local resistance against labor conscription pushed public health toward salaried civic clinics.",
-    "bugunku_izi": "Successful historical eradication of endemic malaria and trachoma in Turkey alongside modern public-health standards rejecting forced labor mandates in disease control.",
+    "bugunku_izi": "Successful historical eradication of endemic malaria and trachoma in Turkey alongside modern public-health standards prioritizing community-based outreach and rights safeguards over coercive labor mandates.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "Early Republican anti-malaria and anti-trachoma campaigns saved lives and prevented mass blindness; historical critique focuses on unequal rural corvée labor and coercive enforcement methods.",
     "kaynaklar": [
@@ -648,7 +648,7 @@
       {
         "tur": "Academic Book",
         "referans": "Arnold Reisman, Turkey's Modernization: Refugees from Nazism and Atatürk's Vision (New Academia Publishing, 2006)",
-        "kanit_notu": "Chronicles how German-Jewish refugee physicians reshaped Turkish medical curricula, clinics, and public-health research after 1933.",
+        "kanit_notu": "Chronicles how émigré physicians fleeing Nazi Germany reshaped Turkish medical curricula, clinics, and public-health research after 1933.",
         "url": "https://search.worldcat.org/search?q=Arnold+Reisman+Turkey+Modernization+Refugees+from+Nazism",
         "url_etiketi": "WorldCat Record"
       }
@@ -753,7 +753,7 @@
     "kapsam": "Global",
     "eksenler": [
       "Class Divide and Poverty",
-      "Pharmaceutical Industry and the Global South"
+      "R&D, Intellectual Property and Global Access"
     ],
     "ozet": "Modern pharmacovigilance and clinical safety oversight emerged from two landmark regulatory failures. [Lübeck · 1930]: In Lübeck, Germany, oral BCG tuberculosis vaccine lots accidentally cross-contaminated in a local laboratory with virulent human tubercle bacilli (the Kiel strain) were given to 251 newborns; widely cited in historical accounts as 72 infant deaths, a 2022 pathological reassessment established 67 confirmed tuberculosis deaths, prompting the February 28, 1931 German Reich Guidelines on Human Experimentation (Richtlinien). [United States · 1937]: Seven years later, S.E. Massengill Co. marketed 'Elixir Sulfanilamide' dissolved in toxic diethylene glycol without toxicity testing; over 100 deaths drove passage of the 1938 U.S. Federal Food, Drug, and Cosmetic Act requiring premarket safety proof.",
     "iktidar_faili_ve_mekanizma": "Unchecked laboratory cross-contamination (Lübeck) and an unregulated commercial drug market lacking mandatory premarket animal and toxicity testing (1937 U.S.).",
@@ -768,22 +768,22 @@
     "kaynaklar": [
       {
         "tur": "Peer-Reviewed Article",
-        "referans": "Peter R. Donald, Stefan H. E. Kaufmann et al., 'Pathogenesis of tuberculosis: the 1930 Lübeck disaster revisited', European Respiratory Review, 31(164), 2022, 220046 (PMID: 35768132)",
-        "kanit_notu": "Distinguishes the 72 historical fatalities from 67 direct tuberculosis deaths in the 2022 Lübeck pathology audit (PMID: 35768132).",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/35768132/",
+        "referans": "Peter R. Donald, Stefan H. E. Kaufmann et al., 'Pathogenesis of tuberculosis: the 1930 Lübeck disaster revisited', European Respiratory Review, 31(164), 2022, 220046 (PMID: 35768133)",
+        "kanit_notu": "Distinguishes the 72 historical fatalities from 67 direct tuberculosis deaths in the 2022 Lübeck pathology audit (PMID: 35768133).",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35768133/",
         "url_etiketi": "PubMed"
       },
       {
         "tur": "Legislation / Transcript",
-        "referans": "Prussian Directive (1900); Reich Ministry of the Interior Richtlinien (Feb 28, 1931); U.S. Federal Food, Drug, and Cosmetic Act of 1938 (Public Law 75-717)",
-        "kanit_notu": "Substantiates the 1900 Prussian Directive, 1931 Reich Guidelines, and 1938 U.S. Federal Food, Drug, and Cosmetic Act.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/8973235/",
+        "referans": "Prussian Directive (1900); Reich Ministry of the Interior Richtlinien (Feb 28, 1931); Vollmann & Winau, BMJ (1996, PMID: 8973233)",
+        "kanit_notu": "Documents the 1900 Prussian Directive and 1931 Reich Human Experimentation Guidelines (PMID: 8973233).",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8973233/",
         "url_etiketi": "PubMed (1900/1931)"
       },
       {
         "tur": "Primary Archive",
-        "referans": "Carol Ballentine, 'Taste of Raspberries, Taste of Death: The 1937 Elixir Sulfanilamide Incident', FDA History Archives (1981)",
-        "kanit_notu": "Documents the 105 fatalities and diethylene glycol toxicology uncovered during the 1937 FDA investigation.",
+        "referans": "U.S. Federal Food, Drug, and Cosmetic Act of 1938 (Public Law 75-717); Carol Ballentine, 'Taste of Raspberries, Taste of Death: The 1937 Elixir Sulfanilamide Incident', FDA History Archives (1981)",
+        "kanit_notu": "Documents the 105 fatalities uncovered in the 1937 FDA toxicology investigation and passage of the 1938 FD&C Act.",
         "url": "https://www.fda.gov/files/about%20fda/published/The-Sulfanilamide-Disaster.pdf",
         "url_etiketi": "FDA Official PDF"
       },
@@ -1063,7 +1063,7 @@
     "eksenler": [
       "Racism and Colonialism",
       "Patriarchy and the Female Body",
-      "Pharmaceutical Industry and the Global South"
+      "R&D, Intellectual Property and Global Access"
     ],
     "ozet": "[Baltimore · 1951]: Cervical cancer cells were taken without consent from Henrietta Lacks in a racially segregated ward at Johns Hopkins Hospital; as the first immortal human cell line (HeLa), they enabled the polio vaccine and cancer research while her family remained unaware for decades. [Río Piedras, Puerto Rico · 1956]: Five years later, the first oral contraceptive (Enovid) was field-tested on low-income women in colonial Puerto Rico without full disclosure of its experimental status; severe side effects were dismissed, and three participants who died during the trial were not autopsied—leaving causal links to the high-dose formulation officially uninvestigated.",
     "iktidar_faili_ve_mekanizma": "Segregated charity wards, looser regulatory oversight in colonial territories, and the commercialization of human biological material without consent.",
@@ -1154,7 +1154,7 @@
     "kapsam": "Global",
     "eksenler": [
       "Patriarchy and the Female Body",
-      "Pharmaceutical Industry and the Global South"
+      "R&D, Intellectual Property and Global Access"
     ],
     "ozet": "[DES · 1953–1971]: Synthetic estrogen DES (diethylstilbestrol) continued to be prescribed to millions of pregnant women for 18 years even after Dieckmann et al. (1953) proved it failed to prevent miscarriages; in 1971, Herbst et al. linked prenatal DES exposure to rare clear-cell vaginal adenocarcinoma in 'DES daughters.' [Dalkon Shield · 1970–1976]: Over the same era, Tatum et al. (1975) demonstrated in JAMA how the Dalkon Shield IUD's sheathed multifilament tail could wick vaginal bacteria upward via capillary action, while the CDC's 1983 epidemiological assessment documented an approximately fivefold higher risk of pelvic inflammatory disease compared with other IUDs.",
     "iktidar_faili_ve_mekanizma": "Absence of premarket safety regulation for medical devices, aggressive marketing overriding null clinical trial evidence, and lax oversight of women's reproductive products.",
@@ -1250,7 +1250,7 @@
     "kapsam": "Global",
     "eksenler": [
       "Patriarchy and the Female Body",
-      "Pharmaceutical Industry and the Global South"
+      "R&D, Intellectual Property and Global Access"
     ],
     "ozet": "Marketed across more than 40 countries in the late 1950s as a 'completely safe' sedative and morning-sickness remedy without adequate fetal safety testing, thalidomide caused severe limb malformations in roughly 10,000 newborns worldwide and thousands of pregnancy losses. In the United States, FDA reviewer Dr. Frances Oldham Kelsey withstood intense commercial pressure, repeatedly blocking approval for lack of rigorous safety data and averting a nationwide disaster.",
     "iktidar_faili_ve_mekanizma": "Weak pre-market drug regulation, insufficient research on pregnancy physiology, and aggressive commercial timelines.",
@@ -1280,7 +1280,7 @@
   },
   {
     "id": "sovyet-cezalandirici-psikiyatrisi-1960",
-    "baslik": "Soviet Punitive Psychiatry: 'Sluggish Schizophrenia' & Dr. Gluzman's Dissent (1960–1989)",
+    "baslik": "Soviet Punitive Psychiatry: 'Sluggish Schizophrenia' & Dr. Gluzman's Dissent",
     "donem": "1960–1989",
     "yil_siralama": 1960,
     "cografya": "Moscow (Serbsky Institute), Leningrad & Kyiv, USSR",
@@ -1289,7 +1289,7 @@
       "Prisoners of War and State Violence",
       "Disability and Eugenics"
     ],
-    "ozet": "From the 1960s through the late 1980s, Soviet authorities bypassed criminal trials by committing political and religious dissidents to Interior Ministry special psychiatric hospitals (psikhushkas). Under Moscow Serbsky Institute Director Andrei Snezhnevsky's elastic diagnosis of 'sluggish schizophrenia' (vyalotekushchaya shizofreniya), 'reform delusions' were classified as mental illness, subjecting figures such as Vladimir Bukovsky, Natalya Gorbanevskaya, and Leonid Plyushch to indefinite confinement and punitive haloperidol and sulfazine injections.",
+    "ozet": "From the 1960s through the late 1980s, Soviet authorities bypassed criminal trials by committing political dissidents, human-rights defenders, and religious believers to Interior Ministry special psychiatric hospitals (psikhushkas). Under Moscow Serbsky Institute Director Andrei Snezhnevsky's elastic diagnosis of 'sluggish schizophrenia' (vyalotekushchaya shizofreniya), 'reform delusions' or 'anti-social dissent' were classified as mental illness, subjecting figures such as Vladimir Bukovsky, Natalya Gorbanevskaya, and Leonid Plyushch to indefinite confinement and punitive haloperidol and sulfazine injections.",
     "iktidar_faili_ve_mekanizma": "KGB and Interior Ministry control over forensic psychiatry using politicized diagnostic criteria to bypass open courts and administer punitive neuroleptic drugs.",
     "silinen_isimler": [
       "Hundreds of Soviet human-rights petitioners, labor activists, and religious believers confined inside special psychiatric hospitals",
@@ -1318,8 +1318,8 @@
         "tur": "Primary Archive",
         "referans": "Vladimir Bukovsky & Semyon Gluzman, 'A Manual on Psychiatry for Dissidents' (Samizdat, 1975); World Psychiatric Association, Declaration of Hawaii (1977)",
         "kanit_notu": "Provides Gluzman's clinical survival manual for dissidents and the 1977 international ethics code banning political abuse.",
-        "url": "https://www.wpanet.org/current-madrid-declaration",
-        "url_etiketi": "WPA Ethics Archive"
+        "url": "https://www.globalhealthrights.org/instrument/madrid-declaration-on-ethical-standards-for-psychiatric-practice/",
+        "url_etiketi": "WPA / Global Health Rights"
       }
     ]
   },
@@ -1437,8 +1437,8 @@
         "tur": "Legislation / Transcript",
         "referans": "Malta Gender Identity, Gender Expression and Sex Characteristics Act (2015); UN OHCHR & Council of Europe Human Rights Reports on Intersex People",
         "kanit_notu": "Provides the 2015 Malta Act and UN/Council of Europe frameworks prohibiting non-consensual intersex surgeries.",
-        "url": "https://legislation.mt/",
-        "url_etiketi": "Malta Legislation"
+        "url": "https://legislation.mt/eli/cap/540/eng",
+        "url_etiketi": "Malta Legislation (Cap. 540)"
       }
     ]
   },
@@ -1528,22 +1528,22 @@
   },
   {
     "id": "turkiye-maden-asbest-ve-cevre-sagligi-1986",
-    "baslik": "Mining Health, Asbestos, Chernobyl Secrecy & Academic Freedom in Turkey (1986–2014)",
+    "baslik": "Mining Health, Asbestos, Chernobyl Secrecy & Environmental Research Freedom in Turkey",
     "donem": "1986–2014",
     "yil_siralama": 1986,
     "cografya": "Zonguldak, Black Sea Coast, Dilovası (Kocaeli) & Soma (Manisa), Turkey",
     "kapsam": "Turkey / Republic",
     "eksenler": [
       "Class Divide and Poverty",
-      "Prisoners of War and State Violence"
+      "Public Health Governance and Transparency"
     ],
-    "ozet": "In modern Turkey, workplace and environmental health has repeatedly collided with industrial pressure and data secrecy: delayed public disclosure of Black Sea radiation measurements after the 1986 Chernobyl disaster, rural Anatolian environmental asbestos exposure causing malignant mesothelioma, subcontracted Zonguldak coal-mine pneumoconiosis, and the May 13, 2014 Soma mine disaster killing 301 miners. Meanwhile, when public-health professor Dr. Onur Hamzaoğlu published findings of heavy-metal contamination in infant meconium and breast milk in industrial Dilovası in 2011, administrative and criminal proceedings triggered nationwide defense of scientific transparency.",
-    "iktidar_faili_ve_mekanizma": "Subcontracted mining production pressure undermining safety enforcement, withholding of environmental radiation/pollution data, and legal retaliation against researchers publishing industrial health hazards.",
+    "ozet": "In modern Turkey, workplace and environmental health has repeatedly collided with industrial pressure and data secrecy: delayed public disclosure of Black Sea radiation measurements after the 1986 Chernobyl disaster, rural Anatolian environmental asbestos exposure causing malignant mesothelioma, subcontracted Zonguldak coal-mine pneumoconiosis, and the May 13, 2014 Soma mine disaster killing 301 miners. Meanwhile, when public-health professor Dr. Onur Hamzaoğlu published findings of heavy-metal contamination in infant meconium and breast milk in industrial Dilovası in 2011, administrative and judicial proceedings triggered nationwide defense of scientific transparency.",
+    "iktidar_faili_ve_mekanizma": "Subcontracted mining production pressure undermining safety enforcement, delayed and incomplete public disclosure of environmental radiation and pollution data, and administrative or legal retaliation against researchers publishing industrial health hazards.",
     "silinen_isimler": [
       "301 miners killed in the May 13, 2014 Soma coal-mine disaster and subcontracted workers developing fatal pneumoconiosis",
-      "Anatolian villagers exposed to natural environmental asbestos and industrial-zone mothers in Dilovası"
+      "Anatolian villagers exposed to natural environmental asbestos alongside families and mothers bearing industrial pollution burdens in Dilovası"
     ],
-    "direnis_ve_karsi_bellek": "The Turkish Medical Association (TTB), pulmonologists and public-health researchers (Metintaş et al., Hamzaoğlu), and miners' unions producing independent exposure studies, winning Turkey's 2013 asbestos ban and advancing scientific freedom.",
+    "direnis_ve_karsi_bellek": "The Turkish Medical Association (TTB), pulmonologists and public-health researchers (Metintaş et al., Hamzaoğlu), and miners' unions producing independent exposure studies, winning Turkey's 2013 asbestos ban, launching the National Mesothelioma Control Plan, and defending scientific freedom.",
     "bugunku_izi": "The 2013 Occupational Asbestos Safety Regulation and the recognition that unrestricted publication of independent environmental and occupational health findings is essential to the right to health.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "Long-term Black Sea cancer attribution after Chernobyl involves multifactorial epidemiology, whereas early radiation secrecy, Soma mine audit violations, asbestos mesothelioma mortality, and Dilovası proceedings are extensively documented.",
@@ -1556,6 +1556,13 @@
         "url_etiketi": "TBMM Inquiry Report"
       },
       {
+        "tur": "Legislation / Transcript",
+        "referans": "Regulation on Health and Safety Measures in Working with Asbestos (Official Gazette of the Republic of Turkey, Jan 25, 2013, No. 28539)",
+        "kanit_notu": "Provides the official 2013 Turkish regulatory text prohibiting asbestos use and mandating industrial fiber monitoring.",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2013/01/20130125-24.htm",
+        "url_etiketi": "Official Gazette (28539)"
+      },
+      {
         "tur": "Peer-Reviewed Article",
         "referans": "Selma Metintaş, Güntülü Ak & Muzaffer Metintaş, 'Potential years of life and productivity loss due to malignant mesothelioma in Turkey', Archives of Environmental & Occupational Health, 75(7), 2020, 406–412 (PMID: 32282287)",
         "kanit_notu": "Quantifies national mortality and years-of-life lost from environmental and occupational asbestos in Turkey (PMID: 32282287).",
@@ -1563,7 +1570,7 @@
         "url_etiketi": "PubMed"
       },
       {
-        "tur": "Peer-Reviewed Article",
+        "tur": "Professional Association Report",
         "referans": "Turkish Medical Association (TTB), Soma Mine Disaster Report (2014) & Dilovası Environmental Health / Academic Freedom Statements",
         "kanit_notu": "Documents independent physician investigations into Soma safety lapses and public-health defense of the Dilovası studies.",
         "url": "https://www.ttb.org.tr/",
@@ -1579,12 +1586,12 @@
     "cografya": "United States, South Africa, and the Global South",
     "kapsam": "Global",
     "eksenler": [
-      "Pharmaceutical Industry and the Global South",
+      "R&D, Intellectual Property and Global Access",
       "Class Divide and Poverty",
       "Racism and Colonialism"
     ],
     "ozet": "During the early HIV/AIDS crisis, state neglect, stigma, and rigid placebo trials left dying patients barred from experimental therapies while women and marginalized patients were systematically excluded. Founded in 1987, ACT UP mastered clinical trial science and staged direct actions at the FDA, winning the 'Parallel Track' access pathway and patient seats in trial design. In 2001, South Africa's Treatment Action Campaign (TAC) and global allies forced 39 multinational drugmakers to drop their lawsuit blocking generic antiretrovirals, paving the way for the WTO Doha Declaration on TRIPS and Public Health.",
-    "iktidar_faili_ve_mekanizma": "Early epidemic neglect, top-down trial bureaucracy excluding affected patients, and intellectual property monopolies pricing life-saving treatments out of reach in the Global South.",
+    "iktidar_faili_ve_mekanizma": "Early epidemic neglect, top-down trial bureaucracy excluding affected patients, and strict intellectual property barriers pricing life-saving treatments out of reach in the Global South.",
     "silinen_isimler": [
       "Millions of people living with HIV who died excluded from early trials or priced out of antiretroviral therapy"
     ],
@@ -1716,7 +1723,7 @@
     "silinen_isimler": [
       "Impoverished women who died from preventable puerperal fever in 19th-century hospital wards",
       "Dr. Shalon Irving (1980–2017, CDC health-equity epidemiologist)",
-      "Women subjected to unconsented obstetric interventions or delayed postpartum diagnosis"
+      "Women subjected to routine obstetric interventions without clinical justification or consent, disrespect, or delayed postpartum diagnosis"
     ],
     "direnis_ve_karsi_bellek": "Semmelweis's empirical fight for hand hygiene; legal recognition of 'obstetric violence' across Latin America; Wanda Irving's Dr. Shalon's Maternal Action Project; and WHO's 2014 Respectful Maternity Care framework.",
     "bugunku_izi": "Pairing lifesaving clinical obstetrics with respectful listening, explicit consent, the CDC 'Hear Her' warning-sign standard, and systemic reform to close preventable racial and class gaps in maternal survival.",
@@ -1855,7 +1862,7 @@
     "kapsam": "Global",
     "eksenler": [
       "Class Divide and Poverty",
-      "Pharmaceutical Industry and the Global South",
+      "R&D, Intellectual Property and Global Access",
       "Prisoners of War and State Violence"
     ],
     "ozet": "Under International Good Clinical Practice (ICH-GCP, 1996) and independent ethics boards, modern clinical research is governed far more rigorously than in the past. Yet structural inequalities persist in subtler forms: most high-risk Phase I toxicity trials occur in the U.S. and Western Europe, where sociological studies document a disproportionate reliance on uninsured, low-income, and minority 'professional volunteers.' Large-scale Phase II/III trials shifted rapidly to the Global South and Eastern Europe from the 1990s onward (including early crises such as the 1996 Kano meningitis controversy in Nigeria), raising 'ethics dumping' and post-trial access concerns. In active war zones, meanwhile, the primary medical violence is not secret commercial testing, but attacks on hospitals and the blockade of essential medicines and vaccines.",
@@ -1902,7 +1909,7 @@
     "cografya": "Global North – Global South Axis",
     "kapsam": "Global",
     "eksenler": [
-      "Pharmaceutical Industry and the Global South",
+      "R&D, Intellectual Property and Global Access",
       "Class Divide and Poverty"
     ],
     "ozet": "Global biomedical R&D does not align proportionally with global disease burden: between 2000 and 2011, only 4% of newly approved drugs and vaccines targeted neglected diseases affecting low-income populations. The COVID-19 pandemic highlighted both the extraordinary speed of modern vaccine science and the stark access divide between high- and low-income nations, exposing deep policy tensions between patent-funded innovation and emergency global access mechanisms such as technology transfer and temporary intellectual property waivers.",
@@ -1934,13 +1941,13 @@
   },
   {
     "id": "nadir-hastaliklar-yetim-ilac-paradoksu",
-    "baslik": "Rare ('Orphan') Diseases: From Public Funding to Private Monopolies, Pricing, and Access",
+    "baslik": "Rare ('Orphan') Diseases: Public Discovery, Market Exclusivity, and Sustainable Access",
     "donem": "1983–Present",
     "yil_siralama": 2022,
     "cografya": "Global (USA, Europe, and Middle-/Low-Income Countries Including Turkey)",
     "kapsam": "Global",
     "eksenler": [
-      "Pharmaceutical Industry and the Global South",
+      "R&D, Intellectual Property and Global Access",
       "Class Divide and Poverty",
       "Racism and Colonialism",
       "Disability and Eugenics"
@@ -1955,7 +1962,7 @@
     "direnis_ve_karsi_bellek": "Rare-disease patient coalitions advocating for universal newborn screening, affordability clauses attached to publicly funded discoveries, pricing transparency, and cross-country joint procurement.",
     "bugunku_izi": "Forging transparent public-interest pricing and access frameworks that sustain high-risk biomedical innovation without overwhelming public healthcare budgets in middle-income countries.",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
-    "belirsizlik_ve_sinir": "High clinical failure rates and late-stage development costs in rare diseases are genuine; the policy critique targets not innovation itself, but the conversion of publicly and philanthropically seeded discoveries into opaque monopoly pricing that strains public access.",
+    "belirsizlik_ve_sinir": "High clinical failure rates and late-stage development costs in rare diseases are genuine; the policy critique targets not innovation itself, but the conversion of publicly and philanthropically seeded discoveries into opaque high exclusive pricing that strains public access.",
     "kaynaklar": [
       {
         "tur": "Peer-Reviewed Article",

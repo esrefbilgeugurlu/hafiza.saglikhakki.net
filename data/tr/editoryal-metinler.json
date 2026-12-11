@@ -4,7 +4,7 @@
       "sahne": 1,
       "etiket": "AÇILIŞ SORUSU",
       "baslik": "Tıp hepimiz için gelişti. Peki bedelini kim ödedi?",
-      "metin": "Modern tıp tarihi genellikle beyaz önlüklü öncülerin ve parlak buluşların çizgisel hikâyesi olarak anlatılır. Oysa arşivlerin karanlık odalarına indiğimizde bambaşka bir gerçekle karşılaşırız: Bugün hayatımızı kurtaran pek çok cihazın, ilacın ve etik kuralın arkasında rızası alınmamış, adı kayıtlardan silinmiş ve 'gözden çıkarılabilir' sayılmış bedenler vardır."
+      "metin": "Modern tıp tarihi genellikle beyaz önlüklü öncülerin ve parlak buluşların çizgisel hikâyesi olarak anlatılır. Oysa arşivlerin karanlık odalarına indiğimizde bambaşka bir gerçekle karşılaşırız: tıp tarihindeki belirli kritik dönüm noktalarına damga vuran bazı cihazların, ilaçların ve etik kuralların arkasında rızası alınmamış, adı kayıtlardan silinmiş ve 'gözden çıkarılabilir' sayılmış bedenler vardır."
     },
     {
       "sahne": 2,
@@ -42,7 +42,7 @@
     },
     {
       "baslik": "Travma Pornosundan Kaçınma",
-      "aciklama": "Mağdurları dijital alanda yeniden nesneleştirecek tıbbi şiddet ve şok fotoğrafları kullanılmaz. Görsel anlatı nesneler, kamu malı çizimler, belge taramaları ve 'Arşivsel Sessizlik' boş çerçeveleri üzerinden kurulur."
+      "aciklama": "Mağdurları dijital alanda yeniden nesneleştirecek tıbbi zorlama ve şok fotoğrafları kullanılmaz. Görsel anlatı nesneler, doğrulanmış arşiv fotoğrafları, kamu malı çizimler, belge taramaları ve 'Arşivsel Sessizlik' boş çerçeveleri üzerinden kurulur."
     },
     {
       "baslik": "Bilim Yanlısı Eleştirel Çerçeve",
@@ -101,7 +101,7 @@
     {
       "terim": "Yetim İlaç Paradoksu",
       "donem_veya_baglam": "1983 ABD / 2000 AB Mevzuatı → Günümüz",
-      "aciklama": "Nadir hastalıklara teşvik için verilen pazar münhasırlığı sayesinde yüzlerce yeni tedavi geliştirilmiş olsa da kamu fonlu temel keşiflerin milyon dolarlık tekel fiyatlarına dönüşmesi ve nadir hastalıkların %90+'ının hâlâ tedavisiz kalması çelişkisidir.",
+      "aciklama": "Nadir hastalıklara teşvik için verilen pazar münhasırlığı sayesinde yüzlerce yeni tedavi geliştirilmiş olsa da kamu fonlu temel keşiflerin münhasırlık dönemindeki milyon dolarlık fiyatlara dönüşmesi ve nadir hastalıkların %90+'ının hâlâ tedavisiz kalması çelişkisidir.",
       "bagli_vaka_id": "nadir-hastaliklar-yetim-ilac-paradoksu"
     },
     {
@@ -114,9 +114,16 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "12 Aralık 2026",
+      "surum": "v1.7",
+      "baslik": "Çapraz Arşiv Senkronizasyonu, PMID/Görsel Doğrulaması, Ton Kalibrasyonu & 20 Slaytlık Sunum Paketi",
+      "aciklama": "Yeni 5 vaka Gölge Arşiv (17. isim: Dr. Semyon Gluzman) ve Direniş & Biyoetik Çizelgesi'ne (25–26. maddeler: 1977 WPA Hawaii/1996 Madrid Bildirgeleri ve 2013 Asbest Yönetmeliği) bağlandı; Gölge Arşiv'deki 17/17 isme telif-güvenli gerçek arşiv fotoğrafları eklendi ve 1963 JCDH dosyasına doğru East Flatbush (Kingsbrook) yerleşke fotoğrafı kondu. Donald (2022) ve Vollmann & Winau (1996) PMID/PMCID kayıtları ile WPA/Malta/Resmî Gazete 28539 bağlantıları düzeltildi; çift tarihli <title>, Atlas SSR ön-render, Chicago atıf dili ve 20 slayt duyurusu hataları giderildi; eksen adlandırmaları ve editoryal ton çok paydaşlı sağlık eşitliği çerçevesine kalibre edildi; TR/EN eğitim sunumlarına çok paydaşlı iş birliği slaytı ile 'Teşekkürler' kapanış slaytı eklenerek paket 20 slayta genişletildi.",
+      "bagli_vaka_id": "sovyet-cezalandirici-psikiyatrisi-1960"
+    },
+    {
+      "tarih": "12 Aralık 2026",
       "surum": "v1.6",
       "baslik": "5 Yeni Tarihsel Dosya (40 → 45 Vaka), %100 Doğrulanmış Kaynak URL'leri, 14 Gerçek Arşiv Fotoğrafı & Çoklu Pin / Yazdırma Araçları",
-      "aciklama": "Arşive Osmanlı Tahaffuzhaneleri (1838), Britanya Hindistanı Veba Kampları ve Mulkowal (1897–1902), Erken Cumhuriyet Sıtma/Trahom Mücadelesi ve 1933 Reformu (1926), Sovyet Cezalandırıcı Psikiyatrisi (1960–1989) ve Türkiye Maden, Asbest, Çernobil ve Dilovası Çevre Sağlığı (1986–2014) dosyaları eklendi. 45 vaka dosyasındaki 125 kaynağın ve 24 etik dönüm noktasının %100'üne doğrulanmış PMID/DOI/resmî arşiv bağlantısı eklendi; 14 gerçek kamu malı/Commons arşiv fotoğrafı entegre edilerek vaka görsellerinin 40/45'i otantik fotoğraflara geçirildi. Haritaya 14 çoklu saha dosyası için ikincil pinler, zoom/pan ve URL ile paylaşılan filtre durumu eklendi; her vaka sayfasına APA/Chicago/BibTeX kaynak kopyalama ve A4 PDF/Yazdır aracı eklendi.",
+      "aciklama": "Arşive Osmanlı Tahaffuzhaneleri (1838), Britanya Hindistanı Veba Kampları ve Mulkowal (1897–1902), Erken Cumhuriyet Sıtma/Trahom Mücadelesi ve 1933 Reformu (1926), Sovyet Cezalandırıcı Psikiyatrisi (1960–1989) ve Türkiye Maden, Asbest, Çernobil ve Dilovası Çevre Sağlığı (1986–2014) dosyaları eklendi. 45 vaka dosyasındaki 125 kaynağın ve 24 etik dönüm noktasının %100'üne doğrulanmış PMID/DOI/resmî arşiv bağlantısı eklendi; 14 gerçek kamu malı/Commons arşiv fotoğrafı entegre edilerek vaka görsellerinin 40/45'i otantik fotoğraflara geçirildi. Haritaya 21 çoklu saha dosyası için ikincil pinler, zoom/pan ve URL ile paylaşılan filtre durumu eklendi; her vaka sayfasına APA/Chicago/BibTeX kaynak kopyalama ve A4 PDF/Yazdır aracı eklendi.",
       "bagli_vaka_id": "sovyet-cezalandirici-psikiyatrisi-1960"
     },
     {
@@ -128,7 +135,7 @@
     },
     {
       "tarih": "11 Aralık 2026",
-      "surum": "v1.3",
+      "surum": "v1.4",
       "baslik": "1885 Osmanlı Aşı Düzenlemesi, 1900 Prusya Yönergesi ve 2022 Lübeck Revizyonu",
       "aciklama": "Aşı Hafızası dosyasına 30 Mayıs 1885 tarihli 9 maddelik düzenleme ile 21 Temmuz 1894 tarihli 25 maddelik nizamname arasındaki kapsam farkı işlendi; Etik Çizelgesi'ne 29 Aralık 1900 Prusya Yönergesi (Vollmann & Winau, BMJ 1996) eklendi; 1930 Lübeck BCG faciasında tarihsel 72 ölüm aktarımı ile 2022 ERR değerlendirmesindeki 67 tüberküloz ölümü ayrıştırıldı.",
       "bagli_vaka_id": "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892"

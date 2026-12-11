@@ -13,8 +13,8 @@
       "lubeck-bcg-ve-elixir-sulfanilamide-1930",
       "osmanli-ebelik-ve-frengi-denetimi"
     ],
-    "referans": "Prussian Minister of Religious, Educational and Medical Affairs Directive (Dec 29, 1900); J. Vollmann & R. Winau, 'Informed consent in human experimentation before the Nuremberg code', BMJ, 313(7070), 1996, 1445–1449 (PMID: 8973235)",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/8973235/",
+    "referans": "Prussian Minister of Religious, Educational and Medical Affairs Directive (Dec 29, 1900); J. Vollmann & R. Winau, 'Informed consent in human experimentation before the Nuremberg code', BMJ, 313(7070), 1996, 1445–1449 (PMID: 8973233)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8973233/",
     "url_etiketi": "PubMed"
   },
   {
@@ -32,7 +32,7 @@
       "ravensbruck-ve-birim-731"
     ],
     "referans": "Reichsminister des Innern, Richtlinien für neuartige Heilbehandlung und für die Vornahme wissenschaftlicher Versuche am Menschen (Feb 28, 1931)",
-    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1113813/",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2352998/",
     "url_etiketi": "PMC Full Text"
   },
   {
@@ -97,7 +97,7 @@
     "kategori": "Legislation / Regulation",
     "tetikleyen_tarihsel_baglam": "The global thalidomide disaster and FDA reviewer Dr. Frances Oldham Kelsey's refusal to clear the drug without rigorous safety evidence.",
     "temel_kazanim": "Required pharmaceutical manufacturers to prove both safety and efficacy through robust clinical evidence prior to marketing, mandating informed consent in investigational drug studies and adverse-event reporting.",
-    "sinirlilik_ve_guncel_gerilim": "As Western regulatory hurdles tightened, multinational clinical trials increasingly globalized into regions with lower costs and uneven regulatory capacity.",
+    "sinirlilik_ve_guncel_gerilim": "As clinical trials globalized across regions with varying regulatory capacities, maintaining uniform ethical oversight and post-trial access standards became a central global agenda.",
     "bagli_vaka_idler": [
       "talidomid-ve-frances-kelsey-1957"
     ],
@@ -157,6 +157,24 @@
     "referans": "Medical Device Amendments of 1976, Public Law 94-295, U.S. FDA History Archives",
     "url": "https://www.congress.gov/bill/94th-congress/house-bill/11124",
     "url_etiketi": "US Congress Statute"
+  },
+  {
+    "id": "wpa-hawaii-madrid-1977",
+    "yil": 1977,
+    "donem_etiketi": "1977 & 1996",
+    "belge_adi": "WPA Declaration of Hawaii (1977) & Madrid Declaration (1996)",
+    "kurum_veya_kaynak": "World Psychiatric Association (WPA)",
+    "kategori": "International Ethics Code",
+    "tetikleyen_tarihsel_baglam": "Systematic psychiatric confinement of Soviet political and religious dissidents under 'sluggish schizophrenia,' Vladimir Bukovsky's smuggling of Serbsky forensic dossiers abroad, and internal dissent led by clinicians such as Dr. Semyon Gluzman.",
+    "temel_kazanim": "The 1977 Declaration of Hawaii established the first international psychiatric ethics prohibition against political abuse (Article 7), precipitating the USSR's 1983 withdrawal ahead of expulsion; the 1996 Madrid Declaration codified strict bans on using psychiatric diagnosis or compulsory detention to suppress political, social, or religious dissent.",
+    "sinirlilik_ve_guncel_gerilim": "Enforcement of international professional codes depends on domestic judicial independence; coercive psychiatric evaluation remains an active human-rights concern under authoritarian governance.",
+    "bagli_vaka_idler": [
+      "sovyet-cezalandirici-psikiyatrisi-1960",
+      "itaatsizligin-tibbilesmesi-1851"
+    ],
+    "referans": "World Psychiatric Association (WPA), Declaration of Hawaii (1977) & Madrid Declaration on Ethical Standards for Psychiatric Practice (1996); R. van Voren, Schizophrenia Bulletin, 36(1), 2010, 33–35 (PMID: 19892821)",
+    "url": "https://www.globalhealthrights.org/instrument/madrid-declaration-on-ethical-standards-for-psychiatric-practice/",
+    "url_etiketi": "WPA / Global Health Rights"
   },
   {
     "id": "mahkum-koruma-subpart-c-1978",
@@ -354,6 +372,24 @@
     "url_etiketi": "PubMed (Nature)"
   },
   {
+    "id": "turkiye-asbest-yonetmeligi-2013",
+    "yil": 2013,
+    "donem_etiketi": "2010–2013",
+    "belge_adi": "Turkey's National Asbestos Ban & 2013 Occupational Asbestos Safety Regulation",
+    "kurum_veya_kaynak": "Ministries of Environment & Labor and Social Security (Republic of Turkey)",
+    "kategori": "National Law / Patient Rights",
+    "tetikleyen_tarihsel_baglam": "Epidemiological documentation by Turkish pulmonologists, public-health researchers (Metintaş et al.), and labor unions exposing severe malignant mesothelioma mortality from rural environmental exposure ('white soil') alongside occupational hazards in shipbreaking and construction.",
+    "temel_kazanim": "Enacted a full ban on asbestos production, sale, and use effective December 31, 2010, followed by the January 25, 2013 Regulation (Official Gazette No. 28539) mandating certified abatement specialists, air-fiber monitoring, protective equipment, medical surveillance, and 40-year exposure record retention.",
+    "sinirlilik_ve_guncel_gerilim": "Legacy asbestos inside older building stock continues to pose severe exposure hazards during urban redevelopment and post-disaster debris clearance whenever regulatory oversight lapses.",
+    "bagli_vaka_idler": [
+      "turkiye-maden-asbest-ve-cevre-sagligi-1986",
+      "silikozis-ve-kot-taslama-iscileri-2005"
+    ],
+    "referans": "Regulation on Health and Safety Measures in Working with Asbestos (Official Gazette No. 28539, Jan 25, 2013); S. Metintaş, G. Ak & M. Metintaş, Archives of Environmental & Occupational Health, 75(7), 2020, 406–412 (PMID: 32282287)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2013/01/20130125-24.htm",
+    "url_etiketi": "Official Gazette (28539)"
+  },
+  {
     "id": "dso-saygili-dogum-bildirgesi-2014",
     "yil": 2014,
     "donem_etiketi": "2014",
@@ -385,8 +421,8 @@
       "interseks-cerrahileri-ve-david-reimer-1967"
     ],
     "referans": "Malta Gender Identity, Gender Expression and Sex Characteristics Act (Act XI of 2015)",
-    "url": "https://legislation.mt/",
-    "url_etiketi": "Malta Legislation"
+    "url": "https://legislation.mt/eli/cap/540/eng",
+    "url_etiketi": "Malta Legislation (Cap. 540)"
   },
   {
     "id": "trust-kodu-2018",

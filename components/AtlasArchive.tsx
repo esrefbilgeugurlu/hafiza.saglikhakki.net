@@ -2,7 +2,7 @@
 
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { usePathname, useSearchParams } from "next/navigation";
+import { usePathname } from "next/navigation";
 import {
   AlertTriangle,
   ArrowUpDown,
@@ -41,7 +41,6 @@ export function AtlasArchive({
 }) {
   const { openCase } = useCaseDrawer();
   const { openLightbox } = useImageLightbox();
-  const searchParams = useSearchParams();
   const pathname = usePathname();
 
   const mediaMap = useMemo(() => getAllCaseMedia(), []);
@@ -82,47 +81,40 @@ export function AtlasArchive({
   const parseEvidenceParam = (e: string | null): string =>
     e && evidenceLevels.includes(e) ? e : "ALL";
 
-  const [query, setQuery] = useState<string>(
-    () => searchParams.get("q") ?? ""
-  );
-  const [scope, setScope] = useState<string>(() =>
-    parseScopeParam(searchParams.get("scope"))
-  );
-  const [axis, setAxis] = useState<string>(() =>
-    parseAxisParam(searchParams.get("axis"))
-  );
-  const [evidence, setEvidence] = useState<string>(() =>
-    parseEvidenceParam(searchParams.get("evidence"))
-  );
-  const [sortOrder, setSortOrder] = useState<"asc" | "desc">(() =>
-    parseSortParam(searchParams.get("sort"))
-  );
-  const [viewMode, setViewMode] = useState<"grid" | "timeline" | "map">(() =>
-    parseViewParam(searchParams.get("view"))
-  );
-  const [mapMode, setMapMode] = useState<"world" | "region">(() =>
-    parseMapParam(searchParams.get("map"))
-  );
+  const [query, setQuery] = useState<string>("");
+  const [scope, setScope] = useState<string>("ALL");
+  const [axis, setAxis] = useState<string>("ALL");
+  const [evidence, setEvidence] = useState<string>("ALL");
+  const [sortOrder, setSortOrder] = useState<"asc" | "desc">("asc");
+  const [viewMode, setViewMode] = useState<"grid" | "timeline" | "map">("grid");
+  const [mapMode, setMapMode] = useState<"world" | "region">("world");
   const [copiedLink, setCopiedLink] = useState(false);
 
-  const searchStr = searchParams.toString();
+  const hydratedRef = useRef(false);
   const lastWrittenSearchRef = useRef<string | null>(null);
 
   useEffect(() => {
-    if (lastWrittenSearchRef.current === searchStr) return;
-    lastWrittenSearchRef.current = searchStr;
-    setQuery(searchParams.get("q") ?? "");
-    setScope(parseScopeParam(searchParams.get("scope")));
-    setAxis(parseAxisParam(searchParams.get("axis")));
-    setEvidence(parseEvidenceParam(searchParams.get("evidence")));
-    setSortOrder(parseSortParam(searchParams.get("sort")));
-    setViewMode(parseViewParam(searchParams.get("view")));
-    setMapMode(parseMapParam(searchParams.get("map")));
+    if (typeof window === "undefined") return;
+    const applyFromLocation = () => {
+      const sp = new URLSearchParams(window.location.search);
+      lastWrittenSearchRef.current = sp.toString();
+      setQuery(sp.get("q") ?? "");
+      setScope(parseScopeParam(sp.get("scope")));
+      setAxis(parseAxisParam(sp.get("axis")));
+      setEvidence(parseEvidenceParam(sp.get("evidence")));
+      setSortOrder(parseSortParam(sp.get("sort")));
+      setViewMode(parseViewParam(sp.get("view")));
+      setMapMode(parseMapParam(sp.get("map")));
+    };
+    applyFromLocation();
+    hydratedRef.current = true;
+    window.addEventListener("popstate", applyFromLocation);
+    return () => window.removeEventListener("popstate", applyFromLocation);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [searchStr]);
+  }, []);
 
   useEffect(() => {
-    if (typeof window === "undefined") return;
+    if (typeof window === "undefined" || !hydratedRef.current) return;
     const params = new URLSearchParams();
     if (viewMode !== "grid") params.set("view", viewMode);
     if (viewMode === "map" && mapMode !== "world") params.set("map", mapMode);

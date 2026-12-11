@@ -44,8 +44,8 @@
       },
       "license": "Public Domain / No Restrictions",
       "caption": {
-        "tr": "Mekteb-i Tıbbiye-i Şahane tarihî binası (Haydarpaşa) — Doğumun erkek hekimler lehine kurumsallaşması ve geç Osmanlı sıhhi denetim dönemi.",
-        "en": "Imperial School of Medicine (Haydarpaşa) — Institutional hub of late-Ottoman obstetric medicalization and sanitary regulation."
+        "tr": "Mekteb-i Tıbbiye-i Şahane tarihî binası (Haydarpaşa, 1903) — Doğumun erkek hekimler lehine kurumsallaşması ve geç Osmanlı sıhhi denetim dönemi.",
+        "en": "Imperial School of Medicine (Haydarpaşa, 1903) — Institutional hub of late-Ottoman obstetric medicalization and sanitary regulation."
       }
     },
     "toptasi-bimarhanesi-1873": {
@@ -557,7 +557,7 @@
       "license": "Public Domain",
       "caption": {
         "tr": "Şerefeddin Sabuncuoğlu'nun 1465 tarihli Cerrahiyyetü'l-Haniyye eserinden cerrahi müdahale minyatürü: Osmanlı tıbbi rıza geleneğinin çağdaşı.",
-        "en": "Surgical miniature from Şerafeddin Sabuncuoğlu's 1465 Ottoman manual Cerrahiyyetü'l-Haniyye, contemporary background to court consent deeds."
+        "en": "Surgical miniature from Şerefeddin Sabuncuoğlu's 1465 Ottoman manual Cerrahiyyetü'l-Haniyye, contemporary background to court consent deeds."
       }
     },
     "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892": {
@@ -609,19 +609,19 @@
       }
     },
     "jewish-chronic-disease-hospital-kanser-deneyi-1963": {
-      "src": "/archive-media/brooklyn-jewish-hospital.jpg",
+      "src": "/archive-media/jcdh-kingsbrook-1954.jpg",
       "year": {
-        "tr": "Arşiv Görünümü",
-        "en": "Archival View"
+        "tr": "25 Nisan 1954",
+        "en": "April 25, 1954"
       },
       "source": {
-        "tr": "Fotoğraf / Wikimedia Commons (Public Domain)",
-        "en": "Photograph / Wikimedia Commons (Public Domain)"
+        "tr": "Arşiv Hava Fotoğrafı (Jewish Chronic Disease Hospital / Kingsbrook Yerleşkesi) / Wikimedia Commons",
+        "en": "Archival Aerial Photograph (Jewish Chronic Disease Hospital / Kingsbrook) / Wikimedia Commons"
       },
-      "license": "Public Domain",
+      "license": "CC BY-SA 4.0",
       "caption": {
-        "tr": "Brooklyn'de yaşlı kronik hastalara rızasız canlı kanser hücresi enjeksiyonu soruşturmalarına sahne olan hastane çevresi.",
-        "en": "Historic hospital district in Brooklyn linked to the 1963 unconsented cancer-cell injection proceedings."
+        "tr": "Brooklyn East Flatbush'taki Jewish Chronic Disease Hospital (sonradan Kingsbrook) yerleşkesinin 1954 tarihli hava fotoğrafı: 1963 rızasız kanser hücresi enjeksiyonu vakasının gerçekleştiği kurum.",
+        "en": "1954 aerial view of Brooklyn's Jewish Chronic Disease Hospital (later Kingsbrook Jewish Medical Center), site of the 1963 unconsented cancer-cell injection case."
       }
     },
     "havasupai-kabilesi-genetik-onam-davasi-1990": {
@@ -787,19 +787,19 @@
       }
     },
     "herman-shaw-ve-peter-buxtun": {
-      "src": "/archive-media/plate-tuskegee-belmont.png",
+      "src": "/archive-media/tuskegee-nara-blood-draw.jpg",
       "year": {
-        "tr": "1972–1997",
-        "en": "1972–1997"
+        "tr": "~1953 / 1972–1997",
+        "en": "c. 1953 / 1972–1997"
       },
       "source": {
-        "tr": "Tıbbın Hafızası Editoryal Gravürü",
-        "en": "Memory of Medicine — Editorial Plate"
+        "tr": "U.S. National Archives (NARA)",
+        "en": "U.S. National Archives (NARA)"
       },
-      "license": "CC BY-NC-SA 4.0",
+      "license": "Public Domain",
       "caption": {
-        "tr": "Peter Buxtun'un ifşası ve Herman Shaw'ın tanıklığı sonrası kurulan etik denetim.",
-        "en": "Institutional reform forged after Peter Buxtun's whistleblowing and Herman Shaw's witness."
+        "tr": "Peter Buxtun'un ifşası ve Herman Shaw'ın tanıklığıyla durdurulan Tuskegee Frengi Deneyi arşiv fotoğrafı (NARA).",
+        "en": "Tuskegee Study archival photograph (NARA) linked to Peter Buxtun's whistleblowing and Herman Shaw's 1997 address."
       }
     },
     "prof-dr-turkan-saylan": {
@@ -819,35 +819,179 @@
       }
     },
     "prof-dr-nusret-fisek": {
-      "src": "/archive-media/plate-nusret-fisek-224.png",
+      "src": "/archive-media/nusret-fisek-archive.jpg",
       "year": {
-        "tr": "1961–1983",
-        "en": "1961–1983"
+        "tr": "1920'ler–1930'lar",
+        "en": "1920s–1930s"
       },
       "source": {
-        "tr": "Tıbbın Hafızası Editoryal Gravürü",
-        "en": "Memory of Medicine — Editorial Plate"
+        "tr": "Aile Arşiv Fotoğrafı / Wikimedia Commons",
+        "en": "Family Archival Photograph / Wikimedia Commons"
       },
-      "license": "CC BY-NC-SA 4.0",
+      "license": "CC BY-SA 3.0",
       "caption": {
-        "tr": "224 sayılı Kanun ve Sağlık Ocağı modelini simgeleyen müze gravürü.",
-        "en": "Editorial museum engraving symbolizing Law No. 224 and rural community clinics."
+        "tr": "224 Sayılı Sağlık Hizmetlerinin Sosyalleştirilmesi Kanunu'nun mimarı Dr. Nusret Fişek (solda).",
+        "en": "Dr. Nusret Fişek (left), architect of Turkey's 1961 Law No. 224 on health socialization."
       }
     },
     "carletta-tilousi-ve-havasupai": {
-      "src": "/archive-media/plate-havasupai-biobank-dna.png",
+      "src": "/archive-media/havasupai-supai-village-1938-nps.jpg",
       "year": {
-        "tr": "1990–2010",
-        "en": "1990–2010"
+        "tr": "1938 / 1990–2010",
+        "en": "1938 / 1990–2010"
       },
       "source": {
-        "tr": "Tıbbın Hafızası Editoryal Gravürü",
-        "en": "Memory of Medicine — Editorial Plate"
+        "tr": "U.S. National Park Service / Wikimedia Commons",
+        "en": "U.S. National Park Service / Wikimedia Commons"
       },
-      "license": "CC BY-NC-SA 4.0",
+      "license": "CC BY 2.0",
       "caption": {
-        "tr": "Carletta Tilousi ve Havasupai Kabilesi'nin genetik veri egemenliği mücadelesini simgeleyen müze gravürü.",
-        "en": "Editorial museum engraving honoring Carletta Tilousi and Havasupai genomic data sovereignty."
+        "tr": "Supai Köyü (Havasupai Kanyonu) — Carletta Tilousi ve Havasupai Kabilesi'nin genetik veri egemenliği mücadelesi.",
+        "en": "Supai Village (Havasupai Canyon) — Homeland of Carletta Tilousi and the Havasupai Tribe's genomic consent victory."
+      }
+    },
+    "dr-semyon-gluzman": {
+      "src": "/archive-media/semyon-gluzman.jpg",
+      "year": {
+        "tr": "2012",
+        "en": "2012"
+      },
+      "source": {
+        "tr": "Mikhail Kalnitsky / Wikimedia Commons",
+        "en": "Mikhail Kalnitsky / Wikimedia Commons"
+      },
+      "license": "CC BY-SA 3.0",
+      "caption": {
+        "tr": "Ukraynalı psikiyatr Dr. Semyon Gluzman — 1971'de General Pyotr Grigorenko lehine karşı-rapor yazarak 10 yıl kamp/sürgün cezasına direndi.",
+        "en": "Ukrainian psychiatrist Dr. Semyon Gluzman, who endured 10 years of camp and exile after refuting political commitment in 1971."
+      }
+    },
+    "zackie-achmat-act-up-tac": {
+      "src": "/archive-media/zackie-achmat-2013.jpg",
+      "year": {
+        "tr": "2013",
+        "en": "2013"
+      },
+      "source": {
+        "tr": "Fotoğraf: Discott (Cape Town) / Wikimedia Commons",
+        "en": "Photo: Discott (Cape Town) / Wikimedia Commons"
+      },
+      "license": "CC BY-SA 3.0",
+      "caption": {
+        "tr": "Treatment Action Campaign (TAC) kurucu lideri Zackie Achmat (Cape Town) — küresel HIV ilaç erişimi ve Doha Bildirgesi mücadelesi.",
+        "en": "Treatment Action Campaign co-founder Zackie Achmat (Cape Town), central leader in South Africa's HIV treatment access victory."
+      }
+    },
+    "ebb-cade": {
+      "src": "/archive-media/oak-ridge-hospital-1945.jpg",
+      "year": {
+        "tr": "1945",
+        "en": "1945"
+      },
+      "source": {
+        "tr": "Ed Westcott / U.S. Department of Energy (NARA)",
+        "en": "Ed Westcott / U.S. Department of Energy (NARA)"
+      },
+      "license": "Public Domain",
+      "caption": {
+        "tr": "Oak Ridge Hastanesi hekim ve personel toplantısı (1945, Ed Westcott) — Ebb Cade'e (kod: HP-12) plütonyum enjekte edilen askerî hastane.",
+        "en": "Oak Ridge Army Hospital staff meeting (1945, Ed Westcott), where Ebb Cade ('HP-12') was secretly injected with plutonium."
+      }
+    },
+    "henry-k-beecher": {
+      "src": "/archive-media/mgh-ether-dome.jpg",
+      "year": {
+        "tr": "Arşiv Görünümü",
+        "en": "Historical Amphi-Theater"
+      },
+      "source": {
+        "tr": "Kenneth C. Zirkel / Wikimedia Commons",
+        "en": "Kenneth C. Zirkel / Wikimedia Commons"
+      },
+      "license": "CC BY-SA 4.0",
+      "caption": {
+        "tr": "Dr. Henry K. Beecher'ın görev yaptığı Massachusetts General Hospital tarihî amfisi (Ether Dome, Boston).",
+        "en": "Historic Ether Dome at Massachusetts General Hospital (Boston), where Dr. Henry K. Beecher authored his 1966 exposé."
+      }
+    },
+    "malone-mukwende": {
+      "src": "/archive-media/st-georges-hospital-tooting.jpg",
+      "year": {
+        "tr": "2012",
+        "en": "2012"
+      },
+      "source": {
+        "tr": "Geograph UK / Wikimedia Commons",
+        "en": "Geograph UK / Wikimedia Commons"
+      },
+      "license": "CC BY-SA 2.0",
+      "caption": {
+        "tr": "Malone Mukwende'nin 'Mind the Gap' açık erişim klinik rehberini hazırladığı St George's University of London / Hastanesi (Tooting).",
+        "en": "St George's Hospital in Tooting (London), where Malone Mukwende created the open-access 'Mind the Gap' clinical handbook."
+      }
+    },
+    "dr-shalon-irving": {
+      "src": "/archive-media/cdc-roybal-atlanta-loc.jpg",
+      "year": {
+        "tr": "2010",
+        "en": "2010"
+      },
+      "source": {
+        "tr": "Library of Congress (Carol M. Highsmith Collection)",
+        "en": "Library of Congress (Carol M. Highsmith Collection)"
+      },
+      "license": "Public Domain",
+      "caption": {
+        "tr": "Dr. Shalon Irving'in sağlık eşitsizliklerini araştırdığı Atlanta'daki CDC Edward R. Roybal yerleşkesi.",
+        "en": "CDC Edward R. Roybal Campus in Atlanta, where epidemiologist Dr. Shalon Irving researched structural health disparities."
+      }
+    },
+    "henrietta-lacks": {
+      "src": "/archive-media/hela-cells-fluorescence.jpg",
+      "year": {
+        "tr": "Floresan Mikrografi",
+        "en": "Fluorescence Micrograph"
+      },
+      "source": {
+        "tr": "Mikrografi: 8x57is / Wikimedia Commons",
+        "en": "Micrograph: 8x57is / Wikimedia Commons"
+      },
+      "license": "CC BY-SA 4.0",
+      "caption": {
+        "tr": "Henrietta Lacks'in rızası olmadan 1951'de alınan hücrelerinden çoğaltılan HeLa hücre dizisi.",
+        "en": "Fluorescence micrograph of the HeLa cell line propagated from tissue taken from Henrietta Lacks in 1951 without consent."
+      }
+    },
+    "jadwiga-dzido": {
+      "src": "/archive-media/nuremberg-doctors-trial-judges.jpg",
+      "year": {
+        "tr": "1946–1947",
+        "en": "1946–1947"
+      },
+      "source": {
+        "tr": "U.S. National Archives / USHMM",
+        "en": "U.S. National Archives / USHMM"
+      },
+      "license": "Public Domain",
+      "caption": {
+        "tr": "Jadwiga Dzido'nun Ravensbrück deneylerine dair doğrudan tanıklık sunduğu Nürnberg Doktorlar Davası (1946–1947).",
+        "en": "The Nuremberg Doctors' Trial (1946–1947), where survivor Jadwiga Dzido testified directly before the judges."
+      }
+    },
+    "kot-iscileri-ve-hekim-dayanismasi": {
+      "src": "/archive-media/silicosis-ilo-radiograph.jpg",
+      "year": {
+        "tr": "ILO Standardı",
+        "en": "ILO Standard"
+      },
+      "source": {
+        "tr": "ILO Radyografi Sınıflaması / Wikimedia Commons",
+        "en": "ILO Classification / Wikimedia Commons"
+      },
+      "license": "CC0",
+      "caption": {
+        "tr": "Kot işçileri ve hekimlerin 2009 ulusal yasağıyla durdurduğu akut silikozis tablosunu belgeleyen ILO akciğer radyografisi.",
+        "en": "ILO standard chest radiograph illustrating the occupational silicosis halted through Turkey's 2009 sandblasting ban."
       }
     }
   },
@@ -896,8 +1040,8 @@
       },
       "license": "Public Domain",
       "caption": {
-        "tr": "Dalkon Shield krizi sonrası 1976 Tıbbi Cihaz Değişiklikleri yasalaştı.",
-        "en": "The Dalkon Shield crisis directly catalyzed the 1976 Medical Device Amendments."
+        "tr": "Önceki tıbbi cihaz incelemeleriyle birlikte Dalkon Shield krizi 1976 Tıbbi Cihaz Değişiklikleri'nin yasalaşmasını hızlandırdı.",
+        "en": "Alongside earlier device-failure reviews, the Dalkon Shield crisis accelerated passage of the 1976 Medical Device Amendments."
       }
     },
     "mahkum-koruma-subpart-c-1978": {
@@ -933,19 +1077,19 @@
       }
     },
     "belmont-raporu-1979": {
-      "src": "/archive-media/plate-tuskegee-belmont.png",
+      "src": "/archive-media/tuskegee-nara-blood-draw.jpg",
       "year": {
         "tr": "1979",
         "en": "1979"
       },
       "source": {
-        "tr": "Tıbbın Hafızası Editoryal Gravürü",
-        "en": "Memory of Medicine — Editorial Plate"
+        "tr": "U.S. National Archives (NARA)",
+        "en": "U.S. National Archives (NARA)"
       },
-      "license": "CC BY-NC-SA 4.0",
+      "license": "Public Domain",
       "caption": {
-        "tr": "1979 Belmont Raporu: Kişiye Saygı, Yararlılık ve Adalet ilkeleri.",
-        "en": "The 1979 Belmont Report: Respect for Persons, Beneficence, and Justice."
+        "tr": "Tuskegee skandalı sonrası yayımlanan 1979 Belmont Raporu: Kişiye Saygı, Yararlılık ve Adalet ilkeleri.",
+        "en": "Published after Tuskegee, the 1979 Belmont Report established Respect for Persons, Beneficence, and Justice."
       }
     },
     "guatemala-resmi-ozur-ve-pcsbi-2010": {
@@ -1013,35 +1157,67 @@
       }
     },
     "abd-fdc-ilac-guvenligi-yasasi-1938": {
-      "src": "/archive-media/plate-lubeck-elixir-safety.png",
+      "src": "/archive-media/elixir-sulfanilamide-fda-1937.jpg",
       "year": {
-        "tr": "1938",
-        "en": "1938"
+        "tr": "1937–1938",
+        "en": "1937–1938"
       },
       "source": {
-        "tr": "Tıbbın Hafızası Editoryal Gravürü",
-        "en": "Memory of Medicine — Editorial Plate"
+        "tr": "U.S. FDA History Office",
+        "en": "U.S. FDA History Office"
       },
-      "license": "CC BY-NC-SA 4.0",
+      "license": "Public Domain",
       "caption": {
-        "tr": "Elixir Sulfanilamide felaketinin ardından kabul edilen 1938 Gıda, İlaç ve Kozmetik Yasası.",
-        "en": "1938 U.S. Federal Food, Drug, and Cosmetic Act enacted after the Elixir Sulfanilamide tragedy."
+        "tr": "1937 Elixir Sulfanilamide felaketinin ardından kabul edilen 1938 Gıda, İlaç ve Kozmetik Yasası.",
+        "en": "1938 U.S. Federal Food, Drug, and Cosmetic Act enacted after the 1937 Elixir Sulfanilamide tragedy."
       }
     },
     "turkiye-224-sosyallestirme-kanunu-1961": {
-      "src": "/archive-media/plate-nusret-fisek-224.png",
+      "src": "/archive-media/nusret-fisek-archive.jpg",
       "year": {
         "tr": "1961",
         "en": "1961"
       },
       "source": {
-        "tr": "Tıbbın Hafızası Editoryal Gravürü",
-        "en": "Memory of Medicine — Editorial Plate"
+        "tr": "Aile Arşiv Fotoğrafı / Wikimedia Commons",
+        "en": "Family Archival Photograph / Wikimedia Commons"
       },
-      "license": "CC BY-NC-SA 4.0",
+      "license": "CC BY-SA 3.0",
       "caption": {
-        "tr": "1961 tarihli 224 Sayılı Sağlık Hizmetlerinin Sosyalleştirilmesi Hakkında Kanun.",
-        "en": "Turkey's 1961 Law No. 224 establishing universal rural community health centers."
+        "tr": "Prof. Dr. Nusret Fişek mimarlığındaki 1961 tarihli 224 Sayılı Sağlık Hizmetlerinin Sosyalleştirilmesi Kanunu.",
+        "en": "Turkey's 1961 Law No. 224 on universal primary health socialization, architected by Dr. Nusret Fişek."
+      }
+    },
+    "wpa-hawaii-madrid-1977": {
+      "src": "/archive-media/serbsky-institute-moscow.jpg",
+      "year": {
+        "tr": "1977 & 1996",
+        "en": "1977 & 1996"
+      },
+      "source": {
+        "tr": "Fotoğraf / Wikimedia Commons",
+        "en": "Photograph / Wikimedia Commons"
+      },
+      "license": "CC BY-SA 3.0",
+      "caption": {
+        "tr": "Serbsky Enstitüsü merkezli siyasi psikiyatri ihlallerine karşı 1977 WPA Hawaii ve 1996 Madrid Bildirgeleri.",
+        "en": "The 1977 WPA Hawaii and 1996 Madrid Declarations banning political misuse of psychiatric diagnoses."
+      }
+    },
+    "turkiye-asbest-yonetmeligi-2013": {
+      "src": "/archive-media/soma-mine-2014.jpg",
+      "year": {
+        "tr": "2010–2013",
+        "en": "2010–2013"
+      },
+      "source": {
+        "tr": "Wikimedia Commons",
+        "en": "Wikimedia Commons"
+      },
+      "license": "CC BY 3.0",
+      "caption": {
+        "tr": "Türkiye'de 2010 asbest kullanım yasağı ve 2013 Asbestle Çalışmalarda Sağlık ve Güvenlik Yönetmeliği.",
+        "en": "Turkey's 2010 national asbestos ban and 2013 Occupational Asbestos Safety Regulation."
       }
     },
     "prusya-insan-deneyleri-yonergesi-1900": {

@@ -73,8 +73,32 @@ const MEDIA_FRAMING_MAP: Record<string, MediaFraming> = {
     focalPoint: "50% 50%",
     cardFit: "cover",
   },
-  "/archive-media/brooklyn-jewish-hospital.jpg": {
-    focalPoint: "50% 45%",
+  "/archive-media/jcdh-kingsbrook-1954.jpg": {
+    focalPoint: "52% 48%",
+    cardFit: "cover",
+  },
+  "/archive-media/semyon-gluzman.jpg": {
+    focalPoint: "50% 20%",
+    cardFit: "cover",
+  },
+  "/archive-media/zackie-achmat-2013.jpg": {
+    focalPoint: "50% 22%",
+    cardFit: "cover",
+  },
+  "/archive-media/oak-ridge-hospital-1945.jpg": {
+    focalPoint: "55% 42%",
+    cardFit: "cover",
+  },
+  "/archive-media/mgh-ether-dome.jpg": {
+    focalPoint: "50% 50%",
+    cardFit: "cover",
+  },
+  "/archive-media/st-georges-hospital-tooting.jpg": {
+    focalPoint: "50% 52%",
+    cardFit: "cover",
+  },
+  "/archive-media/cdc-roybal-atlanta-loc.jpg": {
+    focalPoint: "50% 55%",
     cardFit: "cover",
   },
 

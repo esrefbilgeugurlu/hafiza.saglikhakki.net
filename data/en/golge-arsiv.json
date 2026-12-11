@@ -71,6 +71,16 @@
       "bagli_vaka_id": "tuskegee-frengi-deneyi-1932"
     },
     {
+      "id": "dr-semyon-gluzman",
+      "isim": "Dr. Semyon Gluzman",
+      "rol_etiketi": "Whistleblower / Ethical Dissent",
+      "donem": "1971–1983",
+      "cografya": "Kyiv / Perm, USSR (Ukraine)",
+      "resmi_tarihin_golgesi": "Soviet forensic psychiatry weaponized the elastic diagnosis of 'sluggish schizophrenia' to commit political dissidents to special psychiatric hospitals (psikhushkas) without open trials, demanding unquestioning compliance from clinicians.",
+      "geri_kazanilan_hafiza": "At age 25, Ukrainian psychiatrist Dr. Semyon Gluzman authored an independent 1971 counter-diagnosis proving that confined dissident General Pyotr Grigorenko was mentally healthy. Sentenced to seven years in labor camps and three years of internal exile, he co-authored 'A Manual on Psychiatry for Dissidents' (Samizdat, 1975) with Vladimir Bukovsky, becoming a global symbol of medical refusal against state coercion.",
+      "bagli_vaka_id": "sovyet-cezalandirici-psikiyatrisi-1960"
+    },
+    {
       "id": "malone-mukwende",
       "isim": "Malone Mukwende",
       "rol_etiketi": "Resistance & Counter-Memory",
@@ -117,7 +127,7 @@
       "donem": "1987–2001",
       "cografya": "New York, USA & Cape Town, South Africa",
       "resmi_tarihin_golgesi": "Patients were treated as passive subjects barred from shaping clinical trial protocols or questioning patent barriers.",
-      "geri_kazanilan_hafiza": "ACT UP transformed FDA trial access and patient representation, while Zackie Achmat and TAC defeated a 39-company patent lawsuit in 2001, helping win the WTO Doha Declaration.",
+      "geri_kazanilan_hafiza": "ACT UP transformed FDA trial access and patient representation, while Zackie Achmat and TAC defeated a 39 multinational pharmaceutical companies' patent lawsuit in 2001, helping win the WTO Doha Declaration.",
       "bagli_vaka_id": "hiv-aids-act-up-ve-hasta-devrimi-1987"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "baslik": "Tıbbın Hafızası: Klinik İhlallerden Adil Tıbba (18 Slayt)",
+  "baslik": "Tıbbın Hafızası: Klinik İhlallerden Adil Tıbba (20 Slayt)",
   "alt_baslik": "Sağlık Hakkı Derneği tarafından, Hafıza Merkezi – Hafıza ve Gençlik Programı kapsamında hazırlanan dijital serginin kavramsal çerçevesi, tarihsel bulguları ve adil tıp önerileri.",
   "pdf_url": "/sunum/tibbin-hafizasi-sunum-tr.pdf",
   "slaytlar": [
@@ -7,11 +7,11 @@
       "sira": 1,
       "bolum_etiketi": "BÖLÜM I · GİRİŞ VE KAVRAMSAL ÇERÇEVE",
       "baslik": "Tıbbın Hafızası: Beden, İktidar ve Onam Arşivi",
-      "alt_baslik": "Antik çağdan 21. yüzyıl algoritmalarına uzanan 45 belgeli vaka, 9 nesne, 27 gölge arşiv kaydı ve 24 etik dönüm noktası.",
+      "alt_baslik": "Antik çağdan 21. yüzyıl algoritmalarına uzanan 45 belgeli vaka, 9 nesne, 28 gölge arşiv kaydı (17 isim + 11 boş çerçeve) ve 26 etik dönüm noktası.",
       "tema": "koyu",
       "vurgulu_metrikler": [
         "45 Belgeli Vaka Dosyası",
-        "1900–2023 Etik Çizelgesi",
+        "1900–2023 · 26 Etik Dönüm Noktası",
         "TR & EN Açık Erişim Arşivi"
       ],
       "maddeler": [
@@ -60,7 +60,7 @@
         },
         {
           "baslik": "Sergi Mimarisi",
-          "aciklama": "Nesnelerin Faturası, Gölge Arşiv, Zaman & Mekân Atlası, Direniş & Etik, Adil Tıp Rehberi ve Metodoloji salonları tek kronolojik omurgada birleşir."
+          "aciklama": "Nesnelerin Faturası, Gölge Arşiv (17+11), Zaman & Mekân Atlası, Direniş & Etik (26), Adil Tıp Rehberi ve Metodoloji salonları tek kronolojik omurgada birleşir."
         }
       ],
       "alt_not": "Her vaka dosyası tarihsel bağlamı, doğrudan zarar görenleri ve ortaya çıkardığı hukuki-etik kazanımı birlikte sergiler.",
@@ -122,12 +122,12 @@
       ],
       "maddeler": [
         {
-          "baslik": "İki Katmanlı Kaynak Tasnifi",
-          "aciklama": "Her vaka; kanun metinleri, resmi komisyon raporları ve arşiv sicilleri (Birincil / Mevzuat) ile hakemli tarih/tıp yayınlarını (Hakemli / Akademik) ayırır."
+          "baslik": "Üç Katmanlı Kaynak Tasnifi",
+          "aciklama": "Her vaka; kanun metinleri, resmi komisyon raporları ve arşiv sicillerini (Birincil / Mevzuat) hakemli literatür (Hakemli / Akademik) ve saha/kurum raporlarıyla (Belgesel / Rapor) ayırır."
         },
         {
           "baslik": "Gerçekçilik ve Sorumluluk Sınırı",
-          "aciklama": "Sansasyonel görsellerden uzak durulur; Seydibeyşir körlüğü gibi popüler iddialar birincil arşiv belgelerindeki nüansla birlikte verilir."
+          "aciklama": "Sansasyonel görsellerden uzak durulur; Seydibeşir körlüğü gibi popüler anlatılar birincil arşiv belgelerindeki nüansla birlikte sunulur."
         },
         {
           "baslik": "Şeffaf Revizyon Takibi",
@@ -377,7 +377,7 @@
         },
         {
           "baslik": "Kurumsal Kapatılma ve Cezalandırıcı Psikiyatri",
-          "aciklama": "Vipeholm şeker deneyi, Kanada yerli okulu çalışmaları, Willowbrook hepatit enfeksiyonları ve SSCB Serbsky Enstitüsü'ndeki 'yavaş seyirli şizofreni' politik kapatmaları (1960–1989)."
+          "aciklama": "Vipeholm şeker deneyi, Kanada yerli okulu çalışmaları, Willowbrook hepatit enfeksiyonları ve SSCB Serbsky Enstitüsü'ndeki 'yavaş (sinsi) seyirli şizofreni' politik kapatmaları (1960–1989)."
         },
         {
           "baslik": "1963 JCDH → Beecher → Belmont (1979)",
@@ -386,8 +386,8 @@
       ],
       "alt_not": "Guatemala (1946–1948), Tuskegee (1932–1972) ve Sovyet cezalandırıcı psikiyatrisi, kurumsal denetim olmadan yasal güvencelerin çöktüğünü gösterdi.",
       "gorsel": {
-        "src": "/archive-media/plate-jcdh-consent-1963.png",
-        "alt": "1963 JCDH kanser hücresi enjeksiyonu davası ve etik kurul denetimi doğuşu"
+        "src": "/archive-media/jcdh-kingsbrook-1954.jpg",
+        "alt": "1963 rızasız kanser hücresi enjeksiyonu vakasının gerçekleştiği Brooklyn Jewish Chronic Disease Hospital (sonradan Kingsbrook) yerleşkesi, 1954"
       },
       "bagli_vaka_idler": [
         "kuresel-ojeni-ve-aktion-t4-1927",
@@ -492,7 +492,7 @@
         },
         {
           "baslik": "Nadir Hastalıklar ve Yetim İlaç Paradoksu",
-          "aciklama": "Tanı konulan 7.000+ nadir hastalığın %95'i onaylı tedaviden yoksun; onay alan gen terapileri ise milyon dolarlık fiyatlar nedeniyle erişim duvarına çarpıyor."
+          "aciklama": "Tanımlı 6.000–7.000 nadir hastalığın %90'ından fazlası onaylı tedaviden yoksun; yeni gen terapileri ise pazar münhasırlığı dönemindeki yüksek fiyatlama nedeniyle erişim gerilimi doğuruyor."
         }
       ],
       "alt_not": "2018 TRUST Kodu ve 2001 Doha Bildirgesi, araştırmanın yapıldığı toplumların ilaca adil erişim hakkını tanımlar.",
@@ -513,7 +513,7 @@
       "alt_baslik": "Tıbbi etik ilkeler kendiliğinden olgunlaşmadı; her madde itiraz eden hekimlerin, hasta örgütlerinin ve hayatta kalanların mücadelesiyle yürürlüğe girdi.",
       "tema": "acik",
       "vurgulu_metrikler": [
-        "24 Dönüm Noktası (1900–2023)",
+        "26 Dönüm Noktası (1900–2023)",
         "Hasta & Hekim Muhalefeti",
         "Hukuki & Kurumsal Kazanımlar"
       ],
@@ -524,11 +524,11 @@
         },
         {
           "baslik": "1964–1997: Kurumsal Denetim Çağı",
-          "aciklama": "1964 Helsinki Bildirgesi, 1979 Belmont Raporu, 1988 Hızlandırılmış FDA Onayı ve 1997 Oviedo Biyotıp Sözleşmesi."
+          "aciklama": "1964 Helsinki Bildirgesi, 1977 WPA Hawaii / 1996 Madrid Bildirgeleri, 1979 Belmont Raporu, 1988 Hızlandırılmış FDA Onayı ve 1997 Oviedo Sözleşmesi."
         },
         {
           "baslik": "2001–2023: Küresel Eşitlik ve Yapay Zekâ",
-          "aciklama": "2001 Doha, 2010 Havasupai biyobanka rızası, 2014 DSÖ Saygılı Doğum Bildirgesi, 2018 TRUST Kodu ve 2023 algoritma/oksijenmetre revizyonları."
+          "aciklama": "2001 Doha, 2009 Kot Kumlama Yasağı, 2010 Havasupai uzlaşması, 2013 Türkiye Asbest Yönetmeliği, 2014 DSÖ Saygılı Doğum, 2018 TRUST Kodu ve 2023 formül revizyonları."
         }
       ],
       "alt_not": "Her vaka dosyasının sonunda doğurduğu etik norm ve bugün kimin sorumluluk aldığı yer alır.",
@@ -616,9 +616,41 @@
     {
       "sira": 18,
       "bolum_etiketi": "BÖLÜM III · SONUÇ VE ADİL TIP GÜNDEMİ",
-      "baslik": "Kapanış ve Katılım Çağrısı: Hafızayı Birlikte Büyütelim",
+      "baslik": "Çok Paydaşlı İş Birliği ve Güncel Standartlar",
+      "alt_baslik": "Tarihsel kırılmalardan çıkarılan dersler, günümüzde sağlık ekosisteminin tüm aktörlerini ortak standartlar etrafında buluşturan somut mekanizmalarla hayata geçiyor.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "FDORA (2022) & ICH-GCP",
+        "MPP & DNDi Ortaklıkları",
+        "Hasta Danışma Kurulları"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Araştırmada Çeşitlilik ve Hasta Katılımı",
+          "aciklama": "FDA FDORA (2022) çeşitlilik eylem planları, protokol tasarımının başında hasta danışma kurulları (patient advisory boards) ve açık erişimli 'Mind the Gap' klinik atlasları temsil açığını kapatıyor."
+        },
+        {
+          "baslik": "Sürdürülebilir Erişim ve Şeffaf Sözleşmeler",
+          "aciklama": "Medicines Patent Pool (MPP) gönüllü lisanslama modelleri, DNDi kamu-özel-STK Ar-Ge ortaklıkları ve erken/şefkatli erişim programlarında şeffaf kriterler ilaca erişimi güçlendiriyor."
+        },
+        {
+          "baslik": "Kurumsal Öz-Denetim ve Bilim Özgürlüğü",
+          "aciklama": "Bağımsız etik kurullar, çevre/işçi sağlığı araştırmacılarının bilimsel özerkliği ve ırk katsayılarından arındırılmış klinik formüller kamusal güveni pekiştiriyor."
+        }
+      ],
+      "alt_not": "Eleştirel hafıza suçlama dili değil; kamu, akademi, sanayi ve sivil toplumun ortak çıta yükseltme zeminidir.",
+      "gorsel": null,
+      "bagli_vaka_idler": [
+        "10-90-acigi-ve-asi-adaletsizligi",
+        "nadir-hastaliklar-yetim-ilac-paradoksu"
+      ]
+    },
+    {
+      "sira": 19,
+      "bolum_etiketi": "BÖLÜM III · SONUÇ VE ADİL TIP GÜNDEMİ",
+      "baslik": "Açık Kullanım, Atölye Modu ve Katılım Çağrısı",
       "alt_baslik": "Tıbbın Hafızası açık eğitim ve araştırma platformudur; sınıflarda, sağlık örgütlerinde ve yeni arşiv katkılarıyla yaşamaya devam eder.",
-      "tema": "koyu",
+      "tema": "acik",
       "vurgulu_metrikler": [
         "CC BY-NC-SA 4.0 Açık Lisans",
         "Atölye & Sınıf Modu",
@@ -627,7 +659,7 @@
       "maddeler": [
         {
           "baslik": "Eğitimde ve Atölyelerde Kullanın",
-          "aciklama": "Sitedeki 'Nesnelerin Faturası' keşif modu, 18 slaytlık PDF sunum ve iki dilli (TR/EN) vaka çekmeceleri fakülte derslerinde ve gençlik atölyelerinde ücretsiz kullanılabilir."
+          "aciklama": "Sitedeki 'Nesnelerin Faturası' keşif modu, 20 slaytlık PDF sunum ve iki dilli (TR/EN) vaka çekmeceleri fakülte derslerinde ve gençlik atölyelerinde ücretsiz kullanılabilir."
         },
         {
           "baslik": "Düzeltme ve Birincil Belge Önerin",
@@ -643,6 +675,38 @@
       "bagli_vaka_idler": [
         "dr-safiye-ali-direnis-1923",
         "hiv-aids-act-up-ve-hasta-devrimi-1987"
+      ]
+    },
+    {
+      "sira": 20,
+      "bolum_etiketi": "BÖLÜM III · TEŞEKKÜRLER VE KÜNYE",
+      "baslik": "Teşekkürler: Hafızayı Adil Tıp İçin Birlikte Yaşatalım",
+      "alt_baslik": "Adı arşivlerde geri verilen tanıklara, etik itirazıyla tıbbı dönüştüren sağlık emekçilerine, araştırmacılara ve hak savunucularına saygıyla.",
+      "tema": "koyu",
+      "vurgulu_metrikler": [
+        "45 Vaka · 125 Kaynak · 26 Etik Dönümü",
+        "CC BY-NC-SA 4.0 Açık Erişim",
+        "TR & EN Çift Dilli Sergi"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Hazırlayan Kurumlar",
+          "aciklama": "Sağlık Hakkı Derneği tarafından, Hafıza Merkezi'nin Hafıza ve Gençlik Programı bünyesinde hazırlanmıştır."
+        },
+        {
+          "baslik": "Editoryal Sorumluluk & Açık Katkı",
+          "aciklama": "Yayına Hazırlayan: Dr. Eşref Bilge Uğurlu · Sağlık Hakkı Aktivisti. Birincil belge, düzeltme veya ders/atölye geri bildirimi için bilgi@saglikhakki.net adresinden bize ulaşabilirsiniz."
+        },
+        {
+          "baslik": "Kalıcı Çevrimiçi Arşiv",
+          "aciklama": "Tüm vaka dosyalarına, APA/BibTeX atıf kartlarına, coğrafi çoklu haritaya ve güncel düzeltme günlüğüne hafiza.saglikhakki.net üzerinden erişebilirsiniz."
+        }
+      ],
+      "alt_not": "Sağlık Hakkı Derneği · Hafıza Merkezi – Hafıza ve Gençlik Programı · bilgi@saglikhakki.net · hafiza.saglikhakki.net",
+      "gorsel": null,
+      "bagli_vaka_idler": [
+        "nusret-fisek-sagligin-sosyallestirilmesi-1961",
+        "dr-safiye-ali-direnis-1923"
       ]
     }
   ]

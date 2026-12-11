@@ -89,7 +89,7 @@ export function MainMessageManifesto({
             question: "What Must Change Today?",
             desc: "How do we make clinical trials, drug access, medical devices, and AI work transparently for everyone?",
             href: `/${locale}/gelecek`,
-            cta: "Fair Medicine & 5 Questions",
+            cta: "Equitable Medicine & 5 Questions",
             color: "text-[var(--navy)]",
             icon: <Compass className="h-4 w-4 text-[var(--navy)]" aria-hidden="true" />,
           },

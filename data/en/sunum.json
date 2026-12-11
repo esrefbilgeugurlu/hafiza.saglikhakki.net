@@ -1,5 +1,5 @@
 {
-  "baslik": "Memory of Medicine: From Clinical Abuse to Fair Care (18 Slides)",
+  "baslik": "Memory of Medicine: From Clinical Abuse to Equitable Medicine (20 Slides)",
   "alt_baslik": "Conceptual framework, historical findings, and equitable healthcare recommendations of the digital exhibition prepared by the Health Right Association within the Truth Justice Memory Center – Memory and Youth Program.",
   "pdf_url": "/sunum/memory-of-medicine-deck-en.pdf",
   "slaytlar": [
@@ -7,11 +7,11 @@
       "sira": 1,
       "bolum_etiketi": "PART I · INTRODUCTION & FRAMEWORK",
       "baslik": "Memory of Medicine: An Archive of Bodies, Power & Consent",
-      "alt_baslik": "45 documented case dossiers, 9 material objects, 27 shadow archive records, and 24 ethics milestones spanning Antiquity to 21st-century algorithms.",
+      "alt_baslik": "45 documented case dossiers, 9 material objects, 28 shadow archive records (17 named figures + 11 silence frames), and 26 ethics milestones spanning Antiquity to 21st-century algorithms.",
       "tema": "koyu",
       "vurgulu_metrikler": [
         "45 Documented Case Dossiers",
-        "1900–2023 Ethics Timeline",
+        "1900–2023 · 26 Ethics Milestones",
         "Bilingual TR & EN Open Archive"
       ],
       "maddeler": [
@@ -59,8 +59,8 @@
           "aciklama": "Textbooks commemorate founders and discoverers while erasing the names of human subjects turned into compulsory material or unconsenting donors."
         },
         {
-          "baslik": "Six Curated Galleries",
-          "aciklama": "Ledger of Objects, Shadow Archive, Atlas of Time & Space, Resistance & Ethics, Equitable Care Guide, and Methodology share one verifiable timeline."
+          "baslik": "Six Integrated Galleries",
+          "aciklama": "Ledger of Objects, Shadow Archive (17+11), Atlas of Time & Space, Resistance & Ethics (26), Equitable Medicine Guide, and Methodology share one verifiable timeline."
         }
       ],
       "alt_not": "Each case dossier pairs historical context and those directly harmed with the legal and bioethical protections their struggle produced.",
@@ -122,8 +122,8 @@
       ],
       "maddeler": [
         {
-          "baslik": "Two-Tier Source Classification",
-          "aciklama": "Each dossier separates primary legal statutes, commissions, and court records (Primary / Legal) from peer-reviewed medical history literature (Peer-Reviewed)."
+          "baslik": "Three-Tier Source Classification",
+          "aciklama": "Each dossier separates primary legal statutes, commissions, and court records from peer-reviewed medical history scholarship and institutional field reports."
         },
         {
           "baslik": "Anti-Sensationalism & Nuance",
@@ -386,8 +386,8 @@
       ],
       "alt_not": "Guatemala (1946–1948), Tuskegee (1932–1972), and Soviet punitive psychiatry proved that statutory ethics codes fail whenever vulnerable populations lack enforcement power.",
       "gorsel": {
-        "src": "/archive-media/plate-jcdh-consent-1963.png",
-        "alt": "Illustration of the 1963 Jewish Chronic Disease Hospital consent case and rise of IRB review"
+        "src": "/archive-media/jcdh-kingsbrook-1954.jpg",
+        "alt": "1954 aerial view of Brooklyn's Jewish Chronic Disease Hospital (later Kingsbrook), site of the 1963 unconsented cancer-cell study"
       },
       "bagli_vaka_idler": [
         "kuresel-ojeni-ve-aktion-t4-1927",
@@ -492,7 +492,7 @@
         },
         {
           "baslik": "Rare Diseases & the Orphan Drug Paradox",
-          "aciklama": "Over 95% of 7,000+ identified rare conditions lack approved therapies, while new gene therapies frequently face multi-million-dollar affordability barriers."
+          "aciklama": "Over 90% of 6,000–7,000 identified rare conditions lack approved therapies, while new gene therapies often carry high exclusive pricing that challenges equitable public reimbursement."
         }
       ],
       "alt_not": "The 2001 Doha Declaration and 2018 TRUST Code anchor global demands for fair benefit-sharing in host communities.",
@@ -513,7 +513,7 @@
       "alt_baslik": "No bioethical safeguard materialized spontaneously; every protection was secured by dissenting clinicians, survivor testimonies, and organized patient movements.",
       "tema": "acik",
       "vurgulu_metrikler": [
-        "24 Milestones (1900–2023)",
+        "26 Milestones (1900–2023)",
         "Clinician & Patient Dissent",
         "Enforceable Protections"
       ],
@@ -524,11 +524,11 @@
         },
         {
           "baslik": "1964–1997: Institutional Oversight",
-          "aciklama": "Enactment of the 1964 Declaration of Helsinki, 1979 Belmont Report, 1988 FDA Accelerated Approval reforms, and 1997 Oviedo Convention."
+          "aciklama": "1964 Declaration of Helsinki, 1977 WPA Hawaii / 1996 Madrid Declarations, 1979 Belmont Report, 1988 FDA Accelerated Approval, and 1997 Oviedo Convention."
         },
         {
           "baslik": "2001–2023: Global Equity & Algorithmic Audit",
-          "aciklama": "2001 Doha Declaration, 2010 Havasupai settlement, 2014 WHO Respectful Maternity statement, 2018 TRUST Code, and 2023 device/AI reforms."
+          "aciklama": "2001 Doha Declaration, 2009 Sandblasting Ban, 2010 Havasupai settlement, 2013 Turkish Asbestos Regulation, 2014 WHO Maternity statement, 2018 TRUST Code, and 2023 formula reforms."
         }
       ],
       "alt_not": "Every case dossier in the online exhibition concludes with the concrete norm it produced and modern stakeholder duties.",
@@ -543,7 +543,7 @@
     },
     {
       "sira": 16,
-      "bolum_etiketi": "PART III · CONCLUSION & EQUITABLE CARE AGENDA",
+      "bolum_etiketi": "PART III · CONCLUSION & EQUITABLE MEDICINE AGENDA",
       "baslik": "Conclusion & Synthesis: 4 Core Lessons from 45 Dossiers",
       "alt_baslik": "Across centuries and continents, four structural patterns consistently separate coercive clinical power from trustworthy, equitable medicine.",
       "tema": "acik",
@@ -579,7 +579,7 @@
     },
     {
       "sira": 17,
-      "bolum_etiketi": "PART III · CONCLUSION & EQUITABLE CARE AGENDA",
+      "bolum_etiketi": "PART III · CONCLUSION & EQUITABLE MEDICINE AGENDA",
       "baslik": "Practical Takeaways: Stakeholder Agenda & 5 Consent Questions",
       "alt_baslik": "Archival findings translate directly into institutional responsibilities and a five-question checklist every patient and youth advocate can carry into care.",
       "tema": "acik",
@@ -615,10 +615,42 @@
     },
     {
       "sira": 18,
-      "bolum_etiketi": "PART III · CONCLUSION & EQUITABLE CARE AGENDA",
-      "baslik": "Closing & Invitation: Keeping Medical Memory Accountable",
-      "alt_baslik": "Memory of Medicine is an open bilingual educational resource built for classrooms, health workshops, and collaborative historical correction.",
-      "tema": "koyu",
+      "bolum_etiketi": "PART III · CONCLUSION & EQUITABLE MEDICINE AGENDA",
+      "baslik": "Multi-Stakeholder Collaboration & Modern Standards",
+      "alt_baslik": "Lessons drawn from historical blind spots translate today into shared practical benchmarks uniting regulators, academia, industry, and patient communities.",
+      "tema": "acik",
+      "vurgulu_metrikler": [
+        "FDORA (2022) & ICH-GCP",
+        "MPP & DNDi Partnerships",
+        "Patient Advisory Boards"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Representative Trials & Patient Co-Design",
+          "aciklama": "FDA FDORA (2022) diversity action plans, early-stage patient advisory boards in study design, and open-access handbooks like 'Mind the Gap' actively close clinical representation gaps."
+        },
+        {
+          "baslik": "Sustainable Pricing & Voluntary Licensing",
+          "aciklama": "Medicines Patent Pool (MPP) voluntary licenses, DNDi public-private-civil R&D partnerships, and transparent compassionate-access criteria strengthen equitable global delivery."
+        },
+        {
+          "baslik": "Ethics Oversight & Scientific Autonomy",
+          "aciklama": "Independent institutional review, protection of environmental and occupational researchers publishing hazard data, and race-neutral clinical equations fortify public trust."
+        }
+      ],
+      "alt_not": "Critical historical memory invites governments, academia, health-tech ecosystems, and civil society to raise shared safeguards together.",
+      "gorsel": null,
+      "bagli_vaka_idler": [
+        "10-90-acigi-ve-asi-adaletsizligi",
+        "nadir-hastaliklar-yetim-ilac-paradoksu"
+      ]
+    },
+    {
+      "sira": 19,
+      "bolum_etiketi": "PART III · CONCLUSION & EQUITABLE MEDICINE AGENDA",
+      "baslik": "Open Classroom Use, Workshops & Collaborative Correction",
+      "alt_baslik": "Memory of Medicine is an open bilingual educational resource built for university seminars, health workshops, and transparent historical correction.",
+      "tema": "acik",
       "vurgulu_metrikler": [
         "CC BY-NC-SA 4.0 Open License",
         "Classroom & Workshop Mode",
@@ -627,7 +659,7 @@
       "maddeler": [
         {
           "baslik": "Teach & Facilitate With This Archive",
-          "aciklama": "Use the Ledger of Objects workshop toggle, this 18-slide bilingual PDF deck, and linked case dossiers freely in university seminars and youth workshops."
+          "aciklama": "Use the Ledger of Objects workshop toggle, this 20-slide bilingual PDF deck, and linked case dossiers freely in university seminars and youth workshops."
         },
         {
           "baslik": "Submit Primary Sources or Corrections",
@@ -643,6 +675,38 @@
       "bagli_vaka_idler": [
         "dr-safiye-ali-direnis-1923",
         "hiv-aids-act-up-ve-hasta-devrimi-1987"
+      ]
+    },
+    {
+      "sira": 20,
+      "bolum_etiketi": "PART III · THANK YOU & COLOPHON",
+      "baslik": "Thank You: Keeping Medical Memory Accountable Together",
+      "alt_baslik": "With gratitude to witnesses reclaimed from archival silence, clinicians who defended research ethics from within, scholars, and patient-rights advocates.",
+      "tema": "koyu",
+      "vurgulu_metrikler": [
+        "45 Dossiers · 125 Sources · 26 Milestones",
+        "CC BY-NC-SA 4.0 Open License",
+        "Bilingual TR & EN Exhibition"
+      ],
+      "maddeler": [
+        {
+          "baslik": "Partner Institutions",
+          "aciklama": "Prepared by the Health Right Association within the Truth Justice Memory Center (Hafıza Merkezi) – Memory and Youth Program."
+        },
+        {
+          "baslik": "Editorial Credit & Open Submissions",
+          "aciklama": "Prepared by Dr. Eşref Bilge Uğurlu · Health Right Activist. Submit primary archival sources, corrections, or seminar feedback via bilgi@saglikhakki.net."
+        },
+        {
+          "baslik": "Permanent Open Archive",
+          "aciklama": "Explore all 45 dossiers, one-click APA/BibTeX citations, the multi-pin geographic map, and our transparent Revision Log at hafiza.saglikhakki.net."
+        }
+      ],
+      "alt_not": "Health Right Association · Truth Justice Memory Center – Memory and Youth Program · bilgi@saglikhakki.net · hafiza.saglikhakki.net",
+      "gorsel": null,
+      "bagli_vaka_idler": [
+        "nusret-fisek-sagligin-sosyallestirilmesi-1961",
+        "dr-safiye-ali-direnis-1923"
       ]
     }
   ]

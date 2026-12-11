@@ -40,7 +40,7 @@
     ],
     "content_advisory": {
       "etiket": "İçerik Notu",
-      "metin": "Bu arşiv tıbbi şiddet, ırkçılık, öjeni ve savaş esareti tarihini belgeler. Şok edici veya grafik şiddet fotoğrafları içermez.",
+      "metin": "Bu arşiv tıbbi zorlama ve rıza dışı uygulamalar, ırkçılık, öjeni ve savaş esareti tarihini belgeler. Şok edici veya grafik şiddet fotoğrafları içermez.",
       "kapat": "Anladım"
     },
     "drawer_tabs": {
@@ -113,7 +113,7 @@
     ],
     "content_advisory": {
       "etiket": "Content Advisory",
-      "metin": "This archive documents histories of medical coercion, racism, eugenics, and war captivity. No graphic or shocking photographs are displayed.",
+      "metin": "This archive documents histories of medical coercion and non-consensual practices, racism, eugenics, and war captivity. No graphic or shocking photographs are displayed.",
       "kapat": "Understood"
     },
     "drawer_tabs": {

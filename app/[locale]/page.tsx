@@ -96,8 +96,8 @@ export default async function HomePage({
       title: locale === "tr" ? "Direniş & Biyoetik Çizelgesi" : "Resistance & Ethics Timeline",
       desc:
         locale === "tr"
-          ? `1900 Prusya Yönergesi ve 1931 Alman Düzenlemesinden 2023 klinik formül reformlarına ${etik.length} etik ve hukuki dönüm noktası.`
-          : `${etik.length} bioethical and legal milestones from the 1900 Prussian Directive and 1947 Nuremberg Code to 2023 race-neutral clinical formulas.`,
+          ? `1900 Prusya Yönergesi, 1931 Alman Düzenlemesi ve 1947 Nürnberg Kodu'ndan 2023 ırktan arındırılmış klinik formül reformlarına ${etik.length} etik ve hukuki dönüm noktası.`
+          : `${etik.length} bioethical and legal milestones from the 1900 Prussian Directive, 1931 German Guidelines, and 1947 Nuremberg Code to 2023 race-neutral clinical formulas.`,
     },
     {
       href: `/${locale}/gelecek`,
@@ -119,7 +119,7 @@ export default async function HomePage({
       title: locale === "tr" ? "Proje Sunumu & PDF Paketi" : "Project Deck & PDF Briefing",
       desc:
         locale === "tr"
-          ? `Atölye, üniversite dersi ve sivil toplum buluşmaları için kavramsal çerçeve, vaka sentezi ve adil tıp önerilerini kapsayan ${sunum.slaytlar.length} slaytlık sunum ve PDF paketi.`
+          ? `Atölye, üniversite dersi ve sivil toplum buluşmaları için kavramsal çerçeve, vaka sentezi ve adil tıp önerilerini kapsayan ${sunum.slaytlar.length} slaytlık TR & EN sunum ve PDF paketi.`
           : `Explore or download the ${sunum.slaytlar.length}-slide TR & EN presentation decks structured for workshops, classrooms, and civil-society briefings.`,
     },
   ];

@@ -13,8 +13,8 @@
       "lubeck-bcg-ve-elixir-sulfanilamide-1930",
       "osmanli-ebelik-ve-frengi-denetimi"
     ],
-    "referans": "Prussian Minister of Religious, Educational and Medical Affairs Directive (29 Aralık 1900); J. Vollmann & R. Winau, 'Informed consent in human experimentation before the Nuremberg code', BMJ, 313(7070), 1996, 1445-1449 (PMID: 8973235)",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/8973235/",
+    "referans": "Prussian Minister of Religious, Educational and Medical Affairs Directive (29 Aralık 1900); J. Vollmann & R. Winau, 'Informed consent in human experimentation before the Nuremberg code', BMJ, 313(7070), 1996, 1445-1449 (PMID: 8973233)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8973233/",
     "url_etiketi": "PubMed"
   },
   {
@@ -32,7 +32,7 @@
       "ravensbruck-ve-birim-731"
     ],
     "referans": "Reichsminister des Innern, Richtlinien für neuartige Heilbehandlung und für die Vornahme wissenschaftlicher Versuche am Menschen (28 Şubat 1931)",
-    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1113813/",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2352998/",
     "url_etiketi": "PMC Tam Metin"
   },
   {
@@ -97,7 +97,7 @@
     "kategori": "Yasal Düzenleme / Mevzuat",
     "tetikleyen_tarihsel_baglam": "Talidomid faciası ve FDA inceleme uzmanı Dr. Frances Oldham Kelsey'nin ticari baskılara direnerek ilacın ABD onayını engellemesi.",
     "temel_kazanim": "İlaç şirketlerine bir ürünü piyasaya sürmeden önce yalnızca güvenliğini değil, bilimsel kanıtlarla etkinliğini de kanıtlama yükümlülüğü getirdi; deneysel ilaçlarda hasta onamını ve yan etki bildirimini zorunlu kıldı.",
-    "sinirlilik_ve_guncel_gerilim": "Batı'da ruhsatlandırma denetimleri sıkılaştıkça, çokuluslu ilaç şirketleri ilerleyen on yıllarda klinik deneyleri denetimin daha zayıf ve maliyetin daha düşük olduğu Küresel Güney ülkelerine kaydırmaya başladı.",
+    "sinirlilik_ve_guncel_gerilim": "Klinik araştırmalar küreselleştikçe, farklı gelir düzeyindeki ülkelerde eşit etik denetim ve deney sonrası erişim standartlarını koruma ihtiyacı temel gündem hâline geldi.",
     "bagli_vaka_idler": [
       "talidomid-ve-frances-kelsey-1957"
     ],
@@ -159,6 +159,24 @@
     "url_etiketi": "ABD Kongre Yasası"
   },
   {
+    "id": "wpa-hawaii-madrid-1977",
+    "yil": 1977,
+    "donem_etiketi": "1977 & 1996",
+    "belge_adi": "WPA Hawaii Bildirgesi (1977) ve Madrid Bildirgesi (1996)",
+    "kurum_veya_kaynak": "Dünya Psikiyatri Birliği (WPA)",
+    "kategori": "Uluslararası Etik Kod",
+    "tetikleyen_tarihsel_baglam": "Sovyetler Birliği'nde siyasi ve dinsel muhaliflerin 'yavaş (sinsi) seyirli şizofreni' tanısıyla özel psikiyatri hastanelerine kapatılması, Vladimir Bukovsky'nin adli dosyaları Batı'ya ulaştırması ve Dr. Semyon Gluzman gibi içeriden itirazcı hekimlerin tanıklıkları.",
+    "temel_kazanim": "1977 Hawaii Bildirgesi psikiyatrinin siyasi amaçlarla kötüye kullanılmasını ilk kez uluslararası meslek etiğiyle yasakladı (Madde 7); 1983'te ihraç öncesinde SSCB'nin WPA'dan çekilmesine yol açtı. 1996 Madrid Bildirgesi ise hiçbir hekimin siyasi, ideolojik, etnik veya dinsel nedenlerle psikiyatrik tanı ve zorla yatış uygulayamayacağını bağlayıcı norm hâline getirdi.",
+    "sinirlilik_ve_guncel_gerilim": "Uluslararası meslek kodlarının ulusal hukukta bağlayıcılığı devletlerin yargı bağımsızlığına bağlıdır; otoriter rejimlerde zorunlu psikiyatrik değerlendirme ve tecrit riski günümüzde de insan hakları izleme gündemindedir.",
+    "bagli_vaka_idler": [
+      "sovyet-cezalandirici-psikiyatrisi-1960",
+      "itaatsizligin-tibbilesmesi-1851"
+    ],
+    "referans": "World Psychiatric Association (WPA), Declaration of Hawaii (1977) & Madrid Declaration on Ethical Standards for Psychiatric Practice (1996); R. van Voren, Schizophrenia Bulletin, 36(1), 2010, 33-35 (PMID: 19892821)",
+    "url": "https://www.globalhealthrights.org/instrument/madrid-declaration-on-ethical-standards-for-psychiatric-practice/",
+    "url_etiketi": "WPA / Global Health Rights"
+  },
+  {
     "id": "mahkum-koruma-subpart-c-1978",
     "yil": 1978,
     "donem_etiketi": "1978",
@@ -204,7 +222,7 @@
     "kategori": "Yasal Düzenleme / Mevzuat",
     "tetikleyen_tarihsel_baglam": "Ticari kârlılığı düşük görüldüğü için ilaç şirketlerince terk edilen nadir hastalık hastalarının ve aile örgütlerinin (NORD gibi) yoğun kamuoyu baskısı.",
     "temel_kazanim": "Nadir hastalıklara yönelik ilaç geliştiren kurumlara vergi indirimleri, klinik danışmanlık ve pazar münhasırlığı (ABD'de 7 yıl, AB'de 10 yıl) tanıyarak yüzlerce yeni nadir hastalık tedavisinin geliştirilmesini sağladı.",
-    "sinirlilik_ve_guncel_gerilim": "'Yetim ilaç paradoksu': Pazar tekeli, gen tedavileri ve biyolojik ilaçların milyon dolarlık fiyatlara çıkmasına yol açtı; tanımlı nadir hastalıkların yüzde 90'ından fazlasında hâlâ onaylı tedavi bulunmuyor ve fonlar sosyoekonomik/ırksal olarak eşitsiz dağılıyor.",
+    "sinirlilik_ve_guncel_gerilim": "'Yetim ilaç paradoksu': Pazar münhasırlığı dönemindeki yüksek fiyatlama, gen tedavileri ve biyolojik ilaçların milyon dolarlık fiyatlara çıkmasına yol açtı; tanımlı nadir hastalıkların yüzde 90'ından fazlasında hâlâ onaylı tedavi bulunmuyor ve fonlar sosyoekonomik/ırksal olarak eşitsiz dağılıyor.",
     "bagli_vaka_idler": [
       "nadir-hastaliklar-yetim-ilac-paradoksu"
     ],
@@ -354,6 +372,24 @@
     "url_etiketi": "PubMed (Nature)"
   },
   {
+    "id": "turkiye-asbest-yonetmeligi-2013",
+    "yil": 2013,
+    "donem_etiketi": "2010–2013",
+    "belge_adi": "Türkiye'de Asbest Kullanım Yasağı ve 2013 Asbestle Çalışmalarda Sağlık ve Güvenlik Yönetmeliği",
+    "kurum_veya_kaynak": "Çevre ve Orman Bakanlığı / Çalışma ve Sosyal Güvenlik Bakanlığı",
+    "kategori": "Yerel Mevzuat / Hasta Hakları",
+    "tetikleyen_tarihsel_baglam": "Kırsal Anadolu'daki çevresel 'ak toprak' maruziyeti ile gemi söküm, inşaat ve ağır sanayide çalışan işçilerde yüksek malign mezotelyoma ve asbestozis yükünün Türk göğüs hastalıkları/halk sağlığı uzmanları (Metintaş vd.) ve sendikalarca epidemiyolojik olarak belgelenmesi.",
+    "temel_kazanim": "31 Aralık 2010'da asbestin üretimi, piyasaya arzı ve kullanımı yasaklandı; 25 Ocak 2013 tarihli Yönetmelik (RG Sayı: 28539) ile söküm/yıkım işlerinde uzman denetimi, ortam lif ölçümü, koruyucu donanım, sağlık gözetimi ve kayıtların 40 yıl saklanması zorunlu kılındı.",
+    "sinirlilik_ve_guncel_gerilim": "Yasak öncesi yapılardaki asbest stoğu, kentsel dönüşüm ve afet sonrası enkaz kaldırma süreçlerinde (ör. 2023 depremleri sonrası) denetimsiz toz maruziyeti riskini canlı tutmaktadır.",
+    "bagli_vaka_idler": [
+      "turkiye-maden-asbest-ve-cevre-sagligi-1986",
+      "silikozis-ve-kot-taslama-iscileri-2005"
+    ],
+    "referans": "Asbestle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik (RG: 25.01.2013, Sayı: 28539); S. Metintaş, G. Ak & M. Metintaş, Archives of Environmental & Occupational Health, 75(7), 2020, 406–412 (PMID: 32282287)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2013/01/20130125-24.htm",
+    "url_etiketi": "Resmî Gazete (28539)"
+  },
+  {
     "id": "dso-saygili-dogum-bildirgesi-2014",
     "yil": 2014,
     "donem_etiketi": "2014",
@@ -385,8 +421,8 @@
       "interseks-cerrahileri-ve-david-reimer-1967"
     ],
     "referans": "Malta Gender Identity, Gender Expression and Sex Characteristics Act (Act XI of 2015)",
-    "url": "https://legislation.mt/",
-    "url_etiketi": "Malta Mevzuatı"
+    "url": "https://legislation.mt/eli/cap/540/eng",
+    "url_etiketi": "Malta Mevzuatı (Cap. 540)"
   },
   {
     "id": "trust-kodu-2018",

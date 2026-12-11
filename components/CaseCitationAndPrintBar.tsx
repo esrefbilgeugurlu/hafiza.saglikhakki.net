@@ -39,13 +39,20 @@ export function CaseCitationAndPrintBar({
     locale === "tr"
       ? "Tıbbın Hafızası: Beden, İktidar ve Onam Arşivi"
       : "Memory of Medicine: An Archive of Bodies, Power and Consent";
+  const displayTitle = vaka.baslik.includes(vaka.donem)
+    ? vaka.baslik
+    : `${vaka.baslik} (${vaka.donem})`;
+  const updatedText =
+    locale === "tr"
+      ? "Son güncelleme Aralık 2026"
+      : "Last updated December 2026";
 
-  const apa = `${authorOrg}. (2026). ${vaka.baslik} [${vaka.donem}]. ${archiveName}. ${url}`;
-  const chicago = `${authorOrg}. "${vaka.baslik} (${vaka.donem})." ${archiveName}. Son güncelleme / Last updated Aralık / December 2026. ${url}.`;
+  const apa = `${authorOrg}. (2026). ${vaka.baslik.includes(vaka.donem) ? vaka.baslik : `${vaka.baslik} [${vaka.donem}]`}. ${archiveName}. ${url}`;
+  const chicago = `${authorOrg}. "${displayTitle}." ${archiveName}. ${updatedText}. ${url}.`;
   const bibKey = `hafiza_${vaka.id.replace(/[^a-z0-9]/gi, "_")}`;
   const bibtex = `@misc{${bibKey},
   author = {{${escapeBib(authorOrg)}}},
-  title = {{${escapeBib(vaka.baslik)} (${escapeBib(vaka.donem)})}},
+  title = {{${escapeBib(displayTitle)}}},
   howpublished = {${escapeBib(archiveName)}},
   year = {2026},
   url = {${url}},

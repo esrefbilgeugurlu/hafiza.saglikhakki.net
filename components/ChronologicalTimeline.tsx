@@ -60,8 +60,8 @@ export function ChronologicalTimeline({
       key: "ERA_1",
       label:
         locale === "tr"
-          ? "Antik Çağ & 19. yy (MÖ 1750–1899)"
-          : "Antiquity & 19th C. (1750 BCE–1899)",
+          ? "Antik Çağ – 19. yy (MÖ 1750–1899)"
+          : "Antiquity to 19th C. (1750 BCE–1899)",
       range: [-10000, 1899],
     },
     {

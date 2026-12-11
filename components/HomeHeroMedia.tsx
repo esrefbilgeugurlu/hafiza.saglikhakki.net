@@ -23,7 +23,7 @@ const FEATURED_CLIPS: FeaturedClip[] = [
     yearTr: "1923",
     yearEn: "1923",
     titleTr: "Dr. Safiye Ali — Süt Damlası",
-    titleEn: "Dr. Safiye Ali — Süt Damlası",
+    titleEn: "Dr. Safiye Ali — Süt Damlası (Milk Drop Clinic)",
   },
   {
     caseId: "cuzzam-damgalamasi-ve-turkan-saylan-1976",

@@ -1,4 +1,4 @@
-import React, { Suspense } from "react";
+import React from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { buildLocaleMetadata } from "@/config/seo-next-metadata";
@@ -53,15 +53,7 @@ export default async function AtlasPage({
         </p>
       </header>
 
-      <Suspense
-        fallback={
-          <div className="rounded-md border border-[var(--border)] bg-[var(--surface)] p-8 text-center font-mono-code text-xs text-[var(--ink-muted)]">
-            {locale === "tr" ? "Atlas yükleniyor..." : "Loading Atlas..."}
-          </div>
-        }
-      >
-        <AtlasArchive vakalar={vakalar} locale={locale} ui={ui} />
-      </Suspense>
+      <AtlasArchive vakalar={vakalar} locale={locale} ui={ui} />
     </div>
   );
 }

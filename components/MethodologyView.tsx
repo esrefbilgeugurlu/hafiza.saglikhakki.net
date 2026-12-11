@@ -185,16 +185,6 @@ export function MethodologyView({
                   <span className="rounded bg-[var(--navy-solid)] px-2 py-0.5 font-semibold text-[#F5F2EB]">
                     {entry.surum} · {entry.tarih}
                   </span>
-                  {entry.bagli_vaka_id && (
-                    <button
-                      type="button"
-                      onClick={() => openCase(entry.bagli_vaka_id!)}
-                      className="inline-flex items-center gap-1 font-medium text-[var(--navy)] hover:underline"
-                    >
-                      <span>{ui.labels.inspect_archive}</span>
-                      <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
-                    </button>
-                  )}
                 </div>
                 <h3 className="mt-2 font-serif-display text-base font-semibold text-[var(--ink)]">
                   {entry.baslik}

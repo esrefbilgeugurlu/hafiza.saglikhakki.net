@@ -54,9 +54,9 @@
     "arsiv_kunyesi": "Centralblatt für die gesamte Unterrichts-Verwaltung in Preußen, 1901, s. 188–189",
     "belge_turu": "Bakanlık Genelgesi / Araştırma Etiği",
     "ozgun_hukum_veya_ozet": "1891 hapishane tüberkülin genelgesi ve 1894 Reichsgericht rıza kararının ardından yayımlanan 29 Aralık 1900 yönergesi; teşhis, tedavi ve bağışıklama dışındaki tıbbi müdahaleleri reşit olmayanlar veya karar ehliyeti bulunmayanlar üzerinde yasakladı ve olası zararların önceden açıklanıp açık rızanın tıbbi kayda geçirilmesini şart koştu.",
-    "destekledigi_iddia": "Hastane ve klinik kurumlarında insan deneylerini yazılı bilgilendirilmiş onam ve kırılgan grup yasağı çerçevesine bağlayan ilk kapsamlı devlet düzenlemesi olduğunu belgeler (PMID: 8973235).",
-    "acik_erisim_url": "https://pubmed.ncbi.nlm.nih.gov/8973235/",
-    "acik_erisim_etiketi": "PubMed Tam İnceleme (BMJ 1996, PMID: 8973235)",
+    "destekledigi_iddia": "Hastane ve klinik kurumlarında insan deneylerini yazılı bilgilendirilmiş onam ve kırılgan grup yasağı çerçevesine bağlayan ilk kapsamlı devlet düzenlemesi olduğunu belgeler (PMID: 8973233).",
+    "acik_erisim_url": "https://pubmed.ncbi.nlm.nih.gov/8973233/",
+    "acik_erisim_etiketi": "PubMed Tam İnceleme (BMJ 1996, PMID: 8973233)",
     "bagli_vaka_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930"
   },
   {
@@ -79,7 +79,7 @@
     "belge_turu": "Ulusal Araştırma Etiği Kılavuzu",
     "ozgun_hukum_veya_ozet": "14 maddelik yönerge yenilikçi tedavi (neuartige Heilbehandlung) ile bilimsel deneyi (wissenschaftlicher Versuch) ayırdı; hayvan deneyi ön hazırlığı, ölmekte olan hastalarda deney yasağı, ekonomik/sosyal çaresizliğin istismar edilememesi ve çocuklarda rıza kısıtlarını açıkça tanımladı.",
     "destekledigi_iddia": "Lübeck BCG faciası sonrasında Weimar Almanyası'nın Nürnberg'den 16 yıl önce ayrıntılı klinik etik normları kodladığını; ancak hukuk devleti güvencesi çöktüğünde yazılı metnin tek başına koruma sağlayamadığını kanıtlar.",
-    "acik_erisim_url": "https://pubmed.ncbi.nlm.nih.gov/8973235/",
+    "acik_erisim_url": "https://pubmed.ncbi.nlm.nih.gov/8973233/",
     "acik_erisim_etiketi": "PubMed Metin Analizi (Vollmann & Winau, 1996)",
     "bagli_vaka_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930"
   },

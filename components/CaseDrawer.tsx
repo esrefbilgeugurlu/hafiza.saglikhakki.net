@@ -839,7 +839,7 @@ export function CaseDrawer() {
                   <div className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--green)]">
                     {locale === "tr"
                       ? "Hafızadan Adil Tıbba"
-                      : "From Memory to Fair Care"}
+                      : "From Memory to Equitable Medicine"}
                   </div>
                   <p className="mt-1 leading-relaxed text-[var(--ink)]/90">
                     {locale === "tr"

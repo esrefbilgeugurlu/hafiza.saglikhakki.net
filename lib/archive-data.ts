@@ -289,7 +289,7 @@ const CASE_ARCHIVE_QUERIES: Record<string, CaseArchiveQueryConfig> = {
     tbmm: "Umumi Hıfzıssıhha",
   },
   "lubeck-bcg-ve-elixir-sulfanilamide-1930": {
-    pubmed: "35768132 OR 8973235 OR (Elixir Sulfanilamide 1937)",
+    pubmed: "35768133 OR 8973233 OR (Elixir Sulfanilamide 1937)",
     wellcome: "Lubeck BCG disaster 1930",
     internetArchive: "Elixir Sulfanilamide 1937 FDA report",
   },

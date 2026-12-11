@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { buildLocaleMetadata } from "@/config/seo-next-metadata";
 import {
   getGelecekRehber,
+  getSunum,
   getUiStrings,
   isValidLocale,
 } from "@/lib/archive-data";
@@ -35,6 +36,7 @@ export default async function GelecekPage({
 
   const data = getGelecekRehber(locale);
   const ui = getUiStrings(locale);
+  const sunum = getSunum(locale);
 
   return (
     <div className="space-y-8">
@@ -54,7 +56,12 @@ export default async function GelecekPage({
         </p>
       </header>
 
-      <FutureGuideView data={data} locale={locale} ui={ui} />
+      <FutureGuideView
+        data={data}
+        locale={locale}
+        ui={ui}
+        slideCount={sunum.slaytlar.length}
+      />
     </div>
   );
 }
