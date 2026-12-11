@@ -62,7 +62,6 @@ export default async function LocaleLayout({
       <div className="flex min-h-screen flex-col overflow-x-clip" lang={locale}>
         <ImageLightboxProvider locale={locale}>
           <ContentAdvisory ui={ui} />
-          <SiteHeader locale={locale} ui={ui} siteConfig={siteConfig} />
 
           <CaseDrawerProvider
             locale={locale}
@@ -72,6 +71,7 @@ export default async function LocaleLayout({
             golgeArsiv={golgeArsiv}
             etikCizelge={etikCizelge}
           >
+            <SiteHeader locale={locale} ui={ui} siteConfig={siteConfig} />
             <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 sm:px-6 sm:py-10">
               {children}
             </main>

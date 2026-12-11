@@ -3,10 +3,11 @@
 import React, { Suspense, useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
-import { Download, Menu, Moon, Sun, X } from "lucide-react";
+import { Download, Menu, Moon, Search, Sun, X } from "lucide-react";
 import type { Locale } from "@/types/archive";
 import type { SiteConfig, UiStrings } from "@/lib/archive-data";
 import { BrandMark } from "./BrandMark";
+import { SiteSearchModal } from "./SiteSearchModal";
 import { useTheme } from "./ThemeProvider";
 
 function LanguageSwitcher({
@@ -66,12 +67,24 @@ export function SiteHeader({
   const pathname = usePathname();
   const { theme, toggleTheme, mounted } = useTheme();
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
 
   const projectTitle = siteConfig.proje.kisa_ad[locale];
 
   useEffect(() => {
     setMobileOpen(false);
   }, [pathname]);
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        setSearchOpen((prev) => !prev);
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, []);
 
   const isRouteActive = (yol: string) => {
     const full = `/${locale}${yol}`;
@@ -103,7 +116,7 @@ export function SiteHeader({
         >
           <BrandMark className="h-11 w-11 shrink-0 transition-transform group-hover:scale-[1.03] sm:h-14 sm:w-14" />
           <div className="leading-none">
-            <span className="block whitespace-nowrap font-serif-display text-[17px] font-semibold leading-tight tracking-tight text-[var(--ink)] sm:text-xl">
+            <span className="block whitespace-nowrap font-serif-display text-[15px] font-semibold leading-tight tracking-tight text-[var(--ink)] min-[400px]:text-[17px] sm:text-xl">
               {projectTitle}
             </span>
             <span className="hidden font-mono-code text-[10px] uppercase tracking-wider text-[var(--ink-muted)] sm:block">
@@ -116,6 +129,22 @@ export function SiteHeader({
 
         {/* Right Controls */}
         <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+          <button
+            type="button"
+            onClick={() => setSearchOpen(true)}
+            aria-label={locale === "tr" ? "Arşivde ara" : "Search archive"}
+            title={locale === "tr" ? "Arşivde ara (⌘K / Ctrl+K)" : "Search archive (⌘K / Ctrl+K)"}
+            className="inline-flex h-8 shrink-0 items-center justify-center gap-1.5 rounded border border-[var(--border)] bg-[var(--surface)] px-2 text-xs font-medium text-[var(--ink-muted)] transition-colors hover:border-[var(--navy)] hover:text-[var(--ink)] focus:outline-none focus:ring-2 focus:ring-[var(--navy)] sm:px-2.5"
+          >
+            <Search className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+            <span className="hidden sm:inline">
+              {locale === "tr" ? "Ara" : "Search"}
+            </span>
+            <kbd className="hidden rounded border border-[var(--border)] bg-[var(--bg)] px-1 font-mono-code text-[10px] text-[var(--ink-muted)] xl:inline">
+              ⌘K
+            </kbd>
+          </button>
+
           <Link
             href={`/${locale}/gizlilik`}
             className={`hidden items-center rounded border px-2.5 py-1.5 text-xs font-medium transition-colors md:inline-flex ${
@@ -252,6 +281,8 @@ export function SiteHeader({
           </div>
         </nav>
       )}
+
+      <SiteSearchModal open={searchOpen} onClose={() => setSearchOpen(false)} />
     </header>
   );
 }
