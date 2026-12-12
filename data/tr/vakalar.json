@@ -192,8 +192,8 @@
     "kaynaklar": [
       {
         "tur": "Akademik Kitap",
-        "referans": "Gülhan Balsoy, Kahraman Doktor İhtiyar Acuzeye Karşı: Geç Osmanlı Doğum Politikaları (Can Yayınları, 2015, ISBN 978-975-07-2637-8; 2. baskı İstanbul Bilgi Üniversitesi Yayınları, 2024; İng. aslı: The Politics of Reproduction in Ottoman Society, 1838–1900, Pickering & Chatto, 2013, ISBN 978-1-84893-326-2)",
-        "kanit_notu": "Geç Osmanlı doğumevleri, ebelerin ruhsatlandırılması ve kadın bedeni üzerindeki tıbbi otorite mücadelesini belgeler (Türkçe baskı: Birinci Kısım: Besim Ömer ve Ebelik ve Doğum Tarihi Yazımı; İkinci Kısım: Ebeliğin Dönüşümü · İng. 2013: Ch. 1: Besim Ömer and Writing the History of Midwifery and Childbirth [s. 13–26] ve Ch. 2: The Transformation of Midwifery [s. 27–50]).",
+        "referans": "Gülhan Balsoy, Kahraman Doktor İhtiyar Acuzeye Karşı: Geç Osmanlı Doğum Politikaları (Can Yayınları, 2015, ISBN 978-975-07-2637-8; 2. baskı İstanbul Bilgi Üniversitesi Yayınları, 2024, ISBN 978-605-399-629-3; İng. aslı: The Politics of Reproduction in Ottoman Society, 1838–1900, Pickering & Chatto, 2013, ISBN 978-1-84893-326-2)",
+        "kanit_notu": "Geç Osmanlı doğumevleri, ebelerin ruhsatlandırılması ve kadın bedeni üzerindeki tıbbi otorite mücadelesini belgeler (2. baskı, İstanbul Bilgi Üni. Yay., 2024: Birinci Kısım: Besim Ömer ve Ebelik ve Doğum Tarihi Yazımı [s. 1–22]; İkinci Kısım: Ebeliğin Dönüşümü [s. 23–62] · İng. 2013: Ch. 1: Besim Ömer and Writing the History of Midwifery and Childbirth [s. 13–26] ve Ch. 2: The Transformation of Midwifery [s. 27–50]).",
         "url": "https://search.worldcat.org/search?q=Gulhan+Balsoy+Kahraman+Doktor+Ihtiyar+Acuzeye+Karsi",
         "url_etiketi": "WorldCat Kaydı"
       },
@@ -1122,7 +1122,7 @@
     "direnis_ve_karsi_bellek": "Tarihçi Susan Reverby'nin arşiv belgelerini kamuoyuna taşıması üzerine Ekim 2010'da ABD hükümetinin Guatemala halkından resmen özür dilemesi ve Başkanlık Biyoetik Komisyonu'nun 'Ethically Impossible' (2011) raporunu yayımlayarak uluslararası araştırma denetimini gözden geçirmesi.",
     "bugunku_izi": "Uluslararası kamu fonlu araştırmalarda ev sahibi ülke yurttaşları için de en az araştıran ülkenin kendi yurttaşları kadar sıkı etik koruma sağlanması zorunluluğu.",
     "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
-    "belirsizlik_ve_sinir": "Kayıtların tamamı ABD Başkanlık Biyoetik Komisyonu tarafından incelenmiş olup, deneye maruz kalan tüm kişilerin uzun vadeli akıbetleri ve ailelerine ulaşma süreci yıllar sonra dahi kısmen eksik kalmıştır.",
+    "belirsizlik_ve_sinir": "Günümüze ulaşan arşiv kayıtları ABD Başkanlık Biyoetik Komisyonu tarafından kapsamlı biçimde incelenmiş olup, deneye maruz kalan tüm kişilerin uzun vadeli akıbetleri ve ailelerine ulaşma süreci yıllar sonra dahi kısmen eksik kalmıştır.",
     "kaynaklar": [
       {
         "tur": "Mevzuat / Tutanak",
@@ -1219,7 +1219,7 @@
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "U.S. Department of Health, Education, and Welfare, 45 CFR 46 Subpart C: Additional Protections Pertaining to Biomedical and Behavioral Research Involving Prisoners as Subjects (1978)",
-        "kanit_notu": "Mahkûmlar üzerinde ticari/faz dışı araştırmaları kısıtlayan 1978 ABD 45 CFR 46 Subpart C yönetmeliğini sağlar.",
+        "kanit_notu": "Mahkûmları içeren biyomedikal ve davranışsal araştırmaları sıkı koşullara bağlayan 1978 ABD 45 CFR 46 Subpart C yönetmeliğini sağlar.",
         "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-46/subpart-C",
         "url_etiketi": "ABD Federal Mevzuat"
       }
