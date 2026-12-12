@@ -224,7 +224,7 @@
       "Racism and Colonialism",
       "Patriarchy and the Female Body"
     ],
-    "ozet": "Often celebrated as the 'Father of Modern Gynecology,' surgeon J. Marion Sims developed his vesicovaginal fistula repair and modern speculum prototype through experimental surgeries on enslaved Black women in Montgomery, Alabama. Sims began operating in December 1845—ten months before the first public demonstration of ether anesthesia in October 1846—and continued operating without anesthesia even after ether became widely available in late 1846, later claiming that the procedures were 'not painful enough to justify the trouble,' while administering high doses of post-operative opium. According to Sims's own 1884 autobiography, Anarcha underwent roughly 30 operations through 1849 before her fistula closed, alongside Betsey and Lucy, who were subjected to distinct series of operations.",
+    "ozet": "Often celebrated as the 'Father of Modern Gynecology,' surgeon J. Marion Sims developed his vesicovaginal fistula repair and introduced his spatula-shaped (duckbill) speculum—a specific design within a much older history of vaginal examination instruments—through experimental surgeries on enslaved Black women in Montgomery, Alabama. Sims began operating in December 1845—ten months before the first public demonstration of ether anesthesia in October 1846—and continued operating without anesthesia even after ether became widely available in late 1846, later claiming that the procedures were 'not painful enough to justify the trouble,' while administering high doses of post-operative opium. According to Sims's own 1884 autobiography, Anarcha underwent roughly 30 operations through 1849 before her fistula closed, alongside Betsey and Lucy, who were subjected to distinct series of operations.",
     "iktidar_faili_ve_mekanizma": "Chattel slavery law, under which experimentation proceeded via contracts with enslavers rather than women's consent, paired with racist assumptions minimizing Black patients' pain.",
     "silinen_isimler": [
       "Anarcha",
@@ -1222,7 +1222,7 @@
       "Patriarchy and the Female Body",
       "R&D, Intellectual Property and Global Access"
     ],
-    "ozet": "[DES · 1953–1971]: Synthetic estrogen DES (diethylstilbestrol) continued to be prescribed to millions of pregnant women for 18 years even after Dieckmann et al. (1953) proved it failed to prevent miscarriages; in 1971, Herbst et al. linked prenatal DES exposure to rare clear-cell vaginal adenocarcinoma in 'DES daughters.' [Dalkon Shield · 1970–1976]: Over the same era, Tatum et al. (1975) demonstrated in JAMA how the Dalkon Shield IUD's sheathed multifilament tail could wick vaginal bacteria upward via capillary action, while the CDC's 1983 epidemiological assessment documented an approximately fivefold higher risk of pelvic inflammatory disease compared with other IUDs.",
+    "ozet": "[DES · 1953–1971]: Synthetic estrogen DES (diethylstilbestrol) continued to be prescribed to millions of pregnant women for 18 years even after Dieckmann et al. (1953) showed it failed to prevent miscarriages; in 1971, Herbst et al. linked prenatal DES exposure to rare clear-cell vaginal adenocarcinoma in 'DES daughters.' [Dalkon Shield · 1970–1976]: Over the same era, Tatum et al. (1975) demonstrated in JAMA how the Dalkon Shield IUD's sheathed multifilament tail could wick vaginal bacteria upward via capillary action, while the CDC's 1983 epidemiological assessment documented an approximately fivefold higher risk of pelvic inflammatory disease compared with other IUDs.",
     "iktidar_faili_ve_mekanizma": "Absence of premarket safety regulation for medical devices, aggressive marketing overriding null clinical trial evidence, and lax oversight of women's reproductive products.",
     "silinen_isimler": [
       "Mothers and 'DES daughters' facing intergenerational cancer and reproductive risks",
@@ -1573,7 +1573,7 @@
       "Racism and Colonialism",
       "Class Divide and Poverty"
     ],
-    "ozet": "Coerced sterilization did not end in the 1930s—it persisted into the late 20th century against Indigenous, Black, migrant, and impoverished women. A 1976 U.S. Government Accountability Office (GAO) investigation documented 3,406 Native American women sterilized without valid consent across just 4 of 12 Indian Health Service regions (1973–1976). In Madrigal v. Quilligan (1978), Mexican-origin women in Los Angeles testified they were handed English consent forms during active labor. In Peru (1996–2000), a state family-planning drive subjected hundreds of thousands of rural, Quechua-speaking women to coercive surgical sterilizations.",
+    "ozet": "Coerced sterilization did not end in the 1930s—it persisted into the late 20th century against Indigenous, Black, migrant, and impoverished women. The 1976 GAO review recorded 3,406 female sterilization procedures across four Indian Health Service areas between 1973 and 1976. It found widespread non-compliance with consent requirements and deficiencies in most reviewed forms, while noting it did not interview patients and thus did not establish that all 3,406 procedures were performed without valid consent. In Madrigal v. Quilligan (1978), Mexican-origin women in Los Angeles testified they were handed English consent forms during active labor. In Peru (1996–2000), a state family-planning drive subjected hundreds of thousands of rural, Quechua-speaking women to coercive surgical sterilizations.",
     "iktidar_faili_ve_mekanizma": "Language barriers, acute vulnerability during childbirth, racialized population anxieties, and state coercion tied to food aid or hospital care.",
     "silinen_isimler": [
       "Dolores Madrigal and the ten Mexican-origin plaintiffs of Madrigal v. Quilligan",
@@ -1583,12 +1583,12 @@
     "direnis_ve_karsi_bellek": "Madrigal v. Quilligan catalyzing bilingual consent forms and mandatory 72-hour waiting periods in California; Peru's Ombudsman (Defensoría del Pueblo) investigations and Inter-American Commission on Human Rights (IACHR) accountability proceedings.",
     "bugunku_izi": "Prohibitions against obtaining irreversible sterilization consent during active labor and mandatory native-language informed consent safeguards.",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
-    "belirsizlik_ve_sinir": "Because the 1976 GAO audit examined only 4 of 12 IHS service areas, scholars note the national total was higher; Peruvian figures combine health ministry registries and human-rights ombudsman audits.",
+    "belirsizlik_ve_sinir": "Because the 1976 GAO audit examined only 4 of 12 IHS service areas, scholars note the national scale may have been wider; however, because GAO did not interview patients, the report does not by itself establish that all 3,406 procedures lacked valid consent. Peruvian figures combine health ministry registries and human-rights ombudsman audits.",
     "kaynaklar": [
       {
         "tur": "Legislation / Transcript",
         "referans": "U.S. Government Accountability Office (GAO), Investigation of Allegations Concerning Indian Health Service (HRD-77-3, 1976); Madrigal v. Quilligan, No. CV 75-2057-JWC (C.D. Cal. 1978)",
-        "kanit_notu": "Substantiates federal GAO findings on Indian Health Service sterilizations and the Madrigal v. Quilligan court record.",
+        "kanit_notu": "Substantiates federal GAO findings on 3,406 IHS sterilization procedures and widespread form/consent deficiencies (noting no patient interviews were conducted) alongside the Madrigal v. Quilligan court record.",
         "url": "https://www.gao.gov/products/hrd-77-3",
         "url_etiketi": "US GAO Report"
       },

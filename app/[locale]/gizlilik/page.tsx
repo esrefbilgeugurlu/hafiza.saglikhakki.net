@@ -87,8 +87,8 @@ export default async function GizlilikPage({
               {locale === "tr" ? "Kanıt & Şeffaflık" : "Evidence & Limits"}
             </strong>
             {locale === "tr"
-              ? "Her vaka birincil arşiv, mevzuat veya hakemli literatüre dayanır; kayıp kayıtlar ve doğrulanmamış söylentiler açıkça ayrılır."
-              : "Every entry rests on primary archives, statutes, or peer-reviewed scholarship, separating lost records and rumors from evidence."}
+              ? "Her dosya, mevcut en güçlü kanıtına göre birincil arşiv veya mevzuat kayıtlarına, hakemli akademik literatüre ya da doğrulanmış kurumsal raporlara dayanır; kayıp kayıtlar, arşiv sınırları ve belirsizlikler açıkça belirtilir."
+              : "Each dossier is grounded in its strongest available evidence—primary archival or legal records, peer-reviewed scholarship, or verified institutional reports—with archival limits and uncertainties stated explicitly."}
           </li>
           <li className="rounded border border-[var(--border)] bg-[var(--bg)] p-3.5 leading-relaxed">
             <strong className="block font-mono-code text-[11px] uppercase tracking-wider text-[var(--green)]">
@@ -121,7 +121,10 @@ export default async function GizlilikPage({
             </span>
           </div>
           <p className="text-sm leading-relaxed text-[var(--ink)]">
-            {locale === "tr" ? gizlilik.tr_ozet : gizlilik.en_ozet}
+            {locale === "tr" ? gizlilik.tr_ozet : gizlilik.en_ozet}{" "}
+            {locale === "tr"
+              ? "Uygulama düzeyinde sıfır çerez ve sıfır izleyici/analitik ilkesi geçerlidir; bununla birlikte barındırma ve CDN altyapısı (Firebase App Hosting), standart güvenlik ve bağlantı günlüğü kapsamında geçici IP kayıtları işleyebilir."
+              : "At the application level, zero cookies and zero analytics or personal data tracking are used; however, standard hosting and CDN infrastructure (Firebase App Hosting) may temporarily process IP addresses within routine security and connection logs."}
           </p>
           <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-3 font-mono-code text-xs text-[var(--ink-muted)]">
             <div>
@@ -131,8 +134,8 @@ export default async function GizlilikPage({
             <div className="mt-1">
               {locale === "tr" ? "Tercih Saklama: " : "Preference Storage: "}
               {locale === "tr"
-                ? "Yalnızca tarayıcı içi tema (localStorage) ve içerik notu (sessionStorage) — sunucuya iletilmez."
-                : "Strictly client-side theme (localStorage) and advisory dismissal (sessionStorage) — never transmitted."}
+                ? "Yalnızca tarayıcı içi tema (localStorage) ve içerik notu onayı (sessionStorage) — sunucuya iletilmez."
+                : "Strictly client-side theme (localStorage) and content advisory dismissal (sessionStorage) — never transmitted."}
             </div>
           </div>
         </section>
@@ -173,8 +176,8 @@ export default async function GizlilikPage({
           </h2>
           <p className="text-xs leading-relaxed text-[var(--ink)]/90">
             {locale === "tr"
-              ? "Her dosya birincil arşiv, mevzuat veya hakemli literatürle doğrulanır. Eksik künye, tarihleme uyarısı veya birincil belge önerisi bilgi@saglikhakki.net adresine iletildiğinde doğrulanmış birincil kaynaklarla karşılaştırılarak dosya açık biçimde güncellenir."
-              : "Every dossier rests on primary records, statutes, or peer-reviewed scholarship. Corrections or primary citation updates sent to bilgi@saglikhakki.net are reviewed against primary evidence and openly updated in the archive."}
+              ? "Her dosya, mevcut en güçlü kanıtına göre birincil arşiv veya mevzuat kayıtlarına, hakemli akademik literatüre ya da doğrulanmış kurumsal raporlara dayanır; kayıp kayıtlar, arşiv sınırları ve belirsizlikler açıkça belirtilir. Eksik künye, tarihleme uyarısı veya birincil belge önerisi bilgi@saglikhakki.net adresine iletildiğinde doğrulanmış kaynaklarla karşılaştırılarak dosya açık biçimde güncellenir."
+              : "Each dossier is grounded in its strongest available evidence—primary archival or legal records, peer-reviewed scholarship, or verified institutional reports—with archival limits and uncertainties stated explicitly. Corrections or primary citation updates sent to bilgi@saglikhakki.net are reviewed against primary evidence and openly updated in the archive."}
           </p>
         </article>
 

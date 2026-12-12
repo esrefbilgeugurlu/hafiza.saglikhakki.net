@@ -153,7 +153,7 @@ export default async function HomePage({
               <p className="mt-1 font-serif-display text-base font-semibold leading-snug text-[var(--ink)] sm:text-lg">
                 {locale === "tr"
                   ? "Bilime değil, rızasızlığa ve dışlanmaya karşı hafıza."
-                  : "Memory against erasure and coercion—for more trustworthy science."}
+                  : "Memory against coercion and exclusion—for more trustworthy science."}
               </p>
               <p className="mt-1.5 text-sm leading-relaxed text-[var(--ink-muted)] sm:text-[15px]">
                 {locale === "tr"

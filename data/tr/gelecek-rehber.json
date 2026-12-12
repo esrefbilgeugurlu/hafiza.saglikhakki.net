@@ -59,7 +59,7 @@
     },
     {
       "sira": 5,
-      "soru": "Araştırma bağımsız bir etik kurul tarafından onaylandı mı ve bir zarar durumunda hangi güvence geçerli?",
+      "soru": "Bu bir araştırmaysa bağımsız etik kurul onayı var mı ve araştırmaya bağlı zararlar için hangi güvence veya tazmin mekanizması bulunuyor?",
       "neden_onemli": "Bağımsız etik kurul onayı ve katılımcı sigortası, modern klinik araştırmaların vazgeçilmez güvenlik kalkanıdır."
     }
   ]

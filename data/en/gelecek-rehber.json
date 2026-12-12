@@ -59,7 +59,7 @@
     },
     {
       "sira": 5,
-      "soru": "Has this study been approved by an independent ethics board, and what coverage applies in case of injury?",
+      "soru": "If this is research, has it been approved by an independent ethics committee, and what compensation or coverage applies in case of research-related injury?",
       "neden_onemli": "Independent ethical oversight and participant insurance are non-negotiable safety shields in modern clinical research."
     }
   ]

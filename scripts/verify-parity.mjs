@@ -35,6 +35,46 @@ function main() {
     "TR and EN case IDs and ordering must match"
   );
 
+  const sortedTr = [...tr.vakalar].sort((a, b) => a.yil_siralama - b.yil_siralama);
+  const sortedEn = [...en.vakalar].sort((a, b) => a.yil_siralama - b.yil_siralama);
+  assert.deepEqual(
+    sortedTr.map((v) => v.id),
+    sortedEn.map((v) => v.id),
+    "Sorted TR and EN case numbering sequence (#01/47..#47/47) must match identically"
+  );
+
+  // Verify zero missing local asset paths across all data files
+  const dataDirs = ["data", "data/tr", "data/en"];
+  for (const dirRel of dataDirs) {
+    const dirAbs = path.join(ROOT, dirRel);
+    for (const ent of fs.readdirSync(dirAbs)) {
+      if (!ent.endsWith(".json") || ent === "geo-paths.json") continue;
+      const raw = fs.readFileSync(path.join(dirAbs, ent), "utf8");
+      for (const m of raw.matchAll(/"(\/(?:sunum|archive-media|logos)\/[^"#?]+)"/g)) {
+        const assetAbs = path.join(ROOT, "public", m[1].replace(/^\//, ""));
+        assert.ok(fs.existsSync(assetAbs), `Missing local asset referenced in ${dirRel}/${ent}: ${m[1]}`);
+      }
+    }
+  }
+
+  // Verify zero hardcoded old dossier denominators in app/ and components/
+  for (const codeDir of ["app", "components"]) {
+    const walkCode = (dir) => {
+      for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+        const p = path.join(dir, ent.name);
+        if (ent.isDirectory()) walkCode(p);
+        else if (/\.(tsx?|ts)$/.test(ent.name)) {
+          const code = fs.readFileSync(p, "utf8");
+          assert.ok(
+            !/(DOSYA|DOSSIER)\s*#\d+\s*\/\s*(40|45|46|47)/.test(code),
+            `Hardcoded dossier denominator found in ${path.relative(ROOT, p)}`
+          );
+        }
+      }
+    };
+    walkCode(path.join(ROOT, codeDir));
+  }
+
   assert.equal(tr.nesneler.length, 9, "TR objects count must be 9");
   assert.equal(en.nesneler.length, 9, "EN objects count must be 9");
 
@@ -100,6 +140,34 @@ function main() {
         fs.existsSync(sitemapCandidates[1]),
         "Expected compiled sitemap route in .next/server/app/sitemap.xml"
       );
+    }
+
+    // Verify all 47 TR + 47 EN static case pages have matching #01/47..#47/47 labels, canonical, and hreflang
+    const BASE = "https://hafiza.saglikhakki.net";
+    for (let idx = 0; idx < sortedTr.length; idx++) {
+      const vaka = sortedTr[idx];
+      const num = String(idx + 1).padStart(2, "0");
+      for (const loc of ["tr", "en"]) {
+        const htmlPath = path.join(ROOT, ".next/server/app", loc, "atlas", `${vaka.id}.html`);
+        if (fs.existsSync(htmlPath)) {
+          const html = fs.readFileSync(htmlPath, "utf8");
+          const expectedTag = loc === "tr" ? `DOSYA #${num} / 47` : `DOSSIER #${num} / 47`;
+          assert.ok(
+            html.includes(expectedTag),
+            `Expected '${expectedTag}' in ${loc}/atlas/${vaka.id}.html`
+          );
+          assert.ok(
+            html.includes(`rel="canonical" href="${BASE}/${loc}/atlas/${vaka.id}"`),
+            `Missing self-canonical in ${loc}/atlas/${vaka.id}.html`
+          );
+          assert.ok(
+            html.includes(`hrefLang="tr" href="${BASE}/tr/atlas/${vaka.id}"`) &&
+              html.includes(`hrefLang="en" href="${BASE}/en/atlas/${vaka.id}"`) &&
+              html.includes(`hrefLang="x-default" href="${BASE}/tr/atlas/${vaka.id}"`),
+            `Missing hreflang tags in ${loc}/atlas/${vaka.id}.html`
+          );
+        }
+      }
     }
   }
 

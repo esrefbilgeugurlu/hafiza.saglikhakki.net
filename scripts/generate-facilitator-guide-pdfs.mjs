@@ -141,7 +141,7 @@ const CONTENT = {
       },
       {
         title: "Egzersiz 2 — 5 Onam Sorusu Rol Oyunu (15 dk)",
-        body: "İkili gruplarda biri hekim/araştırmacı, diğeri hasta/katılımcı rolüne girsin. `/tr/gelecek` sayfasındaki yazdırılabilir 5 Onam Sorusu kartını kullanarak (1. Standart tedavi mi araştırma mı? 2. Riskler ve alternatifler neler? 3. Veri ve biyolojik örnekler başka amaçla kullanılacak mı? 4. Reddedersem veya çekilirsem mevcut bakımım etkilenir mi? 5. Bağımsız etik kurul onayı ve zarar güvencesi var mı?) 5 dakikalık bir bilgilendirme görüşmesi canlandırın ve iletişimdeki güç asimetrisini tartışın.",
+        body: "İkili gruplarda biri hekim/araştırmacı, diğeri hasta/katılımcı rolüne girsin. `/tr/gelecek` sayfasındaki yazdırılabilir 5 Onam Sorusu kartını kullanarak (1. Standart tedavi mi araştırma mı? 2. Riskler ve alternatifler neler? 3. Veri ve biyolojik örnekler başka amaçla kullanılacak mı? 4. Reddedersem veya çekilirsem mevcut bakımım etkilenir mi? 5. Bu bir araştırmaysa bağımsız etik kurul onayı var mı ve araştırmaya bağlı zararlar için hangi güvence veya tazmin mekanizması bulunuyor?) 5 dakikalık bir bilgilendirme görüşmesi canlandırın ve iletişimdeki güç asimetrisini tartışın.",
       },
     ],
     faqTitle: "Atölyelerde Sık Gelen 3 Zor Soruya Kısa Yanıt Çerçevesi",
@@ -287,7 +287,7 @@ const CONTENT = {
       },
       {
         title: "Exercise 2 — 5 Consent Questions Role-Play (15 min)",
-        body: "Pair participants as clinician/researcher and patient/participant using the printable 5 Essential Questions for Informed Consent card (`/en/gelecek`): (1) Standard clinical care or investigational research? (2) Known risks, side effects, and alternatives? (3) Storage or reuse of health data/biological samples? (4) Effect on regular care if I decline or withdraw? (5) Independent ethics board approval and injury coverage? Debrief power dynamics and plain-language communication.",
+        body: "Pair participants as clinician/researcher and patient/participant using the printable 5 Essential Questions for Informed Consent card (`/en/gelecek`): (1) Standard clinical care or investigational research? (2) Known risks, side effects, and alternatives? (3) Storage or reuse of health data/biological samples? (4) Effect on regular care if I decline or withdraw? (5) If this is research, has it been approved by an independent ethics committee, and what compensation or coverage applies in case of research-related injury? Debrief power dynamics and plain-language communication.",
       },
     ],
     faqTitle: "Facilitator Responses to 3 Common Tough Questions",
