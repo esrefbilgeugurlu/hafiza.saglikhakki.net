@@ -115,7 +115,7 @@
       {
         "tur": "Academic Book",
         "referans": "Ruth Richardson, Death, Dissection and the Destitute (Routledge & Kegan Paul, 1987)",
-        "kanit_notu": "Analyzes the class politics of the 1832 Anatomy Act, grave-robbing panic, and working-class resistance.",
+        "kanit_notu": "Analyzes the class politics of the 1832 Anatomy Act, grave-robbing panic, and working-class resistance (Part II: The Act [Ch. 4–8] and Part III: The Aftermath [Ch. 9–11]).",
         "url": "https://search.worldcat.org/search?q=Ruth+Richardson+Death+Dissection+and+the+Destitute",
         "url_etiketi": "WorldCat Record"
       }
@@ -193,7 +193,7 @@
       {
         "tur": "Academic Book",
         "referans": "Gülhan Balsoy, The Politics of Reproduction in Ottoman Society, 1838–1900 (Pickering & Chatto, 2013; Turkish ed.: Kahraman Doktor İhtiyar Acuzeye Karşı)",
-        "kanit_notu": "Documents late-Ottoman childbirth reforms, licensing of midwives, and medical authority over women's bodies.",
+        "kanit_notu": "Documents late-Ottoman childbirth reforms, licensing of midwives, and medical authority over women's bodies (Ch. 1: Besim Ömer and Writing the History of Midwifery and Childbirth and Ch. 2: The Transformation of Midwifery).",
         "url": "https://search.worldcat.org/search?q=Gulhan+Balsoy+Kahraman+Doktor+Ihtiyar+Acuzeye+Karsi",
         "url_etiketi": "WorldCat Record"
       },
@@ -485,7 +485,7 @@
       {
         "tur": "Academic Book",
         "referans": "Guillaume Lachenal, The Lomidine Files: The Untold Story of a Medical Disaster in Colonial Africa (Johns Hopkins University Press, 2017)",
-        "kanit_notu": "Documents the >10 million 1948–1954 Lomidine sweeps, SGHMP village roll-calls, European-vs-subject consent asymmetry, and November 1954 Gribi (~300 injected, ~30–32 deaths) inquiry archives from French and Cameroonian records.",
+        "kanit_notu": "Documents the >10 million 1948–1954 Lomidine sweeps, SGHMP village roll-calls, European-vs-subject consent asymmetry, and November 1954 Gribi (~300 injected, ~30–32 deaths) inquiry archives from French and Cameroonian records (Ch. 5: Lomidine, the Individual, and Race; Ch. 7: Yokadouma, Cameroon, November–December 1954; Ch. 9: The Misfires of the Imperial Machine; and Ch. 11: How the Drug Became Useless and Dangerous).",
         "url": "https://doi.org/10.1353/book.56358",
         "url_etiketi": "DOI"
       },
@@ -1790,7 +1790,7 @@
       "Class Divide and Poverty",
       "Contemporary Technology and Data Bias"
     ],
-    "ozet": "From the 1930s U.S. Hawk's Nest tunnel disaster onward, occupational medicine shows how fatal dust hazards fall first on unregistered and impoverished workers. In 2000s Turkey, an acute, rapidly fatal epidemic of silicosis struck young informal workers manually sandblasting denim jeans with crystalline silica in unventilated workshops for global apparel supply chains. Clinical documentation by Turkish pulmonologists (Dr. Metin Akgün et al., European Respiratory Journal, 2008; Prof. Dr. Zeki Kılıçaslan and the Turkish Medical Association) alongside the Solidarity Committee of Denim Sandblasting Workers compelled Turkey on March 27, 2009 to become the first country to ban textile sandblasting, followed by disability pension protections for uninsured workers under Law No. 6111 in 2011.",
+    "ozet": "From the 1930s U.S. Hawk's Nest tunnel disaster onward, occupational medicine shows how fatal dust hazards fall first on unregistered and impoverished workers. In 2000s Turkey, an acute, rapidly fatal epidemic of silicosis struck young informal workers manually sandblasting denim jeans with crystalline silica in unventilated workshops for global apparel supply chains. Following clinical documentation by Turkish pulmonologists (Dr. Metin Akgün et al., European Respiratory Journal, 2008; Prof. Dr. Zeki Kılıçaslan and the Turkish Medical Association) alongside the Solidarity Committee of Denim Sandblasting Workers, Turkey took a pioneering national step on March 27, 2009 by banning silica sandblasting in denim and textile workshops under Circular No. 2009/24, followed by disability pension protections for uninsured workers under Law No. 6111 in 2011.",
     "iktidar_faili_ve_mekanizma": "Subcontracted fast-fashion supply chains relying on unregistered workshops and lack of occupational safety enforcement, shifting lethal silica exposure onto uninsured young migrants and rural workers.",
     "silinen_isimler": [
       "Informal young sandblasting workers omitted for years from official occupational-disease registries due to lack of social security enrollment",
@@ -1812,7 +1812,7 @@
       {
         "tur": "Legislation / Transcript",
         "referans": "Turkish Ministry of Health Circular No. 2009/24 (27 March 2009 Workplace Ban on Denim Sandblasting)",
-        "kanit_notu": "Establishes Turkey's world-first 2009 ministerial ban halting workplace textile silica sandblasting and linked parliamentary inquiry records.",
+        "kanit_notu": "Documents Turkey's pioneering 2009 national ban halting workplace textile silica sandblasting (Circular 2009/24) alongside linked parliamentary inquiry records.",
         "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=kot%20kumlama%20silikozis",
         "url_etiketi": "TBMM Archive (2009/24)"
       },
@@ -1844,7 +1844,7 @@
       "Racism and Colonialism",
       "Class Divide and Poverty"
     ],
-    "ozet": "At Vienna General Hospital in 1847, Ignaz Semmelweis observed that maternal mortality from puerperal fever in the physicians' First Clinic (98.4 per 1,000 births based on the pre-intervention six-year average for 1841–1846 reported in his 1861 treatise) was nearly triple that of the midwives' Second Clinic (36.2 per 1,000 births); following his May 1847 introduction of chlorinated-lime handwashing, deaths fell sharply—providing strong clinical evidence of hand-borne transmission even though he faced institutional ostracism. Nearly two centuries later, dismissing women's symptom reports remains fatal. The WHO's 2014 statement recognized disrespect in childbirth as a human-rights issue, while a 2019 CDC MMWR report documented that Black and Indigenous mothers in the U.S. died from pregnancy-related causes at 3.2 and 2.3 times the rate of white women (symbolized by CDC epidemiologist Dr. Shalon Irving's 2017 death).",
+    "ozet": "At Vienna General Hospital in 1847, Ignaz Semmelweis observed that maternal mortality from puerperal fever in the physicians' First Clinic (98.4 per 1,000 births across the 1840–1846 period documented in Irvine Loudon's 2013 study) was nearly triple that of the midwives' Second Clinic (36.2 per 1,000 births); following his May 1847 introduction of chlorinated-lime handwashing, deaths fell sharply—providing strong clinical evidence of hand-borne transmission even though he faced institutional ostracism. Nearly two centuries later, dismissing women's symptom reports remains fatal. The WHO's 2014 statement recognized disrespect in childbirth as a human-rights issue, while a 2019 CDC MMWR report documented that Black and Indigenous mothers in the U.S. died from pregnancy-related causes at 3.2 and 2.3 times the rate of white women (symbolized by CDC epidemiologist Dr. Shalon Irving's 2017 death).",
     "iktidar_faili_ve_mekanizma": "Hierarchical clinical authority, non-consensual obstetric interventions, and implicit bias leading clinicians to dismiss pain and postpartum warning signs among Black, Indigenous, and low-income mothers.",
     "silinen_isimler": [
       "Impoverished women who died from preventable puerperal fever in 19th-century hospital wards",
@@ -1854,7 +1854,7 @@
     "direnis_ve_karsi_bellek": "Semmelweis's empirical fight for hand hygiene; legal recognition of 'obstetric violence' across Latin America; Wanda Irving's Dr. Shalon's Maternal Action Project; and WHO's 2014 Respectful Maternity Care framework.",
     "bugunku_izi": "Pairing lifesaving clinical obstetrics with respectful listening, explicit consent, the CDC 'Hear Her' warning-sign standard, and systemic reform to close preventable racial and class gaps in maternal survival.",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
-    "belirsizlik_ve_sinir": "Modern hospital obstetrics dramatically reduced maternal mortality worldwide; Semmelweis's Vienna data (six-year average 1841–1846) and the 2019 CDC study demonstrate that technical emergency capacity succeeds only when paired with attentive listening, consent, and equitable care. No direct causal link is implied between the 1847 Vienna ward data and 2014–2019 maternal mortality disparities; rather, they illustrate a historical parallel in how institutional authority can dismiss clinical evidence and women's symptom reports.",
+    "belirsizlik_ve_sinir": "Modern hospital obstetrics dramatically reduced maternal mortality worldwide; Semmelweis's Vienna data (1840–1846 clinic period average) and the 2019 CDC study demonstrate that technical emergency capacity succeeds only when paired with attentive listening, consent, and equitable care. No direct causal link is implied between the 1847 Vienna ward data and 2014–2019 maternal mortality disparities; rather, they illustrate a historical parallel in how institutional authority can dismiss clinical evidence and women's symptom reports.",
     "kaynaklar": [
       {
         "tur": "Legislation / Transcript",
@@ -1873,9 +1873,16 @@
       {
         "tur": "Academic Book",
         "referans": "Ignaz Semmelweis, The Etiology, Concept, and Prophylaxis of Childbed Fever (1861 / Univ. of Wisconsin Press ed., 1983); CDC 'Hear Her' Campaign & Dr. Shalon Irving Archive",
-        "kanit_notu": "Documents Semmelweis's Vienna hygiene rates (98.4 vs. 36.2) alongside Dr. Shalon Irving's maternal mortality record.",
+        "kanit_notu": "Documents Semmelweis's Vienna hygiene rates (1840–1846 period: 98.4 vs. 36.2) alongside Dr. Shalon Irving's maternal mortality record.",
         "url": "https://wellcomecollection.org/search/works?query=Ignaz+Semmelweis+childbed+fever",
         "url_etiketi": "Wellcome / Semmelweis"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Irvine Loudon, 'Ignaz Phillip Semmelweis' studies of death in childbirth', Journal of the Royal Society of Medicine, 106(11), 2013, 436–439 (PMC3807776)",
+        "kanit_notu": "Analyzes the 1840–1846 maternal mortality rates across Vienna General Hospital's First and Second Clinics (98.4 vs. 36.2 per 1,000 births) and the statistical impact of Semmelweis's 1847 handwashing intervention.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776/",
+        "url_etiketi": "PubMed Central (PMC3807776)"
       }
     ]
   },

@@ -25,10 +25,17 @@
     "arsiv_kunyesi": "Bursa Şer'iyye Sicilleri Register No. A-40, Folio 221a",
     "belge_turu": "Court Register / Written Consent Deed",
     "ozgun_hukum_veya_ozet": "Recorded before the qadi and named witnesses between patient and surgeon, stating that the patient voluntarily consented to the surgical procedure and waived litigation should complications or death occur despite standard care.",
-    "destekledigi_iddia": "Substantiates that notarized written pre-surgical consent deeds were institutionalized in early 16th-century Ottoman Sharia courts (PMID: 25827701).",
-    "acik_erisim_url": "https://pubmed.ncbi.nlm.nih.gov/25827701/",
-    "acik_erisim_etiketi": "PubMed Record & Translation Study (PMID: 25827701)",
-    "bagli_vaka_id": "osmanli-cerrahi-riza-senetleri-1524"
+    "destekledigi_iddia": "Substantiates that notarized written pre-surgical consent deeds were institutionalized in early 16th-century Ottoman Sharia courts (PMID: 25827701 / PMC6074556).",
+    "acik_erisim_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6074556/",
+    "acik_erisim_etiketi": "PubMed Central Open Access & Fig. 1 (PMC6074556)",
+    "bagli_vaka_id": "osmanli-cerrahi-riza-senetleri-1524",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/bursa-seriyye-1524-fig1.jpg",
+      "alt": "Bursa Şer'iyye Sicilleri Register A-40, Folio 221a (August 24, 1524): surgical consent deed between Dimitri bin Nikola and Surgeon Seydî Ali (Şaylıgil & Özden, 2014, Fig. 1)",
+      "sayfa_etiketi": "Bursa Sharia Court Register A-40 · Folio 221a (PMC6074556 Fig. 1)",
+      "kaynak": "Şaylıgil & Özden (Annals of Saudi Medicine, 2014)",
+      "lisans": "CC BY-NC-ND 4.0 · Şaylıgil & Özden, 2014, PMC6074556"
+    }
   },
   {
     "id": "uk-anatomy-act-1832",
@@ -76,9 +83,16 @@
     "belge_turu": "Ministerial Directive / Research Ethics",
     "ozgun_hukum_veya_ozet": "Following the narrower 1891 Prussian prison tuberculin circular and the 1894 Imperial Court (Reichsgericht) ruling recognizing patient will, the December 29, 1900 directive barred non-therapeutic research on minors or legally incompetent persons across clinics and required prior risk disclosure plus documented consent.",
     "destekledigi_iddia": "Confirms that comprehensive state institutional rules for informed consent and protection of vulnerable clinical populations emerged in Prussia nearly half a century before Nuremberg (PMID: 8973233).",
-    "acik_erisim_url": "https://pubmed.ncbi.nlm.nih.gov/8973233/",
-    "acik_erisim_etiketi": "PubMed Historical Analysis (BMJ 1996, PMID: 8973233)",
-    "bagli_vaka_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930"
+    "acik_erisim_url": "https://scripta.bbf.dipf.de/viewer/image/985843438_0043/189/",
+    "acik_erisim_etiketi": "BBF / DIPF Scripta Paedagogica Scan (1901, pp. 188–189)",
+    "bagli_vaka_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/prusya-yonergesi-1900-p188-189.jpg",
+      "alt": "Centralblatt für die gesamte Unterrichts-Verwaltung in Preußen (1901), pp. 188–189: original printed text of the Dec 29, 1900 Prussian Ministerial Directive",
+      "sayfa_etiketi": "Centralblatt 1901 · Pages 188–189 (Dec 29, 1900)",
+      "kaynak": "BBF / DIPF Scripta Paedagogica",
+      "lisans": "Public Domain"
+    }
   },
   {
     "id": "tbmm-seydibesir-1921",
@@ -178,7 +192,14 @@
     "destekledigi_iddia": "Proves that clinical documentation by pulmonologists and worker solidarity directly translated into an industrial ban and state compensation.",
     "acik_erisim_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6111&MevzuatTur=1&MevzuatTertip=5",
     "acik_erisim_etiketi": "Official Turkish Legislation Portal (Law No. 6111)",
-    "bagli_vaka_id": "silikozis-ve-kot-taslama-iscileri-2005"
+    "bagli_vaka_id": "silikozis-ve-kot-taslama-iscileri-2005",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/kanun-6111-rg-27857-silikozis.jpg",
+      "alt": "Official Gazette of Turkey No. 27857 (1st Repeating Issue), Feb 25, 2011: Law No. 6111 Article 67 adding Provisional Article 2 granting silicosis pensions",
+      "sayfa_etiketi": "Official Gazette No. 27857 (1st Rep.) · Feb 25, 2011 · Art. 67",
+      "kaynak": "Official Gazette of Turkey Archives",
+      "lisans": "Public Domain"
+    }
   },
   {
     "id": "who-saygili-dogum-2014",

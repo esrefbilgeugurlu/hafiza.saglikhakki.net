@@ -115,7 +115,7 @@
       {
         "tur": "Akademik Kitap",
         "referans": "Ruth Richardson, Death, Dissection and the Destitute (Routledge & Kegan Paul, 1987)",
-        "kanit_notu": "1832 Yasası'nın toplumsal sınıf etkilerini, mezar soygunculuğu krizini ve yoksulluk korkusunu arşiv kayıtlarıyla çözümler.",
+        "kanit_notu": "1832 Yasası'nın toplumsal sınıf etkilerini, mezar soygunculuğu krizini ve yoksulluk korkusunu arşiv kayıtlarıyla çözümler (Part II: The Act [Ch. 4–8] ve Part III: The Aftermath [Ch. 9–11]).",
         "url": "https://search.worldcat.org/search?q=Ruth+Richardson+Death+Dissection+and+the+Destitute",
         "url_etiketi": "WorldCat Kaydı"
       }
@@ -193,7 +193,7 @@
       {
         "tur": "Akademik Kitap",
         "referans": "Gülhan Balsoy, Kahraman Doktor İhtiyar Acuzeye Karşı: Geç Osmanlı Doğum Politikaları (Can Yayınları)",
-        "kanit_notu": "Geç Osmanlı doğumevleri, ebelerin ruhsatlandırılması ve kadın bedeni üzerindeki tıbbi otorite mücadelesini belgeler.",
+        "kanit_notu": "Geç Osmanlı doğumevleri, ebelerin ruhsatlandırılması ve kadın bedeni üzerindeki tıbbi otorite mücadelesini belgeler (Ch. 1: Besim Ömer and Writing the History of Midwifery and Childbirth ve Ch. 2: The Transformation of Midwifery).",
         "url": "https://search.worldcat.org/search?q=Gulhan+Balsoy+Kahraman+Doktor+Ihtiyar+Acuzeye+Karsi",
         "url_etiketi": "WorldCat Kaydı"
       },
@@ -485,7 +485,7 @@
       {
         "tur": "Akademik Kitap",
         "referans": "Guillaume Lachenal, The Lomidine Files: The Untold Story of a Medical Disaster in Colonial Africa (Johns Hopkins University Press, 2017)",
-        "kanit_notu": "1948–1954 arası 10 milyonu aşkın Lomidine enjeksiyonunu, SGHMP köy yoklamalarını, Avrupalı vs. yerli onam asimetrisini ve Kasım 1954 Gribi (~300 enjeksiyon, ~30–32 ölüm) soruşturma arşivini Fransız ve Kamerun belgelerinden çözümler.",
+        "kanit_notu": "1948–1954 arası 10 milyonu aşkın Lomidine enjeksiyonunu, SGHMP köy yoklamalarını, Avrupalı vs. yerli onam asimetrisini ve Kasım 1954 Gribi (~300 enjeksiyon, ~30–32 ölüm) soruşturma arşivini Fransız ve Kamerun belgelerinden çözümler (Ch. 5: Lomidine, the Individual, and Race; Ch. 7: Yokadouma, Cameroon, November–December 1954; Ch. 9: The Misfires of the Imperial Machine ve Ch. 11: How the Drug Became Useless and Dangerous).",
         "url": "https://doi.org/10.1353/book.56358",
         "url_etiketi": "DOI"
       },
@@ -1790,7 +1790,7 @@
       "Sınıf Ayrımı ve Yoksulluk",
       "Güncel Teknoloji ve Veri Önyargısı"
     ],
-    "ozet": "Meslek hastalıkları tarihi, 1930'ların ABD Hawk's Nest tünel faciasından günümüze dek ağır toz ve kimyasal maruziyetinin yoksul ve güvencesiz işçiler üzerinde nasıl görünmez kılındığını gösterir. Türkiye'de 2000'li yıllarda küresel moda endüstrisi için merdiven altı, havalandırmasız ve kayıt dışı atölyelerde yüksek basınçlı silika kumuyla kot taşlama yapan genç erkek işçiler arasında hızla ölümcül akut silikozis salgını patlak verdi. Türk göğüs hastalıkları hekimlerinin (Dr. Metin Akgün ve ekibinin 2008 European Respiratory Journal çalışması; Prof. Dr. Zeki Kılıçaslan ve TTB) bilimsel belgelemeleri ile Kot Kumlama İşçileri Dayanışma Komitesi'nin ortak mücadelesi sonucu Türkiye, 27 Mart 2009'da dünyada kot kumlamayı yasaklayan ilk ülke oldu ve 2011'de 6111 sayılı Kanun ile sigortasız hastalara da maluliyet aylığı bağlandı.",
+    "ozet": "Meslek hastalıkları tarihi, 1930'ların ABD Hawk's Nest tünel faciasından günümüze dek ağır toz ve kimyasal maruziyetinin yoksul ve güvencesiz işçiler üzerinde nasıl görünmez kılındığını gösterir. Türkiye'de 2000'li yıllarda küresel moda endüstrisi için merdiven altı, havalandırmasız ve kayıt dışı atölyelerde yüksek basınçlı silika kumuyla kot taşlama yapan genç erkek işçiler arasında hızla ölümcül akut silikozis salgını patlak verdi. Türk göğüs hastalıkları hekimlerinin (Dr. Metin Akgün ve ekibinin 2008 European Respiratory Journal çalışması; Prof. Dr. Zeki Kılıçaslan ve TTB) bilimsel belgelemeleri ile Kot Kumlama İşçileri Dayanışma Komitesi'nin ortak mücadelesi sonucu Türkiye, 27 Mart 2009'da yayımlanan 2009/24 sayılı Genelge ile kot ve tekstilde silika kumlamayı ulusal düzeyde yasaklayan öncü ülke oldu ve 2011'de 6111 sayılı Kanun ile sigortasız hastalara da maluliyet aylığı bağlandı.",
     "iktidar_faili_ve_mekanizma": "Hızlı moda tedarik zincirlerinin alt işverenlik ve kayıt dışı atölye düzeni; iş sağlığı denetimi eksikliği nedeniyle ölümcül silika maruziyetinin sigortasız ve yoksul genç işçilere yüklenmesi.",
     "silinen_isimler": [
       "Sigortasız ve merdiven altı atölyelerde çalıştıkları için yıllarca resmi meslek hastalığı istatistiklerine girmeyen genç kot işçileri",
@@ -1812,7 +1812,7 @@
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "T.C. Sağlık Bakanlığı 27.03.2009 tarihli 2009/24 sayılı Kot Kumlama Yasağı Genelgesi",
-        "kanit_notu": "Dünyada ilk kez tekstil işyerlerinde silika kumuyla kot taşlamayı yasaklayan 27.03.2009 tarihli 2009/24 sayılı Bakanlık genelgesini ve TBMM arşiv kayıtlarını belgeler.",
+        "kanit_notu": "Tekstil işyerlerinde silika kumuyla kot taşlamayı ulusal düzeyde yasaklayan öncü düzenleme olan 27.03.2009 tarihli 2009/24 sayılı Bakanlık genelgesini ve TBMM arşiv kayıtlarını belgeler.",
         "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=kot%20kumlama%20silikozis",
         "url_etiketi": "TBMM Arşivi (2009/24)"
       },
@@ -1844,7 +1844,7 @@
       "Irkçılık ve Sömürgecilik",
       "Sınıf Ayrımı ve Yoksulluk"
     ],
-    "ozet": "Doğumun hastaneleştiği 1847 Viyana Genel Hastanesi'nde Ignaz Semmelweis, hekimlerin çalıştığı birinci klinikte lohusa hummasına bağlı anne ölüm oranının (1861 tarihli eserinde aktardığı müdahale öncesi 1841–1846 altı yıllık ortalama verisine göre 1000 doğumda 98,4), ebelerin çalıştığı ikinci kliniğin (1000 doğumda 36,2) yaklaşık üç katı olduğunu gözlemledi; Mayıs 1847'de kireç klorürle el temizliğini başlattıktan sonra ölüm oranının belirgin biçimde düşmesi el yoluyla bulaşan enfeksiyonlara dair güçlü bir klinik kanıt oluşturduysa da tıp otoritesi tarafından dışlandı. İki yüzyıl sonra bile kadınların doğum sırasında ve sonrasında acı ve belirti bildirimlerinin küçümsenmesi sürmektedir. DSÖ 2014 bildirgesi doğum bakımındaki saygısızlığı küresel bir insan hakları sorunu ilan etti; 2019 CDC MMWR raporu ise ABD'de siyah ve yerli kadınların gebeliğe bağlı ölüm oranlarının beyaz kadınlardan 3,2 ve 2,3 kat yüksek olduğunu belgeledi (Dr. Shalon Irving'in 2017'deki önlenebilir ölümü bu eşitsizliğin sembolü oldu).",
+    "ozet": "Doğumun hastaneleştiği 1847 Viyana Genel Hastanesi'nde Ignaz Semmelweis, hekimlerin çalıştığı birinci klinikte lohusa hummasına bağlı anne ölüm oranının (Irvine Loudon 2013 çalışması / 1840–1846 dönemi ortalamasına göre 1000 doğumda 98,4), ebelerin çalıştığı ikinci kliniğin (1000 doğumda 36,2) yaklaşık üç katı olduğunu gözlemledi; Mayıs 1847'de kireç klorürle el temizliğini başlattıktan sonra ölüm oranının belirgin biçimde düşmesi el yoluyla bulaşan enfeksiyonlara dair güçlü bir klinik kanıt oluşturduysa da tıp otoritesi tarafından dışlandı. İki yüzyıl sonra bile kadınların doğum sırasında ve sonrasında acı ve belirti bildirimlerinin küçümsenmesi sürmektedir. DSÖ 2014 bildirgesi doğum bakımındaki saygısızlığı küresel bir insan hakları sorunu ilan etti; 2019 CDC MMWR raporu ise ABD'de siyah ve yerli kadınların gebeliğe bağlı ölüm oranlarının beyaz kadınlardan 3,2 ve 2,3 kat yüksek olduğunu belgeledi (Dr. Shalon Irving'in 2017'deki önlenebilir ölümü bu eşitsizliğin sembolü oldu).",
     "iktidar_faili_ve_mekanizma": "Kurumsal doğum kliniklerinde hiyerarşik hekim-hasta iletişimi, rızasız müdahaleler ve siyah, yerli veya yoksul kadınların doğum sonrası uyarı belirtilerini 'abartı' olarak geçiştiren klinik önyargılar.",
     "silinen_isimler": [
       "1847 Viyana Genel Hastanesi Birinci Kliniği'nde önlenebilir lohusa hummasıyla ölen yoksul anneler",
@@ -1854,7 +1854,7 @@
     "direnis_ve_karsi_bellek": "Semmelweis'in el hijyeni gözlemiyle başlattığı kurumsal mücadele; Latin Amerika'da 'obstetrik şiddet' kavramının yasalara girmesi; Wanda Irving'in kurduğu 'Dr. Shalon's Maternal Action Project' ve DSÖ'nün 2014 'Saygılı Anne Bakımı' bildirgesi.",
     "bugunku_izi": "Modern obstetrik ve jinekolojide klinik güvenliği saygılı dinleme, aydınlatılmış onam, doğum sonrası uyarı işaretlerinin ciddiyetle izlenmesi (CDC 'Hear Her' kampanyası) ve ırksal/sınıfsal eşitlikle birleştirme gerekliliği.",
     "kanit_seviyesi": "Hakemli Güncel Bilimsel Makale",
-    "belirsizlik_ve_sinir": "Hastane temelli doğum bakımı anne ve bebek ölümlerini tarih boyunca dramatik biçimde azaltmıştır; ancak Semmelweis'in Viyana verileri (1841–1846 altı yıllık ortalama) ve 2019 CDC bulguları teknik kapasitenin tek başına yetmediğini, saygılı dinleme ve eşit bakım kalitesinin ayrılmaz olduğunu gösterir. 1847 Viyana gözlemi ile 2014–2019 dönemindeki anne ölümü eşitsizliği arasında doğrudan bir nedensellik bağı değil, klinik kanıtın ve kadınların bildirimlerinin kurumsal otoritece göz ardı edilmesine ilişkin tarihsel bir paralellik kurulmaktadır.",
+    "belirsizlik_ve_sinir": "Hastane temelli doğum bakımı anne ve bebek ölümlerini tarih boyunca dramatik biçimde azaltmıştır; ancak Semmelweis'in Viyana verileri (1840–1846 dönemi ortalaması) ve 2019 CDC bulguları teknik kapasitenin tek başına yetmediğini, saygılı dinleme ve eşit bakım kalitesinin ayrılmaz olduğunu gösterir. 1847 Viyana gözlemi ile 2014–2019 dönemindeki anne ölümü eşitsizliği arasında doğrudan bir nedensellik bağı değil, klinik kanıtın ve kadınların bildirimlerinin kurumsal otoritece göz ardı edilmesine ilişkin tarihsel bir paralellik kurulmaktadır.",
     "kaynaklar": [
       {
         "tur": "Mevzuat / Tutanak",
@@ -1873,9 +1873,16 @@
       {
         "tur": "Akademik Kitap",
         "referans": "Ignaz Semmelweis, The Etiology, Concept, and Prophylaxis of Childbed Fever (1861 / University of Wisconsin Press tercümesi, 1983); CDC 'Hear Her' Campaign & Dr. Shalon Irving Archive",
-        "kanit_notu": "Semmelweis'ın Viyana 1. ve 2. klinik karşılaştırmasını (98,4 vs 36,2) ve Dr. Shalon Irving'in dinlenmeyen doğum belirtisi vakasını belgeler.",
+        "kanit_notu": "Semmelweis'ın Viyana 1. ve 2. klinik karşılaştırmasını (1840–1846 dönemi: 98,4 vs 36,2) ve Dr. Shalon Irving'in dinlenmeyen doğum belirtisi vakasını belgeler.",
         "url": "https://wellcomecollection.org/search/works?query=Ignaz+Semmelweis+childbed+fever",
         "url_etiketi": "Wellcome / Semmelweis"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Irvine Loudon, 'Ignaz Phillip Semmelweis' studies of death in childbirth', Journal of the Royal Society of Medicine, 106(11), 2013, 436–439 (PMC3807776)",
+        "kanit_notu": "Viyana Genel Hastanesi 1. ve 2. kliniklerinin 1840–1846 dönemindeki anne ölüm oranlarını (1.000 doğumda 98,4'e karşı 36,2) ve Semmelweis'ın 1847 el yıkama müdahalesinin istatistiksel değerlendirmesini sunar.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776/",
+        "url_etiketi": "PubMed Central (PMC3807776)"
       }
     ]
   },

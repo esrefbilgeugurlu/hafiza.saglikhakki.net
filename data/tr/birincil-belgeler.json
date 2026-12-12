@@ -25,10 +25,17 @@
     "arsiv_kunyesi": "Bursa Şer'iyye Sicilleri Defter No. A-40, Varak 221a",
     "belge_turu": "Kadı Sicili / Rıza Senedi",
     "ozgun_hukum_veya_ozet": "Hasta ile cerrah arasında kadı huzurunda kaydedilen senette; yapılacak cerrahi müdahalenin açık rıza ile talep edildiği, işlem sırasında ölüm veya komplikasyon meydana gelmesi hâlinde cerraha karşı dava açılmayacağına dair şartın taraflarca ve şahitlerce tescillendiği görülür.",
-    "destekledigi_iddia": "16. yüzyıl Osmanlı mahkemelerinde cerrahi girişim öncesinde yazılı rıza ve sorumluluk kaydı tutma pratiğinin yerleşik hukuki belge biçiminde mevcut olduğunu kanıtlar (PMID: 25827701).",
-    "acik_erisim_url": "https://pubmed.ncbi.nlm.nih.gov/25827701/",
-    "acik_erisim_etiketi": "PubMed Kaydı & Sicil İncelemesi (PMID: 25827701)",
-    "bagli_vaka_id": "osmanli-cerrahi-riza-senetleri-1524"
+    "destekledigi_iddia": "16. yüzyıl Osmanlı mahkemelerinde cerrahi girişim öncesinde yazılı rıza ve sorumluluk kaydı tutma pratiğinin yerleşik hukuki belge biçiminde mevcut olduğunu kanıtlar (PMID: 25827701 / PMC6074556).",
+    "acik_erisim_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6074556/",
+    "acik_erisim_etiketi": "PubMed Central Açık Erişim & Figür 1 (PMC6074556)",
+    "bagli_vaka_id": "osmanli-cerrahi-riza-senetleri-1524",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/bursa-seriyye-1524-fig1.jpg",
+      "alt": "Bursa Şer'iyye Sicilleri Defter No. A-40, Varak 221a (24 Ağustos 1524): Dimitri bin Nikola ile Cerrah Seydî Ali arasındaki rıza-nâme kaydı (Şaylıgil & Özden, 2014, Fig. 1)",
+      "sayfa_etiketi": "Bursa Şer'iyye Sicili A-40 · Varak 221a (PMC6074556 Fig. 1)",
+      "kaynak": "Şaylıgil & Özden (Annals of Saudi Medicine, 2014)",
+      "lisans": "CC BY-NC-ND 4.0 · Şaylıgil & Özden, 2014, PMC6074556"
+    }
   },
   {
     "id": "uk-anatomy-act-1832",
@@ -76,9 +83,16 @@
     "belge_turu": "Bakanlık Genelgesi / Araştırma Etiği",
     "ozgun_hukum_veya_ozet": "1891 hapishane tüberkülin genelgesi ve 1894 Reichsgericht rıza kararının ardından yayımlanan 29 Aralık 1900 yönergesi; teşhis, tedavi ve bağışıklama dışındaki tıbbi müdahaleleri reşit olmayanlar veya karar ehliyeti bulunmayanlar üzerinde yasakladı ve olası zararların önceden açıklanıp açık rızanın tıbbi kayda geçirilmesini şart koştu.",
     "destekledigi_iddia": "Hastane ve klinik kurumlarında insan deneylerini yazılı bilgilendirilmiş onam ve kırılgan grup yasağı çerçevesine bağlayan ilk kapsamlı devlet düzenlemesi olduğunu belgeler (PMID: 8973233).",
-    "acik_erisim_url": "https://pubmed.ncbi.nlm.nih.gov/8973233/",
-    "acik_erisim_etiketi": "PubMed Tam İnceleme (BMJ 1996, PMID: 8973233)",
-    "bagli_vaka_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930"
+    "acik_erisim_url": "https://scripta.bbf.dipf.de/viewer/image/985843438_0043/189/",
+    "acik_erisim_etiketi": "BBF / DIPF Scripta Paedagogica Tarama (1901, s. 188–189)",
+    "bagli_vaka_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/prusya-yonergesi-1900-p188-189.jpg",
+      "alt": "Centralblatt für die gesamte Unterrichts-Verwaltung in Preußen (1901), s. 188–189: 29 Aralık 1900 tarihli Prusya Klinik Müdahale Yönergesi orijinal basımı",
+      "sayfa_etiketi": "Centralblatt 1901 · Sayfa 188–189 (29.12.1900)",
+      "kaynak": "BBF / DIPF Scripta Paedagogica",
+      "lisans": "Kamu Malı"
+    }
   },
   {
     "id": "tbmm-seydibesir-1921",
@@ -178,7 +192,14 @@
     "destekledigi_iddia": "Göğüs hastalıkları hekimleri ve kot işçilerinin bilimsel/sendikal belgelemesinin Türkiye'de doğrudan işyeri yasağı ve sosyal güvenlik hakkı doğurduğunu belgeler.",
     "acik_erisim_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6111&MevzuatTur=1&MevzuatTertip=5",
     "acik_erisim_etiketi": "Resmî Mevzuat Bilgi Sistemi (Kanun No. 6111)",
-    "bagli_vaka_id": "silikozis-ve-kot-taslama-iscileri-2005"
+    "bagli_vaka_id": "silikozis-ve-kot-taslama-iscileri-2005",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/kanun-6111-rg-27857-silikozis.jpg",
+      "alt": "25 Şubat 2011 tarih ve 27857 (1. Mükerrer) sayılı T.C. Resmî Gazete: 6111 Sayılı Kanun Madde 67 ile 2022 sayılı Kanuna eklenen Silikozis Geçici Madde 2 hükmü",
+      "sayfa_etiketi": "T.C. Resmî Gazete 27857 (1. Mük.) · 25.02.2011 · Madde 67",
+      "kaynak": "T.C. Resmî Gazete Arşivi",
+      "lisans": "Kamu Malı"
+    }
   },
   {
     "id": "who-saygili-dogum-2014",

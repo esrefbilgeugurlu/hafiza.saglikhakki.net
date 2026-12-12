@@ -733,7 +733,7 @@ function buildGuideHtml(locale) {
       </div>
       <div class="doc-badge">
         <img src="${projectEmblem}" alt="" />
-        <span>v2.1 · A4 FACILITATOR GUIDE</span>
+        <span>${locale === "tr" ? "v2.1 · A4 EĞİTMEN KILAVUZU" : "v2.1 · A4 FACILITATOR GUIDE"}</span>
       </div>
     </div>
     <div class="top-kicker">${escapeHtml(c.topLabel)}</div>

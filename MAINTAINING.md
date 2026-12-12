@@ -1,0 +1,50 @@
+# Bakım ve Uzun Vadeli Arşivleme Rehberi / Maintenance Guide
+
+Bu rehber **Tıbbın Hafızası / Memory of Medicine** (`https://hafiza.saglikhakki.net`) projesinin teknik tutarlılığını, dış kaynak link sağlığını ve Zenodo akademik sürüm arşivlemesini uzun vadede korumak için hazırlanmıştır.
+
+---
+
+## 1. Aylık Otomatik Bağlantı Çürümesi (Link-Rot) Kontrolü
+
+- **İş Akışı:** `.github/workflows/link-health.yml` her ayın 1'inde (`06:00 UTC`) otomatik çalışır (veya GitHub Actions → *Monthly External Link Health Check* → *Run workflow* üzerinden istenen anda manuel başlatılabilir).
+- **Komut:** `node scripts/check-external-links.mjs --report link-health-report.md --no-fail`
+- **Sınıflandırma:**
+  - **Hard Broken (`404`, `410`, `5xx`, ağ/zaman aşımı):** Gerçek kırık veya taşınmış bağlantı. İş akışı bu durumda otomatik bir **GitHub Issue** açar ve her kırık bağlantı için **Wayback Machine** kurtarma bağlantısı (`https://web.archive.org/web/*/<url>`) üretir.
+  - **Bot-Gated / Soft Warning (`401`, `403`, `429`):** Akademik yayıncıların (`NEJM`, `Science`, `JAMA`, `SALT` vb.) otomatik bot korumalarıdır; raporda uyarı olarak listelenir ancak sahte hata sayılmaz. Gerektiğinde tarayıcıdan manuel kontrol edilip bırakılır.
+
+### Kırık Link Kurtarma Adımları
+1. Otomatik açılan GitHub Issue içindeki Wayback Machine bağlantısına giderek ilgili kaynağın en yakın tarihli tam arşiv görüntüsünü doğrulayın.
+2. Mümkünse önce resmi kurumun/derginin yeni kalıcı DOI veya güncel arşiv URL'siyle, bulunamıyorsa doğrulanmış Wayback Machine kalıcı snapshot URL'siyle ilgili `data/tr/*.json` ve `data/en/*.json` kayıtlarını güncelleyin.
+3. Düzeltme sonrası Issue'yu kapatın.
+
+---
+
+## 2. İçerik Güncelleme & Her Değişiklikte Otomatik CI Kontrolü
+
+- `.github/workflows/ci-parity.yml`, `main` dalına yapılan her `push` ve `pull_request` işleminde otomatik çalışır:
+  1. `node scripts/verify-parity.mjs` — TR & EN vaka (`47`), nesne (`9`), Gölge Arşiv (`17+11`), etik eşik (`26`), toplam kaynak sayısı eşitliği, Atlas kanıt katmanı sınırı (`5` standart etiket), tıpkıbasım dosyalarının varlığı ve `CITATION.cff` DOI kontrolü.
+  2. `npx tsc --noEmit && npm run build` — Tip güvenliği ve statik sayfa üretimi.
+  3. `node scripts/verify-parity.mjs --check-sitemap` — `sitemap.xml` üretim bütünlüğü.
+- Yerel bir içerik veya PDF değişikliği yaptığınızda commit öncesi sırayla çalıştırın:
+  ```bash
+  node scripts/generate-presentation-pdfs.mjs
+  node scripts/generate-facilitator-guide-pdfs.mjs
+  node scripts/verify-parity.mjs && npx tsc --noEmit && npm run build
+  ```
+
+---
+
+## 3. Yıllık Bakım & Yeni Sürüm (Zenodo DOI) Arşivleme Kontrol Listesi
+
+Proje yeni birincil belgeler, yeni vakalar veya yıllık editoryal revizyonlarla güncellendiğinde:
+
+1. **Veri & Künye Güncellemesi:**
+   - Yeni vaka veya birincil belge eklendiğinde hem `data/tr/*.json` hem `data/en/*.json` dosyalarını paralel güncelleyin; [CITATION.cff](CITATION.cff) içindeki `version` ve `date-released` alanlarını yükseltin (ör. `2.2.0` veya `3.0.0`).
+   - Dış danışma kurulu oluştuğunda `data/site-config.json` içindeki `akademik_danisma` alanını doldurun.
+2. **PDF Yeniden Derleme:**
+   - `20` slaytlık sunumları ve A4 Eğitmen Kılavuzlarını yeniden üretip sayfa sayısı ve metin seçilebilirliğini kontrol edin.
+3. **Yeni GitHub Release → Yeni Sürüm DOI:**
+   - GitHub üzerinde yeni etiketle Release yayınlayın (ör. `gh release create v2.2.0 ...`).
+   - Zenodo bağlı olduğu için otomatik olarak o sürüme özel yeni bir **Version DOI** üretir ve tüm sürümleri tek bir çatı altında toplayan **Concept DOI** ile ilişkilendirir.
+4. **Canlı Yayın:**
+   - `npx -y firebase-tools@latest deploy --only apphosting --project hafiza-saglikhakki --non-interactive`

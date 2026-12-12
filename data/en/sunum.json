@@ -134,7 +134,7 @@
           "aciklama": "Statute article numbers, mortality counts (e.g., 1930 Lübeck 72/67 findings), and object dates are openly updated as verified primary records are submitted via bilgi@saglikhakki.net."
         }
       ],
-      "alt_not": "Every case drawer features direct PubMed PMID links and curated open-access digital archive portals.",
+      "alt_not": "Each case drawer links to relevant primary records, scholarly sources, and open-access archival portals, with direct PubMed PMID links included where available.",
       "gorsel": null,
       "bagli_vaka_idler": [
         "osmanli-savas-esirleri-seydibesir-1914",
@@ -159,7 +159,7 @@
         },
         {
           "baslik": "Ottoman Sharia Court Consent Deeds",
-          "aciklama": "Bursa and Anatolian court registers (1524–1677) document pre-surgical consent and diyet-liability waiver deeds (rıza-nâme); while not identical to modern informed consent, they provide an early legal record of surgical accountability."
+          "aciklama": "Bursa and Anatolian court registers (1524–1677) document pre-surgical consent and liability-waiver agreements (rıza-nâme) concerning diyet (blood-money); while not identical to modern informed consent, they provide an early legal record of surgical accountability."
         },
         {
           "baslik": "The 1832 British Anatomy Act",
@@ -420,7 +420,7 @@
         },
         {
           "baslik": "Obstetric Disrespect & Biobank Boundaries",
-          "aciklama": "Tracing Semmelweis's Vienna hygiene reform (98.4 vs. 36.2 clinic rates) to WHO's 2014 respectful-care statement and the 2010 Havasupai DNA settlement (Hart & Sobraske report)."
+          "aciklama": "Tracing Semmelweis's Vienna hygiene reform (1840–1846: 98.4 vs. 36.2 clinic rates) to WHO's 2014 respectful-care statement and the 2010 Havasupai DNA settlement (Hart & Sobraske report)."
         }
       ],
       "alt_not": "The 1967 David Reimer case and intersex infant surgeries anchored global demands to halt irreversible non-consensual childhood interventions.",
@@ -686,7 +686,7 @@
       "alt_baslik": "With gratitude to witnesses reclaimed from archival silence, clinicians who defended research ethics from within, scholars, and patient-rights advocates.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "47 Dossiers · 137 Sources · 26 Milestones",
+        "47 Dossiers · 138 Sources · 26 Milestones",
         "CC BY-NC-SA 4.0 Open License",
         "Bilingual TR & EN Exhibition"
       ],

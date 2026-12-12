@@ -134,7 +134,7 @@
           "aciklama": "Nizamname maddeleri, ölüm sayımları (ör. 1930 Lübeck 72/67 revizyonu) ve nesne tarihlemeleri bilgi@saglikhakki.net üzerinden iletilen doğrulanmış birincil kaynaklarla karşılaştırılarak açık biçimde güncellenir."
         }
       ],
-      "alt_not": "Her vaka çekmecesinde doğrudan PubMed PMID bağlantıları ve açık dijital arşiv kapıları sunulur.",
+      "alt_not": "Her vaka çekmecesinde ilgili birincil belgeler, akademik çalışmalar ve açık dijital arşiv kapıları sunulur; uygun olan dosyalarda doğrudan PubMed PMID bağlantıları yer alır.",
       "gorsel": null,
       "bagli_vaka_idler": [
         "osmanli-savas-esirleri-seydibesir-1914",
@@ -420,7 +420,7 @@
         },
         {
           "baslik": "Obstetrik Saygısızlık ve Biyobanka Rızası",
-          "aciklama": "Semmelweis (98,4 vs 36,2) klinik gözlemlerinden DSÖ 2014 doğumda saygı bildirgesine ve 2010 Havasupai DNA uzlaşmasına (Hart & Sobraske raporu) uzanan etik standartlar."
+          "aciklama": "Semmelweis (1840–1846: 98,4 vs 36,2) klinik gözlemlerinden DSÖ 2014 doğumda saygı bildirgesine ve 2010 Havasupai DNA uzlaşmasına (Hart & Sobraske raporu) uzanan etik standartlar."
         }
       ],
       "alt_not": "1967 David Reimer ve interseks bebek cerrahileri, çocuk bedeninde rızasız ve geri dönüşsüz müdahale yasağı mücadelesini doğurdu.",
@@ -686,7 +686,7 @@
       "alt_baslik": "Adı arşivlerde geri verilen tanıklara, etik itirazıyla tıbbı dönüştüren sağlık emekçilerine, araştırmacılara ve hak savunucularına saygıyla.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "47 Vaka · 137 Kaynak · 26 Etik Eşik",
+        "47 Vaka · 138 Kaynak · 26 Etik Eşik",
         "CC BY-NC-SA 4.0 Açık Erişim",
         "TR & EN Çift Dilli Sergi"
       ],
