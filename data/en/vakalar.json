@@ -224,7 +224,7 @@
       "Racism and Colonialism",
       "Patriarchy and the Female Body"
     ],
-    "ozet": "Often celebrated as the 'Father of Modern Gynecology,' surgeon J. Marion Sims developed his vesicovaginal fistula repair and modern speculum prototype through experimental surgeries on enslaved Black women in Montgomery, Alabama. Sims began operating in December 1845—ten months before the first public demonstration of ether anesthesia in October 1846—and continued operating without anesthesia even after ether became widely available in late 1846, asserting their pain was 'not sufficient' while giving post-operative opium. According to Sims's own 1884 autobiography, Anarcha underwent roughly 30 operations through 1849 before her fistula closed, alongside Betsey and Lucy, who were subjected to distinct series of operations.",
+    "ozet": "Often celebrated as the 'Father of Modern Gynecology,' surgeon J. Marion Sims developed his vesicovaginal fistula repair and modern speculum prototype through experimental surgeries on enslaved Black women in Montgomery, Alabama. Sims began operating in December 1845—ten months before the first public demonstration of ether anesthesia in October 1846—and continued operating without anesthesia even after ether became widely available in late 1846, later claiming that the procedures were 'not painful enough to justify the trouble,' while administering high doses of post-operative opium. According to Sims's own 1884 autobiography, Anarcha underwent roughly 30 operations through 1849 before her fistula closed, alongside Betsey and Lucy, who were subjected to distinct series of operations.",
     "iktidar_faili_ve_mekanizma": "Chattel slavery law, under which experimentation proceeded via contracts with enslavers rather than women's consent, paired with racist assumptions minimizing Black patients' pain.",
     "silinen_isimler": [
       "Anarcha",
@@ -236,7 +236,7 @@
     "direnis_ve_karsi_bellek": "The women sustained one another through post-operative care and survival solidarity. Years of advocacy by Black feminist historians and activists led to the April 2018 removal of Sims's statue from New York's Central Park and the September 2021 unveiling of Michelle Browder's 'Mothers of Gynecology' monument in Montgomery, Alabama.",
     "bugunku_izi": "False beliefs regarding higher pain thresholds among Black patients continue to surface in medical training surveys and disparities in clinical pain management.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Because contemporary hospital surgical logs do not survive, the 'roughly 30 operations' figure rests primarily on J. Marion Sims's retrospective autobiography (The Story of My Life, D. Appleton & Co., 1884, esp. pp. 241–246, recounting Anarcha's 30th operation) and secondary scholarship (Cooper Owens, 2017; Washington, 2006). Surgical counts are not interchangeable across the three women: Anarcha underwent approximately 30 operations, whereas Betsey and Lucy endured separate sequences of procedures whose exact totals remain unrecorded, and no first-person testimony by the women survives.",
+    "belirsizlik_ve_sinir": "Because contemporary hospital surgical logs do not survive, the 'roughly 30 operations' figure rests primarily on J. Marion Sims's retrospective autobiography (The Story of My Life, D. Appleton & Co., 1884, esp. pp. 241–246, recounting Anarcha's 30th operation) and secondary scholarship (Cooper Owens, 2017; Washington, 2006). Surgical counts are not interchangeable across the three women: Anarcha underwent approximately 30 operations, whereas Betsey and Lucy endured separate sequences of procedures whose exact totals remain unrecorded, and no first-person testimony by the women survives. The purpose and effects of post-operative high-dose opium remain debated in historical scholarship: L. Lewis Wall (2007) finds no evidence that Sims deliberately sought to addict his patients, while noting that repeated high doses may have produced tolerance. Likewise, Sims's rationale for withholding anesthesia should be read as his retrospective defense rather than accepted uncritically alongside historians' assessments.",
     "kaynaklar": [
       {
         "tur": "Primary Archive",
@@ -265,6 +265,13 @@
         "kanit_notu": "Contextualizes antebellum medical experimentation on enslaved patients across nineteenth-century U.S. clinics.",
         "url": "https://search.worldcat.org/search?q=Harriet+Washington+Medical+Apartheid",
         "url_etiketi": "WorldCat Record"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "L. Lewis Wall, 'Did J. Marion Sims deliberately addict his first fistula patients to opium?', Journal of the History of Medicine and Allied Sciences, 62(3), July 2007, 336–356 (PMID: 17082217)",
+        "kanit_notu": "Assesses Sims's post-operative high-dose opium administration, tolerance effects, and evidentiary limits regarding intent.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17082217/",
+        "url_etiketi": "PubMed"
       },
       {
         "tur": "Documentary",
@@ -461,7 +468,7 @@
       "Prisoners of War and State Violence",
       "R&D, Intellectual Property and Global Access"
     ],
-    "ozet": "During colonial sleeping-sickness (trypanosomiasis) epidemics, European imperial medicine ran coercive, high-risk mass campaigns. In 1906–1907, Nobel laureate Robert Koch administered high-dose arsenic (Atoxyl) in internment-like camps on the Ssese Islands in German East Africa, blinding many patients through optic nerve toxicity. After WWII (1948–1954), French and Belgian colonial medical teams conducted 'lomidinization'—compulsory six-monthly mass preventive pentamidine (Lomidine) injection sweeps—requiring written consent from Europeans while forcibly injecting millions of African villagers; in November 1954, contaminated prophylactic Lomidine injections administered to roughly 300 villagers in Gribi (Yokadouma subdivision, eastern French Cameroon) caused fulminant gas gangrene and dozens of deaths.",
+    "ozet": "During colonial sleeping-sickness (trypanosomiasis) epidemics, European imperial medicine ran coercive, high-risk mass campaigns. In 1906–1907, Nobel laureate Robert Koch administered high-dose arsenic (Atoxyl) in internment-like camps on the Ssese Islands in German East Africa, blinding many patients through optic nerve toxicity. After WWII (1948–1954), colonial campaigns across French Equatorial Africa, French Cameroon, and Belgian Congo led on the ground by mobile teams of the French colonial health service (SGHMP)—known locally as 'lomidinization' (semi-annual compulsory preventive pentamidine/Lomidine injection sweeps)—administered over 10 million injections, with French and Cameroonian sanitary archives documenting voluntary consent for European citizens and staff alongside compulsory village roll-calls for colonized subjects. In November 1954, contaminated prophylactic Lomidine injections administered to roughly 300 villagers in Gribi (Yokadouma subdivision, eastern French Cameroon) caused hundreds of severe necrosis cases and approximately 30–32 gas-gangrene deaths according to colonial inquiry records.",
     "iktidar_faili_ve_mekanizma": "German and French colonial military-medical mobilization teams using compulsory quarantine camps and non-consensual mass injection sweeps over colonized subjects.",
     "silinen_isimler": [
       "East African sleeping-sickness camp patients blinded by high-dose Atoxyl regimens on the Ssese Islands",
@@ -472,19 +479,19 @@
     "direnis_ve_karsi_bellek": "African communities organizing collective flight into forests ahead of mobile injection teams; 21st-century institutional reckonings including the Robert Koch Institute's public historical review of its 1906–1907 colonial trials.",
     "bugunku_izi": "Why historical coercion in colonial campaigns still shapes contemporary medical trust in Central Africa (documented empirically by Lowes & Montero, 2021), underscoring community consent and equal global-health partnerships over top-down 'magic bullet' interventions.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Colonial sleeping-sickness campaigns sought to curb deadly epidemics, and the November 1954 Gribi disaster stemmed specifically from contaminated vials in a local campaign. Yet Guillaume Lachenal's archival research reveals that officials concealed fatalities and pressed ahead with mass Lomidine prophylaxis despite mounting evidence of toxicity and limited preventive efficacy.",
+    "belirsizlik_ve_sinir": "To clarify specific claim-to-source attributions across four layers: (1) The quantitative scale of over 10 million preventive pentamidine/Lomidine injections (1948–1954 across French Equatorial Africa, Cameroon, and Belgian Congo) rests on Guillaume Lachenal (2017) alongside Lowes & Montero (2021, pp. 1284–1314). (2) Compulsory village roll-calls were enforced especially across rural Cameroon and French Equatorial Africa by mobile SGHMP teams. (3) Documentary asymmetry granting consent to European personnel while imposing compulsory campaigns on colonized subjects derives from French and Cameroonian colonial sanitary archives examined by Lachenal (2017). (4) The November 1954 Gribi (Yokadouma) toll—roughly 300 injected villagers, hundreds of necrosis cases, and approx. 30–32 gas-gangrene deaths—draws directly on colonial inquiry files cited in Lachenal (2017), who also shows officials suppressed broader toxicity/efficacy doubts to prolong the campaigns.",
     "kaynaklar": [
       {
         "tur": "Academic Book",
         "referans": "Guillaume Lachenal, The Lomidine Files: The Untold Story of a Medical Disaster in Colonial Africa (Johns Hopkins University Press, 2017)",
-        "kanit_notu": "Documents forced colonial Lomidine prophylaxis and the 1954 Gribi disaster in Cameroon from French colonial medical archives.",
+        "kanit_notu": "Documents the >10 million 1948–1954 Lomidine sweeps, SGHMP village roll-calls, European-vs-subject consent asymmetry, and November 1954 Gribi (~300 injected, ~30–32 deaths) inquiry archives from French and Cameroonian records.",
         "url": "https://doi.org/10.1353/book.56358",
         "url_etiketi": "DOI"
       },
       {
         "tur": "Peer-Reviewed Article",
-        "referans": "Sara Lowes & Eduardo Montero, 'The Legacy of Colonial Medicine in Central Africa', American Economic Review, 111(4), 2021, 1284-1314",
-        "kanit_notu": "Demonstrates measurable long-term institutional medical distrust linked to colonial sleeping sickness campaigns.",
+        "referans": "Sara Lowes & Eduardo Montero, 'The Legacy of Colonial Medicine in Central Africa', American Economic Review, 111(4), 2021, 1284–1314",
+        "kanit_notu": "Quantifies the geographic footprint of colonial sleeping sickness campaigns across French Equatorial Africa and Cameroon (1921–1956) and resulting long-term medical distrust (pp. 1284–1314).",
         "url": "https://doi.org/10.1257/aer.20180284",
         "url_etiketi": "DOI"
       },
@@ -625,7 +632,7 @@
   },
   {
     "id": "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926",
-    "baslik": "Early Republican Malaria and Trachoma Campaigns (1925–1946)",
+    "baslik": "Early Republican Malaria and Trachoma Campaigns",
     "donem": "1925–1946",
     "yil_siralama": 1926,
     "cografya": "Adana (Çukurova), Aydın, Adıyaman, Malatya & Ankara, Republic of Turkey",
@@ -874,7 +881,7 @@
     ],
     "direnis_ve_karsi_bellek": "Collaboration between the Notgemeinschaft (Emergency Association of German Scientists Abroad) led by Philipp Schwartz and Turkish reformers to build modern pathology, internal medicine, surgery, and preventive hygiene departments, alongside enduring calls for merit-based university autonomy.",
     "bugunku_izi": "Enduring lessons on how scientific excellence depends simultaneously on international solidarity for displaced scholars and transparent safeguards for university autonomy.",
-    "kanit_seviyesi": "Legislation / Transcript + Peer-Reviewed Literature",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "The 1933 University Reform holds a dual historical record: it provided vital refuge to persecuted German-speaking scholars who transformed Turkish clinical medicine and public health, while Law No. 2252's sweeping dismissal of existing Darülfünun faculty sparked lasting questions regarding academic freedom and institutional continuity.",
     "kaynaklar": [
       {
@@ -1119,32 +1126,32 @@
     ]
   },
   {
-    "id": "henrietta-lacks-ve-porto-riko-hapi",
-    "baslik": "Henrietta Lacks (HeLa) and the Puerto Rico Birth Control Pill Trials",
-    "donem": "1951–1956",
+    "id": "henrietta-lacks-hela-1951",
+    "baslik": "Henrietta Lacks and HeLa Cells: Consent, Tissue Ownership, and Biomedical Research",
+    "donem": "1951–2023",
     "yil_siralama": 1951,
-    "cografya": "Baltimore (USA) and Río Piedras (Puerto Rico)",
+    "cografya": "Baltimore, Maryland, USA",
     "kapsam": "Global",
     "eksenler": [
       "Racism and Colonialism",
       "Patriarchy and the Female Body",
       "R&D, Intellectual Property and Global Access"
     ],
-    "ozet": "[Baltimore · 1951]: Cervical cancer cells were taken without consent from Henrietta Lacks in a racially segregated ward at Johns Hopkins Hospital; as the first immortal human cell line (HeLa), they enabled the polio vaccine and cancer research while her family remained unaware for decades. [Río Piedras, Puerto Rico · 1956]: Five years later, the first oral contraceptive (Enovid) was field-tested on low-income women in colonial Puerto Rico without full disclosure of its experimental status; severe side effects were dismissed, and three participants who died during the trial were not autopsied—leaving causal links to the high-dose formulation officially uninvestigated.",
-    "iktidar_faili_ve_mekanizma": "Segregated charity wards, looser regulatory oversight in colonial territories, and the commercialization of human biological material without consent.",
+    "ozet": "In 1951, cervical cancer cells were taken without consent or knowledge from Henrietta Lacks in a racially segregated ward at Johns Hopkins Hospital in Baltimore. Cultured into the first immortal human cell line (HeLa), her cells enabled breakthroughs from the polio vaccine to cancer therapeutics while her family remained uninformed and uncompensated for decades.",
+    "iktidar_faili_ve_mekanizma": "Racially segregated charity wards assuming unilateral entitlement over leftover clinical tissue, followed by global commercialization of biological material without consent.",
     "silinen_isimler": [
       "Henrietta Lacks",
-      "Low-income women in the Río Piedras housing project and three unnamed trial participants who died without autopsies"
+      "Lacks family members whose genomic data were published in 2013 without prior notification or consultation"
     ],
-    "direnis_ve_karsi_bellek": "Decades of legal and ethical advocacy by the Lacks family—yielding the 2013 NIH HeLa genome data-access agreement and a 2023 legal settlement—alongside 1970s feminist health collectives (Our Bodies, Ourselves) that won mandatory side-effect disclosures on oral contraceptive packaging.",
-    "bugunku_izi": "Informed consent for biobanking and biospecimens, genomic privacy governance, and equitable oversight of cross-border clinical trials.",
+    "direnis_ve_karsi_bellek": "Decades of advocacy by the Lacks family culminating in the August 2013 NIH–Lacks HeLa Genome Data Access Agreement—granting family representatives voting authority on access reviews—and a 2023 legal settlement regarding unauthorized commercial proliferation.",
+    "bugunku_izi": "Informed consent for biobanking and biospecimens, genomic privacy governance, and family/community participation in biological data stewardship.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Written consent for leftover clinical tissue was not legally required in the U.S. in 1951; the core ethical breaches lay in keeping the Lacks family uninformed for decades while an industry profited, and in failing to perform autopsies on three women who died during the 1956 Río Piedras Enovid trial.",
+    "belirsizlik_ve_sinir": "Written consent for leftover surgical tissue was not legally required in the U.S. in 1951; the defining ethical breaches lay in keeping the Lacks family uninformed for decades and publicly releasing the full HeLa genome sequence in 2013 without informing living relatives.",
     "kaynaklar": [
       {
         "tur": "Legislation / Transcript",
-        "referans": "G. O. Gey, W. D. Coffman & M. T. Kubicek, 'Tissue culture studies of the proliferative capacity of cervical carcinoma and normal epithelium', Cancer Research, 12, 1952, 264–265; NIH–Lacks Family HeLa Genome Data Use Agreement (August 7, 2013); U.S. Senate Subcommittee on Monopoly (Nelson Pill Hearings, 1970)",
-        "kanit_notu": "Establishes the original 1952 HeLa culture report, 2013 NIH–Lacks genome agreement, and 1970 Senate Pill Hearings.",
+        "referans": "G. O. Gey, W. D. Coffman & M. T. Kubicek, 'Tissue culture studies of the proliferative capacity of cervical carcinoma and normal epithelium', Cancer Research, 12, 1952, 264–265; K. L. Hudson & F. S. Collins, 'Biospecimen policy: Family matters', Nature, 500, 2013, 141–142 (NIH–Lacks Agreement)",
+        "kanit_notu": "Establishes the original 1952 HeLa culture publication and the August 7, 2013 NIH–Lacks Genome Data Use Agreement.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/23925224/",
         "url_etiketi": "PubMed (NIH Agreement)"
       },
@@ -1153,13 +1160,6 @@
         "referans": "Rebecca Skloot, The Immortal Life of Henrietta Lacks (Crown, 2010)",
         "kanit_notu": "Documents Henrietta Lacks's non-consensual 1951 Johns Hopkins biopsy and commercial proliferation of HeLa.",
         "url": "https://search.worldcat.org/search?q=Rebecca+Skloot+Immortal+Life+of+Henrietta+Lacks",
-        "url_etiketi": "WorldCat Record"
-      },
-      {
-        "tur": "Academic Book",
-        "referans": "Laura Briggs, Reproducing Empire: Race, Sex, Science, and U.S. Imperialism in Puerto Rico (University of California Press, 2002); Lara Marks, Sexual Chemistry: A History of the Contraceptive Pill (Yale University Press, 2001)",
-        "kanit_notu": "Documents suppressed side-effect reporting in the 1956 Río Piedras Enovid contraceptive trials.",
-        "url": "https://search.worldcat.org/search?q=Laura+Briggs+Reproducing+Empire+Puerto+Rico",
         "url_etiketi": "WorldCat Record"
       },
       {
@@ -1259,6 +1259,59 @@
         "kanit_notu": "Substantiates the 1976 U.S. Medical Device Amendments strengthening premarket device oversight.",
         "url": "https://www.congress.gov/bill/94th-congress/house-bill/11124",
         "url_etiketi": "US Congress Statute"
+      }
+    ]
+  },
+  {
+    "id": "porto-riko-enovid-denemeleri-1956",
+    "baslik": "The Puerto Rico Birth Control Pill (Enovid) Trials: Research Ethics and Women's Rights",
+    "donem": "1956–1970",
+    "yil_siralama": 1956,
+    "cografya": "Río Piedras, Puerto Rico",
+    "kapsam": "Global",
+    "eksenler": [
+      "Racism and Colonialism",
+      "Patriarchy and the Female Body",
+      "R&D, Intellectual Property and Global Access"
+    ],
+    "ozet": "In 1956, owing to legal and political restrictions on the U.S. mainland, the first high-dose oral contraceptive (Enovid) was field-tested at scale among low-income women at the Río Piedras housing project in colonial Puerto Rico. Participants were not clearly informed of the trial's experimental status or potential side effects, and because no autopsies were performed on three women who died during the study, potential causal links remained uninvestigated.",
+    "iktidar_faili_ve_mekanizma": "Looser regulatory oversight in a colonial territory shifting experimental trial burdens onto low-income women alongside inadequate side-effect disclosure and missing post-mortem reviews.",
+    "silinen_isimler": [
+      "Low-income women enrolled at the Río Piedras housing project in Puerto Rico",
+      "Three unnamed participants who died during the 1956 Enovid field trial without autopsies"
+    ],
+    "direnis_ve_karsi_bellek": "Women's health advocates questioning researchers during the 1970 U.S. Senate Nelson Pill Hearings (supported by DC Women's Liberation and the Boston Women's Health Book Collective / Our Bodies, Ourselves), winning mandatory patient-facing side-effect inserts.",
+    "bugunku_izi": "Mandatory plain-language disclosure of experimental risks in clinical trials and independent safety review to prevent offloading unapproved trials onto disadvantaged jurisdictions.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "Because no autopsies were performed on the three women who died during the Río Piedras study, a causal link to the drug can neither be proven nor ruled out; accordingly, these deaths must not be presented as established pharmacological fatalities. The documented ethical breach lies in incomplete disclosure of experimental risks and dismissing those deaths as unrelated without autopsy or independent investigation.",
+    "kaynaklar": [
+      {
+        "tur": "Primary Archive",
+        "referans": "Gregory Pincus, John Rock, Celso-Ramón García et al., 'Fertility control with oral medication', American Journal of Obstetrics and Gynecology, 75(6), June 1958, 1333–1346 (PMID: 13545267)",
+        "kanit_notu": "Primary clinical publication of the early Puerto Rico Enovid field trials and how adverse effects were evaluated (PMID: 13545267).",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/13545267/",
+        "url_etiketi": "PubMed (1958)"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "U.S. Senate Subcommittee on Monopoly, Competitive Problems in the Drug Industry: Oral Contraceptives (Nelson Pill Hearings, 1970)",
+        "kanit_notu": "Preserves the 1970 Senate testimony scrutinizing high-dose pill side effects and patient consent shortcomings.",
+        "url": "https://search.worldcat.org/search?q=Competitive+Problems+in+the+Drug+Industry+Oral+Contraceptives+1970",
+        "url_etiketi": "WorldCat (1970 Hearings)"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "Laura Briggs, Reproducing Empire: Race, Sex, Science, and U.S. Imperialism in Puerto Rico (University of California Press, 2002)",
+        "kanit_notu": "Situates the Río Piedras Enovid trial within U.S. colonial policy, documenting consent conditions and the three unautopsied deaths.",
+        "url": "https://search.worldcat.org/search?q=Laura+Briggs+Reproducing+Empire+Puerto+Rico",
+        "url_etiketi": "WorldCat Record"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "Lara Marks, Sexual Chemistry: A History of the Contraceptive Pill (Yale University Press, 2001)",
+        "kanit_notu": "Examines Pincus and Rock's Puerto Rico field trial design and regulatory gaps in oral contraceptive development.",
+        "url": "https://search.worldcat.org/search?q=Lara+Marks+Sexual+Chemistry",
+        "url_etiketi": "WorldCat Record"
       }
     ]
   },

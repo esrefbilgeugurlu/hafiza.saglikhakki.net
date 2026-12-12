@@ -15,7 +15,7 @@
     "cografya": "Baltimore, Maryland, ABD",
     "gorunen_yuz": "Çocuk felci aşısı, kanser tedavileri ve modern biyoteknolojinin laboratuvar temeli.",
     "gizli_fatura": "1951'de Johns Hopkins Hastanesi'nde Henrietta Lacks'ten alınan tümör dokusu kendisinin ve ailesinin izni ve bilgisi olmadan çoğaltıldı; hücre hattı küresel ölçekte yayılırken ailesi sonraki kullanımlardan on yıllarca habersiz bırakıldı.",
-    "bagli_vaka_id": "henrietta-lacks-ve-porto-riko-hapi"
+    "bagli_vaka_id": "henrietta-lacks-hela-1951"
   },
   {
     "id": "dogum-kontrol-hapi",
@@ -23,8 +23,8 @@
     "donem": "1956",
     "cografya": "Río Piedras, Porto Riko",
     "gorunen_yuz": "20. yüzyılda üreme özerkliğini dönüştüren ilaç.",
-    "gizli_fatura": "İlk büyük ölçekli oral kontraseptif (Enovid) saha denemesi 1956'da Porto Riko'daki yoksul kadınlar üzerinde ilacın deneysel niteliği ve yan etki riskleri yeterince açıklanmadan yürütüldü; çalışma sırasındaki üç ölüm otopsi yapılmadan kayda geçti (Briggs, 2002; Marks, 2001).",
-    "bagli_vaka_id": "henrietta-lacks-ve-porto-riko-hapi"
+    "gizli_fatura": "İlk büyük ölçekli oral kontraseptif (Enovid) saha denemesi 1956'da Porto Riko'daki yoksul kadınlar üzerinde ilacın deneysel niteliği ve yan etki riskleri yeterince açıklanmadan yürütüldü; çalışma sırasında ölen üç kadın için otopsi yapılmadığından ilaçla nedensellik ilişkisi ne kanıtlanabilmiş ne de dışlanabilmiştir (Briggs, 2002; Marks, 2001).",
+    "bagli_vaka_id": "porto-riko-enovid-denemeleri-1956"
   },
   {
     "id": "antibiyotik-sisesi",

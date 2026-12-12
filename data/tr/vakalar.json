@@ -224,7 +224,7 @@
       "Irkçılık ve Sömürgecilik",
       "Ataerkillik ve Kadın Bedeni"
     ],
-    "ozet": "'Modern Jinekolojinin Babası' olarak anılan cerrah J. Marion Sims, doğum sonrası gelişen vezikovajinal fistül onarım tekniğini ve modern spekulumun öncülünü Alabama'da köleleştirilmiş siyah kadınlar üzerinde geliştirdi. Sims, eter anestezisinin Boston'daki ilk halka açık klinik gösteriminden (Ekim 1846) on ay önce, Aralık 1845'te ameliyatlara başladı ve eterin 1846 sonundan itibaren cerrahi pratiğe girmesinden sonra da 'yeterince ağrılı değil' iddiasıyla Anarcha'yı (kendi 1884 tarihli anılarına göre iyileşmeyle sonuçlanan 30. ameliyata dek yaklaşık 30 kez) ile farklı sayıda operasyonlara maruz kalan Betsey ve Lucy'yi 1849'a dek anestezisiz ameliyat etmeyi sürdürdü; ameliyat sonrası ise bağımlılık yaratan afyon verdi.",
+    "ozet": "'Modern Jinekolojinin Babası' olarak anılan cerrah J. Marion Sims, doğum sonrası gelişen vezikovajinal fistül onarım tekniğini ve modern spekulumun öncülünü Alabama'da köleleştirilmiş siyah kadınlar üzerinde geliştirdi. Sims, eter anestezisinin Boston'daki ilk halka açık klinik gösteriminden (Ekim 1846) on ay önce, Aralık 1845'te ameliyatlara başladı ve eterin 1846 sonundan itibaren cerrahi pratiğe girmesinden sonra da sonraki açıklamalarında işlemlerin anestezi gerektirecek kadar 'yeterince ağrılı olmadığını' savunarak Anarcha'yı (kendi 1884 tarihli anılarına göre iyileşmeyle sonuçlanan 30. ameliyata dek yaklaşık 30 kez) ve farklı sayıda operasyonlara maruz kalan Betsey ile Lucy'yi 1849'a dek anestezisiz ameliyat etmeyi sürdürdü; ameliyat sonrasında ise yüksek dozlarda afyon verdi.",
     "iktidar_faili_ve_mekanizma": "Kölelik mülkiyet rejimi; kadınların rızası yerine köle sahiplerinin sözleşmeli izniyle yürütülen cerrahi denemeler ve siyah hastaların acı eşiğini küçümseyen ırkçı tıbbi mit.",
     "silinen_isimler": [
       "Anarcha",
@@ -236,7 +236,7 @@
     "direnis_ve_karsi_bellek": "Köleleştirilmiş kadınların birbirlerine ameliyat sonrası bakım sağlayarak hayatta kalma dayanışması kurması; siyah feminist tarihçilerin ve aktivistlerin mücadelesiyle Sims'in New York Central Park'taki heykelinin Nisan 2018'de kaldırılması ve Eylül 2021'de Montgomery, Alabama'da Michelle Browder öncülüğünde 'Jinekolojinin Anneleri' anıtının dikilmesi.",
     "bugunku_izi": "Siyah hastaların acı eşiğinin daha yüksek olduğuna dair yanlış inancın modern tıp öğrencileri ve ağrı yönetimi pratiklerinde hâlâ izlerinin görülmesi.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
-    "belirsizlik_ve_sinir": "Çağdaş hastane ameliyat defterleri günümüze ulaşmadığı için 'yaklaşık 30 ameliyat' anlatısının birincil kaynağı J. Marion Sims'in yıllar sonra kaleme aldığı otobiyografisidir (The Story of My Life, D. Appleton & Co., 1884, özellikle s. 241–246 — Anarcha'nın 30. ameliyatta iyileşmesi) ve ikincil tarih yazımıdır (Cooper Owens, 2017; Washington, 2006). Anarcha ile Betsey ve Lucy'ye uygulanan müdahaleler özdeş değildir; her birine uygulanan operasyon sayısı farklıdır, Betsey ve Lucy için kesin ameliyat sayısı kayıtlarda net değildir ve kadınların kendi sesinden yazılı tanıklık bulunmamaktadır.",
+    "belirsizlik_ve_sinir": "Çağdaş hastane ameliyat defterleri günümüze ulaşmadığı için 'yaklaşık 30 ameliyat' anlatısının birincil kaynağı J. Marion Sims'in yıllar sonra kaleme aldığı otobiyografisidir (The Story of My Life, D. Appleton & Co., 1884, özellikle s. 241–246 — Anarcha'nın 30. ameliyatta iyileşmesi) ve ikincil tarih yazımıdır (Cooper Owens, 2017; Washington, 2006). Anarcha ile Betsey ve Lucy'ye uygulanan müdahaleler özdeş değildir; her birine uygulanan operasyon sayısı farklıdır, Betsey ve Lucy için kesin ameliyat sayısı kayıtlarda net değildir ve kadınların kendi sesinden yazılı tanıklık bulunmamaktadır. Ameliyat sonrası verilen yüksek doz afyonun tolerans veya bağımlılık üzerindeki etkisi ve amacı tarihsel literatürde ayrıca tartışılmıştır: L. Lewis Wall (2007), Sims'in kadınları kasıtlı biçimde bağımlı hâle getirmeyi amaçladığına dair kanıt bulunmadığını, buna karşılık tekrarlanan yüksek dozların tolerans geliştirmiş olabileceğini değerlendirir. Benzer biçimde anestezi kullanmama gerekçesi Sims'in sonraki yıllardaki savunusu olarak okunmalı, çağdaş tarihçilerin eleştirel değerlendirmelerinden ayrıştırılmalıdır.",
     "kaynaklar": [
       {
         "tur": "Birincil Arşiv",
@@ -265,6 +265,13 @@
         "kanit_notu": "Kölelik dönemindeki tıbbi deney örüntülerini 19. yüzyıl ABD güneyindeki hastane kayıtlarıyla ilişkilendirir.",
         "url": "https://search.worldcat.org/search?q=Harriet+Washington+Medical+Apartheid",
         "url_etiketi": "WorldCat Kaydı"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "L. Lewis Wall, 'Did J. Marion Sims deliberately addict his first fistula patients to opium?', Journal of the History of Medicine and Allied Sciences, 62(3), Temmuz 2007, 336–356 (PMID: 17082217)",
+        "kanit_notu": "Sims'in ameliyat sonrası yüksek doz afyon kullanımını, tolerans tartışmasını ve kadınları bilerek bağımlı kıldığı iddiasına dair kanıt sınırlarını tıbbi tarih açısından inceler.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17082217/",
+        "url_etiketi": "PubMed"
       },
       {
         "tur": "Belgesel",
@@ -461,7 +468,7 @@
       "Savaş Esirleri ve Devlet Şiddeti",
       "Ar-Ge, Fikri Mülkiyet ve Küresel Erişim"
     ],
-    "ozet": "Afrika uyku hastalığı (tripanosomiyazis) salgınları sırasında sömürge tıbbı yerel halklar üzerinde zorunlu ve yüksek riskli kitlesel müdahaleler yürüttü. 1906–1907'de Nobel ödüllü bakteriyolog Robert Koch, Alman Doğu Afrikası'ndaki (Victoria Gölü Sese Adaları) kamplarda arsenik türevi Atoxyl'ün yüksek dozlarını uyguladı; tedavi pek çok hastada kalıcı optik sinir hasarı ve körlüğe yol açtı. İkinci Dünya Savaşı sonrası 1948–1954 arasında Fransız ve Belçika sömürge yönetimleri altında yürütülen ve sahada 'lomidinasyon' (altı ayda bir zorunlu toplu koruyucu pentamidin/Lomidine enjeksiyonu seferberliği) diye anılan kampanyalarda milyonlarca Afrikalı köylüye yazılı rıza aranmadan enjeksiyon yapıldı; Kasım 1954'te Kamerun'un doğusundaki Yokadouma alt bölgesine bağlı Gribi köyünde yaklaşık 300 köylüye yapılan kontamine enjeksiyonlar onlarca kişinin ölümüne ve ağır gazlı kangrene yol açtı.",
+    "ozet": "Afrika uyku hastalığı (tripanosomiyazis) salgınları sırasında sömürge tıbbı yerel halklar üzerinde zorunlu ve yüksek riskli kitlesel müdahaleler yürüttü. 1906–1907'de Nobel ödüllü bakteriyolog Robert Koch, Alman Doğu Afrikası'ndaki (Victoria Gölü Sese Adaları) kamplarda arsenik türevi Atoxyl'ün yüksek dozlarını uyguladı; tedavi pek çok hastada kalıcı optik sinir hasarı ve körlüğe yol açtı. İkinci Dünya Savaşı sonrasında (1948–1954) Fransız Ekvator Afrikası, Fransız Kamerunu ve Belçika Kongosu başta olmak üzere sömürge bölgelerinde yürütülen ve Fransız sömürge sağlık servisinin (SGHMP) mobil ekiplerince sahada 'lomidinasyon' (altı ayda bir zorunlu toplu koruyucu pentamidin/Lomidine enjeksiyonu seferberliği) diye anılan kampanyalarda toplam 10 milyonu aşkın enjeksiyon yapıldı; Fransız ve Kamerun sıhhiye arşivlerinin gösterdiği üzere Avrupalı personel ve yurttaşlardan gönüllü onay alınırken sömürge tebaasına köy yoklamalarıyla zorunlu enjeksiyon uygulandı. Kasım 1954'te doğu Kamerun'daki Yokadouma alt bölgesine bağlı Gribi köyünde yaklaşık 300 köylüye yapılan kontamine enjeksiyonlar yüzlerce ağır nekroz vakasına ve sömürge soruşturma dosyalarına göre yaklaşık 30–32 gazlı kangren ölümüne yol açtı.",
     "iktidar_faili_ve_mekanizma": "Alman ve Fransız sömürge yönetimlerinin askeri-tıbbi seferberlik ekipleri; sömürge tebaası için aydınlatılmış onamı yok sayan zorunlu kamp karantinaları ve toplu enjeksiyon rejimleri.",
     "silinen_isimler": [
       "Victoria Gölü Sese Adaları kamplarında Atoxyl nedeniyle görme yetisini kaybeden Doğu Afrikalı hastalar",
@@ -472,19 +479,19 @@
     "direnis_ve_karsi_bellek": "Orta Afrikalı toplulukların mobil sağlık ekiplerinin geldiği günlerde ormanlara çekilerek ve köyleri boşaltarak zorunlu enjeksiyonlara karşı pasif direniş örgütlemesi; 21. yüzyılda Robert Koch Enstitüsü dahil bilim kurumlarının kendi sömürgeci araştırma geçmişleriyle yüzleşmesi.",
     "bugunku_izi": "Uluslararası salgın müdahalelerinde yerel topluluk rızası, sömürge döneminden miras kalan tıbbi güvensizliğin nedenleri (Lowes ve Montero'nun ampirik çalışmaları) ve küresel sağlıkta tepeden inmeci 'tek kurşun' teknolojizmine karşı eşit ortaklık ilkesi.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
-    "belirsizlik_ve_sinir": "Sömürge dönemi uyku hastalığı kampanyaları ölümcül salgınları kontrol altına alma hedefi de taşıyordu ve Kasım 1954 Gribi felaketi kontamine şişelerden kaynaklanan özgül bir yerel trajediydi. Ancak Guillaume Lachenal'in Fransız ve Kamerun arşivlerinden gösterdiği üzere yetkililer, ilacın koruyucu etkinliğine dair artan bilimsel şüphelere ve toksisite/ölüm vakalarına rağmen kampanyaları yıllarca örtbas ederek sürdürmüştür.",
+    "belirsizlik_ve_sinir": "İddia–kaynak eşleştirmesi açısından dört katman birbirinden ayrılır: (1) 1948–1954 arasında Fransız Ekvator Afrikası, Kamerun ve Belçika Kongosu'nda yürütülen 10 milyonu aşkın koruyucu pentamidin/Lomidine enjeksiyonunun nicel kapsamı Guillaume Lachenal (2017) ile Lowes & Montero (2021, s. 1284–1314) çalışmalarına dayanır. (2) Zorunlu köy yoklamaları özellikle Kamerun ve Fransız Ekvator Afrikası kırsalında SGHMP mobil ekipleri eliyle yürütülmüştür. (3) Avrupalı yurttaşlara gönüllülük, sömürge tebaasına ise zorunluluk uygulanmasındaki yazılı onam asimetrisi Fransız ve Kamerun sömürge sıhhiye arşivleri üzerinden Lachenal (2017) tarafından belgelenmiştir. (4) Kasım 1954 Gribi (Yokadouma) olayındaki ~300 enjeksiyon, yüzlerce nekroz ve ~30–32 gazlı kangren ölümü Lachenal'in aktardığı sömürge soruşturma dosyalarından alınmıştır; yetkililer kontaminasyon dışındaki genel toksisite ve etkinlik şüphelerine rağmen kampanyayı yıllarca sürdürmüştür.",
     "kaynaklar": [
       {
         "tur": "Akademik Kitap",
         "referans": "Guillaume Lachenal, The Lomidine Files: The Untold Story of a Medical Disaster in Colonial Africa (Johns Hopkins University Press, 2017)",
-        "kanit_notu": "1940–1950'lerde Kamerun ve Fransız Ekvator Afrikası'ndaki zorunlu Lomidine kampanyalarını ve Gribi 1954 felaketini arşivden belgeler.",
+        "kanit_notu": "1948–1954 arası 10 milyonu aşkın Lomidine enjeksiyonunu, SGHMP köy yoklamalarını, Avrupalı vs. yerli onam asimetrisini ve Kasım 1954 Gribi (~300 enjeksiyon, ~30–32 ölüm) soruşturma arşivini Fransız ve Kamerun belgelerinden çözümler.",
         "url": "https://doi.org/10.1353/book.56358",
         "url_etiketi": "DOI"
       },
       {
         "tur": "Hakemli Makale",
         "referans": "Sara Lowes & Eduardo Montero, 'The Legacy of Colonial Medicine in Central Africa', American Economic Review, 111(4), 2021, 1284-1314",
-        "kanit_notu": "Zorunlu sömürge aşı/ilaç kampanyalarının sonraki kuşaklarda yarattığı kurumsal tıbbi güvensizliği ekonometrik veriyle kanıtlar.",
+        "kanit_notu": "Fransız Ekvator Afrikası ve Kamerun'daki sömürge Lomidine kampanyalarının coğrafi yayılımını (1921–1956) ve sonraki kuşaklarda yarattığı tıbbi güvensizliği ekonometrik veriyle kanıtlar (s. 1284–1314).",
         "url": "https://doi.org/10.1257/aer.20180284",
         "url_etiketi": "DOI"
       },
@@ -625,7 +632,7 @@
   },
   {
     "id": "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926",
-    "baslik": "Erken Cumhuriyet'te Sıtma ve Trahom Mücadelesi (1925–1946)",
+    "baslik": "Erken Cumhuriyet'te Sıtma ve Trahom Mücadelesi",
     "donem": "1925–1946",
     "yil_siralama": 1926,
     "cografya": "Adana (Çukurova), Aydın, Adıyaman, Malatya ve Ankara, Türkiye Cumhuriyeti",
@@ -874,7 +881,7 @@
     ],
     "direnis_ve_karsi_bellek": "Philipp Schwartz öncülüğündeki Yurtdışı Alman Bilim İnsanları Acil Yardım Cemiyeti (Notgemeinschaft) ile Türkiye'deki tıp reformunun buluşması; modern patoloji, iç hastalıkları, cerrahi ve koruyucu hekimlik kürsülerinin kurulması ile ilerleyen on yıllarda üniversite özerkliği taleplerinin savunulması.",
     "bugunku_izi": "Bilimsel üretimin hem uluslararası akademik dayanışmaya ve özgür düşünceye hem de şeffaf liyakat ve kurumsal özerklik güvencelerine duyduğu gereksinim.",
-    "kanit_seviyesi": "Mevzuat / Tutanak + Hakemli Literatür",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "1933 Üniversite Reformu iki boyutlu değerlendirilmelidir: Bir yandan Nazi zulmünden kaçan bilim insanlarına sığınak sağlayarak Türkiye'de modern tıp ve halk sağlığı enstitülerinin düzeyini sıçrattı; diğer yandan 2252 Sayılı Kanun ile Darülfünun öğretim üyelerinin büyük kısmının emekli veya kadro dışı bırakılması yükseköğretimde akademik özerklik ve kurumsal süreklilik tartışmalarını beraberinde getirdi.",
     "kaynaklar": [
       {
@@ -1119,53 +1126,46 @@
     ]
   },
   {
-    "id": "henrietta-lacks-ve-porto-riko-hapi",
-    "baslik": "Henrietta Lacks (HeLa) ve Porto Riko Doğum Kontrol Hapı Denemeleri",
-    "donem": "1951–1956",
+    "id": "henrietta-lacks-hela-1951",
+    "baslik": "Henrietta Lacks ve HeLa Hücreleri: Rıza, Doku Sahipliği ve Bilimsel Araştırma",
+    "donem": "1951–2023",
     "yil_siralama": 1951,
-    "cografya": "Baltimore (ABD) ve Rio Piedras (Porto Riko)",
+    "cografya": "Baltimore, Maryland, ABD",
     "kapsam": "Küresel",
     "eksenler": [
       "Irkçılık ve Sömürgecilik",
       "Ataerkillik ve Kadın Bedeni",
       "Ar-Ge, Fikri Mülkiyet ve Küresel Erişim"
     ],
-    "ozet": "[Baltimore · 1951]: Johns Hopkins Hastanesi'nin siyah hastalara ayrılmış koğuşunda rahim ağzı kanseri tedavisi gören Henrietta Lacks'in hücreleri kendisinden ve ailesinden izin alınmadan alındı; laboratuvarda sürekli bölünebilen ilk insan hücre hattı (HeLa) modern biyomedikal bilimin temelini oluştururken ailesi on yıllarca habersiz ve güvencesiz bırakıldı. [Río Piedras, Porto Riko · 1956]: Beş yıl sonra ilk oral kontraseptif (Enovid), ABD'deki yasal kısıtlamalar nedeniyle sömürge statüsündeki Porto Riko'da yoksul kadınlar üzerinde ilacın deneysel niteliği tam açıklanmadan denendi; ağır yan etkiler küçümsendi ve klinik çalışma sırasında ölen üç kadına otopsi yapılmadığı için ölüm nedenleri resmen araştırılmadı.",
-    "iktidar_faili_ve_mekanizma": "Irksal olarak ayrılmış yoksul hastane koğuşları, sömürge topraklarında gevşek düzenleyici denetim ve biyolojik materyalin ticarileştirilmesi.",
+    "ozet": "1951 yılında Johns Hopkins Hastanesi'nin siyah hastalara ayrılmış koğuşunda rahim ağzı kanseri tedavisi gören Henrietta Lacks'in tümör dokusu kendisinden ve ailesinden izin alınmadan alındı. Laboratuvarda sürekli bölünebilen ilk ölümsüz insan hücre hattına (HeLa) dönüşen bu doku çocuk felci aşısı, kanser araştırmaları ve modern biyoteknolojinin temelini oluştururken; Henrietta Lacks'in ailesi on yıllarca çalışmadan habersiz ve güvencesiz bırakıldı.",
+    "iktidar_faili_ve_mekanizma": "Irksal olarak ayrılmış yardım koğuşlarında artık klinik dokular üzerinde tek taraflı tasarruf yetkisi; hastanın ve ailesinin bilgisi dışında biyolojik materyalin küresel ticarileştirilmesi.",
     "silinen_isimler": [
       "Henrietta Lacks",
-      "Porto Riko Río Piedras konut projesindeki yoksul kadınlar ve klinik çalışma sırasında otopsi yapılmadan ölen üç adsız kadın"
+      "On yıllarca rıza ve söz hakkı tanınmadan genom verileri kamuya açılan Lacks ailesi"
     ],
-    "direnis_ve_karsi_bellek": "Lacks ailesinin on yıllar süren hukuki ve etik mücadelesi (2013'te NIH ile HeLa genom verisinin erişim kontrolü anlaşması ve 2023'te biyoteknoloji şirketiyle varılan hukuki uzlaşma); 1970'lerde feminist kadın sağlığı kolektiflerinin (Our Bodies, Ourselves) doğum kontrol hapı prospektüslerine yan etki uyarısı koydurması.",
-    "bugunku_izi": "Biyobankalarda doku/hücre bağışı onamı, genetik mahremiyet ve çokuluslu klinik araştırmaların Küresel Güney'e ihracındaki etik denetim standartları.",
+    "direnis_ve_karsi_bellek": "Lacks ailesinin on yıllar süren hukuki ve etik mücadelesi sonucunda Ağustos 2013'te ABD Ulusal Sağlık Enstitüleri (NIH) ile HeLa genom verisine erişim kontrolü anlaşmasının imzalanması ve 2023 yılında biyoteknoloji şirketiyle varılan hukuki uzlaşma.",
+    "bugunku_izi": "Biyobankalarda doku ve hücre bağışı onamı, genetik veri mahremiyeti ve araştırma katılımcılarının haklarının korunması.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
-    "belirsizlik_ve_sinir": "1951 yılında doku örneği için yazılı rıza almak ABD'de yasal zorunluluk değildi; ancak Lacks ailesinin 1970'lere kadar habersiz bırakılması ve Río Piedras denemesinde yaşanan üç ölümde otopsi yapılmayarak ilaç nedenselliğinin incelenmemiş kalması temel etik kırılmaları oluşturur.",
+    "belirsizlik_ve_sinir": "1951 yılında klinik tedavi sonrası kalan doku örneği için yazılı rıza almak ABD'de yasal zorunluluk değildi; buna karşın Lacks ailesinin 1970'lere kadar habersiz bırakılması ve 2013'te tam genom dizisinin aileye sorulmadan yayımlanması çağdaş biyobanka etiğini kökten dönüştüren temel kırılmaları oluşturur.",
     "kaynaklar": [
       {
         "tur": "Mevzuat / Tutanak",
-        "referans": "G. O. Gey, W. D. Coffman & M. T. Kubicek, 'Tissue culture studies of the proliferative capacity of cervical carcinoma and normal epithelium', Cancer Research, 12, 1952, 264-265; NIH–Lacks Ailesi HeLa Genom Veri Kullanım Anlaşması (7 Ağustos 2013); ABD Senatosu Tekel Alt Komitesi (Nelson Pill Hearings), Oral Contraceptives (1970)",
-        "kanit_notu": "1952 ilk HeLa yayını, 2013 NIH–Lacks genom anlaşması ve 1970 Nelson Hap Oturumları birincil metinlerini doğrular.",
+        "referans": "G. O. Gey, W. D. Coffman & M. T. Kubicek, 'Tissue culture studies of the proliferative capacity of cervical carcinoma and normal epithelium', Cancer Research, 12, 1952, 264-265; K. L. Hudson & F. S. Collins, 'Biospecimen policy: Family matters', Nature, 500, 2013, 141-142 (NIH–Lacks Anlaşması)",
+        "kanit_notu": "1952 tarihli ilk HeLa yayını ile 7 Ağustos 2013 NIH–Lacks HeLa Genom Veri Kullanım Anlaşması'nı belgeler.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/23925224/",
         "url_etiketi": "PubMed (NIH Anlaşması)"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "Rebecca Skloot, The Immortal Life of Henrietta Lacks (Crown, 2010; Türkçe: Henrietta Lacks'ın Ölümsüz Hayatı)",
-        "kanit_notu": "Henrietta Lacks'in rızasız biyopsisi ve HeLa hücre hattının ailesinden habersiz küresel ticarileşme sürecini belgeler.",
+        "kanit_notu": "Henrietta Lacks'in 1951 tarihli rızasız biyopsisini ve HeLa hücre hattının ailesinden habersiz küresel ticarileşme sürecini belgeler.",
         "url": "https://search.worldcat.org/search?q=Rebecca+Skloot+Immortal+Life+of+Henrietta+Lacks",
-        "url_etiketi": "WorldCat Kaydı"
-      },
-      {
-        "tur": "Akademik Kitap",
-        "referans": "Laura Briggs, Reproducing Empire: Race, Sex, Science, and U.S. Imperialism in Puerto Rico (University of California Press, 2002); Lara Marks, Sexual Chemistry: A History of the Contraceptive Pill (Yale University Press, 2001)",
-        "kanit_notu": "1956 Río Piedras (Porto Riko) Enovid denemelerinde düşük gelirli kadınlarda yan etki risklerinin gizlenişini belgeler.",
-        "url": "https://search.worldcat.org/search?q=Laura+Briggs+Reproducing+Empire+Puerto+Rico",
         "url_etiketi": "WorldCat Kaydı"
       },
       {
         "tur": "Belgesel",
         "referans": "The Way of All Flesh (BBC, Yön. Adam Curtis, 1997)",
-        "kanit_notu": "Lacks ailesinin bilimsel tanıklıklarına ve HeLa mirasının görsel arşivine yer verir.",
+        "kanit_notu": "Lacks ailesinin tanıklıklarına ve HeLa mirasının görsel arşivine yer verir.",
         "url": "https://www.imdb.com/find/?q=The+Way+of+All+Flesh+1997+Adam+Curtis",
         "url_etiketi": "Belgesel Kaydı"
       }
@@ -1259,6 +1259,59 @@
         "kanit_notu": "Kalp pili krizleri ve 1975 Dalkon Shield Kongre oturumları sonrası tıbbi cihaz ön onayını getiren 1976 Yasası'nı doğrular.",
         "url": "https://www.congress.gov/bill/94th-congress/house-bill/11124",
         "url_etiketi": "ABD Kongre Yasası"
+      }
+    ]
+  },
+  {
+    "id": "porto-riko-enovid-denemeleri-1956",
+    "baslik": "Porto Riko'da Doğum Kontrol Hapı (Enovid) Denemeleri: Araştırma Etiği ve Kadınların Hakları",
+    "donem": "1956–1970",
+    "yil_siralama": 1956,
+    "cografya": "Río Piedras, Porto Riko",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Irkçılık ve Sömürgecilik",
+      "Ataerkillik ve Kadın Bedeni",
+      "Ar-Ge, Fikri Mülkiyet ve Küresel Erişim"
+    ],
+    "ozet": "1956 yılında ilk yüksek dozlu oral kontraseptif (Enovid), ABD anakarasındaki yasal ve siyasi engeller nedeniyle sömürge statüsündeki Porto Riko'nun Río Piedras konut projesindeki düşük gelirli kadınlar üzerinde geniş ölçekte test edildi. Kadınlara ilacın henüz tam onaylanmamış deneysel niteliği ve olası yan etkileri yeterince açıklanmadı; çalışma sırasında hayatını kaybeden üç kadına otopsi yapılmadığı için ilacın bu ölümlerle ilişkisi resmen araştırılmadan dosya kapatıldı.",
+    "iktidar_faili_ve_mekanizma": "Sömürge statüsündeki coğrafyalarda gevşek düzenleyici denetim, düşük gelirli kadınların araştırma yükünü üstlenmesi ve yan etki/otopsi süreçlerinin ihmal edilmesi.",
+    "silinen_isimler": [
+      "Porto Riko Río Piedras konut projesindeki düşük gelirli kadın katılımcılar",
+      "1956 Enovid saha çalışması sırasında otopsi yapılmadan ölen üç adsız kadın"
+    ],
+    "direnis_ve_karsi_bellek": "1970 ABD Senatosu Nelson Hap Oturumları'nda kadın sağlığı savunucularının (DC Women's Liberation / Our Bodies, Ourselves öncüleri) araştırmacıları yan etkiler konusunda sorgulaması ve ilaç prospektüslerinde zorunlu hasta bilgilendirmesi hakkını kazanması.",
+    "bugunku_izi": "Klinik ilaç denemelerinde katılımcılara deneysel niteliğin ve risklerin şeffaf açıklanması ile çokuluslu çalışmaların küresel eşitsizlik hatlarına kaydırılmasının önlenmesi.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "Río Piedras denemesi sırasında hayatını kaybeden üç kadın için otopsi yapılmadığından, bu ölümlerin ilaçla nedensellik ilişkisi tarihsel olarak ne kesinleştirilebilmiş ne de dışlanabilmiştir. Dolayısıyla bu ölümler doğrudan ilacın sonucuymuş gibi sunulmamalıdır; temel etik ihlal, kadınların deneysel riskler konusunda tam bilgilendirilmemesi ve yaşanan üç ölümün otopsi ile bağımsız klinik inceleme yapılmadan çalışmayla 'ilgisiz' sayılarak kapatılmasıdır.",
+    "kaynaklar": [
+      {
+        "tur": "Birincil Arşiv",
+        "referans": "Gregory Pincus, John Rock, Celso-Ramón García et al., 'Fertility control with oral medication', American Journal of Obstetrics and Gynecology, 75(6), Haziran 1958, 1333–1346 (PMID: 13545267)",
+        "kanit_notu": "Río Piedras ve saha denemelerinin ilk klinik raporunu, yan etki bildirimlerinin değerlendirilme biçimini birincil yayın üzerinden belgeler.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/13545267/",
+        "url_etiketi": "PubMed (1958)"
+      },
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "U.S. Senate Subcommittee on Monopoly, Competitive Problems in the Drug Industry: Oral Contraceptives (Nelson Pill Hearings, 1970)",
+        "kanit_notu": "1970 Senato oturumlarında yüksek doz oral kontraseptiflerin yan etki ve bilgilendirme eksikliği tanıklıklarını kayıt altına alır.",
+        "url": "https://search.worldcat.org/search?q=Competitive+Problems+in+the+Drug+Industry+Oral+Contraceptives+1970",
+        "url_etiketi": "WorldCat (1970 Oturumları)"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Laura Briggs, Reproducing Empire: Race, Sex, Science, and U.S. Imperialism in Puerto Rico (University of California Press, 2002)",
+        "kanit_notu": "Río Piedras Enovid denemelerinin sömürge politikalarıyla bağlamını, otopsisiz kapanan üç ölümü ve saha onam koşullarını belgeler.",
+        "url": "https://search.worldcat.org/search?q=Laura+Briggs+Reproducing+Empire+Puerto+Rico",
+        "url_etiketi": "WorldCat Kaydı"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Lara Marks, Sexual Chemistry: A History of the Contraceptive Pill (Yale University Press, 2001)",
+        "kanit_notu": "Doğum kontrol hapının geliştirilmesinde Pincus/Rock ekibinin Porto Riko deneme tasarımı ve düzenleyici boşluklarını inceler.",
+        "url": "https://search.worldcat.org/search?q=Lara+Marks+Sexual+Chemistry",
+        "url_etiketi": "WorldCat Kaydı"
       }
     ]
   },

@@ -288,7 +288,7 @@ function buildHtml(locale) {
     font-family: ui-monospace, "SF Mono", Menlo, Monaco, monospace;
     font-size: 12px;
     font-weight: 600;
-    padding: 4px 10px;
+    padding: 5px 14px;
     border-radius: 999px;
     border: 1px solid rgba(19, 41, 75, 0.28);
     background: #FAF8F4;

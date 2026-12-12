@@ -401,23 +401,21 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
       en: "Guatemala City (Republic of Guatemala)",
     },
   },
-  "henrietta-lacks-ve-porto-riko-hapi": {
+  "henrietta-lacks-hela-1951": {
     lat: 39.29,
     lng: -76.59,
     site: {
-      tr: "Baltimore, Maryland, ABD (HeLa)",
-      en: "Baltimore, Maryland, USA (HeLa)",
+      tr: "Baltimore, Maryland, ABD (HeLa / Johns Hopkins)",
+      en: "Baltimore, Maryland, USA (HeLa / Johns Hopkins)",
     },
-    secondary: [
-      {
-        lat: 18.4,
-        lng: -66.05,
-        site: {
-          tr: "Río Piedras, Porto Riko (1956 Enovid Deneyi)",
-          en: "Río Piedras, Puerto Rico (1956 Enovid Trial)",
-        },
-      },
-    ],
+  },
+  "porto-riko-enovid-denemeleri-1956": {
+    lat: 18.4,
+    lng: -66.05,
+    site: {
+      tr: "Río Piedras, Porto Riko (1956 Enovid Deneyi)",
+      en: "Río Piedras, Puerto Rico (1956 Enovid Trial)",
+    },
   },
   "holmesburg-hapishanesi-deneyleri-1951": {
     lat: 40.04,

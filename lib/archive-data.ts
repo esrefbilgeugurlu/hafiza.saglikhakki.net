@@ -323,10 +323,14 @@ const CASE_ARCHIVE_QUERIES: Record<string, CaseArchiveQueryConfig> = {
     nara: "Guatemala STD Inoculation Study 1946",
     internetArchive: "Ethically Impossible STD Research Guatemala 2011",
   },
-  "henrietta-lacks-ve-porto-riko-hapi": {
-    pubmed: "Henrietta Lacks HeLa consent OR Puerto Rico Enovid Pincus trial",
-    nara: "Nelson Pill Hearings 1970 oral contraceptives",
+  "henrietta-lacks-hela-1951": {
+    pubmed: "Henrietta Lacks HeLa consent NIH",
     internetArchive: "Henrietta Lacks HeLa",
+  },
+  "porto-riko-enovid-denemeleri-1956": {
+    pubmed: "13545267 OR (Puerto Rico Enovid Pincus)",
+    nara: "Nelson Pill Hearings 1970 oral contraceptives",
+    internetArchive: "oral contraceptives 1970 Senate",
   },
   "holmesburg-hapishanesi-deneyleri-1951": {
     pubmed: "Holmesburg Prison Kligman",

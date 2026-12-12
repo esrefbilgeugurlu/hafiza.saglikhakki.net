@@ -7,10 +7,10 @@
       "sira": 1,
       "bolum_etiketi": "PART I · INTRODUCTION & FRAMEWORK",
       "baslik": "Memory of Medicine: An Archive of Bodies, Power & Consent",
-      "alt_baslik": "46 documented case dossiers, 9 material objects, 28 shadow archive records (17 named figures + 11 silence frames), and 26 ethics milestones spanning Antiquity to 21st-century algorithms.",
+      "alt_baslik": "47 documented case dossiers, 9 material objects, 28 shadow archive records (17 named figures + 11 silence frames), and 26 ethics milestones spanning Antiquity to 21st-century algorithms.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "46 Documented Case Dossiers",
+        "47 Documented Case Dossiers",
         "1900–2023 · 26 Ethics Milestones",
         "Bilingual TR & EN Open Archive"
       ],
@@ -70,7 +70,7 @@
       },
       "bagli_vaka_idler": [
         "antik-cag-beden-hiyerarsisi",
-        "henrietta-lacks-ve-porto-riko-hapi"
+        "henrietta-lacks-hela-1951"
       ]
     },
     {
@@ -429,7 +429,8 @@
         "alt": "Editorial plate representing Havasupai biobank secondary-use consent boundaries"
       },
       "bagli_vaka_idler": [
-        "henrietta-lacks-ve-porto-riko-hapi",
+        "henrietta-lacks-hela-1951",
+        "porto-riko-enovid-denemeleri-1956",
         "des-ve-dalkon-shield-kadin-sagligi-1953",
         "talidomid-ve-frances-kelsey-1957",
         "havasupai-kabilesi-genetik-onam-davasi-1990"
@@ -545,7 +546,7 @@
     {
       "sira": 16,
       "bolum_etiketi": "PART III · CONCLUSION & EQUITABLE MEDICINE AGENDA",
-      "baslik": "Conclusion & Synthesis: 4 Core Lessons from 46 Dossiers",
+      "baslik": "Conclusion & Synthesis: 4 Core Lessons from 47 Dossiers",
       "alt_baslik": "Across centuries and continents, four structural patterns consistently separate coercive clinical power from trustworthy, equitable medicine.",
       "tema": "acik",
       "vurgulu_metrikler": [
@@ -607,7 +608,7 @@
           "aciklama": "1) Is this standard clinical care or investigational research? 2) What are the known risks, side effects, and alternatives? 3) Will my health data or biological samples be reused for future purposes? 4) If I decline or withdraw, will my regular care be affected? 5) Is there independent ethics board approval and injury coverage?"
         }
       ],
-      "alt_not": "Download or print the pocket card and full stakeholder responsibility matrix on the 'Equitable Medicine & Rights' page.",
+      "alt_not": "Download or print the pocket card and full stakeholder responsibility matrix on the 'Equitable Medicine' page.",
       "gorsel": null,
       "bagli_vaka_idler": [
         "bugunun-karanlik-odalari-veri-onyargisi",
@@ -668,7 +669,7 @@
         },
         {
           "baslik": "Explore the Full Digital Exhibition",
-          "aciklama": "Browse all 46 dossiers, the Atlas of Time & Space, the Shadow Archive, and the Equitable Medicine guide at hafiza.saglikhakki.net."
+          "aciklama": "Browse all 47 dossiers, the Atlas of Time & Space, the Shadow Archive, and the Equitable Medicine guide at hafiza.saglikhakki.net."
         }
       ],
       "alt_not": "Health Right Association · Truth Justice Memory Center – Memory and Youth Program · bilgi@saglikhakki.net · hafiza.saglikhakki.net",
@@ -685,7 +686,7 @@
       "alt_baslik": "With gratitude to witnesses reclaimed from archival silence, clinicians who defended research ethics from within, scholars, and patient-rights advocates.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "46 Dossiers · 132 Sources · 26 Milestones",
+        "47 Dossiers · 136 Sources · 26 Milestones",
         "CC BY-NC-SA 4.0 Open License",
         "Bilingual TR & EN Exhibition"
       ],
@@ -700,7 +701,7 @@
         },
         {
           "baslik": "Permanent Open Archive",
-          "aciklama": "Explore all 46 dossiers, one-click APA/BibTeX citations, the multi-pin geographic map, and curated open-archive portals at hafiza.saglikhakki.net."
+          "aciklama": "Explore all 47 dossiers, one-click APA/BibTeX citations, the multi-pin geographic map, and curated open-archive portals at hafiza.saglikhakki.net."
         }
       ],
       "alt_not": "Health Right Association · Truth Justice Memory Center – Memory and Youth Program · bilgi@saglikhakki.net · hafiza.saglikhakki.net",

@@ -38,7 +38,7 @@
       "cografya": "Baltimore, USA",
       "resmi_tarihin_golgesi": "Biomedical literature referred to her cells solely by the code 'HeLa' for decades while her family remained unaware.",
       "geri_kazanilan_hafiza": "Cells taken without consent during her cancer treatment powered breakthroughs from polio vaccines to oncology. Her family's decades-long advocacy transformed standards for biospecimen consent and genomic privacy.",
-      "bagli_vaka_id": "henrietta-lacks-ve-porto-riko-hapi"
+      "bagli_vaka_id": "henrietta-lacks-hela-1951"
     },
     {
       "id": "frances-oldham-kelsey",
@@ -213,9 +213,9 @@
       "cerceve_etiketi": "[ NO AUTOPSY PERFORMED ]",
       "donem_ve_yer": "Río Piedras, Puerto Rico, 1956",
       "baslik": "Three Women Who Died During the Río Piedras Pill Trial",
-      "adini_neden_bilmiyoruz": "The deaths of three Puerto Rican women during the first oral contraceptive (Enovid) field trial were dismissed by investigators as unrelated without autopsies. In the early clinical reports of a landmark drug, these three women remained anonymous footnotes.",
+      "adini_neden_bilmiyoruz": "Because no autopsies were performed on the three Puerto Rican women who died during the first oral contraceptive (Enovid) field trial, a causal link to the drug could neither be established nor ruled out; their deaths were dismissed as unrelated without independent investigation, leaving them anonymous footnotes in early clinical reports.",
       "kayit_turu": "Field Trial Records & Laura Briggs (Reproducing Empire)",
-      "bagli_vaka_id": "henrietta-lacks-ve-porto-riko-hapi"
+      "bagli_vaka_id": "porto-riko-enovid-denemeleri-1956"
     },
     {
       "id": "sessizlik-faz-1-gonullusu",

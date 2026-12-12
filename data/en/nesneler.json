@@ -15,7 +15,7 @@
     "cografya": "Baltimore, Maryland, USA",
     "gorunen_yuz": "A foundational laboratory tool behind the polio vaccine, cancer therapies, and modern biotechnology.",
     "gizli_fatura": "In 1951 at Johns Hopkins Hospital, tumor tissue from Henrietta Lacks was cultured into the immortal HeLa line without her consent or knowledge; her family remained uninformed of its global distribution and commercial use for decades.",
-    "bagli_vaka_id": "henrietta-lacks-ve-porto-riko-hapi"
+    "bagli_vaka_id": "henrietta-lacks-hela-1951"
   },
   {
     "id": "dogum-kontrol-hapi",
@@ -23,8 +23,8 @@
     "donem": "1956",
     "cografya": "Río Piedras, Puerto Rico",
     "gorunen_yuz": "A 20th-century medication that transformed reproductive autonomy.",
-    "gizli_fatura": "The first large-scale oral contraceptive (Enovid) field trial was run in 1956 among low-income women in Puerto Rico without full disclosure of experimental risks; three deaths occurring during the trial went unautopsied (Briggs, 2002; Marks, 2001).",
-    "bagli_vaka_id": "henrietta-lacks-ve-porto-riko-hapi"
+    "gizli_fatura": "The first large-scale oral contraceptive (Enovid) field trial was run in 1956 among low-income women in Puerto Rico without full disclosure of experimental risks; because no autopsies were performed on three women who died during the study, a causal link to the drug could neither be proven nor ruled out (Briggs, 2002; Marks, 2001).",
+    "bagli_vaka_id": "porto-riko-enovid-denemeleri-1956"
   },
   {
     "id": "antibiyotik-sisesi",

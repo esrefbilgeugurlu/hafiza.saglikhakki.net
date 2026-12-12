@@ -38,7 +38,7 @@
       "cografya": "Baltimore, ABD",
       "resmi_tarihin_golgesi": "Biyomedikal literatür on yıllar boyunca hücrelerini yalnızca 'HeLa' koduyla andı; ailesi 1970'lere kadar durumdan habersiz kaldı.",
       "geri_kazanilan_hafiza": "Kanser tedavisi sırasında izinsiz alınan hücreleri çocuk felci aşısından modern kanser araştırmalarına kadar sayısız buluşun temelini oluşturdu. Ailesinin on yıllar süren mücadelesi biyobankalarda rıza ve genetik mahremiyet standartlarını dönüştürdü.",
-      "bagli_vaka_id": "henrietta-lacks-ve-porto-riko-hapi"
+      "bagli_vaka_id": "henrietta-lacks-hela-1951"
     },
     {
       "id": "frances-oldham-kelsey",
@@ -211,11 +211,11 @@
     {
       "id": "sessizlik-porto-riko",
       "cerceve_etiketi": "[ OTOPSİ YAPILMADI ]",
-      "donem_ve_yer": "Rio Piedras, Porto Riko, 1956",
-      "baslik": "Rio Piedras Konut Projesinde Ölen Üç Kadın",
-      "adini_neden_bilmiyoruz": "İlk doğum kontrol hapı (Enovid) denemeleri sırasında hayatını kaybeden üç Porto Rikolu kadının ölümleri, araştırmacılar tarafından ilaçla ilişkisiz görülerek otopsi yapılmadan kapatıldı. Milyonlarca kadının hayatını değiştiren bir ilacın ilk saha raporlarında bu üç kadın yalnızca birer dipnot istatistiği olarak kaldı.",
+      "donem_ve_yer": "Río Piedras, Porto Riko, 1956",
+      "baslik": "Río Piedras Konut Projesinde Ölen Üç Kadın",
+      "adini_neden_bilmiyoruz": "İlk doğum kontrol hapı (Enovid) denemeleri sırasında hayatını kaybeden üç Porto Rikolu kadın için otopsi yapılmadığından ölümlerin ilaçla nedensellik ilişkisi ne kesinleştirilebilmiş ne de dışlanabilmiştir; dosyalar bağımsız inceleme yapılmadan 'ilgisiz' sayılarak kapatılmış ve bu üç kadın saha raporlarında yalnızca anonim birer dipnot olarak kalmıştır.",
       "kayit_turu": "Saha Araştırması Kayıtları ve Laura Briggs (Reproducing Empire)",
-      "bagli_vaka_id": "henrietta-lacks-ve-porto-riko-hapi"
+      "bagli_vaka_id": "porto-riko-enovid-denemeleri-1956"
     },
     {
       "id": "sessizlik-faz-1-gonullusu",

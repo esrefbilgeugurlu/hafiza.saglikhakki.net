@@ -35,8 +35,8 @@
     "osmanli-ebelik-ve-frengi-denetimi": {
       "src": "/archive-media/mektebi-tibbiye-haydarpasa.jpg",
       "year": {
-        "tr": "1842–1921",
-        "en": "1842–1921"
+        "tr": "1903 sonrası",
+        "en": "Post-1903"
       },
       "source": {
         "tr": "Haydarpaşa Mekteb-i Tıbbiye-i Şahane / Wikimedia Commons",
@@ -160,11 +160,11 @@
         "en": "Walter E. Fernald State School (Massachusetts) — Institution where disabled boys were fed radioisotope-laced cereal in the Cold War."
       }
     },
-    "henrietta-lacks-ve-porto-riko-hapi": {
+    "henrietta-lacks-hela-1951": {
       "src": "/archive-media/hela-cells-fluorescence.jpg",
       "year": {
-        "tr": "1951–1956",
-        "en": "1951–1956"
+        "tr": "Modern Floresan Mikrografi",
+        "en": "Fluorescence Micrograph"
       },
       "source": {
         "tr": "Mikrografi: 8x57is / Wikimedia Commons",
@@ -174,6 +174,22 @@
       "caption": {
         "tr": "Canlı HeLa hücrelerinin çok renkli floresan mikroskop görüntüsü — Rızasız alınan doku biyomedikal bilimin temel taşlarından birine dönüştü.",
         "en": "Multicolor fluorescence micrograph of living HeLa cells — Taken without consent in 1951, transforming modern biomedical research."
+      }
+    },
+    "porto-riko-enovid-denemeleri-1956": {
+      "src": "/archive-media/enovid-1960-bottle.jpg",
+      "year": {
+        "tr": "1960",
+        "en": "1960"
+      },
+      "source": {
+        "tr": "Science History Institute / DPLA (Wikimedia Commons)",
+        "en": "Science History Institute / DPLA (Wikimedia Commons)"
+      },
+      "license": "CC BY 4.0",
+      "caption": {
+        "tr": "Enovid 10 mg oral kontraseptif şişesi (1960 müze örneği) — 1956 Río Piedras saha denemeleriyle test edilen yüksek dozlu ilk doğum kontrol hapı.",
+        "en": "Historical Enovid 10 mg bottle (1960 museum specimen) — The high-dose oral contraceptive tested in the 1956 Río Piedras field trials."
       }
     },
     "holmesburg-hapishanesi-deneyleri-1951": {
