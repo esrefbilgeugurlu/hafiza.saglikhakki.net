@@ -289,6 +289,28 @@ export default async function GizlilikPage({
               </dd>
             </div>
           )}
+
+          <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-4 sm:col-span-2">
+            <dt className="font-mono-code text-[11px] uppercase tracking-wider text-[var(--ink-muted)]">
+              {locale === "tr"
+                ? "Kalıcı Akademik Atıf (DOI)"
+                : "Permanent Academic Citation (DOI)"}
+            </dt>
+            <dd className="mt-1">
+              <a
+                href="https://doi.org/10.5281/zenodo.25111011"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex flex-wrap items-center gap-1.5 font-mono-code text-xs font-medium text-[var(--navy)] hover:underline"
+              >
+                <span>https://doi.org/10.5281/zenodo.25111011</span>
+                <span className="text-[var(--ink-muted)]">
+                  (10.5281/zenodo.25111011)
+                </span>
+                <ExternalLink className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              </a>
+            </dd>
+          </div>
         </dl>
 
         {/* Open-Access Presentation Deck Download Card */}

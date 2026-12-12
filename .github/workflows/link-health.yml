@@ -1,0 +1,53 @@
+name: Monthly External Link Health Check
+
+on:
+  schedule:
+    - cron: "0 6 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  link-health:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Check external archive & DOI links
+        id: check
+        run: |
+          node scripts/check-external-links.mjs --report link-health-report.md --no-fail
+          BROKEN_COUNT=$(grep -c '^\- \*\*' link-health-report.md || true)
+          HAS_BROKEN=$(grep -q '## Hard Broken Links' link-health-report.md && echo "true" || echo "false")
+          echo "has_broken=${HAS_BROKEN}" >> "$GITHUB_OUTPUT"
+          echo "flagged_total=${BROKEN_COUNT}" >> "$GITHUB_OUTPUT"
+
+      - name: Upload link health report
+        uses: actions/upload-artifact@v4
+        with:
+          name: link-health-report
+          path: link-health-report.md
+          retention-days: 90
+
+      - name: Open GitHub Issue if hard-broken links found
+        if: steps.check.outputs.has_broken == 'true'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("node:fs");
+            const report = fs.readFileSync("link-health-report.md", "utf8");
+            const dateStr = new Date().toISOString().slice(0, 10);
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: `[Link Monitor] Broken external archive URLs detected (${dateStr})`,
+              body: `${report}\n\n---\n_Generated automatically by \`.github/workflows/link-health.yml\`. Use the Wayback Machine links above to verify or update moved archival records._`,
+            });
