@@ -87,8 +87,8 @@ export default async function GizlilikPage({
               {locale === "tr" ? "Kanıt & Şeffaflık" : "Evidence & Limits"}
             </strong>
             {locale === "tr"
-              ? "Her dosya, mevcut en güçlü kanıtına göre birincil arşiv veya mevzuat kayıtlarına, hakemli akademik literatüre ya da doğrulanmış kurumsal raporlara dayanır; kayıp kayıtlar, arşiv sınırları ve belirsizlikler açıkça belirtilir."
-              : "Each dossier is grounded in its strongest available evidence—primary archival or legal records, peer-reviewed scholarship, or verified institutional reports—with archival limits and uncertainties stated explicitly."}
+              ? "Her vaka; birincil arşiv, mevzuat, hakemli literatür veya doğrulanmış kurumsal raporlara dayanır; kayıp kayıtlar ve doğrulanmamış söylentiler açıkça ayrılır."
+              : "Every entry rests on primary archives, statutes, peer-reviewed scholarship, or verified institutional reports, separating lost records and rumors from evidence."}
           </li>
           <li className="rounded border border-[var(--border)] bg-[var(--bg)] p-3.5 leading-relaxed">
             <strong className="block font-mono-code text-[11px] uppercase tracking-wider text-[var(--green)]">
@@ -176,8 +176,8 @@ export default async function GizlilikPage({
           </h2>
           <p className="text-xs leading-relaxed text-[var(--ink)]/90">
             {locale === "tr"
-              ? "Her dosya, mevcut en güçlü kanıtına göre birincil arşiv veya mevzuat kayıtlarına, hakemli akademik literatüre ya da doğrulanmış kurumsal raporlara dayanır; kayıp kayıtlar, arşiv sınırları ve belirsizlikler açıkça belirtilir. Eksik künye, tarihleme uyarısı veya birincil belge önerisi bilgi@saglikhakki.net adresine iletildiğinde doğrulanmış kaynaklarla karşılaştırılarak dosya açık biçimde güncellenir."
-              : "Each dossier is grounded in its strongest available evidence—primary archival or legal records, peer-reviewed scholarship, or verified institutional reports—with archival limits and uncertainties stated explicitly. Corrections or primary citation updates sent to bilgi@saglikhakki.net are reviewed against primary evidence and openly updated in the archive."}
+              ? "Her dosya birincil arşiv, mevzuat, hakemli literatür veya doğrulanmış kurumsal raporlarla doğrulanır. Eksik künye, tarihleme uyarısı veya birincil belge önerisi bilgi@saglikhakki.net adresine iletildiğinde doğrulanmış kaynaklarla karşılaştırılarak dosya açık biçimde güncellenir."
+              : "Every dossier rests on primary records, statutes, peer-reviewed scholarship, or verified institutional reports. Corrections or primary citation updates sent to bilgi@saglikhakki.net are reviewed against primary evidence and openly updated in the archive."}
           </p>
         </article>
 
