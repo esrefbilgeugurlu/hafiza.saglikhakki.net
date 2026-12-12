@@ -11,6 +11,19 @@ if (!fs.existsSync(path.join(ROOT, ".git"))) {
   process.exit(0);
 }
 
+try {
+  const shallow = execFileSync("git", ["rev-parse", "--is-shallow-repository"], {
+    cwd: ROOT,
+    encoding: "utf8",
+  }).trim();
+  if (shallow === "true") {
+    console.log("Shallow git repository detected; preserving committed data/sitemap-lastmod.json.");
+    process.exit(0);
+  }
+} catch {
+  // Ignore and continue if git check fails
+}
+
 const ROUTE_FILES = {
   "": [
     "app/[locale]/page.tsx",
