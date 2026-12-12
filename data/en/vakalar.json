@@ -114,8 +114,8 @@
       },
       {
         "tur": "Academic Book",
-        "referans": "Ruth Richardson, Death, Dissection and the Destitute (Routledge & Kegan Paul, 1987)",
-        "kanit_notu": "Analyzes the class politics of the 1832 Anatomy Act, grave-robbing panic, and working-class resistance (Part II: The Act [Ch. 4–8] and Part III: The Aftermath [Ch. 9–11]).",
+        "referans": "Ruth Richardson, Death, Dissection and the Destitute (1987; 2nd ed., University of Chicago Press, 2001, ISBN 978-0-226-71240-6)",
+        "kanit_notu": "Analyzes the class politics of the 1832 Anatomy Act, grave-robbing panic, and working-class resistance (2nd ed., 2001: Part II: The Act [Ch. 4–8, pp. 75–218] and Part III: The Aftermath [Ch. 9–11, pp. 219–284]).",
         "url": "https://search.worldcat.org/search?q=Ruth+Richardson+Death+Dissection+and+the+Destitute",
         "url_etiketi": "WorldCat Record"
       }
@@ -192,8 +192,8 @@
     "kaynaklar": [
       {
         "tur": "Academic Book",
-        "referans": "Gülhan Balsoy, The Politics of Reproduction in Ottoman Society, 1838–1900 (Pickering & Chatto, 2013; Turkish ed.: Kahraman Doktor İhtiyar Acuzeye Karşı, Can Yayınları, 2015, ISBN 978-975-07-2637-8)",
-        "kanit_notu": "Documents late-Ottoman childbirth reforms, licensing of midwives, and medical authority over women's bodies (Ch. 1: Besim Ömer and Writing the History of Midwifery and Childbirth and Ch. 2: The Transformation of Midwifery).",
+        "referans": "Gülhan Balsoy, The Politics of Reproduction in Ottoman Society, 1838–1900 (Pickering & Chatto, 2013, ISBN 978-1-84893-326-2; Turkish ed.: Kahraman Doktor İhtiyar Acuzeye Karşı, Can Yayınları, 2015, ISBN 978-975-07-2637-8; 2nd ed., İstanbul Bilgi University Press, 2024)",
+        "kanit_notu": "Documents late-Ottoman childbirth reforms, licensing of midwives, and medical authority over women's bodies (Ch. 1: Besim Ömer and Writing the History of Midwifery and Childbirth [pp. 13–26] and Ch. 2: The Transformation of Midwifery [pp. 27–50]).",
         "url": "https://search.worldcat.org/search?q=Gulhan+Balsoy+Kahraman+Doktor+Ihtiyar+Acuzeye+Karsi",
         "url_etiketi": "WorldCat Record"
       },
@@ -484,8 +484,8 @@
     "kaynaklar": [
       {
         "tur": "Academic Book",
-        "referans": "Guillaume Lachenal, The Lomidine Files: The Untold Story of a Medical Disaster in Colonial Africa (Johns Hopkins University Press, 2017)",
-        "kanit_notu": "Documents the >10 million 1948–1954 Lomidine sweeps, SGHMP village roll-calls, European-vs-subject consent asymmetry, and November 1954 Gribi (~300 injected, ~30–32 deaths) inquiry archives from Cameroonian and colonial military health records (ANY [Archives nationales du Cameroun, Yaoundé], 3 AC 1871 — telegram No. 195/TO/RFN of Nov 15, 1954 & Inspector Christol inquiry file; IMTSSA B.108) (Ch. 5: Lomidine, the Individual, and Race [pp. 78–97]; Ch. 7: Yokadouma, Cameroon, November–December 1954; Ch. 8: We Cried without Making a Palaver [pp. 131–147]; Ch. 9: The Misfires of the Imperial Machine; and Ch. 11: How the Drug Became Useless and Dangerous).",
+        "referans": "Guillaume Lachenal, The Lomidine Files: The Untold Story of a Medical Disaster in Colonial Africa (Johns Hopkins University Press, 2017, ISBN 978-1-4214-2323-4)",
+        "kanit_notu": "Documents the >10 million 1948–1954 Lomidine sweeps, SGHMP village roll-calls, European-vs-subject consent asymmetry, and November 1954 Gribi (~300 injected, ~30–32 deaths) inquiry archives from Cameroonian and colonial military health records (ANY [Archives nationales du Cameroun, Yaoundé], 3 AC 1871 — telegram No. 195/TO/RFN of Nov 15, 1954 & Inspector Christol inquiry file; IMTSSA B.108 and, for wider French West African chemoprophylaxis context, IMTSSA B.253) (Ch. 5: Lomidine, the Individual, and Race [pp. 78–97]; Ch. 7: Yokadouma, Cameroon, November–December 1954 [pp. 115–130]; Ch. 8: We Cried without Making a Palaver [pp. 131–147]; Ch. 9: The Misfires of the Imperial Machine [pp. 148–166]; and Ch. 11: How the Drug Became Useless and Dangerous [pp. 173–184]).",
         "url": "https://doi.org/10.1353/book.56358",
         "url_etiketi": "DOI"
       },
@@ -908,8 +908,8 @@
       },
       {
         "tur": "Academic Book",
-        "referans": "Arnold Reisman, Turkey's Modernization: Refugees from Nazism and Atatürk's Vision (New Academia Publishing, 2006)",
-        "kanit_notu": "Chronicles how émigré physicians fleeing Nazi Germany reshaped Turkish medical curricula, clinics, and public-health institutes after 1933.",
+        "referans": "Arnold Reisman, Turkey's Modernization: Refugees from Nazism and Atatürk's Vision (New Academia Publishing, 2006, ISBN 0-9777908-8-6)",
+        "kanit_notu": "Chronicles how émigré physicians fleeing Nazi Germany reshaped Turkish medical curricula, clinics, and public-health institutes after 1933 (relevant chapters: Atatürk's 'Üniversite Reformu', The Émigrés, The Healers).",
         "url": "https://search.worldcat.org/search?q=Arnold+Reisman+Turkey+Modernization+Refugees+from+Nazism",
         "url_etiketi": "WorldCat Record"
       },

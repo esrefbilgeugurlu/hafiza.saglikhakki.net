@@ -114,8 +114,8 @@
       },
       {
         "tur": "Akademik Kitap",
-        "referans": "Ruth Richardson, Death, Dissection and the Destitute (Routledge & Kegan Paul, 1987)",
-        "kanit_notu": "1832 Yasası'nın toplumsal sınıf etkilerini, mezar soygunculuğu krizini ve yoksulluk korkusunu arşiv kayıtlarıyla çözümler (Part II: The Act [Ch. 4–8] ve Part III: The Aftermath [Ch. 9–11]).",
+        "referans": "Ruth Richardson, Death, Dissection and the Destitute (1987; 2. baskı, University of Chicago Press, 2001, ISBN 978-0-226-71240-6)",
+        "kanit_notu": "1832 Yasası'nın toplumsal sınıf etkilerini, mezar soygunculuğu krizini ve yoksulluk korkusunu arşiv kayıtlarıyla çözümler (2. baskı, 2001: Part II: The Act [Ch. 4–8, s. 75–218] ve Part III: The Aftermath [Ch. 9–11, s. 219–284]).",
         "url": "https://search.worldcat.org/search?q=Ruth+Richardson+Death+Dissection+and+the+Destitute",
         "url_etiketi": "WorldCat Kaydı"
       }
@@ -192,8 +192,8 @@
     "kaynaklar": [
       {
         "tur": "Akademik Kitap",
-        "referans": "Gülhan Balsoy, Kahraman Doktor İhtiyar Acuzeye Karşı: Geç Osmanlı Doğum Politikaları (Can Yayınları, 2015, ISBN 978-975-07-2637-8)",
-        "kanit_notu": "Geç Osmanlı doğumevleri, ebelerin ruhsatlandırılması ve kadın bedeni üzerindeki tıbbi otorite mücadelesini belgeler (Birinci Kısım: Besim Ömer ve Ebelik ve Doğum Tarihi Yazımı; İkinci Kısım: Ebeliğin Dönüşümü · İng. 2013: Ch. 1–2).",
+        "referans": "Gülhan Balsoy, Kahraman Doktor İhtiyar Acuzeye Karşı: Geç Osmanlı Doğum Politikaları (Can Yayınları, 2015, ISBN 978-975-07-2637-8; 2. baskı İstanbul Bilgi Üniversitesi Yayınları, 2024; İng. aslı: The Politics of Reproduction in Ottoman Society, 1838–1900, Pickering & Chatto, 2013, ISBN 978-1-84893-326-2)",
+        "kanit_notu": "Geç Osmanlı doğumevleri, ebelerin ruhsatlandırılması ve kadın bedeni üzerindeki tıbbi otorite mücadelesini belgeler (Türkçe baskı: Birinci Kısım: Besim Ömer ve Ebelik ve Doğum Tarihi Yazımı; İkinci Kısım: Ebeliğin Dönüşümü · İng. 2013: Ch. 1: Besim Ömer and Writing the History of Midwifery and Childbirth [s. 13–26] ve Ch. 2: The Transformation of Midwifery [s. 27–50]).",
         "url": "https://search.worldcat.org/search?q=Gulhan+Balsoy+Kahraman+Doktor+Ihtiyar+Acuzeye+Karsi",
         "url_etiketi": "WorldCat Kaydı"
       },
@@ -484,8 +484,8 @@
     "kaynaklar": [
       {
         "tur": "Akademik Kitap",
-        "referans": "Guillaume Lachenal, The Lomidine Files: The Untold Story of a Medical Disaster in Colonial Africa (Johns Hopkins University Press, 2017)",
-        "kanit_notu": "1948–1954 arası 10 milyonu aşkın Lomidine enjeksiyonunu, SGHMP köy yoklamalarını, Avrupalı vs. yerli onam asimetrisini ve Kasım 1954 Gribi (~300 enjeksiyon, ~30–32 ölüm) soruşturma arşivini Kamerun ve Fransız askeri sağlık belgelerinden (ANY [Archives nationales du Cameroun, Yaoundé], 3 AC 1871 — 15 Kasım 1954 tarihli 195/TO/RFN telgrafı ve müfettiş Christol soruşturma dosyası; IMTSSA B.108) çözümler (Ch. 5: Lomidine, the Individual, and Race [s. 78–97]; Ch. 7: Yokadouma, Cameroon, November–December 1954; Ch. 8: We Cried without Making a Palaver [s. 131–147]; Ch. 9: The Misfires of the Imperial Machine; Ch. 11: How the Drug Became Useless and Dangerous).",
+        "referans": "Guillaume Lachenal, The Lomidine Files: The Untold Story of a Medical Disaster in Colonial Africa (Johns Hopkins University Press, 2017, ISBN 978-1-4214-2323-4)",
+        "kanit_notu": "1948–1954 arası 10 milyonu aşkın Lomidine enjeksiyonunu, SGHMP köy yoklamalarını, Avrupalı vs. yerli onam asimetrisini ve Kasım 1954 Gribi (~300 enjeksiyon, ~30–32 ölüm) soruşturma arşivini Kamerun ve Fransız askeri sağlık belgelerinden (ANY [Archives nationales du Cameroun, Yaoundé], 3 AC 1871 — 15 Kasım 1954 tarihli 195/TO/RFN telgrafı ve müfettiş Christol soruşturma dosyası; IMTSSA B.108 ve genel AOF kemoprofilaksi bağlamında IMTSSA B.253) çözümler (Ch. 5: Lomidine, the Individual, and Race [s. 78–97]; Ch. 7: Yokadouma, Cameroon, November–December 1954 [s. 115–130]; Ch. 8: We Cried without Making a Palaver [s. 131–147]; Ch. 9: The Misfires of the Imperial Machine [s. 148–166]; Ch. 11: How the Drug Became Useless and Dangerous [s. 173–184]).",
         "url": "https://doi.org/10.1353/book.56358",
         "url_etiketi": "DOI"
       },
@@ -908,8 +908,8 @@
       },
       {
         "tur": "Akademik Kitap",
-        "referans": "Arnold Reisman, Turkey's Modernization: Refugees from Nazism and Atatürk's Vision (New Academia Publishing, 2006)",
-        "kanit_notu": "1933 sonrası Türkiye tıp fakültelerine ve Hıfzıssıhha kurumlarına katılan göçmen bilim insanlarının katkılarını ve kadro belgelerini inceler.",
+        "referans": "Arnold Reisman, Turkey's Modernization: Refugees from Nazism and Atatürk's Vision (New Academia Publishing, 2006, ISBN 0-9777908-8-6)",
+        "kanit_notu": "1933 sonrası Türkiye tıp fakültelerine ve Hıfzıssıhha kurumlarına katılan göçmen bilim insanlarının katkılarını ve kadro belgelerini inceler (ilgili bölümler: Atatürk's 'Üniversite Reformu', The Émigrés, The Healers).",
         "url": "https://search.worldcat.org/search?q=Arnold+Reisman+Turkey+Modernization+Refugees+from+Nazism",
         "url_etiketi": "WorldCat Kaydı"
       },
