@@ -58,6 +58,67 @@ export default async function SunumPage({
         locale={locale}
         vakalar={vakalar}
       />
+
+      {/* Full 20-Slide Static SSR Transcript for Accessibility, Crawlers & Offline Review */}
+      <details className="rounded-lg border border-[var(--border)] bg-[var(--surface)] p-5">
+        <summary className="cursor-pointer font-serif-display text-lg font-semibold text-[var(--ink)] select-none">
+          {locale === "tr"
+            ? `Tüm ${slideCount} Slaytın Tam Metin Özeti (Erişilebilirlik & Arşiv İndeksi)`
+            : `Complete ${slideCount}-Slide Text Transcript (Accessibility & Archive Index)`}
+        </summary>
+        <p className="mt-2 text-xs leading-relaxed text-[var(--ink-muted)]">
+          {locale === "tr"
+            ? "Etkileşimli sunum oynatıcısına ek olarak aşağıda tüm slaytların başlıkları, özetleri, metrikleri ve madde metinleri düz okuma ve arşiv doğrulaması için tam metin olarak sunulmuştur."
+            : "In addition to the interactive slide player above, the complete titles, summaries, metrics, bullet points, and slide notes across all slides are provided below in static HTML for screen readers and citation review."}
+        </p>
+
+        <ol className="mt-5 space-y-5">
+          {sunum.slaytlar.map((slayt) => (
+            <li
+              key={slayt.sira}
+              className="rounded border border-[var(--border)] bg-[var(--bg)] p-4 space-y-2.5"
+            >
+              <div className="flex flex-wrap items-center justify-between gap-2 font-mono-code text-[11px]">
+                <span className="uppercase tracking-wider text-[var(--burgundy)]">
+                  {slayt.bolum_etiketi}
+                </span>
+                <span className="rounded bg-[var(--navy-solid)] px-2 py-0.5 font-semibold text-[#F5F2EB]">
+                  {String(slayt.sira).padStart(2, "0")} / {String(slideCount).padStart(2, "0")}
+                </span>
+              </div>
+              <h2 className="font-serif-display text-lg font-semibold text-[var(--ink)]">
+                {slayt.baslik}
+              </h2>
+              <p className="text-xs leading-relaxed text-[var(--ink-muted)] sm:text-sm">
+                {slayt.alt_baslik}
+              </p>
+              {slayt.vurgulu_metrikler && slayt.vurgulu_metrikler.length > 0 && (
+                <div className="flex flex-wrap gap-1.5 font-mono-code text-[10px] text-[var(--navy)]">
+                  {slayt.vurgulu_metrikler.map((m) => (
+                    <span
+                      key={m}
+                      className="rounded border border-[var(--border)] bg-[var(--surface)] px-2 py-0.5"
+                    >
+                      {m}
+                    </span>
+                  ))}
+                </div>
+              )}
+              <ul className="space-y-1.5 border-l-2 border-[var(--navy)]/30 pl-3 text-xs leading-relaxed text-[var(--ink)]/90">
+                {slayt.maddeler.map((item) => (
+                  <li key={item.baslik}>
+                    <strong className="text-[var(--ink)]">{item.baslik}: </strong>
+                    <span>{item.aciklama}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="font-mono-code text-[10px] text-[var(--ink-muted)]">
+                {slayt.alt_not}
+              </p>
+            </li>
+          ))}
+        </ol>
+      </details>
     </div>
   );
 }

@@ -104,6 +104,7 @@ export function buildJsonLd(locale: Locale) {
         url: `${base}/${locale}`,
         name: siteConfig.proje.kisa_ad[locale],
         description: siteConfig.seo[locale].default_description,
+        keywords: siteConfig.seo[locale].keywords,
         inLanguage: locale === "tr" ? "tr-TR" : "en-US",
         publisher: { "@id": "https://saglikhakki.net/#organization" },
       },
@@ -113,6 +114,10 @@ export function buildJsonLd(locale: Locale) {
         name: siteConfig.kurumsal_kimlik.yurutucu_kurum.ad[locale],
         url: "https://saglikhakki.net",
         logo: `${base}/logos/saglik-hakki-dernegi-light.png`,
+        knowsAbout:
+          locale === "tr"
+            ? ["sağlık hakkı", "biyoetik", "tıp tarihi", "aydınlatılmış onam", "hasta hakları"]
+            : ["right to health", "bioethics", "history of medicine", "informed consent", "health equity"],
       },
       {
         "@type": "Dataset",
@@ -121,6 +126,7 @@ export function buildJsonLd(locale: Locale) {
             ? "Tıbbın Hafızası – Belgeli Tıp Tarihi ve Biyoetik Vaka Arşivi"
             : "Memory of Medicine – Documented Medical History & Bioethics Case Archive",
         description: siteConfig.seo[locale].default_description,
+        keywords: siteConfig.seo[locale].keywords,
         url: `${base}/${locale}/atlas`,
         license: "https://creativecommons.org/licenses/by-nc-sa/4.0/",
         inLanguage: ["tr-TR", "en-US"],

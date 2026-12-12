@@ -21,6 +21,7 @@ import {
   UserX,
 } from "lucide-react";
 import { buildLocaleMetadata } from "@/config/seo-next-metadata";
+import { PrimaryDocFacsimileButton } from "@/components/PrimaryDocFacsimileButton";
 import {
   classifySourceTier,
   getBirincilBelgelerByVakaId,
@@ -655,6 +656,7 @@ export default async function CaseDetailPage({
                   <p className="leading-relaxed text-[var(--ink)]/90">
                     {doc.ozgun_hukum_veya_ozet}
                   </p>
+                  <PrimaryDocFacsimileButton doc={doc} locale={locale} compact />
                 </div>
               ))}
             </div>

@@ -28,6 +28,7 @@ import {
   type UiStrings,
 } from "@/lib/archive-data";
 import { useCaseDrawer } from "./CaseDrawerContext";
+import { PrimaryDocFacsimileButton } from "./PrimaryDocFacsimileButton";
 
 export function MethodologyView({
   principles,
@@ -257,6 +258,8 @@ export function MethodologyView({
                     </strong>
                     {doc.destekledigi_iddia}
                   </div>
+
+                  <PrimaryDocFacsimileButton doc={doc} locale={locale} />
                 </div>
 
                 <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[var(--border)] pt-3">

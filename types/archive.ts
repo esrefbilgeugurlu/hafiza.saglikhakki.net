@@ -22,6 +22,13 @@ export interface BirincilBelgeKaydi {
   acik_erisim_url: string;
   acik_erisim_etiketi: string;
   bagli_vaka_id: string;
+  faksimile?: {
+    src: string;
+    alt: string;
+    sayfa_etiketi: string;
+    kaynak: string;
+    lisans: string;
+  };
 }
 
 export interface Vaka {

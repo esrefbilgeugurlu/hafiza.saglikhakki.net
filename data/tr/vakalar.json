@@ -294,8 +294,8 @@
         "tur": "Birincil Arşiv",
         "referans": "Samuel A. Cartwright, 'Report on the Diseases and Physical Peculiarities of the Negro Race', New Orleans Medical and Surgical Journal (1851)",
         "kanit_notu": "Kölelerin kaçış arzusunu 'drapetomani' ve çalışma reddini 'dysaesthesia aethiopica' olarak sınıflandıran 1851 tarihli birincil metni sunar.",
-        "url": "https://archive.org/search?query=Cartwright+Diseases+and+Physical+Peculiarities+Negro+Race+1851",
-        "url_etiketi": "Internet Archive"
+        "url": "https://archive.org/details/neworleansmedica7185unse",
+        "url_etiketi": "Internet Archive (NOMSJ 1851)"
       },
       {
         "tur": "Akademik Kitap",
@@ -385,7 +385,7 @@
         "tur": "Birincil Arşiv",
         "referans": "Emanuel Timoni & Giacomo Pilarino (Philosophical Transactions, 1714-1716); Lady Mary Wortley Montagu, Turkish Embassy Letters (1717)",
         "kanit_notu": "Osmanlı topraklarındaki çiçek aşılama pratiğinin 1714–1717 arası Londra tıp literatürüne aktarımını birincil mektuplarla kanıtlar.",
-        "url": "https://wellcomecollection.org/works?query=Emanuel+Timoni+Montagu+smallpox",
+        "url": "https://wellcomecollection.org/search/works?query=Emanuel+Timoni+Montagu+smallpox",
         "url_etiketi": "Wellcome Collection"
       }
     ]
@@ -416,8 +416,8 @@
         "tur": "Mevzuat / Tutanak",
         "referans": "Government of India, The Epidemic Diseases Act, 1897 (Act No. III of 1897, 4 Şubat 1897) ve Indian Plague Commission Reports (1898–1901)",
         "kanit_notu": "1897 Yasası'nın zorunlu muayene, tecrit ve yıkım yetkileri ile Veba Komisyonu soruşturma tutanaklarını belgeler.",
-        "url": "https://archive.org/search?query=Indian+Plague+Commission+Epidemic+Diseases+Act+1897",
-        "url_etiketi": "Internet Archive"
+        "url": "https://archive.org/details/proceedings-of-the-indian-plague-commission_1898_1",
+        "url_etiketi": "Internet Archive (Plague Comm. 1898)"
       },
       {
         "tur": "Akademik Kitap",
@@ -476,10 +476,10 @@
       },
       {
         "tur": "Birincil Arşiv",
-        "referans": "Robert Koch-Institut Historical Archives (1906–1907 East Africa Sleeping Sickness Expedition); Wolfgang U. Eckart, Medizin und Kolonialimperialismus: Deutschland 1884-1945 (1997)",
-        "kanit_notu": "1906–1907 Doğu Afrika seferinde yüksek doz Atoxyl nedeniyle yaşanan kalıcı körlük vakalarını Koch Arşivi üzerinden doğrular.",
-        "url": "https://www.rki.de/EN/Content/Institute/History/history_node.html",
-        "url_etiketi": "RKI Tarih Arşivi"
+        "referans": "'Professor Koch on Sleeping Sickness', Br Med J, 1907 Jan 19; 1(2403): 152–153 (PMC2356542 / PMID: 20763029); Wolfgang U. Eckart, Medizin und Kolonialimperialismus: Deutschland 1884-1945 (1997)",
+        "kanit_notu": "1906–1907 Doğu Afrika seferinde yüksek doz Atoxyl uygulamasına dair birincil BMJ kaydını (PMC2356542) ve sömürge tıbbı tarih yazımını doğrular.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2356542/",
+        "url_etiketi": "PubMed Central (PMC2356542)"
       }
     ]
   },
@@ -626,7 +626,7 @@
       "Adana, Aydın ve Güneydoğu Anadolu köylerinde zorunlu bataklık kurutma mükellefiyetinde çalıştırılan tarım işçileri ve köylüler",
       "Adıyaman ve Malatya trahom hastanelerinde ücretsiz sağlık hizmeti bekleyen yoksul hastalar"
     ],
-    "direnis_ve_karsi_bellek": "Dr. Refik Saydam, Dr. Nuri Fehmi Ayberk (trahom teşkilatı) ve 1933 sonrası göçmen bilim insanlarının Türkiye'de modern halk sağlığı, mikrobiyoloji ve ücretsiz dispanser ağını kurması; taşradaki angarya şikâyetlerinin zamanla devletçi sağlık reformlarında sivil katılım tartışmalarına evrilmesi.",
+    "direnis_ve_karsi_bellek": "Dr. Refik Saydam, Dr. Nuri Fehmi Ayberk (trahom teşkilatı) ve 1933 sonrası göçmen bilim insanlarının Türkiye'de modern halk sağlığı, mikrobiyoloji ve ücretsiz dispanser ağını kurması; taşradaki zorunlu çalışma yükümlülüğüne yönelik şikâyetlerin zamanla devletçi sağlık reformlarında sivil katılım tartışmalarına evrilmesi.",
     "bugunku_izi": "Türkiye'de sıtma ve trahomun tarihsel kontrolü; halk sağlığı seferberliklerinde zorlayıcı çalışma yükümlülükleri yerine topluluk temelli bilgilendirme ve hak güvencesi ilkesinin benimsenmesi.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "Erken Cumhuriyet sıtma ve trahom seferberliği milyonlarca yurttaşı ücretsiz tedaviye kavuşturarak ölüm ve körlük oranlarını hızla düşürmüştür; tarihsel eleştiri kırsal drenaj mükellefiyetinin yük dağılımına odaklanır.",
@@ -1353,10 +1353,10 @@
       },
       {
         "tur": "Akademik Kitap",
-        "referans": "Nusret H. Fişek, Halk Sağlığına Giriş (Hacettepe Üniversitesi – DSÖ Hizmet Araştırma Merkezi Yayını, 1983); TTB Nusret Fişek Halk Sağlığı Arşivi",
-        "kanit_notu": "Muş pilot bölgesinden başlayarak Anadolu kırsalında yürütülen sosyalleştirme uygulamasını ve Dr. Nusret Fişek'in kuramını belgeler.",
-        "url": "https://www.ttb.org.tr/eweb/fisek/",
-        "url_etiketi": "TTB Fişek Arşivi"
+        "referans": "Nusret H. Fişek, Halk Sağlığına Giriş (Hacettepe Üniversitesi – DSÖ Hizmet Araştırma Merkezi Yayını, 1983)",
+        "kanit_notu": "Muş pilot bölgesinden başlayarak Anadolu kırsalında yürütülen sosyalleştirme uygulamasını ve Dr. Nusret Fişek'in kuramını doğrudan tam metin üzerinden belgeler.",
+        "url": "https://archive.org/details/halk-sagligina-giris-nusret-fisek",
+        "url_etiketi": "Internet Archive (Halk Sağlığına Giriş)"
       }
     ]
   },
@@ -1546,12 +1546,12 @@
     "direnis_ve_karsi_bellek": "Türk Tabipleri Birliği (TTB), göğüs hastalıkları/halk sağlığı uzmanları (Metintaş vd., Hamzaoğlu) ve maden işçisi sendikalarının bağımsız çevre ve iş sağlığı raporları üretmesi; asbest yasaklama takvimi ve Ulusal Mezotelyoma Kontrol Planı'nın hayata geçirilmesi.",
     "bugunku_izi": "2013 Asbestle Çalışmalarda Sağlık ve Güvenlik Yönetmeliği ve bilimsel halk sağlığı bulgularını sansürsüz paylaşma özgürlüğünün temel sağlık hakkının ayrılmaz parçası sayılması.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
-    "belirsizlik_ve_sinir": "Çernobil sonrası Karadeniz kanser eğilimleri çok etkenli epidemiyolojik tartışma konusudur; ancak ilk dönem radyasyon verilerinin gizlenmesi ile Soma faciası ve Dilovası ağır metal bulguları resmî meclis ve hakemli tıp kayıtlarıyla sabittir.",
+    "belirsizlik_ve_sinir": "Çernobil sonrası Karadeniz kanser eğilimleri çok etkenli epidemiyolojik tartışma konusudur; ancak ilk dönem radyasyon verilerinin geç ve eksik paylaşılması ile Soma faciası ve Dilovası ağır metal bulguları resmî meclis ve hakemli tıp kayıtlarıyla sabittir.",
     "kaynaklar": [
       {
         "tur": "Mevzuat / Tutanak",
-        "referans": "TBMM Soma Maden Kazasını Araştırma Komisyonu Raporu (Aralık 2014, Sıra Sayısı: 685) ve Asbestle Çalışmalarda Sağlık ve Güvenlik Önlemleri Yönetmeliği (RG: 25.01.2013, Sayı: 28539)",
-        "kanit_notu": "Soma'daki iş güvenliği denetim eksikliklerini, 301 işçi kaybını ve 2013 ulusal asbest yasaklarını belgeler.",
+        "referans": "TBMM Soma Maden Kazasını Araştırma Komisyonu Raporu (Aralık 2014, Sıra Sayısı: 685)",
+        "kanit_notu": "Soma'daki iş güvenliği denetim eksikliklerini ve 301 işçi kaybına ilişkin resmî meclis bulgularını belgeler.",
         "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=Soma+Maden+Kazas%C4%B1",
         "url_etiketi": "TBMM Komisyon Raporu"
       },
@@ -1653,10 +1653,10 @@
       },
       {
         "tur": "Birincil Arşiv",
-        "referans": "Stephen Hart & Keith Sobraske, Investigative Report Concerning the Medical Genetics Project at Havasupai (Arizona Board of Regents Bağımsız İnceleme Raporu, 2003)",
-        "kanit_notu": "2003 tarihli bağımsız Hart & Sobraske soruşturma raporundaki onam formu eksikliklerini ve araştırmacı yazışmalarını belgeler.",
-        "url": "https://archive.org/search?query=Havasupai+Hart+Sobraske+Investigative+Report+2003",
-        "url_etiketi": "Arşiv Raporu"
+        "referans": "Stephen Hart & Keith Sobraske, Investigative Report Concerning the Medical Genetics Project at Havasupai (Arizona Board of Regents Bağımsız İnceleme Raporu, 2003); aktarımı: Nanibaa' A. Garrison, 'Genomic Justice for Native Americans', Sci Technol Human Values 2013; 38(2): 201–223 (PMC5310710)",
+        "kanit_notu": "2003 tarihli bağımsız Hart & Sobraske soruşturma raporundaki onam formu eksikliklerini ve araştırmacı yazışmalarının hakemli incelemesini doğrular.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5310710/",
+        "url_etiketi": "PubMed Central (PMC5310710)"
       }
     ]
   },
@@ -1748,7 +1748,7 @@
         "tur": "Akademik Kitap",
         "referans": "Ignaz Semmelweis, The Etiology, Concept, and Prophylaxis of Childbed Fever (1861 / University of Wisconsin Press tercümesi, 1983); CDC 'Hear Her' Campaign & Dr. Shalon Irving Archive",
         "kanit_notu": "Semmelweis'ın Viyana 1. ve 2. klinik karşılaştırmasını (98,4 vs 36,2) ve Dr. Shalon Irving'in dinlenmeyen doğum belirtisi vakasını belgeler.",
-        "url": "https://wellcomecollection.org/works?query=Ignaz+Semmelweis+childbed+fever",
+        "url": "https://wellcomecollection.org/search/works?query=Ignaz+Semmelweis+childbed+fever",
         "url_etiketi": "Wellcome / Semmelweis"
       }
     ]

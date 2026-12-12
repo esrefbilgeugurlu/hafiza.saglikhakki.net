@@ -9,7 +9,14 @@
     "destekledigi_iddia": "Tıbbi hata yaptırımlarının ve bedensel dokunulmazlığın daha ilk yazılı hukuk metinlerinden itibaren yurttaş, yarı-özgür ve köle statüsüne göre katmanlandırıldığını belgeler.",
     "acik_erisim_url": "https://collections.louvre.fr/en/ark:/53355/cl010174436",
     "acik_erisim_etiketi": "Louvre Müzesi Koleksiyon Kaydı (Sb 8)",
-    "bagli_vaka_id": "antik-cag-beden-hiyerarsisi"
+    "bagli_vaka_id": "antik-cag-beden-hiyerarsisi",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/hammurabi-sb8-louvre.jpg",
+      "alt": "Musée du Louvre Sb 8 Hammurabi Steli ve Akadça çivi yazılı kanun sütunlarının yakın çekim fotoğrafı",
+      "sayfa_etiketi": "Louvre Sb 8 Steli · §§ 218–220 Çivi Yazısı Sütunları",
+      "kaynak": "Musée du Louvre / Wikimedia Commons",
+      "lisans": "CC BY-SA 2.0"
+    }
   },
   {
     "id": "bursa-seriyye-1524",
@@ -31,9 +38,16 @@
     "belge_turu": "Parlamento Yasası",
     "ozgun_hukum_veya_ozet": "Yasa, mezar soygunculuğunu önleme gerekçesiyle hastane ve yoksul düşkünler evlerinde (workhouse) vefat edip 48 saat içinde yakını tarafından sahiplenilmeyen veya cenaze masrafını karşılayamayan yoksulların bedenlerinin yetkili anatomi okullarına teslim edilmesine yasal izin verdi.",
     "destekledigi_iddia": "Rızasız diseksiyonun açık yasayla yoksulluk statüsüne bağlandığını ve sınıf temelli beden kullanımının yasama yoluyla kurumsallaştırıldığını gösterir.",
-    "acik_erisim_url": "https://wellcomecollection.org/works?query=Anatomy+Act+1832",
-    "acik_erisim_etiketi": "Wellcome Collection Arşiv Kayıtları",
-    "bagli_vaka_id": "ingiltere-anatomi-yasasi-1832"
+    "acik_erisim_url": "https://archive.org/details/b30475739",
+    "acik_erisim_etiketi": "Internet Archive / Wellcome 1832 Orijinal Baskısı",
+    "bagli_vaka_id": "ingiltere-anatomi-yasasi-1832",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/uk-anatomy-act-1832-p1.jpg",
+      "alt": "1 Ağustos 1832 tarihli İngiltere Anatomi Yasası (2 & 3 Will. 4 c. 75) resmî parlamento basımı ilk sayfası",
+      "sayfa_etiketi": "1832 Orijinal Parlamento Basımı · Sayfa 1",
+      "kaynak": "Wellcome Library / Internet Archive",
+      "lisans": "Kamu Malı"
+    }
   },
   {
     "id": "osmanli-asi-nizamnameleri-1885-1894",
@@ -43,9 +57,16 @@
     "belge_turu": "Halk Sağlığı Nizamnamesi",
     "ozgun_hukum_veya_ozet": "30 Mayıs 1885 tarihli ilk 9 maddelik nizamname temel aşı yükümlülüğü ve ücretsiz uygulamayı öngörürken; 21 Temmuz 1894 tarihli 25 maddelik genişletilmiş nizamname okula kayıt, memuriyet ve seyahat için aşı şehadetnamesi zorunluluğunu, muafiyet koşullarını ve yeniden aşılama denetimini ayrıntılı kurallara bağladı.",
     "destekledigi_iddia": "1885'teki dar kapsamlı 9 maddelik ilk metinden 1894'teki 25 maddelik kapsamlı kamu sağlığı mevzuatına uzanan kurumsal gelişimi belgeler.",
-    "acik_erisim_url": "https://dergipark.org.tr/tr/search?q=1894+%C3%87i%C3%A7ek+A%C5%9F%C4%B1s%C4%B1+Nizamnamesi&section=articles",
-    "acik_erisim_etiketi": "DergiPark Osmanlı Aşı Mevzuatı Araştırmaları",
-    "bagli_vaka_id": "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892"
+    "acik_erisim_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCstur_-_Tertib_1,_c._6_-_Modern_Turkish.pdf",
+    "acik_erisim_etiketi": "Düstur I. Tertip Cilt 6 Tıpkıbasımı (s. 1486)",
+    "bagli_vaka_id": "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/dustur-asi-nizamnamesi-1894.jpg",
+      "alt": "Düstur I. Tertip Cilt 6 (1939 Ankara Devlet Matbaası basımı), s. 1486: No. 376 Aşı Nizamnamesi (9 Temmuz 1310 / 21 Temmuz 1894), Madde 1",
+      "sayfa_etiketi": "Düstur I. Tertip Cilt 6 · Sayfa 1486 (Madde 1)",
+      "kaynak": "Başvekâlet Neşriyat Dairesi / Wikimedia Commons",
+      "lisans": "Kamu Malı"
+    }
   },
   {
     "id": "prusya-yonergesi-1900",
@@ -63,13 +84,20 @@
     "id": "tbmm-seydibesir-1921",
     "baslik": "TBMM Seydibeşir ve Savaş Esirleri Sağlık Görüşmeleri",
     "tarih": "28 Mayıs 1921",
-    "arsiv_kunyesi": "TBMM Zabıt Ceridesi, Devre I, İçtima Senesi 2, Cilt 10, s. 324–335",
+    "arsiv_kunyesi": "TBMM Zabıt Ceridesi, Devre I, İçtima Senesi 2, Cilt 10, 37. İçtima, s. 328–331 (özellikle s. 329)",
     "belge_turu": "Meclis Tutanak Kaydı",
-    "ozgun_hukum_veya_ozet": "Mısır kamplarından dönen Osmanlı savaş esirlerinin sağlık durumları, trahom ve dizanteri gibi salgın hastalıkların yarattığı körlük vakaları ile karantina dezenfeksiyon banyolarına dair meclis soruları ve Sıhhiye Vekaleti incelemeleri yer alır.",
+    "ozgun_hukum_veya_ozet": "Mısır kamplarından dönen Osmanlı savaş esirlerinin sağlık durumları, trahom ve dizanteri gibi salgın hastalıkların yarattığı körlük vakaları ile karantina dezenfeksiyon banyolarına dair Edirne Mebusları Mehmed Şeref ve Faik Beylerin 27 Mayıs 1337 tarihli takriri ve 28 Mayıs 1921 meclis görüşmeleri yer alır.",
     "destekledigi_iddia": "Seydibeşir'de kasıtlı toplu körleştirme anlatısı ile esir kamplarındaki yüksek yoğunluklu dezenfektan solüsyonları ve salgın trahom vakalarına ilişkin birincil meclis tartışmaları arasındaki tarihsel farkı gösterir.",
-    "acik_erisim_url": "https://acikerisim.tbmm.gov.tr/simple-search?query=Seydibesir",
-    "acik_erisim_etiketi": "TBMM Kütüphanesi Zabıt Ceridesi Taraması",
-    "bagli_vaka_id": "osmanli-savas-esirleri-seydibesir-1914"
+    "acik_erisim_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d01/c010/tbmm01010037.pdf",
+    "acik_erisim_etiketi": "TBMM Resmî Zabıt Ceridesi PDF (37. İçtima)",
+    "bagli_vaka_id": "osmanli-savas-esirleri-seydibesir-1914",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/tbmm-seydibesir-1921-p329.jpg",
+      "alt": "28 Mayıs 1337 (1921) tarihli TBMM Zabıt Ceridesi 37. İçtima, Sayfa 329: Mehmed Şeref ve Faik Beylerin Mısır esir kampı takriri",
+      "sayfa_etiketi": "TBMM Zabıt Ceridesi Cilt 10 · 28.05.1337 · Sayfa 329",
+      "kaynak": "T.B.M.M. Resmî Tutanak Arşivi",
+      "lisans": "Kamu Malı"
+    }
   },
   {
     "id": "reich-richtlinien-1931",
@@ -93,7 +121,14 @@
     "destekledigi_iddia": "Ravensbrück ve benzeri kamp deneylerinin yargılanması sonucu modern uluslararası insan araştırmaları hukukunun temel onam standardının doğduğunu belgeler.",
     "acik_erisim_url": "https://nuremberg.law.harvard.edu/search?q=permissible+medical+experiments",
     "acik_erisim_etiketi": "Harvard Law School Nuremberg Trials Project",
-    "bagli_vaka_id": "ravensbruck-ve-birim-731"
+    "bagli_vaka_id": "ravensbruck-ve-birim-731",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/nuremberg-code-1947-p181.jpg",
+      "alt": "Trials of War Criminals Before the Nuernberg Military Tribunals Cilt II, Sayfa 181: Permissible Medical Experiments (Nürnberg Kodu 1. Madde)",
+      "sayfa_etiketi": "NMT Resmî Yayını Cilt II · Sayfa 181",
+      "kaynak": "U.S. GPO / Library of Congress",
+      "lisans": "Kamu Malı"
+    }
   },
   {
     "id": "kanun-224-sosyallestirme-1961",
@@ -105,7 +140,14 @@
     "destekledigi_iddia": "Dr. Nusret Fişek öncülüğünde Türkiye'de birinci basamak sağlık hizmetinin piyasa metası değil anayasal-insani hak olarak örgütlendiğini yasa metniyle kanıtlar.",
     "acik_erisim_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=224&MevzuatTur=1&MevzuatTertip=4",
     "acik_erisim_etiketi": "Resmî Mevzuat Bilgi Sistemi (Kanun No. 224)",
-    "bagli_vaka_id": "nusret-fisek-sagligin-sosyallestirilmesi-1961"
+    "bagli_vaka_id": "nusret-fisek-sagligin-sosyallestirilmesi-1961",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/kanun-224-rg-10705.jpg",
+      "alt": "12 Ocak 1961 tarih ve 10705 sayılı T.C. Resmî Gazete, Sayfa 3076: 224 Sayılı Sağlık Hizmetlerinin Sosyalleştirilmesi Hakkında Kanun başlangıcı ve 1. madde",
+      "sayfa_etiketi": "T.C. Resmî Gazete No. 10705 · 12.01.1961 · Sayfa 3076",
+      "kaynak": "T.C. Resmî Gazete Arşivi",
+      "lisans": "Kamu Malı"
+    }
   },
   {
     "id": "belmont-raporu-1979",
@@ -117,7 +159,14 @@
     "destekledigi_iddia": "Tuskegee skandalı sonrası kurumsal etik kurulların (IRB) ve risk-yarar-adalet denetiminin ABD ve küresel araştırma mevzuatına girişini belgeler.",
     "acik_erisim_url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html",
     "acik_erisim_etiketi": "U.S. HHS OHRP Resmî Belmont Arşivi",
-    "bagli_vaka_id": "tuskegee-frengi-deneyi-1932"
+    "bagli_vaka_id": "tuskegee-frengi-deneyi-1932",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/belmont-report-1979-fr23192.jpg",
+      "alt": "18 Nisan 1979 tarihli Federal Register Cilt 44 Sayı 76, Sayfa 23192: Belmont Raporu resmî federal ilanı",
+      "sayfa_etiketi": "44 Federal Register 23192 · 18 Nisan 1979",
+      "kaynak": "U.S. GovInfo (Federal Register)",
+      "lisans": "Kamu Malı"
+    }
   },
   {
     "id": "kot-kumlama-genelgesi-2009",
@@ -139,8 +188,15 @@
     "belge_turu": "Uluslararası Sağlık Politikası Bildirgesi",
     "ozgun_hukum_veya_ozet": "Sağlık kuruluşlarındaki doğumlarda fiziksel/sözlü şiddet, rızasız müdahaleler, ayrımcı muamele ve mahremiyet ihlallerini temel insan hakkı ihlali olarak tanımlar; tüm hükümetlere izleme, saygılı anne bakımı protokolleri ve hesap verebilirlik mekanizmaları kurma çağrısı yapar.",
     "destekledigi_iddia": "Obstetrik şiddetin bireysel iletişim sorunu değil, küresel ölçekte belgelenmiş ve uluslararası sağlık kuruluşlarınca yasaklanan yapısal bir hak ihlali olduğunu kanıtlar.",
-    "acik_erisim_url": "https://iris.who.int/discover?query=WHO%2FRHR%2F14.23",
-    "acik_erisim_etiketi": "WHO IRIS Resmî Belge Deposu",
-    "bagli_vaka_id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014"
+    "acik_erisim_url": "https://iris.who.int/handle/10665/134588",
+    "acik_erisim_etiketi": "WHO IRIS Resmî Belge Kaydı",
+    "bagli_vaka_id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/who-rhr-14-23-p1.jpg",
+      "alt": "Dünya Sağlık Örgütü (WHO/RHR/14.23) Doğumda Saygısızlık ve İstismarın Önlenmesi Bildirgesi 1. sayfa",
+      "sayfa_etiketi": "WHO/RHR/14.23 · Bildirge Sayfa 1",
+      "kaynak": "World Health Organization IRIS",
+      "lisans": "CC BY-NC-SA 3.0 IGO"
+    }
   }
 ]

@@ -4,7 +4,7 @@
       "sahne": 1,
       "etiket": "AÇILIŞ SORUSU",
       "baslik": "Tıp hepimiz için gelişti. Peki bedelini kim ödedi?",
-      "metin": "Modern tıp tarihi genellikle beyaz önlüklü öncülerin ve parlak buluşların çizgisel hikâyesi olarak anlatılır. Oysa arşivlerin karanlık odalarına indiğimizde bambaşka bir gerçekle karşılaşırız: tıp tarihindeki belirli kritik dönüm noktalarına damga vuran bazı cihazların, ilaçların ve etik kuralların arkasında rızası alınmamış, adı kayıtlardan silinmiş ve 'gözden çıkarılabilir' sayılmış bedenler vardır."
+      "metin": "Modern tıp tarihi genellikle beyaz önlüklü öncülerin ve parlak buluşların çizgisel hikâyesi olarak anlatılır. Oysa arşivlerin karanlık odalarına indiğimizde bambaşka bir gerçekle karşılaşırız: Tıp tarihindeki belirli kritik dönüm noktalarına damga vuran bazı cihazların, ilaçların ve etik kuralların arkasında rızası alınmamış, adı kayıtlardan silinmiş ve 'gözden çıkarılabilir' sayılmış bedenler vardır."
     },
     {
       "sahne": 2,
@@ -112,6 +112,13 @@
     }
   ],
   "guncelleme_gunlugu": [
+    {
+      "tarih": "12 Aralık 2026",
+      "surum": "v1.8",
+      "baslik": "Birincil Belge Tıpkıbasımları (8/12), %100 Açık Arşiv Sorgu Doğrulaması, 8 Mikro Düzeltme & 20 Slayt SSR",
+      "aciklama": "Birincil Belge Seçkisi'ndeki 8 özgün kayıt için (Hammurabi Louvre Sb 8, 1832 İngiltere Anatomi Yasası, Düstur 1894 Aşı Nizamnamesi, 28 Mayıs 1921 TBMM Zabıt Ceridesi s. 329, 1947 Nürnberg Kodu s. 181, 1961 Resmî Gazete No. 10705 Kanun No. 224, 1979 Belmont Raporu 44 FR 23192 ve 2014 DSÖ WHO/RHR/14.23 Bildirgesi) büyütülebilir orijinal arşiv sayfa tıpkıbasımları (faksimile) Metodoloji ve ilgili vaka sayfalarına entegre edildi; TBMM Zabıt künyesi s. 328–331 / s. 329 olarak netleştirildi. Kırık veya boş sonuç döndüren 5 dış kaynak bağlantısı (Cartwright 1851, Hindistan Veba Komisyonu 1898, Koch 1907 BMJ PMC2356542, Nusret Fişek 1983 tam metni, Havasupai PMC5310710) ve açık arşiv kapılarındaki sıfır sonuçlu PubMed/Internet Archive/Wellcome/DergiPark sorguları doğrulanıp güncellendi. Canlı denetimde yakalanan 8 mikro dil/etiket hatası giderildi; /en/gizlilik künyesi 'Health Right Activist' ile eşitlenirken İngilizce SEO ve JSON-LD verilerine 'right to health' eklendi; 20 slaytlık TR/EN sunumların tonu kalibre edilip tam metni /sunum sayfasında statik HTML erişilebilirliğine açıldı.",
+      "bagli_vaka_id": "osmanli-savas-esirleri-seydibesir-1914"
+    },
     {
       "tarih": "12 Aralık 2026",
       "surum": "v1.7",

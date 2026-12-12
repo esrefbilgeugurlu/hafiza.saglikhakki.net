@@ -114,6 +114,13 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "December 12, 2026",
+      "surum": "v1.8",
+      "baslik": "Primary Document Facsimiles (8/12), 100% Open-Archive Query Verification, 8 Micro-Fixes & 20-Slide SSR",
+      "aciklama": "Integrated zoomable archival page facsimiles into the Methodology Showcase and linked case dossiers for 8 verified primary records (Hammurabi Louvre Sb 8, UK Anatomy Act 1832, Düstur 1894 Smallpox Regulation, May 28, 1921 TBMM Proceedings p. 329, 1947 Nuremberg Code p. 181, 1961 Official Gazette No. 10705 Law No. 224, 1979 Belmont Report 44 FR 23192, and 2014 WHO/RHR/14.23 Statement) while refining TBMM citation pagination to pp. 328–331 / p. 329. Replaced 5 broken or zero-hit external citation links (Cartwright 1851 NOMSJ, 1898 Indian Plague Commission, Koch 1907 BMJ PMC2356542, Nusret Fişek 1983 full text, Havasupai PMC5310710) and verified all PubMed, Internet Archive, Wellcome, and DergiPark pre-filled queries return live results. Resolved all 8 micro-editorial/date issues, standardized /en/gizlilik to 'Health Right Activist' while embedding 'right to health' across English SEO metadata/JSON-LD, calibrated the 20-slide TR/EN presentation tone, and added a complete static SSR transcript to /sunum.",
+      "bagli_vaka_id": "osmanli-savas-esirleri-seydibesir-1914"
+    },
+    {
+      "tarih": "December 12, 2026",
       "surum": "v1.7",
       "baslik": "Cross-Gallery Ecosystem Sync, Verified PMID/Media Fixes, Tone Calibration & 20-Slide Deck Upgrade",
       "aciklama": "Integrated the 5 new dossiers into the Shadow Archive (#17: Dr. Semyon Gluzman) and Resistance & Ethics Timeline (#25–26: 1977 WPA Hawaii / 1996 Madrid Declarations and 2013 Asbestos Regulation); attached verified public-domain/CC photography to all 17/17 named Shadow Archive figures and replaced the 1963 Brooklyn JCDH image with a 1954 aerial photo of the actual hospital complex. Fixed PMIDs/PMCIDs for Donald (2022) and Vollmann & Winau (1996) plus direct WPA/Malta/Asbestos links; resolved double-date <title> metadata, empty Atlas SSR fallback, mixed-language Chicago citation, and 16/18/20 slide counts; calibrated power-axis labels and editorial phrasing; expanded the TR/EN presentation decks to 20 slides adding Multi-Stakeholder Collaboration and a formal Thank You closing slide.",

@@ -209,9 +209,9 @@ interface CaseArchiveQueryConfig {
 
 const CASE_ARCHIVE_QUERIES: Record<string, CaseArchiveQueryConfig> = {
   "antik-cag-beden-hiyerarsisi": {
-    pubmed: "Hammurabi medicine Herophilus Alexandria ethics",
-    wellcome: "Hammurabi ancient medicine dissection",
-    internetArchive: "Celsus De Medicina vivisection Alexandria",
+    pubmed: "Hammurabi medicine OR Herophilus dissection",
+    wellcome: "Hammurabi medicine",
+    internetArchive: "Celsus De Medicina",
   },
   "osmanli-cerrahi-riza-senetleri-1524": {
     pubmed: "25827701 OR (Bursa consent Sharia 1524)",
@@ -224,20 +224,20 @@ const CASE_ARCHIVE_QUERIES: Record<string, CaseArchiveQueryConfig> = {
     internetArchive: "Anatomy Act 1832 2 & 3 Will IV c 75",
   },
   "osmanli-ebelik-ve-frengi-denetimi": {
-    pubmed: "Ottoman syphilis midwifery public health Kastamonu",
+    pubmed: "Ottoman syphilis OR Ottoman midwifery",
     dergipark: { tr: "Osmanlı ebelik frengi nizamnamesi", en: "Ottoman midwifery syphilis regulation" },
     tbmm: "Frengi",
     salt: "frengi hastanesi ebelik",
   },
   "anarcha-betsey-lucy-1845": {
-    pubmed: "Anarcha Betsey Lucy Sims fistula ethics",
+    pubmed: "\"Marion Sims\" fistula",
     wellcome: "vesicovaginal fistula Marion Sims",
-    internetArchive: "Marion Sims The Story of My Life fistula",
+    internetArchive: "J. Marion Sims Story of My Life",
   },
   "itaatsizligin-tibbilesmesi-1851": {
-    pubmed: "drapetomania Cartwright slavery hysteria Salpetriere",
+    pubmed: "drapetomania OR Cartwright slavery medicine",
     wellcome: "Salpetriere Charcot hysteria",
-    internetArchive: "Cartwright Diseases and Physical Peculiarities 1851",
+    internetArchive: "New Orleans medical and surgical journal 1851",
   },
   "toptasi-bimarhanesi-1873": {
     pubmed: "Toptasi mental hospital Ottoman psychiatry",
@@ -245,40 +245,40 @@ const CASE_ARCHIVE_QUERIES: Record<string, CaseArchiveQueryConfig> = {
     salt: "Toptaşı Bimarhanesi Mazhar Osman",
   },
   "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892": {
-    pubmed: "Ottoman smallpox vaccination Telkihhane Hifzissihha",
+    pubmed: "Ottoman smallpox vaccination",
     dergipark: { tr: "Telkihhane çiçek aşısı nizamnamesi", en: "Telkihhane Ottoman smallpox vaccination" },
     salt: "Telkihhane çiçek aşısı Hıfzıssıhha",
     tbmm: "Hıfzıssıhha",
   },
   "somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906": {
-    pubmed: "Lomidine Cameroon Atoxyl sleeping sickness colonial medicine",
-    wellcome: "sleeping sickness trypanosomiasis atoxyl",
+    pubmed: "atoxyl sleeping sickness Koch OR Lomidine Cameroon",
+    wellcome: "sleeping sickness trypanosomiasis",
     whoIris: "trypanosomiasis pentamidine Cameroon",
   },
   "osmanli-savas-esirleri-seydibesir-1914": {
-    pubmed: "Ottoman prisoners of war Sidi Bishr Krasnoyarsk trachoma",
+    pubmed: "Ottoman prisoners of war",
     dergipark: { tr: "Seydibeşir esir kampı trahom", en: "Sidi Bishr Ottoman POW trachoma" },
     tbmm: "Seydibeşir",
     salt: "Mısır esir kampı Seydibeşir",
   },
   "erzurum-tifus-etigi-tartismasi-1915": {
-    pubmed: "Tevfik Saglam typhus human experimentation 1915 Ottoman",
+    pubmed: "18697428 OR (typhus experiment Ottoman 1915)",
     dergipark: { tr: "Erzurum tifüs Tevfik Sağlam Hamdi Suat", en: "Erzurum typhus vaccine experiment 1915" },
     salt: "Tevfik Sağlam tifüs aşısı",
   },
   "dr-safiye-ali-direnis-1923": {
-    pubmed: "Safiye Ali women physicians Turkey Sut Damlasi",
+    pubmed: "\"Safiye Ali\" OR (female physicians Turkey)",
     dergipark: { tr: "Safiye Ali Zaruhi Kavalcıyan kadın hekim", en: "Safiye Ali Kavalciyan pioneer women physicians" },
     salt: "Safiye Ali Süt Damlası",
     tbmm: "kadın tabip Darülfünun",
   },
   "kuresel-ojeni-ve-aktion-t4-1927": {
-    pubmed: "Buck v Bell forced sterilization Aktion T4 eugenics",
+    pubmed: "\"Buck v. Bell\" OR \"Aktion T4\" eugenics",
     nuremberg: "euthanasia T4 Karl Brandt",
     ushmm: "Aktion T4 euthanasia program",
   },
   "erken-cumhuriyet-ojeni-tartismasi-1930": {
-    pubmed: "eugenics early Republican Turkey Umumi Hifzissihha",
+    pubmed: "eugenics Turkey OR Turkish Republic eugenics",
     dergipark: { tr: "erken Cumhuriyet öjeni Umumi Hıfzıssıhha", en: "early Republican Turkey eugenics" },
     mevzuatNo: {
       no: "1593",
@@ -291,17 +291,17 @@ const CASE_ARCHIVE_QUERIES: Record<string, CaseArchiveQueryConfig> = {
   "lubeck-bcg-ve-elixir-sulfanilamide-1930": {
     pubmed: "35768133 OR 8973233 OR (Elixir Sulfanilamide 1937)",
     wellcome: "Lubeck BCG disaster 1930",
-    internetArchive: "Elixir Sulfanilamide 1937 FDA report",
+    internetArchive: "Sulfanilamide 1937 FDA",
   },
   "tuskegee-frengi-deneyi-1932": {
     pubmed: "Tuskegee syphilis study Belmont Report ethics",
     nara: "Tuskegee Syphilis Study",
-    internetArchive: "Belmont Report 1979 HEW",
+    internetArchive: "The Belmont report ethical principles",
   },
   "lobotomi-ve-vipeholm-engellilik-1935": {
     pubmed: "Vipeholm dental caries study OR Rosemary Kennedy lobotomy ethics",
-    wellcome: "prefrontal lobotomy leucotomy",
-    internetArchive: "Vipeholm dental caries study 1954",
+    wellcome: "lobotomy",
+    internetArchive: "Vipeholm",
   },
   "ravensbruck-ve-birim-731": {
     pubmed: "Ravensbruck sulfonamide experiments OR Unit 731 Harbin ethics",
@@ -309,47 +309,47 @@ const CASE_ARCHIVE_QUERIES: Record<string, CaseArchiveQueryConfig> = {
     ushmm: "Ravensbruck medical experiments",
   },
   "kanada-yerli-yatili-okul-beslenme-deneyleri-1942": {
-    pubmed: "Ian Mosby nutritional experiments Canadian residential schools",
-    internetArchive: "Truth and Reconciliation Commission Canada nutrition experiments",
+    pubmed: "residential schools nutrition Canada",
+    internetArchive: "Truth Reconciliation Commission Canada residential",
     whoIris: "Indigenous nutrition child health inequality",
   },
   "insan-radyasyon-deneyleri-achre-1945": {
-    pubmed: "Advisory Committee Human Radiation Experiments Fernald Vanderbilt",
+    pubmed: "\"Human Radiation Experiments\"",
     nara: "Advisory Committee Human Radiation Experiments",
     internetArchive: "ACHRE Final Report 1995",
   },
   "guatemala-frengi-deneyleri-1946": {
-    pubmed: "Reverby Guatemala syphilis study 1946 Ethically Impossible",
+    pubmed: "Guatemala syphilis study Reverby",
     nara: "Guatemala STD Inoculation Study 1946",
     internetArchive: "Ethically Impossible STD Research Guatemala 2011",
   },
   "henrietta-lacks-ve-porto-riko-hapi": {
     pubmed: "Henrietta Lacks HeLa consent OR Puerto Rico Enovid Pincus trial",
     nara: "Nelson Pill Hearings 1970 oral contraceptives",
-    internetArchive: "Henrietta Lacks HeLa tissue culture Gey 1952",
+    internetArchive: "Henrietta Lacks HeLa",
   },
   "holmesburg-hapishanesi-deneyleri-1951": {
-    pubmed: "Holmesburg Prison Kligman human experimentation 45 CFR 46",
+    pubmed: "Holmesburg Prison Kligman",
     nara: "prisoner research 45 CFR 46 Subpart C",
     internetArchive: "Holmesburg Prison medical experiments",
   },
   "des-ve-dalkon-shield-kadin-sagligi-1953": {
     pubmed: "1172860 OR Herbst clear-cell adenocarcinoma DES OR Dalkon Shield MMWR 1983",
     nara: "Medical Device Amendments 1976 Dalkon Shield",
-    internetArchive: "MMWR 1983 Elevated Risk Pelvic Inflammatory Disease Dalkon Shield",
+    internetArchive: "Dalkon Shield",
   },
   "willowbrook-ve-beecher-ifsasi-1956": {
     pubmed: "Henry Beecher Ethics and Clinical Research 1966 OR Willowbrook hepatitis Krugman",
     nara: "Willowbrook State School consent decree",
-    internetArchive: "Willowbrook Wars Rothman Beecher 1966",
+    internetArchive: "Willowbrook hepatitis OR Beecher ethics",
   },
   "talidomid-ve-frances-kelsey-1957": {
-    pubmed: "Frances Kelsey thalidomide Kefauver-Harris 1962",
+    pubmed: "Kelsey thalidomide",
     nara: "Frances Oldham Kelsey FDA thalidomide",
     wellcome: "thalidomide tragedy congenital",
   },
   "nusret-fisek-sagligin-sosyallestirilmesi-1961": {
-    pubmed: "Nusret Fisek socialization health services Turkey 224",
+    pubmed: "\"Nusret Fisek\" OR (\"socialization of health\" Turkey)",
     dergipark: { tr: "Nusret Fişek 224 sayılı kanun sosyalleştirme", en: "Nusret Fisek Law 224 socialization Turkey" },
     mevzuatNo: {
       no: "224",
@@ -360,34 +360,34 @@ const CASE_ARCHIVE_QUERIES: Record<string, CaseArchiveQueryConfig> = {
     tbmm: "Sağlık Hizmetlerinin Sosyalleştirilmesi",
   },
   "jewish-chronic-disease-hospital-kanser-deneyi-1963": {
-    pubmed: "Jewish Chronic Disease Hospital cancer cell Southam Langer 1964",
+    pubmed: "\"Jewish Chronic Disease Hospital\"",
     nara: "Hyman v Jewish Chronic Disease Hospital 1965",
-    internetArchive: "Jay Katz Experimentation with Human Beings 1972",
+    internetArchive: "Experimentation with human beings Katz",
   },
   "interseks-cerrahileri-ve-david-reimer-1967": {
-    pubmed: "Diamond Sigmundson 1997 David Reimer intersex surgery ethics",
+    pubmed: "9080940 OR (David Reimer Diamond Sigmundson)",
     whoIris: "intersex human rights medical interventions",
     internetArchive: "Malta Gender Identity Sex Characteristics Act 2015",
   },
   "yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973": {
-    pubmed: "Jane Lawrence Indian Health Service sterilization OR Madrigal v Quilligan",
+    pubmed: "forced sterilization Indian Health Service OR Madrigal Quilligan",
     nara: "GAO Investigation Indian Health Service sterilization 1976",
     internetArchive: "Peru anticoncepcion quirurgica Defensoria del Pueblo",
   },
   "cuzzam-damgalamasi-ve-turkan-saylan-1976": {
-    pubmed: "Aytekin Saylan Leprosy Review 1988 Turkey Bakirkoy",
+    pubmed: "3264376 OR (Turkan Saylan leprosy)",
     dergipark: { tr: "Türkan Saylan cüzzam Bakırköy miskinler", en: "Turkan Saylan leprosy Turkey stigma" },
     salt: "Bakırköy cüzzam Türkan Saylan",
   },
   "hiv-aids-act-up-ve-hasta-devrimi-1987": {
-    pubmed: "ACT UP clinical trials accelerated approval HIV activism",
+    pubmed: "ACT UP FDA AIDS clinical trials",
     whoIris: "Doha Declaration TRIPS public health medicines access",
-    internetArchive: "ACT UP FDA protest 1988 Impure Science",
+    internetArchive: "ACT UP AIDS FDA",
   },
   "havasupai-kabilesi-genetik-onam-davasi-1990": {
     pubmed: "20538622 OR (Havasupai biobank genetic consent)",
     nara: "Havasupai Tribe Arizona Board of Regents genetic",
-    internetArchive: "Havasupai Hart Sobraske Investigative Report 2003",
+    internetArchive: "Havasupai genetic research",
   },
   "silikozis-ve-kot-taslama-iscileri-2005": {
     pubmed: "Akgun silicosis denim sandblasters European Respiratory Journal 2008",
@@ -408,12 +408,12 @@ const CASE_ARCHIVE_QUERIES: Record<string, CaseArchiveQueryConfig> = {
   "ilac-dozlari-genetik-ve-klinik-formuller": {
     pubmed: "Zucker Prendergast sex differences pharmacokinetics OR eGFR spirometry race",
     whoIris: "sex gender representation clinical trials",
-    internetArchive: "NKF ASN Task Force race eGFR 2021",
+    internetArchive: "sex differences clinical trials pharmacology",
   },
   "bugunun-karanlik-odalari-veri-onyargisi": {
     pubmed: "Sjoding pulse oximetry racial bias NEJM OR Obermeyer healthcare algorithm Science",
     whoIris: "artificial intelligence ethics equity health",
-    internetArchive: "Criado Perez Invisible Women medical bias",
+    internetArchive: "Invisible Women data bias",
   },
   "faz-1-profesyonel-gonulluler-ve-etik-ihraci": {
     pubmed: "Fisher Adverse Events Phase I healthy volunteers OR TRUST code ethics dumping",
@@ -423,7 +423,7 @@ const CASE_ARCHIVE_QUERIES: Record<string, CaseArchiveQueryConfig> = {
   "10-90-acigi-ve-asi-adaletsizligi": {
     pubmed: "Pedrique neglected diseases Lancet Global Health OR 10/90 gap vaccine equity",
     whoIris: "neglected tropical diseases R&D gap TRIPS vaccine equity",
-    internetArchive: "Global Forum for Health Research 10/90 Report",
+    internetArchive: "Global Forum for Health Research",
   },
   "nadir-hastaliklar-yetim-ilac-paradoksu": {
     pubmed: "Farooq sickle cell cystic fibrosis funding JAMA Network Open OR Cleary NIH orphan drugs",
@@ -431,12 +431,12 @@ const CASE_ARCHIVE_QUERIES: Record<string, CaseArchiveQueryConfig> = {
     internetArchive: "Orphan Drug Act 1983 rare disease access",
   },
   "osmanli-karantina-ve-tahaffuzhaneler-1838": {
-    pubmed: "Ottoman quarantine plague cholera Meclis-i Tahaffuz",
+    pubmed: "Ottoman quarantine plague cholera",
     dergipark: { tr: "Osmanlı karantina tahaffuzhane Klazomen", en: "Ottoman quarantine lazaretto Urla" },
     salt: "karantina tahaffuzhane Urla Kamaran",
   },
   "britanya-hindistani-veba-kamplari-1897": {
-    pubmed: "Epidemic Diseases Act 1897 Bombay plague Haffkine Mulkowal",
+    pubmed: "Bombay plague 1897 Haffkine OR Epidemic Diseases Act 1897",
     wellcome: "Bombay plague 1897 hospital Haffkine",
     internetArchive: "Indian Plague Commission Report 1898",
   },
@@ -448,12 +448,12 @@ const CASE_ARCHIVE_QUERIES: Record<string, CaseArchiveQueryConfig> = {
   },
   "sovyet-cezalandirici-psikiyatrisi-1960": {
     pubmed: "19892821 OR (Soviet political abuse psychiatry sluggish schizophrenia)",
-    wellcome: "Soviet psychiatry Serbsky Bukovsky",
-    internetArchive: "Russia Political Hospitals Bloch Reddaway Declaration of Hawaii",
+    wellcome: "Soviet psychiatry",
+    internetArchive: "Soviet psychiatry political",
   },
   "turkiye-maden-asbest-ve-cevre-sagligi-1986": {
     pubmed: "32282287 OR (Turkey asbestos mesothelioma Dilovasi Soma mine)",
-    dergipark: { tr: "asbest mezotelyoma Soma maden Dilovası Çernobil", en: "Turkey asbestos mesothelioma coal mining occupational health" },
+    dergipark: { tr: "asbest mezotelyoma Soma maden Dilovası Çernobil", en: "Turkey asbestos mesothelioma" },
     tbmm: "Soma Maden Kazası",
   },
 };
@@ -579,7 +579,7 @@ export function getOpenArchiveLinks(
     if (q.wellcome) {
       portals.push({
         name: "Wellcome Collection",
-        url: `https://wellcomecollection.org/works?query=${encodeURIComponent(q.wellcome)}`,
+        url: `https://wellcomecollection.org/search/works?query=${encodeURIComponent(q.wellcome)}`,
         queryLabel: { tr: q.wellcome, en: q.wellcome },
         note: {
           tr: "Açık lisanslı tıp tarihi gravürleri, el yazmaları ve belgelerinde arama",

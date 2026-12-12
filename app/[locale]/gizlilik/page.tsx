@@ -261,7 +261,7 @@ export default async function GizlilikPage({
             <dd className="mt-1 text-sm font-medium text-[var(--ink)]">
               {locale === "tr"
                 ? kunye.proje_koordinasyonu
-                : "Dr. Eşref Bilge Uğurlu — Right to Health Activist"}
+                : "Dr. Eşref Bilge Uğurlu — Health Right Activist"}
             </dd>
           </div>
 

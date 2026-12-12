@@ -133,7 +133,7 @@
       "Racism and Colonialism"
     ],
     "ozet": "With the creation of the Quarantine Council (Meclis-i Tahaffuz) in 1838 and the 1840 Quarantine Regulation, the Ottoman state built permanent maritime lazarettos against plague and cholera. Complexes at Urla (Klazomenai), Sinop, Istanbul's Kavaklar, and Kamaran/El-Tor on the Red Sea curbed major outbreaks, yet geopolitical pressures on international sanitary boards placed disproportionate quarantine waiting periods, mandatory steam-disinfection of belongings, passage fees, and prolonged detention on impoverished Hajj pilgrims, displaced migrants, and maritime workers.",
-    "iktidar_faili_ve_mekanizma": "International sanitary council diplomacy combined with Ottoman quarantine governance imposing unequal isolation costs, luggage disinfection fees, and coercive detention on poor travelers and pilgrims.",
+    "iktidar_faili_ve_mekanizma": "International sanitary council diplomacy combined with Ottoman quarantine governance imposing unequal isolation costs, mandatory baggage steam-disinfection and passage fees, and coercive detention on poor travelers and pilgrims.",
     "silinen_isimler": [
       "Unnamed Hajj pilgrims and displaced families held for weeks inside Kamaran, El-Tor, and Klazomenai lazarettos",
       "Early Ottoman quarantine officers and physicians exposed without protective gear inside isolation pavilions"
@@ -294,8 +294,8 @@
         "tur": "Primary Archive",
         "referans": "Samuel A. Cartwright, 'Report on the Diseases and Physical Peculiarities of the Negro Race', New Orleans Medical and Surgical Journal (1851)",
         "kanit_notu": "Provides the primary 1851 medical report pathologizing resistance to enslavement as 'drapetomania.'",
-        "url": "https://archive.org/search?query=Cartwright+Diseases+and+Physical+Peculiarities+Negro+Race+1851",
-        "url_etiketi": "Internet Archive"
+        "url": "https://archive.org/details/neworleansmedica7185unse",
+        "url_etiketi": "Internet Archive (NOMSJ 1851)"
       },
       {
         "tur": "Academic Book",
@@ -385,7 +385,7 @@
         "tur": "Primary Archive",
         "referans": "Emanuel Timoni & Giacomo Pilarino (Philosophical Transactions, 1714–1716); Lady Mary Wortley Montagu, Turkish Embassy Letters (1717)",
         "kanit_notu": "Establishes early 18th-century Ottoman variolation practices as reported in Royal Society transactions and Montagu's letters.",
-        "url": "https://wellcomecollection.org/works?query=Emanuel+Timoni+Montagu+smallpox",
+        "url": "https://wellcomecollection.org/search/works?query=Emanuel+Timoni+Montagu+smallpox",
         "url_etiketi": "Wellcome Collection"
       }
     ]
@@ -416,8 +416,8 @@
         "tur": "Legislation / Transcript",
         "referans": "Government of India, The Epidemic Diseases Act, 1897 (Act No. III of 1897, Feb 4, 1897) & Indian Plague Commission Reports (1898–1901)",
         "kanit_notu": "Establishes statutory search, demolition, and detention powers under the 1897 Act alongside Plague Commission inquiries.",
-        "url": "https://archive.org/search?query=Indian+Plague+Commission+Epidemic+Diseases+Act+1897",
-        "url_etiketi": "Internet Archive"
+        "url": "https://archive.org/details/proceedings-of-the-indian-plague-commission_1898_1",
+        "url_etiketi": "Internet Archive (Plague Comm. 1898)"
       },
       {
         "tur": "Academic Book",
@@ -476,10 +476,10 @@
       },
       {
         "tur": "Primary Archive",
-        "referans": "Robert Koch-Institut Historical Archives (1906–1907 East Africa Sleeping Sickness Expedition); Wolfgang U. Eckart, Medizin und Kolonialimperialismus (1997)",
-        "kanit_notu": "Verifies high-dose Atoxyl optic toxicity in 1906–1907 East Africa sleeping sickness camps.",
-        "url": "https://www.rki.de/EN/Content/Institute/History/history_node.html",
-        "url_etiketi": "RKI History Archive"
+        "referans": "'Professor Koch on Sleeping Sickness', Br Med J, 1907 Jan 19; 1(2403): 152–153 (PMC2356542 / PMID: 20763029); Wolfgang U. Eckart, Medizin und Kolonialimperialismus (1997)",
+        "kanit_notu": "Verifies primary 1907 BMJ reporting (PMC2356542) and historical documentation on high-dose Atoxyl optic toxicity in 1906–1907 East Africa.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2356542/",
+        "url_etiketi": "PubMed Central (PMC2356542)"
       }
     ]
   },
@@ -620,7 +620,7 @@
       "Class Divide and Poverty",
       "Public Health Governance and Transparency"
     ],
-    "ozet": "To confront endemic malaria and trachoma devastating Anatolia's early Republican population, Health Minister Dr. Refik Saydam enacted Law No. 839 on Malaria Control in May 1926, rolling out free quinine, regional trachoma hospitals, and marsh-drainage campaigns. Alongside major public-health gains, rural villagers faced compulsory blood-smear screening and unpaid corvée labor obligations for swamp drainage. The 1933 University Reform (Law No. 2252) also brought émigré medical scholars fleeing Nazi Germany (many of Jewish heritage)—including Philipp Schwartz, Erich Frank, Julius Hirsch, and Rudolf Nissen—into Turkish medical faculties and hygiene institutes.",
+    "ozet": "To confront endemic malaria and trachoma devastating Anatolia's early Republican population, Health Minister Dr. Refik Saydam enacted Law No. 839 on Malaria Control in May 1926, rolling out free quinine, regional trachoma hospitals, and marsh-drainage campaigns. Alongside major public-health gains, rural villagers faced compulsory blood-smear screening and unpaid compulsory labor obligations for swamp drainage. The 1933 University Reform (Law No. 2252) also brought émigré medical scholars fleeing Nazi Germany (many of Jewish heritage)—including Philipp Schwartz, Erich Frank, Julius Hirsch, and Rudolf Nissen—into Turkish medical faculties and hygiene institutes.",
     "iktidar_faili_ve_mekanizma": "Top-down public-health mobilization pairing free clinic care and scientific infrastructure with compulsory rural examinations and uncompensated swamp-drainage labor levies.",
     "silinen_isimler": [
       "Rural agricultural workers and villagers conscripted into compulsory marsh-drainage labor in Çukurova and Aydın",
@@ -629,7 +629,7 @@
     "direnis_ve_karsi_bellek": "Dr. Refik Saydam, trachoma organizer Dr. Nuri Fehmi Ayberk, and post-1933 refugee scientists institutionalizing free community health services while local resistance against labor conscription pushed public health toward salaried civic clinics.",
     "bugunku_izi": "Successful historical eradication of endemic malaria and trachoma in Turkey alongside modern public-health standards prioritizing community-based outreach and rights safeguards over coercive labor mandates.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Early Republican anti-malaria and anti-trachoma campaigns saved lives and prevented mass blindness; historical critique focuses on unequal rural corvée labor and coercive enforcement methods.",
+    "belirsizlik_ve_sinir": "Early Republican anti-malaria and anti-trachoma campaigns saved lives and prevented mass blindness; historical critique focuses on unequal rural compulsory labor obligations and coercive enforcement methods.",
     "kaynaklar": [
       {
         "tur": "Legislation / Transcript",
@@ -1353,10 +1353,10 @@
       },
       {
         "tur": "Academic Book",
-        "referans": "Nusret H. Fişek, Halk Sağlığına Giriş (Hacettepe University – WHO Center, 1983); TTB Nusret Fişek Public Health Archive",
-        "kanit_notu": "Documents Nusret Fişek's public health model and the Muş regional socialization pilot.",
-        "url": "https://www.ttb.org.tr/eweb/fisek/",
-        "url_etiketi": "TTB Fişek Archive"
+        "referans": "Nusret H. Fişek, Halk Sağlığına Giriş (Hacettepe University – WHO Center, 1983)",
+        "kanit_notu": "Documents Nusret Fişek's public health model and the Muş regional socialization pilot in the open-access full text.",
+        "url": "https://archive.org/details/halk-sagligina-giris-nusret-fisek",
+        "url_etiketi": "Internet Archive (Halk Sağlığına Giriş)"
       }
     ]
   },
@@ -1546,12 +1546,12 @@
     "direnis_ve_karsi_bellek": "The Turkish Medical Association (TTB), pulmonologists and public-health researchers (Metintaş et al., Hamzaoğlu), and miners' unions producing independent exposure studies, winning Turkey's 2013 asbestos ban, launching the National Mesothelioma Control Plan, and defending scientific freedom.",
     "bugunku_izi": "The 2013 Occupational Asbestos Safety Regulation and the recognition that unrestricted publication of independent environmental and occupational health findings is essential to the right to health.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Long-term Black Sea cancer attribution after Chernobyl involves multifactorial epidemiology, whereas early radiation secrecy, Soma mine audit violations, asbestos mesothelioma mortality, and Dilovası proceedings are extensively documented.",
+    "belirsizlik_ve_sinir": "Long-term Black Sea cancer attribution after Chernobyl involves multifactorial epidemiology, whereas delayed and incomplete early radiation disclosure, Soma mine audit violations, asbestos mesothelioma mortality, and Dilovası proceedings are extensively documented.",
     "kaynaklar": [
       {
         "tur": "Legislation / Transcript",
-        "referans": "TBMM Soma Mine Disaster Parliamentary Inquiry Report (Dec 2014, Report No. 685) & Asbestos Health and Safety Regulation (Official Gazette No. 28539, Jan 25, 2013)",
-        "kanit_notu": "Verifies parliamentary findings on the 301 Soma fatalities and Turkey's 2013 occupational asbestos prohibitions.",
+        "referans": "TBMM Soma Mine Disaster Parliamentary Inquiry Report (Dec 2014, Report No. 685)",
+        "kanit_notu": "Verifies official parliamentary inquiry findings on occupational safety failures and the 301 Soma mine fatalities.",
         "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=Soma+Maden+Kazas%C4%B1",
         "url_etiketi": "TBMM Inquiry Report"
       },
@@ -1653,10 +1653,10 @@
       },
       {
         "tur": "Primary Archive",
-        "referans": "Stephen Hart & Keith Sobraske, Investigative Report Concerning the Medical Genetics Project at Havasupai (Prepared for the Arizona Board of Regents, 2003)",
-        "kanit_notu": "Substantiates primary investigative findings from the 2003 Hart & Sobraske report on flawed broad consent forms.",
-        "url": "https://archive.org/search?query=Havasupai+Hart+Sobraske+Investigative+Report+2003",
-        "url_etiketi": "Archive Report"
+        "referans": "Stephen Hart & Keith Sobraske, Investigative Report Concerning the Medical Genetics Project at Havasupai (Prepared for the Arizona Board of Regents, 2003); analyzed in Nanibaa' A. Garrison, Sci Technol Human Values 2013; 38(2): 201–223 (PMC5310710)",
+        "kanit_notu": "Substantiates primary findings from the 2003 Hart & Sobraske report via peer-reviewed full-text analysis on PubMed Central.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5310710/",
+        "url_etiketi": "PubMed Central (PMC5310710)"
       }
     ]
   },
@@ -1748,7 +1748,7 @@
         "tur": "Academic Book",
         "referans": "Ignaz Semmelweis, The Etiology, Concept, and Prophylaxis of Childbed Fever (1861 / Univ. of Wisconsin Press ed., 1983); CDC 'Hear Her' Campaign & Dr. Shalon Irving Archive",
         "kanit_notu": "Documents Semmelweis's Vienna hygiene rates (98.4 vs. 36.2) alongside Dr. Shalon Irving's maternal mortality record.",
-        "url": "https://wellcomecollection.org/works?query=Ignaz+Semmelweis+childbed+fever",
+        "url": "https://wellcomecollection.org/search/works?query=Ignaz+Semmelweis+childbed+fever",
         "url_etiketi": "Wellcome / Semmelweis"
       }
     ]

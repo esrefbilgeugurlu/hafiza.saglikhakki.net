@@ -9,7 +9,14 @@
     "destekledigi_iddia": "Demonstrates that from the earliest surviving statutory codes, medical liability and bodily integrity were explicitly stratified by legal status—free citizen versus enslaved person.",
     "acik_erisim_url": "https://collections.louvre.fr/en/ark:/53355/cl010174436",
     "acik_erisim_etiketi": "Musée du Louvre Collection Record (Sb 8)",
-    "bagli_vaka_id": "antik-cag-beden-hiyerarsisi"
+    "bagli_vaka_id": "antik-cag-beden-hiyerarsisi",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/hammurabi-sb8-louvre.jpg",
+      "alt": "Close-up photograph of the Code of Hammurabi basalt stele (Louvre Sb 8) showing its Akkadian cuneiform legal columns",
+      "sayfa_etiketi": "Louvre Sb 8 Stele · §§ 218–220 Cuneiform Columns",
+      "kaynak": "Musée du Louvre / Wikimedia Commons",
+      "lisans": "CC BY-SA 2.0"
+    }
   },
   {
     "id": "bursa-seriyye-1524",
@@ -31,9 +38,16 @@
     "belge_turu": "Act of Parliament",
     "ozgun_hukum_veya_ozet": "Enacted to curtail body-snatching, Section VII authorized executors and parish workhouse masters to hand over the bodies of impoverished individuals remaining unclaimed within 48 hours after death for anatomical dissection unless an explicit prior objection had been recorded.",
     "destekledigi_iddia": "Proves that non-consensual dissection was codified in law along class lines, transforming destitution in parish workhouses into a statutory source of medical cadavers.",
-    "acik_erisim_url": "https://wellcomecollection.org/works?query=Anatomy+Act+1832",
-    "acik_erisim_etiketi": "Wellcome Collection Archive Search",
-    "bagli_vaka_id": "ingiltere-anatomi-yasasi-1832"
+    "acik_erisim_url": "https://archive.org/details/b30475739",
+    "acik_erisim_etiketi": "Internet Archive / Wellcome 1832 Original Print",
+    "bagli_vaka_id": "ingiltere-anatomi-yasasi-1832",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/uk-anatomy-act-1832-p1.jpg",
+      "alt": "First printed page of the original 1832 UK Anatomy Act (2 & 3 Will. 4 c. 75), August 1, 1832",
+      "sayfa_etiketi": "1832 Original Parliamentary Print · Page 1",
+      "kaynak": "Wellcome Library / Internet Archive",
+      "lisans": "Public Domain"
+    }
   },
   {
     "id": "osmanli-asi-nizamnameleri-1885-1894",
@@ -43,9 +57,16 @@
     "belge_turu": "Public Health Statute",
     "ozgun_hukum_veya_ozet": "While the May 30, 1885 regulation comprised 9 initial articles establishing compulsory infant vaccination and free distribution, the comprehensive July 21, 1894 revision expanded the framework to 25 articles governing school-entry certificates, travel controls, exemptions, and revaccination inspection.",
     "destekledigi_iddia": "Documents the legislative progression from the narrower 9-article 1885 text to the comprehensive 25-article 1894 Ottoman smallpox immunization code.",
-    "acik_erisim_url": "https://dergipark.org.tr/en/search?q=Ottoman+smallpox+vaccination&section=articles",
-    "acik_erisim_etiketi": "DergiPark Medical History Articles",
-    "bagli_vaka_id": "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892"
+    "acik_erisim_url": "https://commons.wikimedia.org/wiki/File:D%C3%BCstur_-_Tertib_1,_c._6_-_Modern_Turkish.pdf",
+    "acik_erisim_etiketi": "Düstur First Series Vol. 6 Scan (p. 1486)",
+    "bagli_vaka_id": "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/dustur-asi-nizamnamesi-1894.jpg",
+      "alt": "Düstur First Series, Vol. 6 (1939 Ankara State Press edition), p. 1486: Regulation No. 376 on Smallpox Vaccination (July 21, 1894), Article 1",
+      "sayfa_etiketi": "Düstur I. Tertip Vol. 6 · Page 1486 (Article 1)",
+      "kaynak": "Prime Ministry Archives / Wikimedia Commons",
+      "lisans": "Public Domain"
+    }
   },
   {
     "id": "prusya-yonergesi-1900",
@@ -63,13 +84,20 @@
     "id": "tbmm-seydibesir-1921",
     "baslik": "TBMM Parliamentary Debates on Repatriated POWs & Sidi Bishr",
     "tarih": "May 28, 1921",
-    "arsiv_kunyesi": "TBMM Zabıt Ceridesi (Parliamentary Proceedings), Term I, Year 2, Vol. 10, pp. 324–335",
+    "arsiv_kunyesi": "TBMM Zabıt Ceridesi (Parliamentary Proceedings), Term I, Year 2, Vol. 10, Session 37, pp. 328–331 (esp. p. 329)",
     "belge_turu": "Parliamentary Transcript",
-    "ozgun_hukum_veya_ozet": "Parliamentary inquiries and Ministry of Health testimony addressing the medical condition of Ottoman prisoners returning from Egyptian camps, eye damage linked to infectious trachoma outbreaks, and harsh quarantine disinfection baths.",
+    "ozgun_hukum_veya_ozet": "May 28, 1921 parliamentary proceedings presenting Edirne deputies Mehmed Şeref and Faik Beys' May 27 motion regarding Ottoman prisoners returning from Egyptian camps, epidemic blindness, and harsh quarantine disinfection baths.",
     "destekledigi_iddia": "Grounds the archival distinction between later popular claims of deliberate mass blinding at Sidi Bishr and primary parliamentary documentation of epidemic eye disease and extreme disinfectant exposure.",
-    "acik_erisim_url": "https://acikerisim.tbmm.gov.tr/simple-search?query=Seydibesir",
-    "acik_erisim_etiketi": "Turkish Grand National Assembly Open Repository",
-    "bagli_vaka_id": "osmanli-savas-esirleri-seydibesir-1914"
+    "acik_erisim_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d01/c010/tbmm01010037.pdf",
+    "acik_erisim_etiketi": "Official TBMM Proceedings PDF (Session 37)",
+    "bagli_vaka_id": "osmanli-savas-esirleri-seydibesir-1914",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/tbmm-seydibesir-1921-p329.jpg",
+      "alt": "Turkish Grand National Assembly Proceedings (TBMM Zabıt Ceridesi), May 28, 1921, Vol. 10, Session 37, Page 329: motion on prisoners in Egypt",
+      "sayfa_etiketi": "TBMM Zabıt Ceridesi Vol. 10 · May 28, 1921 · Page 329",
+      "kaynak": "Grand National Assembly of Turkey Archives",
+      "lisans": "Public Domain"
+    }
   },
   {
     "id": "reich-richtlinien-1931",
@@ -93,7 +121,14 @@
     "destekledigi_iddia": "Documents how prosecutorial evidence from Ravensbrück and Nazi camp trials directly crystallized the foundational global standard of voluntary informed consent.",
     "acik_erisim_url": "https://nuremberg.law.harvard.edu/search?q=permissible+medical+experiments",
     "acik_erisim_etiketi": "Harvard Law School Nuremberg Trials Project",
-    "bagli_vaka_id": "ravensbruck-ve-birim-731"
+    "bagli_vaka_id": "ravensbruck-ve-birim-731",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/nuremberg-code-1947-p181.jpg",
+      "alt": "Trials of War Criminals Before the Nuernberg Military Tribunals Vol. II, Page 181: Permissible Medical Experiments (Nuremberg Code Article 1)",
+      "sayfa_etiketi": "NMT Official Print Vol. II · Page 181",
+      "kaynak": "U.S. GPO / Library of Congress",
+      "lisans": "Public Domain"
+    }
   },
   {
     "id": "kanun-224-sosyallestirme-1961",
@@ -105,7 +140,14 @@
     "destekledigi_iddia": "Substantiates Dr. Nusret Fişek's legal institutionalization of primary healthcare as an integrated civic right rather than market charity.",
     "acik_erisim_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=224&MevzuatTur=1&MevzuatTertip=4",
     "acik_erisim_etiketi": "Official Turkish Legislation Portal (Law No. 224)",
-    "bagli_vaka_id": "nusret-fisek-sagligin-sosyallestirilmesi-1961"
+    "bagli_vaka_id": "nusret-fisek-sagligin-sosyallestirilmesi-1961",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/kanun-224-rg-10705.jpg",
+      "alt": "Official Gazette of Turkey (Resmî Gazete) Issue 10705, Jan 12, 1961, Page 3076: Law No. 224 on the Socialization of Health Services, Article 1",
+      "sayfa_etiketi": "Official Gazette Issue 10705 · Jan 12, 1961 · Page 3076",
+      "kaynak": "Official Gazette of Turkey Archives",
+      "lisans": "Public Domain"
+    }
   },
   {
     "id": "belmont-raporu-1979",
@@ -117,7 +159,14 @@
     "destekledigi_iddia": "Demonstrates how federal inquiry into Tuskegee established modern IRB oversight and equitable participant-selection standards.",
     "acik_erisim_url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html",
     "acik_erisim_etiketi": "U.S. HHS OHRP Official Belmont Archive",
-    "bagli_vaka_id": "tuskegee-frengi-deneyi-1932"
+    "bagli_vaka_id": "tuskegee-frengi-deneyi-1932",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/belmont-report-1979-fr23192.jpg",
+      "alt": "Federal Register Vol. 44 No. 76, April 18, 1979, Page 23192: Official HEW publication of the Belmont Report",
+      "sayfa_etiketi": "44 Federal Register 23192 · April 18, 1979",
+      "kaynak": "U.S. GovInfo (Federal Register)",
+      "lisans": "Public Domain"
+    }
   },
   {
     "id": "kot-kumlama-genelgesi-2009",
@@ -139,8 +188,15 @@
     "belge_turu": "International Public Health Policy",
     "ozgun_hukum_veya_ozet": "Classifies physical or verbal mistreatment, non-consensual obstetric procedures, discriminatory neglect, and breaches of privacy during childbirth as human rights violations, calling on health systems globally to implement respectful maternity care accountability.",
     "destekledigi_iddia": "Confirms that obstetric violence is recognized in international public-health policy as a measurable structural rights violation rather than isolated bedside friction.",
-    "acik_erisim_url": "https://iris.who.int/discover?query=WHO%2FRHR%2F14.23",
-    "acik_erisim_etiketi": "WHO IRIS Official Document Repository",
-    "bagli_vaka_id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014"
+    "acik_erisim_url": "https://iris.who.int/handle/10665/134588",
+    "acik_erisim_etiketi": "WHO IRIS Official Document Record",
+    "bagli_vaka_id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/who-rhr-14-23-p1.jpg",
+      "alt": "World Health Organization statement WHO/RHR/14.23 page 1 on the prevention and elimination of disrespect and abuse during facility-based childbirth",
+      "sayfa_etiketi": "WHO/RHR/14.23 · Official Statement Page 1",
+      "kaynak": "World Health Organization IRIS",
+      "lisans": "CC BY-NC-SA 3.0 IGO"
+    }
   }
 ]

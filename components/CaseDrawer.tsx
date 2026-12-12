@@ -25,6 +25,7 @@ import {
 import { useCaseDrawer } from "./CaseDrawerContext";
 import { useImageLightbox } from "./ImageLightboxContext";
 import { CaseCitationAndPrintBar } from "./CaseCitationAndPrintBar";
+import { PrimaryDocFacsimileButton } from "./PrimaryDocFacsimileButton";
 import {
   classifySourceTier,
   formatMediaDateLabel,
@@ -772,6 +773,7 @@ export function CaseDrawer() {
                           <p className="leading-relaxed text-[var(--ink)]/90">
                             {doc.ozgun_hukum_veya_ozet}
                           </p>
+                          <PrimaryDocFacsimileButton doc={doc} locale={locale} compact />
                         </div>
                       ))}
                     </div>

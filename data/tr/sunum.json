@@ -42,7 +42,7 @@
       "sira": 2,
       "bolum_etiketi": "BÖLÜM I · GİRİŞ VE KAVRAMSAL ÇERÇEVE",
       "baslik": "Neden Tıbbın Hafızası ve Nasıl Bir Sergi?",
-      "alt_baslik": "Modern tıbbın meşruiyetini güçlendirmek değil, tarih boyunca kırılganlaştırılmış grupların hakikate erişimini güvenceye almak için kurulmuş dijital sergi.",
+      "alt_baslik": "Modern tıbbı reddetmek için değil; tarihsel hakikati, kurumsal hesap verebilirliği ve kırılganlaştırılmış gruplar için eşit tıbbi güvenceyi güçlendirmek üzere kurulmuş dijital sergi.",
       "tema": "acik",
       "vurgulu_metrikler": [
         "6 Ana Sergi Salonu",
@@ -99,7 +99,7 @@
         },
         {
           "baslik": "Küresel & Yerel Bütünlük",
-          "aciklama": "Türkiye/Osmanlı belgeleri (1524–2005) uluslararası literatürle (Hammurabi'den 2020 algoritmalarına) ayrıştırılmadan, aynı etik ölçütlerle incelenir."
+          "aciklama": "Türkiye/Osmanlı belgeleri (1524–2014) uluslararası literatürle (Hammurabi'den 2020 algoritmalarına) ayrıştırılmadan, aynı etik ölçütlerle incelenir."
         }
       ],
       "alt_not": "Adil Tıp ancak iki eksenin — rızasız müdahale ile veri/erişim yoksunluğunun — birlikte görülmesiyle inşa edilebilir.",
@@ -272,8 +272,8 @@
           "aciklama": "Hastaları tecrit ve damgalamadan arındıran Bakırköy Cüzzam Merkezi ve Cüzzamla Savaş Derneği modeli, toplum temelli rehabilitasyonu kanıtladı."
         },
         {
-          "baslik": "Çevre, Maden, Asbest ve Kot Taşlama Direnişleri",
-          "aciklama": "1986 Çernobil veri gizliliği, Dilovası kanser incelemesi baskısı (Onur Hamzaoğlu), Zonguldak/Soma (2014) işçi sağlığı ve 2005–2009 kot taşlama yasağı halk sağlığı savunusunun mihenk taşlarıdır."
+          "baslik": "Çevre Şeffaflığı, Maden, Asbest ve Kot Taşlama Direnişleri",
+          "aciklama": "1986 Çernobil sonrası veri şeffaflığı tartışmaları, Dilovası çevre sağlığı araştırmalarında bilim özgürlüğü davaları (Onur Hamzaoğlu), Zonguldak/Soma (2014) işçi sağlığı ve 2005–2009 kot taşlama yasağı halk sağlığı savunusunun mihenk taşlarıdır."
         }
       ],
       "alt_not": "Dr. Fatma Rezan, Dr. Suat Giz, Dr. Sabiha Süleyman, Dr. İffet Naim ve Dr. Fitnat Celal 1922 kuşağının parçasıydı.",
@@ -401,7 +401,7 @@
       "sira": 12,
       "bolum_etiketi": "BÖLÜM II · TARİHSEL İNCELEME",
       "baslik": "Üreme Hakları, Cihaz Güvenliği ve Genetik Biyobanka Etiği",
-      "alt_baslik": "Kadınların, göçmenlerin, yerli toplulukların ve çocukların bedenleri, pazar hızı ve araştırmacı mülkiyeti adına sıklıkla rıza dışı bırakıldı.",
+      "alt_baslik": "Kadınların, göçmenlerin, yerli toplulukların ve çocukların bedenleri, düzenleme boşlukları, hızlı ticarileşme ve belirsiz onam sınırları içinde sıklıkla korumasız bırakıldı.",
       "tema": "acik",
       "vurgulu_metrikler": [
         "HeLa (1951) · Enovid (1956)",
@@ -411,7 +411,7 @@
       "maddeler": [
         {
           "baslik": "HeLa Hücreleri ve Doğum Kontrol Hapı",
-          "aciklama": "Henrietta Lacks'in 1951'de alınan tümörü ailesinden habersiz ticarileşirken, 1956 Enovid (Porto Riko) denemelerinde düşük gelirli kadınlarda yan etki riskleri gizlendi."
+          "aciklama": "Henrietta Lacks'in 1951'de alınan tümörü ailesinden habersiz ticarileşirken, 1956 Enovid (Porto Riko) denemelerinde düşük gelirli kadınlarda yan etki riskleri yeterince açıklanmadı."
         },
         {
           "baslik": "Kelsey Direnişi, DES ve Dalkon Shield",
@@ -488,7 +488,7 @@
         },
         {
           "baslik": "Küresel 10/90 Araştırma Açığı",
-          "aciklama": "Ar-Ge bütçelerinin büyük bölümü kârlı kronik hastalıklara giderken yüksek yoksulluk hastalıkları ve aşı erişim eşitsizliği (COVID-19 dönemi dahil) derinleşti."
+          "aciklama": "Ar-Ge bütçelerinin büyük bölümü yüksek gelirli pazarlardaki kronik hastalıklara yönelirken yüksek yoksulluk hastalıkları ve aşı erişim eşitsizliği (COVID-19 dönemi dahil) derinleşti."
         },
         {
           "baslik": "Nadir Hastalıklar ve Yetim İlaç Paradoksu",
