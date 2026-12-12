@@ -93,6 +93,8 @@ function main() {
   const enCitations = en.vakalar.reduce((sum, v) => sum + v.kaynaklar.length, 0);
   assert.equal(trCitations, enCitations, "TR and EN total case citations must match");
   assert.equal(trCitations, 140, `Expected 140 case citations, got ${trCitations}`);
+  assert.equal(trCitations + tr.etik.length, 166, "TR master bibliography (case + milestone) must equal 166");
+  assert.equal(enCitations + en.etik.length, 166, "EN master bibliography (case + milestone) must equal 166");
 
   const trTiers = new Set(tr.vakalar.map((v) => v.kanit_seviyesi));
   const enTiers = new Set(en.vakalar.map((v) => v.kanit_seviyesi));
@@ -114,12 +116,12 @@ function main() {
   assert.equal(tr.sunum.slaytlar.length, 20, "TR deck must contain 20 slides");
   assert.equal(en.sunum.slaytlar.length, 20, "EN deck must contain 20 slides");
   assert.ok(
-    tr.sunum.slaytlar[19].vurgulu_metrikler.some((m) => m.includes("140")),
-    "TR Slide 20 must reflect 140 sources"
+    tr.sunum.slaytlar[19].vurgulu_metrikler.some((m) => m.includes("140") && m.includes("166")),
+    "TR Slide 20 must reflect both 140 case sources and 166 total bibliography entries"
   );
   assert.ok(
-    en.sunum.slaytlar[19].vurgulu_metrikler.some((m) => m.includes("140")),
-    "EN Slide 20 must reflect 140 sources"
+    en.sunum.slaytlar[19].vurgulu_metrikler.some((m) => m.includes("140") && m.includes("166")),
+    "EN Slide 20 must reflect both 140 case sources and 166 total bibliography entries"
   );
 
   if (CHECK_SITEMAP) {
@@ -134,6 +136,16 @@ function main() {
       const enLocs = (xml.match(/\/en\/atlas\//g) || []).length;
       assert.ok(trLocs >= 47, `Expected >= 47 TR case URLs in sitemap, got ${trLocs}`);
       assert.ok(enLocs >= 47, `Expected >= 47 EN case URLs in sitemap, got ${enLocs}`);
+      const lastmods = Array.from(xml.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)).map((m) => m[1]);
+      assert.ok(lastmods.length >= 112, `Expected >= 112 <lastmod> entries in sitemap, got ${lastmods.length}`);
+      for (const lm of lastmods) {
+        assert.ok(!Number.isNaN(Date.parse(lm)), `Invalid ISO <lastmod> timestamp: ${lm}`);
+      }
+      const distinctLastmods = new Set(lastmods);
+      assert.ok(
+        distinctLastmods.size >= 2,
+        `Expected >= 2 distinct <lastmod> timestamps across routes, got ${distinctLastmods.size}`
+      );
     } else {
       assert.ok(
         fs.existsSync(sitemapCandidates[1]),

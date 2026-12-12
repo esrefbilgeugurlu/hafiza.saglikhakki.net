@@ -108,7 +108,7 @@
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "Anatomy Act 1832 (2 & 3 Will. 4 c. 75), UK Parliament Archives",
-        "kanit_notu": "Sahipsiz kalan yoksul düşkünler evi (workhouse) sakinlerinin bedenlerinin diseksiyona devredilmesine izin veren yasa maddesini belgeler.",
+        "kanit_notu": "Section VII (hukuka uygun zilyetliğin ölenin itirazı veya yakınların talebi yoksa anatomik incelemeye izin vermesi) ve Section IX (ölümden sonra 48 saat bekleme, 24 saat önceden bildirim ve ölüm belgesi şartı) hükümlerini belgeler.",
         "url": "https://www.legislation.gov.uk/ukpga/Will4/2-3/75/contents",
         "url_etiketi": "UK Legislation"
       },
@@ -192,8 +192,8 @@
     "kaynaklar": [
       {
         "tur": "Akademik Kitap",
-        "referans": "Gülhan Balsoy, Kahraman Doktor İhtiyar Acuzeye Karşı: Geç Osmanlı Doğum Politikaları (Can Yayınları)",
-        "kanit_notu": "Geç Osmanlı doğumevleri, ebelerin ruhsatlandırılması ve kadın bedeni üzerindeki tıbbi otorite mücadelesini belgeler (Ch. 1: Besim Ömer and Writing the History of Midwifery and Childbirth ve Ch. 2: The Transformation of Midwifery).",
+        "referans": "Gülhan Balsoy, Kahraman Doktor İhtiyar Acuzeye Karşı: Geç Osmanlı Doğum Politikaları (Can Yayınları, 2015, ISBN 978-975-07-2637-8)",
+        "kanit_notu": "Geç Osmanlı doğumevleri, ebelerin ruhsatlandırılması ve kadın bedeni üzerindeki tıbbi otorite mücadelesini belgeler (Birinci Kısım: Besim Ömer ve Ebelik ve Doğum Tarihi Yazımı; İkinci Kısım: Ebeliğin Dönüşümü · İng. 2013: Ch. 1–2).",
         "url": "https://search.worldcat.org/search?q=Gulhan+Balsoy+Kahraman+Doktor+Ihtiyar+Acuzeye+Karsi",
         "url_etiketi": "WorldCat Kaydı"
       },
@@ -485,7 +485,7 @@
       {
         "tur": "Akademik Kitap",
         "referans": "Guillaume Lachenal, The Lomidine Files: The Untold Story of a Medical Disaster in Colonial Africa (Johns Hopkins University Press, 2017)",
-        "kanit_notu": "1948–1954 arası 10 milyonu aşkın Lomidine enjeksiyonunu, SGHMP köy yoklamalarını, Avrupalı vs. yerli onam asimetrisini ve Kasım 1954 Gribi (~300 enjeksiyon, ~30–32 ölüm) soruşturma arşivini Fransız ve Kamerun belgelerinden çözümler (Ch. 5: Lomidine, the Individual, and Race; Ch. 7: Yokadouma, Cameroon, November–December 1954; Ch. 9: The Misfires of the Imperial Machine ve Ch. 11: How the Drug Became Useless and Dangerous).",
+        "kanit_notu": "1948–1954 arası 10 milyonu aşkın Lomidine enjeksiyonunu, SGHMP köy yoklamalarını, Avrupalı vs. yerli onam asimetrisini ve Kasım 1954 Gribi (~300 enjeksiyon, ~30–32 ölüm) soruşturma arşivini Kamerun ve Fransız askeri sağlık belgelerinden (ANY [Archives nationales du Cameroun, Yaoundé], 3 AC 1871 — 15 Kasım 1954 tarihli 195/TO/RFN telgrafı ve müfettiş Christol soruşturma dosyası; IMTSSA B.108) çözümler (Ch. 5: Lomidine, the Individual, and Race [s. 78–97]; Ch. 7: Yokadouma, Cameroon, November–December 1954; Ch. 8: We Cried without Making a Palaver [s. 131–147]; Ch. 9: The Misfires of the Imperial Machine; Ch. 11: How the Drug Became Useless and Dangerous).",
         "url": "https://doi.org/10.1353/book.56358",
         "url_etiketi": "DOI"
       },

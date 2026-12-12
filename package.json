@@ -5,6 +5,7 @@
   "description": "Tıbbın Hafızası / Memory of Medicine — Bilingual Open-Access Digital Memory Archive (hafiza.saglikhakki.net)",
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/generate-sitemap-lastmod.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "tsc --noEmit"

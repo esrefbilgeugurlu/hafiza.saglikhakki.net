@@ -54,6 +54,15 @@ export function MethodologyView({
     [vakalar]
   );
 
+  const caseCitationCount = useMemo(
+    () => citations.filter((c) => c.sourceKind === "case").length,
+    [citations]
+  );
+  const milestoneCitationCount = useMemo(
+    () => citations.filter((c) => c.sourceKind === "milestone").length,
+    [citations]
+  );
+
   const sourceTypes = useMemo(
     () => Array.from(new Set(citations.map((c) => c.tur))).sort(),
     [citations]
@@ -285,13 +294,20 @@ export function MethodologyView({
       {/* Searchable Academic Bibliography */}
       <section className="space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center gap-2">
-            <BookOpen className="h-5 w-5 text-[var(--navy)]" aria-hidden="true" />
-            <h2 className="font-serif-display text-2xl font-semibold text-[var(--ink)]">
+          <div className="space-y-1">
+            <div className="flex items-center gap-2">
+              <BookOpen className="h-5 w-5 text-[var(--navy)]" aria-hidden="true" />
+              <h2 className="font-serif-display text-2xl font-semibold text-[var(--ink)]">
+                {locale === "tr"
+                  ? `Toplu Akademik Kaynakça (${citations.length} Kayıt)`
+                  : `Master Academic Bibliography (${citations.length} Entries)`}
+              </h2>
+            </div>
+            <p className="text-xs leading-relaxed text-[var(--ink-muted)]">
               {locale === "tr"
-                ? `Toplu Akademik Kaynakça (${citations.length} Kayıt)`
-                : `Master Academic Bibliography (${citations.length} Entries)`}
-            </h2>
+                ? `${vakalar.length} vaka dosyasında ${caseCitationCount} kaynak + ${milestoneCitationCount} etik dönüm noktası referansı (toplam ${citations.length} kayıt; ${primaryDocs.length} birincil belge seçkisi ayrıca yukarıda sunulur).`
+                : `${caseCitationCount} dossier sources across ${vakalar.length} cases + ${milestoneCitationCount} ethics milestone references (${citations.length} total entries; the ${primaryDocs.length} primary document records appear above).`}
+            </p>
           </div>
 
           <span className="font-mono-code text-xs text-[var(--ink-muted)]">
