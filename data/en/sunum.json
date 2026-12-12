@@ -10,8 +10,8 @@
       "alt_baslik": "47 documented case dossiers, 9 material objects, 28 shadow archive records (17 named figures + 11 silence frames), and 26 ethics milestones spanning Antiquity to 21st-century algorithms.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "47 Documented Case Dossiers",
-        "1900–2023 · 26 Ethics Milestones",
+        "47 Case Dossiers (Antiquity–Present)",
+        "26 Ethics Milestones (1900–2023)",
         "Bilingual TR & EN Open Archive"
       ],
       "maddeler": [
@@ -113,7 +113,7 @@
       "sira": 4,
       "bolum_etiketi": "PART I · INTRODUCTION & FRAMEWORK",
       "baslik": "Methodology, Evidence Tiers & Transparent Corrections",
-      "alt_baslik": "To prevent exaggeration and preserve scholarly rigor, every claim across all galleries passes a strict three-tier verification filter.",
+      "alt_baslik": "Every dossier is classified by its strongest available evidence tier—primary records, peer-reviewed scholarship, or institutional reports—with archival limits flagged explicitly.",
       "tema": "acik",
       "vurgulu_metrikler": [
         "Primary / Statute + Peer-Reviewed",
@@ -557,7 +557,7 @@
       "maddeler": [
         {
           "baslik": "1. Consent Is Never Merely a Signature",
-          "aciklama": "Agreement obtained under coercion, poverty, language barriers, or institutional captivity is void; genuine consent requires plain language and cost-free withdrawal."
+          "aciklama": "Consent obtained under poverty, language barriers, institutional dependency, or information asymmetry cannot be presumed voluntary; valid informed consent requires plain language, an opportunity to ask questions, freedom from undue influence, and cost-free withdrawal."
         },
         {
           "baslik": "2. Good Intentions Never Replace Oversight",
@@ -686,7 +686,7 @@
       "alt_baslik": "With gratitude to witnesses reclaimed from archival silence, clinicians who defended research ethics from within, scholars, and patient-rights advocates.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "47 Dossiers · 136 Sources · 26 Milestones",
+        "47 Dossiers · 137 Sources · 26 Milestones",
         "CC BY-NC-SA 4.0 Open License",
         "Bilingual TR & EN Exhibition"
       ],

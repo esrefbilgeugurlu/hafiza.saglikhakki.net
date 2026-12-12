@@ -109,14 +109,14 @@ export function SiteHeader({
       </div>
 
       {/* Row 1: Uncrowded Editorial Masthead */}
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-2.5 px-3.5 py-2.5 sm:px-6 sm:py-3">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-1.5 px-2.5 py-2 min-[420px]:gap-2.5 min-[420px]:px-3.5 min-[420px]:py-2.5 sm:px-6 sm:py-3">
         <Link
           href={`/${locale}`}
-          className="group flex shrink-0 items-center gap-3 sm:gap-3.5 focus:outline-none"
+          className="group flex min-w-0 shrink items-center gap-2 min-[420px]:gap-3 sm:shrink-0 sm:gap-3.5 focus:outline-none"
         >
-          <BrandMark className="h-11 w-11 shrink-0 transition-transform group-hover:scale-[1.03] sm:h-14 sm:w-14" />
-          <div className="leading-none">
-            <span className="block whitespace-nowrap font-serif-display text-[15px] font-semibold leading-tight tracking-tight text-[var(--ink)] min-[400px]:text-[17px] sm:text-xl">
+          <BrandMark className="h-9 w-9 shrink-0 transition-transform group-hover:scale-[1.03] min-[420px]:h-11 min-[420px]:w-11 sm:h-14 sm:w-14" />
+          <div className="min-w-0 leading-none">
+            <span className="block truncate whitespace-nowrap font-serif-display text-[13.5px] font-semibold leading-tight tracking-tight text-[var(--ink)] min-[380px]:text-[14.5px] min-[420px]:text-[17px] sm:text-xl">
               {projectTitle}
             </span>
             <span className="hidden font-mono-code text-[10px] uppercase tracking-wider text-[var(--ink-muted)] sm:block">
@@ -128,13 +128,13 @@ export function SiteHeader({
         </Link>
 
         {/* Right Controls */}
-        <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+        <div className="flex shrink-0 items-center gap-1 min-[420px]:gap-1.5 sm:gap-2">
           <button
             type="button"
             onClick={() => setSearchOpen(true)}
             aria-label={locale === "tr" ? "Arşivde ara" : "Search archive"}
             title={locale === "tr" ? "Arşivde ara (⌘K / Ctrl+K)" : "Search archive (⌘K / Ctrl+K)"}
-            className="inline-flex h-8 shrink-0 items-center justify-center gap-1.5 rounded border border-[var(--border)] bg-[var(--surface)] px-2 text-xs font-medium text-[var(--ink-muted)] transition-colors hover:border-[var(--navy)] hover:text-[var(--ink)] focus:outline-none focus:ring-2 focus:ring-[var(--navy)] sm:px-2.5"
+            className="inline-flex h-8 w-8 shrink-0 items-center justify-center gap-1.5 rounded border border-[var(--border)] bg-[var(--surface)] px-0 text-xs font-medium text-[var(--ink-muted)] transition-colors hover:border-[var(--navy)] hover:text-[var(--ink)] focus:outline-none focus:ring-2 focus:ring-[var(--navy)] sm:w-auto sm:px-2.5"
           >
             <Search className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
             <span className="hidden sm:inline">
@@ -158,7 +158,7 @@ export function SiteHeader({
 
           <Suspense
             fallback={
-              <span className="inline-flex h-8 items-center rounded border border-[var(--border)] px-2.5 font-mono-code text-xs">
+              <span className="inline-flex h-8 items-center rounded border border-[var(--border)] px-2 font-mono-code text-[11px] min-[420px]:px-2.5 min-[420px]:text-xs">
                 {locale === "tr" ? "TR | EN" : "EN | TR"}
               </span>
             }
@@ -185,14 +185,14 @@ export function SiteHeader({
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-expanded={mobileOpen}
             aria-label={locale === "tr" ? "Menüyü aç/kapat" : "Toggle menu"}
-            className="inline-flex h-8 shrink-0 items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--surface)] px-2 text-xs font-medium text-[var(--ink)] transition-colors hover:border-[var(--navy)] sm:px-2.5 lg:hidden"
+            className="inline-flex h-8 shrink-0 items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--surface)] px-1.5 text-xs font-medium text-[var(--ink)] transition-colors hover:border-[var(--navy)] min-[420px]:px-2 sm:px-2.5 lg:hidden"
           >
             {mobileOpen ? (
               <X className="h-4 w-4" aria-hidden="true" />
             ) : (
               <Menu className="h-4 w-4" aria-hidden="true" />
             )}
-            <span className="hidden min-[400px]:inline">
+            <span className="hidden min-[440px]:inline">
               {locale === "tr" ? "Menü" : "Menu"}
             </span>
           </button>

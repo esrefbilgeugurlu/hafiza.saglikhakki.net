@@ -10,7 +10,7 @@
     {
       "baslik": "Veri ve Temsil Dışlanması (Kapsayıcı Araştırmalarda Yok Sayılma)",
       "aciklama": "Aynı grupların —özellikle kadınların, yaşlıların ve Avrupa dışı nüfusların— ilaç dozajını, tanı cihazlarını ve yapay zekâ modellerini belirleyen standart klinik çalışmalara ve ders kitaplarına yeterince dahil edilmemesi.",
-      "tarihsel_ornek": "1977–1993 arası kadınların erken faz denemelerden dışlanması (Zolpidem), GWAS verilerinde yüzde 78 Avrupa ağırlığı, nabız oksimetresi sapmaları, doğum sonrası dinlenmeyen belirtiler ve kayıt dışı işçi hastalıkları.",
+      "tarihsel_ornek": "1977–1993 arası kadınların erken faz denemelerden dışlanması (Zolpidem), Sirugo, Williams ve Tishkoff'un 2019 tarihli Cell incelemesinde belgelendiği üzere GWAS verilerinde yaklaşık yüzde 78 Avrupa kökenli ağırlığı, nabız oksimetresi sapmaları, doğum sonrası dinlenmeyen belirtiler ve kayıt dışı işçi hastalıkları.",
       "guncel_cozum_ilkesi": "Klinik araştırmalarda zorunlu çeşitlilik eylem planları (FDORA 2022), kapsayıcı tıp eğitimi (Mind the Gap) ve ırk/cinsiyet önyargısından arındırılmış cihaz ve algoritma denetimi."
     }
   ],

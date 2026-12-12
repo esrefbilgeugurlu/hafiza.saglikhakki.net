@@ -94,7 +94,7 @@
     "eksenler": [
       "Sınıf Ayrımı ve Yoksulluk"
     ],
-    "ozet": "Tıp fakültelerinin artan kadavra ihtiyacını karşılamak ve mezar hırsızlığını önlemek gerekçesiyle çıkarılan 1832 Anatomi Yasası, düşkünler evlerinde ve hastanelerde ölen, cenazesini kaldıracak parası veya yakını olmayan yoksulların bedenlerini doğrudan anatomi okullarına devretti. Daha önce yalnızca idam edilen katillere uygulanan zorunlu diseksiyon, fiilen yoksulluğun cezasına dönüştü.",
+    "ozet": "Tıp fakültelerinin artan kadavra ihtiyacını karşılamak ve mezar hırsızlığını önlemek gerekçesiyle çıkarılan 1832 Anatomi Yasası, belirli koşullarda yakınlarınca sahiplenilmeyen veya cenaze masrafı karşılanamayan düşkünler evi ve hastane sakinlerinin bedenlerinin yetkili anatomi okullarına teslim edilmesine yasal izin verdi. Bu düzenleme, cenazesini kaldıracak ekonomik gücü bulunmayan yoksulları diseksiyon sistemine karşı savunmasız bıraktı.",
     "iktidar_faili_ve_mekanizma": "Britanya Parlamentosu yasama gücü ve anatomi eğitimi piyasası; yoksulun ölümü üzerindeki bedensel mülkiyetin devletçe kaldırılması.",
     "silinen_isimler": [
       "19. yüzyıl düşkünler evlerinde ölen binlerce sahipsiz yoksul"
@@ -424,7 +424,7 @@
     "direnis_ve_karsi_bellek": "Hint basınının (Kesari ve Bal Gangadhar Tilak) sömürgeci karantina zorbalığını ifşa etmesi, zorunlu muayenelere karşı kitlesel grev ve mahalle dayanışması; Ronald Ross ve Lister Enstitüsü dâhil bilim insanlarının Mulkowal soruşturmasındaki savunması ve sonrasında hem saha aşılama tekniklerinin hem laboratuvar kalite standartlarının sıkılaştırılması.",
     "bugunku_izi": "1897 tarihli kolonyal Salgın Hastalıklar Yasası'nın Güney Asya hukuk sistemlerinde bıraktığı tartışmalı olağanüstü hâl mirası ve salgın müdahalelerinde halkın güvenini kazanan rıza odaklı şeffaf denetim yaklaşımlarının önemi.",
     "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
-    "belirsizlik_ve_sinir": "1902 Mulkowal olayında (şişe 53N) sömürge soruşturması ilk aşamada Waldemar Haffkine'i ve Bombay laboratuvarındaki hazırlama sürecini sorumlu tutarak Haffkine'i görevden aldı. Ancak Ronald Ross ve Lister Enstitüsü dâhil bağımsız bilim insanlarının incelemeleri kontaminasyonun saha uygulamasında (şişe açılırken kullanılan aletin yere düşüp yeterince sterilize edilmeden yeniden kullanılması olasılığı) meydana gelmiş olabileceğini ortaya koydu ve Haffkine 1907'de resmen aklandı. Bu nedenle laboratuvar sterilitesi ile saha kontaminasyonu tartışması kesinleşmiş bir üretim hatasına indirgenemez.",
+    "belirsizlik_ve_sinir": "1902 Mulkowal olayında (şişe 53N) yaşanan 19 ölüm verisi 1903 soruşturma kayıtları ile Eli Chernin (1991, PMID: 2056169) ve Pratik Chakrabarti (2012) çalışmalarına dayanır. İlk sömürge soruşturması Waldemar Haffkine'i ve Bombay laboratuvarındaki hazırlama sürecini sorumlu tutarak Haffkine'i görevden aldı; ancak Ronald Ross ve Lister Enstitüsü dâhil bağımsız bilim insanlarının incelemeleri kontaminasyonun saha uygulamasında (şişe açılırken kullanılan aletin yere düşüp yeterince sterilize edilmeden yeniden kullanılması olasılığı) meydana gelmiş olabileceğini ortaya koydu ve Haffkine 1907'de resmen aklandı. Bu nedenle laboratuvar sterilitesi ile saha kontaminasyonu tartışması kesinleşmiş bir üretim hatasına indirgenemez.",
     "kaynaklar": [
       {
         "tur": "Mevzuat / Tutanak",
@@ -468,7 +468,7 @@
       "Savaş Esirleri ve Devlet Şiddeti",
       "Ar-Ge, Fikri Mülkiyet ve Küresel Erişim"
     ],
-    "ozet": "Afrika uyku hastalığı (tripanosomiyazis) salgınları sırasında sömürge tıbbı yerel halklar üzerinde zorunlu ve yüksek riskli kitlesel müdahaleler yürüttü. 1906–1907'de Nobel ödüllü bakteriyolog Robert Koch, Alman Doğu Afrikası'ndaki (Victoria Gölü Sese Adaları) kamplarda arsenik türevi Atoxyl'ün yüksek dozlarını uyguladı; tedavi pek çok hastada kalıcı optik sinir hasarı ve körlüğe yol açtı. İkinci Dünya Savaşı sonrasında (1948–1954) Fransız Ekvator Afrikası, Fransız Kamerunu ve Belçika Kongosu başta olmak üzere sömürge bölgelerinde yürütülen ve Fransız sömürge sağlık servisinin (SGHMP) mobil ekiplerince sahada 'lomidinasyon' (altı ayda bir zorunlu toplu koruyucu pentamidin/Lomidine enjeksiyonu seferberliği) diye anılan kampanyalarda toplam 10 milyonu aşkın enjeksiyon yapıldı; Fransız ve Kamerun sıhhiye arşivlerinin gösterdiği üzere Avrupalı personel ve yurttaşlardan gönüllü onay alınırken sömürge tebaasına köy yoklamalarıyla zorunlu enjeksiyon uygulandı. Kasım 1954'te doğu Kamerun'daki Yokadouma alt bölgesine bağlı Gribi köyünde yaklaşık 300 köylüye yapılan kontamine enjeksiyonlar yüzlerce ağır nekroz vakasına ve sömürge soruşturma dosyalarına göre yaklaşık 30–32 gazlı kangren ölümüne yol açtı.",
+    "ozet": "Afrika uyku hastalığı (tripanosomiyazis) salgınları sırasında sömürge tıbbı yerel halklar üzerinde zorunlu ve yüksek riskli kitlesel müdahaleler yürüttü. [Atoxyl · 1906–1907]: Nobel ödüllü bakteriyolog Robert Koch, Alman Doğu Afrikası'ndaki (Victoria Gölü Sese Adaları) kamplarda arsenik türevi Atoxyl'ün yüksek dozlarını uyguladı; tedavi pek çok hastada kalıcı optik sinir hasarı ve körlüğe yol açtı. [Lomidine · 1948–1954]: İkinci Dünya Savaşı sonrasında Fransız Ekvator Afrikası, Fransız Kamerunu ve Belçika Kongosu başta olmak üzere sömürge bölgelerinde yürütülen ve Fransız sömürge sağlık servisinin (SGHMP) mobil ekiplerince sahada 'lomidinasyon' (altı ayda bir zorunlu toplu koruyucu pentamidin/Lomidine enjeksiyonu seferberliği) diye anılan kampanyalarda toplam 10 milyonu aşkın enjeksiyon yapıldı; Fransız ve Kamerun sıhhiye arşivlerinin gösterdiği üzere Avrupalı personel ve yurttaşlardan gönüllü onay alınırken sömürge tebaasına köy yoklamalarıyla zorunlu enjeksiyon uygulandı. Kasım 1954'te doğu Kamerun'daki Yokadouma alt bölgesine bağlı Gribi köyünde yaklaşık 300 köylüye yapılan kontamine enjeksiyonlar yüzlerce ağır nekroz vakasına ve sömürge soruşturma dosyalarına göre yaklaşık 30–32 gazlı kangren ölümüne yol açtı.",
     "iktidar_faili_ve_mekanizma": "Alman ve Fransız sömürge yönetimlerinin askeri-tıbbi seferberlik ekipleri; sömürge tebaası için aydınlatılmış onamı yok sayan zorunlu kamp karantinaları ve toplu enjeksiyon rejimleri.",
     "silinen_isimler": [
       "Victoria Gölü Sese Adaları kamplarında Atoxyl nedeniyle görme yetisini kaybeden Doğu Afrikalı hastalar",
@@ -479,7 +479,7 @@
     "direnis_ve_karsi_bellek": "Orta Afrikalı toplulukların mobil sağlık ekiplerinin geldiği günlerde ormanlara çekilerek ve köyleri boşaltarak zorunlu enjeksiyonlara karşı pasif direniş örgütlemesi; 21. yüzyılda Robert Koch Enstitüsü dahil bilim kurumlarının kendi sömürgeci araştırma geçmişleriyle yüzleşmesi.",
     "bugunku_izi": "Uluslararası salgın müdahalelerinde yerel topluluk rızası, sömürge döneminden miras kalan tıbbi güvensizliğin nedenleri (Lowes ve Montero'nun ampirik çalışmaları) ve küresel sağlıkta tepeden inmeci 'tek kurşun' teknolojizmine karşı eşit ortaklık ilkesi.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
-    "belirsizlik_ve_sinir": "İddia–kaynak eşleştirmesi açısından dört katman birbirinden ayrılır: (1) 1948–1954 arasında Fransız Ekvator Afrikası, Kamerun ve Belçika Kongosu'nda yürütülen 10 milyonu aşkın koruyucu pentamidin/Lomidine enjeksiyonunun nicel kapsamı Guillaume Lachenal (2017) ile Lowes & Montero (2021, s. 1284–1314) çalışmalarına dayanır. (2) Zorunlu köy yoklamaları özellikle Kamerun ve Fransız Ekvator Afrikası kırsalında SGHMP mobil ekipleri eliyle yürütülmüştür. (3) Avrupalı yurttaşlara gönüllülük, sömürge tebaasına ise zorunluluk uygulanmasındaki yazılı onam asimetrisi Fransız ve Kamerun sömürge sıhhiye arşivleri üzerinden Lachenal (2017) tarafından belgelenmiştir. (4) Kasım 1954 Gribi (Yokadouma) olayındaki ~300 enjeksiyon, yüzlerce nekroz ve ~30–32 gazlı kangren ölümü Lachenal'in aktardığı sömürge soruşturma dosyalarından alınmıştır; yetkililer kontaminasyon dışındaki genel toksisite ve etkinlik şüphelerine rağmen kampanyayı yıllarca sürdürmüştür.",
+    "belirsizlik_ve_sinir": "İddia–kaynak eşleştirmesi açısından dört katman birbirinden ayrılır: (1) 1948–1954 arasında Fransız Ekvator Afrikası, Kamerun ve Belçika Kongosu'nda yürütülen 10 milyonu aşkın koruyucu pentamidin/Lomidine enjeksiyonunun nicel kapsamı Guillaume Lachenal (2017) ile Lowes & Montero (2021, s. 1284–1314) çalışmalarına dayanır. (2) Zorunlu köy yoklamaları özellikle Kamerun ve Fransız Ekvator Afrikası kırsalında SGHMP mobil ekipleri eliyle yürütülmüştür. (3) Avrupalı yurttaşlara gönüllülük, sömürge tebaasına ise zorunluluk uygulanmasındaki yazılı onam asimetrisi Fransız ve Kamerun sömürge sıhhiye arşivleri üzerinden Lachenal (2017) tarafından belgelenmiştir. (4) Kasım 1954 Gribi (Yokadouma) olayındaki ~300 enjeksiyon, yüzlerce nekroz ve ~30–32 gazlı kangren ölümü Lachenal'in aktardığı sömürge soruşturma dosyalarından alınmıştır; yetkililer kontaminasyon dışındaki genel toksisite ve etkinlik şüphelerine rağmen kampanyayı yıllarca sürdürmüştür. Kanıt katmanı ayrımı: Kaynakçadaki 1907 tarihli British Medical Journal kaydı (PMC2356542) yalnızca 1906–1907 Doğu Afrika Atoxyl seferine ait dönemsel birincil yayındır. 1948–1954 Lomidine kampanyaları ve Kasım 1954 Gribi soruşturmasının birincil Fransız/Kamerun sömürge arşiv belgeleri ise doğrudan burada değil, Guillaume Lachenal'in (2017) arşiv temelli akademik monografisi ve Lowes & Montero'nun (2021) hakemli çalışması üzerinden aktarılmaktadır.",
     "kaynaklar": [
       {
         "tur": "Akademik Kitap",
@@ -498,7 +498,7 @@
       {
         "tur": "Birincil Arşiv",
         "referans": "'Professor Koch on Sleeping Sickness', Br Med J, 1907 Jan 19; 1(2403): 152–153 (PMC2356542 / PMID: 20763029); Wolfgang U. Eckart, Medizin und Kolonialimperialismus: Deutschland 1884-1945 (1997)",
-        "kanit_notu": "1906–1907 Doğu Afrika seferinde yüksek doz Atoxyl uygulamasına dair birincil BMJ kaydını (PMC2356542) ve sömürge tıbbı tarih yazımını doğrular.",
+        "kanit_notu": "Yalnızca 1906–1907 Doğu Afrika Atoxyl seferindeki yüksek doz uygulamanın birincil BMJ kaydını (PMC2356542) doğrular; 1948–1954 Lomidine kampanyalarının birincil belgesi değildir (Lomidine arşiv verisi Lachenal 2017 üzerinden aktarılır).",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2356542/",
         "url_etiketi": "PubMed Central (PMC2356542)"
       }
@@ -1810,10 +1810,17 @@
       },
       {
         "tur": "Mevzuat / Tutanak",
-        "referans": "T.C. Sağlık Bakanlığı 27.03.2009 tarihli 2009/24 sayılı Kot Kumlama Yasağı Genelgesi; 6111 sayılı Kanun (25.02.2011, RG 27857) ile 2022 sayılı Kanun Geçici Madde 2",
-        "kanit_notu": "2009/24 sayılı kot kumlama yasağını ve sigortasız hastalara 2011'de maluliyet aylığı bağlayan 6111 sayılı Kanun'u belgeler.",
+        "referans": "T.C. Sağlık Bakanlığı 27.03.2009 tarihli 2009/24 sayılı Kot Kumlama Yasağı Genelgesi",
+        "kanit_notu": "Dünyada ilk kez tekstil işyerlerinde silika kumuyla kot taşlamayı yasaklayan 27.03.2009 tarihli 2009/24 sayılı Bakanlık genelgesini ve TBMM arşiv kayıtlarını belgeler.",
+        "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=kot%20kumlama%20silikozis",
+        "url_etiketi": "TBMM Arşivi (2009/24)"
+      },
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "6111 Sayılı Kanun (25.02.2011, RG 27857) ile 2022 Sayılı Kanun Geçici Madde 2",
+        "kanit_notu": "Sosyal güvencesi bulunmayan silikozis hastalarına maluliyet aylığı ve sağlık hizmeti hakkı tanıyan 25.02.2011 tarihli 6111 sayılı Kanun hükmünü doğrular.",
         "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6111&MevzuatTur=1&MevzuatTertip=5",
-        "url_etiketi": "Resmî Mevzuat"
+        "url_etiketi": "Resmî Mevzuat (6111)"
       },
       {
         "tur": "Akademik Kitap",
@@ -1836,7 +1843,7 @@
       "Irkçılık ve Sömürgecilik",
       "Sınıf Ayrımı ve Yoksulluk"
     ],
-    "ozet": "Doğumun hastaneleştiği 1847 Viyana Genel Hastanesi'nde Ignaz Semmelweis, hekimlerin çalıştığı birinci klinikte lohusa hummasına bağlı anne ölüm oranının (1000 doğumda 98,4), ebelerin çalıştığı ikinci kliniğin (1000 doğumda 36,2) yaklaşık üç katı olduğunu gözlemledi; Mayıs 1847'de kireç klorürle el temizliğini başlattıktan sonra ölüm oranının belirgin biçimde düşmesi el yoluyla bulaşan enfeksiyonlara dair güçlü bir klinik kanıt oluşturduysa da tıp otoritesi tarafından dışlandı. İki yüzyıl sonra bile kadınların doğum sırasında ve sonrasında acı ve belirti bildirimlerinin küçümsenmesi sürmektedir. DSÖ 2014 bildirgesi doğum bakımındaki saygısızlığı küresel bir insan hakları sorunu ilan etti; 2019 CDC MMWR raporu ise ABD'de siyah ve yerli kadınların gebeliğe bağlı ölüm oranlarının beyaz kadınlardan 3,2 ve 2,3 kat yüksek olduğunu belgeledi (Dr. Shalon Irving'in 2017'deki önlenebilir ölümü bu eşitsizliğin sembolü oldu).",
+    "ozet": "Doğumun hastaneleştiği 1847 Viyana Genel Hastanesi'nde Ignaz Semmelweis, hekimlerin çalıştığı birinci klinikte lohusa hummasına bağlı anne ölüm oranının (1861 tarihli eserinde aktardığı müdahale öncesi 1841–1846 altı yıllık ortalama verisine göre 1000 doğumda 98,4), ebelerin çalıştığı ikinci kliniğin (1000 doğumda 36,2) yaklaşık üç katı olduğunu gözlemledi; Mayıs 1847'de kireç klorürle el temizliğini başlattıktan sonra ölüm oranının belirgin biçimde düşmesi el yoluyla bulaşan enfeksiyonlara dair güçlü bir klinik kanıt oluşturduysa da tıp otoritesi tarafından dışlandı. İki yüzyıl sonra bile kadınların doğum sırasında ve sonrasında acı ve belirti bildirimlerinin küçümsenmesi sürmektedir. DSÖ 2014 bildirgesi doğum bakımındaki saygısızlığı küresel bir insan hakları sorunu ilan etti; 2019 CDC MMWR raporu ise ABD'de siyah ve yerli kadınların gebeliğe bağlı ölüm oranlarının beyaz kadınlardan 3,2 ve 2,3 kat yüksek olduğunu belgeledi (Dr. Shalon Irving'in 2017'deki önlenebilir ölümü bu eşitsizliğin sembolü oldu).",
     "iktidar_faili_ve_mekanizma": "Kurumsal doğum kliniklerinde hiyerarşik hekim-hasta iletişimi, rızasız müdahaleler ve siyah, yerli veya yoksul kadınların doğum sonrası uyarı belirtilerini 'abartı' olarak geçiştiren klinik önyargılar.",
     "silinen_isimler": [
       "1847 Viyana Genel Hastanesi Birinci Kliniği'nde önlenebilir lohusa hummasıyla ölen yoksul anneler",
@@ -1846,7 +1853,7 @@
     "direnis_ve_karsi_bellek": "Semmelweis'in el hijyeni gözlemiyle başlattığı kurumsal mücadele; Latin Amerika'da 'obstetrik şiddet' kavramının yasalara girmesi; Wanda Irving'in kurduğu 'Dr. Shalon's Maternal Action Project' ve DSÖ'nün 2014 'Saygılı Anne Bakımı' bildirgesi.",
     "bugunku_izi": "Modern obstetrik ve jinekolojide klinik güvenliği saygılı dinleme, aydınlatılmış onam, doğum sonrası uyarı işaretlerinin ciddiyetle izlenmesi (CDC 'Hear Her' kampanyası) ve ırksal/sınıfsal eşitlikle birleştirme gerekliliği.",
     "kanit_seviyesi": "Hakemli Güncel Bilimsel Makale",
-    "belirsizlik_ve_sinir": "Hastane temelli doğum bakımı anne ve bebek ölümlerini tarih boyunca dramatik biçimde azaltmıştır; ancak Semmelweis'in 1847 Viyana verileri ve 2019 CDC bulguları teknik kapasitenin tek başına yetmediğini, saygılı dinleme ve eşit bakım kalitesinin ayrılmaz olduğunu gösterir.",
+    "belirsizlik_ve_sinir": "Hastane temelli doğum bakımı anne ve bebek ölümlerini tarih boyunca dramatik biçimde azaltmıştır; ancak Semmelweis'in Viyana verileri (1841–1846 altı yıllık ortalama) ve 2019 CDC bulguları teknik kapasitenin tek başına yetmediğini, saygılı dinleme ve eşit bakım kalitesinin ayrılmaz olduğunu gösterir. 1847 Viyana gözlemi ile 2014–2019 dönemindeki anne ölümü eşitsizliği arasında doğrudan bir nedensellik bağı değil, klinik kanıtın ve kadınların bildirimlerinin kurumsal otoritece göz ardı edilmesine ilişkin tarihsel bir paralellik kurulmaktadır.",
     "kaynaklar": [
       {
         "tur": "Mevzuat / Tutanak",
@@ -1883,7 +1890,7 @@
       "Irkçılık ve Sömürgecilik",
       "Güncel Teknoloji ve Veri Önyargısı"
     ],
-    "ozet": "Modern tıbbın referans bedeni uzun yıllar ağırlıklı olarak Batılı, açık tenli erkek fizyolojisi olarak kuruldu. 1977'de doğurganlık çağındaki kadınların erken faz denemelerden dışlanmasının ardından pek çok ilaç erkek metabolizmasına göre dozlandı; FDA 2013'te uyku ilacı Zolpidem'in kadın dozunu yarıya indirdi ve 2020'deki bir inceleme 86 onaylı ilaçta belirgin cinsiyet kaynaklı farmakokinetik farklar saptadı. Küresel genetik araştırmalarda (GWAS) katılımcıların yaklaşık yüzde 78'inin Avrupa kökenli olması ve böbrek (eGFR) ile akciğer (spirometri) testlerindeki ırk düzeltme katsayıları, tanı ve tedavide yapısal eşitsizlikler üretti.",
+    "ozet": "Modern tıbbın referans bedeni uzun yıllar ağırlıklı olarak Batılı, açık tenli erkek fizyolojisi olarak kuruldu. 1977'de doğurganlık çağındaki kadınların erken faz denemelerden dışlanmasının ardından pek çok ilaç erkek metabolizmasına göre dozlandı; FDA 2013'te uyku ilacı Zolpidem'in kadın dozunu yarıya indirdi ve 2020'deki bir inceleme 86 onaylı ilaçta belirgin cinsiyet kaynaklı farmakokinetik farklar saptadı. Sirugo, Williams ve Tishkoff'un 2019 tarihli Cell incelemesine göre GWAS Kataloğu katılımcılarının yaklaşık yüzde 78'inin Avrupa kökenli olması ve böbrek (eGFR) ile akciğer (spirometri) testlerindeki ırk düzeltme katsayıları, tanı ve tedavide yapısal eşitsizlikler üretti.",
     "iktidar_faili_ve_mekanizma": "Tarihsel olarak dar örneklemlerle oluşturulmuş klinik normlar, Avrupa merkezli biyobankalar ve bilimsel temeli tartışmalı ırksal düzeltme katsayıları.",
     "silinen_isimler": [
       "Erkek referans dozajına göre yüksek yan etki yaşayan kadın hastalar",

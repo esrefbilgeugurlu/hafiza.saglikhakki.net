@@ -10,8 +10,8 @@
       "alt_baslik": "Antik çağdan 21. yüzyıl algoritmalarına uzanan 47 belgeli vaka, 9 nesne, 28 gölge arşiv kaydı (17 isim + 11 boş çerçeve) ve 26 etik dönüm noktası.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "47 Belgeli Vaka Dosyası",
-        "1900–2023 · 26 Etik Dönüm Noktası",
+        "47 Belgeli Vaka (Antik Çağ–Günümüz)",
+        "26 Etik Eşik (1900–2023)",
         "TR & EN Açık Erişim Arşivi"
       ],
       "maddeler": [
@@ -113,7 +113,7 @@
       "sira": 4,
       "bolum_etiketi": "BÖLÜM I · GİRİŞ VE KAVRAMSAL ÇERÇEVE",
       "baslik": "Metodoloji, Kanıt Standardı ve Düzeltme İlkesi",
-      "alt_baslik": "İddia ile kanıt arasındaki mesafeyi korumak için tüm arşiv tek tip doğrulanabilirlik süzgecinden geçirilmiştir.",
+      "alt_baslik": "Her dosya mevcut en güçlü kanıt katmanına (birincil belge, hakemli literatür veya kurum raporu) göre sınıflandırılır; arşiv boşlukları ve sınırlar açıkça işaretlenir.",
       "tema": "acik",
       "vurgulu_metrikler": [
         "Birincil / Mevzuat + Hakemli",
@@ -163,7 +163,7 @@
         },
         {
           "baslik": "1832 İngiltere Anatomi Yasası",
-          "aciklama": "Mezar soygunculuğunu bitirmek amacıyla sahipsiz kalan yoksul düşkünler evi sakinlerinin bedenlerini diseksiyona açarak yoksulluğu anatomik statüye çevirdi."
+          "aciklama": "Mezar soygunculuğunu bitirmek amacıyla belirli koşullarda yakınlarınca sahiplenilmeyen yoksul düşkünler evi sakinlerinin bedenlerinin diseksiyona devredilmesine yasal izin verdi."
         }
       ],
       "alt_not": "İngiltere Anatomi Yasası, rızasız yoksul bedenlerinin kadavra olarak kullanılmasına 19. yüzyılda yasal zemin sağlamıştır.",
@@ -557,7 +557,7 @@
       "maddeler": [
         {
           "baslik": "1. Rıza Bir İmza Kâğıdı Değildir",
-          "aciklama": "Dil engeli, yoksulluk, tecrit veya bilgi asimetrisi altında alınan 'evet' geçersizdir; gerçek onam özgür çekilme ve şeffaf amaç bildirimi gerektirir."
+          "aciklama": "Yoksulluk, dil engeli, kurumsal bağımlılık veya bilgi asimetrisi altında alınan onamın gönüllülüğü varsayılamaz; geçerli aydınlatılmış onam anlaşılır bilgi, soru sorma olanağı, baskıdan uzak karar ve kayıpsız çekilme hakkı gerektirir."
         },
         {
           "baslik": "2. İyi Niyet Etik Güvence Sağlamaz",
@@ -686,7 +686,7 @@
       "alt_baslik": "Adı arşivlerde geri verilen tanıklara, etik itirazıyla tıbbı dönüştüren sağlık emekçilerine, araştırmacılara ve hak savunucularına saygıyla.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "47 Vaka · 136 Kaynak · 26 Etik Eşik",
+        "47 Vaka · 137 Kaynak · 26 Etik Eşik",
         "CC BY-NC-SA 4.0 Açık Erişim",
         "TR & EN Çift Dilli Sergi"
       ],

@@ -424,7 +424,7 @@
     "direnis_ve_karsi_bellek": "Indian nationalist and community newspapers (notably Kesari and Bal Gangadhar Tilak) exposing coercive searches, neighborhood strikes halting humiliating railway examinations, Ronald Ross and the Lister Institute defending Haffkine during the 1903–1907 reviews, and subsequent reforms tightening both field inoculation technique and laboratory quality assurance.",
     "bugunku_izi": "The enduring legal debate across South Asia over emergency powers rooted in the 1897 Act and the principle that epidemic control relies on public trust, transparent accountability, and safe field protocols.",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
-    "belirsizlik_ve_sinir": "In the 1902 Mulkowal incident (bottle 53N), the initial colonial commission blamed Waldemar Haffkine and his Bombay laboratory's preparation protocol, dismissing him from his post. Subsequent independent reviews by scientists including Ronald Ross and the Lister Institute showed that contamination could plausibly have occurred during field administration (such as an unsterilized or dropped opener used on the bottle), leading to Haffkine's formal exoneration in 1907. Historical evidence thus requires balancing laboratory sterility debates against field-contamination hypotheses without asserting an undisputed manufacturing failure.",
+    "belirsizlik_ve_sinir": "The 19 deaths reported in the 1902 Mulkowal incident (bottle 53N) rest on the 1903 inquiry records as well as Eli Chernin (1991, PMID: 2056169) and Pratik Chakrabarti (2012). The initial colonial commission blamed Waldemar Haffkine and his Bombay laboratory's preparation protocol, dismissing him from his post. Subsequent independent reviews by scientists including Ronald Ross and the Lister Institute showed that contamination could plausibly have occurred during field administration (such as an unsterilized or dropped opener used on the bottle), leading to Haffkine's formal exoneration in 1907. Historical evidence thus requires balancing laboratory sterility debates against field-contamination hypotheses without asserting an undisputed manufacturing failure.",
     "kaynaklar": [
       {
         "tur": "Legislation / Transcript",
@@ -468,7 +468,7 @@
       "Prisoners of War and State Violence",
       "R&D, Intellectual Property and Global Access"
     ],
-    "ozet": "During colonial sleeping-sickness (trypanosomiasis) epidemics, European imperial medicine ran coercive, high-risk mass campaigns. In 1906–1907, Nobel laureate Robert Koch administered high-dose arsenic (Atoxyl) in internment-like camps on the Ssese Islands in German East Africa, blinding many patients through optic nerve toxicity. After WWII (1948–1954), colonial campaigns across French Equatorial Africa, French Cameroon, and Belgian Congo led on the ground by mobile teams of the French colonial health service (SGHMP)—known locally as 'lomidinization' (semi-annual compulsory preventive pentamidine/Lomidine injection sweeps)—administered over 10 million injections, with French and Cameroonian sanitary archives documenting voluntary consent for European citizens and staff alongside compulsory village roll-calls for colonized subjects. In November 1954, contaminated prophylactic Lomidine injections administered to roughly 300 villagers in Gribi (Yokadouma subdivision, eastern French Cameroon) caused hundreds of severe necrosis cases and approximately 30–32 gas-gangrene deaths according to colonial inquiry records.",
+    "ozet": "During colonial sleeping-sickness (trypanosomiasis) epidemics, European imperial medicine ran coercive, high-risk mass campaigns. [Atoxyl · 1906–1907]: Nobel laureate Robert Koch administered high-dose arsenic (Atoxyl) in internment-like camps on the Ssese Islands in German East Africa, blinding many patients through optic nerve toxicity. [Lomidine · 1948–1954]: After WWII, colonial campaigns across French Equatorial Africa, French Cameroon, and Belgian Congo led on the ground by mobile teams of the French colonial health service (SGHMP)—known locally as 'lomidinization' (semi-annual compulsory preventive pentamidine/Lomidine injection sweeps)—administered over 10 million injections, with French and Cameroonian sanitary archives documenting voluntary consent for European citizens and staff alongside compulsory village roll-calls for colonized subjects. In November 1954, contaminated prophylactic Lomidine injections administered to roughly 300 villagers in Gribi (Yokadouma subdivision, eastern French Cameroon) caused hundreds of severe necrosis cases and approximately 30–32 gas-gangrene deaths according to colonial inquiry records.",
     "iktidar_faili_ve_mekanizma": "German and French colonial military-medical mobilization teams using compulsory quarantine camps and non-consensual mass injection sweeps over colonized subjects.",
     "silinen_isimler": [
       "East African sleeping-sickness camp patients blinded by high-dose Atoxyl regimens on the Ssese Islands",
@@ -479,7 +479,7 @@
     "direnis_ve_karsi_bellek": "African communities organizing collective flight into forests ahead of mobile injection teams; 21st-century institutional reckonings including the Robert Koch Institute's public historical review of its 1906–1907 colonial trials.",
     "bugunku_izi": "Why historical coercion in colonial campaigns still shapes contemporary medical trust in Central Africa (documented empirically by Lowes & Montero, 2021), underscoring community consent and equal global-health partnerships over top-down 'magic bullet' interventions.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "To clarify specific claim-to-source attributions across four layers: (1) The quantitative scale of over 10 million preventive pentamidine/Lomidine injections (1948–1954 across French Equatorial Africa, Cameroon, and Belgian Congo) rests on Guillaume Lachenal (2017) alongside Lowes & Montero (2021, pp. 1284–1314). (2) Compulsory village roll-calls were enforced especially across rural Cameroon and French Equatorial Africa by mobile SGHMP teams. (3) Documentary asymmetry granting consent to European personnel while imposing compulsory campaigns on colonized subjects derives from French and Cameroonian colonial sanitary archives examined by Lachenal (2017). (4) The November 1954 Gribi (Yokadouma) toll—roughly 300 injected villagers, hundreds of necrosis cases, and approx. 30–32 gas-gangrene deaths—draws directly on colonial inquiry files cited in Lachenal (2017), who also shows officials suppressed broader toxicity/efficacy doubts to prolong the campaigns.",
+    "belirsizlik_ve_sinir": "To clarify specific claim-to-source attributions across four layers: (1) The quantitative scale of over 10 million preventive pentamidine/Lomidine injections (1948–1954 across French Equatorial Africa, Cameroon, and Belgian Congo) rests on Guillaume Lachenal (2017) alongside Lowes & Montero (2021, pp. 1284–1314). (2) Compulsory village roll-calls were enforced especially across rural Cameroon and French Equatorial Africa by mobile SGHMP teams. (3) Documentary asymmetry granting consent to European personnel while imposing compulsory campaigns on colonized subjects derives from French and Cameroonian colonial sanitary archives examined by Lachenal (2017). (4) The November 1954 Gribi (Yokadouma) toll—roughly 300 injected villagers, hundreds of necrosis cases, and approx. 30–32 gas-gangrene deaths—draws directly on colonial inquiry files cited in Lachenal (2017), who also shows officials suppressed broader toxicity/efficacy doubts to prolong the campaigns. Evidentiary tier distinction: The 1907 British Medical Journal report (PMC2356542) serves as a contemporary primary publication strictly for the 1906–1907 East African Atoxyl campaign. Primary French and Cameroonian colonial sanitary records for the 1948–1954 Lomidine sweeps and the November 1954 Gribi inquiry are cited indirectly through Guillaume Lachenal's (2017) archival monograph and Lowes & Montero's (2021) peer-reviewed study.",
     "kaynaklar": [
       {
         "tur": "Academic Book",
@@ -498,7 +498,7 @@
       {
         "tur": "Primary Archive",
         "referans": "'Professor Koch on Sleeping Sickness', Br Med J, 1907 Jan 19; 1(2403): 152–153 (PMC2356542 / PMID: 20763029); Wolfgang U. Eckart, Medizin und Kolonialimperialismus (1997)",
-        "kanit_notu": "Verifies primary 1907 BMJ reporting (PMC2356542) and historical documentation on high-dose Atoxyl optic toxicity in 1906–1907 East Africa.",
+        "kanit_notu": "Documents strictly the 1906–1907 East African Atoxyl campaign (PMC2356542) and German colonial medicine; not a primary archive for 1948–1954 Lomidine sweeps (which derive from Lachenal 2017).",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2356542/",
         "url_etiketi": "PubMed Central (PMC2356542)"
       }
@@ -1810,10 +1810,17 @@
       },
       {
         "tur": "Legislation / Transcript",
-        "referans": "Turkish Ministry of Health Circular No. 2009/24 (27 March 2009 Ban on Denim Sandblasting); Law No. 6111 (25 Feb 2011, Provisional Article 2 to Law No. 2022)",
-        "kanit_notu": "Establishes Turkey's 2009 ministerial sandblasting ban and Law No. 6111 pension relief (2011).",
+        "referans": "Turkish Ministry of Health Circular No. 2009/24 (27 March 2009 Workplace Ban on Denim Sandblasting)",
+        "kanit_notu": "Establishes Turkey's world-first 2009 ministerial ban halting workplace textile silica sandblasting and linked parliamentary inquiry records.",
+        "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=kot%20kumlama%20silikozis",
+        "url_etiketi": "TBMM Archive (2009/24)"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "Law No. 6111 (25 Feb 2011, Official Gazette No. 27857; Provisional Article 2 to Law No. 2022)",
+        "kanit_notu": "Documents the February 2011 statutory provision granting monthly disability pensions and healthcare coverage to previously uninsured silicosis workers.",
         "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6111&MevzuatTur=1&MevzuatTertip=5",
-        "url_etiketi": "Official Statute"
+        "url_etiketi": "Official Statute (6111)"
       },
       {
         "tur": "Academic Book",
@@ -1836,7 +1843,7 @@
       "Racism and Colonialism",
       "Class Divide and Poverty"
     ],
-    "ozet": "At Vienna General Hospital in 1847, Ignaz Semmelweis observed that maternal mortality from puerperal fever in the physicians' First Clinic (98.4 per 1,000 births) was nearly triple that of the midwives' Second Clinic (36.2 per 1,000 births); following his May 1847 introduction of chlorinated-lime handwashing, deaths fell sharply—providing strong clinical evidence of hand-borne transmission even though he faced institutional ostracism. Nearly two centuries later, dismissing women's symptom reports remains fatal. The WHO's 2014 statement recognized disrespect in childbirth as a human-rights issue, while a 2019 CDC MMWR report documented that Black and Indigenous mothers in the U.S. died from pregnancy-related causes at 3.2 and 2.3 times the rate of white women (symbolized by CDC epidemiologist Dr. Shalon Irving's 2017 death).",
+    "ozet": "At Vienna General Hospital in 1847, Ignaz Semmelweis observed that maternal mortality from puerperal fever in the physicians' First Clinic (98.4 per 1,000 births based on the pre-intervention six-year average for 1841–1846 reported in his 1861 treatise) was nearly triple that of the midwives' Second Clinic (36.2 per 1,000 births); following his May 1847 introduction of chlorinated-lime handwashing, deaths fell sharply—providing strong clinical evidence of hand-borne transmission even though he faced institutional ostracism. Nearly two centuries later, dismissing women's symptom reports remains fatal. The WHO's 2014 statement recognized disrespect in childbirth as a human-rights issue, while a 2019 CDC MMWR report documented that Black and Indigenous mothers in the U.S. died from pregnancy-related causes at 3.2 and 2.3 times the rate of white women (symbolized by CDC epidemiologist Dr. Shalon Irving's 2017 death).",
     "iktidar_faili_ve_mekanizma": "Hierarchical clinical authority, non-consensual obstetric interventions, and implicit bias leading clinicians to dismiss pain and postpartum warning signs among Black, Indigenous, and low-income mothers.",
     "silinen_isimler": [
       "Impoverished women who died from preventable puerperal fever in 19th-century hospital wards",
@@ -1846,7 +1853,7 @@
     "direnis_ve_karsi_bellek": "Semmelweis's empirical fight for hand hygiene; legal recognition of 'obstetric violence' across Latin America; Wanda Irving's Dr. Shalon's Maternal Action Project; and WHO's 2014 Respectful Maternity Care framework.",
     "bugunku_izi": "Pairing lifesaving clinical obstetrics with respectful listening, explicit consent, the CDC 'Hear Her' warning-sign standard, and systemic reform to close preventable racial and class gaps in maternal survival.",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
-    "belirsizlik_ve_sinir": "Modern hospital obstetrics dramatically reduced maternal mortality worldwide; Semmelweis's 1847 clinical data and the 2019 CDC study demonstrate that technical emergency capacity succeeds only when paired with attentive listening, consent, and equitable care.",
+    "belirsizlik_ve_sinir": "Modern hospital obstetrics dramatically reduced maternal mortality worldwide; Semmelweis's Vienna data (six-year average 1841–1846) and the 2019 CDC study demonstrate that technical emergency capacity succeeds only when paired with attentive listening, consent, and equitable care. No direct causal link is implied between the 1847 Vienna ward data and 2014–2019 maternal mortality disparities; rather, they illustrate a historical parallel in how institutional authority can dismiss clinical evidence and women's symptom reports.",
     "kaynaklar": [
       {
         "tur": "Legislation / Transcript",
@@ -1883,7 +1890,7 @@
       "Racism and Colonialism",
       "Contemporary Technology and Data Bias"
     ],
-    "ozet": "Modern medicine long calibrated its baseline around Western, light-skinned male physiology. Following the 1977 exclusion of women of childbearing potential from early drug trials, many medications were dosed for male metabolism; in 2013 the FDA halved the recommended dose of zolpidem for women, and a 2020 study documented significant sex-based pharmacokinetic differences and higher adverse drug reaction rates in women across 86 approved drugs. Globally, roughly 78% of participants in genome-wide association studies (GWAS) have been of European ancestry, while race-adjustment coefficients in kidney (eGFR) and lung (spirometry) formulas historically delayed care and transplant access for Black patients.",
+    "ozet": "Modern medicine long calibrated its baseline around Western, light-skinned male physiology. Following the 1977 exclusion of women of childbearing potential from early drug trials, many medications were dosed for male metabolism; in 2013 the FDA halved the recommended dose of zolpidem for women, and a 2020 study documented significant sex-based pharmacokinetic differences and higher adverse drug reaction rates in women across 86 approved drugs. Globally, a 2019 Cell review by Sirugo, Williams, and Tishkoff showing that roughly 78% of GWAS Catalog participants were of European ancestry underscored systemic genomic gaps, while race-adjustment coefficients in kidney (eGFR) and lung (spirometry) formulas historically delayed care and transplant access for Black patients.",
     "iktidar_faili_ve_mekanizma": "Narrow historical clinical sampling, Eurocentric biobanks, and race-based clinical correction factors rooted in outdated assumptions.",
     "silinen_isimler": [
       "Women patients experiencing avoidable adverse drug reactions under male-calibrated dosing",
