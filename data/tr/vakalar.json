@@ -786,7 +786,7 @@
     "direnis_ve_karsi_bellek": "Lübeck davasının 1931 Richtlinien etik düzenlemesini doğurması; 1937'de öldürücü ilaç şişelerini ülke çapında tek tek toplayan FDA müfettişlerinin çabası ve acılı ailelerin Kongre'ye gönderdiği mektuplarla 1938 FD&C Yasası'nın kabulü.",
     "bugunku_izi": "Aşı üretiminde bağımsız parti/kalite kontrolünün, İyi Üretim Uygulamalarının (GMP) ve ilaçlarda ruhsat öncesi zorunlu toksisite testlerinin kamusal güvenlik açısından taşıdığı yaşamsal zorunluluğu gösterir.",
     "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
-    "belirsizlik_ve_sinir": "Lübeck faciasının BCG aşısının doğasından değil, yerel laboratuvarda virülan tüberküloz kültürüyle yaşanan çapraz kontaminasyondan kaynaklandığı mahkemece ve 2022 patolojik incelemeyle doğrulanmıştır. Tarihsel literatürdeki 72 toplam ölüm aktarımı ile 2022 çalışmasında tüberküloza bağlanan 67 ölüm birbirinden ayrıştırılarak verilmiştir.",
+    "belirsizlik_ve_sinir": "Lübeck faciasının BCG aşısının doğasından değil, yerel laboratuvarda virülan tüberküloz kültürüyle yaşanan çapraz kontaminasyondan kaynaklandığı mahkemece ve 2022 patolojik incelemeyle doğrulanmıştır. Tarihsel literatürdeki 72 toplam ölüm aktarımı ile 2022 çalışmasında tüberküloza bağlanan 67 ölüm birbirinden ayrıştırılarak verilmiştir. Ayrıca 28 Şubat 1931 tarihli Richtlinien'in Nazi iktidarından önce Weimar Cumhuriyeti döneminde yayımlandığı, ancak yazılı etik yönergenin varlığının 1933 sonrası tıbbi vahşeti önleyemediği (etik yönerge varlığı ≠ fiilî koruma) özellikle vurgulanır.",
     "kaynaklar": [
       {
         "tur": "Hakemli Makale",
@@ -797,8 +797,8 @@
       },
       {
         "tur": "Mevzuat / Tutanak",
-        "referans": "Prussian Directive (1900); Reich Ministry of the Interior Richtlinien (28 Şubat 1931); Vollmann & Winau, BMJ (1996, PMID: 8973233)",
-        "kanit_notu": "1900 Prusya Yönergesi ve 1931 Reich Richtlinien etik kurallarının tarihsel metin analizini sunar (PMID: 8973233).",
+        "referans": "Prussian Directive (1900); Reich Ministry of the Interior Richtlinien (28 Şubat 1931: Reichsgesundheitsblatt 1931, Nr. 10, s. 174–175; Deutsche Medizinische Wochenschrift, 57. Jg., Heft 12, 20.03.1931, s. 509; Landesarchiv Baden-Württemberg, Abt. Staatsarchiv Freiburg, Best. B 728/1 Nr. 6286 / A 96/1 Nr. 1165); Vollmann & Winau, BMJ (1996, PMID: 8973233)",
+        "kanit_notu": "1900 Prusya Yönergesi ve 1931 Reich Richtlinien tam metin yayınlarını (Reichsgesundheitsblatt, DMW s. 509, Freiburg yerel idare fonları) ve BMJ metin analizini sunar (PMID: 8973233).",
         "url": "https://pubmed.ncbi.nlm.nih.gov/8973233/",
         "url_etiketi": "PubMed (1900/1931)"
       },
@@ -815,6 +815,20 @@
         "kanit_notu": "Lübeck mahkemesi ve 1931 Alman araştırma etiği mevzuatının oluşum bağlamını karşılaştırmalı tarih literatürüyle sunar.",
         "url": "https://search.worldcat.org/search?q=Christian+Bonah+tragedie+de+Lubeck+vaccination",
         "url_etiketi": "WorldCat Kaydı"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Friedrich H. Moll & Matthis Krischel, 'Die Genese des Informed Consent im Kontext der medizinischen Forschungsethik 1900–1931', Die Urologie, 62(3), 2023, 261–270 (DOI: 10.1007/s00120-023-02042-3 / PMC9998572)",
+        "kanit_notu": "1900 Prusya Yönergesi'nden 1931 Reich Richtlinien metnine aydınlatılmış onamın tarihsel oluşumunu açık erişimli hakemli çalışmayla inceler (PMC9998572).",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9998572/",
+        "url_etiketi": "PubMed Central (PMC9998572)"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Volker Roelcke, 'Informed Consent and Social Vulnerability in Human Subject Research: The 1931 German Guidelines in Historical Context', World Medical Journal, 63(3), 2017, 27–30",
+        "kanit_notu": "1931 Richtlinien metnini Weimar dönemi toplumsal kırılganlık tartışmaları ve 1933 sonrası kurumsal çöküş bağlamında değerlendirir.",
+        "url": "https://search.worldcat.org/search?q=Volker+Roelcke+Informed+Consent+and+Social+Vulnerability+1931+German+Guidelines",
+        "url_etiketi": "WorldCat (Roelcke 2017)"
       }
     ]
   },

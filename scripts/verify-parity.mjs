@@ -92,7 +92,7 @@ function main() {
   const trCitations = tr.vakalar.reduce((sum, v) => sum + v.kaynaklar.length, 0);
   const enCitations = en.vakalar.reduce((sum, v) => sum + v.kaynaklar.length, 0);
   assert.equal(trCitations, enCitations, "TR and EN total case citations must match");
-  assert.equal(trCitations, 138, `Expected 138 case citations, got ${trCitations}`);
+  assert.equal(trCitations, 140, `Expected 140 case citations, got ${trCitations}`);
 
   const trTiers = new Set(tr.vakalar.map((v) => v.kanit_seviyesi));
   const enTiers = new Set(en.vakalar.map((v) => v.kanit_seviyesi));
@@ -115,12 +115,12 @@ function main() {
   assert.equal(tr.sunum.slaytlar.length, 20, "TR deck must contain 20 slides");
   assert.equal(en.sunum.slaytlar.length, 20, "EN deck must contain 20 slides");
   assert.ok(
-    tr.sunum.slaytlar[19].vurgulu_metrikler.some((m) => m.includes("138")),
-    "TR Slide 20 must reflect 138 sources"
+    tr.sunum.slaytlar[19].vurgulu_metrikler.some((m) => m.includes("140")),
+    "TR Slide 20 must reflect 140 sources"
   );
   assert.ok(
-    en.sunum.slaytlar[19].vurgulu_metrikler.some((m) => m.includes("138")),
-    "EN Slide 20 must reflect 138 sources"
+    en.sunum.slaytlar[19].vurgulu_metrikler.some((m) => m.includes("140")),
+    "EN Slide 20 must reflect 140 sources"
   );
 
   if (CHECK_SITEMAP) {

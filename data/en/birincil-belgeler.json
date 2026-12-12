@@ -117,12 +117,12 @@
     "id": "reich-richtlinien-1931",
     "baslik": "German Reich Guidelines on Human Experimentation (Richtlinien)",
     "tarih": "February 28, 1931",
-    "arsiv_kunyesi": "Reichsgesundheitsblatt, 1931, Vol. 6, pp. 174–175 (Reichsrundschreiben)",
+    "arsiv_kunyesi": "Reichsgesundheitsblatt (1931, No. 10, pp. 174–175); Deutsche Medizinische Wochenschrift (DMW, Vol. 57, No. 12, Mar 20, 1931, p. 509); Landesarchiv Baden-Württemberg, Abt. Staatsarchiv Freiburg, Best. B 728/1 Nr. 6286 / A 96/1 Nr. 1165",
     "belge_turu": "National Research Ethics Regulation",
     "ozgun_hukum_veya_ozet": "Its 14 articles distinguished innovative therapy (neuartige Heilbehandlung) from scientific experimentation (wissenschaftlicher Versuch), requiring prior animal studies, prohibiting trials on dying subjects, barring exploitation of economic hardship, and restricting trials in children.",
-    "destekledigi_iddia": "Proves that Weimar Germany enacted detailed nationwide clinical research safeguards after the 1930 Lübeck disaster—yet written rules proved powerless once democratic accountability collapsed.",
-    "acik_erisim_url": "https://pubmed.ncbi.nlm.nih.gov/8973233/",
-    "acik_erisim_etiketi": "PubMed Clause-by-Clause Review (PMID: 8973233)",
+    "destekledigi_iddia": "Proves that Weimar Germany enacted detailed nationwide clinical research safeguards after the 1930 Lübeck disaster—yet written rules proved powerless once democratic accountability collapsed (PMC9998572 / PMID: 8973233).",
+    "acik_erisim_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9998572/",
+    "acik_erisim_etiketi": "PubMed Central Open Access (Moll & Krischel 2023, PMC9998572)",
     "bagli_vaka_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930"
   },
   {

@@ -117,12 +117,12 @@
     "id": "reich-richtlinien-1931",
     "baslik": "Alman İmparatorluk İnsan Deneyleri Yönergesi (Richtlinien)",
     "tarih": "28 Şubat 1931",
-    "arsiv_kunyesi": "Reichsgesundheitsblatt, 1931, Cilt 6, s. 174–175 (Reichsrundschreiben)",
+    "arsiv_kunyesi": "Reichsgesundheitsblatt (1931, Nr. 10, s. 174–175); Deutsche Medizinische Wochenschrift (DMW, 57. Jg., Heft 12, 20.03.1931, s. 509); Landesarchiv Baden-Württemberg, Abt. Staatsarchiv Freiburg, Best. B 728/1 Nr. 6286 / A 96/1 Nr. 1165",
     "belge_turu": "Ulusal Araştırma Etiği Kılavuzu",
     "ozgun_hukum_veya_ozet": "14 maddelik yönerge yenilikçi tedavi (neuartige Heilbehandlung) ile bilimsel deneyi (wissenschaftlicher Versuch) ayırdı; hayvan deneyi ön hazırlığı, ölmekte olan hastalarda deney yasağı, ekonomik/sosyal çaresizliğin istismar edilememesi ve çocuklarda rıza kısıtlarını açıkça tanımladı.",
-    "destekledigi_iddia": "Lübeck BCG faciası sonrasında Weimar Almanyası'nın Nürnberg'den 16 yıl önce ayrıntılı klinik etik normları kodladığını; ancak hukuk devleti güvencesi çöktüğünde yazılı metnin tek başına koruma sağlayamadığını kanıtlar.",
-    "acik_erisim_url": "https://pubmed.ncbi.nlm.nih.gov/8973233/",
-    "acik_erisim_etiketi": "PubMed Metin Analizi (Vollmann & Winau, 1996)",
+    "destekledigi_iddia": "Lübeck BCG faciası sonrasında Weimar Almanyası'nın Nürnberg'den 16 yıl önce ayrıntılı klinik etik normları kodladığını; ancak hukuk devleti güvencesi çöktüğünde yazılı metnin tek başına koruma sağlayamadığını kanıtlar (PMC9998572 / PMID: 8973233).",
+    "acik_erisim_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9998572/",
+    "acik_erisim_etiketi": "PubMed Central Açık Erişim (Moll & Krischel 2023, PMC9998572)",
     "bagli_vaka_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930"
   },
   {

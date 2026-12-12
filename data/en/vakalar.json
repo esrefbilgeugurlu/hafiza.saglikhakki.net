@@ -786,7 +786,7 @@
     "direnis_ve_karsi_bellek": "The Lübeck trial driving the 1931 Richtlinien ethics code; nationwide FDA field inspectors tracing lethal Elixir bottles in 1937 alongside bereaved families' letters to Congress winning the 1938 FD&C Act.",
     "bugunku_izi": "Demonstrates why independent batch quality control, Good Manufacturing Practices (GMP), and mandatory premarket safety approval are indispensable to trustworthy medicine.",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
-    "belirsizlik_ve_sinir": "Judicial inquiries and the 2022 clinical reassessment confirm that the Lübeck tragedy resulted from local laboratory cross-contamination rather than intrinsic BCG vaccine pathogenicity; both the historical total (72) and tuberculosis-confirmed toll (67) are reported distinctly.",
+    "belirsizlik_ve_sinir": "Judicial inquiries and the 2022 clinical reassessment confirm that the Lübeck tragedy resulted from local laboratory cross-contamination rather than intrinsic BCG vaccine pathogenicity; both the historical total (72) and tuberculosis-confirmed toll (67) are reported distinctly. Furthermore, the February 28, 1931 Richtlinien were enacted during the Weimar Republic prior to Nazi rule—demonstrating that written ethical guidelines alone did not prevent post-1933 medical atrocities (existence of written guidelines ≠ de facto protection).",
     "kaynaklar": [
       {
         "tur": "Peer-Reviewed Article",
@@ -797,8 +797,8 @@
       },
       {
         "tur": "Legislation / Transcript",
-        "referans": "Prussian Directive (1900); Reich Ministry of the Interior Richtlinien (Feb 28, 1931); Vollmann & Winau, BMJ (1996, PMID: 8973233)",
-        "kanit_notu": "Documents the 1900 Prussian Directive and 1931 Reich Human Experimentation Guidelines (PMID: 8973233).",
+        "referans": "Prussian Directive (1900); Reich Ministry of the Interior Richtlinien (Feb 28, 1931: Reichsgesundheitsblatt 1931, No. 10, pp. 174–175; Deutsche Medizinische Wochenschrift, Vol. 57, No. 12, Mar 20, 1931, p. 509; Landesarchiv Baden-Württemberg, Abt. Staatsarchiv Freiburg, Best. B 728/1 Nr. 6286 / A 96/1 Nr. 1165); Vollmann & Winau, BMJ (1996, PMID: 8973233)",
+        "kanit_notu": "Documents the 1900 Prussian Directive, contemporary 1931 Reich Richtlinien prints (Reichsgesundheitsblatt, DMW p. 509, Freiburg state archive copies), and BMJ textual analysis (PMID: 8973233).",
         "url": "https://pubmed.ncbi.nlm.nih.gov/8973233/",
         "url_etiketi": "PubMed (1900/1931)"
       },
@@ -815,6 +815,20 @@
         "kanit_notu": "Provides comparative historical analysis of the Lübeck trial and interwar European vaccine regulation.",
         "url": "https://search.worldcat.org/search?q=Christian+Bonah+tragedie+de+Lubeck+vaccination",
         "url_etiketi": "WorldCat Record"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Friedrich H. Moll & Matthis Krischel, 'Die Genese des Informed Consent im Kontext der medizinischen Forschungsethik 1900–1931', Die Urologie, 62(3), 2023, 261–270 (DOI: 10.1007/s00120-023-02042-3 / PMC9998572)",
+        "kanit_notu": "Examines the emergence of informed consent across German research-ethics regulation from 1900 to the 1931 Reich Richtlinien in open access (PMC9998572).",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9998572/",
+        "url_etiketi": "PubMed Central (PMC9998572)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Volker Roelcke, 'Informed Consent and Social Vulnerability in Human Subject Research: The 1931 German Guidelines in Historical Context', World Medical Journal, 63(3), 2017, 27–30",
+        "kanit_notu": "Situates the 1931 Richtlinien within Weimar debates on social vulnerability and their collapse after 1933.",
+        "url": "https://search.worldcat.org/search?q=Volker+Roelcke+Informed+Consent+and+Social+Vulnerability+1931+German+Guidelines",
+        "url_etiketi": "WorldCat (Roelcke 2017)"
       }
     ]
   },
