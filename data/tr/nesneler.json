@@ -46,11 +46,11 @@
   },
   {
     "id": "onam-formu",
-    "nesne_adi": "Aydınlatılmış Onam Formu",
+    "nesne_adi": "Aydınlatılmış Onam Süreci ve Formu",
     "donem": "1900–1998",
     "cografya": "Küresel ve Ulusal Tıp Hukuku",
-    "gorunen_yuz": "Bugün her hastanın tıbbi işlem ve araştırma öncesi imzaladığı rutin belge.",
-    "gizli_fatura": "1900 Prusya Yönergesi, Nürnberg Kodu (1947), Beecher İfşası (1966), Tuskegee sonrası Belmont Raporu (1979) ve Türkiye Hasta Hakları Yönetmeliği (1998) ile bedeli ağır ödenerek kazanılmış etik ve hukuki güvence belgesidir.",
+    "gorunen_yuz": "Aydınlatılmış onam; kişinin tıbbi müdahalenin amacı, olası yararları, riskleri ve alternatifleri hakkında anlayabileceği biçimde bilgilendirilmesi, sorularını sorabilmesi ve özgür iradesiyle karar vermesi sürecidir. Yazılı onam formu bu sürecin belgelerinden yalnızca biridir; tek başına gerçek onamın kurulduğunu kanıtlamaz.",
+    "gizli_fatura": "1900 Prusya Yönergesi, Nürnberg Kodu (1947), Beecher İfşası (1966), Tuskegee sonrası Belmont Raporu (1979) ve Türkiye Hasta Hakları Yönetmeliği (1998) ile bedeli ağır ödenerek kazanılmış etik ve hukuki güvence çerçevesidir; bu süreç formalite bir imzaya indirgenemez.",
     "bagli_vaka_id": "tuskegee-frengi-deneyi-1932"
   },
   {

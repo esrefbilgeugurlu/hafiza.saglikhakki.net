@@ -7,10 +7,10 @@
       "sira": 1,
       "bolum_etiketi": "BÖLÜM I · GİRİŞ VE KAVRAMSAL ÇERÇEVE",
       "baslik": "Tıbbın Hafızası: Beden, İktidar ve Onam Arşivi",
-      "alt_baslik": "Antik çağdan 21. yüzyıl algoritmalarına uzanan 45 belgeli vaka, 9 nesne, 28 gölge arşiv kaydı (17 isim + 11 boş çerçeve) ve 26 etik dönüm noktası.",
+      "alt_baslik": "Antik çağdan 21. yüzyıl algoritmalarına uzanan 46 belgeli vaka, 9 nesne, 28 gölge arşiv kaydı (17 isim + 11 boş çerçeve) ve 26 etik dönüm noktası.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "45 Belgeli Vaka Dosyası",
+        "46 Belgeli Vaka Dosyası",
         "1900–2023 · 26 Etik Dönüm Noktası",
         "TR & EN Açık Erişim Arşivi"
       ],
@@ -24,8 +24,8 @@
           "aciklama": "Sağlık Hakkı Derneği tarafından, Hafıza Merkezi'nin Hafıza ve Gençlik Programı bünyesinde; tıp öğrencileri, araştırmacılar ve yurttaşlar için hazırlanmıştır."
         },
         {
-          "baslik": "Açık Düzeltme İlkesi",
-          "aciklama": "Arşiv kapalı bir kanon değildir; yöntem ve düzeltme günlüğü üzerinden yeni birincil belgelerle güncellenir."
+          "baslik": "Açık Güncelleme İlkesi",
+          "aciklama": "Arşiv kapalı bir kanon değildir; doğrulanmış birincil belgeler ve açık geri bildirimlerle güncellenir."
         }
       ],
       "alt_not": "Sağlık Hakkı Derneği · Hafıza Merkezi – Hafıza ve Gençlik Programı · hafiza.saglikhakki.net",
@@ -77,7 +77,7 @@
       "sira": 3,
       "bolum_etiketi": "BÖLÜM I · GİRİŞ VE KAVRAMSAL ÇERÇEVE",
       "baslik": "Çift Eksenli Çerçeve: İstismar ve Dışlanma",
-      "alt_baslik": "Tıbbi adaletsizlik yalnızca beden üzerinde kurulan açık şiddet değil; aynı zamanda araştırma tasarımı ve erişimden sistemli biçimde dışlanmadır.",
+      "alt_baslik": "Tıbbi adaletsizlik yalnızca beden üzerinde kurulan doğrudan rıza dışı müdahale değil; aynı zamanda araştırma tasarımı ve erişimden sistemli biçimde dışlanmadır.",
       "tema": "acik",
       "vurgulu_metrikler": [
         "Eksen 1: Rızasız Müdahale",
@@ -86,7 +86,7 @@
       ],
       "maddeler": [
         {
-          "baslik": "Doğrudan İstismar (Eksploitasyon)",
+          "baslik": "Doğrudan İstismar / Sömürü",
           "aciklama": "Köleleştirilmiş kadınlar, sömürge askeri, akıl hastanesi sakinleri, hapishane mahkûmları ve yetim çocukların yüksek riskli deney veya sterilizasyon nesnesi yapılması."
         },
         {
@@ -95,7 +95,7 @@
         },
         {
           "baslik": "Nesnelerin Faturası",
-          "aciklama": "Dokuz gündelik klinik araç (spekulum, Forceps, HeLa kültürü, doğum kontrol hapı, rahim içi araç, nabız oksimetresi) nesne tarihi üzerinden okunur."
+          "aciklama": "Dokuz gündelik klinik araç (spekulum, sülfonamid şişesi, HeLa kültürü, doğum kontrol hapı, rahim içi araç, nabız oksimetresi) nesne tarihi üzerinden okunur."
         },
         {
           "baslik": "Küresel & Yerel Bütünlük",
@@ -118,7 +118,7 @@
       "vurgulu_metrikler": [
         "Birincil / Mevzuat + Hakemli",
         "Doğrulanmış PubMed PMID",
-        "Açık Düzeltme Günlüğü"
+        "Açık Düzeltme ve Şeffaf Güncelleme"
       ],
       "maddeler": [
         {
@@ -130,8 +130,8 @@
           "aciklama": "Sansasyonel görsellerden uzak durulur; Seydibeşir körlüğü gibi popüler anlatılar birincil arşiv belgelerindeki nüansla birlikte sunulur."
         },
         {
-          "baslik": "Şeffaf Revizyon Takibi",
-          "aciklama": "Nizamname maddeleri, ölüm sayımları (ör. 1930 Lübeck 72/67 revizyonu) ve nesne tarihlemeleri Metodoloji sayfasındaki Düzeltme Günlüğü ile kayda geçirilir."
+          "baslik": "Açık Düzeltme ve Şeffaf Güncelleme",
+          "aciklama": "Nizamname maddeleri, ölüm sayımları (ör. 1930 Lübeck 72/67 revizyonu) ve nesne tarihlemeleri bilgi@saglikhakki.net üzerinden iletilen doğrulanmış birincil kaynaklarla karşılaştırılarak açık biçimde güncellenir."
         }
       ],
       "alt_not": "Her vaka çekmecesinde doğrudan PubMed PMID bağlantıları ve açık dijital arşiv kapıları sunulur.",
@@ -145,7 +145,7 @@
       "sira": 5,
       "bolum_etiketi": "BÖLÜM II · TARİHSEL İNCELEME",
       "baslik": "Antik Çağdan 19. Yüzyıla: Statü, Rıza Senetleri ve Kadavra",
-      "alt_baslik": "Tedavi yükümlülüğü ve hukuki hesap verebilirlik, modern bioetik kodlarından yüzyıllar önce hukuki belgelerde şekillenmeye başladı.",
+      "alt_baslik": "Tedavi yükümlülüğü ve hukuki hesap verebilirlik, modern biyoetik kodlarından yüzyıllar önce hukuki belgelerde şekillenmeye başladı.",
       "tema": "acik",
       "vurgulu_metrikler": [
         "MÖ ~1750 Hammurabi",
@@ -159,7 +159,7 @@
         },
         {
           "baslik": "Osmanlı Şer'iyye Sicillerinde Rıza",
-          "aciklama": "1524–1677 tarihli Bursa ve Anadolu kadı sicilleri, hekim ve hasta arasında cerrahi müdahale öncesi imzalanan yazılı rıza senetlerini (rıza-nâme) içerir."
+          "aciklama": "1524–1677 tarihli Bursa ve Anadolu kadı sicillerindeki yazılı rıza senetleri (rıza-nâme), modern aydınlatılmış onamla özdeş olmasa da cerrahi sorumluluk ve yazılı rıza kaydının erken hukuki örneğidir."
         },
         {
           "baslik": "1832 İngiltere Anatomi Yasası",
@@ -191,7 +191,7 @@
       "maddeler": [
         {
           "baslik": "Anarcha, Betsey ve Lucy",
-          "aciklama": "J. Marion Sims, Alabama'daki köleleştirilmiş bu üç kadın üzerinde anestezi olmaksızın (Anarcha'da 30 kez) fistül ameliyatı uygulayarak modern jinekolojik pratiği kurdu."
+          "aciklama": "J. Marion Sims, Alabama'daki köleleştirilmiş bu üç kadın üzerinde anestezi olmaksızın (Sims'in anılarına göre Anarcha'da yaklaşık 30 kez; Betsey ve Lucy'de farklı sayıda) fistül ameliyatı uygulayarak modern jinekolojik pratiği kurdu."
         },
         {
           "baslik": "Özgürlüğün Patolojileştirilmesi",
@@ -231,11 +231,11 @@
         },
         {
           "baslik": "Erzurum 1915 Tifüs Etiği",
-          "aciklama": "Birinci Dünya Savaşı'nda tifüse karşı insan deneyi tartışmasında Dr. Tevfik Sağlam ve Dr. Süleyman Numan rızasız deneye direnen hekim etiğini belgeledi."
+          "aciklama": "Birinci Dünya Savaşı'nda tifüse karşı insan deneyi tartışmasında Dr. Tevfik Sağlam ve Dr. Reşat Rıza rızasız deneye direnen hekim etiğini belgeledi."
         },
         {
           "baslik": "Sıtma/Trahom Kampanyaları, 1933 Reformu ve 224 Sayılı Kanun",
-          "aciklama": "1926 sıtma-trahom seferberliği ve 1933 üniversite tasfiyesi sonrasındaki kurumsallaşma, 1961'de Nusret Fişek'in 224 Sayılı Sosyalleştirme Kanunu ile sağlık ocaklarını kurdu."
+          "aciklama": "1926 sıtma-trahom seferberliği (839 Sayılı Kanun) ve 1933 Üniversite Reformu (2252 Sayılı Kanun) sonrasındaki bilimsel kurumsallaşma, 1961'de Nusret Fişek'in 224 Sayılı Sosyalleştirme Kanunu ile sağlık ocaklarını kurdu."
         }
       ],
       "alt_not": "Türkiye'nin kamucu tıp birikimi, küresel biyoetik tarihinde kendi özgün direniş ve kurumsallaşma çizgisine sahiptir.",
@@ -248,6 +248,7 @@
         "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892",
         "erzurum-tifus-etigi-tartismasi-1915",
         "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926",
+        "universite-reformu-tip-bilimi-1933",
         "nusret-fisek-sagligin-sosyallestirilmesi-1961"
       ]
     },
@@ -265,7 +266,7 @@
       "maddeler": [
         {
           "baslik": "Öncü Kadın Hekimler: Polidi, Kavalcıyan, Safiye Ali",
-          "aciklama": "İrini Anna Polidi (1896 izni) ve Dr. Zaruhi Kavalcıyan (1903) öncülüğünde gelişen mücadelede Dr. Safiye Ali 1923'te serbest çalışma ruhsatı aldı ve Süt Damlası'nı kurdu."
+          "aciklama": "İrini Anna Polidi (1896 izni) ve Dr. Zaruhi Kavalcıyan (1903) öncülüğünde gelişen mücadelede Dr. Safiye Ali 1923'te serbest çalışma ruhsatı aldı ve Süt Damlası'nın yöneticiliğini üstlendi."
         },
         {
           "baslik": "Türkan Saylan ve Cüzzam Mücadelesi",
@@ -336,8 +337,8 @@
       ],
       "maddeler": [
         {
-          "baslik": "1897 Hindistan Veba Kampları ve Sömürge Afrika'sı",
-          "aciklama": "Britanya Hindistanı'nın 1897 Salgın Yasası (zorunlu tarama, 1902 Mulkowal aşı kontaminasyonu) ile Orta Afrika ve Kamerun'daki zorunlu Atoxyl/Lomidine enjeksiyonları."
+          "baslik": "1897 Hindistan Veba Kampları ve Sömürge Afrikası",
+          "aciklama": "Britanya Hindistanı'nın 1897 Salgın Yasası (zorunlu tarama, 1902 Mulkowal tetanos olayı ve 1907 Haffkine aklanması) ile Orta Afrika ve Kamerun'daki zorunlu Atoxyl/Lomidine enjeksiyonları."
         },
         {
           "baslik": "Ravensbrück ve Nürnberg Kararı",
@@ -362,8 +363,8 @@
     {
       "sira": 11,
       "bolum_etiketi": "BÖLÜM II · TARİHSEL İNCELEME",
-      "baslik": "Demokratik Rejimlerde ve Kurumlarda Öjeni, Engellilik ve Rıza",
-      "alt_baslik": "Nazi rejimi sonrasında dahi 'biyolojik uygunluk' ve kurumsal otorite, Amerika'dan İskandinavya'ya rızasız müdahaleleri sürdürdü.",
+      "baslik": "20. Yüzyılda Öjeni, Kurumsal Kapatılma ve Rıza",
+      "alt_baslik": "Yüzyıl boyunca öjeni, kurumsal kapatılma ve rızasız klinik deneyler Amerika'dan Avrupa ve SSCB'ye kadar sürdü; ancak bağımsız denetim ve ifşalarla sınırlandı.",
       "tema": "acik",
       "vurgulu_metrikler": [
         "1927 Buck v. Bell & Aktion T4",
@@ -381,7 +382,7 @@
         },
         {
           "baslik": "1963 JCDH → Beecher → Belmont (1979)",
-          "aciklama": "Jewish Chronic Disease Hospital davası, Henry Beecher'ın 1966 ifşası, Tuskegee/Guatemala ve ACHRE raporları Etik Kurul (IRB) ile Belmont Raporu'nu kurdu."
+          "aciklama": "1963 JCDH davası, 1966 Beecher ifşası ve 1972 Tuskegee skandalı 1974 IRB ile 1979 Belmont Raporu'nu kurdu; 1995 ACHRE ve 2010 Guatemala incelemeleri federal özür ve denetim reformlarını derinleştirdi."
         }
       ],
       "alt_not": "Guatemala (1946–1948), Tuskegee (1932–1972) ve Sovyet cezalandırıcı psikiyatrisi, kurumsal denetim olmadan yasal güvencelerin çöktüğünü gösterdi.",
@@ -415,11 +416,11 @@
         },
         {
           "baslik": "Kelsey Direnişi, DES ve Dalkon Shield",
-          "aciklama": "Frances Kelsey 1962'de Talidomid'i durdururken; Tatum (1975) Dalkon Shield ipinde bakteri geçişini, CDC (1983) ise beş kat yüksek pelvik enfeksiyon riskini belgeledi."
+          "aciklama": "Frances Kelsey 1962'de Talidomid'i durdururken; 1953'te etkisizliği kanıtlanan DES'in yıllarca reçetelenmesi ile Tatum (1975) ve CDC'nin (1983) Dalkon Shield enfeksiyon bulguları 1976 Cihaz Yasası'nı getirdi."
         },
         {
-          "baslik": "Obstetrik Şiddet ve Biyobanka Rızası",
-          "aciklama": "Semmelweis (98,4 vs 36,2) klinik gözlemlerinden DSÖ 2014 doğumda saygı bildirgesine ve 2010 Havasupai DNA davası (Hart & Sobraske raporu → uzlaşma) uzanan etik standart."
+          "baslik": "Obstetrik Saygısızlık ve Biyobanka Rızası",
+          "aciklama": "Semmelweis (98,4 vs 36,2) klinik gözlemlerinden DSÖ 2014 doğumda saygı bildirgesine ve 2010 Havasupai DNA uzlaşmasına (Hart & Sobraske raporu) uzanan etik standartlar."
         }
       ],
       "alt_not": "1967 David Reimer ve interseks bebek cerrahileri, çocuk bedeninde rızasız ve geri dönüşsüz müdahale yasağı mücadelesini doğurdu.",
@@ -452,7 +453,7 @@
         },
         {
           "baslik": "Standart İlaç Dozları ve Kadın Sağlığı",
-          "aciklama": "Zolpidem (2013 FDA kadın dozu yarıya indirimi) ve klasik kalp krizi semptom tanımları, erkek referans bedeninin klinik körlüğünü kanıtladı."
+          "aciklama": "Zolpidem (2013'te FDA'nın kadın dozunu yarıya indirmesi) ve klasik kalp krizi semptom tanımları, erkek referans bedeninin klinik körlüğünü kanıtladı."
         },
         {
           "baslik": "Nabız Oksimetresi ve Yapay Zekâ",
@@ -474,21 +475,21 @@
       "sira": 14,
       "bolum_etiketi": "BÖLÜM II · TARİHSEL İNCELEME",
       "baslik": "Küresel Klinik Araştırma Ekolojisi: 10/90 Açığı ve Yetim İlaçlar",
-      "alt_baslik": "Günümüzde etik ihlaller çoğu zaman açık şiddetten ziyade ilaç geliştirme ekonomisinin ve 'etik ihracı' coğrafyasının içine gizlenir.",
+      "alt_baslik": "Günümüzde etik gerilimler çoğu zaman açık zorlamadan ziyade Ar-Ge finansman modellerinin ve küresel araştırma eşitsizliklerinin içinde ortaya çıkar.",
       "tema": "acik",
       "vurgulu_metrikler": [
         "2001 Doha Bildirgesi",
         "2018 TRUST Etik İhracı Kodu",
-        "7.000+ Nadir Hastalık"
+        "6.000–7.000 Nadir Hastalık"
       ],
       "maddeler": [
         {
-          "baslik": "Etik İhracı ve Profesyonel Denekler",
-          "aciklama": "Faz-1 denemelerinin geçim sıkıntısı içindeki gençleri 'profesyonel gönüllüye' dönüştürmesi ve klinik araştırmaların düşük denetimli ülkelere kaydırılması."
+          "baslik": "Etik İhracı ve Faz I Gönüllüleri",
+          "aciklama": "ICH-GCP standartlarına rağmen sosyoekonomik kırılganlığın Faz I gönüllü havuzunda orantısız temsil üretmesi ve küreselleşen klinik araştırmalarda eşit etik denetim ile deney sonrası erişim ihtiyacı."
         },
         {
           "baslik": "Küresel 10/90 Araştırma Açığı",
-          "aciklama": "Ar-Ge bütçelerinin büyük bölümü yüksek gelirli pazarlardaki kronik hastalıklara yönelirken yüksek yoksulluk hastalıkları ve aşı erişim eşitsizliği (COVID-19 dönemi dahil) derinleşti."
+          "aciklama": "Ar-Ge bütçelerinin büyük bölümü yüksek gelirli pazarlardaki kronik hastalıklara yönelirken ihmal edilmiş yoksulluk hastalıkları ve aşı erişim eşitsizliği (COVID-19 dönemi dahil) derinleşti."
         },
         {
           "baslik": "Nadir Hastalıklar ve Yetim İlaç Paradoksu",
@@ -514,7 +515,7 @@
       "tema": "acik",
       "vurgulu_metrikler": [
         "26 Dönüm Noktası (1900–2023)",
-        "Hasta & Hekim Muhalefeti",
+        "Hasta & Hekim Etik İtirazı",
         "Hukuki & Kurumsal Kazanımlar"
       ],
       "maddeler": [
@@ -544,7 +545,7 @@
     {
       "sira": 16,
       "bolum_etiketi": "BÖLÜM III · SONUÇ VE ADİL TIP GÜNDEMİ",
-      "baslik": "Sonuç ve Sentez: 45 Dosyadan Çıkan 4 Temel Ders",
+      "baslik": "Sonuç ve Sentez: 46 Dosyadan Çıkan 4 Temel Ders",
       "alt_baslik": "Farklı yüzyıl ve kıtalardan derlenen vakalar, tıp tarihi boyunca kendini tekrarlayan dört yapısal kırılmayı ve çözüm yönünü ortaya koyar.",
       "tema": "acik",
       "vurgulu_metrikler": [
@@ -591,7 +592,7 @@
       "maddeler": [
         {
           "baslik": "Araştırmacı ve Etik Kurullar",
-          "aciklama": "Cinsiyet, yaş, pigment ve sosyoekonomik çeşitliliği zorunlu örneklem kriteri yapmak; toplum sözcülerine etik kurullarda gerçek veto yetkisi tanımak."
+          "aciklama": "Cinsiyet, yaş, pigment ve sosyoekonomik çeşitliliği zorunlu örneklem kriteri yapmak; etik kurullarda hasta ve toplum temsilcilerine etkin ve bağlayıcı söz hakkı tanımak."
         },
         {
           "baslik": "Tıp Fakülteleri ve Eğitim Müfredatı",
@@ -603,7 +604,7 @@
         },
         {
           "baslik": "Hasta ve Gençler İçin 5 Onam Sorusu",
-          "aciklama": "1) Standart tedavi mi araştırma mı? 2) Veri/dokularım başka amaçla kullanılacak mı? 3) Alternatif ve çekilme hakkım ne? 4) Veride benim profilim temsil ediliyor mu? 5) Zarar görürsem hukuki güvencem kim?"
+          "aciklama": "1) Standart tedavi mi, araştırma mı? 2) Bilinen riskler, yan etkiler ve alternatifler neler? 3) Kişisel verilerim ve biyolojik örneklerim gelecekte başka amaçlarla kullanılacak mı? 4) Reddedersem veya çekilirsem mevcut bakımım etkilenir mi? 5) Bağımsız etik kurul onayı ve zarar güvencesi var mı?"
         }
       ],
       "alt_not": "Yazdırılabilir 5 Soru Cep Kartına ve detaylı çözüm matrisine sitenin 'Adil Tıp & Haklar' bölümünden ulaşılabilir.",
@@ -663,11 +664,11 @@
         },
         {
           "baslik": "Düzeltme ve Birincil Belge Önerin",
-          "aciklama": "Her vaka dosyasındaki 'Düzeltme / Kaynak Öner' butonundan veya bilgi@saglikhakki.net üzerinden yeni arşiv kaydı iletebilirsiniz; değişiklikler Düzeltme Günlüğü'nde yayımlanır."
+          "aciklama": "Her vaka dosyasındaki 'Düzeltme / Kaynak Öner' butonundan veya bilgi@saglikhakki.net üzerinden yeni arşiv kaydı iletebilirsiniz; doğrulanmış katkılarla dosya açık biçimde güncellenir."
         },
         {
           "baslik": "Dijital Sergiyi Keşfedin",
-          "aciklama": "Tüm 45 dosyaya, kronolojik Zaman & Mekân Atlası'na, Gölge Arşiv'e ve Adil Tıp rehberine hafiza.saglikhakki.net adresinden erişebilirsiniz."
+          "aciklama": "Tüm 46 dosyaya, kronolojik Zaman & Mekân Atlası'na, Gölge Arşiv'e ve Adil Tıp rehberine hafiza.saglikhakki.net adresinden erişebilirsiniz."
         }
       ],
       "alt_not": "Sağlık Hakkı Derneği · Hafıza Merkezi – Hafıza ve Gençlik Programı · bilgi@saglikhakki.net · hafiza.saglikhakki.net",
@@ -684,7 +685,7 @@
       "alt_baslik": "Adı arşivlerde geri verilen tanıklara, etik itirazıyla tıbbı dönüştüren sağlık emekçilerine, araştırmacılara ve hak savunucularına saygıyla.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "45 Vaka · 126 Kaynak · 26 Etik Dönümü",
+        "46 Vaka · 132 Kaynak · 26 Etik Eşik",
         "CC BY-NC-SA 4.0 Açık Erişim",
         "TR & EN Çift Dilli Sergi"
       ],
@@ -699,7 +700,7 @@
         },
         {
           "baslik": "Kalıcı Çevrimiçi Arşiv",
-          "aciklama": "Tüm vaka dosyalarına, APA/BibTeX atıf kartlarına, coğrafi çoklu haritaya ve güncel düzeltme günlüğüne hafiza.saglikhakki.net üzerinden erişebilirsiniz."
+          "aciklama": "Tüm 46 vaka dosyasına, APA/BibTeX atıf kartlarına, coğrafi çoklu haritaya ve açık arşiv kapılarına hafiza.saglikhakki.net üzerinden erişebilirsiniz."
         }
       ],
       "alt_not": "Sağlık Hakkı Derneği · Hafıza Merkezi – Hafıza ve Gençlik Programı · bilgi@saglikhakki.net · hafiza.saglikhakki.net",

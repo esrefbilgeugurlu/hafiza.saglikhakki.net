@@ -41,6 +41,10 @@ const MEDIA_FRAMING_MAP: Record<string, MediaFraming> = {
     focalPoint: "50% 18%",
     cardFit: "contain",
   },
+  "/archive-media/istanbul-universitesi-1933.jpg": {
+    focalPoint: "55% 22%",
+    cardFit: "cover",
+  },
   "/archive-media/el-tor-quarantine-loc.jpg": {
     focalPoint: "50% 38%",
     cardFit: "cover",

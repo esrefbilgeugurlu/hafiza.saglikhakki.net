@@ -57,16 +57,16 @@
       "Sınıf Ayrımı ve Yoksulluk",
       "Ataerkillik ve Kadın Bedeni"
     ],
-    "ozet": "Modern biyomedikal onam belgelerinden yüzyıllar önce Osmanlı şer'iyye sicillerinde, özellikle fıtık ve mesane taşı gibi yüksek riskli ameliyatlar öncesinde kadı ve şahitler huzurunda düzenlenen yazılı 'rıza senetleri' (hüccet-i şer'iyye) yer alırdı. Bursa şer'iyye sicilindeki 24 Ağustos 1524 tarihli belge (A-40/221a), hasta Dimitri bin Nikola ile cerrah Seydî Ali bin Berekât arasında 300 akçe ücret ve cerrahi risk mutabakatını kayda geçirir; 17. yüzyıl Üsküdar sicillerinde ise Küpeli Saliha Hatun gibi kadın cerrahların akdettiği rıza senetleri belgelenmiştir.",
+    "ozet": "Modern biyomedikal onam belgelerinden yüzyıllar önce Osmanlı şer'iyye sicillerinde, özellikle fıtık ve mesane taşı gibi yüksek riskli ameliyatlar öncesinde kadı ve şahitler huzurunda düzenlenen yazılı 'rıza senetleri' (hüccet-i şer'iyye / rıza-nâme) yer alırdı. Bursa şer'iyye sicilindeki 24 Ağustos 1524 tarihli belge (A-40/221a), hasta Dimitri bin Nikola ile cerrah Seydî Ali bin Berekât arasında 300 akçe ücret ve cerrahi risk mutabakatını kayda geçirir; 17. yüzyıl Üsküdar sicillerinde ise Küpeli Saliha Hatun gibi kadın cerrahların akdettiği rıza senetleri belgelenmiştir. Ancak bu belgeler modern tıbbi aydınlatılmış onamla özdeş olmayıp yüksek riskli operasyonlarda cerrahı diyet ve tazminat davasından koruyan hukuki ibra mutabakatlarıdır.",
     "iktidar_faili_ve_mekanizma": "Osmanlı yargı ve tazminat hukukunda (kısas ve diyet yükümlülüğü) hekimi cezai ve mali takipten koruyan sözleşmesel ibra düzeni ile dönemin cerrahi risk paylaşımı.",
     "silinen_isimler": [
       "Bursa, Üsküdar ve Anadolu şer'iyye sicillerinde ameliyat öncesi risk sözleşmesine imza atan sıradan hastalar",
       "Küpeli Saliha Hatun (17. yüzyıl Üsküdar sicillerinde kayda geçen kadın cerrah)"
     ],
-    "direnis_ve_karsi_bellek": "Şer'iyye sicilleri araştırmacıları ve tıp tarihçilerinin (Ömür Şaylıgil ve Hilmi Özden, 2014 vd.) arşivlerden bu erken hasta-cerrah yazılı sözleşmelerini gün ışığına çıkararak rıza tarihini yalnızca 20. yüzyıl Batı metinleriyle sınırlayan tek yönlü anlatıyı düzeltmesi.",
+    "direnis_ve_karsi_bellek": "Şer'iyye sicilleri araştırmacıları ve tıp tarihçilerinin (Ömür Şaylıgil ve Hilmi Özden, 2014 vd.) arşivlerden bu erken hasta-cerrah yazılı sözleşmelerini gün ışığına çıkararak yazılı rıza tarihini yalnızca 20. yüzyıl Batı metinleriyle sınırlayan tek yönlü anlatıyı düzeltmesi.",
     "bugunku_izi": "Yazılı rızanın yalnızca hekimi davadan koruyan bir 'sorumluluk reddi' kâğıdına dönüşmemesi; 1998 Hasta Hakları Yönetmeliği'nde olduğu gibi hastanın kendi bedeni üzerinde özgür ve anlaşılır bilgiyle karar vermesini sağlaması.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
-    "belirsizlik_ve_sinir": "16. ve 17. yüzyıl Osmanlı rıza senetleri hastanın operasyona onayını ve ücreti kayıt altına alsa da, birincil hukuki işlevi komplikasyon veya ölüm halinde cerrahı İslam hukukundaki 'diyet' (kan parası) davalarından ibra etmekti; bu nedenle günümüzdeki hasta özerkliği merkezli aydınlatılmış onam kavramıyla birebir özdeşleştirilemez.",
+    "belirsizlik_ve_sinir": "Bu arşiv kayıtları günümüz tıbbından üç temel noktada ayrılır: (1) Tarihsel cerrahi rıza senedi (hüccet-i şer'iyye / rıza-nâme) modern biyomedikal aydınlatılmış onam değildir; esasen yüksek riskli ameliyatlarda ölüm veya komplikasyon hâlinde cerrahı İslam hukukundaki diyet/tazminat davasından koruyan hukuki sorumluluk ve ibra mutabakatıdır. (2) Belgenin varlığı, hastanın tüm klinik risk ve tedavi alternatifleri hakkında çağdaş standartlarda bilgilendirildiğini kanıtlamaz. (3) Kadı ve şahitler huzurunda düzenlenmesi modern bağımsız etik kurul veya güncel hasta hakları güvencesiyle aynı anlama gelmez; buna karşın cerrahi sorumluluk ve yazılı rıza kaydının modern tıptan yüzyıllar önce hukuki gelenekte yer aldığını gösteren özgün bir tarihsel belgedir.",
     "kaynaklar": [
       {
         "tur": "Hakemli Makale",
@@ -178,17 +178,17 @@
       "Ataerkillik ve Kadın Bedeni",
       "Sınıf Ayrımı ve Yoksulluk"
     ],
-    "ozet": "1842-1843'te Mekteb-i Tıbbiye bünyesinde Ebelik Sınıfı'nın açılmasıyla başlayan doğumu tıbbileştirme süreci, geleneksel kadın ebeleri 'cahil acuze' olarak damgalarken doğum otoritesini erkek hekimlere aktardı. Aynı yüzyılın sonunda yayılan frengi salgınında (1884 Altıncı Daire-i Belediye Nizamnamesi ve 1915 Emraz-ı Zühreviye Nizamnamesi) seks işçisi ve yoksul kadınlar polis-hekim denetiminde zorunlu muayeneye tabi tutulurken, hastalığı taşıyan erkek müşteriler benzer bir denetimden muaf bırakıldı.",
-    "iktidar_faili_ve_mekanizma": "Modernleşen Osmanlı devletinin nüfus ve halk sağlığı bürokrasisi; polis-tıp iş birliğiyle yürütülen cinsiyetçi ve sınıfsal sıhhi gözetim.",
+    "ozet": "1842-1843'te Mekteb-i Tıbbiye bünyesinde Ebelik Sınıfı'nın açılması bir yandan kadınlara resmî tıp eğitimi ve diploma yolu açarak devlet denetiminde eğitimli (diplomalı) bir kadın ebelik kuşağı oluştururken, diğer yandan matbu tıp söyleminde geleneksel ebeleri 'cahil acuze' diye damgalayarak doğumu özellikle büyük kent hastanelerinde erkek hekimlerin otoritesine yaklaştıran tıbbileştirme sürecini başlattı. Buna karşılık geleneksel ebeler fiiliyatta tamamen tasfiye edilmedi ve Anadolu ile kent yoksulları arasında evde doğum uzun süre baskın kaldı. Aynı yüzyılın sonunda yayılan frengi salgınında ise (1884 Altıncı Daire-i Belediye Nizamnamesi ve 1915 Emraz-ı Zühreviye Nizamnamesi) zorunlu haftalık muayene ve tecrit yükü seks işçisi ve yoksul kadınlara yüklenirken erkek müşteriler benzer denetimden muaf tutuldu.",
+    "iktidar_faili_ve_mekanizma": "Modernleşen Osmanlı devletinin nüfus ve halk sağlığı bürokrasisi; kent hastaneleri merkezli obstetrik hiyerarşi ile polis-tıp iş birliğiyle yürütülen cinsiyetçi ve sınıfsal sıhhi gözetim.",
     "silinen_isimler": [
       "Tıp yayınlarında 'kocakarı / acuze' diye anonimleştirilen geleneksel Osmanlı ebeleri",
       "Zührevi Hastalıklar Hastanesi ve zabtiye kayıtlarındaki adsız yoksul kadınlar"
     ],
     "arastirma_notu_adsizlik": "Resmi arşivler kadınları çoğu zaman yalnızca 'fuhuşla iştigal eden' veya 'gayri diplomalı kabile' kategorileri altında anonim vaka olarak kaydetmiştir.",
-    "direnis_ve_karsi_bellek": "Geleneksel ebelerin mahalle içi dayanışma ağlarıyla pratiklerini sürdürmesi; geç Osmanlı kadın dergilerinde kadınların sağlık ve eğitim hakkı taleplerinin yükselmesi.",
-    "bugunku_izi": "Doğumda obstetrik şiddet tartışmaları ve cinsel sağlık politikalarında kadın bedeninin orantısız biçimde denetlenmesine yönelik eleştiriler.",
+    "direnis_ve_karsi_bellek": "Diplomalı ve geleneksel kadın ebelerin mahalle içi doğum ve bakım ağlarını sürdürmesi; geç Osmanlı kadın dergilerinde kadınların tıp eğitimi ve sağlık hakkı taleplerinin yükselmesi.",
+    "bugunku_izi": "Doğumda obstetrik saygısızlık tartışmaları ve cinsel sağlık politikalarında kadın bedeninin orantısız biçimde denetlenmesine yönelik eleştiriler.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
-    "belirsizlik_ve_sinir": "Ebelik modernleşmesi ve frengi mücadelesi anne-bebek ölümleri ile salgınları azaltma gibi somut halk sağlığı ihtiyaçlarına da yanıt veriyordu; vaka tek boyutlu bir baskı değil, modernleşme ile ataerkil denetimin iç içe geçişi olarak okunmalıdır.",
+    "belirsizlik_ve_sinir": "Bu dosya aşırı genellemeden kaçınmak için dört katmanı açıkça ayrıştırır: (1) 1842–1843 Mekteb-i Tıbbiye Ebelik Sınıfı aynı zamanda kadınlara resmî tıp eğitimi ve diploma yolu açarak yeni bir eğitimli kadın ebe kuşağı yaratmıştır. (2) Geleneksel ebeler matbu tıp dergilerinde sıkça küçümsense de fiiliyatta tasfiye edilmemiş, uzun süre sahada belirleyici kalmıştır. (3) Doğumun erkek hekimlerin otoritesine geçmesi öncelikle büyük kent hastaneleri, zor/komplike doğumlar ve üst/orta sınıflarda başlamış; Anadolu'da ve kent yoksullarında kadın ebelerle evde doğum 20. yüzyıl boyunca ağırlığını korumuştur. (4) 1884 ve 1915 frengi düzenlemelerindeki zorunlu muayene ve tecrit yükünün seks işçisi ve yoksul kadınlara yüklenip erkek müşterilerin muaf tutulması ayrı bir cinsiyet eşitsizliği katmanıdır.",
     "kaynaklar": [
       {
         "tur": "Akademik Kitap",
@@ -224,7 +224,7 @@
       "Irkçılık ve Sömürgecilik",
       "Ataerkillik ve Kadın Bedeni"
     ],
-    "ozet": "'Modern Jinekolojinin Babası' olarak anılan cerrah J. Marion Sims, doğum sonrası gelişen vezikovajinal fistül onarım tekniğini ve modern spekulumun öncülünü Alabama'da köleleştirilmiş siyah kadınlar üzerinde geliştirdi. Sims, eter anestezisinin Boston'daki ilk halka açık klinik gösteriminden (Ekim 1846) on ay önce, Aralık 1845'te ameliyatlara başladı ve eterin 1846 sonundan itibaren cerrahi pratiğe girmesinden sonra da 'yeterince ağrılı değil' iddiasıyla Anarcha (~30 kez), Betsey ve Lucy'yi 1849'a dek anestezisiz ameliyat etmeyi sürdürdü; ameliyat sonrası ise bağımlılık yaratan afyon verdi.",
+    "ozet": "'Modern Jinekolojinin Babası' olarak anılan cerrah J. Marion Sims, doğum sonrası gelişen vezikovajinal fistül onarım tekniğini ve modern spekulumun öncülünü Alabama'da köleleştirilmiş siyah kadınlar üzerinde geliştirdi. Sims, eter anestezisinin Boston'daki ilk halka açık klinik gösteriminden (Ekim 1846) on ay önce, Aralık 1845'te ameliyatlara başladı ve eterin 1846 sonundan itibaren cerrahi pratiğe girmesinden sonra da 'yeterince ağrılı değil' iddiasıyla Anarcha'yı (kendi 1884 tarihli anılarına göre iyileşmeyle sonuçlanan 30. ameliyata dek yaklaşık 30 kez) ile farklı sayıda operasyonlara maruz kalan Betsey ve Lucy'yi 1849'a dek anestezisiz ameliyat etmeyi sürdürdü; ameliyat sonrası ise bağımlılık yaratan afyon verdi.",
     "iktidar_faili_ve_mekanizma": "Kölelik mülkiyet rejimi; kadınların rızası yerine köle sahiplerinin sözleşmeli izniyle yürütülen cerrahi denemeler ve siyah hastaların acı eşiğini küçümseyen ırkçı tıbbi mit.",
     "silinen_isimler": [
       "Anarcha",
@@ -236,14 +236,21 @@
     "direnis_ve_karsi_bellek": "Köleleştirilmiş kadınların birbirlerine ameliyat sonrası bakım sağlayarak hayatta kalma dayanışması kurması; siyah feminist tarihçilerin ve aktivistlerin mücadelesiyle Sims'in New York Central Park'taki heykelinin Nisan 2018'de kaldırılması ve Eylül 2021'de Montgomery, Alabama'da Michelle Browder öncülüğünde 'Jinekolojinin Anneleri' anıtının dikilmesi.",
     "bugunku_izi": "Siyah hastaların acı eşiğinin daha yüksek olduğuna dair yanlış inancın modern tıp öğrencileri ve ağrı yönetimi pratiklerinde hâlâ izlerinin görülmesi.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
-    "belirsizlik_ve_sinir": "Ameliyat detaylarının ana birincil kaynağı Sims'in kendi makaleleri ve otobiyografisidir; kadınların kendi sesinden yazılı tanıklık bulunmamaktadır.",
+    "belirsizlik_ve_sinir": "Çağdaş hastane ameliyat defterleri günümüze ulaşmadığı için 'yaklaşık 30 ameliyat' anlatısının birincil kaynağı J. Marion Sims'in yıllar sonra kaleme aldığı otobiyografisidir (The Story of My Life, D. Appleton & Co., 1884, özellikle s. 241–246 — Anarcha'nın 30. ameliyatta iyileşmesi) ve ikincil tarih yazımıdır (Cooper Owens, 2017; Washington, 2006). Anarcha ile Betsey ve Lucy'ye uygulanan müdahaleler özdeş değildir; her birine uygulanan operasyon sayısı farklıdır, Betsey ve Lucy için kesin ameliyat sayısı kayıtlarda net değildir ve kadınların kendi sesinden yazılı tanıklık bulunmamaktadır.",
     "kaynaklar": [
       {
         "tur": "Birincil Arşiv",
-        "referans": "J. Marion Sims, 'On the treatment of vesico-vaginal fistula', American Journal of the Medical Sciences, 23, 1852, 59-82; J. Marion Sims, The Story of My Life (D. Appleton & Co., 1884)",
-        "kanit_notu": "J. Marion Sims'in 1852 tarihli klinik raporunu ve 1884 anılarında anestezi olmaksızın uyguladığı ameliyatları kendi beyanıyla belgeler.",
+        "referans": "J. Marion Sims, 'On the treatment of vesico-vaginal fistula', American Journal of the Medical Sciences, 23, 1852, 59-82",
+        "kanit_notu": "J. Marion Sims'in 1852 tarihli ilk klinik olgu raporunu ve geliştirilen cerrahi tekniği belgeler.",
         "url": "https://doi.org/10.1097/00000441-185201000-00004",
         "url_etiketi": "DOI (1852)"
+      },
+      {
+        "tur": "Birincil Arşiv",
+        "referans": "J. Marion Sims, The Story of My Life (New York: D. Appleton & Co., 1884), s. 241–246",
+        "kanit_notu": "Anarcha'ya uygulanan yaklaşık 30 ameliyat (s. 241–246) ile Betsey ve Lucy üzerindeki müdahalelerin otobiyografik birincil kaynağını sunar.",
+        "url": "https://archive.org/details/storyofmylif00sims",
+        "url_etiketi": "Internet Archive (1884)"
       },
       {
         "tur": "Akademik Kitap",
@@ -392,8 +399,8 @@
   },
   {
     "id": "britanya-hindistani-veba-kamplari-1897",
-    "baslik": "Britanya Hindistanı: 1897 Salgın Yasası, Zorunlu Veba Kampları ve Mulkowal Faciası",
-    "donem": "1896–1905",
+    "baslik": "Britanya Hindistanı: 1897 Salgın Yasası, Zorunlu Veba Kampları ve Mulkowal Olayı",
+    "donem": "1896–1907",
     "yil_siralama": 1897,
     "cografya": "Bombay (Mumbai), Poona (Pune) ve Pencap (Mulkowal), Britanya Hindistanı",
     "kapsam": "Küresel",
@@ -401,16 +408,16 @@
       "Irkçılık ve Sömürgecilik",
       "Sınıf Ayrımı ve Yoksulluk"
     ],
-    "ozet": "1896 Bombay hıyarcıklı veba salgınının ardından Britanya sömürge yönetimi 4 Şubat 1897'de olağanüstü yetkiler tanıyan Salgın Hastalıklar Yasası'nı (Epidemic Diseases Act, 1897) çıkardı. Silahlı askerlerin ev baskınları, tren istasyonlarında kamuya açık beden muayeneleri, yoksul mahallelerin yıkımı ve zorunlu veba tecrit kampları derin toplumsal öfke yarattı. Aynı dönemde Waldemar Haffkine'in yeni veba aşısı hapishanelerde ve yoksul yerleşimlerde kitlesel olarak test edilirken, 1902'de Pencap Mulkowal'da (üretim sterilite kontrolü eksikliği nedeniyle) kontamine aşı şişesinden tetanos bulaşması 19 köylünün ölümüne yol açtı.",
-    "iktidar_faili_ve_mekanizma": "Britanya sömürge yönetiminin askeri karantina baskısı, ırksal/sınıfsal ayrımcılık içeren tren-ev denetimleri ve üretim kalite denetimi eksikliğiyle birleşen kolonyal aşı kampanyaları.",
+    "ozet": "1896 Bombay hıyarcıklı veba salgınının ardından Britanya sömürge yönetimi 4 Şubat 1897'de olağanüstü yetkiler tanıyan Salgın Hastalıklar Yasası'nı (Epidemic Diseases Act, 1897) çıkardı. Silahlı askerlerin ev baskınları, tren istasyonlarında kamuya açık beden muayeneleri, yoksul mahallelerin yıkımı ve zorunlu veba tecrit kampları derin toplumsal öfke yarattı. Aynı dönemde Waldemar Haffkine'in geliştirdiği veba aşısı hapishanelerde ve yoksul yerleşimlerde yaygın biçimde uygulanırken, 1902 yılında Pencap'ın Mulkowal köyünde aşılama sonrasında tetanos vakaları ve 19 ölüm meydana geldi. Olay, aşı üretiminde sterilizasyon, dolum ve saha uygulama protokolleri hakkında ciddi tartışmalara yol açtı. Sömürge yönetiminin ilk soruşturması Haffkine'in sorumluluğunu gündeme getirdiyse de, sonraki bağımsız bilimsel incelemeler ve Haffkine'in 1907'de resmen aklanması, olayın tek bir kişiye ya da kesinleşmiş bir laboratuvar üretim hatasına indirgenemeyeceğini gösterdi.",
+    "iktidar_faili_ve_mekanizma": "Britanya sömürge yönetiminin askeri karantina baskısı, ırksal/sınıfsal ayrımcılık içeren tren-ev denetimleri ve olağanüstü dönem aşı kampanyalarındaki kurumsal hesap verebilirlik boşlukları.",
     "silinen_isimler": [
       "1897 Poona ve Bombay veba kamplarında rızasız tecrit ve yıkımlara maruz bırakılan yoksul kent sakinleri",
-      "1902 Mulkowal aşı kontaminasyonu faciasında yaşamını yitiren 19 Pencaplı köylü"
+      "1902 Mulkowal tetanos olayında yaşamını yitiren 19 Pencaplı köylü"
     ],
-    "direnis_ve_karsi_bellek": "Hint basınının (Kesari ve Bal Gangadhar Tilak) sömürgeci karantina zorbalığını ifşa etmesi, zorunlu muayenelere karşı kitlesel grev ve mahalle dayanışması; Mulkowal sonrası sömürge laboratuvarlarında sterilite ve dolum kontrol protokollerinin sıkılaştırılması.",
-    "bugunku_izi": "1897 tarihli kolonyal Salgın Hastalıklar Yasası'nın Güney Asya hukuk sistemlerinde bıraktığı tartışmalı olağanüstü hâl mirası ve salgın müdahalelerinde halkın güvenini kazanan rıza odaklı yaklaşımın önemi.",
+    "direnis_ve_karsi_bellek": "Hint basınının (Kesari ve Bal Gangadhar Tilak) sömürgeci karantina zorbalığını ifşa etmesi, zorunlu muayenelere karşı kitlesel grev ve mahalle dayanışması; Ronald Ross ve Lister Enstitüsü dâhil bilim insanlarının Mulkowal soruşturmasındaki savunması ve sonrasında hem saha aşılama tekniklerinin hem laboratuvar kalite standartlarının sıkılaştırılması.",
+    "bugunku_izi": "1897 tarihli kolonyal Salgın Hastalıklar Yasası'nın Güney Asya hukuk sistemlerinde bıraktığı tartışmalı olağanüstü hâl mirası ve salgın müdahalelerinde halkın güvenini kazanan rıza odaklı şeffaf denetim yaklaşımlarının önemi.",
     "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
-    "belirsizlik_ve_sinir": "Haffkine'in 1897 Bombay aşısı sonraki dönem veba ölümlerini düşürmekte etkili bulunmuş, ancak 1902 Mulkowal tetanos kazası seri üretim/sterilite denetimi ve sömürgeci tıbbi hesap verebilirlik krizini açığa çıkarmıştır.",
+    "belirsizlik_ve_sinir": "1902 Mulkowal olayında (şişe 53N) sömürge soruşturması ilk aşamada Waldemar Haffkine'i ve Bombay laboratuvarındaki hazırlama sürecini sorumlu tutarak Haffkine'i görevden aldı. Ancak Ronald Ross ve Lister Enstitüsü dâhil bağımsız bilim insanlarının incelemeleri kontaminasyonun saha uygulamasında (şişe açılırken kullanılan aletin yere düşüp yeterince sterilize edilmeden yeniden kullanılması olasılığı) meydana gelmiş olabileceğini ortaya koydu ve Haffkine 1907'de resmen aklandı. Bu nedenle laboratuvar sterilitesi ile saha kontaminasyonu tartışması kesinleşmiş bir üretim hatasına indirgenemez.",
     "kaynaklar": [
       {
         "tur": "Mevzuat / Tutanak",
@@ -429,9 +436,16 @@
       {
         "tur": "Akademik Kitap",
         "referans": "Pratik Chakrabarti, Bacteriology in British India: Laboratory Medicine and the Tropics (University of Rochester Press, 2012)",
-        "kanit_notu": "Waldemar Haffkine'in hapishane/saha aşı testleri ile 1902 Mulkowal kontaminasyon soruşturmasını inceler.",
+        "kanit_notu": "Waldemar Haffkine'in hapishane/saha aşı testleri ile 1902 Mulkowal soruşturmasını inceler.",
         "url": "https://doi.org/10.1515/9781580467919",
         "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Eli Chernin, 'Ross defends Haffkine: the aftermath of the vaccine-associated Mulkowal disaster of 1902', Journal of the History of Medicine and Allied Sciences, 46(2), 1991, 201-218 (PMID: 2056169)",
+        "kanit_notu": "1902 Mulkowal olayı sonrası laboratuvar vs. saha kontaminasyonu tartışmasını, Ronald Ross'un savunmasını ve Haffkine'in 1907'de aklanmasını belgeler.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2056169/",
+        "url_etiketi": "PubMed"
       }
     ]
   },
@@ -611,46 +625,46 @@
   },
   {
     "id": "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926",
-    "baslik": "Erken Cumhuriyet Sıtma ve Trahom Mücadelesi ile 1933 Tıp Reformu",
+    "baslik": "Erken Cumhuriyet'te Sıtma ve Trahom Mücadelesi (1925–1946)",
     "donem": "1925–1946",
     "yil_siralama": 1926,
-    "cografya": "Adana (Çukurova), Aydın, Adıyaman, Malatya ve Ankara / İstanbul (Türkiye)",
+    "cografya": "Adana (Çukurova), Aydın, Adıyaman, Malatya ve Ankara, Türkiye Cumhuriyeti",
     "kapsam": "Türkiye / Cumhuriyet",
     "eksenler": [
       "Sınıf Ayrımı ve Yoksulluk",
       "Kamu Sağlığı Yönetişimi ve Şeffaflık"
     ],
-    "ozet": "Cumhuriyet'in ilk yıllarında Anadolu nüfusunun önemli bir kısmını kıran sıtma ve trahoma karşı Sağlık Bakanı Dr. Refik Saydam öncülüğünde 1926 tarihli 839 Sayılı Sıtma Mücadelesi Kanunu çıkarıldı; ücretsiz kinin dağıtımı, gezici trahom dispanserleri ve bataklık kurutma seferberliği başlatıldı. Ancak bu halk sağlığı başarısı, kırsal halka getirilen zorunlu kan frotisi muayenesi, ücretsiz bedenî çalışma (bataklık drenajı) mükellefiyetleri ve cezai yaptırımlarla birlikte yürüdü. 1933 Üniversite Reformu (2252 Sayılı Kanun) ise Nazi Almanyası'ndan kaçan Philipp Schwartz, Erich Frank, Julius Hirsch ve Rudolf Nissen gibi bilim insanlarını Türkiye tıp fakültelerine ve Hıfzıssıhha'ya kazandırarak araştırma altyapısını dönüştürdü.",
-    "iktidar_faili_ve_mekanizma": "Merkezî kamu sağlığı seferberliğinin ücretsiz tedavi ve kurum inşası sağlarken köylü nüfus üzerinde zorunlu muayene ve ücretsiz drenaj çalışma mükellefiyeti kurması.",
+    "ozet": "Cumhuriyet'in ilk yıllarında Anadolu nüfusunun önemli bir kısmını kıran sıtma ve trahoma karşı Sağlık Bakanı Dr. Refik Saydam ile Dr. Nuri Fehmi Ayberk öncülüğünde yaygın kırsal halk sağlığı seferberliği yürütüldü. 13 Mayıs 1926 tarihli 839 Sayılı Sıtma Mücadelesi Kanunu (Resmî Cerîde, 29 Mayıs 1926, Sayı: 384) yoksul köylüye ve yükümlülere ücretsiz kinin dağıtımını düzenlerken (Md. 3), 15–65 yaş arası yerel halkı küçük su birikintilerinin kurutulmasında nakdî veya bedenî çalışma yükümlülüğüyle görevlendirdi (Md. 6) ve kurutulamayan büyük bataklık bölgelerinde köy nakline kadar giden yetkiler tanıdı (Md. 13). Zorunlu muayene, kan frotisi taraması ve trahom dispanserleri 1930 tarihli 1593 Sayılı Umumi Hıfzıssıhha Kanunu ve saha talimatlarıyla pekiştirildi.",
+    "iktidar_faili_ve_mekanizma": "Merkezî kamu sağlığı seferberliğinin ücretsiz tedavi ve trahom/sıtma dispanserleri kurarken köylü nüfus üzerinde 839 Sayılı Kanun (Md. 6, Md. 13) ve 1593 Sayılı Kanun üzerinden zorunlu muayene, ücretsiz drenaj çalışma mükellefiyeti ve idari yaptırımlar öngörmesi.",
     "silinen_isimler": [
-      "Adana, Aydın ve Güneydoğu Anadolu köylerinde zorunlu bataklık kurutma mükellefiyetinde çalıştırılan tarım işçileri ve köylüler",
-      "Adıyaman ve Malatya trahom hastanelerinde ücretsiz sağlık hizmeti bekleyen yoksul hastalar"
+      "Adana, Aydın ve Güneydoğu Anadolu köylerinde 839 Sayılı Kanun Md. 6 kapsamında zorunlu bataklık kurutma mükellefiyetine tabi tutulan tarım işçileri ve köylüler",
+      "Adıyaman ve Malatya trahom hastanelerinde ücretsiz tedavi bekleyen yoksul hastalar"
     ],
-    "direnis_ve_karsi_bellek": "Dr. Refik Saydam, Dr. Nuri Fehmi Ayberk (trahom teşkilatı) ve 1933 sonrası göçmen bilim insanlarının Türkiye'de modern halk sağlığı, mikrobiyoloji ve ücretsiz dispanser ağını kurması; taşradaki zorunlu çalışma yükümlülüğüne yönelik şikâyetlerin zamanla devletçi sağlık reformlarında sivil katılım tartışmalarına evrilmesi.",
+    "direnis_ve_karsi_bellek": "Dr. Refik Saydam ve Dr. Nuri Fehmi Ayberk öncülüğünde ücretsiz kinin, trahom dispanserleri ve gezici sağlık örgütlenmesinin kurulması; taşradaki zorunlu drenaj yükümlülüğüne yönelik yerel itiraz ve şikâyetlerin zamanla kamusal ücretli sağlık altyapısı ve topluluk temelli hekimlik yaklaşımına evrilmesi.",
     "bugunku_izi": "Türkiye'de sıtma ve trahomun tarihsel kontrolü; halk sağlığı seferberliklerinde zorlayıcı çalışma yükümlülükleri yerine topluluk temelli bilgilendirme ve hak güvencesi ilkesinin benimsenmesi.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
-    "belirsizlik_ve_sinir": "Erken Cumhuriyet sıtma ve trahom seferberliği milyonlarca yurttaşı ücretsiz tedaviye kavuşturarak ölüm ve körlük oranlarını hızla düşürmüştür; tarihsel eleştiri kırsal drenaj mükellefiyetinin yük dağılımına odaklanır.",
+    "belirsizlik_ve_sinir": "Erken Cumhuriyet sıtma ve trahom seferberliği milyonlarca yurttaşı ücretsiz tedaviye kavuşturarak ölüm ve körlük oranlarını hızla düşürmüştür; tarihsel eleştiri 839 Sayılı Kanun'un kırsal nüfusa yüklediği drenaj çalışma mükellefiyeti (Md. 6), köy nakli yetkisi (Md. 13) ve saha uygulama belgelerindeki eşitsiz yük dağılımına odaklanır.",
     "kaynaklar": [
       {
         "tur": "Mevzuat / Tutanak",
-        "referans": "839 Sayılı Sıtma Mücadelesi Kanunu (Kabul: 13.05.1926, Resmî Gazete 02.06.1926, Sayı: 387) ve 2252 Sayılı İstanbul Darülfünunu İlgası ve Yeni Üniversite Kanunu (1933)",
-        "kanit_notu": "Zorunlu sıtma taraması, kinin dağıtımı, drenaj yükümlülüğü ve 1933 Üniversite Reformu hükümlerini kanıtlar.",
-        "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=S%C4%B1tma+M%C3%BCcadelesi+Kanunu+839",
-        "url_etiketi": "TBMM Kanun Arşivi"
+        "referans": "839 Sayılı Sıtma Mücadelesi Kanunu (Kabul: 13.05.1926, Resmî Cerîde 29.05.1926, Sayı: 384, s. 1465; Md. 3 ücretsiz kinin, Md. 6 15–65 yaş drenaj yükümlülüğü, Md. 13 köy nakli)",
+        "kanit_notu": "Ücretsiz kinin dağıtımı, 15–65 yaş arası drenaj yükümlülüğü ve sıtma mücadele bölgelerindeki yasal yetkilerin özgün kanun metnini doğrular.",
+        "url": "https://www.resmigazete.gov.tr/arsiv/384.pdf",
+        "url_etiketi": "Resmî Cerîde (Sayı: 384)"
+      },
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "1593 Sayılı Umumi Hıfzıssıhha Kanunu (Kabul: 24.04.1930, Sıtma ve Trahom Mücadelesi Hükümleri)",
+        "kanit_notu": "Sıtma ve trahom da dâhil bulaşıcı hastalıklarda zorunlu ihbar, muayene ve devlet tedavi teşkilatının sürekli yasal çerçevesini belgeler.",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1593&MevzuatTur=1&MevzuatTertip=3",
+        "url_etiketi": "Resmî Mevzuat (1593)"
       },
       {
         "tur": "Hakemli Makale",
         "referans": "Kyle T. Evered & Emine Ö. Evered, 'Governing population, public health, and malaria in the early Turkish republic', Journal of Historical Geography, 37(4), 2011, 470-487 (DOI: 10.1016/j.jhg.2011.02.002)",
-        "kanit_notu": "Çukurova ve Anadolu sıtma mücadelesinin biyopolitik boyutunu, istatistiklerini ve köylü yükümlülüklerini belgeler.",
+        "kanit_notu": "Çukurova ve Anadolu sıtma mücadelesinin biyopolitik boyutunu, istatistiklerini ve köylü yükümlülüklerini saha arşivlerinden çözümler.",
         "url": "https://doi.org/10.1016/j.jhg.2011.02.002",
         "url_etiketi": "DOI"
-      },
-      {
-        "tur": "Akademik Kitap",
-        "referans": "Arnold Reisman, Turkey's Modernization: Refugees from Nazism and Atatürk's Vision (New Academia Publishing, 2006)",
-        "kanit_notu": "1933 Reformu'yla Türkiye tıp fakültelerine ve Hıfzıssıhha'ya katılan göçmen bilim insanlarının katkısını belgeler.",
-        "url": "https://search.worldcat.org/search?q=Arnold+Reisman+Turkey+Modernization+Refugees+from+Nazism",
-        "url_etiketi": "WorldCat Kaydı"
       }
     ]
   },
@@ -839,6 +853,57 @@
         "kanit_notu": "Hayatta kalan deneklerin ve hemşire Eunice Rivers etrafındaki kurumsal yapının birincil görsel/sözlü tanıklıklarını içerir.",
         "url": "https://www.imdb.com/find/?q=The+Deadly+Deception+NOVA+1993",
         "url_etiketi": "Belgesel Kaydı"
+      }
+    ]
+  },
+  {
+    "id": "universite-reformu-tip-bilimi-1933",
+    "baslik": "1933 Üniversite Reformu: Türkiye'de Tıp Biliminin Yeniden Yapılanması",
+    "donem": "1933–1946",
+    "yil_siralama": 1933,
+    "cografya": "İstanbul ve Ankara, Türkiye Cumhuriyeti",
+    "kapsam": "Türkiye / Cumhuriyet",
+    "eksenler": [
+      "Kamu Sağlığı Yönetişimi ve Şeffaflık"
+    ],
+    "ozet": "31 Mayıs 1933 tarihli 2252 Sayılı Kanun ile İstanbul Darülfünunu ilga edilerek yerine İstanbul Üniversitesi kuruldu ve tıp eğitimi ile bilimsel araştırma yapısı köklü biçimde yeniden düzenlendi. Reform kapsamında Nazi Almanyası'ndaki 1933 temizlik yasaları nedeniyle ülkelerini terk etmek zorunda kalan Philipp Schwartz, Erich Frank, Julius Hirsch, Rudolf Nissen, Hugo Braun ve Siegfried Oberndorfer gibi göçmen tıp insanları İstanbul Tıp Fakültesi ile Ankara'daki Hıfzıssıhha kurumlarında klinik, patoloji, mikrobiyoloji ve halk sağlığı enstitülerinin inşasında belirleyici rol oynadı. Aynı süreçte yerli öğretim üyelerinin önemli bir bölümünün kadro dışı bırakılması, kurumların devlet merkezî planlamasına bağlanması ve akademik özerklik tartışmaları reformun çift yönlü mirasını oluşturdu.",
+    "iktidar_faili_ve_mekanizma": "Yükseköğretim ve tıp eğitiminin 2252 Sayılı Kanun aracılığıyla merkezî devlet planlamasıyla yeniden yapılandırılması; kadro tasfiyesi yetkisi ile akademik özerklik gerilimi.",
+    "silinen_isimler": [
+      "1933'te Nazi Almanyası'ndan sürgün edilip yeni bir akademik yuva bulan göçmen tıp araştırmacıları ve asistanları",
+      "Darülfünun'un ilgasıyla gerekçesi açıklanmadan kadro dışı bırakılan yerli müderris ve asistanların bir bölümü"
+    ],
+    "direnis_ve_karsi_bellek": "Philipp Schwartz öncülüğündeki Yurtdışı Alman Bilim İnsanları Acil Yardım Cemiyeti (Notgemeinschaft) ile Türkiye'deki tıp reformunun buluşması; modern patoloji, iç hastalıkları, cerrahi ve koruyucu hekimlik kürsülerinin kurulması ile ilerleyen on yıllarda üniversite özerkliği taleplerinin savunulması.",
+    "bugunku_izi": "Bilimsel üretimin hem uluslararası akademik dayanışmaya ve özgür düşünceye hem de şeffaf liyakat ve kurumsal özerklik güvencelerine duyduğu gereksinim.",
+    "kanit_seviyesi": "Mevzuat / Tutanak + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "1933 Üniversite Reformu iki boyutlu değerlendirilmelidir: Bir yandan Nazi zulmünden kaçan bilim insanlarına sığınak sağlayarak Türkiye'de modern tıp ve halk sağlığı enstitülerinin düzeyini sıçrattı; diğer yandan 2252 Sayılı Kanun ile Darülfünun öğretim üyelerinin büyük kısmının emekli veya kadro dışı bırakılması yükseköğretimde akademik özerklik ve kurumsal süreklilik tartışmalarını beraberinde getirdi.",
+    "kaynaklar": [
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "2252 Sayılı İstanbul Darülfünununun İlgasına ve Maarif Vekâletince Yeni Bir Üniversite Kurulmasına Dair Kanun (Kabul: 31.05.1933, Resmî Gazete 06.06.1933, Sayı: 2420, s. 2635)",
+        "kanit_notu": "Darülfünun'un kaldırılması, İstanbul Üniversitesi'nin kuruluşu ve kadro tasarruf yetkisinin birincil yasa metnini doğrular.",
+        "url": "https://www.resmigazete.gov.tr/arsiv/2420.pdf",
+        "url_etiketi": "Resmî Gazete (Sayı: 2420)"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Arnold Reisman, Turkey's Modernization: Refugees from Nazism and Atatürk's Vision (New Academia Publishing, 2006)",
+        "kanit_notu": "1933 sonrası Türkiye tıp fakültelerine ve Hıfzıssıhha kurumlarına katılan göçmen bilim insanlarının katkılarını ve kadro belgelerini inceler.",
+        "url": "https://search.worldcat.org/search?q=Arnold+Reisman+Turkey+Modernization+Refugees+from+Nazism",
+        "url_etiketi": "WorldCat Kaydı"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "N. Paksoy, 'Role of German-speaking scholars in the development of pathology in Turkey', Wiener Medizinische Wochenschrift, 170(3-4), 2020, 92-100 (PMID: 30778883)",
+        "kanit_notu": "Philipp Schwartz, Siegfried Oberndorfer ve 1933 göçmen hekimlerin Türkiye'de patoloji ve tıp altyapısını yeniden inşasını belgeler.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30778883/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "N. Paksoy, 'German pathology professor Philipp Schwartz: His enduring life from Frankfurt to Istanbul during the Second World War era: A \"forgotten savior\"', Annals of Diagnostic Pathology, 59, 2022, 151955 (PMID: 35724542)",
+        "kanit_notu": "Philipp Schwartz'ın Notgemeinschaft aracılığıyla 1933 İstanbul tıp reformundaki rolünü ve arşiv belgelerini aktarır.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35724542/",
+        "url_etiketi": "PubMed"
       }
     ]
   },

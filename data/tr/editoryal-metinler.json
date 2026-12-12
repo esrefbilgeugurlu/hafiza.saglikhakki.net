@@ -22,7 +22,7 @@
       "sahne": 4,
       "etiket": "ARŞİV DİSİPLİNİ",
       "baslik": "Her satır bir belgeye, her iddia bir kaynağa dayanır.",
-      "metin": "Bu platform sansasyonel öyküler ya da doğrulanmamış söylentiler üretmez. Her vaka birincil arşiv kayıtları, mahkeme tutanakları ve hakemli akademik literatürle sunulur. Arşivin sustuğu, belgelerin eksik kaldığı ya da popüler söylentinin gerçekle çeliştiği her yer okura açıkça gösterilir."
+      "metin": "Bu platform sansasyonel öyküler ya da doğrulanmamış söylentiler üretmez. Her dosya mevcut en güçlü tarihsel ve bilimsel kanıtlara—birincil arşiv kayıtları, hukuki belgeler ve hakemli literatüre—dayanır. Kayıp birincil kayıtlar, arşiv boşlukları ve tartışmalı yorumlar her dosyada okura açıkça gösterilir."
     },
     {
       "sahne": 5,
@@ -34,7 +34,7 @@
   "metodoloji_ilkeleri": [
     {
       "baslik": "Üç Katmanlı Kanıt Standardı",
-      "aciklama": "Platformdaki her vaka birincil arşiv/mahkeme/mevzuat kaydı, hakemli akademik literatür ve varsa doğrulanmış dönem basını ile eşleştirilir. Kaynağı doğrulanamayan hiçbir iddia metne alınmaz."
+      "aciklama": "Platformdaki her dosya mevcut en güçlü tarihsel ve bilimsel kanıtlara—birincil arşiv/mahkeme/mevzuat kayıtları, hakemli akademik literatür ve varsa doğrulanmış dönem basınına—dayanır. Kayıp birincil kayıtlar, arşiv boşlukları ve tartışmalı yorumlar her dosyada açıkça gösterilir; kaynağı doğrulanamayan hiçbir iddia metne alınmaz."
     },
     {
       "baslik": "Epistemolojik Şeffaflık (Arşiv vs. Söylenti)",

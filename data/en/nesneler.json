@@ -46,11 +46,11 @@
   },
   {
     "id": "onam-formu",
-    "nesne_adi": "Informed Consent Form",
+    "nesne_adi": "Informed Consent Process & Form",
     "donem": "1900–1998",
     "cografya": "Global & National Medical Law",
-    "gorunen_yuz": "A routine document signed before clinical procedures and research studies today.",
-    "gizli_fatura": "Rather than routine hospital paperwork, it embodies legal and ethical protections won through the 1900 Prussian Directive, Nuremberg Code (1947), Beecher's exposé (1966), the Belmont Report (1979), and national patient rights codes.",
+    "gorunen_yuz": "Informed consent is an active communication and decision-making process—ensuring that a person receives clear, understandable information about a procedure's purpose, potential benefits, risks, and alternatives, has the opportunity to ask questions, and decides freely. The signed form is only one record of that process and does not by itself prove genuine consent.",
+    "gizli_fatura": "Won at immense human cost through the 1900 Prussian Directive, Nuremberg Code (1947), Beecher's exposé (1966), the Belmont Report (1979), and national patient rights codes, this active process can never be reduced to a mere formality signature.",
     "bagli_vaka_id": "tuskegee-frengi-deneyi-1932"
   },
   {

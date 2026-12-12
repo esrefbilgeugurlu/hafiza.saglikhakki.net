@@ -7,10 +7,10 @@
       "sira": 1,
       "bolum_etiketi": "PART I · INTRODUCTION & FRAMEWORK",
       "baslik": "Memory of Medicine: An Archive of Bodies, Power & Consent",
-      "alt_baslik": "45 documented case dossiers, 9 material objects, 28 shadow archive records (17 named figures + 11 silence frames), and 26 ethics milestones spanning Antiquity to 21st-century algorithms.",
+      "alt_baslik": "46 documented case dossiers, 9 material objects, 28 shadow archive records (17 named figures + 11 silence frames), and 26 ethics milestones spanning Antiquity to 21st-century algorithms.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "45 Documented Case Dossiers",
+        "46 Documented Case Dossiers",
         "1900–2023 · 26 Ethics Milestones",
         "Bilingual TR & EN Open Archive"
       ],
@@ -24,8 +24,8 @@
           "aciklama": "Produced by the Health Right Association within the Truth Justice Memory Center – Memory and Youth Program for medical students, researchers, and citizens."
         },
         {
-          "baslik": "Living Revision Principle",
-          "aciklama": "This archive is not a closed canon; it is updated transparently through an online Methodology & Revision Log as primary records are verified."
+          "baslik": "Open Revision Principle",
+          "aciklama": "This archive is not a closed canon; it is openly updated as verified primary evidence and reader feedback are submitted."
         }
       ],
       "alt_not": "Health Right Association · Truth Justice Memory Center – Memory and Youth Program · hafiza.saglikhakki.net",
@@ -95,7 +95,7 @@
         },
         {
           "baslik": "Ledger of Clinical Objects",
-          "aciklama": "Nine everyday medical tools and biological materials (speculum, forceps, HeLa line, oral contraceptive, IUD, pulse oximeter) trace hidden human costs."
+          "aciklama": "Nine everyday medical tools and biological materials (speculum, sulfanilamide bottle, HeLa line, oral contraceptive, IUD, pulse oximeter) trace hidden human costs."
         },
         {
           "baslik": "Integrated Global & Ottoman-Turkish Scope",
@@ -113,12 +113,12 @@
       "sira": 4,
       "bolum_etiketi": "PART I · INTRODUCTION & FRAMEWORK",
       "baslik": "Methodology, Evidence Tiers & Transparent Corrections",
-      "alt_baslik": "To prevent exaggeration and preserve scholarly rigor, every claim across all galleries passes a strict two-tier verification filter.",
+      "alt_baslik": "To prevent exaggeration and preserve scholarly rigor, every claim across all galleries passes a strict three-tier verification filter.",
       "tema": "acik",
       "vurgulu_metrikler": [
         "Primary / Statute + Peer-Reviewed",
         "Verified PubMed PMIDs",
-        "Public Revision Log"
+        "Open Corrections & Transparent Updates"
       ],
       "maddeler": [
         {
@@ -130,8 +130,8 @@
           "aciklama": "Graphic violence imagery is omitted; contested claims such as the Seydibeşir World War I blindness episode present primary archival nuances explicitly."
         },
         {
-          "baslik": "Accountable Revision Log",
-          "aciklama": "Statute article numbers, mortality counts (e.g., 1930 Lübeck 72/67 findings), and object dates are tracked openly in the Methodology Revision Log."
+          "baslik": "Open Corrections & Transparent Updates",
+          "aciklama": "Statute article numbers, mortality counts (e.g., 1930 Lübeck 72/67 findings), and object dates are openly updated as verified primary records are submitted via bilgi@saglikhakki.net."
         }
       ],
       "alt_not": "Every case drawer features direct PubMed PMID links and curated open-access digital archive portals.",
@@ -159,7 +159,7 @@
         },
         {
           "baslik": "Ottoman Sharia Court Consent Deeds",
-          "aciklama": "Bursa and Anatolian court registers (1524–1677) document written pre-surgical consent and liability-waiver deeds (rıza-nâme) notarized before invasive procedures."
+          "aciklama": "Bursa and Anatolian court registers (1524–1677) document pre-surgical consent and diyet-liability waiver deeds (rıza-nâme); while not identical to modern informed consent, they provide an early legal record of surgical accountability."
         },
         {
           "baslik": "The 1832 British Anatomy Act",
@@ -191,7 +191,7 @@
       "maddeler": [
         {
           "baslik": "Anarcha, Betsey, and Lucy",
-          "aciklama": "J. Marion Sims pioneered vesicovaginal fistula repair in Alabama through years of unanesthetized experimental operations—thirty procedures on Anarcha alone."
+          "aciklama": "J. Marion Sims pioneered vesicovaginal fistula repair in Alabama through unanesthetized experimental operations—approx. 30 procedures on Anarcha according to Sims's 1884 memoirs, alongside distinct sequences on Betsey and Lucy."
         },
         {
           "baslik": "Pathologizing Resistance to Bondage",
@@ -199,7 +199,7 @@
         },
         {
           "baslik": "Hysteria & Custodial Asylums",
-          "aciklama": "19th-century European and Ottoman psychiatry confined social dissent as 'hysteria' while asylums like Toptaşı Bimarhanesi struggled against severe overcrowding."
+          "aciklama": "19th-century European psychiatry confined women's dissent as 'hysteria,' while Ottoman institutions such as Toptaşı Bimarhanesi struggled with severe overcrowding and custodial confinement."
         }
       ],
       "alt_not": "Memorials to Anarcha, Betsey, and Lucy in Montgomery today reclaim names long omitted behind surgical eponyms.",
@@ -231,11 +231,11 @@
         },
         {
           "baslik": "Erzurum 1915 Typhus Ethics Debate",
-          "aciklama": "During World War I typhus inoculation controversies in Erzurum, Dr. Tevfik Sağlam and Dr. Süleyman Numan documented refusal of non-consensual human trials."
+          "aciklama": "During World War I typhus inoculation controversies in Erzurum, Dr. Tevfik Sağlam and Dr. Reşat Rıza documented refusal of non-consensual human trials."
         },
         {
           "baslik": "Malaria Campaigns, 1933 Reform & Law No. 224",
-          "aciklama": "Early Republican malaria/trachoma eradication (1926) and the 1933 University purge preceded Nusret Fişek's 1961 Law No. 224 universalizing rural clinics."
+          "aciklama": "Early Republican malaria/trachoma campaigns (1926 Law No. 839) and the 1933 University Reform (Law No. 2252) preceded Nusret Fişek's 1961 Law No. 224 universalizing rural clinics."
         }
       ],
       "alt_not": "Ottoman and Republican health institutions demonstrate an independent regional trajectory of vaccine production and public-health ethics.",
@@ -248,6 +248,7 @@
         "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892",
         "erzurum-tifus-etigi-tartismasi-1915",
         "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926",
+        "universite-reformu-tip-bilimi-1933",
         "nusret-fisek-sagligin-sosyallestirilmesi-1961"
       ]
     },
@@ -337,7 +338,7 @@
       "maddeler": [
         {
           "baslik": "British India Plague Act & Colonial Sleeping Sickness",
-          "aciklama": "India's 1897 Epidemic Diseases Act (compulsory inspection, 1902 Mulkowal vaccine tragedy) and compulsory Atoxyl/Lomidine injections in Central Africa and Cameroon."
+          "aciklama": "India's 1897 Epidemic Diseases Act (compulsory inspection, 1902 Mulkowal tetanus incident & 1907 exoneration) and compulsory Atoxyl/Lomidine injections in Central Africa and Cameroon."
         },
         {
           "baslik": "Ravensbrück & the Nuremberg Verdict",
@@ -362,8 +363,8 @@
     {
       "sira": 11,
       "bolum_etiketi": "PART II · HISTORICAL SYNTHESIS",
-      "baslik": "Eugenics, Institutional Abuse & Ethics Governance in Democracies",
-      "alt_baslik": "Even after 1945, democratic states funded coerced institutional experiments until whistleblowers and commissions forced IRB oversight into law.",
+      "baslik": "Eugenics, Institutional Confinement & Consent in the 20th Century",
+      "alt_baslik": "Across the twentieth century, eugenics, institutional confinement, and non-consensual experiments persisted from North America to Europe and the USSR until whistleblowers and inquiries forced binding IRB oversight.",
       "tema": "acik",
       "vurgulu_metrikler": [
         "1927 Buck v. Bell & Aktion T4",
@@ -381,7 +382,7 @@
         },
         {
           "baslik": "From JCDH (1963) & Beecher to Belmont",
-          "aciklama": "The 1963 Jewish Chronic Disease Hospital cancer-cell case, Beecher's 1966 exposé, Tuskegee/Guatemala, and ACHRE built modern IRBs and the 1979 Belmont Report."
+          "aciklama": "The 1963 JCDH court case, Beecher's 1966 exposé, and the 1972 Tuskegee revelation led to the 1974 IRB mandate and 1979 Belmont Report; the 1995 ACHRE and 2010 Guatemala inquiries deepened federal apologies and oversight reforms."
         }
       ],
       "alt_not": "Guatemala (1946–1948), Tuskegee (1932–1972), and Soviet punitive psychiatry proved that statutory ethics codes fail whenever vulnerable populations lack enforcement power.",
@@ -415,11 +416,11 @@
         },
         {
           "baslik": "Frances Kelsey, DES & Dalkon Shield",
-          "aciklama": "Frances Kelsey blocked Thalidomide in 1962, whereas Tatum (1975) linked Dalkon Shield's multifilament tail to wicking and CDC (1983) documented a fivefold PID risk."
+          "aciklama": "Frances Kelsey blocked Thalidomide in 1962, whereas the continued prescription of DES despite 1953 evidence of inefficacy and Tatum (1975)/CDC (1983) Dalkon Shield PID findings reshaped reproductive safety law."
         },
         {
-          "baslik": "Obstetric Care & Biobank Boundaries",
-          "aciklama": "Tracing Semmelweis's Vienna hygiene reform (98.4 vs. 36.2 clinic rates) to WHO's 2014 respectful-care statement and Havasupai's April 2010 DNA settlement."
+          "baslik": "Obstetric Disrespect & Biobank Boundaries",
+          "aciklama": "Tracing Semmelweis's Vienna hygiene reform (98.4 vs. 36.2 clinic rates) to WHO's 2014 respectful-care statement and the 2010 Havasupai DNA settlement (Hart & Sobraske report)."
         }
       ],
       "alt_not": "The 1967 David Reimer case and intersex infant surgeries anchored global demands to halt irreversible non-consensual childhood interventions.",
@@ -474,21 +475,21 @@
       "sira": 14,
       "bolum_etiketi": "PART II · HISTORICAL SYNTHESIS",
       "baslik": "Global Trial Ecology: Ethics Dumping, 10/90 Gap & Orphan Drugs",
-      "alt_baslik": "Contemporary inequities operate through outsourced Phase-I trials, commercial R&D priorities, and high pricing barriers for rare diseases.",
+      "alt_baslik": "Contemporary ethical tensions rarely take the form of overt coercion; instead, they emerge within R&D financing models and global clinical research disparities.",
       "tema": "acik",
       "vurgulu_metrikler": [
         "2001 Doha Declaration",
         "2018 TRUST Code",
-        "7,000+ Rare Diseases"
+        "6,000–7,000 Rare Diseases"
       ],
       "maddeler": [
         {
-          "baslik": "Ethics Dumping & 'Professional Guinea Pigs'",
-          "aciklama": "Economically precarious Phase-I repeat volunteers and outsourced trials in lower-regulation jurisdictions shift experimental burden away from beneficiary markets."
+          "baslik": "Ethics Dumping & Phase I Volunteers",
+          "aciklama": "Despite ICH-GCP safeguards, socioeconomic precarity concentrates Phase I repeat participation among vulnerable volunteers, requiring equal global oversight and post-trial access."
         },
         {
           "baslik": "The 10/90 Global Research Gap",
-          "aciklama": "R&D capital concentrates on high-margin markets while poverty-linked conditions and pandemic vaccine access (including COVID-19 inequities) lag behind."
+          "aciklama": "R&D capital concentrates on high-margin markets while neglected poverty-linked diseases and pandemic vaccine access (including COVID-19 inequities) lag behind."
         },
         {
           "baslik": "Rare Diseases & the Orphan Drug Paradox",
@@ -544,7 +545,7 @@
     {
       "sira": 16,
       "bolum_etiketi": "PART III · CONCLUSION & EQUITABLE MEDICINE AGENDA",
-      "baslik": "Conclusion & Synthesis: 4 Core Lessons from 45 Dossiers",
+      "baslik": "Conclusion & Synthesis: 4 Core Lessons from 46 Dossiers",
       "alt_baslik": "Across centuries and continents, four structural patterns consistently separate coercive clinical power from trustworthy, equitable medicine.",
       "tema": "acik",
       "vurgulu_metrikler": [
@@ -591,7 +592,7 @@
       "maddeler": [
         {
           "baslik": "Researchers & Ethics Boards (IRBs)",
-          "aciklama": "Enforce demographic, sex, age, and skin-tone inclusion in protocols and grant community representatives genuine review and veto authority."
+          "aciklama": "Enforce demographic, sex, age, and skin-tone inclusion in protocols and ensure meaningful, binding participation for patient and community representatives on ethics boards."
         },
         {
           "baslik": "Medical Schools & Curricula",
@@ -603,7 +604,7 @@
         },
         {
           "baslik": "5 Questions for Patients & Youth",
-          "aciklama": "1) Is this standard care or research? 2) Could my tissue or data be reused? 3) What are my alternatives and withdrawal rights? 4) Was this tested on people like me? 5) Who compensates harm?"
+          "aciklama": "1) Is this standard clinical care or investigational research? 2) What are the known risks, side effects, and alternatives? 3) Will my health data or biological samples be reused for future purposes? 4) If I decline or withdraw, will my regular care be affected? 5) Is there independent ethics board approval and injury coverage?"
         }
       ],
       "alt_not": "Download or print the pocket card and full stakeholder responsibility matrix on the 'Equitable Medicine & Rights' page.",
@@ -663,11 +664,11 @@
         },
         {
           "baslik": "Submit Primary Sources or Corrections",
-          "aciklama": "Use 'Suggest Source / Correction' inside any case dossier or email bilgi@saglikhakki.net; verified edits are documented publicly in our Revision Log."
+          "aciklama": "Use 'Suggest Source / Correction' inside any case dossier or email bilgi@saglikhakki.net; verified submissions are openly updated against primary evidence."
         },
         {
           "baslik": "Explore the Full Digital Exhibition",
-          "aciklama": "Browse all 45 dossiers, the Atlas of Time & Space, the Shadow Archive, and the Equitable Medicine guide at hafiza.saglikhakki.net."
+          "aciklama": "Browse all 46 dossiers, the Atlas of Time & Space, the Shadow Archive, and the Equitable Medicine guide at hafiza.saglikhakki.net."
         }
       ],
       "alt_not": "Health Right Association · Truth Justice Memory Center – Memory and Youth Program · bilgi@saglikhakki.net · hafiza.saglikhakki.net",
@@ -684,7 +685,7 @@
       "alt_baslik": "With gratitude to witnesses reclaimed from archival silence, clinicians who defended research ethics from within, scholars, and patient-rights advocates.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "45 Dossiers · 126 Sources · 26 Milestones",
+        "46 Dossiers · 132 Sources · 26 Milestones",
         "CC BY-NC-SA 4.0 Open License",
         "Bilingual TR & EN Exhibition"
       ],
@@ -699,7 +700,7 @@
         },
         {
           "baslik": "Permanent Open Archive",
-          "aciklama": "Explore all 45 dossiers, one-click APA/BibTeX citations, the multi-pin geographic map, and our transparent Revision Log at hafiza.saglikhakki.net."
+          "aciklama": "Explore all 46 dossiers, one-click APA/BibTeX citations, the multi-pin geographic map, and curated open-archive portals at hafiza.saglikhakki.net."
         }
       ],
       "alt_not": "Health Right Association · Truth Justice Memory Center – Memory and Youth Program · bilgi@saglikhakki.net · hafiza.saglikhakki.net",

@@ -269,6 +269,25 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
       },
     ],
   },
+  "universite-reformu-tip-bilimi-1933": {
+    lat: 41.01,
+    lng: 28.96,
+    site: {
+      tr: "İstanbul Üniversitesi (1933 Reformu / Tıp Fakültesi)",
+      en: "Istanbul University (1933 Reform / Medical Faculty)",
+    },
+    regionHighlight: true,
+    secondary: [
+      {
+        lat: 39.93,
+        lng: 32.85,
+        site: {
+          tr: "Ankara (Hıfzıssıhha Enstitüsü & Numune Hastanesi)",
+          en: "Ankara (Hygiene Institute & Numune Hospital)",
+        },
+      },
+    ],
+  },
   "kuresel-ojeni-ve-aktion-t4-1927": {
     lat: 52.52,
     lng: 13.4,

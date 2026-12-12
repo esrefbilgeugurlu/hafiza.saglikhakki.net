@@ -5,6 +5,8 @@ import { execFileSync } from "node:child_process";
 const ROOT = process.cwd();
 const CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 
+const IMG_OPT_DIR = "/tmp/tibbin-hafizasi-pdf-imgs";
+
 function imgDataUri(relPath) {
   const abs = path.join(ROOT, "public", relPath.replace(/^\//, ""));
   const buf = fs.readFileSync(abs);
@@ -16,6 +18,30 @@ function imgDataUri(relPath) {
         ? "image/png"
         : "image/jpeg";
   return `data:${mime};base64,${buf.toString("base64")}`;
+}
+
+function optimizedSlideImgDataUri(relPath) {
+  const abs = path.join(ROOT, "public", relPath.replace(/^\//, ""));
+  const ext = path.extname(abs).toLowerCase();
+  if (ext === ".svg") return imgDataUri(relPath);
+  fs.mkdirSync(IMG_OPT_DIR, { recursive: true });
+  const key = relPath.replace(/[^a-zA-Z0-9._-]/g, "_");
+  const outJpg = path.join(IMG_OPT_DIR, `${key}.jpg`);
+  execFileSync("/usr/bin/sips", [
+    "-Z",
+    "1100",
+    "-s",
+    "format",
+    "jpeg",
+    "-s",
+    "formatOptions",
+    "74",
+    abs,
+    "--out",
+    outJpg,
+  ]);
+  const buf = fs.readFileSync(outJpg);
+  return `data:image/jpeg;base64,${buf.toString("base64")}`;
 }
 
 function escapeHtml(s) {
@@ -42,7 +68,7 @@ function buildHtml(locale) {
     .map((s) => {
       const isDark = s.tema === "koyu";
       const hasImage = Boolean(s.gorsel?.src);
-      const imageUri = hasImage ? imgDataUri(s.gorsel.src) : "";
+      const imageUri = hasImage ? optimizedSlideImgDataUri(s.gorsel.src) : "";
       const slideNum = String(s.sira).padStart(2, "0");
 
       const metricsHtml =

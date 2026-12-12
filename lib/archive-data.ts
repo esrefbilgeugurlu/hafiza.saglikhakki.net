@@ -441,10 +441,16 @@ const CASE_ARCHIVE_QUERIES: Record<string, CaseArchiveQueryConfig> = {
     internetArchive: "Indian Plague Commission Report 1898",
   },
   "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926": {
-    pubmed: "malaria early Turkish republic Evered OR 1933 Istanbul university medical refugees",
-    dergipark: { tr: "sıtma mücadelesi trahom 1933 üniversite reformu", en: "malaria trachoma early Republican Turkey" },
+    pubmed: "malaria control Turkey history",
+    dergipark: { tr: "sıtma mücadelesi trahom Refik Saydam 839", en: "malaria trachoma early Republican Turkey" },
     salt: "sıtma mücadelesi trahom Refik Saydam",
     tbmm: "Sıtma Mücadelesi",
+  },
+  "universite-reformu-tip-bilimi-1933": {
+    pubmed: "30778883 OR 35724542 OR (Philipp Schwartz Istanbul 1933)",
+    dergipark: { tr: "1933 üniversite reformu tıp fakültesi", en: "1933 university reform Istanbul medicine" },
+    salt: "1933 üniversite reformu İstanbul Darülfünun",
+    tbmm: "İstanbul Darülfünununun İlgasına",
   },
   "sovyet-cezalandirici-psikiyatrisi-1960": {
     pubmed: "19892821 OR (Soviet political abuse psychiatry sluggish schizophrenia)",

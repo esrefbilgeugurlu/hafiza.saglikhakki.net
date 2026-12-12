@@ -172,8 +172,8 @@ export default async function GizlilikPage({
           </h2>
           <p className="text-xs leading-relaxed text-[var(--ink)]/90">
             {locale === "tr"
-              ? "Her dosya birincil arşiv, mevzuat veya hakemli literatürle doğrulanır. Eksik künye, tarihleme uyarısı veya birincil belge önerisi bilgi@saglikhakki.net adresine iletildiğinde dosya açık biçimde güncellenir ve sürüm geçmişine işlenir."
-              : "Every dossier rests on primary records, statutes, or peer-reviewed scholarship. Corrections or primary citation updates sent to bilgi@saglikhakki.net are reviewed against primary sources and visibly updated in the archive."}
+              ? "Her dosya birincil arşiv, mevzuat veya hakemli literatürle doğrulanır. Eksik künye, tarihleme uyarısı veya birincil belge önerisi bilgi@saglikhakki.net adresine iletildiğinde doğrulanmış birincil kaynaklarla karşılaştırılarak dosya açık biçimde güncellenir."
+              : "Every dossier rests on primary records, statutes, or peer-reviewed scholarship. Corrections or primary citation updates sent to bilgi@saglikhakki.net are reviewed against primary evidence and openly updated in the archive."}
           </p>
         </article>
 

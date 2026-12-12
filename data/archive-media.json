@@ -307,8 +307,8 @@
     "somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906": {
       "src": "/archive-media/trypanosoma-brucei-sem.jpg",
       "year": {
-        "tr": "1906–1954",
-        "en": "1906–1954"
+        "tr": "Modern Elektron Mikrografi",
+        "en": "Electron Micrograph"
       },
       "source": {
         "tr": "Sue Vaughan / Wellcome Collection (t5y24wrt)",
@@ -686,6 +686,22 @@
       "caption": {
         "tr": "Sıtma ve trahom seferberliği ile Hıfzıssıhha mevzuatının mimarı Sağlık Bakanı Dr. Refik Saydam, 1920'ler.",
         "en": "Minister of Health Dr. Refik Saydam in the 1920s, architect of Turkey's anti-malaria, trachoma, and hygiene campaigns."
+      }
+    },
+    "universite-reformu-tip-bilimi-1933": {
+      "src": "/archive-media/istanbul-universitesi-1933.jpg",
+      "year": {
+        "tr": "1933",
+        "en": "1933"
+      },
+      "source": {
+        "tr": "Cumhuriyet Arşivi / Wikimedia Commons",
+        "en": "Republican Archives / Wikimedia Commons"
+      },
+      "license": "Public Domain",
+      "caption": {
+        "tr": "1933 Üniversite Reformu (2252 Sayılı Kanun) yılındaki İstanbul Üniversitesi ziyareti — Darülfünun'un ilgası ve göçmen bilim insanlarıyla tıp eğitiminin yeniden yapılandırılması.",
+        "en": "1933 visit to Istanbul University during the University Reform (Law No. 2252), which restructured Turkish medical education alongside émigré scholars."
       }
     },
     "sovyet-cezalandirici-psikiyatrisi-1960": {

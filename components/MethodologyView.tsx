@@ -8,14 +8,12 @@ import {
   BookOpen,
   ExternalLink,
   FileText,
-  History,
   Search,
 } from "lucide-react";
 import type {
   BirincilBelgeKaydi,
   GlossaryTerm,
   Locale,
-  RevisionLogEntry,
   Vaka,
 } from "@/types/archive";
 import {
@@ -33,7 +31,6 @@ import { PrimaryDocFacsimileButton } from "./PrimaryDocFacsimileButton";
 export function MethodologyView({
   principles,
   glossary,
-  revisionLog,
   primaryDocs,
   vakalar,
   citations,
@@ -42,7 +39,6 @@ export function MethodologyView({
 }: {
   principles: MethodologyPrinciple[];
   glossary: GlossaryTerm[];
-  revisionLog: RevisionLogEntry[];
   primaryDocs: BirincilBelgeKaydi[];
   vakalar: Vaka[];
   citations: AggregatedCitation[];
@@ -148,56 +144,6 @@ export function MethodologyView({
           ))}
         </div>
       </section>
-
-      {/* Archive Revision & Correction Log */}
-      {revisionLog.length > 0 && (
-        <section
-          id="duzeltme-gunlugu"
-          className="space-y-4 rounded-md border border-[var(--border)] bg-[var(--surface)] p-6"
-        >
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <div className="flex items-center gap-2">
-              <History className="h-5 w-5 text-[var(--navy)]" aria-hidden="true" />
-              <h2 className="font-serif-display text-2xl font-semibold text-[var(--ink)]">
-                {locale === "tr"
-                  ? "Düzeltmeler ve Güncellemeler Günlüğü"
-                  : "Archive Revision & Correction Log"}
-              </h2>
-            </div>
-            <span className="font-mono-code text-xs text-[var(--ink-muted)]">
-              {revisionLog.length}{" "}
-              {locale === "tr" ? "Kayıtlı Güncelleme" : "Logged Revisions"}
-            </span>
-          </div>
-
-          <p className="text-xs leading-relaxed text-[var(--ink-muted)] sm:text-sm">
-            {locale === "tr"
-              ? "Arşivdeki tarihsel düzeltmeler, kaynak eklemeleri ve metodolojik revizyonlar şeffaflık amacıyla tarih ve sürüm bilgisiyle burada kayıt altına alınır."
-              : "Historical corrections, citation additions, and methodological updates are transparently logged below by date and version."}
-          </p>
-
-          <ol className="space-y-3 border-l-2 border-[var(--navy)]/30 pl-4 sm:pl-5">
-            {revisionLog.map((entry, idx) => (
-              <li
-                key={`${entry.surum}-${idx}`}
-                className="relative rounded border border-[var(--border)] bg-[var(--bg)] p-4"
-              >
-                <div className="flex flex-wrap items-center justify-between gap-2 font-mono-code text-[11px]">
-                  <span className="rounded bg-[var(--navy-solid)] px-2 py-0.5 font-semibold text-[#F5F2EB]">
-                    {entry.surum} · {entry.tarih}
-                  </span>
-                </div>
-                <h3 className="mt-2 font-serif-display text-base font-semibold text-[var(--ink)]">
-                  {entry.baslik}
-                </h3>
-                <p className="mt-1 text-xs leading-relaxed text-[var(--ink)]/90 sm:text-sm">
-                  {entry.aciklama}
-                </p>
-              </li>
-            ))}
-          </ol>
-        </section>
-      )}
 
       {/* Primary Historical Document Showcase */}
       {primaryDocs.length > 0 && (

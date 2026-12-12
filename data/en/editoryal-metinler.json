@@ -22,7 +22,7 @@
       "sahne": 4,
       "etiket": "ARCHIVAL DISCIPLINE",
       "baslik": "Every line rests on documentation; every claim carries a source.",
-      "metin": "This archive rejects sensationalism and unverified rumor. Every entry is anchored in primary records, legal transcripts, and peer-reviewed scholarship. Wherever archives fall silent, records are lost, or popular myth clashes with evidence, those limits are laid bare."
+      "metin": "This archive rejects sensationalism and unverified rumor. Each dossier draws on the strongest available historical and clinical evidence—including primary records, legal documents, archival materials, and peer-reviewed scholarship. Missing primary records, archival silences, and contested interpretations are explicitly identified in every file."
     },
     {
       "sahne": 5,
@@ -34,7 +34,7 @@
   "metodoloji_ilkeleri": [
     {
       "baslik": "Three-Tier Evidence Standard",
-      "aciklama": "Every case is verified through primary archives or legal texts, peer-reviewed scholarship, and documented historical press where relevant. Uncorroborated claims are excluded."
+      "aciklama": "Each dossier draws on the strongest available historical and clinical evidence—including primary archives or legal texts, peer-reviewed scholarship, and documented historical press where available. Missing primary records, archival silences, and contested interpretations are explicitly identified in every file, and uncorroborated claims are excluded."
     },
     {
       "baslik": "Epistemological Transparency (Myth vs. Archive)",
