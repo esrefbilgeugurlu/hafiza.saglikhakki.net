@@ -121,9 +121,16 @@
     "belge_turu": "National Research Ethics Regulation",
     "ozgun_hukum_veya_ozet": "Its 14 articles distinguished innovative therapy (neuartige Heilbehandlung) from scientific experimentation (wissenschaftlicher Versuch), requiring prior animal studies, prohibiting trials on dying subjects, barring exploitation of economic hardship, and restricting trials in children.",
     "destekledigi_iddia": "Proves that Weimar Germany enacted detailed nationwide clinical research safeguards after the 1930 Lübeck disaster—yet written rules proved powerless once democratic accountability collapsed (PMC9998572 / PMID: 8973233).",
-    "acik_erisim_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9998572/",
-    "acik_erisim_etiketi": "PubMed Central Open Access (Moll & Krischel 2023, PMC9998572)",
-    "bagli_vaka_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930"
+    "acik_erisim_url": "https://dg-pflegewissenschaft.de/wp-content/uploads/2017/05/ForschungsrichtlinienReichsinnenministeriums.pdf",
+    "acik_erisim_etiketi": "German 14-Article Full-Text PDF (DG-Pflegewissenschaft)",
+    "bagli_vaka_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/reich-richtlinien-1931.jpg",
+      "alt": "1931 German Reich Guidelines on Human Experimentation (Richtlinien für neuartige Heilbehandlung und für die Vornahme wissenschaftlicher Versuche am Menschen), Articles 1–2 archival copy",
+      "sayfa_etiketi": "1931 Archival Copy · Staatsarchiv Freiburg",
+      "kaynak": "Reproduced in Moll & Krischel, Die Urologie, 2023, Fig. 6, PMC9998572",
+      "lisans": "CC BY 4.0"
+    }
   },
   {
     "id": "nuremberg-code-1947",

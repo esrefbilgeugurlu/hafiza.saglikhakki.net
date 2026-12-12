@@ -100,10 +100,9 @@ function main() {
   assert.equal(enTiers.size, 5, "EN Atlas evidence tiers must stay strictly at 5");
 
   for (const doc of [...tr.belgeler, ...en.belgeler]) {
-    if (doc.faksimile?.src) {
-      const abs = path.join(ROOT, "public", doc.faksimile.src.replace(/^\//, ""));
-      assert.ok(fs.existsSync(abs), `Missing facsimile file: ${doc.faksimile.src}`);
-    }
+    assert.ok(doc.faksimile?.src, `Missing faksimile metadata on primary doc: ${doc.id}`);
+    const abs = path.join(ROOT, "public", doc.faksimile.src.replace(/^\//, ""));
+    assert.ok(fs.existsSync(abs), `Missing facsimile file: ${doc.faksimile.src}`);
   }
 
   const cff = fs.readFileSync(path.join(ROOT, "CITATION.cff"), "utf8");

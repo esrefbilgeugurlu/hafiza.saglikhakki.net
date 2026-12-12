@@ -121,9 +121,16 @@
     "belge_turu": "Ulusal Araştırma Etiği Kılavuzu",
     "ozgun_hukum_veya_ozet": "14 maddelik yönerge yenilikçi tedavi (neuartige Heilbehandlung) ile bilimsel deneyi (wissenschaftlicher Versuch) ayırdı; hayvan deneyi ön hazırlığı, ölmekte olan hastalarda deney yasağı, ekonomik/sosyal çaresizliğin istismar edilememesi ve çocuklarda rıza kısıtlarını açıkça tanımladı.",
     "destekledigi_iddia": "Lübeck BCG faciası sonrasında Weimar Almanyası'nın Nürnberg'den 16 yıl önce ayrıntılı klinik etik normları kodladığını; ancak hukuk devleti güvencesi çöktüğünde yazılı metnin tek başına koruma sağlayamadığını kanıtlar (PMC9998572 / PMID: 8973233).",
-    "acik_erisim_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9998572/",
-    "acik_erisim_etiketi": "PubMed Central Açık Erişim (Moll & Krischel 2023, PMC9998572)",
-    "bagli_vaka_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930"
+    "acik_erisim_url": "https://dg-pflegewissenschaft.de/wp-content/uploads/2017/05/ForschungsrichtlinienReichsinnenministeriums.pdf",
+    "acik_erisim_etiketi": "Almanca 14 Maddelik Tam Metin PDF (DG-Pflegewissenschaft)",
+    "bagli_vaka_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/reich-richtlinien-1931.jpg",
+      "alt": "1931 tarihli Alman İmparatorluk İnsan Deneyleri Yönergesi (Richtlinien für neuartige Heilbehandlung und für die Vornahme wissenschaftlicher Versuche am Menschen), Madde 1–2 arşiv nüshası",
+      "sayfa_etiketi": "1931 Arşiv Nüshası · Staatsarchiv Freiburg",
+      "kaynak": "Aktarım: Moll & Krischel, Die Urologie, 2023, Abb. 6, PMC9998572",
+      "lisans": "CC BY 4.0"
+    }
   },
   {
     "id": "nuremberg-code-1947",
