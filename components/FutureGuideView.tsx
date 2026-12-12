@@ -276,6 +276,26 @@ export function FutureGuideView({
               <Download className="h-3.5 w-3.5" aria-hidden="true" />
               <span>EN PDF</span>
             </a>
+            <a
+              href="/sunum/tibbin-hafizasi-egitmen-kilavuzu-tr.pdf"
+              download
+              className="inline-flex items-center gap-1.5 rounded border border-[var(--burgundy)]/40 bg-[var(--bg)] px-3 py-2 text-xs font-medium text-[var(--burgundy)] transition-colors hover:bg-[var(--burgundy)] hover:text-[#F5F2EB]"
+            >
+              <Download className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>
+                {locale === "tr" ? "Eğitmen Kılavuzu (TR PDF)" : "Facilitator Guide (TR PDF)"}
+              </span>
+            </a>
+            <a
+              href="/sunum/memory-of-medicine-facilitator-guide-en.pdf"
+              download
+              className="inline-flex items-center gap-1.5 rounded border border-[var(--navy)]/40 bg-[var(--bg)] px-3 py-2 text-xs font-medium text-[var(--navy)] transition-colors hover:bg-[var(--navy-solid)] hover:text-[#F5F2EB]"
+            >
+              <Download className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>
+                {locale === "tr" ? "Eğitmen Kılavuzu (EN PDF)" : "Facilitator Guide (EN PDF)"}
+              </span>
+            </a>
           </div>
         </div>
       </section>

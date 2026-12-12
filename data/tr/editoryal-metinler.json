@@ -34,7 +34,7 @@
   "metodoloji_ilkeleri": [
     {
       "baslik": "Üç Katmanlı Kanıt Standardı",
-      "aciklama": "Platformdaki her dosya mevcut en güçlü tarihsel ve bilimsel kanıtlara—birincil arşiv/mahkeme/mevzuat kayıtları, hakemli akademik literatür ve varsa doğrulanmış dönem basınına—dayanır. Kayıp birincil kayıtlar, arşiv boşlukları ve tartışmalı yorumlar her dosyada açıkça gösterilir; kaynağı doğrulanamayan hiçbir iddia metne alınmaz."
+      "aciklama": "Her dosya mevcut en güçlü tarihsel ve bilimsel kanıt katmanına—birincil arşiv/mevzuat kaydı, hakemli literatür veya doğrulanmış kurum raporu—göre sınıflandırılır. Kayıp birincil kayıtlar, arşiv boşlukları ve tartışmalı yorumlar her dosyada açıkça gösterilir; kaynağı doğrulanamayan iddialar metne alınmaz."
     },
     {
       "baslik": "Epistemolojik Şeffaflık (Arşiv vs. Söylenti)",

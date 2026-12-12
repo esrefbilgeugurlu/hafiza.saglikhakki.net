@@ -14,6 +14,7 @@ import {
   Users,
 } from "lucide-react";
 import { BrandMark } from "@/components/BrandMark";
+import { CopyEmailButton } from "@/components/CopyEmailButton";
 import { buildLocaleMetadata } from "@/config/seo-next-metadata";
 import { getSiteConfig, getSunum, getVakalar, isValidLocale } from "@/lib/archive-data";
 
@@ -329,6 +330,22 @@ export default async function GizlilikPage({
                 <Download className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>EN PDF</span>
               </a>
+              <a
+                href="/sunum/tibbin-hafizasi-egitmen-kilavuzu-tr.pdf"
+                download
+                className="inline-flex items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1.5 font-mono-code text-xs text-[var(--ink)] hover:border-[var(--navy)]"
+              >
+                <Download className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>{locale === "tr" ? "Eğitmen Kılavuzu TR" : "Guide TR"}</span>
+              </a>
+              <a
+                href="/sunum/memory-of-medicine-facilitator-guide-en.pdf"
+                download
+                className="inline-flex items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1.5 font-mono-code text-xs text-[var(--ink)] hover:border-[var(--navy)]"
+              >
+                <Download className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>{locale === "tr" ? "Eğitmen Kılavuzu EN" : "Guide EN"}</span>
+              </a>
             </div>
           </div>
         </div>
@@ -340,13 +357,19 @@ export default async function GizlilikPage({
               : "For source suggestions, archival contributions, or corrections:"}
           </div>
 
-          <a
-            href={`mailto:${kunye.iletisim_ve_duzeltme_bildirimi}`}
-            className="inline-flex items-center gap-2 rounded bg-[var(--navy-solid)] px-4 py-2 font-mono-code text-xs font-medium text-[#F5F2EB] transition-opacity hover:opacity-90"
-          >
-            <Mail className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>{kunye.iletisim_ve_duzeltme_bildirimi}</span>
-          </a>
+          <div className="flex flex-wrap items-center gap-2">
+            <a
+              href={`mailto:${kunye.iletisim_ve_duzeltme_bildirimi}`}
+              className="inline-flex items-center gap-2 rounded bg-[var(--navy-solid)] px-4 py-2 font-mono-code text-xs font-medium text-[#F5F2EB] transition-opacity hover:opacity-90"
+            >
+              <Mail className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>{kunye.iletisim_ve_duzeltme_bildirimi}</span>
+            </a>
+            <CopyEmailButton
+              locale={locale}
+              email={kunye.iletisim_ve_duzeltme_bildirimi}
+            />
+          </div>
         </div>
       </section>
 

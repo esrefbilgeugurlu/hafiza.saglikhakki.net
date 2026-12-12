@@ -25,6 +25,7 @@ import {
 import { useCaseDrawer } from "./CaseDrawerContext";
 import { useImageLightbox } from "./ImageLightboxContext";
 import { CaseCitationAndPrintBar } from "./CaseCitationAndPrintBar";
+import { CopyEmailButton } from "./CopyEmailButton";
 import { PrimaryDocFacsimileButton } from "./PrimaryDocFacsimileButton";
 import {
   classifySourceTier,
@@ -212,6 +213,12 @@ export function CaseDrawer() {
           ref={scrollContainerRef}
           className="flex-1 overflow-y-auto px-4 py-5 sm:px-7 sm:py-6"
         >
+          {activeCase.kanit_alt_notu && (
+            <div className="mb-3 rounded border border-[var(--archive-blue)]/25 bg-[var(--archive-blue)]/5 px-3 py-1.5 font-mono-code text-[11px] leading-relaxed text-[var(--ink-muted)]">
+              {activeCase.kanit_alt_notu}
+            </div>
+          )}
+
           {/* Meta Chips */}
           <div className="mb-3 flex flex-wrap items-center gap-2 font-mono-code text-xs text-[var(--ink-muted)]">
             <span className="rounded bg-[var(--surface-muted)] px-2 py-0.5 font-medium text-[var(--ink)]">
@@ -827,13 +834,16 @@ export function CaseDrawer() {
                       ? "Bu vaka dosyası için birincil belge veya düzeltme öneriniz mi var?"
                       : "Have a primary archival source or correction for this dossier?"}
                   </span>
-                  <a
-                    href={`mailto:bilgi@saglikhakki.net?subject=${correctionSubject}&body=${correctionBody}`}
-                    className="inline-flex items-center gap-1.5 rounded border border-[var(--navy)]/40 bg-[var(--surface)] px-3 py-1.5 font-mono-code text-[11px] font-medium text-[var(--navy)] transition-colors hover:bg-[var(--navy-solid)] hover:text-[#F5F2EB]"
-                  >
-                    <Mail className="h-3.5 w-3.5" aria-hidden="true" />
-                    <span>{ui.labels.suggest_correction}</span>
-                  </a>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <a
+                      href={`mailto:bilgi@saglikhakki.net?subject=${correctionSubject}&body=${correctionBody}`}
+                      className="inline-flex items-center gap-1.5 rounded border border-[var(--navy)]/40 bg-[var(--surface)] px-3 py-1.5 font-mono-code text-[11px] font-medium text-[var(--navy)] transition-colors hover:bg-[var(--navy-solid)] hover:text-[#F5F2EB]"
+                    >
+                      <Mail className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>{ui.labels.suggest_correction}</span>
+                    </a>
+                    <CopyEmailButton locale={locale} />
+                  </div>
                 </div>
 
                 {/* Main Message & Action Bridge */}

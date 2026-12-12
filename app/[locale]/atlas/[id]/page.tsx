@@ -40,6 +40,7 @@ import {
   resolveCitationLink,
 } from "@/lib/archive-data";
 import { CaseCitationAndPrintBar } from "@/components/CaseCitationAndPrintBar";
+import { CopyEmailButton } from "@/components/CopyEmailButton";
 import { ObjectIllustration } from "@/components/ObjectIllustration";
 import { ZoomableArchiveFigure } from "@/components/ZoomableArchiveFigure";
 
@@ -247,6 +248,12 @@ export default async function CaseDetailPage({
             <span>{vaka.kanit_seviyesi}</span>
           </span>
         </div>
+
+        {vaka.kanit_alt_notu && (
+          <div className="rounded border border-[var(--archive-blue)]/25 bg-[var(--archive-blue)]/5 px-3 py-1.5 font-mono-code text-[11px] leading-relaxed text-[var(--ink-muted)]">
+            {vaka.kanit_alt_notu}
+          </div>
+        )}
 
         <h1 className="font-serif-display text-3xl font-semibold leading-tight tracking-tight text-[var(--ink)] sm:text-4xl">
           {vaka.baslik}
@@ -708,13 +715,19 @@ export default async function CaseDetailPage({
               ? "Bu dosya için birincil belge veya düzeltme öneriniz mi var?"
               : "Have a primary archival source or correction for this dossier?"}
           </span>
-          <a
-            href={`mailto:${cfg.kurumsal_kimlik.kunye_taslak.iletisim_ve_duzeltme_bildirimi}?subject=${correctionSubject}&body=${correctionBody}`}
-            className="inline-flex items-center gap-1.5 rounded bg-[var(--navy-solid)] px-3.5 py-2 font-mono-code text-[11px] font-medium text-[#F5F2EB] transition-opacity hover:opacity-90"
-          >
-            <Mail className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>{ui.labels.suggest_correction}</span>
-          </a>
+          <div className="flex flex-wrap items-center gap-2">
+            <a
+              href={`mailto:${cfg.kurumsal_kimlik.kunye_taslak.iletisim_ve_duzeltme_bildirimi}?subject=${correctionSubject}&body=${correctionBody}`}
+              className="inline-flex items-center gap-1.5 rounded bg-[var(--navy-solid)] px-3.5 py-2 font-mono-code text-[11px] font-medium text-[#F5F2EB] transition-opacity hover:opacity-90"
+            >
+              <Mail className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>{ui.labels.suggest_correction}</span>
+            </a>
+            <CopyEmailButton
+              locale={locale}
+              email={cfg.kurumsal_kimlik.kunye_taslak.iletisim_ve_duzeltme_bildirimi}
+            />
+          </div>
         </div>
       </section>
 

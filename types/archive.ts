@@ -46,6 +46,7 @@ export interface Vaka {
   direnis_ve_karsi_bellek: string;
   bugunku_izi: string;
   kanit_seviyesi: string;
+  kanit_alt_notu?: string;
   belirsizlik_ve_sinir: string;
   kaynaklar: Kaynak[];
 }

@@ -1,8 +1,10 @@
 import React from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { Download, FileText, Mail } from "lucide-react";
 import { buildLocaleMetadata } from "@/config/seo-next-metadata";
 import { getSunum, getVakalar, isValidLocale } from "@/lib/archive-data";
+import { CopyEmailButton } from "@/components/CopyEmailButton";
 import { PresentationDeckView } from "@/components/PresentationDeckView";
 
 export async function generateMetadata({
@@ -58,6 +60,83 @@ export default async function SunumPage({
         locale={locale}
         vakalar={vakalar}
       />
+
+      {/* Facilitator & Workshop Guide (A4 PDF · TR & EN) + Contact */}
+      <section
+        aria-labelledby="facilitator-guide-heading"
+        className="rounded-lg border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-6 space-y-4"
+      >
+        <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+          <div className="max-w-2xl space-y-1.5">
+            <span className="inline-flex items-center gap-1.5 font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--burgundy)]">
+              <FileText className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>
+                {locale === "tr"
+                  ? "EĞİTMEN & ATÖLYE KOLAYLAŞTIRICI KILAVUZU · A4 PDF"
+                  : "EDUCATOR & WORKSHOP FACILITATOR GUIDE · A4 PDF"}
+              </span>
+            </span>
+            <h2
+              id="facilitator-guide-heading"
+              className="font-serif-display text-xl font-semibold text-[var(--ink)]"
+            >
+              {locale === "tr"
+                ? "Eğitmen & Atölye Kılavuzu (TR & EN PDF)"
+                : "Educator & Workshop Facilitator Guide (EN & TR PDF)"}
+            </h2>
+            <p className="text-xs leading-relaxed text-[var(--ink-muted)] sm:text-sm">
+              {locale === "tr"
+                ? "Fakülte dersleri (45 dk), üniversite seminerleri (90 dk) ve gençlik/STK atölyeleri (180 dk) için 4 tematik vaka modülü, Atölye Modu alıştırmaları ve zor sorulara yanıt çerçevesini içeren yazdırılabilir A4 rehberi."
+                : "Printable A4 facilitation handbook covering 45-min lectures, 90-min seminars, and 180-min youth workshops—complete with 4 thematic case modules, Workshop Mode exercises, and tough-question guidance."}
+            </p>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2 shrink-0">
+            <a
+              href="/sunum/tibbin-hafizasi-egitmen-kilavuzu-tr.pdf"
+              download
+              className="inline-flex items-center gap-1.5 rounded bg-[var(--burgundy)] px-3.5 py-2 text-xs font-medium text-[#F5F2EB] transition-opacity hover:opacity-90"
+            >
+              <Download className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>
+                {locale === "tr"
+                  ? "Eğitmen & Atölye Kılavuzu (TR PDF)"
+                  : "Facilitator Guide (TR PDF)"}
+              </span>
+            </a>
+            <a
+              href="/sunum/memory-of-medicine-facilitator-guide-en.pdf"
+              download
+              className="inline-flex items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--bg)] px-3.5 py-2 text-xs font-medium text-[var(--ink)] transition-colors hover:border-[var(--navy)]"
+            >
+              <Download className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>
+                {locale === "tr"
+                  ? "Facilitator & Workshop Guide (EN PDF)"
+                  : "Facilitator & Workshop Guide (EN PDF)"}
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[var(--border)] pt-3.5 text-xs">
+          <span className="text-[var(--ink-muted)]">
+            {locale === "tr"
+              ? "Atölye geri bildirimi, yeni birincil belge katkısı veya düzeltme bildirimi:"
+              : "Submit primary sources, corrections, or classroom feedback:"}
+          </span>
+          <div className="flex flex-wrap items-center gap-2">
+            <a
+              href="mailto:bilgi@saglikhakki.net"
+              className="inline-flex items-center gap-1.5 rounded border border-[var(--navy)]/40 bg-[var(--bg)] px-3 py-1.5 font-mono-code text-[11px] font-medium text-[var(--navy)] transition-colors hover:bg-[var(--navy-solid)] hover:text-[#F5F2EB]"
+            >
+              <Mail className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>bilgi@saglikhakki.net</span>
+            </a>
+            <CopyEmailButton locale={locale} />
+          </div>
+        </div>
+      </section>
 
       {/* Full 20-Slide Static SSR Transcript for Accessibility, Crawlers & Offline Review */}
       <details className="rounded-lg border border-[var(--border)] bg-[var(--surface)] p-5">

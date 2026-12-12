@@ -6,6 +6,7 @@ import { ExternalLink, Mail, ShieldCheck } from "lucide-react";
 import type { Locale } from "@/types/archive";
 import type { SiteConfig, UiStrings } from "@/lib/archive-data";
 import { BrandMark } from "./BrandMark";
+import { CopyEmailButton } from "./CopyEmailButton";
 import { useTheme } from "./ThemeProvider";
 
 export function SiteFooter({
@@ -85,6 +86,12 @@ export function SiteFooter({
               <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
               <span>{ui.labels.privacy_link}</span>
             </Link>
+
+            <CopyEmailButton
+              locale={locale}
+              email={org.eposta}
+              className="col-span-2 sm:col-auto"
+            />
           </div>
         </div>
 

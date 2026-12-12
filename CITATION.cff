@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Bu arşivi veya eğitim materyallerini akademik ya da eğitim amaçlı kullanırken lütfen aşağıdaki künyeyle atıf veriniz / If you use this archive or its educational materials, please cite it as below."
+type: dataset
+title: "Tıbbın Hafızası / Memory of Medicine: Digital Archive on Bodies, Power, and Equitable Healthcare"
+version: "2.1.0"
+date-released: "2026-12-12"
+url: "https://hafiza.saglikhakki.net"
+license: "CC-BY-NC-SA-4.0"
+authors:
+  - family-names: "Uğurlu"
+    given-names: "Eşref Bilge"
+    affiliation: "Sağlık Hakkı Derneği (Health Right Association)"
+  - name: "Sağlık Hakkı Derneği (Health Right Association)"
+    website: "https://saglikhakki.net"
+    email: "bilgi@saglikhakki.net"
+keywords:
+  - "medical history"
+  - "bioethics"
+  - "informed consent"
+  - "right to health"
+  - "health equity"
+  - "Ottoman medical history"
+  - "Turkish medical history"
+  - "digital archive"
+  - "Health Right Association"
+  - "Sağlık Hakkı Derneği"
+# Zenodo DOI yayımlandıktan sonra aktif edilecek:
+# doi: "10.5281/zenodo.XXXXXXX"
