@@ -112,7 +112,7 @@ export function SiteHeader({
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-1.5 px-2.5 py-2 min-[420px]:gap-2.5 min-[420px]:px-3.5 min-[420px]:py-2.5 sm:px-6 sm:py-3">
         <Link
           href={`/${locale}`}
-          className="group flex min-w-0 shrink items-center gap-2 min-[420px]:gap-3 sm:shrink-0 sm:gap-3.5 focus:outline-none"
+          className="group flex min-w-0 shrink items-center gap-2 min-[420px]:gap-3 sm:shrink-0 sm:gap-3.5 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--navy)] focus-visible:ring-offset-2"
         >
           <BrandMark className="h-9 w-9 shrink-0 transition-transform group-hover:scale-[1.03] min-[420px]:h-11 min-[420px]:w-11 sm:h-14 sm:w-14" />
           <div className="min-w-0 leading-none">

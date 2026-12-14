@@ -1,6 +1,6 @@
 import React from "react";
 import { Inter, JetBrains_Mono, Newsreader } from "next/font/google";
-import "./globals.css";
+import "../globals.css";
 
 const newsreader = Newsreader({
   subsets: ["latin", "latin-ext"],
@@ -20,18 +20,7 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
-const themeInitScript = `
-  (function() {
-    try {
-      var saved = window.localStorage.getItem('hafiza-archive-theme');
-      if (saved === 'dark') {
-        document.documentElement.classList.add('dark');
-      }
-    } catch (e) {}
-  })();
-`;
-
-export default function RootLayout({
+export default function RootRedirectLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
@@ -42,9 +31,6 @@ export default function RootLayout({
       suppressHydrationWarning
       className={`${newsreader.variable} ${inter.variable} ${jetbrainsMono.variable}`}
     >
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
-      </head>
       <body className="antialiased">{children}</body>
     </html>
   );

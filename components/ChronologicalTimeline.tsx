@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useMemo, useRef, useState } from "react";
+import Link from "next/link";
 import { ArrowUpRight, Clock, MapPin } from "lucide-react";
 import type { Locale, Vaka } from "@/types/archive";
 import {
@@ -9,7 +10,6 @@ import {
   type UiStrings,
 } from "@/lib/archive-data";
 import { getMediaFraming } from "@/lib/media-framing";
-import { useCaseDrawer } from "./CaseDrawerContext";
 
 type EraKey = "ALL" | "ERA_1" | "ERA_2" | "ERA_3" | "ERA_4";
 
@@ -22,7 +22,6 @@ export function ChronologicalTimeline({
   locale: Locale;
   ui: UiStrings;
 }) {
-  const { openCase } = useCaseDrawer();
   const [era, setEra] = useState<EraKey>("ALL");
   const [scope, setScope] = useState<string>("ALL");
   const [expanded, setExpanded] = useState(false);
@@ -214,10 +213,9 @@ export function ChronologicalTimeline({
                 className="absolute -left-[27px] top-5 h-3 w-3 rounded-full border-2 border-[var(--navy)] bg-[var(--bg)] sm:-left-[35px]"
               />
 
-              <button
-                type="button"
-                onClick={() => openCase(vaka.id)}
-                className="group w-full rounded-md border border-[var(--border)] bg-[var(--surface)] p-4 text-left transition-all hover:border-[var(--navy)] hover:shadow-sm sm:p-5"
+              <Link
+                href={`/${locale}/atlas/${vaka.id}`}
+                className="group block w-full rounded-md border border-[var(--border)] bg-[var(--surface)] p-4 text-left transition-all hover:border-[var(--navy)] hover:shadow-sm sm:p-5"
               >
                 <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
                   <div className="min-w-0 flex-1 space-y-2">
@@ -262,6 +260,8 @@ export function ChronologicalTimeline({
                         <img
                           src={media.src}
                           alt={media.caption[locale]}
+                          loading="lazy"
+                          decoding="async"
                           style={{ objectPosition: framing.focalPoint }}
                           className={`h-full w-full transition-transform duration-300 group-hover:scale-[1.03] ${
                             framing.cardFit === "contain"
@@ -273,7 +273,7 @@ export function ChronologicalTimeline({
                     );
                   })()}
                 </div>
-              </button>
+              </Link>
             </li>
           );
         })}

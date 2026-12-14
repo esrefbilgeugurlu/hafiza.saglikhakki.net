@@ -107,7 +107,7 @@ const CONTENT = {
       {
         title: "Modül A — Rıza Bir İmza Kâğıdı Değildir",
         cases:
-          "#02 Osmanlı Şer'iyye Sicilleri Cerrahi Rıza Senetleri (1524–1677), #19 Tuskegee (1932–1972) & 1979 Belmont Raporu, #26 Henrietta Lacks (1951–2023), #39 Havasupai (1990–2010).",
+          "#02 Osmanlı Şer'iyye Sicilleri Cerrahi Rıza Senetleri (1524–1677), #19 Tuskegee (1932–1972) & 1979 Belmont Raporu, #26 Henrietta Lacks (1951–2023), #40 Havasupai (1990–2010).",
         prompts:
           '1524 tarihli bir kadı sicili ibra belgesi ile modern aydınlatılmış onam süreci arasındaki temel fark nedir? "Geniş onam" formları biyobankalarda ve genetik araştırmalarda hangi riskleri doğurur?',
       },
@@ -130,7 +130,7 @@ const CONTENT = {
         cases:
           "#43 Varsayılan İnsan Normu (%78 GWAS — Sirugo et al. 2019, eGFR/spirometri reformları), #44 Nabız Oksimetresi & Algoritma Önyargısı (2019–2020), #45 Güncel Klinik Araştırma Ekolojisi (ICH-GCP, TRUST Kodu), #46 10/90 Açığı, #47 Nadir Hastalıklar ve Pazar Münhasırlığı.",
         prompts:
-          "Kötü niyet olmaksızın da klinik cihazlar ve yapay zekâ neden eşitsizlik üretebilir? Kamu, akademi, ilaç/sağlık teknolojisi ekosistemi ve hasta örgütleri (FDORA 2022, hasta danışma kurulları, MPP, DNDi) bu açığı kapatmak için hangi somut rolleri üstlenebilir?",
+          "Kötü niyet olmaksızın da klinik cihazlar ve yapay zekâ neden eşitsizlik üretebilir? Kamu, akademi, ilaç/sağlık teknolojisi ekosistemi ve hasta örgütleri (FDORA 2022 taslak çerçevesi, hasta danışma kurulları, MPP, DNDi) bu açığı kapatmak için hangi somut rolleri üstlenebilir?",
       },
     ],
     sec4Title: "4. Uygulamalı Egzersizler ve Zor Sorular Rehberi",
@@ -253,7 +253,7 @@ const CONTENT = {
       {
         title: "Module A — Consent Is an Active Process, Not a Signature",
         cases:
-          "#02 Ottoman Sharia Court Surgical Consent Deeds (1524–1677), #19 Tuskegee (1932–1972) & 1979 Belmont Report, #26 Henrietta Lacks (1951–2023), #39 Havasupai (1990–2010).",
+          "#02 Ottoman Sharia Court Surgical Consent Deeds (1524–1677), #19 Tuskegee (1932–1972) & 1979 Belmont Report, #26 Henrietta Lacks (1951–2023), #40 Havasupai (1990–2010).",
         prompts:
           'How does a 16th-century Ottoman surgical liability waiver (rıza-nâme) differ from contemporary biomedical informed consent? What risks arise when vague "broad consent" clauses govern modern biobanks and genomic data?',
       },
@@ -276,7 +276,7 @@ const CONTENT = {
         cases:
           "#43 Default Human Norm (~78% European GWAS — Sirugo et al., Cell 2019; eGFR & spirometry reforms), #44 Pulse Oximetry & Algorithmic Bias (2019–2020), #45 Contemporary Clinical Trial Ecology (ICH-GCP, TRUST Code), #46 The 10/90 Gap, #47 Rare Diseases & Market Exclusivity.",
         prompts:
-          "How can clinical hardware and AI reproduce exclusion even without malicious intent? How can regulators, academia, health-tech/pharma ecosystems, and patient coalitions collaborate through concrete benchmarks (FDORA 2022, patient advisory boards, MPP, DNDi) to narrow access and representation gaps?",
+          "How can clinical hardware and AI reproduce exclusion even without malicious intent? How can regulators, academia, health-tech/pharma ecosystems, and patient coalitions collaborate through concrete benchmarks (FDORA 2022 draft framework, patient advisory boards, MPP, DNDi) to narrow access and representation gaps?",
       },
     ],
     sec4Title: "4. Hands-On Exercises & Handling Tough Questions",

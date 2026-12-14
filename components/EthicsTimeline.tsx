@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
+import Link from "next/link";
 import { ArrowUpRight, BookMarked, ExternalLink, ZoomIn } from "lucide-react";
 import type { EtikBelge, Locale, Vaka } from "@/types/archive";
 import {
@@ -10,7 +11,6 @@ import {
   type UiStrings,
 } from "@/lib/archive-data";
 import { getMediaFraming } from "@/lib/media-framing";
-import { useCaseDrawer } from "./CaseDrawerContext";
 import { useImageLightbox } from "./ImageLightboxContext";
 
 export function EthicsTimeline({
@@ -24,7 +24,6 @@ export function EthicsTimeline({
   locale: Locale;
   ui: UiStrings;
 }) {
-  const { openCase } = useCaseDrawer();
   const { openLightbox } = useImageLightbox();
   const [category, setCategory] = useState<string>("ALL");
 
@@ -134,6 +133,8 @@ export function EthicsTimeline({
                           <img
                             src={media.src}
                             alt={media.caption[locale]}
+                            loading="lazy"
+                            decoding="async"
                             style={{ objectPosition: framing.focalPoint }}
                             className={`h-full w-full transition-transform duration-200 group-hover:scale-[1.02] ${
                               framing.cardFit === "contain"
@@ -196,15 +197,14 @@ export function EthicsTimeline({
                       {ui.labels.related_cases}:
                     </span>
                     {item.bagli_vaka_idler.map((vid) => (
-                      <button
+                      <Link
                         key={vid}
-                        type="button"
-                        onClick={() => openCase(vid)}
+                        href={`/${locale}/atlas/${vid}`}
                         className="inline-flex items-center gap-1 rounded border border-[var(--navy)]/35 bg-[var(--bg)] px-2.5 py-1 text-left text-xs font-medium text-[var(--navy)] transition-colors hover:bg-[var(--navy-solid)] hover:text-[#F5F2EB]"
                       >
                         <span>{titleById[vid] ?? vid}</span>
                         <ArrowUpRight className="h-3 w-3 shrink-0" aria-hidden="true" />
-                      </button>
+                      </Link>
                     ))}
                   </div>
 

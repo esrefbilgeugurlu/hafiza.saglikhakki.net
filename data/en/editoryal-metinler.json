@@ -16,7 +16,7 @@
       "sahne": 3,
       "etiket": "GLOBAL TO LOCAL",
       "baslik": "This is neither a distant past nor someone else's geography.",
-      "metin": "Anarcha in Alabama and the traditional Ottoman midwife dismissed as an 'ignorant hag'; Polish women prisoners at Ravensbrück and Ottoman WWI captives whose trauma was silenced; Prof. Dr. Türkan Saylan dismantling leprosy stigma in Elazığ and Istanbul, pulmonologists standing alongside denim sandblasting workers, and today's pulse oximeter misreading darker skin all belong to a shared historical continuum."
+      "metin": "Anarcha in Alabama and the traditional Ottoman midwife dismissed as an 'ignorant hag'; Polish women prisoners at Ravensbrück and Ottoman WWI captives whose trauma was silenced; Prof. Dr. Türkan Saylan dismantling leprosy stigma at the Istanbul Leprosy Hospital (1981–2002), pulmonologists standing alongside denim sandblasting workers, and today's pulse oximeter misreading darker skin all belong to a shared historical continuum."
     },
     {
       "sahne": 4,
@@ -34,7 +34,7 @@
   "metodoloji_ilkeleri": [
     {
       "baslik": "Three-Tier Evidence Standard",
-      "aciklama": "Each dossier is classified by its strongest available historical and clinical evidence tier—primary archives or legal texts, peer-reviewed scholarship, or documented institutional reports. Missing primary records, archival silences, and contested interpretations are explicitly identified in every file, and uncorroborated claims are excluded."
+      "aciklama": "Each dossier is classified by its strongest verifiable evidentiary tier—primary archival/statutory records, official commission reports, or peer-reviewed scholarship. Dossiers lacking digitized primary records, archival gaps, and competing historiographical claims are explicitly disclosed alongside evidence-weight notes."
     },
     {
       "baslik": "Epistemological Transparency (Myth vs. Archive)",
@@ -112,6 +112,13 @@
     }
   ],
   "guncelleme_gunlugu": [
+    {
+      "tarih": "December 14, 2026",
+      "surum": "v2.2.0",
+      "baslik": "Comprehensive Archival, Evidentiary, Media/License, Per-Locale HTML, KVKK & Performance Overhaul",
+      "aciklama": "Revised all 47 dossiers and primary documents against a 90-finding audit: recalibrated Seydibeşir (May 1921 TBMM minutes), Erzurum 1915, Leprosy/Saylan (removed mislinked Bankura record and added Lepr Rev PMIDs), Intersex/Reimer, 1936 Penal Code Art. 471, and FDORA draft guidance framing; balanced 151 verified dossier sources + 26 ethics milestones (177 total records). Removed 3 copyrighted/sensitive images, converted 20 archive-media PNGs to WebP (91% reduction), and shipped per-locale <html lang>, compact KVKK Art. 10 notice, Zenodo Concept DOI (10.5281/zenodo.25111010), root LICENSE, crawlable case <Link> targets, and diacritic-tolerant search.",
+      "bagli_vaka_id": "osmanli-savas-esirleri-seydibesir-1914"
+    },
     {
       "tarih": "December 12, 2026",
       "surum": "v1.8",

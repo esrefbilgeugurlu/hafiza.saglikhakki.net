@@ -16,7 +16,7 @@
       "sahne": 3,
       "etiket": "KÜRESELDEN YERELE",
       "baslik": "Bu hikâye yalnızca 'uzak bir geçmişin' ya da 'başka kıtaların' hikâyesi değil.",
-      "metin": "Alabama'daki Anarcha ile Osmanlı'da 'cahil acuze' diye dışlanan geleneksel ebe; Ravensbrück'teki Polonyalı kadın mahkûm ile 1. Dünya Savaşı esir kamplarında travması görmezden gelinen Osmanlı eri; Elazığ ve İstanbul'da cüzzam damgasını kıran Prof. Dr. Türkan Saylan, kot taşlama işçileriyle omuz omuza duran göğüs hastalıkları hekimleri ve bugün koyu ten tonunu okumakta zorlanan nabız oksimetresi aynı tarihsel eksenin parçalarıdır."
+      "metin": "Alabama'daki Anarcha ile Osmanlı'da 'cahil acuze' diye dışlanan geleneksel ebe; Ravensbrück'teki Polonyalı kadın mahkûm ile 1. Dünya Savaşı esir kamplarında travması görmezden gelinen Osmanlı eri; İstanbul Lepra Hastanesi'nde (1981–2002) cüzzam damgasını kıran Prof. Dr. Türkan Saylan, kot taşlama işçileriyle omuz omuza duran göğüs hastalıkları hekimleri ve bugün koyu ten tonunu okumakta zorlanan nabız oksimetresi aynı tarihsel eksenin parçalarıdır."
     },
     {
       "sahne": 4,
@@ -34,7 +34,7 @@
   "metodoloji_ilkeleri": [
     {
       "baslik": "Üç Katmanlı Kanıt Standardı",
-      "aciklama": "Her dosya mevcut en güçlü tarihsel ve bilimsel kanıt katmanına—birincil arşiv/mevzuat kaydı, hakemli literatür veya doğrulanmış kurum raporu—göre sınıflandırılır. Kayıp birincil kayıtlar, arşiv boşlukları ve tartışmalı yorumlar her dosyada açıkça gösterilir; kaynağı doğrulanamayan iddialar metne alınmaz."
+      "aciklama": "Her dosya mevcut en güçlü kanıt katmanına—birincil arşiv/mevzuat kaydı, resmî komisyon raporu veya hakemli akademik literatür—göre sınıflandırılır. Birincil belge bulunmayan dosyalar, arşiv boşlukları ve karşıt historiografik yorumlar her dosyada kanıt ağırlığı notuyla açıkça belirtilir."
     },
     {
       "baslik": "Epistemolojik Şeffaflık (Arşiv vs. Söylenti)",
@@ -112,6 +112,13 @@
     }
   ],
   "guncelleme_gunlugu": [
+    {
+      "tarih": "14 Aralık 2026",
+      "surum": "v2.2.0",
+      "baslik": "Kapsamlı Arşiv, Kanıt Katmanı, Medya/Telif, Çok Dilli HTML, KVKK & Performans Yenilemesi",
+      "aciklama": "47 vaka dosyası ve ekli birincil belgeler eleştirel denetim doğrultusunda revize edildi: Seydibeşir (TBMM 1921 tutanak okuması), Erzurum 1915, Cüzzam/Saylan (Bankura bağlantısı kaldırılıp İstanbul Lepra & Lepr Rev PMID'leri eklendi), İnterseks/Reimer, 1936 TCK m.471 ve FDORA (taslak kılavuz) metinleri kanıt sınırlarına göre yeniden kalibre edildi; 151 doğrulanmış vaka kaynağı + 26 etik eşik (177 kayıt) eşitlendi. Telif/hassasiyet notu taşıyan 3 görsel kaldırıldı, 20 PNG görseli WebP'ye dönüştürüldü (%91 küçülme), çok dilli <html lang>, KVKK Aydınlatma özeti, Concept DOI (10.5281/zenodo.25111010), kök LICENSE, taranabilir vaka <Link> bağlantıları ve Türkçe karakter duyarsız arama eklendi.",
+      "bagli_vaka_id": "osmanli-savas-esirleri-seydibesir-1914"
+    },
     {
       "tarih": "12 Aralık 2026",
       "surum": "v1.8",

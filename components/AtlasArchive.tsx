@@ -27,7 +27,6 @@ import {
 } from "@/lib/archive-data";
 import { getMediaFraming } from "@/lib/media-framing";
 import { AtlasGeoMap } from "./AtlasGeoMap";
-import { useCaseDrawer } from "./CaseDrawerContext";
 import { useImageLightbox } from "./ImageLightboxContext";
 
 export function AtlasArchive({
@@ -39,7 +38,6 @@ export function AtlasArchive({
   locale: Locale;
   ui: UiStrings;
 }) {
-  const { openCase } = useCaseDrawer();
   const { openLightbox } = useImageLightbox();
   const pathname = usePathname();
 
@@ -451,14 +449,14 @@ export function AtlasArchive({
                     <p className="text-sm leading-relaxed text-[var(--ink)]/85">
                       {vaka.ozet}
                     </p>
-                    <button
-                      type="button"
-                      onClick={() => openCase(vaka.id)}
+                    <Link
+                      href={`/${locale}/atlas/${vaka.id}`}
+                      aria-label={`${vaka.baslik} — ${ui.labels.inspect_archive}`}
                       className="inline-flex items-center gap-1.5 rounded bg-[var(--navy-solid)] px-3 py-1.5 text-xs font-medium text-[#F5F2EB] transition-opacity hover:opacity-90"
                     >
                       <span>{ui.labels.inspect_archive}</span>
                       <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                    </button>
+                    </Link>
                   </div>
                   {media && (() => {
                     const framing = getMediaFraming(media.src);
@@ -485,6 +483,8 @@ export function AtlasArchive({
                         <img
                           src={media.src}
                           alt={media.caption[locale]}
+                          loading="lazy"
+                          decoding="async"
                           style={{ objectPosition: framing.focalPoint }}
                           className={`h-full w-full transition-transform duration-300 group-hover:scale-[1.03] ${
                             framing.cardFit === "contain"
@@ -539,6 +539,8 @@ export function AtlasArchive({
                         <img
                           src={media.src}
                           alt={media.caption[locale]}
+                          loading="lazy"
+                          decoding="async"
                           style={{ objectPosition: framing.focalPoint }}
                           className={`h-full w-full transition-transform duration-300 group-hover:scale-[1.02] ${
                             framing.cardFit === "contain"
@@ -612,14 +614,14 @@ export function AtlasArchive({
                     <span>{vaka.kanit_seviyesi}</span>
                   </span>
 
-                  <button
-                    type="button"
-                    onClick={() => openCase(vaka.id)}
+                  <Link
+                    href={`/${locale}/atlas/${vaka.id}`}
+                    aria-label={`${vaka.baslik} — ${ui.labels.inspect_archive}`}
                     className="inline-flex items-center gap-1.5 rounded bg-[var(--navy-solid)] px-3 py-1.5 text-xs font-medium text-[#F5F2EB] transition-opacity hover:opacity-90"
                   >
                     <span>{ui.labels.inspect_archive}</span>
                     <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                  </button>
+                  </Link>
                 </div>
               </article>
             );

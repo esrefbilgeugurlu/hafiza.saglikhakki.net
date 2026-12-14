@@ -30,7 +30,7 @@
       ],
       "alt_not": "Health Right Association · Truth Justice Memory Center – Memory and Youth Program · hafiza.saglikhakki.net",
       "gorsel": {
-        "src": "/archive-media/hero-editorial-plate.png",
+        "src": "/archive-media/hero-editorial-plate.webp",
         "alt": "Editorial exhibition plate combining anatomical illustration and legal text"
       },
       "bagli_vaka_idler": [
@@ -45,7 +45,7 @@
       "alt_baslik": "Built not to undermine medicine, but to safeguard truth-telling, institutional accountability, and equal medical protection for historically marginalized groups.",
       "tema": "acik",
       "vurgulu_metrikler": [
-        "6 Exhibition Halls",
+        "5 Exhibition Halls + Methodology",
         "Chronological Atlas",
         "Workshop & Teaching Tools"
       ],
@@ -65,7 +65,7 @@
       ],
       "alt_not": "Each case dossier pairs historical context and those directly harmed with the legal and bioethical protections their struggle produced.",
       "gorsel": {
-        "src": "/archive-media/plate-main-message-bridge.png",
+        "src": "/archive-media/plate-main-message-bridge.webp",
         "alt": "Conceptual bridge linking historical archival files with modern patient consent safeguards"
       },
       "bagli_vaka_idler": [
@@ -95,7 +95,7 @@
         },
         {
           "baslik": "Ledger of Clinical Objects",
-          "aciklama": "Nine everyday medical tools and biological materials (speculum, sulfanilamide bottle, HeLa line, oral contraceptive, IUD, pulse oximeter) trace hidden human costs."
+          "aciklama": "Nine everyday medical tools and materials (including speculum, sulfanilamide bottle, HeLa cells, oral contraceptive, IUD, pulse oximeter, and three more artifacts) trace hidden human costs."
         },
         {
           "baslik": "Integrated Global & Ottoman-Turkish Scope",
@@ -168,7 +168,7 @@
       ],
       "alt_not": "Early legal history reveals both early traditions of written consent and the institutionalized use of marginalized bodies.",
       "gorsel": {
-        "src": "/archive-media/plate-ottoman-consent-deeds.png",
+        "src": "/archive-media/plate-ottoman-consent-deeds.webp",
         "alt": "Archival representation of early Ottoman surgical consent deeds recorded in Sharia court registers"
       },
       "bagli_vaka_idler": [
@@ -240,7 +240,7 @@
       ],
       "alt_not": "Ottoman and Republican health institutions demonstrate an independent regional trajectory of vaccine production and public-health ethics.",
       "gorsel": {
-        "src": "/archive-media/plate-ottoman-vaccine-telkihhane.png",
+        "src": "/archive-media/plate-ottoman-vaccine-telkihhane.webp",
         "alt": "Visual plate illustrating the 1892 Telkihhâne-i Şâhâne vaccine production house and Ottoman vaccination statutes"
       },
       "bagli_vaka_idler": [
@@ -279,7 +279,7 @@
       ],
       "alt_not": "Early pioneers Dr. Fatma Rezan, Dr. Suat Giz, Dr. Sabiha Süleyman, Dr. İffet Naim, and Dr. Fitnat Celal entered Istanbul's medical faculty in 1922.",
       "gorsel": {
-        "src": "/archive-media/safiye-ali-sut-damlasi.png",
+        "src": "/archive-media/safiye-ali-sut-damlasi.webp",
         "alt": "Dr. Safiye Ali at the Süt Damlası maternal and infant clinic in Istanbul"
       },
       "bagli_vaka_idler": [
@@ -316,7 +316,7 @@
       ],
       "alt_not": "The 1931 Reich Guidelines remained formally on the books even as Nazi medical crimes systematically violated them.",
       "gorsel": {
-        "src": "/archive-media/plate-lubeck-elixir-safety.png",
+        "src": "/archive-media/plate-lubeck-elixir-safety.webp",
         "alt": "Illustration linking the 1930 Lübeck BCG disaster and 1937 Elixir Sulfanilamide crisis to modern regulatory safety laws"
       },
       "bagli_vaka_idler": [
@@ -406,7 +406,7 @@
       "tema": "acik",
       "vurgulu_metrikler": [
         "HeLa (1951) · Enovid (1956)",
-        "Kelsey (1962) · Dalkon Shield (1970–76)",
+        "Kelsey (1962) · Dalkon (1970–74) & Device Act (1976)",
         "Havasupai Settlement (2010)"
       ],
       "maddeler": [
@@ -423,9 +423,9 @@
           "aciklama": "Tracing Semmelweis's Vienna hygiene reform (1840–1846: 98.4 vs. 36.2 clinic rates) to WHO's 2014 respectful-care statement and the 2010 Havasupai DNA settlement (Hart & Sobraske report)."
         }
       ],
-      "alt_not": "The 1967 David Reimer case and intersex infant surgeries anchored global demands to halt irreversible non-consensual childhood interventions.",
+      "alt_not": "The 1955 optimal-gender intersex surgical protocol and the non-intersex David Reimer tragedy (1967) galvanized demands to halt irreversible non-emergency surgeries on children.",
       "gorsel": {
-        "src": "/archive-media/plate-havasupai-biobank-dna.png",
+        "src": "/archive-media/plate-havasupai-biobank-dna.webp",
         "alt": "Editorial plate representing Havasupai biobank secondary-use consent boundaries"
       },
       "bagli_vaka_idler": [
@@ -463,7 +463,7 @@
       ],
       "alt_not": "Any group excluded from baseline datasets bears systematic diagnostic error even inside well-resourced modern hospitals.",
       "gorsel": {
-        "src": "/archive-media/plate-default-human-norm.png",
+        "src": "/archive-media/plate-default-human-norm.webp",
         "alt": "Illustration contrasting the narrow reference body model against diverse clinical populations"
       },
       "bagli_vaka_idler": [
@@ -499,7 +499,7 @@
       ],
       "alt_not": "The 2001 Doha Declaration and 2018 TRUST Code anchor global demands for fair benefit-sharing in host communities.",
       "gorsel": {
-        "src": "/archive-media/plate-orphan-drug-access.png",
+        "src": "/archive-media/plate-orphan-drug-access.webp",
         "alt": "Editorial plate illustrating the rare disease and orphan drug access paradox"
       },
       "bagli_vaka_idler": [
@@ -521,16 +521,16 @@
       ],
       "maddeler": [
         {
-          "baslik": "1900–1948: Written Foundations",
-          "aciklama": "From the 1900 Prussian Directive and 1931 Reich Guidelines to the 1947 Nuremberg Code and 1948 Declaration of Geneva."
+          "baslik": "1900–1964: Early Ethical & Statutory Foundations",
+          "aciklama": "From the 1900 Prussian Directive and 1931 German Richtlinien to the 1947 Nuremberg Code, Turkey's 1961 Law No. 224, the 1962 Kefauver-Harris Amendments, and the 1964 Helsinki Declaration."
         },
         {
-          "baslik": "1964–1997: Institutional Oversight",
-          "aciklama": "1964 Declaration of Helsinki, 1977 WPA Hawaii / 1996 Madrid Declarations, 1979 Belmont Report, 1988 FDA Accelerated Approval, and 1997 Oviedo Convention."
+          "baslik": "1973–1998: Oversight & Patient Rights Era",
+          "aciklama": "1973/80 DSM reform, 1976 Medical Device Act, 1977 Hawaii / 1996 Madrid, 1978 Subpart C, 1979 Belmont, 1983 Orphan Drug Act, 1993 NIH Act, 1995 ACHRE, 1996 ICH-GCP, and Turkey's 1998 Patient Rights Regulation."
         },
         {
-          "baslik": "2001–2023: Global Equity & Algorithmic Audit",
-          "aciklama": "2001 Doha Declaration, 2009 Sandblasting Ban, 2010 Havasupai settlement, 2013 Turkish Asbestos Regulation, 2014 WHO Maternity statement, 2018 TRUST Code, and 2023 formula reforms."
+          "baslik": "2001–2023: Global Equity & Formula Reform",
+          "aciklama": "2001 Doha Declaration, 2009 Sandblasting Ban, 2010 Guatemala Apology, 2013 HeLa & Asbestos, 2014 WHO Respectful Care, 2015 Malta GIGESC, 2018 TRUST Code, and 2021–2023 Race-Free eGFR/Spirometry."
         }
       ],
       "alt_not": "Every case dossier in the online exhibition concludes with the concrete norm it produced and modern stakeholder duties.",
@@ -629,7 +629,7 @@
       "maddeler": [
         {
           "baslik": "Representative Trials & Patient Co-Design",
-          "aciklama": "FDA FDORA (2022) diversity action plans, early-stage patient advisory boards in study design, and open-access handbooks like 'Mind the Gap' actively close clinical representation gaps."
+          "aciklama": "FDORA (2022)'s statutory Diversity Action Plan framework (with June 2024 FDA draft guidance awaiting finalization), patient advisory boards, and 'Mind the Gap' clinical atlases build more inclusive research norms."
         },
         {
           "baslik": "Sustainable Pricing & Voluntary Licensing",
@@ -686,7 +686,7 @@
       "alt_baslik": "With gratitude to witnesses reclaimed from archival silence, clinicians who defended research ethics from within, scholars, and patient-rights advocates.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "47 Dossiers · 140 Dossier Sources · 26 Milestones (166 Total Entries)",
+        "47 Dossiers · 151 Dossier Sources + 26 Milestones (177 Entries)",
         "CC BY-NC-SA 4.0 Open License",
         "Bilingual TR & EN Exhibition"
       ],

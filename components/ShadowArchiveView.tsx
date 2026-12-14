@@ -1,10 +1,10 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import { ArrowUpRight, FileText, Frame, UserCheck, ZoomIn } from "lucide-react";
 import type { GolgeArsivVerisi, Locale } from "@/types/archive";
 import { formatMediaDateLabel, getShadowMedia, type UiStrings } from "@/lib/archive-data";
-import { useCaseDrawer } from "./CaseDrawerContext";
 import { useImageLightbox } from "./ImageLightboxContext";
 
 type ShadowTab = "reclaimed" | "silence";
@@ -18,7 +18,6 @@ export function ShadowArchiveView({
   locale: Locale;
   ui: UiStrings;
 }) {
-  const { openCase } = useCaseDrawer();
   const { openLightbox } = useImageLightbox();
   const [tab, setTab] = useState<ShadowTab>("reclaimed");
 
@@ -31,8 +30,10 @@ export function ShadowArchiveView({
         className="inline-flex flex-wrap gap-2 rounded-lg border border-[var(--border)] bg-[var(--surface-muted)] p-1.5"
       >
         <button
+          id="tab-reclaimed"
           type="button"
           role="tab"
+          aria-controls="panel-reclaimed"
           aria-selected={tab === "reclaimed"}
           onClick={() => setTab("reclaimed")}
           className={`inline-flex items-center gap-2 rounded-md px-4 py-2 text-sm font-medium transition-colors ${
@@ -48,8 +49,10 @@ export function ShadowArchiveView({
         </button>
 
         <button
+          id="tab-silence"
           type="button"
           role="tab"
+          aria-controls="panel-silence"
           aria-selected={tab === "silence"}
           onClick={() => setTab("silence")}
           className={`inline-flex items-center gap-2 rounded-md px-4 py-2 text-sm font-medium transition-colors ${
@@ -65,10 +68,15 @@ export function ShadowArchiveView({
         </button>
       </div>
 
-      {/* Tab 1: Reclaimed Names (8) */}
-      {tab === "reclaimed" && (
-        <div role="tabpanel" className="grid gap-6 md:grid-cols-2">
-          {data.ismi_geri_verilenler.map((person) => {
+      {/* Tab 1: Reclaimed Names (17) */}
+      <div
+        id="panel-reclaimed"
+        role="tabpanel"
+        aria-labelledby="tab-reclaimed"
+        hidden={tab !== "reclaimed"}
+        className={tab === "reclaimed" ? "grid gap-6 md:grid-cols-2" : "hidden"}
+      >
+        {data.ismi_geri_verilenler.map((person) => {
             const media = getShadowMedia(person.id);
             return (
               <article
@@ -109,6 +117,8 @@ export function ShadowArchiveView({
                         <img
                           src={media.src}
                           alt={media.caption[locale]}
+                          loading="lazy"
+                          decoding="async"
                           className="mx-auto max-h-56 w-auto max-w-full rounded-sm object-contain transition-transform duration-200 group-hover:scale-[1.01]"
                         />
                         <span className="absolute bottom-2 right-2 inline-flex items-center gap-1 rounded bg-[#141311]/75 px-2 py-0.5 font-mono-code text-[10px] text-[#F5F2EB] transition-colors group-hover:bg-[#13294B]">
@@ -154,73 +164,76 @@ export function ShadowArchiveView({
                 </div>
 
                 <div className="mt-5 flex justify-end border-t border-[var(--border)] pt-4">
-                  <button
-                    type="button"
-                    onClick={() => openCase(person.bagli_vaka_id)}
+                  <Link
+                    href={`/${locale}/atlas/${person.bagli_vaka_id}`}
+                    aria-label={`${person.isim} — ${ui.labels.inspect_archive}`}
                     className="inline-flex items-center gap-1.5 rounded bg-[var(--navy-solid)] px-3 py-1.5 text-xs font-medium text-[#F5F2EB] transition-opacity hover:opacity-90"
                   >
                     <span>{ui.labels.inspect_archive}</span>
                     <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                  </button>
+                  </Link>
                 </div>
               </article>
             );
           })}
-        </div>
-      )}
+      </div>
 
-      {/* Tab 2: Archival Silence — 7 Typographic Empty Frames */}
-      {tab === "silence" && (
-        <div role="tabpanel" className="grid gap-6 md:grid-cols-2">
-          {data.arsivsel_sessizlik.map((frame) => (
-            <article
-              key={frame.id}
-              className="flex flex-col justify-between rounded-md border-2 border-dashed border-[var(--border)] bg-[var(--bg)] p-6"
-            >
-              <div>
-                {/* Empty Portrait Placeholder Box */}
-                <div className="flex min-h-[112px] flex-col items-center justify-center rounded border border-dashed border-[var(--ink-muted)]/40 bg-[var(--surface)] px-4 py-5 text-center">
-                  <span className="font-mono-code text-xs font-semibold tracking-wider text-[var(--burgundy)]">
-                    {frame.cerceve_etiketi}
-                  </span>
-                  <span className="mt-2 font-mono-code text-[11px] text-[var(--ink-muted)]">
-                    {frame.donem_ve_yer}
-                  </span>
-                </div>
-
-                <h2 className="mt-4 font-serif-display text-xl font-semibold text-[var(--ink)]">
-                  {frame.baslik}
-                </h2>
-
-                <div className="mt-3">
-                  <div className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
-                    {ui.labels.why_unknown}
-                  </div>
-                  <p className="mt-1.5 text-sm leading-relaxed text-[var(--ink)]/90">
-                    {frame.adini_neden_bilmiyoruz}
-                  </p>
-                </div>
-              </div>
-
-              <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-dashed border-[var(--border)] pt-4">
-                <span className="inline-flex items-center gap-1.5 font-mono-code text-[11px] text-[var(--archive-blue)]">
-                  <FileText className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                  <span>{frame.kayit_turu}</span>
+      {/* Tab 2: Archival Silence — Rendered in SSR HTML (hidden when inactive) */}
+      <div
+        id="panel-silence"
+        role="tabpanel"
+        aria-labelledby="tab-silence"
+        hidden={tab !== "silence"}
+        className={tab === "silence" ? "grid gap-6 md:grid-cols-2" : "hidden"}
+      >
+        {data.arsivsel_sessizlik.map((frame) => (
+          <article
+            key={frame.id}
+            className="flex flex-col justify-between rounded-md border-2 border-dashed border-[var(--border)] bg-[var(--bg)] p-6"
+          >
+            <div>
+              {/* Empty Portrait Placeholder Box */}
+              <div className="flex min-h-[112px] flex-col items-center justify-center rounded border border-dashed border-[var(--ink-muted)]/40 bg-[var(--surface)] px-4 py-5 text-center">
+                <span className="font-mono-code text-xs font-semibold tracking-wider text-[var(--burgundy)]">
+                  {frame.cerceve_etiketi}
                 </span>
-
-                <button
-                  type="button"
-                  onClick={() => openCase(frame.bagli_vaka_id)}
-                  className="inline-flex shrink-0 items-center gap-1.5 rounded border border-[var(--navy)] bg-[var(--surface)] px-3 py-1.5 text-xs font-medium text-[var(--navy)] transition-colors hover:bg-[var(--navy-solid)] hover:text-[#F5F2EB]"
-                >
-                  <span>{ui.labels.inspect_archive}</span>
-                  <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                </button>
+                <span className="mt-2 font-mono-code text-[11px] text-[var(--ink-muted)]">
+                  {frame.donem_ve_yer}
+                </span>
               </div>
-            </article>
-          ))}
-        </div>
-      )}
+
+              <h2 className="mt-4 font-serif-display text-xl font-semibold text-[var(--ink)]">
+                {frame.baslik}
+              </h2>
+
+              <div className="mt-3">
+                <div className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
+                  {ui.labels.why_unknown}
+                </div>
+                <p className="mt-1.5 text-sm leading-relaxed text-[var(--ink)]/90">
+                  {frame.adini_neden_bilmiyoruz}
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-dashed border-[var(--border)] pt-4">
+              <span className="inline-flex items-center gap-1.5 font-mono-code text-[11px] text-[var(--archive-blue)]">
+                <FileText className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                <span>{frame.kayit_turu}</span>
+              </span>
+
+              <Link
+                href={`/${locale}/atlas/${frame.bagli_vaka_id}`}
+                aria-label={`${frame.baslik} — ${ui.labels.inspect_archive}`}
+                className="inline-flex shrink-0 items-center gap-1.5 rounded border border-[var(--navy)] bg-[var(--surface)] px-3 py-1.5 text-xs font-medium text-[var(--navy)] transition-colors hover:bg-[var(--navy-solid)] hover:text-[#F5F2EB]"
+              >
+                <span>{ui.labels.inspect_archive}</span>
+                <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </Link>
+            </div>
+          </article>
+        ))}
+      </div>
     </div>
   );
 }

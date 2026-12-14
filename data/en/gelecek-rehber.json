@@ -11,14 +11,14 @@
       "baslik": "Data and Representational Exclusion (Omission from Standard Research)",
       "aciklama": "The same historically marginalized populations—especially women, older adults, and non-European communities—being underrepresented in the standard clinical trials, textbooks, and datasets that determine dosing, diagnostics, and AI.",
       "tarihsel_ornek": "1977–1993 exclusion of women from early trials (zolpidem), roughly 78% European ancestry in GWAS biobanks (documented in Sirugo, Williams & Tishkoff, Cell 2019), pulse oximeter disparities, unheard postpartum symptoms, and unregistered occupational diseases.",
-      "guncel_cozum_ilkesi": "Mandatory clinical trial diversity action plans (FDORA 2022), inclusive medical curricula (Mind the Gap), and equity validation for devices and algorithms."
+      "guncel_cozum_ilkesi": "Statutory diversity action plan frameworks such as FDORA (2022; June 2024 FDA guidance remains draft awaiting finalization), inclusive medical curricula (Mind the Gap), and device/algorithm bias audits."
     }
   ],
   "cok_paydasli_gundem": [
     {
       "paydas": "Public Authorities & Regulators",
       "temel_sorumluluk": "Attach pricing transparency and equitable access conditions to publicly funded biomedical discoveries, and mandate representative validation for medical devices and clinical AI.",
-      "somut_iyi_ornek": "U.S. FDORA (2022) clinical trial diversity plans, EU joint pharmaceutical procurement, and comprehensive national rare-disease registries."
+      "somut_iyi_ornek": "U.S. FDORA (2022) trial diversity plan framework (June 2024 FDA draft guidance pending finalization), EU joint procurement initiatives, and national rare-disease registries."
     },
     {
       "paydas": "Academia & Medical Education",
@@ -28,7 +28,7 @@
     {
       "paydas": "Pharmaceutical & Health-Tech Ecosystem",
       "temel_sorumluluk": "Partner with patient organizations early in trial design, and expand tiered pricing, voluntary licensing, and technology transfer across low- and middle-income countries.",
-      "somut_iyi_ornek": "ICH-GCP (1996) global quality baselines, FDA FDORA (2022) clinical diversity action plans, early patient advisory boards, transparent compassionate-access criteria, Medicines Patent Pool (MPP) voluntary licenses, and DNDi public-private-civil R&D partnerships."
+      "somut_iyi_ornek": "ICH-GCP (1996) international standards, FDORA (2022) diversity plan preparations, patient advisory boards, transparent compassionate-access criteria, Medicines Patent Pool (MPP) voluntary licenses, and DNDi R&D partnerships."
     },
     {
       "paydas": "Civil Society, Patient Coalitions & Youth",
@@ -55,7 +55,7 @@
     {
       "sira": 4,
       "soru": "If I decline or withdraw midway, will my access to regular medical care be affected in any way?",
-      "neden_onemli": "From the Nuremberg Code to national Patient Rights laws, every ethical framework guarantees the right to withdraw without penalty."
+      "neden_onemli": "The Nuremberg Code (Art. 9), Declaration of Helsinki, and Turkey's Patient Rights Regulation (Arts. 25 & 33) protect participants from retaliation or denial of care upon refusal or withdrawal."
     },
     {
       "sira": 5,

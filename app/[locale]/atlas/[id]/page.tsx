@@ -43,6 +43,7 @@ import { CaseCitationAndPrintBar } from "@/components/CaseCitationAndPrintBar";
 import { CopyEmailButton } from "@/components/CopyEmailButton";
 import { ObjectIllustration } from "@/components/ObjectIllustration";
 import { ZoomableArchiveFigure } from "@/components/ZoomableArchiveFigure";
+import sitemapLastmod from "@/data/sitemap-lastmod.json";
 
 export const dynamicParams = false;
 
@@ -65,7 +66,9 @@ export async function generateMetadata({
 
   const media = getCaseMedia(vaka.id);
   const shortDesc =
-    vaka.ozet.length > 165 ? `${vaka.ozet.slice(0, 162).trim()}...` : vaka.ozet;
+    vaka.ozet.length > 165
+      ? `${vaka.ozet.slice(0, 162).replace(/\s+\S*$/, "").trim()}...`
+      : vaka.ozet;
 
   return buildLocaleMetadata(locale, `/atlas/${vaka.id}`, {
     title: vaka.baslik.includes(vaka.donem)
@@ -137,6 +140,9 @@ export default async function CaseDetailPage({
     locale === "tr" ? "Zaman & Mekân Atlası" : "Time & Space Atlas";
   const homeLabel = locale === "tr" ? "Giriş" : "Home";
 
+  const caseLastmodMap = sitemapLastmod.cases as Record<string, string>;
+  const dateModified = caseLastmodMap[vaka.id] ?? sitemapLastmod.caseDefault ?? sitemapLastmod.fallback;
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -168,6 +174,8 @@ export default async function CaseDetailPage({
         mainEntityOfPage: pageUrl,
         headline: vaka.baslik,
         description: vaka.ozet,
+        datePublished: "2026-12-11",
+        dateModified,
         inLanguage: locale === "tr" ? "tr-TR" : "en-US",
         image: media ? `${base}${media.src}` : `${base}${cfg.seo[locale].og_image}`,
         author: {
@@ -673,8 +681,8 @@ export default async function CaseDetailPage({
         <div className="border-t border-[var(--border)] pt-4 space-y-2.5">
           <div className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--navy)]">
             {locale === "tr"
-              ? "Birincil Araştırma İçin Açık Arşiv Kapıları"
-              : "Open Digital Archive Portals for Further Research"}
+              ? "Kendi Araştırmanız İçin Açık Arşiv Aramaları"
+              : "Self-Guided Open-Archive Queries"}
           </div>
           <ul className="grid gap-2 sm:grid-cols-2">
             {openArchives.map((portal) => (

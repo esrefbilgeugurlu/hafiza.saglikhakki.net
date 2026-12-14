@@ -54,7 +54,18 @@ export function SiteSearchModal({
   const [query, setQuery] = useState("");
 
   const normalize = (value: string) =>
-    value.toLocaleLowerCase(locale === "tr" ? "tr-TR" : "en-US");
+    value
+      .replace(/İ/g, "i")
+      .replace(/I/g, "i")
+      .replace(/ı/g, "i")
+      .toLocaleLowerCase(locale === "tr" ? "tr-TR" : "en-US")
+      .replace(/ş/g, "s")
+      .replace(/ğ/g, "g")
+      .replace(/ü/g, "u")
+      .replace(/ö/g, "o")
+      .replace(/ç/g, "c")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "");
 
   useEffect(() => {
     if (!open) {

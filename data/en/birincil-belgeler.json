@@ -13,19 +13,19 @@
     "faksimile": {
       "src": "/archive-media/facsimiles/hammurabi-sb8-louvre.jpg",
       "alt": "Close-up photograph of the Code of Hammurabi basalt stele (Louvre Sb 8) showing its Akkadian cuneiform legal columns",
-      "sayfa_etiketi": "Louvre Sb 8 Stele · §§ 218–220 Cuneiform Columns",
-      "kaynak": "Musée du Louvre / Wikimedia Commons",
-      "lisans": "CC BY-SA 2.0"
+      "sayfa_etiketi": "Louvre Sb 8 Stele · Upper Relief",
+      "kaynak": "Fred Romero / Musée du Louvre (Wikimedia Commons)",
+      "lisans": "CC BY 2.0"
     }
   },
   {
     "id": "bursa-seriyye-1524",
     "baslik": "Bursa Sharia Court Surgical Consent Deed (Rıza-nâme)",
     "tarih": "August 24, 1524 (26 Dhu al-Qi'dah 930 AH)",
-    "arsiv_kunyesi": "Bursa Şer'iyye Sicilleri Register No. A-40, Folio 221a",
+    "arsiv_kunyesi": "Bursa Sharia Court Register No. A-40, Folio 221a (given as '26 Dhu al-Qi'dah 933 / Aug 24, 1524' in Şaylıgil & Özden 2014)",
     "belge_turu": "Court Register / Written Consent Deed",
     "ozgun_hukum_veya_ozet": "Recorded before the qadi and named witnesses between patient and surgeon, stating that the patient voluntarily consented to the surgical procedure and waived litigation should complications or death occur despite standard care.",
-    "destekledigi_iddia": "Substantiates that notarized written pre-surgical consent deeds were institutionalized in early 16th-century Ottoman Sharia courts (PMID: 25827701 / PMC6074556).",
+    "destekledigi_iddia": "Shows a notarized 16th-century Ottoman surgical consent and liability-waiver deed in Bursa court records (noting the source paper's Hijri/Gregorian date mismatch; PMID: 25827701).",
     "acik_erisim_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6074556/",
     "acik_erisim_etiketi": "PubMed Central Open Access & Fig. 1 (PMC6074556)",
     "bagli_vaka_id": "osmanli-cerrahi-riza-senetleri-1524",
@@ -100,10 +100,10 @@
     "tarih": "May 28, 1921",
     "arsiv_kunyesi": "TBMM Zabıt Ceridesi (Parliamentary Proceedings), Term I, Year 2, Vol. 10, Session 37, pp. 328–331 (esp. p. 329)",
     "belge_turu": "Parliamentary Transcript",
-    "ozgun_hukum_veya_ozet": "May 28, 1921 parliamentary proceedings presenting Edirne deputies Mehmed Şeref and Faik Beys' May 27 motion regarding Ottoman prisoners returning from Egyptian camps, epidemic blindness, and harsh quarantine disinfection baths.",
-    "destekledigi_iddia": "Grounds the archival distinction between later popular claims of deliberate mass blinding at Sidi Bishr and primary parliamentary documentation of epidemic eye disease and extreme disinfectant exposure.",
+    "ozgun_hukum_veya_ozet": "The May 28, 1921 parliamentary motion by Mehmed Şeref Bey and colleagues brought the allegation of deliberate cresol blinding of ~15,000 Ottoman POWs in Egypt before the Grand National Assembly, demanding prosecution of implicated British medical officers (trachoma is not mentioned in the transcript).",
+    "destekledigi_iddia": "Documents the primary 1921 parliamentary origin of the Seydibeşir allegation; medical explanations of camp vision loss derive separately from historian Yücel Yanıkdağ (2013).",
     "acik_erisim_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d01/c010/tbmm01010037.pdf",
-    "acik_erisim_etiketi": "Official TBMM Proceedings PDF (Session 37)",
+    "acik_erisim_etiketi": "TBMM Proceedings Official PDF (pp. 328–330)",
     "bagli_vaka_id": "osmanli-savas-esirleri-seydibesir-1914",
     "faksimile": {
       "src": "/archive-media/facsimiles/tbmm-seydibesir-1921-p329.jpg",
@@ -176,7 +176,7 @@
     "tarih": "April 18, 1979",
     "arsiv_kunyesi": "44 Federal Register 23192 (National Commission for the Protection of Human Subjects)",
     "belge_turu": "Foundational Bioethics Report",
-    "ozgun_hukum_veya_ozet": "Issued following the public exposure of the Tuskegee Syphilis Study, defining three enforceable pillars: Respect for Persons (informed consent and protection for diminished autonomy), Beneficence (do no harm and risk-benefit assessment), and Justice (fair distribution of research burdens and benefits).",
+    "ozgun_hukum_veya_ozet": "Issued following the public exposure of the Tuskegee Syphilis Study, defining three foundational ethical pillars: Respect for Persons (informed consent and protection for diminished autonomy), Beneficence (do no harm and risk-benefit assessment), and Justice (fair distribution of research burdens and benefits).",
     "destekledigi_iddia": "Demonstrates how federal inquiry into Tuskegee established modern IRB oversight and equitable participant-selection standards.",
     "acik_erisim_url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html",
     "acik_erisim_etiketi": "U.S. HHS OHRP Official Belmont Archive",

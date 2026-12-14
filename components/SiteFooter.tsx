@@ -60,7 +60,9 @@ export function SiteFooter({
             >
               <img
                 src={program.logo_hafiza_ve_genclik_yerel}
-                alt={program.kurum_adi[locale]}
+                alt={`${program.kurum_adi[locale]} — ${program.program_adi[locale]}`}
+                loading="lazy"
+                decoding="async"
                 className="h-11 w-auto object-contain sm:h-14 dark:invert dark:opacity-90"
               />
             </a>
@@ -113,14 +115,14 @@ export function SiteFooter({
               <Link
                 key={item.yol}
                 href={`/${locale}${item.yol}`}
-                className="hover:text-[var(--navy)] hover:underline"
+                className="py-1 hover:text-[var(--navy)] hover:underline"
               >
                 {item.etiket}
               </Link>
             ))}
             <Link
               href={`/${locale}/gizlilik`}
-              className="hover:text-[var(--navy)] hover:underline"
+              className="py-1 hover:text-[var(--navy)] hover:underline"
             >
               {ui.labels.colophon_link}
             </Link>
@@ -130,7 +132,10 @@ export function SiteFooter({
         {/* Disclaimer & Metadata Row */}
         <div className="mt-6 grid gap-6 md:grid-cols-3 md:items-start">
           <p className="text-xs leading-relaxed text-[var(--ink-muted)] md:col-span-2">
-            {program.footer_destek_notu[locale]}
+            {program.footer_destek_notu[locale]}{" "}
+            {locale === "tr"
+              ? "Arşiv fotoğrafları ve belge tıpkıbasımları kendi özgün telif veya açık lisans koşullarına tabidir."
+              : "Archival photographs and document facsimiles remain subject to their individual licensing terms."}
           </p>
 
           <div className="flex flex-col gap-2 text-xs text-[var(--ink-muted)] md:items-end">

@@ -13,7 +13,7 @@
       "lubeck-bcg-ve-elixir-sulfanilamide-1930",
       "osmanli-ebelik-ve-frengi-denetimi"
     ],
-    "referans": "Prussian Minister of Religious, Educational and Medical Affairs Directive (29 Aralık 1900); J. Vollmann & R. Winau, 'Informed consent in human experimentation before the Nuremberg code', BMJ, 313(7070), 1996, 1445–1447 (PMID: 8973233)",
+    "referans": "Prussian Minister of Religious, Educational and Medical Affairs Directive (29 Aralık 1900); J. Vollmann & R. Winau, 'Informed consent in human experimentation before the Nuremberg code', BMJ, 313(7070), 1996, 1445–1449 [makale s. 1445–1447] (PMID: 8973233)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/8973233/",
     "url_etiketi": "PubMed"
   },
@@ -21,7 +21,7 @@
     "id": "reich-insan-deneyleri-yonergesi-1931",
     "yil": 1931,
     "donem_etiketi": "1931",
-    "belge_adi": "Alman İmparatorluk İnsan Deneyleri Yönergesi (Reichsrundschreiben / Richtlinien)",
+    "belge_adi": "Alman İnsan Deneyleri Yönergesi — Weimar Dönemi (Richtlinien)",
     "kurum_veya_kaynak": "Alman İçişleri Bakanlığı (Reichsgesundheitsamt)",
     "kategori": "Yasal Düzenleme / Mevzuat",
     "tetikleyen_tarihsel_baglam": "1930 Lübeck BCG verem aşısı kontaminasyon faciası (tarihsel kaynaklarda 72 bebek ölümü; 2022 patoloji yeniden değerlendirmesinde tüberküloza bağlı 67 ölüm) ve Weimar döneminde rızasız klinik denemelere yönelik parlamenter tepkiler.",
@@ -166,7 +166,7 @@
     "kurum_veya_kaynak": "Dünya Psikiyatri Birliği (WPA)",
     "kategori": "Uluslararası Etik Kod",
     "tetikleyen_tarihsel_baglam": "Sovyetler Birliği'nde siyasi ve dinsel muhaliflerin 'yavaş (sinsi) seyirli şizofreni' tanısıyla özel psikiyatri hastanelerine kapatılması, Vladimir Bukovsky'nin adli dosyaları Batı'ya ulaştırması ve Dr. Semyon Gluzman gibi içeriden itirazcı hekimlerin tanıklıkları.",
-    "temel_kazanim": "1977 Hawaii Bildirgesi psikiyatrinin siyasi amaçlarla kötüye kullanılmasını ilk kez uluslararası meslek etiğiyle yasakladı (Madde 7); 1983'te ihraç öncesinde SSCB'nin WPA'dan çekilmesine yol açtı. 1996 Madrid Bildirgesi ise hiçbir hekimin siyasi, ideolojik, etnik veya dinsel nedenlerle psikiyatrik tanı ve zorla yatış uygulayamayacağını bağlayıcı norm hâline getirdi.",
+    "temel_kazanim": "1977 Hawaii Bildirgesi psikiyatrinin siyasi amaçlarla kötüye kullanılmasını ilk kez uluslararası meslek etiğiyle yasakladı (Madde 7); 1983'te ihraç öncesinde SSCB'nin WPA'dan çekilmesine yol açtı. 1996 Madrid Bildirgesi ise hiçbir hekimin siyasi, ideolojik, etnik veya dinsel nedenlerle psikiyatrik tanı ve zorla yatış uygulayamayacağını uluslararası meslek etiği standardı hâline getirdi.",
     "sinirlilik_ve_guncel_gerilim": "Uluslararası meslek kodlarının ulusal hukukta bağlayıcılığı devletlerin yargı bağımsızlığına bağlıdır; otoriter rejimlerde zorunlu psikiyatrik değerlendirme ve tecrit riski günümüzde de insan hakları izleme gündemindedir.",
     "bagli_vaka_idler": [
       "sovyet-cezalandirici-psikiyatrisi-1960",
@@ -199,7 +199,7 @@
     "donem_etiketi": "1974–1979",
     "belge_adi": "Ulusal Araştırma Yasası ve Belmont Raporu",
     "kurum_veya_kaynak": "ABD Biyomedikal ve Davranışsal Araştırma Deneklerini Koruma Ulusal Komisyonu",
-    "kategori": "Uluslararası Etik Kod",
+    "kategori": "Ulusal Biyoetik Raporu",
     "tetikleyen_tarihsel_baglam": "Peter Buxtun'un 1972'de Tuskegee Frengi Deneyi'ni basına ifşa etmesi, Henry Beecher'ın 1966'da Willowbrook dahil 22 etik dışı çalışmayı ve 1963 Brooklyn canlı kanser hücresi enjeksiyonlarını gündeme taşıması ve ABD Senatosu soruşturmaları.",
     "temel_kazanim": "1974'te Kurumsal Etik Kurulları (IRB) zorunlu hale getirdi; 1979 Belmont Raporu ile modern biyoetiğin üç temel ilkesini belirledi: Kişiye Saygı (özerklik ve onam), Yararlılık (zarar vermeme) ve Adalet (araştırmanın yükü ile faydasının adil dağılımı).",
     "sinirlilik_ve_guncel_gerilim": "Adalet ilkesi yazılı olarak kabul edilmesine karşın, yüksek gelirli ülkelerdeki Faz I deneylerinde ekonomik çaresizlik içindeki yoksul ve azınlık bireylerin orantısız biçimde yük üstlenmesi (profesyonel gönüllülük) sürmektedir.",
@@ -327,7 +327,7 @@
     "kurum_veya_kaynak": "T.C. Sağlık Bakanlığı (Genelge 2009/24) ve TBMM (6111 Sayılı Kanun)",
     "kategori": "Yerel Mevzuat / Hasta Hakları",
     "tetikleyen_tarihsel_baglam": "Kayıt dışı tekstil atölyelerinde genç işçilerde görülen ölümcül akut silikozis salgınının hekimler (Dr. Metin Akgün, Prof. Dr. Zeki Kılıçaslan, TTB) ve Kot Kumlama İşçileri Dayanışma Komitesi tarafından belgelenmesi.",
-    "temel_kazanim": "Türkiye, 27 Mart 2009'da yayımlanan 2009/24 sayılı Genelge ile kot ve tekstilde silika kumlamayı ulusal düzeyde yasaklayan öncü ülke oldu; 25 Şubat 2011 tarihli 6111 sayılı Kanun ile sigortasız çalışan silikozis hastalarına da maluliyet aylığı ve sağlık güvencesi tanındı.",
+    "temel_kazanim": "Türkiye, 27 Mart 2009'da yayımlanan 2009/24 sayılı Genelge ile kot ve tekstilde silika kumlamayı ulusal düzeyde yasaklayan erken ülkelerden biri oldu; 25 Şubat 2011 tarihli 6111 sayılı Kanun ile 2022 sayılı Kanun Geçici Madde 2 üzerinden sigortasız hastalara da aylık bağlanması sağlandı.",
     "sinirlilik_ve_guncel_gerilim": "Ölümcül üretim sürecinin yasaklanmasından sonra üretimin denetimsiz başka ülkelere kayma riski sürerken, hak savunucuları bağlanan aylığın 2022 sayılı sosyal yardım yasası yerine tam meslek hastalığı sigortası statüsüne alınmasını savunmaya devam etmektedir.",
     "bagli_vaka_idler": [
       "silikozis-ve-kot-taslama-iscileri-2005"
@@ -432,7 +432,7 @@
     "kurum_veya_kaynak": "Avrupa Birliği Horizon 2020 TRUST Konsorsiyumu",
     "kategori": "Küresel Araştırma Etiği",
     "tetikleyen_tarihsel_baglam": "Yüksek gelirli ülkelerdeki kurumların kendi ülkelerinde etik onay alamayacak araştırmaları düşük gelirli coğrafyalara ihraç etmesi ('ethics dumping') ve yerel toplulukların araştırma faydalarından dışlanması.",
-    "temel_kazanim": "Kaynakları kısıtlı bölgelerde yürütülen tüm uluslararası araştırmalar için Adalet, Saygı, Özen ve Dürüstlük temelli 23 maddelik bağlayıcı etik ilkeler oluşturdu; Avrupa Komisyonu fonlarında referans belge olarak benimsendi.",
+    "temel_kazanim": "Kaynakları kısıtlı bölgelerde yürütülen uluslararası araştırmalar için Adalet, Saygı, Özen ve Dürüstlük temelli 23 maddelik gönüllü küresel etik ilkeler oluşturdu; Avrupa Komisyonu fonlarında referans belge olarak benimsendi.",
     "sinirlilik_ve_guncel_gerilim": "Kamu fonlu Avrupa projelerinde güçlü bir referans olsa da özel ilaç şirketlerinin küresel tedarik ve sözleşmeli araştırma kuruluşları (CRO) ağı üzerinde evrensel yaptırım gücü sınırlıdır.",
     "bagli_vaka_idler": [
       "faz-1-profesyonel-gonulluler-ve-etik-ihraci",

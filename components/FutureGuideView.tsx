@@ -51,7 +51,7 @@ export function FutureGuideView({
             type="button"
             onClick={() =>
               openLightbox({
-                src: "/archive-media/plate-main-message-bridge.png",
+                src: "/archive-media/plate-main-message-bridge.webp",
                 alt:
                   locale === "tr"
                     ? "Sömürü ve dışlanma hafızasından adil ve kapsayıcı tıbba köprü kuran müze gravürü"
@@ -62,8 +62,8 @@ export function FutureGuideView({
                     : "From Memory of Exploitation & Exclusion to Equitable Medicine",
                 source:
                   locale === "tr"
-                    ? "Tıbbın Hafızası Müze Gravürü"
-                    : "Memory of Medicine Editorial Plate",
+                    ? "Editoryal İllüstrasyon (Temsilî · Tıbbın Hafızası)"
+                    : "Editorial Illustration (Conceptual · Memory of Medicine)",
                 year: "CC BY-NC-SA 4.0",
               })
             }
@@ -75,7 +75,9 @@ export function FutureGuideView({
             className="group relative block aspect-[16/9] w-full cursor-zoom-in overflow-hidden focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[var(--navy)]"
           >
             <img
-              src="/archive-media/plate-main-message-bridge.png"
+              src="/archive-media/plate-main-message-bridge.webp"
+              loading="lazy"
+              decoding="async"
               alt={
                 locale === "tr"
                   ? "Sömürü ve dışlanma hafızasından adil ve kapsayıcı tıbba köprü kuran müze gravürü"
@@ -210,7 +212,10 @@ export function FutureGuideView({
               className="rounded border border-[var(--border)] bg-[var(--bg)] p-4"
             >
               <div className="flex items-start gap-3">
-                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[var(--navy-solid)] font-mono-code text-xs font-bold text-[#F5F2EB]">
+                <span
+                  aria-hidden="true"
+                  className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[var(--navy-solid)] font-mono-code text-xs font-bold text-[#F5F2EB]"
+                >
                   {q.sira}
                 </span>
                 <div>
@@ -229,6 +234,12 @@ export function FutureGuideView({
             </li>
           ))}
         </ol>
+
+        <p className="mt-4 border-t border-[var(--border)] pt-3 text-xs leading-relaxed text-[var(--ink-muted)]">
+          {locale === "tr"
+            ? "Not: Bu kart eğitim, bilgilendirme ve hak farkındalığı amaçlıdır; tıbbi tanı, tedavi veya bireysel hukuki danışmanlık yerine geçmez."
+            : "Note: This pocket guide is provided for educational and rights-awareness purposes only and does not substitute for medical diagnosis or individual legal advice."}
+        </p>
       </section>
 
       {/* Downloadable Workshop & Briefing Presentation Card */}

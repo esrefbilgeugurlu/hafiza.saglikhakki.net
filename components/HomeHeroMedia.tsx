@@ -19,17 +19,17 @@ interface FeaturedClip {
 const FEATURED_CLIPS: FeaturedClip[] = [
   {
     caseId: "dr-safiye-ali-direnis-1923",
-    src: "/archive-media/safiye-ali-sut-damlasi.png",
-    yearTr: "1923",
-    yearEn: "1923",
+    src: "/archive-media/safiye-ali-sut-damlasi.webp",
+    yearTr: "1920'ler",
+    yearEn: "1920s",
     titleTr: "Dr. Safiye Ali — Süt Damlası",
     titleEn: "Dr. Safiye Ali — Süt Damlası (Milk Drop Clinic)",
   },
   {
     caseId: "cuzzam-damgalamasi-ve-turkan-saylan-1976",
     src: "/archive-media/turkan-saylan-portrait.jpg",
-    yearTr: "1976",
-    yearEn: "1976",
+    yearTr: "2018 (Anıt Heykel)",
+    yearEn: "2018 (Memorial)",
     titleTr: "Prof. Dr. Türkan Saylan",
     titleEn: "Prof. Dr. Türkan Saylan",
   },
@@ -68,13 +68,13 @@ export function HomeHeroMedia({ locale }: { locale: Locale }) {
           type="button"
           onClick={() =>
             openLightbox({
-              src: "/archive-media/hero-editorial-plate.png",
+              src: "/archive-media/hero-editorial-plate.webp",
               alt: heroAlt,
               caption: heroAlt,
               source:
                 locale === "tr"
-                  ? "Tıbbın Hafızası Editoryal Gravürü"
-                  : "Memory of Medicine — Editorial Plate",
+                  ? "Editoryal İllüstrasyon (Temsilî · Tıbbın Hafızası)"
+                  : "Editorial Illustration (Conceptual · Memory of Medicine)",
               year: "CC BY-NC-SA 4.0",
             })
           }
@@ -86,7 +86,7 @@ export function HomeHeroMedia({ locale }: { locale: Locale }) {
           className="group relative block aspect-[16/9] w-full cursor-zoom-in overflow-hidden bg-[#F5F2EB] focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[var(--navy)]"
         >
           <img
-            src="/archive-media/hero-editorial-plate.png"
+            src="/archive-media/hero-editorial-plate.webp"
             alt={heroAlt}
             className="h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.02]"
           />
@@ -120,6 +120,8 @@ export function HomeHeroMedia({ locale }: { locale: Locale }) {
                 <img
                   src={clip.src}
                   alt={locale === "tr" ? clip.titleTr : clip.titleEn}
+                  loading="lazy"
+                  decoding="async"
                   style={{ objectPosition: framing.focalPoint }}
                   className={`h-full w-full transition-transform duration-300 group-hover:scale-[1.03] ${
                     framing.cardFit === "contain"

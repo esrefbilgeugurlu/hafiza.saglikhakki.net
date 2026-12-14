@@ -654,7 +654,13 @@ export function classifySourceTier(tur: string): SourceTier {
     normalized.includes("mevzuat") ||
     normalized.includes("legislation") ||
     normalized.includes("tutanak") ||
-    normalized.includes("transcript")
+    normalized.includes("transcript") ||
+    normalized.includes("mahkeme") ||
+    normalized.includes("court") ||
+    normalized.includes("komisyon") ||
+    normalized.includes("commission") ||
+    normalized.includes("kurum") ||
+    normalized.includes("agency")
   ) {
     return "primary";
   }
@@ -675,11 +681,11 @@ export function getSourceTierBadgeLabel(
 ): string {
   switch (tier) {
     case "primary":
-      return locale === "tr" ? "Birincil / Mevzuat" : "Primary / Statutory";
+      return locale === "tr" ? "Birincil / Mevzuat / Kurum" : "Primary / Statutory / Official";
     case "academic":
       return locale === "tr" ? "Hakemli / Akademik" : "Peer-Reviewed / Academic";
     case "other":
-      return locale === "tr" ? "Belgesel / Rapor" : "Documentary / Record";
+      return locale === "tr" ? "Tanıklık / Gazetecilik / Belgesel" : "Memoir / Journalism / Documentary";
   }
 }
 
@@ -716,8 +722,10 @@ export function resolveCitationLink(
 export function isEditorialPlateSource(source: string): boolean {
   return (
     source.includes("Editoryal Gravür") ||
+    source.includes("Editoryal İllüstrasyon") ||
     source.includes("Müze Gravürü") ||
     source.includes("Editorial Plate") ||
+    source.includes("Editorial Illustration") ||
     source.includes("Ed. Plate")
   );
 }

@@ -128,7 +128,7 @@ export function MainMessageManifesto({
             type="button"
             onClick={() =>
               openLightbox({
-                src: "/archive-media/plate-main-message-bridge.png",
+                src: "/archive-media/plate-main-message-bridge.webp",
                 alt:
                   locale === "tr"
                     ? "Kilitli arşiv defteri ve boş çerçeveden adalet terazisi ve eşit tıbba uzanan müze gravürü"
@@ -139,8 +139,8 @@ export function MainMessageManifesto({
                     : "From Memory of Exploitation & Exclusion to Equitable Medicine",
                 source:
                   locale === "tr"
-                    ? "Tıbbın Hafızası Editoryal Gravürü"
-                    : "Memory of Medicine — Editorial Plate",
+                    ? "Editoryal İllüstrasyon (Temsilî · Tıbbın Hafızası)"
+                    : "Editorial Illustration (Conceptual · Memory of Medicine)",
                 year: "CC BY-NC-SA 4.0",
               })
             }
@@ -152,7 +152,9 @@ export function MainMessageManifesto({
             className="group relative block aspect-[16/9] w-full cursor-zoom-in overflow-hidden bg-[#F5F2EB] focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[var(--navy)]"
           >
             <img
-              src="/archive-media/plate-main-message-bridge.png"
+              src="/archive-media/plate-main-message-bridge.webp"
+              loading="lazy"
+              decoding="async"
               alt={
                 locale === "tr"
                   ? "Kilitli arşiv defteri ve boş çerçeveden adalet terazisi ve eşit tıbba uzanan müze gravürü"

@@ -13,7 +13,7 @@
       "lubeck-bcg-ve-elixir-sulfanilamide-1930",
       "osmanli-ebelik-ve-frengi-denetimi"
     ],
-    "referans": "Prussian Minister of Religious, Educational and Medical Affairs Directive (Dec 29, 1900); J. Vollmann & R. Winau, 'Informed consent in human experimentation before the Nuremberg code', BMJ, 313(7070), 1996, 1445–1447 (PMID: 8973233)",
+    "referans": "Prussian Minister of Religious, Educational and Medical Affairs Directive (Dec 29, 1900); J. Vollmann & R. Winau, 'Informed consent in human experimentation before the Nuremberg code', BMJ, 313(7070), 1996, 1445–1449 [makale s. 1445–1447] (PMID: 8973233)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/8973233/",
     "url_etiketi": "PubMed"
   },
@@ -21,7 +21,7 @@
     "id": "reich-insan-deneyleri-yonergesi-1931",
     "yil": 1931,
     "donem_etiketi": "1931",
-    "belge_adi": "German Reich Guidelines on Human Experimentation (Richtlinien)",
+    "belge_adi": "German Human Experimentation Guidelines — Weimar Era (Richtlinien)",
     "kurum_veya_kaynak": "German Reich Ministry of the Interior",
     "kategori": "Legislation / Regulation",
     "tetikleyen_tarihsel_baglam": "The 1930 Lübeck BCG contamination disaster (72 deaths commonly cited historically; 67 tuberculosis deaths confirmed in a 2022 clinical reassessment) and Weimar legislative scrutiny of non-consensual clinical studies.",
@@ -199,7 +199,7 @@
     "donem_etiketi": "1974–1979",
     "belge_adi": "National Research Act & The Belmont Report",
     "kurum_veya_kaynak": "U.S. National Commission for the Protection of Human Subjects",
-    "kategori": "International Ethics Code",
+    "kategori": "National Bioethics Report",
     "tetikleyen_tarihsel_baglam": "Peter Buxtun's 1972 Tuskegee whistleblowing, Dr. Henry Beecher's 1966 NEJM exposé of 22 unethical studies (alongside the 1963 Brooklyn live cancer-cell injections), and U.S. Senate hearings.",
     "temel_kazanim": "Mandated Institutional Review Boards (IRBs) in 1974 and articulated the three pillars of modern bioethics in 1979: Respect for Persons, Beneficence, and Justice (fair distribution of research burdens and benefits).",
     "sinirlilik_ve_guncel_gerilim": "Despite formal endorsement of the Justice principle, economically vulnerable populations continue to shoulder a disproportionate share of early-phase Phase I toxicity testing.",
@@ -327,7 +327,7 @@
     "kurum_veya_kaynak": "Turkish Ministry of Health (Circular 2009/24) & Grand National Assembly (Law No. 6111)",
     "kategori": "National Law / Patient Rights",
     "tetikleyen_tarihsel_baglam": "Clinical and public documentation by Turkish chest physicians (Dr. Metin Akgün, Prof. Dr. Zeki Kılıçaslan, TTB) and the Denim Sandblasters Solidarity Committee exposing acute silicosis among uninsured garment workers.",
-    "temel_kazanim": "On March 27, 2009, Turkey took a pioneering national step by banning silica sandblasting in denim and textile workshops under Circular No. 2009/24; on February 25, 2011 Law No. 6111 granted monthly disability pensions and health coverage even to previously uninsured workers.",
+    "temel_kazanim": "On March 27, 2009, Turkey became one of the early countries to ban workplace textile silica sandblasting under Circular No. 2009/24; on February 25, 2011 Law No. 6111 added Provisional Article 2 to Law No. 2022 extending disability pensions to uninsured workers.",
     "sinirlilik_ve_guncel_gerilim": "Supply chains risked shifting sandblasting to poorly regulated countries abroad, while worker advocates continue to call for full occupational-disease insurance recognition beyond means-tested Law No. 2022 pensions.",
     "bagli_vaka_idler": [
       "silikozis-ve-kot-taslama-iscileri-2005"
@@ -432,7 +432,7 @@
     "kurum_veya_kaynak": "EU Horizon 2020 TRUST Consortium",
     "kategori": "Global Research Ethics",
     "tetikleyen_tarihsel_baglam": "Exporting research practices to low-income settings that would be rejected by ethics boards in high-income countries ('ethics dumping') and excluding local communities from benefits.",
-    "temel_kazanim": "Established 23 binding principles anchored in Fairness, Respect, Care, and Honesty for research in resource-poor settings, adopted as a reference code by the European Commission.",
+    "temel_kazanim": "Established 23 voluntary ethical principles anchored in Fairness, Respect, Care, and Honesty for research in resource-poor settings, adopted as a reference code by the European Commission.",
     "sinirlilik_ve_guncel_gerilim": "Strong leverage in publicly funded European research, but limited binding enforcement across private multinational contract research networks.",
     "bagli_vaka_idler": [
       "faz-1-profesyonel-gonulluler-ve-etik-ihraci",

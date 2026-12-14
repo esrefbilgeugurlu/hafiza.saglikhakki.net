@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
+import Link from "next/link";
 import {
   AlertTriangle,
   ArrowUpRight,
@@ -25,7 +26,6 @@ import {
   type MethodologyPrinciple,
   type UiStrings,
 } from "@/lib/archive-data";
-import { useCaseDrawer } from "./CaseDrawerContext";
 import { PrimaryDocFacsimileButton } from "./PrimaryDocFacsimileButton";
 
 export function MethodologyView({
@@ -45,7 +45,6 @@ export function MethodologyView({
   locale: Locale;
   ui: UiStrings;
 }) {
-  const { openCase } = useCaseDrawer();
   const [query, setQuery] = useState("");
   const [typeFilter, setTypeFilter] = useState("ALL");
 
@@ -141,14 +140,14 @@ export function MethodologyView({
                 </p>
               </div>
 
-              <button
-                type="button"
-                onClick={() => openCase(vaka.id)}
+              <Link
+                href={`/${locale}/atlas/${vaka.id}`}
+                aria-label={`${vaka.baslik} — ${ui.labels.inspect_archive}`}
                 className="mt-4 inline-flex items-center justify-center gap-1.5 rounded bg-[var(--navy-solid)] px-3 py-1.5 text-xs font-medium text-[#F5F2EB] transition-opacity hover:opacity-90"
               >
                 <span>{ui.labels.inspect_archive}</span>
                 <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-              </button>
+              </Link>
             </article>
           ))}
         </div>
@@ -228,14 +227,14 @@ export function MethodologyView({
                     <ExternalLink className="h-3 w-3" aria-hidden="true" />
                   </a>
 
-                  <button
-                    type="button"
-                    onClick={() => openCase(doc.bagli_vaka_id)}
+                  <Link
+                    href={`/${locale}/atlas/${doc.bagli_vaka_id}`}
+                    aria-label={`${doc.baslik} — ${ui.labels.inspect_archive}`}
                     className="inline-flex items-center gap-1 rounded border border-[var(--navy)]/35 bg-[var(--bg)] px-2.5 py-1 text-xs font-medium text-[var(--navy)] transition-colors hover:bg-[var(--navy-solid)] hover:text-[#F5F2EB]"
                   >
                     <span>{ui.labels.inspect_archive}</span>
                     <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
-                  </button>
+                  </Link>
                 </div>
               </article>
             ))}
@@ -274,16 +273,16 @@ export function MethodologyView({
                 </div>
 
                 <div className="mt-3 pt-2 border-t border-[var(--border)]">
-                  <button
-                    type="button"
-                    onClick={() => openCase(item.bagli_vaka_id)}
+                  <Link
+                    href={`/${locale}/atlas/${item.bagli_vaka_id}`}
+                    aria-label={`${item.terim} — ${locale === "tr" ? "İlgili vaka dosyasını aç" : "Open linked case dossier"}`}
                     className="inline-flex items-center gap-1 font-mono-code text-xs font-medium text-[var(--navy)] hover:underline"
                   >
                     <span>
                       {locale === "tr" ? "İlgili vaka dosyasını aç" : "Open linked case dossier"}
                     </span>
                     <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                  </button>
+                  </Link>
                 </div>
               </article>
             ))}
@@ -406,14 +405,13 @@ export function MethodologyView({
                 </div>
 
                 {item.linkedCaseIds.length > 0 && (
-                  <button
-                    type="button"
-                    onClick={() => openCase(item.linkedCaseIds[0])}
+                  <Link
+                    href={`/${locale}/atlas/${item.linkedCaseIds[0]}`}
                     className="inline-flex shrink-0 items-center gap-1 self-start rounded border border-[var(--navy)]/40 bg-[var(--bg)] px-2.5 py-1.5 text-xs font-medium text-[var(--navy)] transition-colors hover:bg-[var(--navy-solid)] hover:text-[#F5F2EB] sm:self-center"
                   >
                     <span>{ui.labels.inspect_archive}</span>
                     <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                  </button>
+                  </Link>
                 )}
               </li>
             );

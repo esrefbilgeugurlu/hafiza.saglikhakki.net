@@ -27,7 +27,7 @@ export async function generateMetadata({
   if (!isValidLocale(locale)) return {};
   const caseCount = getVakalar(locale).length;
   return buildLocaleMetadata(locale, "/gizlilik", {
-    title: locale === "tr" ? "Gizlilik & Künye" : "Privacy & Colophon",
+    title: locale === "tr" ? "Künye & Gizlilik" : "Colophon & Privacy",
     description:
       locale === "tr"
         ? `${caseCount} vakalık dijital tıp hafızası arşivi için çalışmanın amacı, editoryal düzeltme süreci, görsel telif ilkesi, WCAG erişilebilirlik ve çerezsiz gizlilik politikası.`
@@ -126,6 +126,11 @@ export default async function GizlilikPage({
               ? "Uygulama düzeyinde sıfır çerez ve sıfır izleyici/analitik ilkesi geçerlidir; bununla birlikte barındırma ve CDN altyapısı (Firebase App Hosting), standart güvenlik ve bağlantı günlüğü kapsamında geçici IP kayıtları işleyebilir."
               : "At the application level, zero cookies and zero analytics or personal data tracking are used; however, standard hosting and CDN infrastructure (Firebase App Hosting) may temporarily process IP addresses within routine security and connection logs."}
           </p>
+          <p className="text-xs leading-relaxed text-[var(--ink-muted)]">
+            {locale === "tr"
+              ? "KVKK Md. 10 Aydınlatma Özeti — Veri Sorumlusu: Sağlık Hakkı Derneği (bilgi@saglikhakki.net). Arşiv gezintisi sırasında uygulama düzeyinde hiçbir kişisel veri toplanmaz veya üçüncü taraflara aktarılmaz; düzeltme/katkı amacıyla bilgi@saglikhakki.net adresine gönüllü e-posta iletilmesi hâlinde veriler yalnızca editoryal değerlendirme ve yanıt amacıyla işlenir (KVKK m. 11 kapsamındaki başvuru haklarınız saklıdır)."
+              : "KVKK Art. 10 Notice — Data Controller: Health Right Association (bilgi@saglikhakki.net). No personal data is collected or shared by the web application during browsing; voluntary emails sent to bilgi@saglikhakki.net for archival suggestions or corrections are processed solely for editorial review and reply (preserving all statutory data-subject rights)."}
+          </p>
           <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-3 font-mono-code text-xs text-[var(--ink-muted)]">
             <div>
               {locale === "tr" ? "Çerez Kullanımı: " : "Cookies Used: "}
@@ -151,7 +156,10 @@ export default async function GizlilikPage({
             </span>
           </div>
           <p className="text-sm leading-relaxed text-[var(--ink)]">
-            {program.footer_destek_notu[locale]}
+            {program.footer_destek_notu[locale]}{" "}
+            {locale === "tr"
+              ? "Metinler CC BY-NC-SA 4.0 lisanslıdır; arşiv fotoğrafları ve tıpkıbasımlar kendi özgün lisanslarına tabidir."
+              : "Original texts are licensed under CC BY-NC-SA 4.0; archival photographs and facsimiles remain subject to their respective stated licenses."}
           </p>
           <a
             href="https://creativecommons.org/licenses/by-nc-sa/4.0/"
@@ -190,8 +198,8 @@ export default async function GizlilikPage({
           </h2>
           <p className="text-xs leading-relaxed text-[var(--ink)]/90">
             {locale === "tr"
-              ? "Şiddet veya vahşet fotoğrafları yerine yalnızca kamu malı / açık lisanslı arşiv belgeleri (Wellcome, LOC, NYPL, USHMM, FDA, Wikimedia) ile özel editoryal gravürler kullanılır. Portre, anıt veya belge tarihleri ('Görsel Tarihi'), olay döneminden ayrı etiketlenir."
-              : "Graphic violence is excluded. Every plate is either an attributed public-domain/open-license record (Wellcome, LOC, NYPL, USHMM, FDA, Wikimedia) or a bespoke museum engraving, with visual/artifact dates labeled separately from historical event eras."}
+              ? "Şiddet veya vahşet fotoğrafları yerine yalnızca kamu malı / açık lisanslı arşiv belgeleri (Wellcome, LOC, NYPL, USHMM, FDA, Wikimedia) ile açıkça 'temsilî illüstrasyon' olarak işaretlenen editoryal gravürler kullanılır. Metinler CC BY-NC-SA 4.0 lisanslıdır; arşiv fotoğrafları ve tıpkıbasımlar kendi özgün lisanslarına (kamu malı, CC BY 4.0, CC BY-SA veya CC BY-NC-ND 4.0) tabidir ve görsel tarihleri olay döneminden ayrı etiketlenir."
+              : "Graphic violence is excluded. Every plate is either an attributed public-domain/open-license record (Wellcome, LOC, NYPL, USHMM, FDA, Wikimedia) or a conceptual editorial engraving labeled transparently as representative illustration. Original texts carry CC BY-NC-SA 4.0, while archival photos and facsimiles remain governed by their individual licenses (Public Domain, CC BY 4.0, CC BY-SA, or CC BY-NC-ND 4.0) with separate visual dating."}
           </p>
         </article>
 
@@ -259,13 +267,20 @@ export default async function GizlilikPage({
           <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-4">
             <dt className="font-mono-code text-[11px] uppercase tracking-wider text-[var(--ink-muted)]">
               {locale === "tr"
-                ? "Proje Koordinasyonu & Editorya"
+                ? "Proje Koordinasyonu & Editörlük"
                 : "Project Coordination & Editorial"}
             </dt>
-            <dd className="mt-1 text-sm font-medium text-[var(--ink)]">
-              {locale === "tr"
-                ? kunye.proje_koordinasyonu
-                : "Dr. Eşref Bilge Uğurlu — Health Right Activist"}
+            <dd className="mt-1 space-y-1.5 text-sm font-medium text-[var(--ink)]">
+              <div>
+                {locale === "tr"
+                  ? kunye.proje_koordinasyonu
+                  : "Dr. Eşref Bilge Uğurlu — Health Right Activist"}
+              </div>
+              <p className="text-xs font-normal leading-relaxed text-[var(--ink-muted)]">
+                {locale === "tr"
+                  ? "Tek editör koordinasyonunda, herhangi bir ticari, ilaç veya tıbbi cihaz şirketi sponsorluğu olmaksızın bağımsız olarak hazırlanmıştır; haricî akademik danışma kurulu kurulum aşamasındadır."
+                  : "Compiled independently under single-editor coordination without commercial, pharmaceutical, or medical-device sponsorship; an external academic advisory board is currently being established."}
+              </p>
             </dd>
           </div>
 
@@ -299,14 +314,27 @@ export default async function GizlilikPage({
                 ? "Kalıcı Akademik Atıf (DOI)"
                 : "Permanent Academic Citation (DOI)"}
             </dt>
-            <dd className="mt-1">
+            <dd className="mt-1 flex flex-wrap items-center gap-x-4 gap-y-2">
               <a
                 href="https://doi.org/10.5281/zenodo.25111011"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex flex-wrap items-center gap-1.5 font-mono-code text-xs font-medium text-[var(--navy)] hover:underline"
               >
-                <span>10.5281/zenodo.25111011</span>
+                <span>
+                  {locale === "tr" ? "Sürüm DOI:" : "Version DOI:"} 10.5281/zenodo.25111011
+                </span>
+                <ExternalLink className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              </a>
+              <a
+                href="https://doi.org/10.5281/zenodo.25111010"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex flex-wrap items-center gap-1.5 font-mono-code text-xs font-medium text-[var(--archive-blue)] hover:underline"
+              >
+                <span>
+                  {locale === "tr" ? "Kavram DOI (Tüm Sürümler):" : "Concept DOI (All Versions):"} 10.5281/zenodo.25111010
+                </span>
                 <ExternalLink className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
               </a>
             </dd>

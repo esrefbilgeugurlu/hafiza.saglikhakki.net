@@ -13,19 +13,19 @@
     "faksimile": {
       "src": "/archive-media/facsimiles/hammurabi-sb8-louvre.jpg",
       "alt": "Musée du Louvre Sb 8 Hammurabi Steli ve Akadça çivi yazılı kanun sütunlarının yakın çekim fotoğrafı",
-      "sayfa_etiketi": "Louvre Sb 8 Steli · §§ 218–220 Çivi Yazısı Sütunları",
-      "kaynak": "Musée du Louvre / Wikimedia Commons",
-      "lisans": "CC BY-SA 2.0"
+      "sayfa_etiketi": "Louvre Sb 8 Steli · Üst Kabartma",
+      "kaynak": "Fred Romero / Musée du Louvre (Wikimedia Commons)",
+      "lisans": "CC BY 2.0"
     }
   },
   {
     "id": "bursa-seriyye-1524",
     "baslik": "Bursa Şer'iyye Sicili Cerrahi Rıza Senedi (Rıza-nâme)",
     "tarih": "24 Ağustos 1524 (26 Zilkade 930)",
-    "arsiv_kunyesi": "Bursa Şer'iyye Sicilleri Defter No. A-40, Varak 221a",
+    "arsiv_kunyesi": "Bursa Şer'iyye Sicilleri Defter No. A-40, Varak 221a (Şaylıgil & Özden 2014'te '26 Zilkade 933 / 24 Ağustos 1524' biçiminde verilir)",
     "belge_turu": "Kadı Sicili / Rıza Senedi",
     "ozgun_hukum_veya_ozet": "Hasta ile cerrah arasında kadı huzurunda kaydedilen senette; yapılacak cerrahi müdahalenin açık rıza ile talep edildiği, işlem sırasında ölüm veya komplikasyon meydana gelmesi hâlinde cerraha karşı dava açılmayacağına dair şartın taraflarca ve şahitlerce tescillendiği görülür.",
-    "destekledigi_iddia": "16. yüzyıl Osmanlı mahkemelerinde cerrahi girişim öncesinde yazılı rıza ve sorumluluk kaydı tutma pratiğinin yerleşik hukuki belge biçiminde mevcut olduğunu kanıtlar (PMID: 25827701 / PMC6074556).",
+    "destekledigi_iddia": "16. yüzyıl Bursa şer'iyye sicilinde cerrahi müdahale öncesi kadı huzurunda yazılı rıza ve sorumluluktan feragat hücceti düzenlendiğini gösterir (Hicrî/Miladî çevrim farkı asıl defter incelemesine açıktır; PMID: 25827701).",
     "acik_erisim_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6074556/",
     "acik_erisim_etiketi": "PubMed Central Açık Erişim & Figür 1 (PMC6074556)",
     "bagli_vaka_id": "osmanli-cerrahi-riza-senetleri-1524",
@@ -100,10 +100,10 @@
     "tarih": "28 Mayıs 1921",
     "arsiv_kunyesi": "TBMM Zabıt Ceridesi, Devre I, İçtima Senesi 2, Cilt 10, 37. İçtima, s. 328–331 (özellikle s. 329)",
     "belge_turu": "Meclis Tutanak Kaydı",
-    "ozgun_hukum_veya_ozet": "Mısır kamplarından dönen Osmanlı savaş esirlerinin sağlık durumları, trahom ve dizanteri gibi salgın hastalıkların yarattığı körlük vakaları ile karantina dezenfeksiyon banyolarına dair Edirne Mebusları Mehmed Şeref ve Faik Beylerin 27 Mayıs 1337 tarihli takriri ve 28 Mayıs 1921 meclis görüşmeleri yer alır.",
-    "destekledigi_iddia": "Seydibeşir'de kasıtlı toplu körleştirme anlatısı ile esir kamplarındaki yüksek yoğunluklu dezenfektan solüsyonları ve salgın trahom vakalarına ilişkin birincil meclis tartışmaları arasındaki tarihsel farkı gösterir.",
+    "ozgun_hukum_veya_ozet": "Mehmed Şeref Bey ve arkadaşlarının 28 Mayıs 1921'de TBMM'ye sunduğu 'Malta mevkuflarına dair takrir', 1. Dünya Savaşı sonrası Mısır esir kamplarında yaklaşık 15.000 Osmanlı esirinin krezolle kasten kör edildiği iddiasını Meclis'e taşıdı ve ilgili İngiliz hekimlerin yargılanmasını talep etti (tutanakta trahomdan söz edilmez).",
+    "destekledigi_iddia": "Seydibeşir iddiasının TBMM kürsüsündeki çağdaş birincil kaynağını belgeler; kamptaki görme kayıplarının tıbbi nedeni ise ayrıca tarihçi Yanıkdağ (2013) üzerinden değerlendirilir.",
     "acik_erisim_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d01/c010/tbmm01010037.pdf",
-    "acik_erisim_etiketi": "TBMM Resmî Zabıt Ceridesi PDF (37. İçtima)",
+    "acik_erisim_etiketi": "TBMM Zabıt Ceridesi Resmî PDF (s. 328–330)",
     "bagli_vaka_id": "osmanli-savas-esirleri-seydibesir-1914",
     "faksimile": {
       "src": "/archive-media/facsimiles/tbmm-seydibesir-1921-p329.jpg",
@@ -176,7 +176,7 @@
     "tarih": "18 Nisan 1979",
     "arsiv_kunyesi": "44 Federal Register 23192 (U.S. National Commission for the Protection of Human Subjects)",
     "belge_turu": "Ulusal Biyoetik Raporu",
-    "ozgun_hukum_veya_ozet": "Tuskegee frengi deneyinin ifşası sonrası yayımlanan rapor, insan araştırmalarını üç bağlayıcı ilke üzerine kurdu: (1) Kişilere Saygı (Aydınlatılmış Onam ve özerkliği kısıtlıların korunması), (2) Yararlılık (zarar vermeme ve risk-yarar dengesi) ve (3) Adalet (araştırma yükünün ve meyvelerinin adil dağılımı).",
+    "ozgun_hukum_veya_ozet": "Tuskegee frengi deneyinin ifşası sonrası yayımlanan rapor, insan araştırmalarını üç temel etik ilke üzerine kurdu: (1) Kişilere Saygı (Aydınlatılmış Onam ve özerkliği kısıtlıların korunması), (2) Yararlılık (zarar vermeme ve risk-yarar dengesi) ve (3) Adalet (araştırma yükünün ve meyvelerinin adil dağılımı).",
     "destekledigi_iddia": "Tuskegee skandalı sonrası kurumsal etik kurulların (IRB) ve risk-yarar-adalet denetiminin ABD ve küresel araştırma mevzuatına girişini belgeler.",
     "acik_erisim_url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html",
     "acik_erisim_etiketi": "U.S. HHS OHRP Resmî Belmont Arşivi",

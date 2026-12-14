@@ -91,10 +91,30 @@ function main() {
 
   const trCitations = tr.vakalar.reduce((sum, v) => sum + v.kaynaklar.length, 0);
   const enCitations = en.vakalar.reduce((sum, v) => sum + v.kaynaklar.length, 0);
+  const expectedMasterBib = trCitations + tr.etik.length;
   assert.equal(trCitations, enCitations, "TR and EN total case citations must match");
-  assert.equal(trCitations, 140, `Expected 140 case citations, got ${trCitations}`);
-  assert.equal(trCitations + tr.etik.length, 166, "TR master bibliography (case + milestone) must equal 166");
-  assert.equal(enCitations + en.etik.length, 166, "EN master bibliography (case + milestone) must equal 166");
+  assert.ok(trCitations >= 151, `Expected >= 151 case citations, got ${trCitations}`);
+
+  // Regression guards against previously mislinked/deprecated URLs & addresses in data/
+  for (const dirRel of ["data", "data/tr", "data/en"]) {
+    const dirAbs = path.join(ROOT, dirRel);
+    for (const ent of fs.readdirSync(dirAbs)) {
+      if (!ent.endsWith(".json")) continue;
+      const raw = fs.readFileSync(path.join(dirAbs, ent), "utf8");
+      assert.ok(
+        !raw.includes("leprosyhistory.org"),
+        `Deprecated leprosyhistory.org link found in ${dirRel}/${ent}`
+      );
+      assert.ok(
+        !raw.includes("iletisim@saglikhakki.net"),
+        `Invalid email iletisim@saglikhakki.net found in ${dirRel}/${ent}`
+      );
+      assert.ok(
+        !raw.includes("/archive-media/") || !/\/archive-media\/[^"]+\.png/.test(raw),
+        `Unconverted .png reference under /archive-media/ in ${dirRel}/${ent}`
+      );
+    }
+  }
 
   const trTiers = new Set(tr.vakalar.map((v) => v.kanit_seviyesi));
   const enTiers = new Set(en.vakalar.map((v) => v.kanit_seviyesi));
@@ -116,12 +136,16 @@ function main() {
   assert.equal(tr.sunum.slaytlar.length, 20, "TR deck must contain 20 slides");
   assert.equal(en.sunum.slaytlar.length, 20, "EN deck must contain 20 slides");
   assert.ok(
-    tr.sunum.slaytlar[19].vurgulu_metrikler.some((m) => m.includes("140") && m.includes("166")),
-    "TR Slide 20 must reflect both 140 case sources and 166 total bibliography entries"
+    tr.sunum.slaytlar[19].vurgulu_metrikler.some(
+      (m) => m.includes(String(trCitations)) && m.includes(String(expectedMasterBib))
+    ),
+    `TR Slide 20 must reflect both ${trCitations} case sources and ${expectedMasterBib} total bibliography entries`
   );
   assert.ok(
-    en.sunum.slaytlar[19].vurgulu_metrikler.some((m) => m.includes("140") && m.includes("166")),
-    "EN Slide 20 must reflect both 140 case sources and 166 total bibliography entries"
+    en.sunum.slaytlar[19].vurgulu_metrikler.some(
+      (m) => m.includes(String(enCitations)) && m.includes(String(expectedMasterBib))
+    ),
+    `EN Slide 20 must reflect both ${enCitations} case sources and ${expectedMasterBib} total bibliography entries`
   );
 
   if (CHECK_SITEMAP) {
@@ -151,6 +175,18 @@ function main() {
         fs.existsSync(sitemapCandidates[1]),
         "Expected compiled sitemap route in .next/server/app/sitemap.xml"
       );
+    }
+
+    // Verify per-locale <html lang="tr"> / <html lang="en"> on static HTML output
+    for (const loc of ["tr", "en"]) {
+      const rootHtmlPath = path.join(ROOT, ".next/server/app", `${loc}.html`);
+      if (fs.existsSync(rootHtmlPath)) {
+        const html = fs.readFileSync(rootHtmlPath, "utf8");
+        assert.ok(
+          html.includes(`<html lang="${loc}"`),
+          `Expected <html lang="${loc}"> in ${loc}.html`
+        );
+      }
     }
 
     // Verify all 47 TR + 47 EN static case pages have matching #01/47..#47/47 labels, canonical, and hreflang

@@ -16,14 +16,16 @@ function imgDataUri(relPath) {
       ? "image/svg+xml"
       : ext === ".png"
         ? "image/png"
-        : "image/jpeg";
+        : ext === ".webp"
+          ? "image/webp"
+          : "image/jpeg";
   return `data:${mime};base64,${buf.toString("base64")}`;
 }
 
 function optimizedSlideImgDataUri(relPath) {
   const abs = path.join(ROOT, "public", relPath.replace(/^\//, ""));
   const ext = path.extname(abs).toLowerCase();
-  if (ext === ".svg") return imgDataUri(relPath);
+  if (ext === ".svg" || ext === ".webp") return imgDataUri(relPath);
   fs.mkdirSync(IMG_OPT_DIR, { recursive: true });
   const key = relPath.replace(/[^a-zA-Z0-9._-]/g, "_");
   const outJpg = path.join(IMG_OPT_DIR, `${key}.jpg`);

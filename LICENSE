@@ -1,0 +1,34 @@
+# Licensing — Tıbbın Hafızası / Memory of Medicine
+
+## 1. Editorial Content & Archive Structure (CC BY-NC-SA 4.0)
+
+Original editorial texts, bilingual (Turkish / English) case summaries, analytical framing, timeline notes, facilitator guides, and site presentation structure created for *Tıbbın Hafızası / Memory of Medicine* (Sağlık Hakkı Derneği) are licensed under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)**.
+
+- License text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+- Attribution: *Tıbbın Hafızası / Memory of Medicine* — Sağlık Hakkı Derneği (https://hafiza.saglikhakki.net · DOI: 10.5281/zenodo.25111010)
+
+## 2. Third-Party Archival Images, Photographs & Primary Document Facsimiles
+
+Third-party archival photographs, illustrations, museum artifacts, and statutory or academic document facsimiles included in `/public/archive-media` and `/public/facsimiles` are **NOT** covered by CC BY-NC-SA 4.0. Each visual item remains subject to its own stated copyright, Creative Commons, or Public Domain status documented in `data/archive-media.json` and `data/*/birincil-belgeler.json` (including Wikimedia Commons `CC BY-SA` / `CC BY 2.0`, `PMC` Open Access `CC BY 4.0` / `CC BY-NC-ND 4.0` without modification, Turkish Official Gazette / TBMM statutory public records, and Library of Congress / Wellcome / NLM Public Domain holdings).
+
+## 3. Software Code (MIT License)
+
+Unless otherwise noted, the Next.js application source code, UI components, and verification scripts in this repository are licensed under the MIT License:
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -84,7 +84,6 @@
     },
     "gizlilik_ve_cerez_politikasi": {
       "cerez_kullanimi": false,
-      "analitik_onerisi": "Çerezsiz gizlilik odaklı analitik (Plausible / Umami) veya sıfır izleyici",
       "tr_ozet": "hafiza.saglikhakki.net ziyaretçilerinden kişisel veri toplamaz, reklam çerezi kullanmaz ve üçüncü taraflarla veri paylaşmaz.",
       "en_ozet": "hafiza.saglikhakki.net collects no personal data, sets no advertising cookies, and shares no visitor data with third parties."
     },

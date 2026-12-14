@@ -791,8 +791,8 @@ export function CaseDrawer() {
                 <div className="border-t border-[var(--border)] pt-4">
                   <div className="mb-2.5 font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--navy)]">
                     {locale === "tr"
-                      ? "Birincil Araştırma İçin Açık Arşiv Kapıları"
-                      : "Open Digital Archive Portals for Further Research"}
+                      ? "Kendi Araştırmanız İçin Açık Arşiv Aramaları"
+                      : "Self-Guided Open-Archive Queries"}
                   </div>
                   <ul className="space-y-2">
                     {openArchives.map((portal) => (

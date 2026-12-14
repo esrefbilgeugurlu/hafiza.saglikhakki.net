@@ -1,10 +1,10 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import { ArrowUpRight, Eye, EyeOff } from "lucide-react";
 import type { Locale, NesneKarti, Vaka } from "@/types/archive";
 import type { UiStrings } from "@/lib/archive-data";
-import { useCaseDrawer } from "./CaseDrawerContext";
 import { ObjectIllustration } from "./ObjectIllustration";
 
 export function ObjectsGallery({
@@ -17,7 +17,6 @@ export function ObjectsGallery({
   locale: Locale;
   ui: UiStrings;
 }) {
-  const { openCase } = useCaseDrawer();
   const [revealedIds, setRevealedIds] = useState<Record<string, boolean>>(() =>
     Object.fromEntries(nesneler.map((n) => [n.id, true]))
   );
@@ -142,14 +141,14 @@ export function ObjectsGallery({
                 <span className="font-mono-code text-[11px] text-[var(--ink-muted)]">
                   {item.donem} · {item.cografya}
                 </span>
-                <button
-                  type="button"
-                  onClick={() => openCase(item.bagli_vaka_id)}
+                <Link
+                  href={`/${locale}/atlas/${item.bagli_vaka_id}`}
+                  aria-label={`${item.nesne_adi} — ${ui.labels.inspect_archive}`}
                   className="inline-flex shrink-0 items-center gap-1.5 rounded bg-[var(--navy-solid)] px-3 py-1.5 text-xs font-medium text-[#F5F2EB] transition-opacity hover:opacity-90"
                 >
                   <span>{ui.labels.inspect_archive}</span>
                   <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-                </button>
+                </Link>
               </div>
             </article>
           );

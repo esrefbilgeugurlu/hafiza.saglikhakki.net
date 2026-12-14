@@ -26,8 +26,8 @@ export async function generateMetadata({
     title: locale === "tr" ? "Metodoloji & Kaynakça" : "Methodology & Sources",
     description:
       locale === "tr"
-        ? `${vakalar.length} vaka ve ${milestones.length} etik belge için üç katmanlı kanıt standardı, temel kavramlar sözlüğü ve aranabilir akademik kaynakça.`
-        : `Three-tier verification standard, key bioethics terminology glossary, and searchable academic bibliography across ${vakalar.length} cases and ${milestones.length} milestones.`,
+        ? `${vakalar.length} vaka ve ${milestones.length} etik belge için kanıt katmanı standardı, temel kavramlar sözlüğü ve aranabilir akademik kaynakça.`
+        : `Evidence-tier verification standard, key bioethics terminology glossary, and searchable academic bibliography across ${vakalar.length} cases and ${milestones.length} milestones.`,
   });
 }
 
