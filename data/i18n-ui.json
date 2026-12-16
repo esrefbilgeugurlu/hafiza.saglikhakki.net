@@ -67,8 +67,8 @@
       "search_placeholder": "Vaka, isim, dönem veya kaynak ara...",
       "related_cases": "İlgili Arşiv Dosyaları",
       "print_consent_card": "5 Onam Sorusunu Yazdır / PDF Kaydet",
-      "privacy_link": "Gizlilik (Çerezsiz)",
-      "colophon_link": "Künye & İletişim",
+      "privacy_link": "Künye & Gizlilik",
+      "colophon_link": "Künye & Gizlilik",
       "suggest_correction": "Kaynak Öner / Düzeltme Bildir"
     }
   },
@@ -140,8 +140,8 @@
       "search_placeholder": "Search cases, names, eras, or citations...",
       "related_cases": "Linked Archival Files",
       "print_consent_card": "Print / Save 5 Consent Questions",
-      "privacy_link": "Privacy (Cookieless)",
-      "colophon_link": "Colophon & Contact",
+      "privacy_link": "Colophon & Privacy",
+      "colophon_link": "Colophon & Privacy",
       "suggest_correction": "Suggest a Source / Report Correction"
     }
   }

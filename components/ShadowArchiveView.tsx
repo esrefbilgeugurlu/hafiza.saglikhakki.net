@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { ArrowUpRight, FileText, Frame, UserCheck, ZoomIn } from "lucide-react";
 import type { GolgeArsivVerisi, Locale } from "@/types/archive";
-import { formatMediaDateLabel, getShadowMedia, type UiStrings } from "@/lib/archive-data";
+import { formatMediaDateLabel, formatMediaLicense, getShadowMedia, type UiStrings } from "@/lib/archive-data";
 import { useImageLightbox } from "./ImageLightboxContext";
 
 type ShadowTab = "reclaimed" | "silence";
@@ -133,7 +133,7 @@ export function ShadowArchiveView({
                           media.source[locale],
                           locale
                         )}{" "}
-                        · {media.source[locale]}
+                        · {media.source[locale]} · {formatMediaLicense(media.license, locale)}
                       </figcaption>
                     </figure>
                   )}

@@ -22,17 +22,20 @@ export interface BirincilBelgeKaydi {
   acik_erisim_url: string;
   acik_erisim_etiketi: string;
   bagli_vaka_id: string;
+  review_note?: string;
   faksimile?: {
     src: string;
     alt: string;
     sayfa_etiketi: string;
     kaynak: string;
     lisans: string;
+    buton_etiketi?: string;
   };
 }
 
 export interface Vaka {
   id: string;
+  review_note?: string;
   baslik: string;
   donem: string;
   yil_siralama: number;

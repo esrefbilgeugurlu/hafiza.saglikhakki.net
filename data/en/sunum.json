@@ -11,7 +11,7 @@
       "tema": "koyu",
       "vurgulu_metrikler": [
         "47 Case Dossiers (Antiquity–Present)",
-        "26 Ethics Milestones (1900–2023)",
+        "27 Ethics Milestones (1900–2026)",
         "Bilingual TR & EN Open Archive"
       ],
       "maddeler": [
@@ -99,7 +99,7 @@
         },
         {
           "baslik": "Integrated Global & Ottoman-Turkish Scope",
-          "aciklama": "Ottoman and Turkish records (1524–2014) sit alongside international milestones (Hammurabi to 2020 algorithms) under a single shared ethical standard."
+          "aciklama": "Ottoman and Turkish records (1527–2014) sit alongside international milestones (Hammurabi to 2020 algorithms) under a single shared ethical standard."
         }
       ],
       "alt_not": "Equitable care requires confronting both axes simultaneously: forced exposure to risk and systematic omission from benefit.",
@@ -149,7 +149,7 @@
       "tema": "acik",
       "vurgulu_metrikler": [
         "c. 1750 BCE Hammurabi",
-        "1524–1677 Ottoman Rıza-nâme",
+        "1527–1677 Ottoman Rıza-nâme",
         "1832 UK Anatomy Act"
       ],
       "maddeler": [
@@ -159,7 +159,7 @@
         },
         {
           "baslik": "Ottoman Sharia Court Consent Deeds",
-          "aciklama": "Bursa and Anatolian court registers (1524–1677) document pre-surgical consent and liability-waiver agreements (rıza-nâme) concerning diyet (blood-money); while not identical to modern informed consent, they provide an early legal record of surgical accountability."
+          "aciklama": "Bursa and Anatolian court registers (1527–1677) document pre-surgical consent and liability-waiver agreements (rıza-nâme) concerning diyet (blood-money); while not identical to modern informed consent, they provide an early legal record of surgical accountability."
         },
         {
           "baslik": "The 1832 British Anatomy Act",
@@ -230,8 +230,8 @@
           "aciklama": "From 1838 Ottoman quarantine stations (Urla, Sinop, El-Tor) to the 1885 (9-art.) and 1894 (25-art.) vaccination statutes and 1892 Telkihhâne-i Şâhâne."
         },
         {
-          "baslik": "Erzurum 1915 Typhus Ethics Debate",
-          "aciklama": "During World War I typhus inoculation controversies in Erzurum, Dr. Tevfik Sağlam and Dr. Reşat Rıza documented refusal of non-consensual human trials."
+          "baslik": "Erzurum 1915 Typhus Vaccine Controversy",
+          "aciklama": "A heated-blood vaccine proposed by Dr. Reşat Rıza and prepared by Dr. Tevfik Salim (Sağlam) was first given to nine consenting officers and physicians, while Dr. Hamdi Suat's non-consensual trials with unheated blood were examined by the 1919 inquiry commission, of which Reşat Rıza was a member."
         },
         {
           "baslik": "Malaria Campaigns, 1933 Reform & Law No. 224",
@@ -265,8 +265,8 @@
       ],
       "maddeler": [
         {
-          "baslik": "Pioneer Women Physicians: Polidi, Kavalcıyan & Safiye Ali",
-          "aciklama": "Following İrini Anna Polidi (1896 license) and Zaruhi Kavalcıyan (1903 degree), Dr. Safiye Ali won independent licensure in 1923 and led the Süt Damlası clinic."
+          "baslik": "Pioneer Women Physicians: Piliyoti, Kavalcıyan & Safiye Ali",
+          "aciklama": "Following İrini Ana Piliyoti (1896 license) and Zaruhi Kavalcıyan (1903 degree), Dr. Safiye Ali won independent licensure in 1923 and led the Süt Damlası clinic."
         },
         {
           "baslik": "Türkan Saylan & Leprosy Reform",
@@ -420,10 +420,10 @@
         },
         {
           "baslik": "Obstetric Disrespect & Biobank Boundaries",
-          "aciklama": "Tracing Semmelweis's Vienna hygiene reform (1840–1846: 98.4 vs. 36.2 clinic rates) to WHO's 2014 respectful-care statement and the 2010 Havasupai DNA settlement (Hart & Sobraske report)."
+          "aciklama": "Tracing Semmelweis's Vienna hygiene reform (1840–1846: 98.4 vs. 36.2 clinic rates) to WHO's 2014 respectful-care statement and the 2010 Havasupai DNA settlement (grounded in the 2003 Hart & Sobraske investigative report)."
         }
       ],
-      "alt_not": "The 1955 optimal-gender intersex surgical protocol and the non-intersex David Reimer tragedy (1967) galvanized demands to halt irreversible non-emergency surgeries on children.",
+      "alt_not": "The 1955 optimal-gender intersex surgical protocol and the non-intersex David Reimer case (1966 circumcision injury, 1967 reassignment surgery) galvanized demands to halt irreversible non-emergency surgeries on children.",
       "gorsel": {
         "src": "/archive-media/plate-havasupai-biobank-dna.webp",
         "alt": "Editorial plate representing Havasupai biobank secondary-use consent boundaries"
@@ -529,8 +529,8 @@
           "aciklama": "1973/80 DSM reform, 1976 Medical Device Act, 1977 Hawaii / 1996 Madrid, 1978 Subpart C, 1979 Belmont, 1983 Orphan Drug Act, 1993 NIH Act, 1995 ACHRE, 1996 ICH-GCP, and Turkey's 1998 Patient Rights Regulation."
         },
         {
-          "baslik": "2001–2023: Global Equity & Formula Reform",
-          "aciklama": "2001 Doha Declaration, 2009 Sandblasting Ban, 2010 Guatemala Apology, 2013 HeLa & Asbestos, 2014 WHO Respectful Care, 2015 Malta GIGESC, 2018 TRUST Code, and 2021–2023 Race-Free eGFR/Spirometry."
+          "baslik": "2001–2026: Global Equity, Formula Reform & E-Consent",
+          "aciklama": "2001 Doha Declaration, 2009 Sandblasting Ban, 2010 Guatemala Apology, 2013 HeLa & Asbestos, 2014 WHO Respectful Care, 2015 Malta GIGESC, 2018 TRUST Code, 2021–2023 Race-Free eGFR/Spirometry, and Turkey's Oct 2026 Electronic Consent Regulation."
         }
       ],
       "alt_not": "Every case dossier in the online exhibition concludes with the concrete norm it produced and modern stakeholder duties.",
@@ -605,7 +605,7 @@
         },
         {
           "baslik": "5 Questions for Patients & Youth",
-          "aciklama": "1) Is this standard clinical care or investigational research? 2) What are the known risks, side effects, and alternatives? 3) Will my health data or biological samples be reused for future purposes? 4) If I decline or withdraw, will my regular care be affected? 5) If this is research, has it been approved by an independent ethics committee, and what compensation or coverage applies in case of research-related injury?"
+          "aciklama": "The Nuremberg Code (Art. 9) and Turkey's Patient Rights Regulation (Arts. 25 & 33) protect the right to withdraw at any stage; Helsinki ensures refusal never harms the patient–physician relationship."
         }
       ],
       "alt_not": "Download or print the pocket card and full stakeholder responsibility matrix on the 'Equitable Medicine' page.",
@@ -629,7 +629,7 @@
       "maddeler": [
         {
           "baslik": "Representative Trials & Patient Co-Design",
-          "aciklama": "FDORA (2022)'s statutory Diversity Action Plan framework (with June 2024 FDA draft guidance awaiting finalization), patient advisory boards, and 'Mind the Gap' clinical atlases build more inclusive research norms."
+          "aciklama": "FDORA (2022)'s statutory Diversity Action Plan framework (whose June 2024 FDA draft guidance had not been finalized as of December 2026), patient advisory boards, and 'Mind the Gap' clinical atlases build more inclusive research norms."
         },
         {
           "baslik": "Sustainable Pricing & Voluntary Licensing",
@@ -686,7 +686,7 @@
       "alt_baslik": "With gratitude to witnesses reclaimed from archival silence, clinicians who defended research ethics from within, scholars, and patient-rights advocates.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "47 Dossiers · 151 Dossier Sources + 26 Milestones (177 Entries)",
+        "47 Dossiers · 171 Dossier Sources + 27 Milestones (198 Entries)",
         "CC BY-NC-SA 4.0 Open License",
         "Bilingual TR & EN Exhibition"
       ],

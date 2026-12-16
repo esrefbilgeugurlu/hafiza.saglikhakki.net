@@ -11,14 +11,14 @@
       "baslik": "Data and Representational Exclusion (Omission from Standard Research)",
       "aciklama": "The same historically marginalized populations—especially women, older adults, and non-European communities—being underrepresented in the standard clinical trials, textbooks, and datasets that determine dosing, diagnostics, and AI.",
       "tarihsel_ornek": "1977–1993 exclusion of women from early trials (zolpidem), roughly 78% European ancestry in GWAS biobanks (documented in Sirugo, Williams & Tishkoff, Cell 2019), pulse oximeter disparities, unheard postpartum symptoms, and unregistered occupational diseases.",
-      "guncel_cozum_ilkesi": "Statutory diversity action plan frameworks such as FDORA (2022; June 2024 FDA guidance remains draft awaiting finalization), inclusive medical curricula (Mind the Gap), and device/algorithm bias audits."
+      "guncel_cozum_ilkesi": "Statutory diversity action plan frameworks such as FDORA (2022; FDA's June 2024 draft guidance had not been finalized as of December 2026), inclusive medical curricula (Mind the Gap), and device/algorithm bias audits."
     }
   ],
   "cok_paydasli_gundem": [
     {
       "paydas": "Public Authorities & Regulators",
       "temel_sorumluluk": "Attach pricing transparency and equitable access conditions to publicly funded biomedical discoveries, and mandate representative validation for medical devices and clinical AI.",
-      "somut_iyi_ornek": "U.S. FDORA (2022) trial diversity plan framework (June 2024 FDA draft guidance pending finalization), EU joint procurement initiatives, and national rare-disease registries."
+      "somut_iyi_ornek": "U.S. FDORA (2022) trial diversity plan framework (FDA's June 2024 draft guidance not finalized as of December 2026), EU joint procurement initiatives, and national rare-disease registries."
     },
     {
       "paydas": "Academia & Medical Education",
@@ -55,7 +55,7 @@
     {
       "sira": 4,
       "soru": "If I decline or withdraw midway, will my access to regular medical care be affected in any way?",
-      "neden_onemli": "The Nuremberg Code (Art. 9), Declaration of Helsinki, and Turkey's Patient Rights Regulation (Arts. 25 & 33) protect participants from retaliation or denial of care upon refusal or withdrawal."
+      "neden_onemli": "The Nuremberg Code (Art. 9) and Turkey's Patient Rights Regulation (Art. 25 on refusing or stopping treatment; Art. 33 on withdrawing from research) guarantee the right to withdraw at any stage. The Declaration of Helsinki adds that refusal or withdrawal must never adversely affect the patient–physician relationship."
     },
     {
       "sira": 5,

@@ -24,10 +24,20 @@
     "kaynaklar": [
       {
         "tur": "Birincil Arşiv",
-        "referans": "Hammurabi Kanunları (Maddeler 215-223); Platon, Yasalar (Nomoi, Kitap IV, 720c-e); Celsus, De Medicina (Prooemium)",
-        "kanit_notu": "Hammurabi §§ 218–220 cerrahi hata yaptırımlarının köle vs. özgür statü farkını, Platon ve Celsus ise beden hiyerarşisi tartışmasını destekler.",
+        "referans": "Hammurabi Kanunları (Louvre Müzesi Dikilitaşı Sb 8, MÖ ~1750, Maddeler 215–223)",
+        "kanit_notu": "Maddeler 215–223 cerrahi ödül ve ceza tarifelerinin özgür yurttaş ile köle/bağımlı beden arasındaki hiyerarşisini verir.",
         "url": "https://collections.louvre.fr/en/ark:/53355/cl010174436",
-        "url_etiketi": "Louvre Arşivi"
+        "url_etiketi": "Louvre Müzesi Arşivi"
+      },
+      {
+        "tur": "Birincil Arşiv",
+        "referans": "Platon, Yasalar (Nomoi / Laws, Kitap IV, 720c–e)",
+        "kanit_notu": "Özgür yurttaş hekiminin hastayı ikna ederek tedavi etmesi ile köle hekiminin rıza aramadan emrederek reçete yazması arasındaki ayrımı betimler."
+      },
+      {
+        "tur": "Birincil Arşiv",
+        "referans": "Aulus Cornelius Celsus, De Medicina (Prooemium / Önsöz, MS 1. yüzyıl)",
+        "kanit_notu": "İskenderiye'de Herophilos ve Erasistratos'un hükümdarlardan teslim alınan idam mahkûmları üzerindeki canlı otopsi tartışmasını aktaran başlıca klasik metindir."
       },
       {
         "tur": "Akademik Kitap",
@@ -47,8 +57,8 @@
   },
   {
     "id": "osmanli-cerrahi-riza-senetleri-1524",
-    "baslik": "Osmanlı Şer'iyye Sicillerinde Cerrahi Rıza Senetleri (Hüccet-i Şer'iyye)",
-    "donem": "1524–1677",
+    "baslik": "Osmanlı Şer'iyye Sicillerinde Cerrahi Rıza Senetleri (1527–1677)",
+    "donem": "1527–1677",
     "yil_siralama": 1524,
     "cografya": "Bursa, İstanbul/Üsküdar, Konya, Gaziantep ve Trablusşam, Osmanlı İmparatorluğu",
     "kapsam": "Osmanlı",
@@ -56,7 +66,7 @@
       "Sınıf Ayrımı ve Yoksulluk",
       "Ataerkillik ve Kadın Bedeni"
     ],
-    "ozet": "16. ve 17. yüzyıl Osmanlı şer'iyye sicillerinde, cerrah ile hasta arasında kadı huzurunda kaydedilen ve müdahale komplikasyon doğurursa dava açılmayacağını taahhüt eden cerrahi rıza senetleri (rıza-nâme / ibra hücceti) yer almaktadır. 24 Ağustos 1524 tarihli Bursa Şer'iyye Sicili (A-40/221a) kaydı Şaylıgil ve Özden (2014) tarafından, Üsküdar (1677) Küpeli Saliha Hatun senedi ise Demirsoy vd. (2019) tarafından yayımlanmıştır. Bu belgeler erken modern bir yazılı onam ve cerrahi sorumluluk kayıt pratiği sunsa da, hastanın modern anlamda özerk seçiminden ziyade cerrahı diyet tazminatından muaf tutma (mesleki mali güvence) işlevi görüyordu.",
+    "ozet": "16. ve 17. yüzyıl Osmanlı şer'iyye sicillerinde, cerrah ile hasta arasında kadı huzurunda kaydedilen ve müdahale komplikasyon doğurursa dava açılmayacağını taahhüt eden cerrahi rıza senetleri (rıza-nâme / ibra hücceti) yer almaktadır. Bursa Şer'iyye Sicili'ndeki 26 Zilkade 933 (24 Ağustos 1527) tarihli kayıt (A-40/221a; kaynak makalede 1524 olarak verilir) Şaylıgil ve Özden (2014) tarafından, Üsküdar (1677) Küpeli Saliha Hatun senedi ise Demirsoy vd. (2019) tarafından yayımlanmıştır. Bu belgeler erken modern bir yazılı onam ve cerrahi sorumluluk kayıt pratiği sunsa da, hastanın modern anlamda özerk seçiminden ziyade cerrahı diyet tazminatından muaf tutma (mesleki mali güvence) işlevi görüyordu.",
     "iktidar_faili_ve_mekanizma": "Osmanlı yargı ve tazminat hukukunda (kısas ve diyet yükümlülüğü) hekimi cezai ve mali takipten koruyan sözleşmesel ibra düzeni ile dönemin cerrahi risk paylaşımı.",
     "silinen_isimler": [
       "Bursa, Üsküdar ve Anadolu şer'iyye sicillerinde ameliyat öncesi risk sözleşmesine imza atan sıradan hastalar",
@@ -65,23 +75,24 @@
     "direnis_ve_karsi_bellek": "Şer'iyye sicilleri araştırmacıları ve tıp tarihçilerinin (Ömür Şaylıgil ve Hilmi Özden, 2014 vd.) arşivlerden bu erken hasta-cerrah yazılı sözleşmelerini gün ışığına çıkararak yazılı rıza tarihini yalnızca 20. yüzyıl Batı metinleriyle sınırlayan tek yönlü anlatıyı düzeltmesi.",
     "bugunku_izi": "Yazılı rızanın yalnızca hekimi davadan koruyan bir 'sorumluluk reddi' kâğıdına dönüşmemesi; 1998 Hasta Hakları Yönetmeliği'nde olduğu gibi hastanın kendi bedeni üzerinde özgür ve anlaşılır bilgiyle karar vermesini sağlaması.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
-    "belirsizlik_ve_sinir": "Tarihsel sınırlar: Kaynak makale Şaylıgil & Özden (2014) belgenin tarihini '26 Zilkade 933 (24 Ağustos 1524)' olarak vermekte olup Hicrî/Miladî çevrim kendi içinde tutarsızdır (930 Hicrî yılının 26 Zilkadesi 26 Eylül 1524'e, 933 Zilkadesi ise Ağustos 1527'ye denk gelir); defter aslı (Bursa A-40/221a) paleografik inceleme gerektirdiğinden makale künyesi uyumsuzluk notuyla korunmuştur. Konya, Gaziantep ve Trablusşam'daki ek örnekler bu iki açık erişimli makalede değil genel Osmanlı tıp tarihi literatüründe anılmaktadır.",
+    "belirsizlik_ve_sinir": "Tarihsel sınırlar: Kaynak makale Şaylıgil & Özden (2014) belgenin tarihini '26 Zilkade 933 (24 Ağustos 1524)' olarak vermekte olup Hicrî/Miladî çevrim kendi içinde tutarsızdır (26 Zilkade 933 Jülyen takvimiyle 24 Ağustos 1527'ye denk gelir; gün ve ayın tam örtüşmesi Hicrî yılın doğru, Miladî yılın hatalı verildiğini düşündürür); defter aslı (Bursa A-40/221a) paleografik inceleme gerektirdiğinden makale künyesi uyumsuzluk notuyla korunmuştur. Konya, Gaziantep ve Trablusşam'daki ek örnekler bu iki açık erişimli makalede değil genel Osmanlı tıp tarihi literatüründe anılmaktadır.",
     "kaynaklar": [
       {
         "tur": "Hakemli Makale",
-        "referans": "Önder Şaylıgil & Halil Özden, 'A written consent form dating back to 1524 in Bursa Ser'iye (Sharia Court) records and a proposal', Annals of Saudi Medicine, 34(5), 2014, 433–436 (PMID: 25827701 / PMC6074556)",
-        "kanit_notu": "Bursa Şer'iyye Sicilleri A-40/221a rıza-nâme kaydını ve Figür 1 tıpkıbasımını yayımlar (makaledeki '26 Zilkade 933 / 24 Ağustos 1524' tarih uyumsuzluğu notuyla).",
-        "url": "https://doi.org/10.5144/0256-4947.2014.433",
-        "url_etiketi": "DOI / Ann Saudi Med (34:5)"
+        "referans": "Ömür Şaylıgil & Hilmi Özden, 'A written consent form dating back to 1524 in Bursa Ser'iye (Sharia Court) records and a proposal of a new start date for consent forms', Annals of Saudi Medicine, 34(5), 2014, 433–436 (PMID: 25827701 / PMC6074556)",
+        "kanit_notu": "Bursa A-40/221a sicil kaydının tam metin sunumunu ve Figür 1 elyazması taramasını sağlar.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6074556/",
+        "url_etiketi": "PubMed Central (PMC6074556)"
       },
       {
         "tur": "Hakemli Makale",
-        "referans": "Uğur Demirsoy, İsmail Yaşayanlar & Ahmet Şimşek, 'Üsküdar Şer'iye Sicilleri Işığında 17. Yüzyılda Kadın Cerrahlar ve Rıza Senedi', Kocaeli Tıp Dergisi, 8(1), 2019",
-        "kanit_notu": "1677 Üsküdar sicilinde kadın cerrah Küpeli Saliha Hatun ile kaydedilen cerrahi rıza/ibra senedini doğrudan belgeler.",
+        "referans": "Nilüfer Demirsoy, Ömür Şaylıgil, Mehmet Topal & Hilmi Özden, '17. Yüzyılda Bir Kadın Cerrah: Küpeli Saliha Hatun ve Cerrahileri İlgili Rıza Formlarının Değerlendirilmesi', Konuralp Tıp Dergisi, 11(3), 2019, 468–474 (DOI: 10.18521/ktd.523900)",
+        "kanit_notu": "Üsküdar Şer'iyye Sicilleri'nde (1622–1623 ve 1677) kadın cerrah Küpeli Saliha Hatun'un cerrahi müdahaleleri öncesinde düzenlenen rıza senetlerini belgeler.",
         "url": "https://doi.org/10.18521/ktd.523900",
-        "url_etiketi": "DOI / DergiPark (Küpeli Saliha Hatun)"
+        "url_etiketi": "DOI"
       }
-    ]
+    ],
+    "review_note": "REVIEW-AFTER-EXPERT"
   },
   {
     "id": "ingiltere-anatomi-yasasi-1832",
@@ -131,7 +142,7 @@
       "Sınıf Ayrımı ve Yoksulluk",
       "Irkçılık ve Sömürgecilik"
     ],
-    "ozet": "1838'de Meclis-i Tahaffuz'un kurulması ve 1840 Karantina Nizamnamesi ile Osmanlı Devleti veba ve kolera salgınlarına karşı kalıcı liman karantina istasyonları (tahaffuzhaneler) örgütledi. Osmanlı'ya bağlı Urla (Klazomen), Sinop, Kavaklar ve Kamaran istasyonları (Kızıldeniz hattında Mısır Sıhhiye Meclisi idaresindeki El-Tor ile birlikte) salgın kırımını sınırlamakta kritik rol oynadı; ancak uluslararası sıhhiye meclislerinin güç dengeleri içinde zorunlu karantina beklemesi, eşya etüvü, ücretli geçiş ve uzun süreli tecrit yükü en ağır biçimde yoksul hacıların, göçmenlerin ve deniz emekçilerinin sırtına bindi.",
+    "ozet": "1838'de Meclis-i Tahaffuz'un kurulması ve 1840 Karantina Nizamnamesi ile Osmanlı Devleti veba ve kolera salgınlarına karşı kalıcı liman karantina istasyonları (tahaffuzhaneler) örgütledi. Meclis-i Tahaffuz'da bazı yabancı elçilik temsilcilerinin de katıldığı müzakerelerle hazırlanan nizamname Haziran 1840'ta kabul edildi; liman karantina memurlarına ve elçiliklere dağıtılmak üzere 1000 Türkçe ve 500 Fransızca nüsha basılmasına karar verildi; düzenlemelerin şer'a uygunluğu fetvalarla gerekçelendirildi. Osmanlı'ya bağlı Urla (Klazomen), Sinop, Kavaklar ve Kamaran istasyonları (Kızıldeniz hattında Mısır Sıhhiye Meclisi idaresindeki El-Tor ile birlikte) salgın kırımını sınırlamakta kritik rol oynadı; ancak uluslararası sıhhiye meclislerinin güç dengeleri içinde zorunlu karantina beklemesi, eşya etüvü, ücretli geçiş ve uzun süreli tecrit yükü en ağır biçimde yoksul hacıların, göçmenlerin ve deniz emekçilerinin sırtına bindi.",
     "iktidar_faili_ve_mekanizma": "Uluslararası Karantina Meclisi baskıları ile Osmanlı sıhhiye idaresinin kamusal salgın denetimini yoksul yolcular, hacılar ve göçmen topluluklar üzerinde eşitsiz zorunluluklar ve karantina vergileriyle uygulaması.",
     "silinen_isimler": [
       "Kamaran, El-Tor ve Klazomen tahaffuzhanelerinde haftalarca tutulan adsız hacılar ve göçmen aileler",
@@ -144,11 +155,11 @@
     "belirsizlik_ve_sinir": "Osmanlı karantinaları salgın hastalıkların yayılımını azaltmada somut başarı göstermiştir; arşiv tartışması karantinanın kendisinden ziyade sosyoekonomik yükün ve uluslararası müdahalenin nasıl dağıtıldığı üzerinedir.",
     "kaynaklar": [
       {
-        "tur": "Mevzuat / Tutanak",
-        "referans": "Devlet Arşivleri Başkanlığı Osmanlı Arşivi (BOA), Meclis-i Tahaffuz (1838) kuruluş iradesi, 1840 Karantina Nizamnamesi ve Hicaz Sıhhiye İdaresi kayıtları",
-        "kanit_notu": "1838 Meclis-i Tahaffuz kuruluşunu, 1840 Karantina Nizamnamesi hükümlerini ve liman tahaffuzhane düzenlemelerini doğrular.",
+        "tur": "Birincil Arşiv",
+        "referans": "T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı Osmanlı Arşivi (BOA): C..SH. 7/347 (Rebiülevvel 1254 / Mayıs–Haziran 1838); HAT 523/25555 (4 Cemaziyelahir 1254 / 25 Ağustos 1838); HAT 523/25563-A (1254 / 1838); İ..MSM. 89/2547 (1255 / 1839–40); İ..MSM. 90/2577 (21 Rebiülahir 1256 / 22 Haziran 1840)",
+        "kanit_notu": "1838'de karantina usulünün kabulünü ve karantina meclisinin teşkilini, 1839–40'ta nizamnamenin hazırlanmasını (şer'a uygunluk gerekçesi dâhil) ve Haziran 1840'ta nizamnamenin kabulü ile Türkçe ve Fransızca basılmasına karar verilmesini belgeler.",
         "url": "https://www.devletarsivleri.gov.tr/",
-        "url_etiketi": "Devlet Arşivleri"
+        "url_etiketi": "Devlet Arşivleri (BOA)"
       },
       {
         "tur": "Akademik Kitap",
@@ -164,7 +175,8 @@
         "url": "https://search.worldcat.org/search?q=Gulden+Sariyildiz+Hicaz+Karantina+Teskilati",
         "url_etiketi": "WorldCat / TTK"
       }
-    ]
+    ],
+    "review_note": "REVIEW-AFTER-EXPERT"
   },
   {
     "id": "osmanli-ebelik-ve-frengi-denetimi",
@@ -223,7 +235,7 @@
       "Irkçılık ve Sömürgecilik",
       "Ataerkillik ve Kadın Bedeni"
     ],
-    "ozet": "'Modern Jinekolojinin Babası' olarak anılan cerrah J. Marion Sims, doğum sonrası gelişen vezikovajinal fistül onarım tekniğini ve Antik Çağ'dan beri bilinen vajinal muayene aletlerinden ayrılan Sims'in spatula/ördek gagası biçimli spekulum tasarımını Alabama'da köleleştirilmiş siyah kadınlar üzerinde yürüttüğü ameliyatlarla geliştirdi. Sims, eter anestezisinin Boston'daki ilk halka açık klinik gösteriminden (Ekim 1846) on ay önce, Aralık 1845'te ameliyatlara başladı ve eterin 1846 sonundan itibaren cerrahi pratiğe girmesinden sonra da sonraki açıklamalarında işlemlerin anestezi gerektirecek kadar 'yeterince ağrılı olmadığını' savunarak Anarcha'yı (kendi 1884 tarihli anılarına göre iyileşmeyle sonuçlanan 30. ameliyata dek yaklaşık 30 kez) ve farklı sayıda operasyonlara maruz kalan Betsey ile Lucy'yi 1849'a dek anestezisiz ameliyat etmeyi sürdürdü; ameliyat sonrasında ise yüksek dozlarda afyon verdi.",
+    "ozet": "'Modern Jinekolojinin Babası' olarak anılan cerrah J. Marion Sims, doğum sonrası gelişen vezikovajinal fistül onarım tekniğini ve kendi adıyla anılan spatula/ördek gagası biçimli spekulum tasarımını (vajinal muayene aletleri Antik Çağ'dan beri biliniyordu) Alabama'da köleleştirilmiş siyah kadınlar üzerinde yürüttüğü ameliyatlarla geliştirdi. Sims, eter anestezisinin Boston'daki ilk halka açık klinik gösteriminden (Ekim 1846) on ay önce, Aralık 1845'te ameliyatlara başladı ve eterin 1846 sonundan itibaren cerrahi pratiğe girmesinden sonra da sonraki açıklamalarında işlemlerin anestezi gerektirecek kadar 'yeterince ağrılı olmadığını' savunarak Anarcha'yı (kendi 1884 tarihli anılarına göre iyileşmeyle sonuçlanan 30. ameliyata dek yaklaşık 30 kez) ve farklı sayıda operasyonlara maruz kalan Betsey ile Lucy'yi 1849'a dek anestezisiz ameliyat etmeyi sürdürdü; ameliyat sonrasında ise yüksek dozlarda afyon verdi.",
     "iktidar_faili_ve_mekanizma": "Kölelik mülkiyet rejimi; kadınların rızası yerine köle sahiplerinin sözleşmeli izniyle yürütülen cerrahi denemeler ve siyah hastaların acı eşiğini küçümseyen ırkçı tıbbi mit.",
     "silinen_isimler": [
       "Anarcha",
@@ -238,11 +250,11 @@
     "belirsizlik_ve_sinir": "Çağdaş hastane ameliyat defterleri günümüze ulaşmadığı için 'yaklaşık 30 ameliyat' anlatısının birincil kaynağı J. Marion Sims'in yıllar sonra kaleme aldığı otobiyografisidir (The Story of My Life, D. Appleton & Co., 1884, özellikle s. 241–246 — Anarcha'nın 30. ameliyatta iyileşmesi) ve ikincil tarih yazımıdır (Cooper Owens, 2017; Washington, 2006). Anarcha ile Betsey ve Lucy'ye uygulanan müdahaleler özdeş değildir; her birine uygulanan operasyon sayısı farklıdır, Betsey ve Lucy için kesin ameliyat sayısı kayıtlarda net değildir ve kadınların kendi sesinden yazılı tanıklık bulunmamaktadır. Ameliyat sonrası verilen yüksek doz afyonun tolerans veya bağımlılık üzerindeki etkisi ve amacı tarihsel literatürde ayrıca tartışılmıştır: L. Lewis Wall (2007), Sims'in kadınları kasıtlı biçimde bağımlı hâle getirmeyi amaçladığına dair kanıt bulunmadığını, buna karşılık tekrarlanan yüksek dozların tolerans geliştirmiş olabileceğini değerlendirir. Benzer biçimde anestezi kullanmama gerekçesi Sims'in sonraki yıllardaki savunusu olarak okunmalı, çağdaş tarihçilerin eleştirel değerlendirmelerinden ayrıştırılmalıdır.",
     "kaynaklar": [
       {
-        "tur": "Birincil Arşiv",
-        "referans": "J. Marion Sims, 'On the treatment of vesico-vaginal fistula', American Journal of the Medical Sciences, 23, 1852, 59-82",
-        "kanit_notu": "J. Marion Sims'in 1852 tarihli ilk klinik olgu raporunu ve geliştirilen cerrahi tekniği belgeler.",
-        "url": "https://doi.org/10.1097/00000441-185201000-00004",
-        "url_etiketi": "DOI (1852)"
+        "tur": "Otobiyografi (1884)",
+        "referans": "J. Marion Sims, The Story of My Life (New York: D. Appleton & Co., 1884), s. 227–246 (Anarcha'nın iyileşmesi s. 241–246)",
+        "kanit_notu": "Sims'in 1845–1849 arasında Anarcha, Betsey ve Lucy üzerinde anestezi olmadan gerçekleştirdiği 30'a varan ameliyat serisini anlatan geriye dönük birincil otobiyografi tanıklığı.",
+        "url": "https://archive.org/details/storyofmylife00sims",
+        "url_etiketi": "Internet Archive"
       },
       {
         "tur": "Birincil Arşiv",
@@ -330,7 +342,7 @@
       "Engellilik ve Öjeni",
       "Sınıf Ayrımı ve Yoksulluk"
     ],
-    "ozet": "Süleymaniye Bimarhanesi'nin 1873'te Üsküdar Toptaşı'na taşınmasıyla Osmanlı'da modern psikiyatrinin kurumsal dönemi başladı. Başhekim Luigi Mongeri'nin zincirleri kaldırma ve insani bakım reformları kritik bir kırılma yaratsa da savaş yılları, bütçe darlığı ve aşırı kalabalık nedeniyle Toptaşı uzun yıllar kimsesizlerin, yoksulların ve toplum dışına itilen akıl hastalarının ağır tecrit koşullarında tutulduğu bir mekân olarak kaldı; 1927'de Bakırköy'e nakledildi.",
+    "ozet": "Süleymaniye Bimarhanesi'ndeki hastaların, aralarında çıkan bir hastalık ve binanın yetersizliği gerekçesiyle Kasım 1873'te Üsküdar'daki Toptaşı Kışlası'na nakledilmesine karar verildi; nakil Şubat 1874'e kadar gerçekleşti ve Osmanlı'da modern psikiyatrinin kurumsal dönemi başladı. Başhekim Luigi Mongeri'nin zincirleri kaldırma ve insani bakım reformları kritik bir kırılma yaratsa da savaş yılları, bütçe darlığı ve aşırı kalabalık nedeniyle Toptaşı uzun yıllar kimsesizlerin, yoksulların ve toplum dışına itilen akıl hastalarının ağır tecrit koşullarında tutulduğu bir mekân olarak kaldı; 1927'de Bakırköy'e nakledildi.",
     "iktidar_faili_ve_mekanizma": "Savaş ve kaynak kıtlığı altında yoksul ve kimsesiz akıl hastalarını kamusal alandan tecrit eden kurumsal kapatılma düzeni.",
     "silinen_isimler": [
       "Toptaşı Bimarhanesi'nde kimsesiz ve yoksul olarak yaşamını yitiren akıl hastaları"
@@ -343,19 +355,20 @@
     "kaynaklar": [
       {
         "tur": "Akademik Kitap",
-        "referans": "Fatih Artvinli, Delilik, Siyaset ve Toplum: Toptaşı Bimarhanesi (1873-1927) (Boğaziçi Üniversitesi Yayınevi)",
+        "referans": "Fatih Artvinli, Delilik, Siyaset ve Toplum: Toptaşı Bimarhanesi (1873-1927) (İstanbul: Boğaziçi Üniversitesi Yayınevi, 2013)",
         "kanit_notu": "1873–1927 döneminde Toptaşı Bimarhanesi'ndeki zincir çözme reformları, aşırı kalabalık, beslenme ve hekim raporlarını belgeler.",
         "url": "https://search.worldcat.org/search?q=Fatih+Artvinli+Delilik+Siyaset+ve+Toplum+Toptasi+Bimarhanesi",
         "url_etiketi": "WorldCat Kaydı"
       },
       {
         "tur": "Birincil Arşiv",
-        "referans": "Devlet Arşivleri Başkanlığı Osmanlı Arşivi (BOA) – Dahiliye ve Şehremaneti Bimarhane kayıtları",
-        "kanit_notu": "Bimarhanedeki hasta mevcudu, bütçe, personel ve Bakırköy'e nakil sürecine dair Osmanlı Arşivi yazışmalarını sağlar.",
+        "referans": "T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı Osmanlı Arşivi (BOA): A.}MKT.MHM. 467/95 (12 Ramazan 1290 / 3 Kasım 1873); İ..DH. 679/47296 (17 Zilhicce 1290 / 5 Şubat 1874); İ..MMS. 51/2218 (3 Muharrem 1292 / 9 Şubat 1875); DH.MKT. 1504/29 (14 Şaban 1305 / 26 Nisan 1888); DH.MKT. 2279/8 (29 Receb 1317 / 3 Aralık 1899); DH.UMVM. 95/9",
+        "kanit_notu": "1873'teki nakil kararını ve gerekçesini, 1874'te nakledilen hastaların giyim ve eşya giderlerini ve sonraki yıllarda bimarhanenin yönetimine dair yazışmaları belgeler. 1927 Bakırköy nakli Cumhuriyet Arşivi'ndedir; künyesi henüz tespit edilmedi.",
         "url": "https://www.devletarsivleri.gov.tr/",
-        "url_etiketi": "Devlet Arşivleri"
+        "url_etiketi": "Devlet Arşivleri (BOA)"
       }
-    ]
+    ],
+    "review_note": "REVIEW-AFTER-EXPERT"
   },
   {
     "id": "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892",
@@ -368,13 +381,13 @@
       "Ataerkillik ve Kadın Bedeni",
       "Sınıf Ayrımı ve Yoksulluk"
     ],
-    "ozet": "Tıbbın Hafızası yalnızca ihlalleri değil, bilimsel halk sağlığı kazanımlarını ve bu emeğin görünmeyen taşıyıcılarını da belgeler. Edirne ve İstanbul'daki yerel kadın aşıcıların uyguladığı çiçek inokülasyonu (variolasyon) pratiği, Timoni (1714) ve Pylarini'nin (1716) Royal Society bildirileri ile 1717–1721 yıllarında Leydi Mary Wortley Montagu'nün mektupları aracılığıyla Avrupa tıbbına aktarıldı; ancak yereldeki bu kadın uygulayıcıların bireysel adları kayıtlara geçmedi. 19. yüzyıl sonunda Osmanlı, 1887 Daülkelb Tedavihanesi, 1892'de Telkihhâne-i Şâhâne ve 1893'te Bakteriyolojihâne-i Şâhâne ile yerli aşı üretimine geçti; bu birikim 1928'de 1267 sayılı Kanunla Merkez Hıfzıssıhha Müessesesi'ne (sonradan 4288 sayılı Kanunla Refik Saydam Merkez Hıfzıssıhha Müessesesi adını aldı) evrildi.",
+    "ozet": "Tıbbın Hafızası yalnızca ihlalleri değil, bilimsel halk sağlığı kazanımlarını ve bu emeğin görünmeyen taşıyıcılarını da belgeler. Edirne ve İstanbul'daki yerel kadın aşıcıların uyguladığı çiçek inokülasyonu (variolasyon) pratiği, Timoni (1714) ve Pylarini'nin (1716) Royal Society bildirileri ile 1717–1721 yıllarında Leydi Mary Wortley Montagu'nun mektupları aracılığıyla Avrupa tıbbına aktarıldı; ancak yereldeki bu kadın uygulayıcıların bireysel adları kayıtlara geçmedi. 19. yüzyıl sonunda Osmanlı, 1887 Daülkelb Tedavihanesi, 1892'de Telkihhâne-i Şâhâne ve 1893'te Bakteriyolojihâne-i Şâhâne ile yerli aşı üretimine geçti; bu birikim 1928'de 1267 sayılı Kanunla Merkez Hıfzıssıhha Müessesesi'ne (sonradan 4288 sayılı Kanunla Refik Saydam Merkez Hıfzıssıhha Müessesesi adını aldı) evrildi.",
     "iktidar_faili_ve_mekanizma": "Yüzyıllar süren halk bilgisi ve kadın emeğinin resmî tıp tarihi yazımında anonimleştirilmesi; buna karşılık salgın hastalıklar karşısında kamusal ve ücretsiz aşı egemenliğini kurma çabaları.",
     "silinen_isimler": [
       "18. yüzyıl Edirne ve İstanbul'unda çiçek inokülasyonu bilgisini kuşaklar boyu yaşatan adsız yerel kadın aşıcılar",
       "1892 Telkihhâne-i Şâhâne ve taşra sıhhiye ekiplerinde görev yapan aşı memurları"
     ],
-    "arastirma_notu_adsizlik": "Avrupa'ya aktarılan metinlerde Timoni, Pilarino ve Montagu'nün adları özenle kaydedilirken, Edirne'de tekniği bizzat uygulayan yaşlı Rum ve Türk kadınların kendi isimleri arşivlere yazılmamıştır.",
+    "arastirma_notu_adsizlik": "Avrupa'ya aktarılan metinlerde Timoni, Pylarini ve Montagu'nun adları özenle kaydedilirken, Edirne'de tekniği bizzat uygulayan yaşlı Rum ve Türk kadınların kendi isimleri arşivlere yazılmamıştır.",
     "direnis_ve_karsi_bellek": "30 Mayıs 1885'te kabul edilen dokuz maddelik ilk Osmanlı Aşı Nizamnamesi devlet/özel okullar, memuriyet ve askerlik için aşı şehadetnamesi zorunluluğu getirdi; Dr. Hüseyin Remzi Bey'in 1892'de Telkihhâne-i Şâhâne'yi kurmasının ardından 21 Temmuz 1894'teki 25 maddelik Nizamname yeni doğan bebeklere ilk 6 ay aşısını ve para cezası yaptırımlarını ekledi. Bu hat, 1904/1915 nizamnameleri ve Cumhuriyet dönemi ücretsiz kamu aşılamasıyla ölümcül çiçek salgınlarını kontrol altına aldı.",
     "bugunku_izi": "Yerli, şeffaf aşı üretiminin ve yerel halk bilgisine saygı duyan ücretsiz kamusal aşılama programlarının salgın kontrolündeki yaşamsal değerini görünür kılar.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
@@ -512,7 +525,7 @@
     "eksenler": [
       "Savaş Esirleri ve Devlet Şiddeti"
     ],
-    "ozet": "1. Dünya Savaşı'nda Rusya ve Mısır kamplarında tutulan on binlerce Osmanlı askeri; ağır beslenme yetersizliği, pelagra, trahom, tifo ve 'dikenli tel hastalığı' adı verilen esaret psikozuyla yüzleşti. Türkiye'ye dönüş sonrasında ise Seydibeşir Kampı'nda krezol banyosuyla on binlerce esirin kasten kör edildiğine dair sarsıcı bir iddia kamuoyuna ve 28 Mayıs 1921'de TBMM gündemine taşındı. Güncel tıp ve harp tarihi araştırmaları (Yanıkdağ, 2013), krezolle kasten toplu körleştirme iddiasını doğrulayacak İngiliz veya Hilâl-i Ahmer tıbbi kaydına rastlanmadığını; kamptaki ağır görme kayıplarının yaygın pellagra, trahom, malnütrisyon ve sanitasyon krizinden kaynaklandığını değerlendirmektedir.",
+    "ozet": "1. Dünya Savaşı'nda Rusya ve Mısır kamplarında tutulan on binlerce Osmanlı askeri; ağır beslenme yetersizliği, pelagra, trahom, tifo ve 'dikenli tel hastalığı' adı verilen esaret psikozuyla yüzleşti. Türkiye'ye dönüş sonrasında ise Mısır'daki esir kamplarında krezol banyosuyla on beş bin esirin kasten kör edildiğine dair sarsıcı bir iddia kamuoyuna ve 28 Mayıs 1921'de TBMM gündemine taşındı (takrir kamp adı vermez; bu dosya iddiayı Seydibeşir kampı üzerinden inceler). Güncel tıp ve harp tarihi araştırmaları (Yanıkdağ, 2013), krezolle kasten toplu körleştirme iddiasını doğrulayacak İngiliz veya Hilâl-i Ahmer tıbbi kaydına rastlanmadığını; kamptaki ağır görme kayıplarının yaygın pellagra, trahom, malnütrisyon ve sanitasyon krizinden kaynaklandığını değerlendirmektedir.",
     "iktidar_faili_ve_mekanizma": "Savaş esareti kamplarındaki ihmal ve ağır yaşam koşulları ile savaş sonrasında esirlerin travma hafızasını bastıran milliyetçi-tıbbi söylem.",
     "silinen_isimler": [
       "Sibirya ve Mısır esir kamplarında travma ve salgınla mücadele eden Osmanlı erleri"
@@ -520,14 +533,14 @@
     "direnis_ve_karsi_bellek": "Esirlerin kamplarda kendi aralarında el yazması gazeteler çıkararak, tiyatro ve eğitim faaliyetleriyle akıl sağlıklarını ve kolektif hafızalarını ayakta tutma mücadelesi.",
     "bugunku_izi": "Savaş ve çatışma travmalarının damgalanmadan tanınması ve tarihsel hafızanın popüler söylentilerden arındırılarak birincil arşivlerle kurulması.",
     "kanit_seviyesi": "Söylenti vs. Arşiv İncelemesi",
-    "belirsizlik_ve_sinir": "Kanıt ağırlığı ayrımı: (1) 28 Mayıs 1337 (1921) tarihli TBMM Zabıt Ceridesi'ndeki 'Malta mevkuflarına dair takrir' (Cilt 10, s. 328–330), esirlerin krezolle kasten kör edildiği iddiasının ve İngiliz hekimlerin yargılanması talebinin Meclis kürsüsüne taşındığını belgeleyen çağdaş birincil meclis kaydıdır; tutanakta trahom veya dizanteriden söz edilmez. (2) Söz konusu görme kayıplarının kamp şartları, pellagra, trahom ve A vitamini eksikliği gibi tıbbi nedenlerle açıklanması Yücel Yanıkdağ'ın (2013) arşiv çalışmasına dayanmaktadır; karşı taraftaki İngiliz (WO/FO) ve ICRC esir kampı raporları henüz bu dosya içine tam metin olarak entegre edilmemiştir.",
+    "belirsizlik_ve_sinir": "Kanıt ağırlığı ayrımı: (1) 28 Mayıs 1337 (1921) tarihli TBMM Zabıt Ceridesi'ndeki 'Malta mevkuflarına dair takrir' (Cilt 10, s. 328–329), esirlerin krezolle kasten kör edildiği iddiasının ve İngiliz hekimlerin yargılanması talebinin Meclis kürsüsüne taşındığını belgeleyen çağdaş birincil meclis kaydıdır; tutanakta trahom veya dizanteriden söz edilmez. Takrirde \"Seydibeşir\" adı geçmez; iddia genel olarak Mısır'daki esir kamplarına ilişkindir ve takririn asıl konusu Malta'daki tutuklulardır. (2) Söz konusu görme kayıplarının kamp şartları, pellagra, trahom ve A vitamini eksikliği gibi tıbbi nedenlerle açıklanması Yücel Yanıkdağ'ın (2013) arşiv çalışmasına dayanmaktadır; karşı taraftaki İngiliz (WO/FO) ve ICRC esir kampı raporları henüz bu dosya içine tam metin olarak entegre edilmemiştir.",
     "kaynaklar": [
       {
         "tur": "Mevzuat / Tutanak",
-        "referans": "TBMM Zabıt Ceridesi, Devre 1, Cilt 10, 37. İçtima (28 Mayıs 1337 / 1921), s. 328–330 ('Malta mevkuflarına dair takrir')",
+        "referans": "TBMM Zabıt Ceridesi, Devre I, Cilt 10, 37. İçtima (28 Mayıs 1337 / 1921), s. 328–329 ('Malta mevkuflarına dair takrir')",
         "kanit_notu": "Seydibeşir / Mısır esir kamplarında kasten körleştirme iddiasının ve İngiliz hekimlere yönelik suçlamanın Meclis gündemine taşındığını gösteren birincil tutanak (trahom açıklaması içermez; iddianın çağdaş kaynağıdır).",
         "url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d01/c010/tbmm01010037.pdf",
-        "url_etiketi": "TBMM Resmî Tutanak PDF (s. 328–330)"
+        "url_etiketi": "TBMM Zabıt Ceridesi (s. 328–329)"
       },
       {
         "tur": "Akademik Kitap",
@@ -560,7 +573,7 @@
     "kaynaklar": [
       {
         "tur": "Hakemli Makale",
-        "referans": "Hamdi Suat [Aknar], 'Über die Ergebnisse der Schutzimpfung gegen Fleckfieber', Zeitschrift für Hygiene und Infektionskrankheiten, 82, 1916, 235–242",
+        "referans": "H. Hamdi [Hamdi Suat Aknar], 'Über die Ergebnisse der Immunisierungsversuche gegen Typhus exanthematicus', Zeitschrift für Hygiene und Infektionskrankheiten, 82(2), 1916, 235–242",
         "kanit_notu": "1915 Erzurum ve Erzincan çevresindeki tifüs aşılama girişimlerinin kendi dönemindeki Almanca tıp literatürü yayınıdır.",
         "url": "https://doi.org/10.1007/bf02174399",
         "url_etiketi": "DOI (Springer 1916)"
@@ -588,7 +601,7 @@
       },
       {
         "tur": "Hakemli Makale",
-        "referans": "Ahmet Başustaoğlu & Emrah Karakuş, 'The fight against typhus in the Ottoman Army during World War I', Microbiology Australia, 35(3), 2014, 148–150",
+        "referans": "Ahmet C. Başustaoğlu & Sadık Emre Karakuş, 'The fight against typhus in the Ottoman Army during World War I', Microbiology Australia, 35(3), 2014, 148–152",
         "kanit_notu": "Tevfik Sağlam ile Hamdi Suat arasındaki ısıtılmış vs. ısıtılmamış tifüs aşısı yöntem ayrımını ve tıp tarihi tartışmasını özetler.",
         "url": "https://doi.org/10.1071/ma14055",
         "url_etiketi": "DOI (2014)"
@@ -597,7 +610,7 @@
   },
   {
     "id": "dr-safiye-ali-direnis-1923",
-    "baslik": "Geç Osmanlı'dan Cumhuriyet'e Öncü Kadın Hekimler: Polidi, Kavalcıyan, Safiye Ali ve 1922 Kuşağı",
+    "baslik": "Öncü Kadın Hekimler: Piliyoti, Kavalcıyan, Safiye Ali ve 1922 Kuşağı",
     "donem": "1896–1952",
     "yil_siralama": 1923,
     "cografya": "İstanbul, Adapazarı ve İzmit (Osmanlı İmparatorluğu / Türkiye)",
@@ -606,7 +619,7 @@
       "Ataerkillik ve Kadın Bedeni",
       "Sınıf Ayrımı ve Yoksulluk"
     ],
-    "ozet": "Türkiye'de kadın hekimliğinin tarihi tek bir isme indirgenemeyecek kadar çok katmanlı bir direniş öyküsüdür. Darülfünun Tıp Fakültesi kadın öğrenci kabul etmezken, Paris'te eğitim gören Osmanlı tebaası Rum hekim İrini Anna Polidi 1896'da özel padişah iradesiyle İstanbul'da hekimlik izni alabildi; Adapazarlı Osmanlı Ermenisi Dr. Zaruhi Kavalcıyan ('Doktor Kaval', 1877–1969) 1903'te Chicago Illinois Üniversitesi Tıp Fakültesi'ni bitirmesine karşın yasal engeller yüzünden kendi adına muayenehane açamayıp babasının yanında çalıştı ve fen hocalığı yaptı. Eylül 1922'de Darülfünun nihayet kadın öğrencileri kabul etti (ilk mezunlar 1927–1928); Almanya Würzburg mezunu Dr. Safiye Ali ise Haziran 1923'te Türkiye Cumhuriyeti'nde serbest çalışma ruhsatı alan ilk Müslüman/Türk kadın hekim oldu ve Süt Damlası Bakımevi'nde yoksul anne ve bebekler için mücadele etti.",
+    "ozet": "Türkiye'de kadın hekimliğinin tarihi tek bir isme indirgenemeyecek kadar çok katmanlı bir direniş öyküsüdür. Darülfünun Tıp Fakültesi kadın öğrenci kabul etmezken, Paris Tıp Fakültesi diplomalı Osmanlı tebaası Rum hekim İrini Ana Piliyoti, Rum Patrikliği'nin başvurusu üzerine Mayıs 1896'da padişah iradesiyle Osmanlı ülkesinde hekimlik izni aldı; izin, 1893'te yabancı diplomalı kadın hekimler için konan ve ehliyetin imtihanla gösterilmesini şart koşan kurala göre verildi; Adapazarlı Osmanlı Ermenisi Dr. Zaruhi Kavalcıyan ('Doktor Kaval', 1877–1969) 1903'te Chicago Illinois Üniversitesi Tıp Fakültesi'ni bitirmesine karşın yasal engeller yüzünden kendi adına muayenehane açamayıp babasının yanında çalıştı ve fen hocalığı yaptı. Eylül 1922'de Darülfünun nihayet kadın öğrencileri kabul etti (ilk mezunlar 1927–1928); Almanya Würzburg mezunu Dr. Safiye Ali ise Haziran 1923'te Türkiye Cumhuriyeti'nde serbest çalışma ruhsatı alan ilk Müslüman/Türk kadın hekim oldu ve Süt Damlası Bakımevi'nde yoksul anne ve bebekler için mücadele etti.",
     "iktidar_faili_ve_mekanizma": "Kadınları tıp fakültesinden (1922'ye dek) ve bağımsız hekimlik ruhsatından dışlayan ataerkil ve bürokratik tıp düzeni; kadın hekimlere yönelik muayene ücreti ayrımcılığı.",
     "silinen_isimler": [
       "Dr. Zaruhi Kavalcıyan (1903 ABD tıp mezunu olduğu halde yasal engellerle karşılaşan öncü hekim)",
@@ -616,30 +629,41 @@
     "direnis_ve_karsi_bellek": "Kadınların yurt dışına (Almanya/İsviçre) tıp öğrenimine yönelmesi, Dr. Zaruhi Kavalcıyan (1903 mezuniyeti) ve Dr. Safiye Ali'nin 1923 ruhsat mücadelesiyle Darülfünun Tıp Fakültesi'nin kapılarının 1922'de kadın öğrencilere açılması.",
     "bugunku_izi": "Sağlık alanında toplumsal cinsiyet eşitliği, azınlık kadın öncülerin tarihsel görünürlüğü ve kadın hekimlerin liderlik/uzmanlık alanlarındaki temsil hakkı.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
-    "belirsizlik_ve_sinir": "'İlk kadın hekim' tanımı yurt dışından diploma alma, özel izinle meslek icra etme veya Cumhuriyet mevzuatıyla bağımsız muayenehane ruhsatı alma ölçütlerine göre farklılaştığından, bu dosya Polidi (1896), Kavalcıyan (1903), 1922 Darülfünun kuşağı ve Safiye Ali'yi (1923) bütünlüklü bir tarihsel süreklilik içinde belgeler.",
+    "belirsizlik_ve_sinir": "'İlk kadın hekim' tanımı yurt dışından diploma alma, padişah iradesiyle meslek icra etme veya Cumhuriyet mevzuatıyla bağımsız muayenehane ruhsatı alma ölçütlerine göre farklılaştığından, bu dosya Piliyoti (1896), Kavalcıyan (1903), 1922 Darülfünun kuşağı ve Safiye Ali'yi (1923) bütünlüklü bir tarihsel süreklilik içinde belgeler. Piliyoti'nin adı 1896 tarihli Osmanlıca belgelerde \"İrini Ana Piliyoti / Pilyoti\" olarak geçer; bazı ikincil anlatılardaki \"Polidi\" biçimi belgelerde yoktur ve Rumca yazımı henüz kesinleştirilmemiştir.",
     "kaynaklar": [
       {
         "tur": "Birincil Arşiv",
-        "referans": "Devlet Arşivleri Başkanlığı Osmanlı Arşivi (BOA), İ.SH. (İrade-i Sıhhiye) – Dr. İrini Anna Polidi'ye İstanbul'da tababet icrası izni (1896); İstanbul Darülfünunu Tıp Fakültesi Meclis-i Müderrisin Eylül 1922 kız öğrenci kabul kararı ve Dr. Safiye Ali'nin Mayıs 1923 Tababet İcazetnamesi",
-        "kanit_notu": "İrini Anna Polidi'nin 1896 padişah izni, 1922 Darülfünun Tıp Fakültesi kadın öğrenci kararı ve Safiye Ali'nin 1923 ruhsat kaydını doğrular.",
+        "referans": "T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı Osmanlı Arşivi (BOA), İ..HUS. 47/26 (15 Zilhicce 1313 / 28 Mayıs 1896) ve BEO 790/59230 (24 Zilhicce 1313 / 6 Haziran 1896) – İrini Ana Piliyoti'ye Osmanlı ülkesinde tabâbet icrası izni",
+        "kanit_notu": "Rum Patrikliği'nin başvurusu üzerine verilen 1896 iradesini ve iznin, iki Amerikalı kadın hekim için 25 Rebiülevvel 1311 (6 Ekim 1893) tarihli Meclis-i Mahsûs-ı Vükelâ kararıyla konan kurala dayandığını belgeler.",
         "url": "https://www.devletarsivleri.gov.tr/",
-        "url_etiketi": "Devlet Arşivleri"
+        "url_etiketi": "Devlet Arşivleri (BOA)"
+      },
+      {
+        "tur": "Arşiv Yönlendirmesi (Kod Bekleniyor)",
+        "referans": "İstanbul Darülfünunu Tıp Fakültesi Meclis-i Müderrisîn'in kadın öğrenci kabul kararı (Eylül 1922) ve Dr. Safiye Ali'nin tababet ruhsatı (1923)",
+        "kanit_notu": "Arşiv künyesi henüz tespit edilmedi; olgular Nuran Yıldırım'ın Safiye Ali biyografisine dayanır."
       },
       {
         "tur": "Akademik Kitap",
-        "referans": "Nuran Yıldırım, Türkiye'nin İlk Kadın Doktoru Safiye Ali (Tarih Vakfı Yurt Yayınları)",
+        "referans": "Nuran Yıldırım, Türkiye'nin İlk Kadın Doktoru Safiye Ali (İstanbul: Tarih Vakfı Yurt Yayınları, 2011)",
         "kanit_notu": "Dr. Safiye Ali'nin Würzburg eğitimi, Süt Damlası Bakımevi çalışmaları ve Cumhuriyet dönemi tababet mücadelesini belgeler.",
         "url": "https://search.worldcat.org/search?q=Nuran+Yildirim+Turkiyenin+Ilk+Kadin+Doktoru+Safiye+Ali",
         "url_etiketi": "WorldCat Kaydı"
       },
       {
-        "tur": "Hakemli Makale",
-        "referans": "Şeref Etker, 'Dr. Zaruhi S. Kavalcıyan, Türkiye'nin İlk Kadın Hekimi', Hekim Sözü (İstanbul Tabip Odası), Sayı 16, 2021, 33-34 ve Cumhuriyet Bilim ve Teknoloji, Sayı 1313, 18 Mayıs 2012, s. 14",
-        "kanit_notu": "Dr. Zaruhi Kavalcıyan'ın 1903 ABD mezuniyetini ve Osmanlı hukukunda bağımsız muayenehane engelleriyle karşılaşma sürecini kanıtlar.",
-        "url": "https://dergipark.org.tr/tr/search?q=Zaruhi+Kavalc%C4%B1yan+Safiye+Ali&section=articles",
-        "url_etiketi": "DergiPark"
+        "tur": "Süreli Yayın · Meslek Örgütü Dergisi",
+        "referans": "Şeref Etker, 'Dr. Zaruhi S. Kavalcıyan, Türkiye'nin İlk Kadın Hekimi', Hekim Sözü (İstanbul Tabip Odası), Sayı 16, 2021, 33–34",
+        "kanit_notu": "Zaruhi Kavalcıyan'ın 1903 mezuniyetini ve Osmanlı-Cumhuriyet geçişinde kadın hekimlerin kurumsal görünürlük mücadelesini belgeler.",
+        "url": "https://istabip.org.tr/edergi/hekim-sozu/sayi_16/hs16.pdf",
+        "url_etiketi": "İTO PDF (Hekim Sözü 16)"
+      },
+      {
+        "tur": "Süreli Yayın · Bilim ve Kültür Eki",
+        "referans": "Şeref Etker, 'Dr. Zaruhi S. Kavalcıyan'a İlişkin Notlar', Cumhuriyet Bilim ve Teknoloji, Sayı 1313, 18 Mayıs 2012, s. 14",
+        "kanit_notu": "Dr. Zaruhi S. Kavalcıyan'ın hekimlik kariyeri ve dönemsel belgeleri hakkında tamamlayıcı tarihî notu sunar."
       }
-    ]
+    ],
+    "review_note": "REVIEW-AFTER-EXPERT"
   },
   {
     "id": "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926",
@@ -652,7 +676,7 @@
       "Sınıf Ayrımı ve Yoksulluk",
       "Kamu Sağlığı Yönetişimi ve Şeffaflık"
     ],
-    "ozet": "Cumhuriyet'in ilk yıllarında Anadolu nüfusunun önemli bir kısmını kıran sıtma ve trahoma karşı Sağlık Bakanı Dr. Refik Saydam ile Dr. Nuri Fehmi Ayberk öncülüğünde yaygın kırsal halk sağlığı seferberliği yürütüldü. 13 Mayıs 1926 tarihli 839 Sayılı Sıtma Mücadelesi Kanunu (Resmî Cerîde, 29 Mayıs 1926, Sayı: 384) yoksul köylüye ve yükümlülere ücretsiz kinin dağıtımını düzenlerken (Md. 3), 15–60/65 yaş aralığındaki yerel erkek nüfusu (Osmanlıca Resmî Cerîde baskısındaki 'altmış' ibaresi uzman paleograf teyidine açıktır) küçük su birikintilerinin kurutulmasında nakdî veya bedenî çalışma yükümlülüğüyle görevlendirdi (Md. 6) ve kurutulamayan büyük bataklık bölgelerinde devletin yeni konut ve arazi karşılaması şartıyla köy nakline izin verdi (Md. 13). Zorunlu muayene, kan frotisi taraması ve trahom dispanserleri 1930 tarihli 1593 Sayılı Umumi Hıfzıssıhha Kanunu ve saha talimatlarıyla pekiştirildi.",
+    "ozet": "Cumhuriyet'in ilk yıllarında Anadolu nüfusunun önemli bir kısmını kıran sıtma ve trahoma karşı Sağlık Bakanı Dr. Refik Saydam ile Dr. Nuri Fehmi Ayberk öncülüğünde yaygın kırsal halk sağlığı seferberliği yürütüldü. 13 Mayıs 1926 tarihli 839 Sayılı Sıtma Mücadelesi Kanunu (Resmî Cerîde, 29 Mayıs 1926, Sayı: 384) yoksul köylüye ve yükümlülere ücretsiz kinin dağıtımını düzenlerken (Md. 3), 15–65 yaş aralığındaki mahallî ahaliyi küçük su birikintilerinin kurutulmasında nakdî veya bedenî çalışma yükümlülüğüyle görevlendirdi (Md. 6) ve kurutulamayan büyük bataklık bölgelerinde devletin yeni konut ve arazi karşılaması şartıyla köy nakline izin verdi (Md. 13). Zorunlu muayene, kan frotisi taraması ve trahom dispanserleri 1930 tarihli 1593 Sayılı Umumi Hıfzıssıhha Kanunu ve saha talimatlarıyla pekiştirildi.",
     "iktidar_faili_ve_mekanizma": "Merkezî kamu sağlığı seferberliğinin ücretsiz tedavi ve trahom/sıtma dispanserleri kurarken köylü nüfus üzerinde 839 Sayılı Kanun (Md. 6, Md. 13) ve 1593 Sayılı Kanun üzerinden zorunlu muayene, ücretsiz drenaj çalışma mükellefiyeti ve idari yaptırımlar öngörmesi.",
     "silinen_isimler": [
       "Adana, Aydın ve Güneydoğu Anadolu köylerinde 839 Sayılı Kanun Md. 6 kapsamında zorunlu bataklık kurutma mükellefiyetine tabi tutulan tarım işçileri ve köylüler",
@@ -661,7 +685,7 @@
     "direnis_ve_karsi_bellek": "Dr. Refik Saydam ve Dr. Nuri Fehmi Ayberk öncülüğünde ücretsiz kinin, trahom dispanserleri ve gezici sağlık örgütlenmesinin kurulması; taşradaki zorunlu drenaj yükümlülüğüne yönelik yerel itiraz ve şikâyetlerin zamanla kamusal ücretli sağlık altyapısı ve topluluk temelli hekimlik yaklaşımına evrilmesi.",
     "bugunku_izi": "Türkiye'de sıtma ve trahomun tarihsel kontrolü; halk sağlığı seferberliklerinde zorlayıcı çalışma yükümlülükleri yerine topluluk temelli bilgilendirme ve hak güvencesi ilkesinin benimsenmesi.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
-    "belirsizlik_ve_sinir": "839 sayılı Kanun'un 29 Mayıs 1926 tarihli Resmî Cerîde (Sayı: 384, s. 1471–1472) metni doğrudan doğrulamaya açıktır; ancak Md. 6'daki yaş sınırı ('altmış' vs. 'altmış beş') okumasının kesinleşmesi için uzman Osmanlıca incelemesi sürmektedir ve trahom/sıtma ölüm ve körlük oranlarındaki düşüşün nicel dökümü ikincil tıp tarihi çalışmalarından aktarılmaktadır.",
+    "belirsizlik_ve_sinir": "839 sayılı Kanun'un 29 Mayıs 1926 tarihli Resmî Cerîde (Sayı: 384) metni doğrudan doğrulamaya açıktır; Md. 6'daki yaş sınırı TBMM Kanunlar Dergisi'ndeki Latin harfli metinde 15–65 olarak okunur (\"On beş yaşından aşağı altmış beş yaşından yukarı olanlar bu mükellefiyetten hariçtir\") ve metinde cinsiyet belirtilmez. Buna karşılık trahom/sıtma ölüm ve körlük oranlarındaki düşüşün nicel dökümü ikincil tıp tarihi çalışmalarından aktarılmaktadır.",
     "kaynaklar": [
       {
         "tur": "Mevzuat / Tutanak",
@@ -776,10 +800,10 @@
       },
       {
         "tur": "Hakemli Makale",
-        "referans": "Rahime Erbaş, 'Türk Ceza Hukukunda Kısırlaştırma Suçu Tarihçesi ve 3038 Sayılı Kanun (TCK m. 471)', Marmara Üniversitesi Hukuk Fakültesi Hukuk Araştırmaları Dergisi (2016)",
-        "kanit_notu": "1936 tarihli TCK m. 471'in 'Irkın tümlüğü ve sağlığı aleyhine cürümler' faslını ve rıza olsa bile cezalandırma düzenini hukuki metinle çözümler.",
-        "url": "https://dergipark.org.tr/tr/download/article-file/230777",
-        "url_etiketi": "DergiPark PDF (TCK m. 471)"
+        "referans": "Rahime Erbaş, 'Türk Ceza Hukuku Açısından Kısırlaştırma (TCK md. 101)', İstanbul Üniversitesi Hukuk Fakültesi Mecmuası, C. LXXIII, S. 1 (2015), s. 91–128",
+        "kanit_notu": "Kısırlaştırma suçunun Türk ceza hukukundaki tarihçesini (1936 tarihli TCK m. 471 dâhil) ve 2005 tarihli TCK m. 101 düzenlemesini inceler.",
+        "url": "https://dergipark.org.tr/tr/pub/iuhfm/article/264141",
+        "url_etiketi": "DergiPark"
       }
     ]
   },
@@ -814,24 +838,48 @@
       },
       {
         "tur": "Mevzuat / Tutanak",
-        "referans": "Prussian Directive (1900); Reich Ministry of the Interior Richtlinien (28 Şubat 1931: Reichsgesundheitsblatt 1931, Nr. 10, s. 174–175; Deutsche Medizinische Wochenschrift, 57. Jg., Heft 12, 20.03.1931, s. 509; Landesarchiv Baden-Württemberg, Abt. Staatsarchiv Freiburg, Best. B 728/1 Nr. 6286 / A 96/1 Nr. 1165); Vollmann & Winau, BMJ (1996, s. 1445–1449 [makale s. 1445–1447], PMID: 8973233)",
-        "kanit_notu": "1900 Prusya Yönergesi ve 1931 Reich Richtlinien tam metin yayınlarını (Reichsgesundheitsblatt, DMW s. 509, Freiburg yerel idare fonları) ve BMJ metin analizini sunar (PMID: 8973233).",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/8973233/",
-        "url_etiketi": "PubMed (1900/1931)"
+        "referans": "Prusya Din, Eğitim ve Tıp İşleri Bakanlığı Yönergesi (29 Aralık 1900)",
+        "kanit_notu": "Teşhis, tedavi ve bağışıklama dışındaki araştırmalarda bilgilendirilmiş açık rızayı (Einwilligung) şart koşan ilk resmî bakanlık yönergesi."
       },
       {
-        "tur": "Birincil Arşiv",
-        "referans": "Federal Food, Drug, and Cosmetic Act of 1938 (Public Law 75-717); Carol Ballentine, 'Taste of Raspberries, Taste of Death: The 1937 Elixir Sulfanilamide Incident', U.S. FDA History Archives (1981)",
-        "kanit_notu": "1937 Elixir Sulfanilamide zehirlenmesindeki 105 ölümü ve 1938 ABD Gıda, İlaç ve Kozmetik Yasası'na (FD&C Act) giden FDA arşivini belgeler.",
+        "tur": "Mevzuat / Tutanak",
+        "referans": "Reich İçişleri Bakanlığı Yönergesi — Richtlinien für neuartige Heilbehandlung und für die Vornahme wissenschaftlicher Versuche am Menschen (28 Şubat 1931: Reichsgesundheitsblatt 1931, Nr. 10, s. 174–175; DMW, 57. Jg., Heft 12, 20.03.1931, s. 509; Zeitschrift für ärztliche Fortbildung, 28. Jg., Nr. 9, 01.05.1931, s. 300)",
+        "kanit_notu": "1930 Lübeck felaketi sonrası yeni tedavi ile bilimsel deneyi ayıran ve kırılganlık istismarını yasaklayan 14 maddelik Weimar dönemi düzenlemesi.",
+        "url": "https://kpbc.umk.pl/Content/264176/EOD_OPEN_056_08_nr_09.pdf",
+        "url_etiketi": "ZÄF 1931 PDF (s. 300)"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "J. Vollmann & R. Winau, 'Informed consent in human experimentation before the Nuremberg code', BMJ, 313(7070), 1996, 1445–1449 [makale s. 1445–1447] (PMID: 8973233)",
+        "kanit_notu": "1900 Prusya ve 1931 Reich Richtlinien metinlerini Nürnberg öncesi araştırma etiği tarihinde çözümler (PMID: 8973233).",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8973233/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "U.S. Federal Food, Drug, and Cosmetic Act of 1938 (Public Law 75-717, 52 Stat. 1040)",
+        "kanit_notu": "1937 Elixir Sulfanilamide faciasının ardından ABD'de ilaçlar için piyasa öncesi güvenlik kanıtı zorunluluğunu getiren yasa.",
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-52/pdf/STATUTE-52-Pg1040.pdf",
+        "url_etiketi": "U.S. GovInfo (52 Stat. 1040)"
+      },
+      {
+        "tur": "Kurumsal Arşiv Makalesi",
+        "referans": "Carol Ballentine, 'Taste of Raspberries, Taste of Death: The 1937 Elixir Sulfanilamide Incident', U.S. FDA History Archives (1981)",
+        "kanit_notu": "1937 Elixir Sulfanilamide (dietilen glikol) zehirlenmesinin klinik seyrini, can kayıplarını ve FDA saha soruşturmasını belgeler.",
         "url": "https://www.fda.gov/files/about%20fda/published/The-Sulfanilamide-Disaster.pdf",
-        "url_etiketi": "FDA Resmî PDF"
+        "url_etiketi": "FDA Arşiv PDF"
       },
       {
         "tur": "Akademik Kitap",
-        "referans": "Volker Roelcke, 'Historical perspectives on human subjects research during the 20th century, and some implications for present day issues in bioethics', BMC Medical Ethics, 2011 / World Medical Journal (2017 bağlamı)",
-        "kanit_notu": "Lübeck mahkemesi ve 1931 Alman araştırma etiği mevzuatının oluşum bağlamını karşılaştırmalı tarih literatürüyle sunar.",
+        "referans": "Christian Bonah, Etienne Lepicard & Volker Roelcke (eds.), La tragédie de Lübeck: vaccination, expérimentation humaine et éthique médicale (2007)",
+        "kanit_notu": "Lübeck BCG aşısı davası ve kurumsal hesap verebilirlik üzerine kapsamlı tarihî ve etik derleme.",
         "url": "https://search.worldcat.org/search?q=Christian+Bonah+tragedie+de+Lubeck+vaccination",
-        "url_etiketi": "WorldCat Kaydı"
+        "url_etiketi": "WorldCat'te Ara"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Paul Weindling, Health, Race and German Politics between National Unification and Nazism, 1870–1945 (Cambridge University Press, 1989)",
+        "kanit_notu": "Weimar ve Nazi dönemi Alman tıp politikaları ile 1931 yönergelerinin tarihsel bağlamını çözümler."
       },
       {
         "tur": "Hakemli Makale",
@@ -842,10 +890,10 @@
       },
       {
         "tur": "Hakemli Makale",
-        "referans": "Volker Roelcke, 'Historical perspectives on human subjects research during the 20th century, and some implications for present day issues in bioethics', BMC Medical Ethics, 2011 / World Medical Journal (2017 bağlamı)",
-        "kanit_notu": "1931 Richtlinien metnini Weimar dönemi toplumsal kırılganlık tartışmaları ve 1933 sonrası kurumsal çöküş bağlamında değerlendirir.",
+        "referans": "Volker Roelcke, 'Informed Consent and Social Vulnerability in Human Subject Research: The 1931 German Guidelines in Historical Context', World Medical Journal, 63(3), 2017, 27–30",
+        "kanit_notu": "1931 Richtlinien'in sosyal kırılganlık istismarını yasaklayan hükümlerini tarihsel bağlamda inceler.",
         "url": "https://search.worldcat.org/search?q=Volker+Roelcke+Informed+Consent+and+Social+Vulnerability+1931+German+Guidelines",
-        "url_etiketi": "WorldCat (Roelcke 2017)"
+        "url_etiketi": "WorldCat'te Ara"
       }
     ]
   },
@@ -1160,7 +1208,7 @@
   {
     "id": "henrietta-lacks-hela-1951",
     "baslik": "Henrietta Lacks ve HeLa Hücreleri: Rıza, Doku Sahipliği ve Bilimsel Araştırma",
-    "donem": "1951–2023",
+    "donem": "1951–2026",
     "yil_siralama": 1951,
     "cografya": "Baltimore, Maryland, ABD",
     "kapsam": "Küresel",
@@ -1169,7 +1217,7 @@
       "Ataerkillik ve Kadın Bedeni",
       "Ar-Ge, Fikri Mülkiyet ve Küresel Erişim"
     ],
-    "ozet": "Baltimore'daki Johns Hopkins Hastanesi'nde rahim ağzı kanseri tedavisi gören Siyah hasta Henrietta Lacks'ten Şubat 1951'de bilgi ve rızası olmaksızın alınan doku örneği, laboratuvarda ölümsüzleşen ilk insan hücre dizisi (HeLa) oldu. Yıllar boyunca milyonlarca dolara ulaşan ticari kullanımın aksine Lacks ailesi 1970'lere dek bilgilendirilmedi. Mart 2013'te HeLa genomunun ailenin onayı olmadan yayımlanmasının ardından birkaç ay süren görüşmeler sonucu NIH–Lacks Genom Erişim Anlaşması imzalandı (Hudson & Collins, Nature 2013); Lacks mirası Ağustos 2023'te Thermo Fisher Scientific ile de hukuki uzlaşmaya vardı.",
+    "ozet": "Baltimore'daki Johns Hopkins Hastanesi'nde rahim ağzı kanseri tedavisi gören Siyah hasta Henrietta Lacks'ten Şubat 1951'de bilgi ve rızası olmaksızın alınan doku örneği, laboratuvarda ölümsüzleşen ilk insan hücre dizisi (HeLa) oldu. Yıllar boyunca milyonlarca dolara ulaşan ticari kullanımın aksine Lacks ailesi 1970'lere dek bilgilendirilmedi. Mart 2013'te HeLa genomunun ailenin onayı olmadan yayımlanmasının ardından birkaç ay süren görüşmeler sonucu NIH–Lacks Genom Erişim Anlaşması imzalandı (Hudson & Collins, Nature 2013); Lacks mirası Ağustos 2023'te Thermo Fisher Scientific ile, Şubat 2026'da da koşulları gizli tutulan bir anlaşmayla Novartis ile uzlaştı (Aralık 2026 itibarıyla Ultragenyx ve Viatris'e karşı davalar sürüyor).",
     "iktidar_faili_ve_mekanizma": "Irksal olarak ayrılmış yardım koğuşlarında artık klinik dokular üzerinde tek taraflı tasarruf yetkisi; hastanın ve ailesinin bilgisi dışında biyolojik materyalin küresel ticarileştirilmesi.",
     "silinen_isimler": [
       "Henrietta Lacks",
@@ -1207,6 +1255,13 @@
         "kanit_notu": "Lacks ailesinin tanıklıklarına ve HeLa mirasının görsel arşivine yer verir.",
         "url": "https://www.imdb.com/find/?q=The+Way+of+All+Flesh+1997+Adam+Curtis",
         "url_etiketi": "Belgesel Kaydı"
+      },
+      {
+        "tur": "Gazetecilik / Güncel Kayıt",
+        "referans": "Associated Press, 'Family of Henrietta Lacks settles lawsuit with Novartis over stolen HeLa cells' (Şubat 2026) & Maryland Federal Mahkeme Uzlaşma Kaydı",
+        "kanit_notu": "Şubat 2026'da Henrietta Lacks mirası ile Novartis arasındaki gizli uzlaşmayı ve devam eden diğer ilaç firması davalarını belgeler (Aralık 2026 itibarıyla).",
+        "url": "https://apnews.com/article/henrietta-lacks-lawsuit-novartis-cells-medicine-89fa08519ee04a2ef68fa296c31c55b9",
+        "url_etiketi": "AP News (Şubat 2026)"
       }
     ]
   },
@@ -1383,9 +1438,14 @@
     "belirsizlik_ve_sinir": "Araştırmacılar o dönem kurumda hepatitin zaten neredeyse tüm çocuklara bulaştığını savunmuş; ancak modern biyoetik bu savunmanın kasıtlı enfeksiyonu ve zorlayıcı kayıt koşulunu meşrulaştırmadığında hemfikir olmuştur.",
     "kaynaklar": [
       {
-        "tur": "Mevzuat / Tutanak",
-        "referans": "New York State Association for Retarded Children v. Carey (Willowbrook Uzlaşma Kararı), 393 F. Supp. 715 (E.D.N.Y. 1975); Saul Krugman, Joan P. Giles & Jack Hammond, 'Infectious hepatitis: evidence for two distinctive clinical, epidemiological, and immunological types of infection', JAMA, 200(5), 1967, 365-373",
-        "kanit_notu": "1975 Willowbrook federal uzlaşma mahkeme kararını ve Saul Krugman'ın 1967 JAMA hepatit deney raporunu birincil kaynak olarak sunar.",
+        "tur": "Mahkeme Kararı / Tutanak",
+        "referans": "New York State Association for Retarded Children v. Carey (Willowbrook Uzlaşma Kararı), 393 F. Supp. 715 (E.D.N.Y. 1975)",
+        "kanit_notu": "Willowbrook kurumundaki koşullara son veren ve kurum içi zorunlu deney/ihmal sistemini hukuken sona erdiren federal mahkeme uzlaşma kararı."
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Saul Krugman, Joan P. Giles & Jack Hammond, 'Infectious hepatitis: evidence for two distinctive clinical, epidemiological, and immunological types of infection', JAMA, 200(5), 1967, 365–373",
+        "kanit_notu": "Willowbrook'ta çocuklara hepatit A ve B bulaştırılan deney dizisinin birincil klinik yayını.",
         "url": "https://doi.org/10.1001/jama.1967.03120180053006",
         "url_etiketi": "DOI (JAMA 1967)"
       },
@@ -1487,10 +1547,31 @@
       },
       {
         "tur": "Birincil Arşiv",
-        "referans": "Vladimir Bukovsky & Semyon Gluzman, 'A Manual on Psychiatry for Dissidents' (Samizdat, 1975); World Psychiatric Association, Declaration of Hawaii (1977)",
-        "kanit_notu": "Dr. Gluzman'ın muhaliflere klinik sorguda kendilerini savunma rehberini ve 1977 WPA etik yasağını sunar.",
+        "referans": "Vladimir Bukovsky & Semyon Gluzman, 'A Manual on Psychiatry for Dissidents' (Samizdat, 1974; Amnesty International İngilizce baskı, 1975; OCLC: 872337790)",
+        "kanit_notu": "Siyasi mahkûmları adli psikiyatri sorgularına karşı bilgilendirmek üzere Perm çalışma kampında hazırlanan gizli el kitabı.",
+        "url": "https://search.worldcat.org/title/872337790",
+        "url_etiketi": "WorldCat (OCLC 872337790)"
+      },
+      {
+        "tur": "Uluslararası Etik Kod",
+        "referans": "World Psychiatric Association (WPA), Declaration of Hawaii (1977; BMJ, 1977, 2(6096), 1204–1205, PMID: 589089)",
+        "kanit_notu": "Psikiyatrinin siyasi amaçlarla kötüye kullanılmasını ilk kez uluslararası meslek etiğiyle yasaklayan 1977 Hawaii Bildirgesi tam metni.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/589089/",
+        "url_etiketi": "PubMed (PMID: 589089)"
+      },
+      {
+        "tur": "Uluslararası Etik Kod",
+        "referans": "World Psychiatric Association (WPA), Madrid Declaration on Ethical Standards for Psychiatric Practice (1996)",
+        "kanit_notu": "Siyasi, ideolojik veya dinsel gerekçelerle zorla psikiyatrik tanı ve yatış yasağını kodlayan 1996 Madrid Bildirgesi.",
         "url": "https://www.globalhealthrights.org/instrument/madrid-declaration-on-ethical-standards-for-psychiatric-practice/",
         "url_etiketi": "WPA / Global Health Rights"
+      },
+      {
+        "tur": "Kurum Anma Kaydı (2026)",
+        "referans": "World Psychiatric Association (WPA) / Prof. Danuta Wasserman, 'Tribute to Dr. Semyon Gluzman (1946–2026)' (21 Şubat 2026)",
+        "kanit_notu": "Dr. Semyon Gluzman'ın 16 Şubat 2026'da Kiev'de, 79 yaşında hayatını kaybetmesinin ardından Dünya Psikiyatri Birliği'nin yayımladığı resmî anma metni.",
+        "url": "https://www.wpanet.org/recent-news",
+        "url_etiketi": "WPA Haber Arşivi"
       }
     ]
   },
@@ -1585,7 +1666,7 @@
     "eksenler": [
       "Ataerkillik ve Kadın Bedeni"
     ],
-    "ozet": "1955 yılında John Money, Joan Hampson ve John Hampson'ın Johns Hopkins Hastanesi'ndeki interseks (atipik cinsiyet gelişimi gösteren) çocuk hastalar üzerine yayımladığı 'optimal cinsiyet' modeli, toplumsal cinsiyet kimliğinin erken cerrahi ve hormonlarla şekillendirilebileceğini savundu. 1967'de hatalı sünnet nedeniyle penisini kaybeden—interseks olmayan—David Reimer ('John/Joan' vakası), Money'nin 1972'de modeline sözde ampirik kanıt olarak sunduğu vakaya dönüştü; ancak Diamond ve Sigmundson'un 1997 çalışması (PMID: 9080940) uygulamanın ağır travmayla başarısız olduğunu ortaya koydu. Günümüzde BM OHCHR (2019), Avrupa Konseyi (2015) ve hak savunucuları, acil tıbbi zorunluluk olmadıkça rıza veremeyecek yaştaki interseks çocuklara geri dönüşsüz cerrahilerin ertelenmesini savunmaktadır.",
+    "ozet": "1955 yılında John Money, Joan Hampson ve John Hampson'ın Johns Hopkins Hastanesi'ndeki interseks (atipik cinsiyet gelişimi gösteren) çocuk hastalar üzerine yayımladığı 'optimal cinsiyet' modeli, toplumsal cinsiyet kimliğinin erken cerrahi ve hormonlarla şekillendirilebileceğini savundu. 1966'da, sekiz aylıkken hatalı sünnet nedeniyle penisini kaybeden ve 1967'de cinsiyet atama ameliyatı geçiren—interseks olmayan—David Reimer ('John/Joan' vakası), Money'nin 1972'de modeline sözde ampirik kanıt olarak sunduğu vakaya dönüştü; ancak Diamond ve Sigmundson'un 1997 çalışması (PMID: 9080940) uygulamanın ağır travmayla başarısız olduğunu ortaya koydu. Günümüzde BM OHCHR (2019), Avrupa Konseyi (2015) ve hak savunucuları, acil tıbbi zorunluluk olmadıkça rıza veremeyecek yaştaki interseks çocuklara geri dönüşsüz cerrahilerin ertelenmesini savunmaktadır.",
     "iktidar_faili_ve_mekanizma": "Tıbbi-psikiyatrik 'ikili beden normu'nun, çocuğun ileride kendi bedeni ve kimliği hakkında söz söyleme hakkını bebeklikte geri dönüşsüz biçimde elinden alması.",
     "silinen_isimler": [
       "Erken yaşta bilgilendirilmiş kişisel rızası olmadan cerrahiye yönlendirilen interseks çocuklar",
@@ -1666,10 +1747,15 @@
       },
       {
         "tur": "Hakemli Makale",
-        "referans": "Jane Lawrence, 'The Indian Health Service and the Sterilization of Native American Women', American Indian Quarterly, 24(3), 2000, 400-419; Elena R. Gutiérrez, Fertile Matters: The Politics of Mexican-Origin Women's Reproduction (University of Texas Press, 2008)",
-        "kanit_notu": "ABD Yerli Sağlık Servisi (IHS) ile Los Angeles hastane kayıtlarındaki demografik sterilizasyon eşitsizliğini hakemli verilerle gösterir.",
+        "referans": "Jane Lawrence, 'The Indian Health Service and the Sterilization of Native American Women', American Indian Quarterly, 24(3), 2000, 400–419",
+        "kanit_notu": "1970'lerde IHS kliniklerinde Yerli kadınların rızasız kısırlaştırılmasına ilişkin GAO verilerini ve saha tanıklıklarını çözümler.",
         "url": "https://doi.org/10.1353/aiq.2000.0008",
         "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Elena R. Gutiérrez, Fertile Matters: The Politics of Mexican-Origin Women's Reproduction (Austin: University of Texas Press, 2008)",
+        "kanit_notu": "Los Angeles County–USC hastanesinde Meksika kökenli göçmen kadınlara yönelik rızasız tüp ligasyonu uygulamalarını ve Madrigal v. Quilligan davasını belgeler."
       }
     ]
   },
@@ -1684,15 +1770,15 @@
       "Engellilik ve Öjeni",
       "Sınıf Ayrımı ve Yoksulluk"
     ],
-    "ozet": "Cüzzam (lepra) hastaları yüzyıllar boyunca Osmanlı'daki 'Miskinler Tekkesi' uygulamasından Cumhuriyet döneminde Elazığ ve Bakırköy'deki cüzzam koğuşlarına dek derin bir toplumsal damgalama ve tecrit gördü. 1976'da Cüzzamla Savaş Derneği'ni kuran ve 1981–2002 yılları arasında İstanbul Lepra Hastanesi başhekimliği ile İ.Ü. Lepra Araştırma ve Uygulama Merkezi yöneticiliğini üstlenen Prof. Dr. Türkan Saylan ve ekibi, hastalarla fiziksel temastan kaçınmama ilkesiyle damgalamayı kırdı; tarama, çoklu ilaç tedavisi ve mesleki rehabilitasyon modelini yerleştirdi.",
+    "ozet": "Cüzzam (lepra) hastaları yüzyıllar boyunca Osmanlı'daki 'Miskinler Tekkesi' uygulamasından Cumhuriyet döneminde Elazığ ve Bakırköy'deki cüzzam koğuşlarına dek derin bir toplumsal damgalama ve tecrit gördü. 1976'da Cüzzamla Savaş Derneği'ni kuran ve 1981–2002 yılları arasında Sağlık Bakanlığı İstanbul Lepra Hastanesi (Bakırköy) başhekimliği ile İ.Ü. Lepra Araştırma ve Uygulama Merkezi yöneticiliğini üstlenen Prof. Dr. Türkan Saylan ve ekibi, hastalarla fiziksel temastan kaçınmama ilkesiyle damgalamayı kırdı; tarama, çoklu ilaç tedavisi ve mesleki rehabilitasyon modelini yerleştirdi.",
     "iktidar_faili_ve_mekanizma": "Bulaşıcı ve şekil bozucu kronik hastalıkların yoksulluk ve damgalamayla birleşerek hastaları kamusal hayattan ve sağlık hakkından tecrit etmesi.",
     "silinen_isimler": [
       "Miskinler Tekkesi ve tecrit koğuşlarında ailesinden ve toplumdan gizlenerek yaşayan cüzzam hastaları"
     ],
-    "direnis_ve_karsi_bellek": "Prof. Dr. Türkan Saylan ve ekibinin hastaların elini tutarak önyargıyı kırması, 1981–2002 arasında İstanbul Lepra Hastanesi'ni bilimsel tedavi ve sosyal rehabilitasyon merkezine dönüştürmesi ve 1986'da Uluslararası Gandhi Ödülü'ne uzanan halk sağlığı seferberliği.",
+    "direnis_ve_karsi_bellek": "Prof. Dr. Türkan Saylan ve ekibinin hastaların elini tutarak önyargıyı kırması, 1981–2002 arasında Sağlık Bakanlığı İstanbul Lepra Hastanesi (Bakırköy)'ni bilimsel tedavi ve sosyal rehabilitasyon merkezine dönüştürmesi ve 1986'da Uluslararası Gandhi Ödülü'ne uzanan halk sağlığı seferberliği.",
     "bugunku_izi": "Kronik ve bulaşıcı hastalıklarda tecrit ve damgalama yerine erken tanı, ücretsiz tedaviye erişim ve sosyal içerme ilkeleri.",
     "kanit_seviyesi": "Hakemli Güncel Bilimsel Makale",
-    "belirsizlik_ve_sinir": "Osmanlı Miskinler Tekkeleri ve 1980'lerde Türkiye'deki saha taramaları tıp tarihi ve hakemli *Leprosy Review* makaleleriyle doğrulanmıştır; ancak Cüzzamla Savaş Derneği ile Bakırköy/İstanbul Lepra Hastanesi'ne ait kurumsal kayıtların doğrudan çevrimiçi tıpkıbasım linki henüz açık erişimde bulunmadığından birincil arşiv kapısı yerine yalnızca hakemli yayınlar kaynak gösterilmektedir.",
+    "belirsizlik_ve_sinir": "Osmanlı Miskinler Tekkeleri ve 1980'lerde Türkiye'deki saha taramaları tıp tarihi ve hakemli *Leprosy Review* makaleleriyle doğrulanmıştır; ancak Cüzzamla Savaş Derneği ile Bakırköy/Sağlık Bakanlığı İstanbul Lepra Hastanesi (Bakırköy)'ne ait kurumsal kayıtların doğrudan çevrimiçi tıpkıbasım linki henüz açık erişimde bulunmadığından birincil arşiv kapısı yerine yalnızca hakemli yayınlar kaynak gösterilmektedir.",
     "kaynaklar": [
       {
         "tur": "Hakemli Makale",
@@ -1742,10 +1828,17 @@
       },
       {
         "tur": "Mevzuat / Tutanak",
-        "referans": "Tehlikeli Maddelerin ve Müstahzarların Kısıtlanması (RG 26.12.2008/27092 Mük. ve 29.08.2010/27687; 31.12.2010 tam asbest yasağı) ile Asbestle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik (RG 25.01.2013/28539)",
-        "kanit_notu": "Türkiye'de 2013 tarihli asbest yasaklama, ortam ölçümü ve sağlık gözetimi yükümlülüklerinin resmî mevzuat metnini verir.",
+        "referans": "Bazı Tehlikeli Maddelerin, Müstahzarların ve Eşyaların Üretimine, Piyasaya Arzına ve Kullanımına İlişkin Kısıtlamalar Hakkında Yönetmelik (RG 26.12.2008/27092 Mükerrer; değişiklik RG 29.08.2010/27687: asbest 31.12.2010'dan itibaren tamamen yasak)",
+        "kanit_notu": "Türkiye'de asbest kullanımının 31 Aralık 2010 itibarıyla tamamen yasaklanmasına ilişkin yürürlük hükmünü içerir.",
         "url": "https://www.resmigazete.gov.tr/eskiler/2010/08/20100829-3.htm",
-        "url_etiketi": "Resmî Gazete (2010 Asbest Yasağı)"
+        "url_etiketi": "Resmî Gazete (2010/27687)"
+      },
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "Asbestle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik (RG 25.01.2013/28539)",
+        "kanit_notu": "Asbest söküm, yıkım ve bakım işlerinde ortam ölçümü, risk değerlendirmesi ve sağlık gözetimi yükümlülüklerini düzenler.",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2013/01/20130125-24.htm",
+        "url_etiketi": "Resmî Gazete (2013/28539)"
       },
       {
         "tur": "Hakemli Makale",
@@ -1812,7 +1905,7 @@
       "Irkçılık ve Sömürgecilik",
       "Güncel Teknoloji ve Veri Önyargısı"
     ],
-    "ozet": "1990–1994 yılları arasında Büyük Kanyon'da yaşayan Havasupai Kabilesi'nin yaklaşık 100 üyesi, toplulukta yaygın olan Tip 2 diyabet üzerine çalışma yürütülmesi amacıyla Arizona State University (ASU) araştırmacılarına kan örneği verdi. Ancak araştırmacılar geniş ifadeli onam formlarına dayanarak bu kan ve DNA örneklerini topluluğun haberi ve rızası olmadan şizofreni, akraba içi evlilik ve kabilenin köken/göç tarihi (kültürel inançlarıyla çatışan) çalışmalarında kullandı. 2003'te bir doktora sunumunda durumu öğrenen Carletta Tilousi kabilenin hukuk mücadelesini başlattı; 2010'da 700.000 dolarlık tazminat, üniversite iyileştirme fonları ve dondurulmuş kan örneklerinin kabileye törenle iadesi yönünde uzlaşma sağlandı.",
+    "ozet": "1990–1994 yılları arasında Büyük Kanyon'da yaşayan Havasupai Kabilesi'nin yüzü aşkın üyesi, toplulukta yaygın olan Tip 2 diyabet üzerine çalışma yürütülmesi amacıyla Arizona State University (ASU) araştırmacılarına kan örneği verdi (toplam yaklaşık 400 örnek). Ancak araştırmacılar geniş ifadeli onam formlarına dayanarak bu kan ve DNA örneklerini topluluğun haberi ve rızası olmadan şizofreni, akraba içi evlilik ve kabilenin köken/göç tarihi (kültürel inançlarıyla çatışan) çalışmalarında kullandı. 2003'te bir doktora sunumunda durumu öğrenen Carletta Tilousi kabilenin hukuk mücadelesini başlattı; 2010'da 700.000 dolarlık tazminat, üniversite iyileştirme fonları ve dondurulmuş kan örneklerinin kabileye törenle iadesi yönünde uzlaşma sağlandı.",
     "iktidar_faili_ve_mekanizma": "Düşük okuryazarlık ve güven ortamında imzalatılan muğlak 'geniş onam' (broad consent) formları; depolanmış biyolojik örneklerin ve genetik verinin ikincil amaçlarla rızasız paylaşımı.",
     "silinen_isimler": [
       "Carletta Tilousi ve diyabet tedavisi umuduyla kan örneği veren Havasupai Kabilesi üyeleri"
@@ -1856,7 +1949,7 @@
       "Sınıf Ayrımı ve Yoksulluk",
       "Güncel Teknoloji ve Veri Önyargısı"
     ],
-    "ozet": "Meslek hastalıkları tarihi, 1930'ların ABD Hawk's Nest tünel faciasından günümüze dek ağır toz ve kimyasal maruziyetinin yoksul ve güvencesiz işçiler üzerinde nasıl görünmez kılındığını gösterir. Türkiye'de 2000'li yıllarda küresel moda endüstrisi için merdiven altı, havalandırmasız ve kayıt dışı atölyelerde yüksek basınçlı silika kumuyla kot taşlama yapan genç erkek işçiler arasında hızlanmış (akselere) ve akut seyirli ölümcül silikozis salgını patlak verdi. Türk göğüs hastalıkları hekimlerinin (Dr. Metin Akgün ve ekibinin 2008 European Respiratory Journal çalışması; Prof. Dr. Zeki Kılıçaslan ve TTB) bilimsel belgelemeleri ile Kot Kumlama İşçileri Dayanışma Komitesi'nin ortak mücadelesi sonucu Türkiye, 27 Mart 2009'da yayımlanan 2009/24 sayılı Genelge ile kot ve tekstilde silika kumlamayı ulusal düzeyde yasaklayan erken ülkelerden biri oldu ve 2011'de 6111 sayılı Kanun ile 2022 sayılı Kanun Geçici Madde 2 kapsamında (yüzde 15 ve üzeri çalışma gücü kaybı ve 3 aylık başvuru koşuluyla) sigortasız hastalara da aylık bağlanması sağlandı.",
+    "ozet": "Meslek hastalıkları tarihi, 1930'ların ABD Hawk's Nest tünel faciasından günümüze dek ağır toz ve kimyasal maruziyetinin yoksul ve güvencesiz işçiler üzerinde nasıl görünmez kılındığını gösterir. Türkiye'de 2000'li yıllarda küresel moda endüstrisi için merdiven altı, havalandırmasız ve kayıt dışı atölyelerde yüksek basınçlı silika kumuyla kot taşlama yapan genç erkek işçiler arasında hızlanmış (akselere) ve akut seyirli ölümcül silikozis salgını patlak verdi. Türk göğüs hastalıkları hekimlerinin (Dr. Metin Akgün ve ekibinin 2008 European Respiratory Journal çalışması; Prof. Dr. Zeki Kılıçaslan ve TTB) bilimsel belgelemeleri ile Kot Kumlama İşçileri Dayanışma Komitesi'nin ortak mücadelesi sonucu Türkiye, 27 Mart 2009'da yayımlanan 2009/24 sayılı Genelge ile kot ve tekstilde silika kumlamayı ulusal düzeyde yasaklayan erken ülkelerden biri oldu ve 2011'de 6111 sayılı Kanun ile 2022 sayılı Kanun Geçici Madde 2 kapsamında (meslekte kazanma gücünün en az yüzde 15 kaybı ve 3 ay içinde başvuru koşuluyla) sigortasız hastalara da aylık bağlanması sağlandı.",
     "iktidar_faili_ve_mekanizma": "Hızlı moda tedarik zincirlerinin alt işverenlik ve kayıt dışı atölye düzeni; iş sağlığı denetimi eksikliği nedeniyle ölümcül silika maruziyetinin sigortasız ve yoksul genç işçilere yüklenmesi.",
     "silinen_isimler": [
       "Sigortasız ve merdiven altı atölyelerde çalıştıkları için yıllarca resmi meslek hastalığı istatistiklerine girmeyen genç kot işçileri",
@@ -1877,7 +1970,7 @@
       },
       {
         "tur": "Mevzuat / Tutanak",
-        "referans": "T.C. Sağlık Bakanlığı 27.03.2009 tarihli ve 2009/24 sayılı Kot Kumlama Yasağı Genelgesi (Sayı: B100TSH0100006-140-01 / 9805)",
+        "referans": "T.C. Sağlık Bakanlığı Temel Sağlık Hizmetleri Genel Müdürlüğü'nün 27.03.2009 tarihli ve 2009/24 sayılı Kot Kumlama Yasağı Genelgesi (Sayı: B100TSH0100006-140-01 / 9805)",
         "kanit_notu": "Tekstil işyerlerinde silika kumuyla kot taşlamayı ulusal düzeyde yasaklayan öncü düzenleme olan 27.03.2009 tarihli 2009/24 sayılı imzalı Bakanlık genelgesinin resmî suretini (Yönergeler ve Genelgeler Kitabı, s. 473) belgeler.",
         "url": "https://dosyasb.saglik.gov.tr/Eklenti/48333/0/kot-kum-genelgesipdf.pdf",
         "url_etiketi": "T.C. Sağlık Bakanlığı Resmî PDF (2009/24)"
@@ -1886,12 +1979,12 @@
         "tur": "Mevzuat / Tutanak",
         "referans": "6111 Sayılı Kanun (25.02.2011, RG 27857 Mük.) ile 2022 Sayılı Kanuna Eklenen Geçici Madde 2",
         "kanit_notu": "Sosyal güvencesi bulunmayan silikozis hastalarına maluliyet aylığı ve sağlık hizmeti hakkı tanıyan 25.02.2011 tarihli 6111 sayılı Kanun hükmünü doğrular.",
-        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2022&MevzuatTur=1&MevzuatTertip=5",
-        "url_etiketi": "Resmî Mevzuat (2022 s. K. Geç. Md. 2)"
+        "url": "https://www.resmigazete.gov.tr/eskiler/2011/02/20110225M1-1.htm",
+        "url_etiketi": "Resmî Gazete (6111 Sayılı Kanun)"
       },
       {
         "tur": "Akademik Kitap",
-        "referans": "David Rosner & Gerald Markowitz, Deadly Dust: Silicosis and the Politics of Occupational Disease in Twentieth-Century America (Princeton University Press, 1991)",
+        "referans": "David Rosner & Gerald Markowitz, Deadly Dust: Silicosis and the Politics of Occupational Disease in Twentieth-Century America (Ann Arbor: University of Michigan Press, 2006; ilk baskı Princeton University Press, 1991)",
         "kanit_notu": "Silikozisin küresel işçi sağlığı tarihi içindeki 20. yüzyıl endüstriyel gizleme örüntüleriyle karşılaştırmasını kurar.",
         "url": "https://doi.org/10.3998/mpub.124394",
         "url_etiketi": "DOI"
@@ -1910,7 +2003,7 @@
       "Irkçılık ve Sömürgecilik",
       "Sınıf Ayrımı ve Yoksulluk"
     ],
-    "ozet": "Doğumun hastaneleştiği 1847 Viyana Genel Hastanesi'nde Ignaz Semmelweis, hekimlerin çalıştığı birinci klinikte lohusa hummasına bağlı anne ölüm oranının (Irvine Loudon 2013 çalışması / 1840–1846 dönemi ortalamasına göre 1.000 doğumda 98,4), ebelerin çalıştığı ikinci kliniğin (1.000 doğumda 36,2) yaklaşık üç katı olduğunu gözlemledi; Mayıs 1847'de kireç klorürle el temizliğini başlattıktan sonra ölüm oranının belirgin biçimde düşmesi el yoluyla bulaşan enfeksiyonlara dair güçlü bir klinik kanıt oluşturduysa da tıp otoritesi tarafından dışlandı. İki yüzyıl sonra bile kadınların doğum sırasında ve sonrasında acı ve belirti bildirimlerinin küçümsenmesi sürmektedir. DSÖ 2014 bildirgesi doğum bakımındaki saygısızlığı küresel bir insan hakları sorunu ilan etti; 2019 CDC MMWR raporu ise ABD'de siyah ve yerli kadınların gebeliğe bağlı ölüm oranlarının beyaz kadınlardan 3,2 ve 2,3 kat yüksek olduğunu belgeledi (Dr. Shalon Irving'in 2017'deki önlenebilir ölümü bu eşitsizliğin sembolü oldu).",
+    "ozet": "Doğumun hastaneleştiği 1847 Viyana Genel Hastanesi'nde Ignaz Semmelweis, hekimlerin çalıştığı birinci klinikte lohusa hummasına bağlı anne ölüm oranının (Irvine Loudon 2013 çalışması / 1840–1846 dönemi ortalamasına göre 1.000 doğumda 98,4), ebelerin çalıştığı ikinci kliniğin (1.000 doğumda 36,2) yaklaşık üç katı olduğunu gözlemledi; Mayıs 1847'de kireç klorürle el temizliğini başlattıktan sonra ölüm oranının belirgin biçimde düşmesi el yoluyla bulaşan enfeksiyonlara dair güçlü bir klinik kanıt oluşturduysa da tıp otoritesi tarafından dışlandı. Yaklaşık 180 yıl sonra bile kadınların doğum sırasında ve sonrasında acı ve belirti bildirimlerinin küçümsenmesi sürmektedir. DSÖ 2014 bildirgesi doğum bakımındaki saygısızlığı küresel bir insan hakları sorunu ilan etti; 2019 CDC MMWR raporu ise ABD'de siyah ve yerli kadınların gebeliğe bağlı ölüm oranlarının beyaz kadınlardan 3,2 ve 2,3 kat yüksek olduğunu belgeledi (Dr. Shalon Irving'in 2017'deki önlenebilir ölümü bu eşitsizliğin sembolü oldu).",
     "iktidar_faili_ve_mekanizma": "Kurumsal doğum kliniklerinde hiyerarşik hekim-hasta iletişimi, rızasız müdahaleler ve siyah, yerli veya yoksul kadınların doğum sonrası uyarı belirtilerini 'abartı' olarak geçiştiren klinik önyargılar.",
     "silinen_isimler": [
       "1847 Viyana Genel Hastanesi Birinci Kliniği'nde önlenebilir lohusa hummasıyla ölen yoksul anneler",
@@ -1974,7 +2067,7 @@
     "direnis_ve_karsi_bellek": "1993 NIH Yasası ve 2022 ABD FDORA (Klinik Araştırma Çeşitlilik Planları) düzenlemesi; akademik derneklerin 2021'de eGFR'den, 2023'te spirometreden ırk katsayısını kaldırması; NIH 'All of Us' gibi kapsayıcı biyobanka girişimleri.",
     "bugunku_izi": "Kadınların ve farklı genetik nüfusların klinik araştırmalarda güvenli ve eşit biçimde temsil edilmesi gerektiğini gösteren bilimsel temel oluşturur.",
     "kanit_seviyesi": "Hakemli Güncel Bilimsel Makale",
-    "belirsizlik_ve_sinir": "Son on yılda düzenleyici otoriteler, akademi ve ilaç geliştiriciler kadın ve azınlık temsilini artırmak için somut kılavuzlar yayımlamıştır; ancak geçmiş on yıllarda onaylanmış ilaçların ve veri setlerinin yarattığı tarihsel açık kademeli olarak kapanmaktadır.",
+    "belirsizlik_ve_sinir": "Son on yılda düzenleyici otoriteler, akademi ve ilaç geliştiriciler kadın ve azınlık temsilini artırmak için somut kılavuzlar yayımlamıştır; ancak geçmiş on yıllarda onaylanmış ilaçların ve veri setlerinin yarattığı tarihsel açık kademeli olarak kapanmaktadır. FDA taslak kılavuzu Ocak 2025'te sitesinden kaldırdı, Şubat 2025'te mahkeme kararıyla geri yükledi; nihai kılavuz için yasal süre Haziran 2025'te doldu.",
     "kaynaklar": [
       {
         "tur": "Hakemli Makale",
@@ -2095,7 +2188,7 @@
     "arastirma_notu_adsizlik": "Katılımcı gizliliği etik bir zorunluluktur; ancak sosyoekonomik verilerin şeffaf raporlanmaması ekonomik kırılganlık örüntülerini görünmez kılabilir.",
     "direnis_ve_karsi_bellek": "1996 ICH-GCP standartları, 2018 AB destekli TRUST Kodu, Helsinki Bildirgesi Madde 34 (deney sonrası erişim) ve hasta örgütlerinin araştırma protokollerinin tasarımına doğrudan ortak edilmesi; DSÖ ve MSF'nin çatışma bölgelerindeki sağlık ihlallerini düzenli izlemesi.",
     "bugunku_izi": "Klinik araştırmaları reddetmek değil; dünya genelinde eşit etik denetim, yerel kapasite güçlendirme, deney sonrası erişim ve kapsayıcı katılım standartlarını tüm paydaşlarla güvenceye almak.",
-    "kanit_seviyesi": "Söylenti vs. Arşiv İncelemesi",
+    "kanit_seviyesi": "Hakemli Güncel Bilimsel Makale",
     "belirsizlik_ve_sinir": "Popüler söylemdeki 'en tehlikeli ilk deneylerin aktif savaş bölgelerinde gizlice yapıldığı' iddiası bilimsel veri geçerliliği ve regülasyon pratikleri bakımından doğrulanmamaktadır. 1996 Kano menenjit vakasında ise hukuki sorumluluk kabul edilmeksizin 2009'da tazminat uzlaşmasına varılmıştır.",
     "kaynaklar": [
       {
@@ -2151,11 +2244,32 @@
         "url_etiketi": "PubMed"
       },
       {
-        "tur": "Birincil Arşiv",
-        "referans": "Global Forum for Health Research, The 10/90 Report (1999); Medicines Patent Pool & DNDi Impact Reports; WTO TRIPS Policy Debates (2020-2022)",
-        "kanit_notu": "10/90 Araştırma Açığı raporunu, patent havuzu modellerini ve COVID-19 aşı patent tartışmalarındaki birincil politika metinlerini sunar.",
+        "tur": "Kurumsal Rapor",
+        "referans": "Global Forum for Health Research, The 10/90 Report on Health Research 2000 (Geneva, 2000)",
+        "kanit_notu": "Küresel sağlık Ar-Ge harcamalarının %10'undan azının küresel hastalık yükünün %90'ına ayrıldığını ortaya koyan kurumsal rapor (Wellcome Collection).",
+        "url": "https://wellcomecollection.org/works/k35kwubf",
+        "url_etiketi": "Wellcome Collection"
+      },
+      {
+        "tur": "Uluslararası Bildirge / Mevzuat",
+        "referans": "World Trade Organization (WTO), Doha Declaration on the TRIPS Agreement and Public Health (WT/MIN(01)/DEC/2, 2001)",
+        "kanit_notu": "TRIPS fikrî mülkiyet kurallarının halk sağlığını koruma ve ilaca erişim esnekliğini dışlayamayacağını teyit eden bakanlar bildirgesi.",
         "url": "https://www.wto.org/english/thewto_e/minist_e/min01_e/mindecl_trips_e.htm",
-        "url_etiketi": "DTÖ / DNDi Arşivi"
+        "url_etiketi": "DTÖ"
+      },
+      {
+        "tur": "Kurumsal Rapor",
+        "referans": "Medicines Patent Pool (MPP), Progress & Impact Reports",
+        "kanit_notu": "Gönüllü lisans havuzları aracılığıyla HIV, viral hepatit ve temel ilaçlarda jenerik erişim sonuçlarını belgeler.",
+        "url": "https://medicinespatentpool.org/progress-achievements/impact",
+        "url_etiketi": "MPP Etki Raporu"
+      },
+      {
+        "tur": "Kurumsal Rapor",
+        "referans": "Drugs for Neglected Diseases initiative (DNDi), Annual & Medical Impact Reports",
+        "kanit_notu": "İhmal edilen hastalıklar için kamu-STK ortaklıklı kâr amacı gütmeyen yeni tedavi geliştirme verilerini sunar.",
+        "url": "https://dndi.org/about/annual-reports/",
+        "url_etiketi": "DNDi Yıllık Raporlar"
       }
     ]
   },
@@ -2182,7 +2296,7 @@
     "direnis_ve_karsi_bellek": "Uluslararası nadir hastalık hasta örgütlerinin yenidoğan taramalarının yaygınlaştırılması, kamu fonlu keşiflere 'erişilebilir fiyat' şartı eklenmesi, fiyat şeffaflığı ve ülkeler arası ortak satın alma (joint procurement) mekanizmaları için yürüttüğü savunuculuk.",
     "bugunku_izi": "Yüksek riskli biyomedikal inovasyonu finanse etme zorunluluğu ile orta gelirli ülkelerin (Türkiye dahil) kamu sağlık bütçelerinin sürdürülebilirliği arasında şeffaf, kamusal çıkarı gözeten yeni fiyatlama ve erişim sözleşmeleri kurmak.",
     "kanit_seviyesi": "Hakemli Güncel Bilimsel Makale",
-    "belirsizlik_ve_sinir": "Yetim ilaç geliştirme süreçlerinde klinik başarısızlık riski ve geç aşama geliştirme maliyetleri gerçektir; bu nedenle buradaki eleştiri inovasyonun kendisine değil, kamu/vakıf destekli temel araştırmaların münhasırlık döneminde şeffaf olmayan yüksek fiyatlamaya dönüşmesine ve kamu bütçeleri üzerindeki erişim baskısına yöneliktir.",
+    "belirsizlik_ve_sinir": "Yetim ilaç geliştirme süreçlerinde klinik başarısızlık riski ve geç aşama geliştirme maliyetleri gerçektir; bu nedenle buradaki eleştiri inovasyonun kendisine değil, kamu/vakıf destekli temel araştırmaların münhasırlık döneminde şeffaf olmayan yüksek fiyatlamaya dönüşmesine ve kamu bütçeleri üzerindeki erişim baskısına yöneliktir. AB'nin 141/2000 sayılı yetim ilaç tüzüğü, 3 Aralık 2026'da AB Resmî Gazetesi'nde yayımlanan ve 23 Aralık 2026'da yürürlüğe giren ilaç mevzuatı paketiyle (Tüzük (AB) 2026/2648 ve Direktif (AB) 2026/2649) yürürlükten kaldırılmaktadır; yeni kurallar iki yıllık geçiş süresinin ardından uygulanacaktır.",
     "kaynaklar": [
       {
         "tur": "Hakemli Makale",
@@ -2193,17 +2307,31 @@
       },
       {
         "tur": "Hakemli Makale",
-        "referans": "E. G. Cleary et al., 'Contribution of NIH funding to new drug approvals 2010-2016', PNAS, 115(10), 2018; R. K. Nayak, J. Avorn & A. S. Kesselheim, BMJ, 367, 2019, l5766",
-        "kanit_notu": "Yeni onaylanan ilaçların kritik erken keşif aşamalarının büyük bölümünün kamu (NIH) fonlarıyla yürütüldüğünü analiz eder.",
+        "referans": "Ekaterina G. Cleary, Jennifer M. Beierlein, Navleen S. Khanuja, Laura M. McNamee & Fred D. Ledley, 'Contribution of NIH funding to new drug approvals 2010–2016', PNAS, 115(10), 2018, 2329–2334",
+        "kanit_notu": "2010–2016 döneminde FDA onaylı yeni ilaçların her biriyle bağlantılı kamu NIH araştırma fonlamasını belgeler.",
         "url": "https://doi.org/10.1073/pnas.1715368115",
-        "url_etiketi": "DOI (PNAS / BMJ)"
+        "url_etiketi": "DOI (PNAS 2018)"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Rahul K. Nayak, Jerry Avorn & Aaron S. Kesselheim, 'Public sector financial support for late stage discovery of new drugs in the United States: cohort study', BMJ, 367, 2019, l5766 (PMID: 31645328)",
+        "kanit_notu": "Yeni ilaç keşfinin geç evrelerindeki kamu sektörü finansman payını ve kamusal katkıyı analiz eder.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31645328/",
+        "url_etiketi": "PubMed (PMID: 31645328)"
       },
       {
         "tur": "Mevzuat / Tutanak",
-        "referans": "European Parliament & Council Regulation (EC) No 141/2000 on orphan medicinal products (EUR-Lex)",
-        "kanit_notu": "AB'de yetim ilaç tanımlaması ve 10 yıllık pazar münhasırlığı çerçevesini kuran birincil tüzük metnidir.",
+        "referans": "European Parliament & Council Regulation (EC) No 141/2000 on orphan medicinal products (EUR-Lex) (Tüzük (AB) 2026/2648 ile yürürlükten kaldırılmaktadır)",
+        "kanit_notu": "Avrupa Birliği'nde nadir hastalık ilaçlarına verilen 10 yıllık pazar münhasırlığının tarihî yasal çerçevesini verir.",
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32000R0141",
-        "url_etiketi": "EUR-Lex (EC 141/2000)"
+        "url_etiketi": "EUR-Lex (141/2000)"
+      },
+      {
+        "tur": "Mevzuat / Tutanak",
+        "referans": "Regulation (EU) 2026/2648 & Directive (EU) 2026/2649 (EU Pharma Package, AB Resmî Gazetesi 03.12.2026; yürürlük 23.12.2026)",
+        "kanit_notu": "141/2000 sayılı Yetim İlaç Tüzüğü'nü yürüten AB ilaç mevzuatı reformunu ve iki yıllık geçiş takvimini belgeler (Aralık 2026 itibarıyla).",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2648",
+        "url_etiketi": "EUR-Lex (2026/2648)"
       }
     ]
   }

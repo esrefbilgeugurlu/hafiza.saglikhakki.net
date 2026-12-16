@@ -21,8 +21,8 @@
   {
     "id": "bursa-seriyye-1524",
     "baslik": "Bursa Sharia Court Surgical Consent Deed (Rıza-nâme)",
-    "tarih": "August 24, 1524 (26 Dhu al-Qi'dah 930 AH)",
-    "arsiv_kunyesi": "Bursa Sharia Court Register No. A-40, Folio 221a (given as '26 Dhu al-Qi'dah 933 / Aug 24, 1524' in Şaylıgil & Özden 2014)",
+    "tarih": "26 Dhu al-Qi'dah 933 AH (24 August 1527; given as 1524 in the source article)",
+    "arsiv_kunyesi": "Bursa Sharia Court Register No. A-40, Folio 221a (cited in Şaylıgil & Özden 2014 as '26 Zilkade 933 / 24 August 1524')",
     "belge_turu": "Court Register / Written Consent Deed",
     "ozgun_hukum_veya_ozet": "Recorded before the qadi and named witnesses between patient and surgeon, stating that the patient voluntarily consented to the surgical procedure and waived litigation should complications or death occur despite standard care.",
     "destekledigi_iddia": "Shows a notarized 16th-century Ottoman surgical consent and liability-waiver deed in Bursa court records (noting the source paper's Hijri/Gregorian date mismatch; PMID: 25827701).",
@@ -31,7 +31,7 @@
     "bagli_vaka_id": "osmanli-cerrahi-riza-senetleri-1524",
     "faksimile": {
       "src": "/archive-media/facsimiles/bursa-seriyye-1524-fig1.jpg",
-      "alt": "Bursa Şer'iyye Sicilleri Register A-40, Folio 221a (August 24, 1524): surgical consent deed between Dimitri bin Nikola and Surgeon Seydî Ali (Şaylıgil & Özden, 2014, Fig. 1)",
+      "alt": "Bursa Sharia Court Register No. A-40, Folio 221a (26 Dhu al-Qi'dah 933 / 24 August 1527; given as 1524 in source): consent deed (rıza-nâme) between Dimitri bin Nikola and surgeon Seydî Ali (Şaylıgil & Özden, 2014, Fig. 1)",
       "sayfa_etiketi": "Bursa Sharia Court Register A-40 · Folio 221a (PMC6074556 Fig. 1)",
       "kaynak": "Şaylıgil & Özden (Annals of Saudi Medicine, 2014)",
       "lisans": "CC BY-NC-ND 4.0 · Şaylıgil & Özden, 2014, PMC6074556"
@@ -60,7 +60,7 @@
     "id": "osmanli-asi-nizamnameleri-1885-1894",
     "baslik": "Ottoman Smallpox Vaccination Regulations (1885 & 1894)",
     "tarih": "May 30, 1885 & July 21, 1894",
-    "arsiv_kunyesi": "Düstur First Series (Vols. 5 & 6) / Ottoman State Archives (BOA) İ.DH. & İ.MMS.",
+    "arsiv_kunyesi": "Düstur First Series (Vols. 5 & 6)",
     "belge_turu": "Public Health Statute",
     "ozgun_hukum_veya_ozet": "While the May 30, 1885 regulation comprised 9 initial articles establishing compulsory infant vaccination and free distribution, the comprehensive July 21, 1894 revision expanded the framework to 25 articles governing school-entry certificates, travel controls, exemptions, and revaccination inspection.",
     "destekledigi_iddia": "Documents the legislative progression from the narrower 9-article 1885 text to the comprehensive 25-article 1894 Ottoman smallpox immunization code.",
@@ -98,12 +98,12 @@
     "id": "tbmm-seydibesir-1921",
     "baslik": "TBMM Parliamentary Debates on Repatriated POWs & Sidi Bishr",
     "tarih": "May 28, 1921",
-    "arsiv_kunyesi": "TBMM Zabıt Ceridesi (Parliamentary Proceedings), Term I, Year 2, Vol. 10, Session 37, pp. 328–331 (esp. p. 329)",
+    "arsiv_kunyesi": "TBMM Proceedings (Zabıt Ceridesi), Term I, Vol. 10, Session 37 (28 May 1337 / 1921), pp. 328–329 ('Malta mevkuflarına dair takrir', motion on detainees in Malta)",
     "belge_turu": "Parliamentary Transcript",
     "ozgun_hukum_veya_ozet": "The May 28, 1921 parliamentary motion by Mehmed Şeref Bey and colleagues brought the allegation of deliberate cresol blinding of ~15,000 Ottoman POWs in Egypt before the Grand National Assembly, demanding prosecution of implicated British medical officers (trachoma is not mentioned in the transcript).",
     "destekledigi_iddia": "Documents the primary 1921 parliamentary origin of the Seydibeşir allegation; medical explanations of camp vision loss derive separately from historian Yücel Yanıkdağ (2013).",
     "acik_erisim_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d01/c010/tbmm01010037.pdf",
-    "acik_erisim_etiketi": "TBMM Proceedings Official PDF (pp. 328–330)",
+    "acik_erisim_etiketi": "TBMM Official Proceedings PDF (pp. 328–329)",
     "bagli_vaka_id": "osmanli-savas-esirleri-seydibesir-1914",
     "faksimile": {
       "src": "/archive-media/facsimiles/tbmm-seydibesir-1921-p329.jpg",
@@ -121,15 +121,15 @@
     "belge_turu": "National Research Ethics Regulation",
     "ozgun_hukum_veya_ozet": "Its 14 articles distinguished innovative therapy (neuartige Heilbehandlung) from scientific experimentation (wissenschaftlicher Versuch), requiring prior animal studies, prohibiting trials on dying subjects, barring exploitation of economic hardship, and restricting trials in children.",
     "destekledigi_iddia": "Proves that Weimar Germany enacted detailed nationwide clinical research safeguards after the 1930 Lübeck disaster—yet written rules proved powerless once democratic accountability collapsed (PMC9998572 / PMID: 8973233).",
-    "acik_erisim_url": "https://dg-pflegewissenschaft.de/wp-content/uploads/2017/05/ForschungsrichtlinienReichsinnenministeriums.pdf",
-    "acik_erisim_etiketi": "German 14-Article Full-Text PDF (DG-Pflegewissenschaft)",
+    "acik_erisim_url": "https://kpbc.umk.pl/Content/264176/EOD_OPEN_056_08_nr_09.pdf",
+    "acik_erisim_etiketi": "Zeitschrift für ärztliche Fortbildung (1931, PDF)",
     "bagli_vaka_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930",
     "faksimile": {
-      "src": "/archive-media/facsimiles/reich-richtlinien-1931.jpg",
-      "alt": "1931 German Reich Guidelines on Human Experimentation (Richtlinien für neuartige Heilbehandlung und für die Vornahme wissenschaftlicher Versuche am Menschen), Articles 1–2 archival copy",
-      "sayfa_etiketi": "1931 Archival Copy · Staatsarchiv Freiburg",
-      "kaynak": "Reproduced in Moll & Krischel, Die Urologie, 2023, Fig. 6, PMC9998572",
-      "lisans": "CC BY 4.0"
+      "src": "/archive-media/facsimiles/reich-richtlinien-1931-zaf-p300.jpg",
+      "alt": "Zeitschrift für ärztliche Fortbildung (Vol. 28, No. 9, 1 May 1931), p. 300: Richtlinien für neuartige Heilbehandlung und für die Vornahme wissenschaftlicher Versuche am Menschen",
+      "sayfa_etiketi": "Zeitschrift für ärztliche Fortbildung · 1 May 1931 · p. 300 (Articles 1–8)",
+      "kaynak": "Zeitschrift für ärztliche Fortbildung, 1 May 1931, p. 300 · Kujawsko-Pomorska Biblioteka Cyfrowa · official text (public domain)",
+      "lisans": "Public Domain"
     }
   },
   {
@@ -193,38 +193,111 @@
     "id": "kot-kumlama-genelgesi-2009",
     "baslik": "Denim Sandblasting Ban Circular (2009/24) & Law No. 6111 Relief",
     "tarih": "March 27, 2009 & February 25, 2011",
-    "arsiv_kunyesi": "Turkish Ministry of Health Circular 2009/24 (Ref. B100TSH0100006-140-01, Mar 27, 2009 / 9805; Compendium p. 473); Law No. 6111 Provisional Art. 2 (RG 27857 Mük.)",
+    "arsiv_kunyesi": "Turkish Ministry of Health, General Directorate of Primary Health Care Services, Circular 2009/24 (Ref. B100TSH0100006-140-01, Mar 27, 2009 / 9805; Compendium p. 473); Law No. 6111 Art. 67 (Official Gazette No. 27857, duplicate issue)",
     "belge_turu": "Occupational Health Ban & Social Security Statute",
-    "ozgun_hukum_veya_ozet": "Circular 2009/24 banned silica sandblasting for garment bleaching in workshops across Turkey, while Law No. 6111 (2011) extended social disability pensions under Law No. 2022 to uninsured workers who developed fatal occupational silicosis in informal workshops.",
+    "ozgun_hukum_veya_ozet": "Circular 2009/24 banned silica sandblasting for garment bleaching in workshops across Turkey, while Law No. 6111 (2011) granted monthly pensions under Law No. 2022 to silicosis patients who were outside social security coverage and received no other income or pension, subject to at least 15% loss of occupational earning capacity and an application within three months.",
     "destekledigi_iddia": "Proves that clinical documentation by pulmonologists and worker solidarity directly translated into an industrial ban and state compensation.",
-    "acik_erisim_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6111&MevzuatTur=1&MevzuatTertip=5",
-    "acik_erisim_etiketi": "Official Turkish Legislation Portal (Law No. 6111)",
+    "acik_erisim_url": "https://www.resmigazete.gov.tr/eskiler/2011/02/20110225M1-1.htm",
+    "acik_erisim_etiketi": "Official Gazette Archive (Law No. 6111)",
     "bagli_vaka_id": "silikozis-ve-kot-taslama-iscileri-2005",
     "faksimile": {
       "src": "/archive-media/facsimiles/kanun-6111-rg-27857-silikozis.jpg",
       "alt": "Official Gazette of Turkey No. 27857 (1st Repeating Issue), Feb 25, 2011: Law No. 6111 Article 67 adding Provisional Article 2 granting silicosis pensions",
-      "sayfa_etiketi": "Official Gazette No. 27857 (1st Rep.) · Feb 25, 2011 · Art. 67",
+      "sayfa_etiketi": "Official Gazette No. 27857 (duplicate issue) · 25 Feb 2011 · Art. 67 — text transcription (not a facsimile)",
       "kaynak": "Official Gazette of Turkey Archives",
-      "lisans": "Public Domain"
+      "lisans": "Public Domain",
+      "buton_etiketi": "Zoom Text"
     }
   },
   {
     "id": "who-saygili-dogum-2014",
     "baslik": "WHO Statement on Disrespect and Abuse During Facility Childbirth",
     "tarih": "September 2014",
-    "arsiv_kunyesi": "World Health Organization Document WHO/RHR/14.23",
+    "arsiv_kunyesi": "World Health Organization Document WHO/RHR/14.23 (© World Health Organization 2014 · All rights reserved)",
     "belge_turu": "International Public Health Policy",
     "ozgun_hukum_veya_ozet": "Classifies physical or verbal mistreatment, non-consensual obstetric procedures, discriminatory neglect, and breaches of privacy during childbirth as human rights violations, calling on health systems globally to implement respectful maternity care accountability.",
     "destekledigi_iddia": "Confirms that obstetric violence is recognized in international public-health policy as a measurable structural rights violation rather than isolated bedside friction.",
     "acik_erisim_url": "https://iris.who.int/handle/10665/134588",
     "acik_erisim_etiketi": "WHO IRIS Official Document Record",
-    "bagli_vaka_id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014",
+    "bagli_vaka_id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014"
+  },
+  {
+    "id": "boa-piliyoti-1896",
+    "baslik": "Imperial order permitting İrini Ana Piliyoti to practice medicine",
+    "tarih": "28 May 1896 (15 Dhu al-Hijjah 1313 / 16 May 1312 Rumi)",
+    "arsiv_kunyesi": "BOA, İ..HUS. 47/26",
+    "belge_turu": "Imperial order (Yıldız Palace Chief Secretariat)",
+    "ozgun_hukum_veya_ozet": "States that İrini Ana Piliyoti—an Ottoman subject of the Greek Orthodox community holding a diploma from the Paris medical school—was permitted to practice medicine in the Ottoman lands at the request of the Greek Orthodox Patriarchate and \"in accordance with the established rule\".",
+    "destekledigi_iddia": "Shows that the 1896 permit was not an exceptional favor but an official license based on a pre-existing rule.",
+    "acik_erisim_url": "https://www.devletarsivleri.gov.tr/",
+    "acik_erisim_etiketi": "Presidency of State Archives of the Republic of Türkiye (BOA)",
+    "bagli_vaka_id": "dr-safiye-ali-direnis-1923",
     "faksimile": {
-      "src": "/archive-media/facsimiles/who-rhr-14-23-p1.jpg",
-      "alt": "World Health Organization statement WHO/RHR/14.23 page 1 on the prevention and elimination of disrespect and abuse during facility-based childbirth",
-      "sayfa_etiketi": "WHO/RHR/14.23 · Official Statement Page 1",
-      "kaynak": "World Health Organization IRIS",
-      "lisans": "CC BY-NC-SA 3.0 IGO"
+      "src": "/archive-media/facsimiles/boa_I-HUS-47-26_s1_web.jpg",
+      "alt": "BOA İ..HUS. 47/26: Imperial order of 28 May 1896 permitting İrini Ana Piliyoti to practice medicine",
+      "sayfa_etiketi": "BOA, İ..HUS. 47/26 · 15 Zilhicce 1313",
+      "kaynak": "Presidency of State Archives of the Republic of Türkiye, Ottoman Archives (BOA)",
+      "lisans": "Presidency of State Archives of the Republic of Türkiye, Ottoman Archives, İ..HUS. 47/26 · Non-commercial use with attribution (Regulation on the Use of Archives, Art. 12); apply to the Presidency for reuse."
+    }
+  },
+  {
+    "id": "boa-karantina-nizamname-1840",
+    "baslik": "Adoption of the 1840 quarantine regulation and the decision to print it",
+    "tarih": "22 June 1840 (21 Rabi al-Akhir 1256 AH)",
+    "arsiv_kunyesi": "BOA, İ..MSM. 90/2577",
+    "belge_turu": "Council report",
+    "ozgun_hukum_veya_ozet": "Records the adoption of the regulation negotiated in the Quarantine Council with some foreign embassy officials, the decision to print 1,000 Turkish and 500 French copies for coastal quarantine officers and embassies, and the council's staff and salaries.",
+    "destekledigi_iddia": "Documents that the 1840 Quarantine Regulation was negotiated with foreign embassy officials and ordered printed in Turkish and French.",
+    "acik_erisim_url": "https://www.devletarsivleri.gov.tr/",
+    "acik_erisim_etiketi": "Presidency of State Archives of the Republic of Türkiye (BOA)",
+    "bagli_vaka_id": "osmanli-karantina-ve-tahaffuzhaneler-1838",
+    "review_note": "REVIEW-AFTER-EXPERT",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/boa_I-MSM-90-2577_s1_web.jpg",
+      "alt": "BOA İ..MSM. 90/2577: Quarantine Council report of 22 June 1840",
+      "sayfa_etiketi": "BOA, İ..MSM. 90/2577 · 21 Rebiülahir 1256",
+      "kaynak": "Presidency of State Archives of the Republic of Türkiye, Ottoman Archives (BOA)",
+      "lisans": "Presidency of State Archives of the Republic of Türkiye, Ottoman Archives, İ..MSM. 90/2577 · Non-commercial use with attribution (Regulation on the Use of Archives, Art. 12); apply to the Presidency for reuse."
+    }
+  },
+  {
+    "id": "boa-toptasi-nakil-1874",
+    "baslik": "Costs for the patients moved to Toptaşı",
+    "tarih": "5 February 1874 (17 Dhu al-Hijjah 1290 AH)",
+    "arsiv_kunyesi": "BOA, İ..DH. 679/47296",
+    "belge_turu": "Grand Vizier's memorandum and imperial order",
+    "ozgun_hukum_veya_ozet": "Orders that clothing and supplies for the patients and attendants moved to the Toptaşı barracks, because the Süleymaniye asylum was inadequate, be paid from the asylum's allocation.",
+    "destekledigi_iddia": "Provides the administrative and financial record for the 1873–1874 relocation from Süleymaniye Asylum to Toptaşı barracks.",
+    "acik_erisim_url": "https://www.devletarsivleri.gov.tr/",
+    "acik_erisim_etiketi": "Presidency of State Archives of the Republic of Türkiye (BOA)",
+    "bagli_vaka_id": "toptasi-bimarhanesi-1873",
+    "review_note": "REVIEW-AFTER-EXPERT",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/boa_I-DH-679-47296_s1_web.jpg",
+      "alt": "BOA İ..DH. 679/47296: Imperial order of 5 February 1874 on clothing and supply costs for patients moved to Toptaşı",
+      "sayfa_etiketi": "BOA, İ..DH. 679/47296 · 17 Zilhicce 1290",
+      "kaynak": "Presidency of State Archives of the Republic of Türkiye, Ottoman Archives (BOA)",
+      "lisans": "Presidency of State Archives of the Republic of Türkiye, Ottoman Archives, İ..DH. 679/47296 · Non-commercial use with attribution (Regulation on the Use of Archives, Art. 12); apply to the Presidency for reuse."
+    }
+  },
+  {
+    "id": "boa-karantina-fetva-1839",
+    "baslik": "Text justifying the quarantine rules under Islamic law by fatwa (1839–40)",
+    "tarih": "1255 / 1839–40",
+    "arsiv_kunyesi": "BOA, İ..MSM. 89/2547",
+    "belge_turu": "Quarantine drafting dossier and fatwa appendix",
+    "ozgun_hukum_veya_ozet": "Drafting dossier and fatwa arguments justifying the compatibility of quarantine procedures with Islamic jurisprudence during the 1839–1840 preparation of the regulation.",
+    "destekledigi_iddia": "Documents how sanitary quarantine measures were grounded within Ottoman legal and religious legitimacy.",
+    "acik_erisim_url": "https://www.devletarsivleri.gov.tr/",
+    "acik_erisim_etiketi": "Presidency of State Archives of the Republic of Türkiye (BOA)",
+    "bagli_vaka_id": "osmanli-karantina-ve-tahaffuzhaneler-1838",
+    "review_note": "REVIEW-AFTER-EXPERT",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/boa_I-MSM-89-2547_s15_web.jpg",
+      "alt": "BOA İ..MSM. 89/2547 (folio 15): Fatwa text justifying quarantine regulations under Islamic law (1839–40)",
+      "sayfa_etiketi": "BOA, İ..MSM. 89/2547 · Sıra 15 (1255 / 1839–40)",
+      "kaynak": "Presidency of State Archives of the Republic of Türkiye, Ottoman Archives (BOA)",
+      "lisans": "Presidency of State Archives of the Republic of Türkiye, Ottoman Archives, İ..MSM. 89/2547 · Non-commercial use with attribution (Regulation on the Use of Archives, Art. 12); apply to the Presidency for reuse."
     }
   }
 ]

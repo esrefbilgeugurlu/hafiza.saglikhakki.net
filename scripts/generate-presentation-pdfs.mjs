@@ -25,21 +25,29 @@ function imgDataUri(relPath) {
 function optimizedSlideImgDataUri(relPath) {
   const abs = path.join(ROOT, "public", relPath.replace(/^\//, ""));
   const ext = path.extname(abs).toLowerCase();
-  if (ext === ".svg" || ext === ".webp") return imgDataUri(relPath);
+  if (ext === ".svg") return imgDataUri(relPath);
   fs.mkdirSync(IMG_OPT_DIR, { recursive: true });
   const key = relPath.replace(/[^a-zA-Z0-9._-]/g, "_");
   const outJpg = path.join(IMG_OPT_DIR, `${key}.jpg`);
-  execFileSync("/usr/bin/sips", [
-    "-Z",
-    "1100",
-    "-s",
-    "format",
-    "jpeg",
-    "-s",
-    "formatOptions",
-    "74",
+  execFileSync("python3", [
+    "-c",
+    `
+from PIL import Image, ImageOps
+import sys
+src, dst = sys.argv[1], sys.argv[2]
+im = ImageOps.exif_transpose(Image.open(src))
+if im.mode in ("RGBA", "LA", "P"):
+    bg = Image.new("RGB", im.size, (245, 242, 235))
+    if im.mode == "P":
+        im = im.convert("RGBA")
+    bg.paste(im, mask=im.split()[-1] if im.mode in ("RGBA", "LA") else None)
+    im = bg
+else:
+    im = im.convert("RGB")
+im.thumbnail((920, 920), Image.Resampling.LANCZOS)
+im.save(dst, "JPEG", quality=62, optimize=True, progressive=True)
+`,
     abs,
-    "--out",
     outJpg,
   ]);
   const buf = fs.readFileSync(outJpg);

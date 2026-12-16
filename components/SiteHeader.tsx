@@ -153,7 +153,7 @@ export function SiteHeader({
                 : "border-[var(--border)] bg-[var(--surface)] text-[var(--ink-muted)] hover:border-[var(--navy)] hover:text-[var(--ink)]"
             }`}
           >
-            {locale === "tr" ? "Künye & Amaç" : "About & Colophon"}
+            {locale === "tr" ? "Künye & Gizlilik" : "Colophon & Privacy"}
           </Link>
 
           <Suspense

@@ -13,7 +13,7 @@
       "lubeck-bcg-ve-elixir-sulfanilamide-1930",
       "osmanli-ebelik-ve-frengi-denetimi"
     ],
-    "referans": "Prussian Minister of Religious, Educational and Medical Affairs Directive (Dec 29, 1900); J. Vollmann & R. Winau, 'Informed consent in human experimentation before the Nuremberg code', BMJ, 313(7070), 1996, 1445–1449 [makale s. 1445–1447] (PMID: 8973233)",
+    "referans": "Prussian Minister of Religious, Educational and Medical Affairs Directive (December 29, 1900); J. Vollmann & R. Winau, 'Informed consent in human experimentation before the Nuremberg code', BMJ, 313(7070), 1996, 1445–1449 [article pp. 1445–1447] (PMID: 8973233)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/8973233/",
     "url_etiketi": "PubMed"
   },
@@ -172,7 +172,7 @@
       "sovyet-cezalandirici-psikiyatrisi-1960",
       "itaatsizligin-tibbilesmesi-1851"
     ],
-    "referans": "World Psychiatric Association (WPA), Declaration of Hawaii (1977) & Madrid Declaration on Ethical Standards for Psychiatric Practice (1996); R. van Voren, Schizophrenia Bulletin, 36(1), 2010, 33–35 (PMID: 19892821)",
+    "referans": "World Psychiatric Association (WPA), Declaration of Hawaii (1977, PMID: 589089) & Madrid Declaration on Ethical Standards for Psychiatric Practice (1996); R. van Voren, Schizophrenia Bulletin, 36(1), 2010, 33–35 (PMID: 19892821)",
     "url": "https://www.globalhealthrights.org/instrument/madrid-declaration-on-ethical-standards-for-psychiatric-practice/",
     "url_etiketi": "WPA / Global Health Rights"
   },
@@ -222,11 +222,11 @@
     "kategori": "Legislation / Regulation",
     "tetikleyen_tarihsel_baglam": "Grassroots advocacy by rare-disease patients and family coalitions (such as NORD) confronting commercial neglect of small-market conditions.",
     "temel_kazanim": "Introduced tax credits, regulatory guidance, and market exclusivity (7 years in the U.S., 10 years in the EU), spurring hundreds of life-changing rare-disease therapies.",
-    "sinirlilik_ve_guncel_gerilim": "The 'orphan drug paradox': market exclusivity enabled multi-million-dollar pricing that strains public healthcare systems, while over 90% of rare diseases remain without approved treatments.",
+    "sinirlilik_ve_guncel_gerilim": "The 'orphan drug paradox': market exclusivity enabled multi-million-dollar pricing that strains public healthcare systems, while over 90% of rare diseases remain without approved treatments. The EU orphan medicines regulation (EC) No 141/2000 is being repealed by the pharmaceutical package published in the Official Journal of the EU on 3 December 2026 and entering into force on 23 December 2026 (Regulation (EU) 2026/2648 and Directive (EU) 2026/2649); the new rules apply after a two-year transition.",
     "bagli_vaka_idler": [
       "nadir-hastaliklar-yetim-ilac-paradoksu"
     ],
-    "referans": "U.S. Orphan Drug Act (Public Law 97-414, 1983); Regulation (EC) No 141/2000",
+    "referans": "U.S. Orphan Drug Act (Public Law 97-414, 1983); Regulation (EC) No 141/2000 (being repealed by Regulation (EU) 2026/2648)",
     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32000R0141",
     "url_etiketi": "EUR-Lex / US Act"
   },
@@ -459,5 +459,23 @@
     "referans": "C. Delgado et al. (NKF-ASN Task Force), AJKD/JASN (2021); N. R. Bhakta et al. (ATS Official Statement), AJRCCM (2023)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36973004/",
     "url_etiketi": "PubMed (ATS/NKF)"
+  },
+  {
+    "id": "elektronik-bilgilendirilmis-riza-yonetmeligi-2026",
+    "yil": 2026,
+    "donem_etiketi": "2026",
+    "belge_adi": "Regulation on Obtaining Informed Consent Electronically (Official Gazette, 27 October 2026, No. 33413)",
+    "kurum_veya_kaynak": "Republic of Türkiye Ministry of Health",
+    "kategori": "National Law / Patient Rights",
+    "tetikleyen_tarihsel_baglam": "The need to standardize identity-verified, secure, and accessible delivery and archival preservation of pre-intervention medical consent forms across healthcare facilities.",
+    "temel_kazanim": "Establishes procedures across primary, secondary, and tertiary healthcare facilities for delivering informed consent forms securely and accessibly before medical interventions—via e-Nabız or facility devices—and recording consent with data-integrity hashing and timestamps.",
+    "sinirlilik_ve_guncel_gerilim": "Ensuring that patients with limited digital access or minors/incapacitated patients lacking verified mobile authentication retain plain-language comprehension and pressure-free consent safeguards remains a key implementation test.",
+    "bagli_vaka_idler": [
+      "ilac-dozlari-genetik-ve-klinik-formuller",
+      "osmanli-cerrahi-riza-senetleri-1524"
+    ],
+    "referans": "Ministry of Health, 'Bilgilendirilmiş Rızanın Elektronik Ortamda Alınması Hakkında Yönetmelik' [Regulation on Obtaining Informed Consent Electronically], Official Gazette No. 33413, 27 October 2026",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261027-4.htm",
+    "url_etiketi": "Official Gazette (27 Oct 2026)"
   }
 ]

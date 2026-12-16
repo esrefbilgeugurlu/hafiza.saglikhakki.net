@@ -30,6 +30,7 @@ import { PrimaryDocFacsimileButton } from "./PrimaryDocFacsimileButton";
 import {
   classifySourceTier,
   formatMediaDateLabel,
+  formatMediaLicense,
   getBirincilBelgelerByVakaId,
   getCaseMedia,
   getOpenArchiveLinks,
@@ -298,7 +299,7 @@ export function CaseDrawer() {
                       media.source[locale],
                       locale
                     )}{" "}
-                    · {media.license}
+                    · {formatMediaLicense(media.license, locale)}
                   </span>
                 </div>
               </figcaption>

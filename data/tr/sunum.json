@@ -11,7 +11,7 @@
       "tema": "koyu",
       "vurgulu_metrikler": [
         "47 Belgeli Vaka (Antik Çağ–Günümüz)",
-        "26 Etik Eşik (1900–2023)",
+        "27 Etik Eşik (1900–2026)",
         "TR & EN Açık Erişim Arşivi"
       ],
       "maddeler": [
@@ -99,7 +99,7 @@
         },
         {
           "baslik": "Küresel & Yerel Bütünlük",
-          "aciklama": "Türkiye/Osmanlı belgeleri (1524–2014) uluslararası literatürle (Hammurabi'den 2020 algoritmalarına) ayrıştırılmadan, aynı etik ölçütlerle incelenir."
+          "aciklama": "Türkiye/Osmanlı belgeleri (1527–2014) uluslararası literatürle (Hammurabi'den 2020 algoritmalarına) ayrıştırılmadan, aynı etik ölçütlerle incelenir."
         }
       ],
       "alt_not": "Adil Tıp ancak iki eksenin — rızasız müdahale ile veri/erişim yoksunluğunun — birlikte görülmesiyle inşa edilebilir.",
@@ -149,7 +149,7 @@
       "tema": "acik",
       "vurgulu_metrikler": [
         "MÖ ~1750 Hammurabi",
-        "1524–1677 Osmanlı Rıza Senetleri",
+        "1527–1677 Osmanlı Rıza Senetleri",
         "1832 İngiltere Anatomi Yasası"
       ],
       "maddeler": [
@@ -159,7 +159,7 @@
         },
         {
           "baslik": "Osmanlı Şer'iyye Sicillerinde Rıza",
-          "aciklama": "1524–1677 tarihli Bursa ve Anadolu kadı sicillerindeki yazılı rıza senetleri (rıza-nâme), modern aydınlatılmış onamla özdeş olmasa da cerrahi sorumluluk ve yazılı rıza kaydının erken hukuki örneğidir."
+          "aciklama": "1527–1677 tarihli Bursa ve Anadolu kadı sicillerindeki yazılı rıza senetleri (rıza-nâme), modern aydınlatılmış onamla özdeş olmasa da cerrahi sorumluluk ve yazılı rıza kaydının erken hukuki örneğidir."
         },
         {
           "baslik": "1832 İngiltere Anatomi Yasası",
@@ -230,8 +230,8 @@
           "aciklama": "1838 karantina meclisleri (Urla, Sinop, El-Tor) ile 1885 (9 md.) ve 1894 (25 md.) çiçek aşısı nizamnameleri yerel halk sağlığı mevzuatını kurdu."
         },
         {
-          "baslik": "Erzurum 1915 Tifüs Etiği",
-          "aciklama": "Birinci Dünya Savaşı'nda tifüse karşı insan deneyi tartışmasında Dr. Tevfik Sağlam ve Dr. Reşat Rıza rızasız deneye direnen hekim etiğini belgeledi."
+          "baslik": "Erzurum 1915 Tifüs Aşısı Tartışması",
+          "aciklama": "Dr. Reşat Rıza'nın önerisiyle Dr. Tevfik Salim (Sağlam)'ın hazırladığı ısıtılmış kan aşısı ilk kez gönüllü dokuz subay ve hekime uygulandı; Dr. Hamdi Suat'ın ısıtılmamış kanla yaptığı rızasız denemeler ise Reşat Rıza'nın da yer aldığı 1919 soruşturma komisyonunda incelendi."
         },
         {
           "baslik": "Sıtma/Trahom Kampanyaları, 1933 Reformu ve 224 Sayılı Kanun",
@@ -265,12 +265,12 @@
       ],
       "maddeler": [
         {
-          "baslik": "Öncü Kadın Hekimler: Polidi, Kavalcıyan, Safiye Ali",
-          "aciklama": "İrini Anna Polidi (1896 izni) ve Dr. Zaruhi Kavalcıyan (1903) öncülüğünde gelişen mücadelede Dr. Safiye Ali 1923'te serbest çalışma ruhsatı aldı ve Süt Damlası'nın yöneticiliğini üstlendi."
+          "baslik": "Öncü Kadın Hekimler: Piliyoti, Kavalcıyan, Safiye Ali",
+          "aciklama": "İrini Ana Piliyoti (1896 izni) ve Dr. Zaruhi Kavalcıyan (1903) öncülüğünde gelişen mücadelede Dr. Safiye Ali 1923'te serbest çalışma ruhsatı aldı ve Süt Damlası'nın yöneticiliğini üstlendi."
         },
         {
           "baslik": "Türkan Saylan ve Cüzzam Mücadelesi",
-          "aciklama": "Hastaları tecrit ve damgalamadan arındıran Bakırköy Cüzzam Merkezi ve Cüzzamla Savaş Derneği modeli, toplum temelli rehabilitasyonu kanıtladı."
+          "aciklama": "Hastaları tecrit ve damgalamadan arındıran Sağlık Bakanlığı İstanbul Lepra Hastanesi (Bakırköy) ve Cüzzamla Savaş Derneği modeli, toplum temelli rehabilitasyonu kanıtladı."
         },
         {
           "baslik": "Çevre Şeffaflığı, Maden, Asbest ve Kot Taşlama Direnişleri",
@@ -420,10 +420,10 @@
         },
         {
           "baslik": "Obstetrik Saygısızlık ve Biyobanka Rızası",
-          "aciklama": "Semmelweis (1840–1846: 98,4 vs 36,2) klinik gözlemlerinden DSÖ 2014 doğumda saygı bildirgesine ve 2010 Havasupai DNA uzlaşmasına (Hart & Sobraske raporu) uzanan etik standartlar."
+          "aciklama": "Semmelweis (1840–1846: 98,4 vs 36,2) klinik gözlemlerinden DSÖ 2014 doğumda saygı bildirgesine ve 2010 Havasupai DNA uzlaşmasına (zemini: 2003 Hart & Sobraske inceleme raporu) uzanan etik standartlar."
         }
       ],
-      "alt_not": "1955 optimal-cinsiyet interseks cerrahi protokolü ve interseks olmayan David Reimer (1967) kırılması, rıza veremeyecek çocuklarda geri dönüşsüz müdahale yasağı mücadelesini büyüttü.",
+      "alt_not": "1955 optimal-cinsiyet interseks cerrahi protokolü ve interseks olmayan David Reimer vakası (1966 sünnet kazası, 1967 cinsiyet atama ameliyatı), rıza veremeyecek çocuklarda geri dönüşsüz müdahale yasağı mücadelesini büyüttü.",
       "gorsel": {
         "src": "/archive-media/plate-havasupai-biobank-dna.webp",
         "alt": "Havasupai genetik onam davası ve biyobanka rıza sınırlarını anlatan görsel"
@@ -529,8 +529,8 @@
           "aciklama": "1973/80 DSM reformu, 1976 Cihaz Yasası, 1977 Hawaii/1996 Madrid, 1978 Subpart C, 1979 Belmont, 1983 Yetim İlaç, 1993 NIH, 1995 ACHRE, 1996 ICH-GCP ve 1998 Türkiye Hasta Hakları Yönetmeliği."
         },
         {
-          "baslik": "2001–2023: Küresel Erişim ve Formül Reformu",
-          "aciklama": "2001 Doha, 2009 Kot Kumlama Yasağı, 2010 Guatemala Özrü, 2013 HeLa ve Asbest, 2014 DSÖ Saygılı Doğum, 2015 Malta, 2018 TRUST Kodu ve 2021–2023 Irk Katsayılarının Kaldırılması."
+          "baslik": "2001–2026: Küresel Erişim, Formül Reformu & Elektronik Rıza",
+          "aciklama": "2001 Doha, 2009 Kot Kumlama Yasağı, 2010 Guatemala Özrü, 2013 HeLa ve Asbest, 2014 DSÖ Saygılı Doğum, 2015 Malta, 2018 TRUST Kodu, 2021–2023 Irk Katsayılarının Kaldırılması ve 2026 Elektronik Rıza Yönetmeliği (RG 33413)."
         }
       ],
       "alt_not": "Her vaka dosyasının sonunda doğurduğu etik norm ve bugün kimin sorumluluk aldığı yer alır.",
@@ -605,7 +605,7 @@
         },
         {
           "baslik": "Hasta ve Gençler İçin 5 Onam Sorusu",
-          "aciklama": "1) Standart tedavi mi, araştırma mı? 2) Bilinen riskler, yan etkiler ve alternatifler neler? 3) Kişisel verilerim ve biyolojik örneklerim gelecekte başka amaçlarla kullanılacak mı? 4) Reddedersem veya çekilirsem mevcut bakımım etkilenir mi? 5) Bu bir araştırmaysa bağımsız etik kurul onayı var mı ve araştırmaya bağlı zararlar için hangi güvence veya tazmin mekanizması bulunuyor?"
+          "aciklama": "Nürnberg Kodu (Md. 9) ve Türkiye Hasta Hakları Yönetmeliği (Md. 25, 33) katılımcıya her aşamada vazgeçme hakkı tanır; Helsinki Bildirgesi vazgeçmenin hasta-hekim ilişkisini etkilememesini şart koşar."
         }
       ],
       "alt_not": "Yazdırılabilir 5 Soru Cep Kartına ve detaylı çözüm matrisine sitenin 'Adil Tıp & Haklar' bölümünden ulaşılabilir.",
@@ -629,7 +629,7 @@
       "maddeler": [
         {
           "baslik": "Araştırmada Çeşitlilik ve Hasta Katılımı",
-          "aciklama": "FDA FDORA (2022) çeşitlilik eylem planı yasal çerçevesi (Haziran 2024 kılavuzu taslak aşamasında), hasta danışma kurulları ve 'Mind the Gap' açık erişim atlasları daha kapsayıcı araştırma standartları kuruyor."
+          "aciklama": "FDA FDORA (2022) çeşitlilik eylem planı yasal çerçevesi (Haziran 2024 kılavuzu Aralık 2026 itibarıyla kesinleşmedi), hasta danışma kurulları ve 'Mind the Gap' açık erişim atlasları daha kapsayıcı araştırma standartları kuruyor."
         },
         {
           "baslik": "Sürdürülebilir Erişim ve Şeffaf Sözleşmeler",
@@ -686,7 +686,7 @@
       "alt_baslik": "Adı arşivlerde geri verilen tanıklara, etik itirazıyla tıbbı dönüştüren sağlık emekçilerine, araştırmacılara ve hak savunucularına saygıyla.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "47 Vaka · 151 Vaka Kaynağı + 26 Etik Eşik (177 Kayıt)",
+        "47 Vaka · 171 Vaka Kaynağı + 27 Etik Eşik (198 Kayıt)",
         "CC BY-NC-SA 4.0 Açık Erişim",
         "TR & EN Çift Dilli Sergi"
       ],

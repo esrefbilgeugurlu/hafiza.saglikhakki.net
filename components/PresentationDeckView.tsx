@@ -345,7 +345,9 @@ export function PresentationDeckView({
                 }`}
               >
                 <span>{current.alt_not}</span>
-                <span>hafiza.saglikhakki.net</span>
+                {!current.alt_not.includes("hafiza.saglikhakki.net") && (
+                  <span>hafiza.saglikhakki.net</span>
+                )}
               </div>
             </div>
           </article>

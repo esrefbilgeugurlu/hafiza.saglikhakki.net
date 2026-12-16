@@ -506,7 +506,10 @@ export function getOpenArchiveLinks(
 
     if (q.tbmm) {
       portals.push({
-        name: "TBMM Açık Erişim & Zabıtlar",
+        name:
+          locale === "tr"
+            ? "TBMM Açık Erişim & Zabıtlar"
+            : "TBMM Open Access & Proceedings",
         url: `https://acikerisim.tbmm.gov.tr/simple-search?query=${encodeURIComponent(q.tbmm)}`,
         queryLabel: { tr: q.tbmm, en: q.tbmm },
         note: {
@@ -518,7 +521,10 @@ export function getOpenArchiveLinks(
 
     if (q.mevzuatNo) {
       portals.push({
-        name: "Mevzuat Bilgi Sistemi (Resmî Gazete)",
+        name:
+          locale === "tr"
+            ? "Mevzuat Bilgi Sistemi (Resmî Gazete)"
+            : "Turkish Legislation System (Official Gazette)",
         url: `https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=${q.mevzuatNo.no}&MevzuatTur=1&MevzuatTertip=${q.mevzuatNo.tertip}`,
         queryLabel: { tr: q.mevzuatNo.labelTr, en: q.mevzuatNo.labelEn },
         note: {
@@ -649,6 +655,14 @@ export type SourceTier = "primary" | "academic" | "other";
 export function classifySourceTier(tur: string): SourceTier {
   const normalized = tur.toLocaleLowerCase("en-US");
   if (
+    normalized.includes("yönlendirme") ||
+    normalized.includes("pointer") ||
+    normalized.includes("otobiyografi") ||
+    normalized.includes("autobiography")
+  ) {
+    return "other";
+  }
+  if (
     normalized.includes("birincil") ||
     normalized.includes("primary") ||
     normalized.includes("mevzuat") ||
@@ -728,6 +742,17 @@ export function isEditorialPlateSource(source: string): boolean {
     source.includes("Editorial Illustration") ||
     source.includes("Ed. Plate")
   );
+}
+
+export function formatMediaLicense(license: string, locale: Locale): string {
+  if (locale === "tr") {
+    return license
+      .replace(/^Public Domain\s*\/\s*No Restrictions$/i, "Kamu Malı / Kısıtlama Yok")
+      .replace(/\bPublic Domain\b/g, "Kamu Malı");
+  }
+  return license
+    .replace(/^Kamu Malı\s*\/\s*Kısıtlama Yok$/i, "Public Domain / No Restrictions")
+    .replace(/\bKamu Malı\b/g, "Public Domain");
 }
 
 export function formatMediaDateLabel(

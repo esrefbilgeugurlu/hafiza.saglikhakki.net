@@ -25,10 +25,20 @@
     "kaynaklar": [
       {
         "tur": "Primary Archive",
-        "referans": "Code of Hammurabi (Laws 215–223); Plato, Laws (Nomoi, Book IV, 720c–e); Celsus, De Medicina (Prooemium)",
-        "kanit_notu": "Substantiates class-stratified malpractice penalties in Hammurabi §§ 218–220 and ancient medical debates in Plato and Celsus.",
+        "referans": "Code of Hammurabi (Louvre Stele Sb 8, c. 1750 BCE, Laws 215–223)",
+        "kanit_notu": "Laws 215–223 set stratified surgical rewards and bodily penalties by free versus enslaved/dependent legal status.",
         "url": "https://collections.louvre.fr/en/ark:/53355/cl010174436",
-        "url_etiketi": "Louvre Archive"
+        "url_etiketi": "Louvre Museum Collection"
+      },
+      {
+        "tur": "Primary Archive",
+        "referans": "Plato, Laws (Nomoi, Book IV, 720c–e)",
+        "kanit_notu": "Contrasts the free physician who informs and persuades free patients with the assistant physician who orders enslaved patients without explanation."
+      },
+      {
+        "tur": "Primary Archive",
+        "referans": "Aulus Cornelius Celsus, De Medicina (Prooemium, 1st century CE)",
+        "kanit_notu": "Primary extant classical transmission documenting Herophilus and Erasistratus's alleged vivisection of condemned prisoners under Ptolemaic kings."
       },
       {
         "tur": "Academic Book",
@@ -48,8 +58,8 @@
   },
   {
     "id": "osmanli-cerrahi-riza-senetleri-1524",
-    "baslik": "Surgical Consent Deeds in Ottoman Sharia Court Records (Hüccet-i Şer'iyye / Rıza Senedi)",
-    "donem": "1524–1677",
+    "baslik": "Ottoman Sharia Court Surgical Consent Deeds (1527–1677)",
+    "donem": "1527–1677",
     "yil_siralama": 1524,
     "cografya": "Bursa, Istanbul/Üsküdar, Konya, Gaziantep, and Tripoli (Trablusşam / Ottoman Syria), Ottoman Empire",
     "kapsam": "Ottoman Empire",
@@ -57,7 +67,7 @@
       "Class Divide and Poverty",
       "Patriarchy and the Female Body"
     ],
-    "ozet": "Sixteenth- and seventeenth-century Ottoman sharia court registers (şer'iyye sicilleri) preserve surgical consent deeds (rıza-nâme) notarized before a kadi between patient and surgeon. The 1524 Bursa register (A-40/221a) was published by Şaylıgil & Özden (2014), and the 1677 Üsküdar deed involving female surgeon Küpeli Saliha Hatun by Demirsoy et al. (2019). Rather than establishing modern biomedical autonomy, these deeds served primarily as pre-operative financial liability waivers protecting surgeons from blood-money (diyet) claims.",
+    "ozet": "Sixteenth- and seventeenth-century Ottoman sharia court registers (şer'iyye sicilleri) preserve surgical consent deeds (rıza-nâme) notarized before a kadi between patient and surgeon. The Bursa register entry dated 26 Dhu al-Qi'dah 933 (24 August 1527; given as 1524 in the source article; A-40/221a) was published by Şaylıgil & Özden (2014), and the 1677 Üsküdar deed involving female surgeon Küpeli Saliha Hatun by Demirsoy et al. (2019). Rather than establishing modern biomedical autonomy, these deeds served primarily as pre-operative financial liability waivers protecting surgeons from blood-money (diyet) claims.",
     "iktidar_faili_ve_mekanizma": "Pre-modern contractual waivers within Ottoman qisās and diyet (blood-money) liability law designed to shield practitioners from criminal and financial claims alongside risk disclosure.",
     "silinen_isimler": [
       "Ordinary patients signing pre-surgical liability deeds across Bursa, Üsküdar, and Anatolian court registers",
@@ -66,23 +76,24 @@
     "direnis_ve_karsi_bellek": "Archival scholarship by legal and medical historians (Ömür Şaylıgil & Hilmi Özden, 2014, among others) recovering early patient-surgeon agreements and challenging Eurocentric timelines that start written consent history solely in the 20th century.",
     "bugunku_izi": "Ensuring written consent functions as transparent patient autonomy and dialogue (as codified in Turkey's 1998 Patient Rights Regulation) rather than defensive liability waivers shielding institutions.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Archival note: Şaylıgil & Özden (2014) transcribe the date as '26 Dhu al-Qi'dah 933 (24 August 1524)', which contains an internal Hijri/Gregorian conversion discrepancy requiring paleographic inspection of Bursa A-40/221a. Additional Konya/Gaziantep examples appear in broader Turkish medical historiography rather than these two open-access papers.",
+    "belirsizlik_ve_sinir": "Archival note: Şaylıgil & Özden (2014) transcribe the date as '26 Dhu al-Qi'dah 933 (24 August 1524)', which is internally inconsistent: 26 Dhu al-Qi'dah 933 corresponds exactly to 24 August 1527 (Julian), suggesting that the Hijri year is correct and the Gregorian year misprinted; paleographic inspection of Bursa A-40/221a is still required. Additional Konya/Gaziantep examples appear in broader Turkish medical historiography rather than these two open-access papers.",
     "kaynaklar": [
       {
         "tur": "Peer-Reviewed Article",
-        "referans": "Önder Şaylıgil & Halil Özden, 'A written consent form dating back to 1524 in Bursa Ser'iye (Sharia Court) records and a proposal', Annals of Saudi Medicine, 34(5), 2014, 433–436 (PMID: 25827701 / PMC6074556)",
-        "kanit_notu": "Publishes the 1524 Bursa A-40/221a consent deed and Figure 1 facsimile (noting the article's internal Hijri/Gregorian date discrepancy).",
-        "url": "https://doi.org/10.5144/0256-4947.2014.433",
-        "url_etiketi": "DOI / Ann Saudi Med (34:5)"
+        "referans": "Ömür Şaylıgil & Hilmi Özden, 'A written consent form dating back to 1524 in Bursa Ser'iye (Sharia Court) records and a proposal of a new start date for consent forms', Annals of Saudi Medicine, 34(5), 2014, 433–436 (PMID: 25827701 / PMC6074556)",
+        "kanit_notu": "Supplies the primary transcription and Figure 1 manuscript scan of Bursa A-40/221a.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6074556/",
+        "url_etiketi": "PubMed Central (PMC6074556)"
       },
       {
         "tur": "Peer-Reviewed Article",
-        "referans": "Uğur Demirsoy, İsmail Yaşayanlar & Ahmet Şimşek, 'Female Surgeons and Consent Deeds in 17th-Century Üsküdar Sharia Court Records', Kocaeli Medical Journal, 8(1), 2019",
-        "kanit_notu": "Documents female surgeon Küpeli Saliha Hatun's 1677 Üsküdar consent deed from court registers.",
+        "referans": "Nilüfer Demirsoy, Ömür Şaylıgil, Mehmet Topal & Hilmi Özden, '17. Yüzyılda Bir Kadın Cerrah: Küpeli Saliha Hatun ve Cerrahileri İlgili Rıza Formlarının Değerlendirilmesi' [A 17th-century female surgeon: Küpeli Saliha Hatun and the consent forms for her surgeries], Konuralp Tıp Dergisi, 11(3), 2019, 468–474 (DOI: 10.18521/ktd.523900)",
+        "kanit_notu": "Documents 1622–1623 and 1677 surgical consent deeds executed before Üsküdar Sharia courts for female surgeon Küpeli Saliha Hatun.",
         "url": "https://doi.org/10.18521/ktd.523900",
-        "url_etiketi": "DOI (Küpeli Saliha Hatun)"
+        "url_etiketi": "DOI"
       }
-    ]
+    ],
+    "review_note": "REVIEW-AFTER-EXPERT"
   },
   {
     "id": "ingiltere-anatomi-yasasi-1832",
@@ -132,7 +143,7 @@
       "Class Divide and Poverty",
       "Racism and Colonialism"
     ],
-    "ozet": "With the creation of the Quarantine Council (Meclis-i Tahaffuz) in 1838 and the 1840 Quarantine Regulation, the Ottoman state built permanent maritime lazarettos against plague and cholera. Complexes at Urla (Klazomenai), Sinop, Istanbul's Kavaklar, and Kamaran/El-Tor on the Red Sea curbed major outbreaks, yet geopolitical pressures on international sanitary boards placed disproportionate quarantine waiting periods, mandatory steam-disinfection of belongings, passage fees, and prolonged detention on impoverished Hajj pilgrims, displaced migrants, and maritime workers.",
+    "ozet": "With the creation of the Quarantine Council (Meclis-i Tahaffuz) in 1838 and the 1840 Quarantine Regulation, the Ottoman state built permanent maritime lazarettos against plague and cholera. The regulation, drafted in the Quarantine Council with the participation of some foreign embassy delegates, was adopted in June 1840; 1,000 Turkish and 500 French copies were ordered printed for port quarantine officers and embassies, and its conformity with Islamic law was justified by fatwas. Complexes at Urla (Klazomenai), Sinop, Istanbul's Kavaklar, and Kamaran/El-Tor on the Red Sea curbed major outbreaks, yet geopolitical pressures on international sanitary boards placed disproportionate quarantine waiting periods, mandatory steam-disinfection of belongings, passage fees, and prolonged detention on impoverished Hajj pilgrims, displaced migrants, and maritime workers.",
     "iktidar_faili_ve_mekanizma": "International sanitary council diplomacy combined with Ottoman quarantine governance imposing unequal isolation costs, mandatory baggage steam-disinfection and passage fees, and coercive detention on poor travelers and pilgrims.",
     "silinen_isimler": [
       "Unnamed Hajj pilgrims and displaced families held for weeks inside Kamaran, El-Tor, and Klazomenai lazarettos",
@@ -145,11 +156,11 @@
     "belirsizlik_ve_sinir": "Ottoman maritime quarantines demonstrably reduced epidemic transmission; historical scrutiny focuses on how socioeconomic burdens and diplomatic powers shaped enforcement.",
     "kaynaklar": [
       {
-        "tur": "Legislation / Transcript",
-        "referans": "Presidency of State Archives Ottoman Archives (BOA), Meclis-i Tahaffuz Establishment Decree (1838), 1840 Quarantine Regulation & Hejaz Sanitary Records",
-        "kanit_notu": "Verifies the 1838 establishment of Meclis-i Tahaffuz, 1840 Quarantine Regulation clauses, and Hejaz lazaretto operations.",
+        "tur": "Primary Archive",
+        "referans": "Presidency of State Archives of the Republic of Türkiye, Ottoman Archives (BOA): C..SH. 7/347 (Rebiülevvel 1254 / May–June 1838); HAT 523/25555 (4 Cemaziyelahir 1254 / 25 August 1838); HAT 523/25563-A (1254 / 1838); İ..MSM. 89/2547 (1255 / 1839–40); İ..MSM. 90/2577 (21 Rebiülahir 1256 / 22 June 1840)",
+        "kanit_notu": "Documents the 1838 adoption of quarantine procedure and the formation of the quarantine council, the drafting of the regulation in 1839–40 (including its justification under Islamic law), and its adoption in June 1840 together with the decision to print it in Turkish and French.",
         "url": "https://www.devletarsivleri.gov.tr/",
-        "url_etiketi": "State Archives"
+        "url_etiketi": "State Archives (BOA)"
       },
       {
         "tur": "Academic Book",
@@ -165,7 +176,8 @@
         "url": "https://search.worldcat.org/search?q=Gulden+Sariyildiz+Hicaz+Karantina+Teskilati",
         "url_etiketi": "WorldCat / TTK"
       }
-    ]
+    ],
+    "review_note": "REVIEW-AFTER-EXPERT"
   },
   {
     "id": "osmanli-ebelik-ve-frengi-denetimi",
@@ -239,11 +251,11 @@
     "belirsizlik_ve_sinir": "Because contemporary hospital surgical logs do not survive, the 'roughly 30 operations' figure rests primarily on J. Marion Sims's retrospective autobiography (The Story of My Life, D. Appleton & Co., 1884, esp. pp. 241–246, recounting Anarcha's 30th operation) and secondary scholarship (Cooper Owens, 2017; Washington, 2006). Surgical counts are not interchangeable across the three women: Anarcha underwent approximately 30 operations, whereas Betsey and Lucy endured separate sequences of procedures whose exact totals remain unrecorded, and no first-person testimony by the women survives. The purpose and effects of post-operative high-dose opium remain debated in historical scholarship: L. Lewis Wall (2007) finds no evidence that Sims deliberately sought to addict his patients, while noting that repeated high doses may have produced tolerance. Likewise, Sims's rationale for withholding anesthesia should be read as his retrospective defense rather than accepted uncritically alongside historians' assessments.",
     "kaynaklar": [
       {
-        "tur": "Primary Archive",
-        "referans": "J. Marion Sims, 'On the treatment of vesico-vaginal fistula', American Journal of the Medical Sciences, 23, 1852, 59–82",
-        "kanit_notu": "Documents Sims's 1852 clinical report detailing the surgical technique developed in Montgomery.",
-        "url": "https://doi.org/10.1097/00000441-185201000-00004",
-        "url_etiketi": "DOI (1852)"
+        "tur": "Autobiography (1884)",
+        "referans": "J. Marion Sims, The Story of My Life (New York: D. Appleton & Co., 1884), pp. 227–246 (Anarcha's recovery pp. 241–246)",
+        "kanit_notu": "Retrospective primary autobiographical testimony documenting Sims's non-anesthetized operations on Anarcha, Betsey, and Lucy during 1845–1849.",
+        "url": "https://archive.org/details/storyofmylife00sims",
+        "url_etiketi": "Internet Archive"
       },
       {
         "tur": "Primary Archive",
@@ -331,7 +343,7 @@
       "Disability and Eugenics",
       "Class Divide and Poverty"
     ],
-    "ozet": "When the Süleymaniye Asylum relocated to Toptaşı in Üsküdar in 1873, it marked the institutional birth of modern psychiatry in the Ottoman Empire. Despite chief physician Luigi Mongeri's landmark reforms abolishing physical chains and advocating humane care, chronic underfunding, imperial wars, and severe overcrowding turned Toptaşı into a harsh space of confinement for destitute and abandoned patients until its 1927 transfer to Bakırköy.",
+    "ozet": "In November 1873 it was decided to move the patients of the Süleymaniye asylum to the Toptaşı barracks in Üsküdar, citing an illness that had broken out among them and the inadequacy of the building; the move was completed by February 1874, opening the institutional era of modern psychiatry in the Ottoman Empire. Despite chief physician Luigi Mongeri's landmark reforms abolishing physical chains and advocating humane care, chronic underfunding, imperial wars, and severe overcrowding turned Toptaşı into a harsh space of confinement for destitute and abandoned patients until its 1927 transfer to Bakırköy.",
     "iktidar_faili_ve_mekanizma": "Institutional confinement systems isolating impoverished and socially marginalized mental health patients amid wartime scarcity.",
     "silinen_isimler": [
       "Destitute and unclaimed psychiatric patients who died inside Toptaşı Asylum"
@@ -344,19 +356,20 @@
     "kaynaklar": [
       {
         "tur": "Academic Book",
-        "referans": "Fatih Artvinli, Delilik, Siyaset ve Toplum: Toptaşı Bimarhanesi (1873–1927) (Boğaziçi University Press)",
+        "referans": "Fatih Artvinli, Delilik, Siyaset ve Toplum: Toptaşı Bimarhanesi (1873–1927) (Istanbul: Boğaziçi University Press, 2013)",
         "kanit_notu": "Documents asylum conditions, overcrowding, reform decrees, and clinical governance at Toptaşı between 1873 and 1927.",
         "url": "https://search.worldcat.org/search?q=Fatih+Artvinli+Delilik+Siyaset+ve+Toplum+Toptasi+Bimarhanesi",
         "url_etiketi": "WorldCat Record"
       },
       {
         "tur": "Primary Archive",
-        "referans": "Presidency of State Archives – Ottoman Archives (BOA), Ministry of Interior (Dahiliye) and Municipal Asylum Records",
-        "kanit_notu": "Supplies primary Ottoman archival correspondence on asylum capacity, funding, and the transfer to Bakırköy.",
+        "referans": "Presidency of State Archives of the Republic of Türkiye, Ottoman Archives (BOA): A.}MKT.MHM. 467/95 (12 Ramazan 1290 / 3 November 1873); İ..DH. 679/47296 (17 Zilhicce 1290 / 5 February 1874); İ..MMS. 51/2218 (3 Muharrem 1292 / 9 February 1875); DH.MKT. 1504/29 (14 Şaban 1305 / 26 April 1888); DH.MKT. 2279/8 (29 Receb 1317 / 3 December 1899); DH.UMVM. 95/9",
+        "kanit_notu": "Documents the 1873 transfer decision and its grounds, the clothing and supply costs of the patients moved in 1874, and later correspondence on the asylum's administration. The 1927 move to Bakırköy is held in the Republican Archives; its reference has not yet been identified.",
         "url": "https://www.devletarsivleri.gov.tr/",
-        "url_etiketi": "State Archives"
+        "url_etiketi": "State Archives (BOA)"
       }
-    ]
+    ],
+    "review_note": "REVIEW-AFTER-EXPERT"
   },
   {
     "id": "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892",
@@ -375,7 +388,7 @@
       "Unnamed local Greek and Turkish women variolators in 18th-century Edirne and Istanbul",
       "Provincial Ottoman and early Republican vaccination officers and laboratory staff"
     ],
-    "arastirma_notu_adsizlik": "While elite observers Timoni, Pilarino, and Montagu were recorded by name in European academies, the elderly women actually performing inoculations in Edirne remained anonymous.",
+    "arastirma_notu_adsizlik": "While elite observers Timoni, Pylarini, and Montagu were recorded by name in European academies, the elderly women actually performing inoculations in Edirne remained anonymous.",
     "direnis_ve_karsi_bellek": "The nine-article Ottoman Vaccination Regulation of May 30, 1885 mandated free smallpox vaccination and certificates (aşı şehadetnamesi) for schoolchildren, civil servants, soldiers, and police; after Dr. Hüseyin Remzi Bey established domestic vaccine manufacturing at Telkihhâne-i Şâhâne in 1892, the twenty-five-article Regulation of July 21, 1894 extended mandatory immunization to newborns within six months with monetary fines, followed by 1904/1915 expansions and free Republican campaigns curbing smallpox outbreaks.",
     "bugunku_izi": "Underscores the public-health value of transparent domestic vaccine production and free, community-grounded immunization programs.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
@@ -466,7 +479,7 @@
     "eksenler": [
       "Racism and Colonialism"
     ],
-    "ozet": "Colonial medicine repeatedly subjected African communities to aggressive or experimental mass drug campaigns without consent protections. [Atoxyl · 1906–1907]: During Robert Koch's East African expeditions (including the Sese Islands of Lake Victoria in British-administered Uganda), high-dose Atoxyl regimens against sleeping sickness were followed by widespread optic nerve damage and blindness. [Lomidine · 1948–1954]: Across French Equatorial Africa and French-administered Cameroon, compulsory mobile 'lomidinisation' sweeps administered millions of prophylactic injections; in November 1954 at Gribi (Yokadouma, Cameroon), ~300 injections led to ~30–32 gas-gangrene deaths.",
+    "ozet": "Colonial medicine repeatedly subjected African communities to aggressive or experimental mass drug campaigns without consent protections. [Atoxyl · 1906–1907]: During Robert Koch's East African expeditions (including the Sese Islands of Lake Victoria in British-administered Uganda), high-dose Atoxyl regimens against sleeping sickness were followed by widespread optic nerve damage and blindness. [Lomidine · 1948–1954]: Across French Equatorial Africa and French-administered Cameroon, compulsory mobile 'lomidinization' sweeps administered millions of prophylactic injections; in November 1954 at Gribi (Yokadouma, Cameroon), ~300 injections led to ~30–32 gas-gangrene deaths.",
     "iktidar_faili_ve_mekanizma": "German and French colonial military-medical mobilization teams using compulsory quarantine camps and non-consensual mass injection sweeps over colonized subjects.",
     "silinen_isimler": [
       "East African sleeping-sickness camp patients blinded by high-dose Atoxyl regimens on the Ssese Islands",
@@ -513,7 +526,7 @@
     "eksenler": [
       "Prisoners of War and State Violence"
     ],
-    "ozet": "During World War I, tens of thousands of Ottoman POWs held in Russian and Egyptian camps endured severe malnutrition, pellagra, trachoma, typhus, and 'barbed-wire disease' psychosis. After the war, an explosive allegation reached the public and the Turkish Grand National Assembly on May 28, 1921: that ~15,000 Ottoman prisoners at Sidi Bishr (Seydibeşir) had been deliberately blinded in cresol baths by British officers. Modern medical historiography (Yanıkdağ, 2013) finds no corroborating British or Red Crescent medical records for intentional blinding, attributing mass vision impairment instead to pellagra, trachoma, severe malnutrition, and camp sanitation collapse.",
+    "ozet": "During World War I, tens of thousands of Ottoman POWs held in Russian and Egyptian camps endured severe malnutrition, pellagra, trachoma, typhus, and 'barbed-wire disease' psychosis. After the war, an explosive allegation reached the public and the Turkish Grand National Assembly on May 28, 1921: that some 15,000 Ottoman prisoners in Egypt had been deliberately blinded in cresol baths by the British (the motion names no camp; this dossier examines the claim through the Sidi Bishr/Seydibeşir camp). Modern medical historiography (Yanıkdağ, 2013) finds no corroborating British or Red Crescent medical records for intentional blinding, attributing mass vision impairment instead to pellagra, trachoma, severe malnutrition, and camp sanitation collapse.",
     "iktidar_faili_ve_mekanizma": "Harsh wartime camp neglect combined with post-war nationalist medical narratives that suppressed soldiers' trauma memory.",
     "silinen_isimler": [
       "Rank-and-file Ottoman POWs who struggled with captivity trauma and disease in Siberia and Egypt"
@@ -521,14 +534,14 @@
     "direnis_ve_karsi_bellek": "POWs created handwritten camp newspapers, theater productions, and literacy circles to preserve their mental resilience and collective memory.",
     "bugunku_izi": "Recognizing wartime psychological trauma without stigma and grounding public historical memory in primary archival evidence rather than unverified rumor.",
     "kanit_seviyesi": "Myth vs. Archive Investigation",
-    "belirsizlik_ve_sinir": "Evidentiary weight breakdown: (1) The May 28, 1921 TBMM parliamentary motion ('Malta mevkuflarına dair takrir', Vol. 10, pp. 328–330) is a primary record of the contemporary *allegation* of intentional cresol blinding and demand to prosecute British physicians—the transcript itself does not mention trachoma or dysentery. (2) The medical explanation involving pellagra, trachoma, and camp malnutrition derives from Yücel Yanıkdağ (2013); opposing British War Office (WO/FO) and ICRC camp inspection ledgers remain to be integrated in full.",
+    "belirsizlik_ve_sinir": "Evidentiary weight breakdown: (1) The May 28, 1921 TBMM parliamentary motion ('Malta mevkuflarına dair takrir', Vol. 10, pp. 328–329) is a primary record of the contemporary *allegation* of intentional cresol blinding and demand to prosecute British physicians—the transcript itself does not mention trachoma or dysentery. Nor does it name Seydibeşir: the allegation refers generally to prisoner camps in Egypt, and the motion's main subject is the detainees in Malta. (2) The medical explanation involving pellagra, trachoma, and camp malnutrition derives from Yücel Yanıkdağ (2013); opposing British War Office (WO/FO) and ICRC camp inspection ledgers remain to be integrated in full.",
     "kaynaklar": [
       {
         "tur": "Legislation / Transcript",
-        "referans": "TBMM Proceedings (Zabıt Ceridesi), Term 1, Vol. 10, Session 37 (May 28, 1921), pp. 328–330 ('Motion on Prisoners in Malta/Egypt')",
+        "referans": "TBMM Proceedings (Zabıt Ceridesi), Term I, Vol. 10, Session 37 (28 May 1337 / 1921), pp. 328–329 ('Malta mevkuflarına dair takrir', motion on detainees in Malta)",
         "kanit_notu": "Primary parliamentary transcript documenting how the intentional cresol-blinding allegation was presented to Parliament in May 1921 (does not state trachoma; primary source of the allegation itself).",
         "url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d01/c010/tbmm01010037.pdf",
-        "url_etiketi": "TBMM Official PDF (pp. 328–330)"
+        "url_etiketi": "TBMM Proceedings PDF (pp. 328–329)"
       },
       {
         "tur": "Academic Book",
@@ -561,7 +574,7 @@
     "kaynaklar": [
       {
         "tur": "Peer-Reviewed Article",
-        "referans": "Hamdi Suat [Aknar], 'Über die Ergebnisse der Schutzimpfung gegen Fleckfieber', Zeitschrift für Hygiene und Infektionskrankheiten, 82, 1916, 235–242",
+        "referans": "H. Hamdi [Hamdi Suat Aknar], 'Über die Ergebnisse der Immunisierungsversuche gegen Typhus exanthematicus', Zeitschrift für Hygiene und Infektionskrankheiten, 82(2), 1916, 235–242",
         "kanit_notu": "Contemporary 1916 medical journal report written by Hamdi Suat documenting his 1915 Erzurum/Erzincan infective typhus blood inoculations.",
         "url": "https://doi.org/10.1007/bf02174399",
         "url_etiketi": "DOI (Springer 1916)"
@@ -589,7 +602,7 @@
       },
       {
         "tur": "Peer-Reviewed Article",
-        "referans": "Ahmet Başustaoğlu & Emrah Karakuş, 'The fight against typhus in the Ottoman Army during World War I', Microbiology Australia, 35(3), 2014, 148–150",
+        "referans": "Ahmet C. Başustaoğlu & Sadık Emre Karakuş, 'The fight against typhus in the Ottoman Army during World War I', Microbiology Australia, 35(3), 2014, 148–152",
         "kanit_notu": "Summarizes the methodological divergence between heated vs. unheated blood typhus vaccines and its postwar ethical debate.",
         "url": "https://doi.org/10.1071/ma14055",
         "url_etiketi": "DOI (2014)"
@@ -598,7 +611,7 @@
   },
   {
     "id": "dr-safiye-ali-direnis-1923",
-    "baslik": "Pioneer Women Physicians from Late Ottoman Empire to the Republic: Polidi, Kavalcıyan, Safiye Ali & the 1922 Cohort",
+    "baslik": "Pioneer Women Physicians from Late Ottoman Empire to the Republic: Piliyoti, Kavalcıyan, Safiye Ali & the 1922 Cohort",
     "donem": "1896–1952",
     "yil_siralama": 1923,
     "cografya": "Istanbul, Adapazarı, and İzmit (Ottoman Empire / Republic of Turkey)",
@@ -607,10 +620,10 @@
       "Patriarchy and the Female Body",
       "Class Divide and Poverty"
     ],
-    "ozet": "The history of women physicians in Turkey is too rich to reduce to a single individual. While Istanbul's Darülfünun Faculty of Medicine barred female students, Paris-trained Ottoman Greek physician İrini Anna Polidi obtained an exceptional 1896 imperial decree to practice in Istanbul, and Adapazarı-born Ottoman Armenian physician Dr. Zaruhi Kavalcıyan ('Dr. Kaval,' 1877–1969) graduated from the University of Illinois College of Medicine in 1903—yet faced licensing barriers forbidding independent clinics, working beside her physician father and teaching sciences. In September 1922 Darülfünun finally admitted women (first graduates in 1927–1928); Würzburg graduate Dr. Safiye Ali became in June 1923 the first Muslim/Turkish woman licensed to practice independently, dedicating her Süt Damlası clinic to impoverished mothers and infants.",
+    "ozet": "The history of women physicians in Turkey is too rich to reduce to a single individual. While Istanbul's Darülfünun Faculty of Medicine barred female students, İrini Ana Piliyoti, an Ottoman Greek physician with a Paris medical diploma, obtained imperial permission in May 1896—at the request of the Greek Orthodox Patriarchate and under an 1893 rule requiring women with foreign diplomas to prove competence by examination—to practice throughout the Ottoman lands, and Adapazarı-born Ottoman Armenian physician Dr. Zaruhi Kavalcıyan ('Dr. Kaval,' 1877–1969) graduated from the University of Illinois College of Medicine in 1903—yet faced licensing barriers forbidding independent clinics, working beside her physician father and teaching sciences. In September 1922 Darülfünun finally admitted women (first graduates in 1927–1928); Würzburg graduate Dr. Safiye Ali became in June 1923 the first Muslim/Turkish woman licensed to practice independently, dedicating her Süt Damlası clinic to impoverished mothers and infants.",
     "iktidar_faili_ve_mekanizma": "Institutional and legal patriarchy excluding women from Istanbul's medical school (until 1922) and independent licensure, compounded by fee discrimination.",
     "silinen_isimler": [
-      "İrini Anna Polidi (Ottoman Greek physician granted special practice authorization in Istanbul, 1896)",
+      "İrini Ana Piliyoti (Ottoman Greek physician granted special practice authorization in Istanbul, 1896)",
       "Dr. Zaruhi Kavalcıyan (1903 U.S. medical graduate barred from independent licensing under late-Ottoman rules)",
       "Dr. Safiye Ali and the September 1922 Darülfünun women medical students cohort (e.g., Müfide Küley, Suat Rasim Giz, Fitnat Celal Taygun)",
       "Working-class Istanbul mothers cared for at the Süt Damlası clinic"
@@ -618,30 +631,41 @@
     "direnis_ve_karsi_bellek": "Women pursuing medical degrees abroad (such as Dr. Zaruhi Kavalcıyan in 1903), Dr. Safiye Ali's 1923 licensure, and the 1922 admission of women to Istanbul's Medical Faculty.",
     "bugunku_izi": "Gender equity in medical leadership alongside historical recognition of both minority and Republican pioneer women physicians.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Because definitions of the 'first woman physician' shift across earning a foreign medical degree, holding an exceptional imperial permit, or obtaining unrestricted Republican licensure, this dossier documents Polidi (1896), Kavalcıyan (1903), the 1922 Darülfünun cohort, and Safiye Ali (1923) as a shared trajectory.",
+    "belirsizlik_ve_sinir": "Because definitions of the 'first woman physician' shift across earning a foreign medical degree, holding an imperial permit, or obtaining unrestricted Republican licensure, this dossier documents Piliyoti (1896), Kavalcıyan (1903), the 1922 Darülfünun cohort, and Safiye Ali (1923) as a shared trajectory. In the 1896 Ottoman documents her name appears as 'İrini Ana Piliyoti / Pilyoti'; the form 'Polidi' used in some secondary accounts does not occur in the documents, and the Greek spelling has not yet been established.",
     "kaynaklar": [
       {
         "tur": "Primary Archive",
-        "referans": "Presidency of State Archives Ottoman Archives (BOA), İ.SH. (Imperial Sanitary Decree) authorizing Dr. İrini Anna Polidi to practice in Istanbul (1896); Istanbul Darülfünun Faculty of Medicine September 1922 women student admission resolution and Dr. Safiye Ali's May 1923 medical practice license (Tababet İcazetnamesi)",
-        "kanit_notu": "Establishes primary BOA and faculty records for Polidi's 1896 license, the 1922 coeducation vote, and Safiye Ali's 1923 licensure.",
+        "referans": "Presidency of State Archives of the Republic of Türkiye, Ottoman Archives (BOA), İ..HUS. 47/26 (15 Zilhicce 1313 / 28 May 1896) and BEO 790/59230 (24 Zilhicce 1313 / 6 June 1896) – permission for İrini Ana Piliyoti to practice medicine in the Ottoman lands",
+        "kanit_notu": "Documents the 1896 imperial order issued at the request of the Greek Orthodox Patriarchate and its basis in a rule set for two American women physicians by the Council of Ministers decision of 25 Rebiülevvel 1311 (6 October 1893).",
         "url": "https://www.devletarsivleri.gov.tr/",
-        "url_etiketi": "State Archives"
+        "url_etiketi": "State Archives (BOA)"
+      },
+      {
+        "tur": "Archival Pointer (Code Pending)",
+        "referans": "Istanbul Darülfünun Faculty of Medicine council resolution admitting women students (September 1922) and Dr. Safiye Ali's medical license (1923)",
+        "kanit_notu": "Archival reference not yet identified; based on Nuran Yıldırım's biography of Safiye Ali."
       },
       {
         "tur": "Academic Book",
-        "referans": "Nuran Yıldırım, Türkiye'nin İlk Kadın Doktoru Safiye Ali (Tarih Vakfı Yurt Yayınları)",
+        "referans": "Nuran Yıldırım, Türkiye'nin İlk Kadın Doktoru Safiye Ali (Istanbul: Tarih Vakfı Yurt Yayınları, 2011)",
         "kanit_notu": "Documents Safiye Ali's training, Süt Damlası maternal-infant clinic, and pioneering professional struggles.",
         "url": "https://search.worldcat.org/search?q=Nuran+Yildirim+Turkiyenin+Ilk+Kadin+Doktoru+Safiye+Ali",
         "url_etiketi": "WorldCat Record"
       },
       {
-        "tur": "Peer-Reviewed Article",
-        "referans": "Şeref Etker, 'Dr. Zaruhi S. Kavalcıyan, Türkiye'nin İlk Kadın Hekimi', Hekim Sözü (Istanbul Medical Chamber), Issue 16, 2021, 33–34, and Cumhuriyet Bilim ve Teknoloji, Issue 1313, May 18, 2012, p. 14",
-        "kanit_notu": "Documents Dr. Zaruhi Kavalcıyan's 1903 U.S. medical degree and late-Ottoman licensing restrictions.",
-        "url": "https://dergipark.org.tr/tr/search?q=Zaruhi+Kavalc%C4%B1yan+Safiye+Ali&section=articles",
-        "url_etiketi": "DergiPark"
+        "tur": "Periodical · Professional Association Journal",
+        "referans": "Şeref Etker, 'Dr. Zaruhi S. Kavalcıyan, Türkiye'nin İlk Kadın Hekimi', Hekim Sözü (Istanbul Medical Chamber), Issue 16, 2021, 33–34",
+        "kanit_notu": "Documents Zaruhi Kavalcıyan's 1903 graduation and early women physicians' struggles for licensure visibility.",
+        "url": "https://istabip.org.tr/edergi/hekim-sozu/sayi_16/hs16.pdf",
+        "url_etiketi": "ITO PDF (Hekim Sözü 16)"
+      },
+      {
+        "tur": "Periodical · Science Supplement",
+        "referans": "Şeref Etker, 'Dr. Zaruhi S. Kavalcıyan'a İlişkin Notlar' [Notes on Dr. Zaruhi S. Kavalcıyan], Cumhuriyet Bilim ve Teknoloji, Issue 1313, May 18, 2012, p. 14",
+        "kanit_notu": "Provides supplementary historical documentation on Dr. Zaruhi Kavalcıyan's medical practice."
       }
-    ]
+    ],
+    "review_note": "REVIEW-AFTER-EXPERT"
   },
   {
     "id": "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926",
@@ -667,7 +691,7 @@
     "kaynaklar": [
       {
         "tur": "Legislation / Transcript",
-        "referans": "Law No. 839 on Malaria Control (Enacted May 13, 1926; Resmî Cerîde May 29, 1926, No. 384, p. 1465; Art. 3 free quinine, Art. 6 drainage obligation ages 15–65, Art. 13 village relocation)",
+        "referans": "Law No. 839 on Malaria Control (Enacted May 13, 1926; Resmî Cerîde May 29, 1926, No. 384; Art. 3 free quinine, Art. 6 drainage obligation ages 15–65, Art. 13 village relocation)",
         "kanit_notu": "Provides the primary official gazette text specifying free quinine distribution, compulsory rural drainage labor (ages 15–65), and administrative penalties.",
         "url": "https://www.resmigazete.gov.tr/arsiv/384.pdf",
         "url_etiketi": "Official Gazette (No. 384)"
@@ -778,10 +802,10 @@
       },
       {
         "tur": "Peer-Reviewed Article",
-        "referans": "Rahime Erbaş, 'Historical Trajectory of Sterilization under Turkish Criminal Law and Law No. 3038 (TPC Art. 471)', Marmara Univ. Law Review (2016)",
-        "kanit_notu": "Documents how 1936 TPC Art. 471 punished sterilization irrespective of consent under the 'integrity and health of the race' chapter.",
-        "url": "https://dergipark.org.tr/tr/download/article-file/230777",
-        "url_etiketi": "DergiPark PDF (TPC Art. 471)"
+        "referans": "Rahime Erbaş, 'Türk Ceza Hukuku Açısından Kısırlaştırma (TCK md. 101)' [Sterilization under Turkish Criminal Law (TPC Art. 101)], İstanbul Üniversitesi Hukuk Fakültesi Mecmuası, Vol. LXXIII, No. 1 (2015), pp. 91–128",
+        "kanit_notu": "Reviews the history of the sterilization offense in Turkish criminal law (including Art. 471 of the 1936 Penal Code) and Art. 101 of the 2005 Penal Code.",
+        "url": "https://dergipark.org.tr/tr/pub/iuhfm/article/264141",
+        "url_etiketi": "DergiPark"
       }
     ]
   },
@@ -816,24 +840,48 @@
       },
       {
         "tur": "Legislation / Transcript",
-        "referans": "Prussian Directive (1900); Reich Ministry of the Interior Richtlinien (Feb 28, 1931: Reichsgesundheitsblatt 1931, No. 10, pp. 174–175; Deutsche Medizinische Wochenschrift, Vol. 57, No. 12, Mar 20, 1931, p. 509; Landesarchiv Baden-Württemberg, Abt. Staatsarchiv Freiburg, Best. B 728/1 Nr. 6286 / A 96/1 Nr. 1165); Vollmann & Winau, BMJ (1996, PMID: 8973233)",
-        "kanit_notu": "Documents the 1900 Prussian Directive, contemporary 1931 Reich Richtlinien prints (Reichsgesundheitsblatt, DMW p. 509, Freiburg state archive copies), and BMJ textual analysis (PMID: 8973233).",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/8973233/",
-        "url_etiketi": "PubMed (1900/1931)"
+        "referans": "Prussian Minister of Religious, Educational and Medical Affairs Directive (December 29, 1900)",
+        "kanit_notu": "Earliest ministerial directive requiring explicit informed consent (Einwilligung) for non-therapeutic medical interventions."
       },
       {
-        "tur": "Primary Archive",
-        "referans": "U.S. Federal Food, Drug, and Cosmetic Act of 1938 (Public Law 75-717); Carol Ballentine, 'Taste of Raspberries, Taste of Death: The 1937 Elixir Sulfanilamide Incident', FDA History Archives (1981)",
-        "kanit_notu": "Documents the 105 fatalities uncovered in the 1937 FDA toxicology investigation and passage of the 1938 FD&C Act.",
+        "tur": "Legislation / Transcript",
+        "referans": "Reich Ministry of the Interior Richtlinien (Feb 28, 1931: Reichsgesundheitsblatt 1931, No. 10, pp. 174–175; DMW, Vol. 57, No. 12, Mar 20, 1931, p. 509; Zeitschrift für ärztliche Fortbildung, Vol. 28, No. 9, May 1, 1931, p. 300)",
+        "kanit_notu": "14-article Weimar regulation distinguishing innovative therapy from experimentation and banning exploitation of social vulnerability.",
+        "url": "https://kpbc.umk.pl/Content/264176/EOD_OPEN_056_08_nr_09.pdf",
+        "url_etiketi": "ZÄF 1931 PDF (p. 300)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "J. Vollmann & R. Winau, 'Informed consent in human experimentation before the Nuremberg code', BMJ, 313(7070), 1996, 1445–1449 [article pp. 1445–1447] (PMID: 8973233)",
+        "kanit_notu": "Analyzes the 1900 Prussian Directive and 1931 Reich Richtlinien in the pre-Nuremberg history of research ethics (PMID: 8973233).",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8973233/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "U.S. Federal Food, Drug, and Cosmetic Act of 1938 (Public Law 75-717, 52 Stat. 1040)",
+        "kanit_notu": "Established mandatory pre-market drug safety proof in the United States following the 1937 Elixir Sulfanilamide disaster.",
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-52/pdf/STATUTE-52-Pg1040.pdf",
+        "url_etiketi": "U.S. GovInfo (52 Stat. 1040)"
+      },
+      {
+        "tur": "Institutional Archive Article",
+        "referans": "Carol Ballentine, 'Taste of Raspberries, Taste of Death: The 1937 Elixir Sulfanilamide Incident', U.S. FDA History Archives (1981)",
+        "kanit_notu": "Documents the clinical course, casualties, and FDA field investigation of the 1937 diethylene glycol poisoning.",
         "url": "https://www.fda.gov/files/about%20fda/published/The-Sulfanilamide-Disaster.pdf",
-        "url_etiketi": "FDA Official PDF"
+        "url_etiketi": "FDA Archive PDF"
       },
       {
         "tur": "Academic Book",
-        "referans": "Christian Bonah, Etienne Lepicard & Volker Roelcke (eds.), La tragédie de Lübeck: vaccination, expérimentation humaine et éthique médicale (2007); Paul Weindling, Health, Race and German Politics between National Unification and Nazism, 1870–1945 (Cambridge University Press, 1989)",
-        "kanit_notu": "Provides comparative historical analysis of the Lübeck trial and interwar European vaccine regulation.",
+        "referans": "Christian Bonah, Etienne Lepicard & Volker Roelcke (eds.), La tragédie de Lübeck: vaccination, expérimentation humaine et éthique médicale (2007)",
+        "kanit_notu": "Historical and ethical volume analyzing the 1930 Lübeck BCG trial and institutional accountability.",
         "url": "https://search.worldcat.org/search?q=Christian+Bonah+tragedie+de+Lubeck+vaccination",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "Paul Weindling, Health, Race and German Politics between National Unification and Nazism, 1870–1945 (Cambridge University Press, 1989)",
+        "kanit_notu": "Contextualizes Weimar and Nazi-era medical politics alongside the 1931 guidelines."
       },
       {
         "tur": "Peer-Reviewed Article",
@@ -845,9 +893,9 @@
       {
         "tur": "Peer-Reviewed Article",
         "referans": "Volker Roelcke, 'Informed Consent and Social Vulnerability in Human Subject Research: The 1931 German Guidelines in Historical Context', World Medical Journal, 63(3), 2017, 27–30",
-        "kanit_notu": "Situates the 1931 Richtlinien within Weimar debates on social vulnerability and their collapse after 1933.",
+        "kanit_notu": "Examines how the 1931 Richtlinien sought to prohibit exploitation of vulnerable patients.",
         "url": "https://search.worldcat.org/search?q=Volker+Roelcke+Informed+Consent+and+Social+Vulnerability+1931+German+Guidelines",
-        "url_etiketi": "WorldCat (Roelcke 2017)"
+        "url_etiketi": "Search WorldCat"
       }
     ]
   },
@@ -1162,7 +1210,7 @@
   {
     "id": "henrietta-lacks-hela-1951",
     "baslik": "Henrietta Lacks and HeLa Cells: Consent, Tissue Ownership, and Biomedical Research",
-    "donem": "1951–2023",
+    "donem": "1951–2026",
     "yil_siralama": 1951,
     "cografya": "Baltimore, Maryland, USA",
     "kapsam": "Global",
@@ -1171,7 +1219,7 @@
       "Patriarchy and the Female Body",
       "R&D, Intellectual Property and Global Access"
     ],
-    "ozet": "Tissue excised without consent in February 1951 from Henrietta Lacks, a Black cervical cancer patient at Johns Hopkins Hospital, became the first immortalized human cell line (HeLa). While biotech revenues multiplied for decades, her family remained uninformed until the 1970s. Following controversy after the HeLa genome was published in March 2013 without family input, months of negotiations produced the 2013 NIH–Lacks Genome Data Access Agreement (Hudson & Collins, Nature 2013), and in August 2023 the Lacks estate reached a landmark settlement with Thermo Fisher Scientific.",
+    "ozet": "Tissue excised without consent in February 1951 from Henrietta Lacks, a Black cervical cancer patient at Johns Hopkins Hospital, became the first immortalized human cell line (HeLa). While biotech revenues multiplied for decades, her family remained uninformed until the 1970s. Following controversy after the HeLa genome was published in March 2013 without family input, months of negotiations produced the 2013 NIH–Lacks Genome Data Access Agreement (Hudson & Collins, Nature 2013), and the Lacks estate reached a landmark settlement with Thermo Fisher Scientific in August 2023, followed by a confidential settlement with Novartis in February 2026 (as of December 2026, suits against Ultragenyx and Viatris continue).",
     "iktidar_faili_ve_mekanizma": "Racially segregated charity wards assuming unilateral entitlement over leftover clinical tissue, followed by global commercialization of biological material without consent.",
     "silinen_isimler": [
       "Henrietta Lacks",
@@ -1209,6 +1257,13 @@
         "kanit_notu": "Presents Lacks family testimony and archival footage on biological specimen ownership.",
         "url": "https://www.imdb.com/find/?q=The+Way+of+All+Flesh+1997+Adam+Curtis",
         "url_etiketi": "Film Record"
+      },
+      {
+        "tur": "Journalism / Current Legal Record",
+        "referans": "Associated Press, 'Family of Henrietta Lacks settles lawsuit with Novartis over stolen HeLa cells' (February 2026) & U.S. District Court for the District of Maryland settlement record",
+        "kanit_notu": "Documents the February 2026 confidential settlement between the Lacks estate and Novartis while litigation against Ultragenyx and Viatris continued as of December 2026.",
+        "url": "https://apnews.com/article/henrietta-lacks-lawsuit-novartis-cells-medicine-89fa08519ee04a2ef68fa296c31c55b9",
+        "url_etiketi": "AP News (Feb 2026)"
       }
     ]
   },
@@ -1386,8 +1441,13 @@
     "kaynaklar": [
       {
         "tur": "Legislation / Transcript",
-        "referans": "New York State Association for Retarded Children v. Carey (Willowbrook Consent Judgment), 393 F. Supp. 715 (E.D.N.Y. 1975); Saul Krugman, Joan P. Giles & Jack Hammond, 'Infectious hepatitis: evidence for two distinctive clinical, epidemiological, and immunological types of infection', JAMA, 200(5), 1967, 365–373",
-        "kanit_notu": "Provides the 1975 federal Willowbrook Consent Judgment alongside Krugman's 1967 JAMA hepatitis trial report.",
+        "referans": "New York State Association for Retarded Children v. Carey (Willowbrook Consent Judgment), 393 F. Supp. 715 (E.D.N.Y. 1975)",
+        "kanit_notu": "Federal consent decree ending institutional abuses and experimental exploitation at Willowbrook State School."
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Saul Krugman, Joan P. Giles & Jack Hammond, 'Infectious hepatitis: evidence for two distinctive clinical, epidemiological, and immunological types of infection', JAMA, 200(5), 1967, 365–373",
+        "kanit_notu": "Primary clinical publication detailing the Willowbrook hepatitis transmission studies on institutionalized children.",
         "url": "https://doi.org/10.1001/jama.1967.03120180053006",
         "url_etiketi": "DOI (JAMA 1967)"
       },
@@ -1462,7 +1522,7 @@
       "Prisoners of War and State Violence",
       "Disability and Eugenics"
     ],
-    "ozet": "From the 1960s through the late 1980s, Soviet authorities bypassed criminal trials by committing political dissidents, human-rights defenders, and religious believers to Interior Ministry special psychiatric hospitals (psikhushkas). Under Moscow Serbsky Institute Director Andrei Snezhnevsky's elastic diagnosis of 'sluggish schizophrenia' (vyalotekushchaya shizofreniya), 'reform delusions' or 'anti-social dissent' were classified as mental illness, subjecting figures such as Vladimir Bukovsky, Natalya Gorbanevskaya, and Leonid Plyushch to indefinite confinement and punitive haloperidol and sulfazine injections.",
+    "ozet": "From the 1960s through the late 1980s, Soviet authorities bypassed criminal trials by committing political dissidents, human-rights defenders, and religious believers to Interior Ministry special psychiatric hospitals (psikhushkas). Under the elastic diagnosis of 'sluggish schizophrenia' (vyalotekushchaya shizofreniya) formulated by Andrei Snezhnevsky—director of Moscow's Serbsky Institute in 1950–1951 and later the dominant theorist of Soviet psychiatry— 'reform delusions' or 'anti-social dissent' were classified as mental illness, subjecting figures such as Vladimir Bukovsky, Natalya Gorbanevskaya, and Leonid Plyushch to indefinite confinement and punitive haloperidol and sulfazine injections.",
     "iktidar_faili_ve_mekanizma": "KGB and Interior Ministry control over forensic psychiatry using politicized diagnostic criteria to bypass open courts and administer punitive neuroleptic drugs.",
     "silinen_isimler": [
       "Hundreds of Soviet human-rights petitioners, labor activists, and religious believers confined inside special psychiatric hospitals",
@@ -1489,10 +1549,31 @@
       },
       {
         "tur": "Primary Archive",
-        "referans": "Vladimir Bukovsky & Semyon Gluzman, 'A Manual on Psychiatry for Dissidents' (Samizdat, 1975); World Psychiatric Association, Declaration of Hawaii (1977)",
-        "kanit_notu": "Provides Gluzman's clinical survival manual for dissidents and the 1977 international ethics code banning political abuse.",
+        "referans": "Vladimir Bukovsky & Semyon Gluzman, 'A Manual on Psychiatry for Dissidents' (Samizdat, 1974; Amnesty International English ed., 1975; OCLC: 872337790)",
+        "kanit_notu": "Clandestine handbook authored in Perm labor camp to help dissidents withstand political forensic evaluations.",
+        "url": "https://search.worldcat.org/title/872337790",
+        "url_etiketi": "WorldCat (OCLC 872337790)"
+      },
+      {
+        "tur": "International Ethics Code",
+        "referans": "World Psychiatric Association (WPA), Declaration of Hawaii (1977; BMJ, 1977, 2(6096), 1204–1205, PMID: 589089)",
+        "kanit_notu": "Full text of the 1977 Declaration of Hawaii establishing the first international prohibition against political misuse of psychiatry.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/589089/",
+        "url_etiketi": "PubMed (PMID: 589089)"
+      },
+      {
+        "tur": "International Ethics Code",
+        "referans": "World Psychiatric Association (WPA), Madrid Declaration on Ethical Standards for Psychiatric Practice (1996)",
+        "kanit_notu": "1996 ethical code strictly prohibiting psychiatric diagnosis or detention for political, ideological, or religious reasons.",
         "url": "https://www.globalhealthrights.org/instrument/madrid-declaration-on-ethical-standards-for-psychiatric-practice/",
         "url_etiketi": "WPA / Global Health Rights"
+      },
+      {
+        "tur": "Institutional Obituary (2026)",
+        "referans": "World Psychiatric Association (WPA) / Prof. Danuta Wasserman, 'Tribute to Dr. Semyon Gluzman (1946–2026)' (21 February 2026)",
+        "kanit_notu": "Official WPA tribute following Dr. Semyon Gluzman's death in Kyiv on 16 February 2026, aged 79.",
+        "url": "https://www.wpanet.org/recent-news",
+        "url_etiketi": "WPA Newsroom"
       }
     ]
   },
@@ -1668,10 +1749,15 @@
       },
       {
         "tur": "Peer-Reviewed Article",
-        "referans": "Jane Lawrence, 'The Indian Health Service and the Sterilization of Native American Women', American Indian Quarterly, 24(3), 2000, 400–419; Elena R. Gutiérrez, Fertile Matters: The Politics of Mexican-Origin Women's Reproduction (University of Texas Press, 2008)",
-        "kanit_notu": "Provides peer-reviewed historical analyses of coerced sterilization targeting Indigenous and Mexican-origin women.",
+        "referans": "Jane Lawrence, 'The Indian Health Service and the Sterilization of Native American Women', American Indian Quarterly, 24(3), 2000, 400–419",
+        "kanit_notu": "Analyzes 1970s IHS sterilization practices alongside the 1976 GAO audit findings.",
         "url": "https://doi.org/10.1353/aiq.2000.0008",
         "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "Elena R. Gutiérrez, Fertile Matters: The Politics of Mexican-Origin Women's Reproduction (Austin: University of Texas Press, 2008)",
+        "kanit_notu": "Documents non-consensual tubal ligations of Mexican-origin women at Los Angeles County–USC Medical Center and Madrigal v. Quilligan."
       }
     ]
   },
@@ -1686,15 +1772,15 @@
       "Disability and Eugenics",
       "Class Divide and Poverty"
     ],
-    "ozet": "For centuries, people affected by leprosy endured intense stigma and forced isolation—from Ottoman 'Miskinler Tekkesi' compounds to early Republican leprosarium wards. Founding the Association for the Struggle Against Leprosy in 1976 and serving as chief physician of the Istanbul Leprosy Hospital and Director of the Istanbul University Leprosy Research Center from 1981 to 2002, Prof. Dr. Türkan Saylan and her team broke the fear barrier through direct physical contact, introducing multidrug therapy, active case-finding surveys, and social rehabilitation.",
+    "ozet": "For centuries, people affected by leprosy endured intense stigma and forced isolation—from Ottoman 'Miskinler Tekkesi' compounds to early Republican leprosarium wards. Founding the Association for the Struggle Against Leprosy in 1976 and serving as chief physician of the Ministry of Health Istanbul Leprosy Hospital (Bakırköy) and Director of the Istanbul University Leprosy Research Center from 1981 to 2002, Prof. Dr. Türkan Saylan and her team broke the fear barrier through direct physical contact, introducing multidrug therapy, active case-finding surveys, and social rehabilitation.",
     "iktidar_faili_ve_mekanizma": "Chronic infectious illness intersecting with poverty and deep social stigma to isolate patients from civic life and dignified healthcare.",
     "silinen_isimler": [
       "People with leprosy hidden from families and society inside Ottoman isolation lodges and closed hospital wards"
     ],
-    "direnis_ve_karsi_bellek": "Prof. Dr. Türkan Saylan and colleagues shaking patients' hands to dismantle stigma, transforming the Istanbul Leprosy Hospital (1981–2002) into a scientific rehabilitation center, and earning the 1986 International Gandhi Award.",
+    "direnis_ve_karsi_bellek": "Prof. Dr. Türkan Saylan and colleagues shaking patients' hands to dismantle stigma, transforming the Ministry of Health Istanbul Leprosy Hospital (Bakırköy) (1981–2002) into a scientific rehabilitation center, and earning the 1986 International Gandhi Award.",
     "bugunku_izi": "Combating disease-related stigma through community outreach, free multidrug therapy, and social inclusion rather than institutional quarantine.",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
-    "belirsizlik_ve_sinir": "While Ottoman leprosarium history and 1980s Turkish screening programs are documented in medical history and peer-reviewed *Leprosy Review* studies, direct online archival scans of the Istanbul Leprosy Hospital or Association ledgers are not yet publicly digitized; therefore this dossier relies strictly on verified peer-reviewed clinical literature without fabricating external archive links.",
+    "belirsizlik_ve_sinir": "While Ottoman leprosarium history and 1980s Turkish screening programs are documented in medical history and peer-reviewed *Leprosy Review* studies, direct online archival scans of the Ministry of Health Istanbul Leprosy Hospital (Bakırköy) or Association ledgers are not yet publicly digitized; therefore this dossier relies strictly on verified peer-reviewed clinical literature without fabricating external archive links.",
     "kaynaklar": [
       {
         "tur": "Peer-Reviewed Article",
@@ -1730,7 +1816,7 @@
       "301 miners killed in the May 13, 2014 Soma coal-mine disaster and subcontracted workers developing fatal pneumoconiosis",
       "Anatolian villagers exposed to natural environmental asbestos alongside families and mothers bearing industrial pollution burdens in Dilovası"
     ],
-    "direnis_ve_karsi_bellek": "The Turkish Medical Association (TTB), pulmonologists and public-health researchers (Metintaş et al., Hamzaoğlu), and miners' unions producing independent exposure studies, winning Turkey's 2013 asbestos ban, launching the National Mesothelioma Control Plan, and defending scientific freedom.",
+    "direnis_ve_karsi_bellek": "The Turkish Medical Association (TTB), pulmonologists and public-health researchers (Metintaş et al., Hamzaoğlu), and miners' unions producing independent exposure studies, winning Turkey's full asbestos ban (in force from 31 December 2010) and the 2013 regulation on asbestos work, launching the National Mesothelioma Control Plan, and defending scientific freedom.",
     "bugunku_izi": "The 2013 Occupational Asbestos Safety Regulation and the recognition that unrestricted publication of independent environmental and occupational health findings is essential to the right to health.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "Long-term Black Sea cancer attribution after Chernobyl involves multifactorial epidemiology, whereas delayed and incomplete early radiation disclosure, Soma mine audit violations, asbestos mesothelioma mortality, and Dilovası proceedings are extensively documented.",
@@ -1744,10 +1830,17 @@
       },
       {
         "tur": "Legislation / Transcript",
-        "referans": "Regulation on Health and Safety Measures in Working with Asbestos (Official Gazette of the Republic of Turkey, Jan 25, 2013, No. 28539)",
-        "kanit_notu": "Provides the official 2013 Turkish regulatory text prohibiting asbestos use and mandating industrial fiber monitoring.",
+        "referans": "Regulation on Restrictions on the Production, Placing on the Market and Use of Certain Dangerous Substances, Preparations and Articles (Official Gazette 26.12.2008/27092, duplicate issue; amended 29.08.2010/27687: full asbestos ban from 31 December 2010)",
+        "kanit_notu": "Establishes Turkey's complete prohibition on placing asbestos-containing products on the market as of 31 December 2010.",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2010/08/20100829-3.htm",
+        "url_etiketi": "Official Gazette (2010/27687)"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "Regulation on Health and Safety Measures in Work with Asbestos (Official Gazette 25.01.2013/28539)",
+        "kanit_notu": "Governs workplace exposure limits, removal precautions, and medical surveillance for asbestos abatement workers.",
         "url": "https://www.resmigazete.gov.tr/eskiler/2013/01/20130125-24.htm",
-        "url_etiketi": "Official Gazette (28539)"
+        "url_etiketi": "Official Gazette (2013/28539)"
       },
       {
         "tur": "Peer-Reviewed Article",
@@ -1814,7 +1907,7 @@
       "Racism and Colonialism",
       "Contemporary Technology and Data Bias"
     ],
-    "ozet": "Between 1990 and 1994, roughly 100 members of the Havasupai Tribe in Arizona donated blood samples to Arizona State University (ASU) researchers to study their community's high rate of Type 2 diabetes. Relying on vague 'broad consent' wording, researchers used the stored DNA without tribal authorization for studies on schizophrenia, inbreeding, and ancestral migration theories conflicting with tribal beliefs. After Havasupai councilwoman Carletta Tilousi uncovered the misuse at a 2003 university presentation, the tribe fought a seven-year legal battle ending in a 2010 settlement ($700,000 compensation, community remedies, and ceremonial return of frozen blood vials).",
+    "ozet": "Between 1990 and 1994, more than 100 members of the Havasupai Tribe in Arizona donated nearly 400 blood samples to Arizona State University (ASU) researchers to study their community's high rate of Type 2 diabetes. Relying on vague 'broad consent' wording, researchers used the stored DNA without tribal authorization for studies on schizophrenia, inbreeding, and ancestral migration theories conflicting with tribal beliefs. After Havasupai councilwoman Carletta Tilousi uncovered the misuse at a 2003 university presentation, the tribe fought a seven-year legal battle ending in a 2010 settlement ($700,000 compensation, community remedies, and ceremonial return of frozen blood vials).",
     "iktidar_faili_ve_mekanizma": "Ambiguous 'broad consent' forms paired with asymmetrical academic power enabling unauthorized secondary research on stored Indigenous biospecimens.",
     "silinen_isimler": [
       "Carletta Tilousi and Havasupai tribal members who donated blood in hope of diabetes treatment"
@@ -1858,7 +1951,7 @@
       "Class Divide and Poverty",
       "Contemporary Technology and Data Bias"
     ],
-    "ozet": "From the 1930s U.S. Hawk's Nest tunnel disaster onward, occupational medicine shows how fatal dust hazards fall first on unregistered and impoverished workers. In 2000s Turkey, an accelerated and acute epidemic of fatal silicosis struck young informal workers manually sandblasting denim jeans with crystalline silica in unventilated workshops for global apparel supply chains. Following clinical documentation by Turkish pulmonologists (Dr. Metin Akgün et al., European Respiratory Journal, 2008; Prof. Dr. Zeki Kılıçaslan and the Turkish Medical Association) alongside the Solidarity Committee of Denim Sandblasting Workers, Turkey became one of the early countries on March 27, 2009 to enact a national ban against silica sandblasting in denim and textile workshops under Circular No. 2009/24, followed by disability pension protections for uninsured workers under Provisional Article 2 added to Law No. 2022 by Law No. 6111 in 2011 (subject to a 3-month filing window and >=15% loss of earning capacity).",
+    "ozet": "From the 1930s U.S. Hawk's Nest tunnel disaster onward, occupational medicine shows how fatal dust hazards fall first on unregistered and impoverished workers. In 2000s Turkey, an accelerated and acute epidemic of fatal silicosis struck young informal workers manually sandblasting denim jeans with crystalline silica in unventilated workshops for global apparel supply chains. Following clinical documentation by Turkish pulmonologists (Dr. Metin Akgün et al., European Respiratory Journal, 2008; Prof. Dr. Zeki Kılıçaslan and the Turkish Medical Association) alongside the Solidarity Committee of Denim Sandblasting Workers, Turkey became one of the early countries on March 27, 2009 to enact a national ban against silica sandblasting in denim and textile workshops under Circular No. 2009/24, followed by disability pension protections for uninsured workers under Provisional Article 2 added to Law No. 2022 by Law No. 6111 in 2011 (subject to an application within three months and at least 15% loss of occupational earning capacity).",
     "iktidar_faili_ve_mekanizma": "Subcontracted fast-fashion supply chains relying on unregistered workshops and lack of occupational safety enforcement, shifting lethal silica exposure onto uninsured young migrants and rural workers.",
     "silinen_isimler": [
       "Informal young sandblasting workers omitted for years from official occupational-disease registries due to lack of social security enrollment",
@@ -1879,21 +1972,21 @@
       },
       {
         "tur": "Legislation / Transcript",
-        "referans": "Turkish Ministry of Health Circular No. 2009/24 (27 March 2009, Ref. B100TSH0100006-140-01 / 9805 — Workplace Ban on Denim Sandblasting)",
+        "referans": "Turkish Ministry of Health, General Directorate of Primary Health Care Services, Circular No. 2009/24 (27 March 2009, Ref. B100TSH0100006-140-01 / 9805 — Workplace Ban on Denim Sandblasting)",
         "kanit_notu": "Provides the official signed Ministry of Health circular enforcing Turkey's pioneering 2009 national ban on workplace textile silica sandblasting (Circular 2009/24, Directives & Circulars Compendium, p. 473).",
         "url": "https://dosyasb.saglik.gov.tr/Eklenti/48333/0/kot-kum-genelgesipdf.pdf",
         "url_etiketi": "Ministry of Health Official PDF (2009/24)"
       },
       {
         "tur": "Legislation / Transcript",
-        "referans": "Law No. 6111 (25 Feb 2011, OG No. 27857 Mük.) adding Provisional Article 2 to Law No. 2022",
+        "referans": "Law No. 6111 (25 Feb 2011, Official Gazette No. 27857, duplicate issue) adding Provisional Article 2 to Law No. 2022",
         "kanit_notu": "Documents the February 2011 statutory provision granting monthly disability pensions and healthcare coverage to previously uninsured silicosis workers.",
-        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2022&MevzuatTur=1&MevzuatTertip=5",
-        "url_etiketi": "Official Statute (Law No. 2022)"
+        "url": "https://www.resmigazete.gov.tr/eskiler/2011/02/20110225M1-1.htm",
+        "url_etiketi": "Official Gazette (Law No. 6111)"
       },
       {
         "tur": "Academic Book",
-        "referans": "David Rosner & Gerald Markowitz, Deadly Dust: Silicosis and the Politics of Occupational Disease in Twentieth-Century America (Princeton University Press, 1991)",
+        "referans": "David Rosner & Gerald Markowitz, Deadly Dust: Silicosis and the Politics of Occupational Disease in Twentieth-Century America (Ann Arbor: University of Michigan Press, 2006; first edition Princeton University Press, 1991)",
         "kanit_notu": "Situates Turkish silicosis organizing within twentieth-century occupational silica lung disease history.",
         "url": "https://doi.org/10.3998/mpub.124394",
         "url_etiketi": "DOI"
@@ -1912,7 +2005,7 @@
       "Racism and Colonialism",
       "Class Divide and Poverty"
     ],
-    "ozet": "At Vienna General Hospital in 1847, Ignaz Semmelweis observed that maternal mortality from puerperal fever in the physicians' First Clinic (98.4 per 1,000 births across the 1840–1846 period documented in Irvine Loudon's 2013 study) was nearly triple that of the midwives' Second Clinic (36.2 per 1,000 births); following his May 1847 introduction of chlorinated-lime handwashing, deaths fell sharply—providing strong clinical evidence of hand-borne transmission even though he faced institutional ostracism. Nearly two centuries later, dismissing women's symptom reports remains fatal. The WHO's 2014 statement recognized disrespect in childbirth as a human-rights issue, while a 2019 CDC MMWR report documented that Black and Indigenous mothers in the U.S. died from pregnancy-related causes at 3.2 and 2.3 times the rate of white women (symbolized by CDC epidemiologist Dr. Shalon Irving's 2017 death).",
+    "ozet": "At Vienna General Hospital in 1847, Ignaz Semmelweis observed that maternal mortality from puerperal fever in the physicians' First Clinic (98.4 per 1,000 births across the 1840–1846 period documented in Irvine Loudon's 2013 study) was nearly triple that of the midwives' Second Clinic (36.2 per 1,000 births); following his May 1847 introduction of chlorinated-lime handwashing, deaths fell sharply—providing strong clinical evidence of hand-borne transmission even though he faced institutional ostracism. Nearly 180 years later, dismissing women's symptom reports remains fatal. The WHO's 2014 statement recognized disrespect in childbirth as a human-rights issue, while a 2019 CDC MMWR report documented that Black and Indigenous mothers in the U.S. died from pregnancy-related causes at 3.2 and 2.3 times the rate of white women (symbolized by CDC epidemiologist Dr. Shalon Irving's 2017 death).",
     "iktidar_faili_ve_mekanizma": "Hierarchical clinical authority, non-consensual obstetric interventions, and implicit bias leading clinicians to dismiss pain and postpartum warning signs among Black, Indigenous, and low-income mothers.",
     "silinen_isimler": [
       "Impoverished women who died from preventable puerperal fever in 19th-century hospital wards",
@@ -1976,7 +2069,7 @@
     "direnis_ve_karsi_bellek": "The 1993 NIH Revitalization Act and 2022 U.S. FDORA diversity action plan mandates; medical societies formally removing race adjustments from eGFR (2021) and spirometry (2023); and inclusive biobank initiatives such as NIH's 'All of Us.'",
     "bugunku_izi": "Provides the scientific basis for mandatory demographic representation and sex-aware dosing across clinical trials.",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
-    "belirsizlik_ve_sinir": "Regulators, academia, and pharmaceutical developers have expanded diversity frameworks over the past decade, yet legacy drugs and historical datasets mean representational gaps are closing only gradually.",
+    "belirsizlik_ve_sinir": "Regulators, academia, and pharmaceutical developers have expanded diversity frameworks over the past decade, yet legacy drugs and historical datasets mean representational gaps are closing only gradually. FDA removed the draft guidance from its website in January 2025 and restored it in February 2025 under a court order; the statutory deadline for final guidance passed in June 2025.",
     "kaynaklar": [
       {
         "tur": "Peer-Reviewed Article",
@@ -2097,7 +2190,7 @@
     "arastirma_notu_adsizlik": "Participant anonymity is an essential privacy safeguard, yet the absence of transparent socioeconomic reporting can obscure patterns of economic vulnerability.",
     "direnis_ve_karsi_bellek": "ICH-GCP global standards (1996), the EU-backed TRUST Code (2018) banning ethics dumping, Declaration of Helsinki Article 34 (post-trial access), patient-group co-design of protocols, and WHO/MSF monitoring of attacks on healthcare in conflict zones.",
     "bugunku_izi": "Not rejecting clinical trials, but ensuring uniform global ethical oversight, local research capacity building, post-trial access, and fair participation across all stakeholders.",
-    "kanit_seviyesi": "Myth vs. Archive Investigation",
+    "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
     "belirsizlik_ve_sinir": "Popular claims that pharmaceutical firms conduct secret first-in-human trials inside active war zones are not supported by regulatory practice or data-integrity requirements. In the 1996 Kano meningitis dispute, a 2009 compensation settlement was reached without an admission of legal liability.",
     "kaynaklar": [
       {
@@ -2153,11 +2246,32 @@
         "url_etiketi": "PubMed"
       },
       {
-        "tur": "Primary Archive",
-        "referans": "Global Forum for Health Research, The 10/90 Report (1999); Medicines Patent Pool & DNDi Impact Reports; WTO TRIPS Policy Debates (2020–2022)",
-        "kanit_notu": "Documents the 10/90 Research Gap report, Medicines Patent Pool data, and pandemic TRIPS waiver records.",
+        "tur": "Institutional Report",
+        "referans": "Global Forum for Health Research, The 10/90 Report on Health Research 2000 (Geneva, 2000)",
+        "kanit_notu": "Landmark report documenting that under 10% of global health R&D targeted conditions causing ~90% of global disease burden.",
+        "url": "https://wellcomecollection.org/works/k35kwubf",
+        "url_etiketi": "Wellcome Collection"
+      },
+      {
+        "tur": "International Declaration / Statute",
+        "referans": "World Trade Organization (WTO), Doha Declaration on the TRIPS Agreement and Public Health (WT/MIN(01)/DEC/2, 2001)",
+        "kanit_notu": "Ministerial declaration affirming TRIPS flexibility to protect public health and access to medicines.",
         "url": "https://www.wto.org/english/thewto_e/minist_e/min01_e/mindecl_trips_e.htm",
-        "url_etiketi": "WTO / DNDi Record"
+        "url_etiketi": "WTO"
+      },
+      {
+        "tur": "Institutional Report",
+        "referans": "Medicines Patent Pool (MPP) Progress & Impact Reports",
+        "kanit_notu": "Documents generic licensing access expansion across HIV, viral hepatitis, and essential medicines.",
+        "url": "https://medicinespatentpool.org/progress-achievements/impact",
+        "url_etiketi": "MPP Impact"
+      },
+      {
+        "tur": "Institutional Report",
+        "referans": "Drugs for Neglected Diseases initiative (DNDi), Annual & Medical Impact Reports",
+        "kanit_notu": "Documents non-profit collaborative R&D deliveries for neglected tropical diseases.",
+        "url": "https://dndi.org/about/annual-reports/",
+        "url_etiketi": "DNDi Annual Reports"
       }
     ]
   },
@@ -2184,7 +2298,7 @@
     "direnis_ve_karsi_bellek": "Rare-disease patient coalitions advocating for universal newborn screening, affordability clauses attached to publicly funded discoveries, pricing transparency, and cross-country joint procurement.",
     "bugunku_izi": "Forging transparent public-interest pricing and access frameworks that sustain high-risk biomedical innovation without overwhelming public healthcare budgets in middle-income countries.",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
-    "belirsizlik_ve_sinir": "High clinical failure rates and late-stage development costs in rare diseases are genuine; the policy critique targets not innovation itself, but the conversion of publicly and philanthropically seeded discoveries into opaque high exclusive pricing that strains public access.",
+    "belirsizlik_ve_sinir": "High clinical failure rates and late-stage development costs in rare diseases are genuine; the policy critique targets not innovation itself, but the conversion of publicly and philanthropically seeded discoveries into opaque high exclusive pricing that strains public access. The EU orphan medicines regulation (EC) No 141/2000 is being repealed by the pharmaceutical package published in the Official Journal of the EU on 3 December 2026 and entering into force on 23 December 2026 (Regulation (EU) 2026/2648 and Directive (EU) 2026/2649); the new rules apply after a two-year transition.",
     "kaynaklar": [
       {
         "tur": "Peer-Reviewed Article",
@@ -2195,17 +2309,31 @@
       },
       {
         "tur": "Peer-Reviewed Article",
-        "referans": "E. G. Cleary et al., 'Contribution of NIH funding to new drug approvals 2010–2016', PNAS, 115(10), 2018; R. K. Nayak, J. Avorn & A. S. Kesselheim, BMJ, 367, 2019, l5766",
-        "kanit_notu": "Establishes substantial public NIH scientific funding behind newly approved high-priced orphan pharmaceuticals.",
+        "referans": "Ekaterina G. Cleary, Jennifer M. Beierlein, Navleen S. Khanuja, Laura M. McNamee & Fred D. Ledley, 'Contribution of NIH funding to new drug approvals 2010–2016', PNAS, 115(10), 2018, 2329–2334",
+        "kanit_notu": "Documents NIH public research funding linked to every new drug approved by the FDA from 2010 to 2016.",
         "url": "https://doi.org/10.1073/pnas.1715368115",
-        "url_etiketi": "DOI (PNAS / BMJ)"
+        "url_etiketi": "DOI (PNAS 2018)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Rahul K. Nayak, Jerry Avorn & Aaron S. Kesselheim, 'Public sector financial support for late stage discovery of new drugs in the United States: cohort study', BMJ, 367, 2019, l5766 (PMID: 31645328)",
+        "kanit_notu": "Quantifies public-sector financial contributions to late-stage discovery of new therapeutic drugs.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31645328/",
+        "url_etiketi": "PubMed (PMID: 31645328)"
       },
       {
         "tur": "Legislation / Transcript",
-        "referans": "European Parliament & Council Regulation (EC) No 141/2000 on orphan medicinal products (EUR-Lex)",
-        "kanit_notu": "Primary EU legislation defining orphan drug criteria and 10-year market exclusivity.",
+        "referans": "European Parliament & Council Regulation (EC) No 141/2000 on orphan medicinal products (EUR-Lex) (being repealed by Regulation (EU) 2026/2648)",
+        "kanit_notu": "Provides the foundational EU orphan-drug 10-year market exclusivity framework.",
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32000R0141",
-        "url_etiketi": "EUR-Lex (EC 141/2000)"
+        "url_etiketi": "EUR-Lex (141/2000)"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "Regulation (EU) 2026/2648 & Directive (EU) 2026/2649 (EU Pharma Package, Official Journal of the EU, 3 December 2026; entry into force 23 December 2026)",
+        "kanit_notu": "Reforms EU orphan medicinal governance and repeals Regulation (EC) No 141/2000 after a two-year transition (as of December 2026).",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2648",
+        "url_etiketi": "EUR-Lex (2026/2648)"
       }
     ]
   }

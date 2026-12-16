@@ -4,6 +4,10 @@ import { execFileSync } from "node:child_process";
 
 const ROOT = process.cwd();
 const CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
+const SITE_CONFIG = JSON.parse(
+  fs.readFileSync(path.join(ROOT, "data/site-config.json"), "utf8")
+);
+const VERSION = SITE_CONFIG.proje.surum;
 
 function imgDataUri(relPath) {
   const abs = path.join(ROOT, "public", relPath.replace(/^\//, ""));
@@ -29,14 +33,14 @@ function escapeHtml(s) {
 
 const CONTENT = {
   tr: {
-    docTitle: "Tıbbın Hafızası — Eğitmen ve Atölye Kolaylaştırıcı Kılavuzu (v2.1)",
+    docTitle: `Tıbbın Hafızası — Eğitmen ve Atölye Kolaylaştırıcı Kılavuzu (${VERSION})`,
     topLabel: "SAĞLIK HAKKI DERNEĞİ · HAFIZA MERKEZİ – HAFIZA VE GENÇLİK PROGRAMI",
     title: "Tıbbın Hafızası — Eğitmen ve Atölye Kolaylaştırıcı Kılavuzu",
     subtitle:
       "Tıp ve Sağlık Bilimleri Dersleri, Gençlik Atölyeleri ve Sivil Toplum Buluşmaları İçin Uygulamalı Kullanım Rehberi",
     summaryStrip:
-      "47 Belgeli Vaka · 9 Tıbbi Nesne · 28 Gölge Arşiv Kaydı (17+11) · 26 Etik Dönüm Noktası · 20 Slaytlık Sunum · CC BY-NC-SA 4.0 · hafiza.saglikhakki.net",
-    footerLeft: "Tıbbın Hafızası · Eğitmen & Atölye Kılavuzu (v2.1 · CC BY-NC-SA 4.0)",
+      "47 Belgeli Vaka · 9 Tıbbi Nesne · 28 Gölge Arşiv Kaydı (17+11) · 27 Etik Dönüm Noktası · 20 Slaytlık Sunum · CC BY-NC-SA 4.0 · hafiza.saglikhakki.net",
+    footerLeft: `Tıbbın Hafızası · Eğitmen & Atölye Kılavuzu (${VERSION} · CC BY-NC-SA 4.0)`,
     footerRight: "hafiza.saglikhakki.net · bilgi@saglikhakki.net",
     sec1Title: "1. Amaç, Bilim Yanlısı Çerçeve ve Kolaylaştırıcı İlkeleri",
     whoLabel: "Bu Kılavuz Kimin İçin?",
@@ -73,7 +77,7 @@ const CONTENT = {
         steps: [
           "0–10 dk: 20 Slaytlık Sunum'dan Slayt 01–04 ile kavramsal çerçeve (İstismar ve Dışlanma eksenleri).",
           '10–25 dk: `/tr/nesneler` "Atölye Modu"nda 3 nesnenin (Spekulum, Nabız Oksimetresi, Aydınlatılmış Onam Süreci) gizli faturasını açma.',
-          "25–40 dk: Seçilen 1 vaka çifti üzerinden sınıf tartışması (örn. 1524 Osmanlı Rıza Senetleri vs. 1947 Nürnberg Kodu).",
+          "25–40 dk: Seçilen 1 vaka çifti üzerinden sınıf tartışması (örn. 1527 Osmanlı Rıza Senetleri vs. 1947 Nürnberg Kodu).",
           "40–45 dk: 5 Onam Sorusu Cep Kartı'nın dağıtımı/paylaşımı.",
         ],
       },
@@ -107,21 +111,21 @@ const CONTENT = {
       {
         title: "Modül A — Rıza Bir İmza Kâğıdı Değildir",
         cases:
-          "#02 Osmanlı Şer'iyye Sicilleri Cerrahi Rıza Senetleri (1524–1677), #19 Tuskegee (1932–1972) & 1979 Belmont Raporu, #26 Henrietta Lacks (1951–2023), #40 Havasupai (1990–2010).",
+          "#02 Osmanlı Şer'iyye Sicilleri Cerrahi Rıza Senetleri (1527–1677), #19 Tuskegee (1932–1972) & 1979 Belmont Raporu, #26 Henrietta Lacks (1951–2026), #40 Havasupai (1990–2010).",
         prompts:
-          '1524 tarihli bir kadı sicili ibra belgesi ile modern aydınlatılmış onam süreci arasındaki temel fark nedir? "Geniş onam" formları biyobankalarda ve genetik araştırmalarda hangi riskleri doğurur?',
+          '1527 (kaynak makalede 1524) tarihli bir kadı sicili ibra belgesi ile modern aydınlatılmış onam süreci arasındaki temel fark nedir? "Geniş onam" formları biyobankalarda ve genetik araştırmalarda hangi riskleri doğurur?',
       },
       {
         title: "Modül B — Söylenti vs. Arşiv ve Bilimsel Dürüstlük",
         cases:
-          "#12 Seydibeşir Belge Sınavı (1914–1921, 1921 TBMM Zabıt Ceridesi tıpkıbasımı), #10 Britanya Hindistanı & Mulkowal Olayı (1896–1907, Haffkine'in aklanması), #18 Lübeck BCG (1930) & Elixir Sulfanilamide (1937).",
+          "#12 Seydibeşir Belge Sınavı (1914–1921, 1921 TBMM Zabıt Ceridesi s. 328–329 tıpkıbasımı), #10 Britanya Hindistanı & Mulkowal Olayı (1896–1907, Haffkine'in aklanması), #18 Lübeck BCG (1930) & Elixir Sulfanilamide (1937).",
         prompts:
           "Popüler söylentiyi birincil arşivle test etmek sağlık okuryazarlığını nasıl güçlendirir? Üretim/sterilite kazalarını tartışırken aşı ve bilim karşıtlığına düşmeden kalite kontrolü (GMP) ve şeffaf soruşturmanın önemi nasıl anlatılır?",
       },
       {
         title: "Modül C — İçeriden Etik İtiraz ve Hekim Dayanışması",
         cases:
-          "#13 Erzurum 1915 (Dr. Tevfik Sağlam & Dr. Reşat Rıza), #14 Öncü Kadın Hekimler (Dr. Safiye Ali), #31 Talidomid (Dr. Frances Kelsey), #30 Willowbrook & Dr. Henry Beecher (1966), #32 Sovyet Cezalandırıcı Psikiyatrisi (Dr. Semyon Gluzman), #37 Prof. Dr. Türkan Saylan, #41 Kot Taşlama İşçileri ve Hekim Dayanışması.",
+          "#14 Öncü Kadın Hekimler (İrini Ana Piliyoti, Dr. Zaruhi Kavalcıyan & Dr. Safiye Ali), #31 Talidomid (Dr. Frances Kelsey), #30 Willowbrook & Dr. Henry Beecher (1966), #32 Sovyet Cezalandırıcı Psikiyatrisi (Dr. Semyon Gluzman), #37 Prof. Dr. Türkan Saylan (İstanbul Lepra Hastanesi), #41 Kot Taşlama İşçileri ve Hekim Dayanışması.",
         prompts:
           'Hangi koşullarda hekimler ve sağlık emekçileri kendi mesleki/kurumsal sistemlerinin içinden etik itiraz üretebilmiştir? Bugün kliniklerde veya araştırmalarda "içeriden öz-denetim" nasıl güvence altına alınır?',
       },
@@ -130,7 +134,7 @@ const CONTENT = {
         cases:
           "#43 Varsayılan İnsan Normu (%78 GWAS — Sirugo et al. 2019, eGFR/spirometri reformları), #44 Nabız Oksimetresi & Algoritma Önyargısı (2019–2020), #45 Güncel Klinik Araştırma Ekolojisi (ICH-GCP, TRUST Kodu), #46 10/90 Açığı, #47 Nadir Hastalıklar ve Pazar Münhasırlığı.",
         prompts:
-          "Kötü niyet olmaksızın da klinik cihazlar ve yapay zekâ neden eşitsizlik üretebilir? Kamu, akademi, ilaç/sağlık teknolojisi ekosistemi ve hasta örgütleri (FDORA 2022 taslak çerçevesi, hasta danışma kurulları, MPP, DNDi) bu açığı kapatmak için hangi somut rolleri üstlenebilir?",
+          "Kötü niyet olmaksızın da klinik cihazlar ve yapay zekâ neden eşitsizlik üretebilir? Kamu, akademi, ilaç/sağlık teknolojisi ekosistemi ve hasta örgütleri (FDORA 2022 — Aralık 2026 itibarıyla taslak kılavuz aşamasında, hasta danışma kurulları, MPP, DNDi) bu açığı kapatmak için hangi somut rolleri üstlenebilir?",
       },
     ],
     sec4Title: "4. Uygulamalı Egzersizler ve Zor Sorular Rehberi",
@@ -152,7 +156,7 @@ const CONTENT = {
       },
       {
         q: '"Hekimleri tek taraflı suçlu mu gösteriyorsunuz?"',
-        a: "Hayır. Sergi her ihlalin yanında içeriden etik itiraz üreten hekimleri (Tevfik Sağlam, Frances Kelsey, Henry Beecher, Semyon Gluzman, Nusret Fişek, Türkan Saylan, Türk göğüs hastalıkları hekimleri) aynı görünürlükle belgeler.",
+        a: "Hayır. Sergi her ihlalin yanında içeriden etik itiraz üreten hekimleri (Frances Kelsey, Henry Beecher, Semyon Gluzman, Nusret Fişek, Türkan Saylan, Türk göğüs hastalıkları hekimleri) aynı görünürlükle belgeler.",
       },
       {
         q: '"İlaç endüstrisini veya kamu kurumlarını toptan hedef mi alıyorsunuz?"',
@@ -168,21 +172,21 @@ const CONTENT = {
       "Tüm materyaller CC BY-NC-SA 4.0 lisansıyla ticari olmayan eğitim ve araştırma amaçlı serbestçe kullanılabilir ve çoğaltılabilir.",
     citationLabel: "Önerilen Atıf (APA 7)",
     citationText:
-      "Uğurlu, E. B., & Sağlık Hakkı Derneği. (2026). Tıbbın Hafızası: Beden, İktidar ve Adil Tıp İçin Dijital Arşiv (v2.1). Sağlık Hakkı Derneği · Hafıza Merkezi – Hafıza ve Gençlik Programı. https://hafiza.saglikhakki.net",
+      `Uğurlu, E. B., & Sağlık Hakkı Derneği. (2026). Tıbbın Hafızası: Beden, İktidar ve Adil Tıp İçin Dijital Arşiv (${VERSION}). Sağlık Hakkı Derneği · Hafıza Merkezi – Hafıza ve Gençlik Programı. https://hafiza.saglikhakki.net · DOI: 10.5281/zenodo.25111011`,
     contactLabel: "İletişim ve Açık Katkı",
     contactText:
       "Yeni birincil belge, düzeltme önerisi veya atölye geri bildirimleri için: bilgi@saglikhakki.net · hafiza.saglikhakki.net",
   },
   en: {
-    docTitle: "Memory of Medicine — Educator & Workshop Facilitator Guide (v2.1)",
+    docTitle: `Memory of Medicine — Educator & Workshop Facilitator Guide (${VERSION})`,
     topLabel:
       "HEALTH RIGHT ASSOCIATION · TRUTH JUSTICE MEMORY CENTER – MEMORY AND YOUTH PROGRAM",
     title: "Memory of Medicine — Educator & Workshop Facilitator Guide",
     subtitle:
       "Practical Teaching & Discussion Handbook for Medical Humanities Seminars, Health-Science Classrooms, and Civil-Society Workshops",
     summaryStrip:
-      "47 Documented Dossiers · 9 Medical Objects · 28 Shadow Archive Records (17+11) · 26 Ethics Milestones · 20-Slide Deck · CC BY-NC-SA 4.0 · hafiza.saglikhakki.net",
-    footerLeft: "Memory of Medicine · Educator & Workshop Guide (v2.1 · CC BY-NC-SA 4.0)",
+      "47 Documented Dossiers · 9 Medical Objects · 28 Shadow Archive Records (17+11) · 27 Ethics Milestones · 20-Slide Deck · CC BY-NC-SA 4.0 · hafiza.saglikhakki.net",
+    footerLeft: `Memory of Medicine · Educator & Workshop Guide (${VERSION} · CC BY-NC-SA 4.0)`,
     footerRight: "hafiza.saglikhakki.net · bilgi@saglikhakki.net",
     sec1Title: "1. Purpose, Pro-Science Framework & Facilitation Principles",
     whoLabel: "Who Is This Guide For?",
@@ -219,7 +223,7 @@ const CONTENT = {
         steps: [
           "0–10 min: Conceptual overview using Slides 01–04 of the 20-Slide Deck (Axes of Exploitation & Exclusion).",
           "10–25 min: Interactive reveal of 3 objects in `/en/nesneler` Workshop Mode (Vaginal Speculum, Pulse Oximeter, Informed Consent Process & Form).",
-          "25–40 min: Focused comparison of 1 case pair (e.g., 1524 Ottoman Surgical Consent Deeds vs. 1947 Nuremberg Code).",
+          "25–40 min: Focused comparison of 1 case pair (e.g., 1527 Ottoman Surgical Consent Deeds vs. 1947 Nuremberg Code).",
           "40–45 min: Distribute/display the printable 5 Informed Consent Questions pocket card (`/en/gelecek`).",
         ],
       },
@@ -253,21 +257,21 @@ const CONTENT = {
       {
         title: "Module A — Consent Is an Active Process, Not a Signature",
         cases:
-          "#02 Ottoman Sharia Court Surgical Consent Deeds (1524–1677), #19 Tuskegee (1932–1972) & 1979 Belmont Report, #26 Henrietta Lacks (1951–2023), #40 Havasupai (1990–2010).",
+          "#02 Ottoman Sharia Court Surgical Consent Deeds (1527–1677), #19 Tuskegee (1932–1972) & 1979 Belmont Report, #26 Henrietta Lacks (1951–2026), #40 Havasupai (1990–2010).",
         prompts:
-          'How does a 16th-century Ottoman surgical liability waiver (rıza-nâme) differ from contemporary biomedical informed consent? What risks arise when vague "broad consent" clauses govern modern biobanks and genomic data?',
+          'How does a 1527 (1524 in source article) Ottoman surgical liability waiver (rıza-nâme) differ from contemporary biomedical informed consent? What risks arise when vague "broad consent" clauses govern modern biobanks and genomic data?',
       },
       {
         title: "Module B — Myth vs. Archive & Scientific Rigor",
         cases:
-          "#12 Ottoman WWI POWs & Seydibeşir (1914–1921, featuring the May 28, 1921 TBMM Proceedings facsimile), #10 British India & the Mulkowal Incident (1896–1907, Haffkine's 1907 exoneration), #18 Lübeck BCG (1930) & Elixir Sulfanilamide (1937).",
+          "#12 Ottoman WWI POWs & Seydibeşir (1914–1921, featuring the May 28, 1921 TBMM Proceedings pp. 328–329 facsimile), #10 British India & the Mulkowal Incident (1896–1907, Haffkine's 1907 exoneration), #18 Lübeck BCG (1930) & Elixir Sulfanilamide (1937).",
         prompts:
           "How does checking popular rumors against primary parliamentary or scientific records strengthen public health literacy? How can we examine historical contamination or safety tragedies transparently to reinforce GMP and regulatory oversight without feeding anti-vaccine misinformation?",
       },
       {
         title: "Module C — Internal Clinical Dissent & Solidarity",
         cases:
-          "#13 Erzurum 1915 (Dr. Tevfik Sağlam & Dr. Reşat Rıza), #14 Pioneer Women Physicians (Dr. Safiye Ali), #31 Thalidomide (Dr. Frances Kelsey), #30 Willowbrook & Dr. Henry Beecher (1966), #32 Soviet Punitive Psychiatry (Dr. Semyon Gluzman), #37 Prof. Dr. Türkan Saylan, #41 Denim Sandblasters & Physician Solidarity.",
+          "#14 Pioneer Women Physicians (İrini Ana Piliyoti, Dr. Zaruhi Kavalcıyan & Dr. Safiye Ali), #31 Thalidomide (Dr. Frances Kelsey), #30 Willowbrook & Dr. Henry Beecher (1966), #32 Soviet Punitive Psychiatry (Dr. Semyon Gluzman), #37 Prof. Dr. Türkan Saylan (Istanbul Leprosy Hospital), #41 Denim Sandblasters & Physician Solidarity.",
         prompts:
           "What enabled clinicians and health workers to challenge unethical practices from within their own institutions? What institutional safeguards protect internal ethical dissent today?",
       },
@@ -276,7 +280,7 @@ const CONTENT = {
         cases:
           "#43 Default Human Norm (~78% European GWAS — Sirugo et al., Cell 2019; eGFR & spirometry reforms), #44 Pulse Oximetry & Algorithmic Bias (2019–2020), #45 Contemporary Clinical Trial Ecology (ICH-GCP, TRUST Code), #46 The 10/90 Gap, #47 Rare Diseases & Market Exclusivity.",
         prompts:
-          "How can clinical hardware and AI reproduce exclusion even without malicious intent? How can regulators, academia, health-tech/pharma ecosystems, and patient coalitions collaborate through concrete benchmarks (FDORA 2022 draft framework, patient advisory boards, MPP, DNDi) to narrow access and representation gaps?",
+          "How can clinical hardware and AI reproduce exclusion even without malicious intent? How can regulators, academia, health-tech/pharma ecosystems, and patient coalitions collaborate through concrete benchmarks (FDORA 2022 draft guidance as of December 2026, patient advisory boards, MPP, DNDi) to narrow access and representation gaps?",
       },
     ],
     sec4Title: "4. Hands-On Exercises & Handling Tough Questions",
@@ -298,7 +302,7 @@ const CONTENT = {
       },
       {
         q: '"Does this portray physicians as villains?"',
-        a: "No. Alongside abuses, the archive highlights clinicians who risked their careers to defend research ethics and patient dignity (Sağlam, Kelsey, Beecher, Gluzman, Fişek, Saylan, and Turkish pulmonologists).",
+        a: "No. Alongside abuses, the archive highlights clinicians who risked their careers to defend research ethics and patient dignity (Kelsey, Beecher, Gluzman, Fişek, Saylan, and Turkish pulmonologists).",
       },
       {
         q: '"Is this a one-sided attack on industry or governments?"',
@@ -314,7 +318,7 @@ const CONTENT = {
       "Freely usable and adaptable for non-commercial teaching and research under CC BY-NC-SA 4.0.",
     citationLabel: "Suggested Citation (APA 7)",
     citationText:
-      "Uğurlu, E. B., & Health Right Association. (2026). Memory of Medicine: Digital Archive on Bodies, Power, and Equitable Healthcare (v2.1). Health Right Association · Truth Justice Memory Center – Memory and Youth Program. https://hafiza.saglikhakki.net",
+      `Uğurlu, E. B., & Health Right Association. (2026). Memory of Medicine: Digital Archive on Bodies, Power, and Equitable Healthcare (${VERSION}). Health Right Association · Truth Justice Memory Center – Memory and Youth Program. https://hafiza.saglikhakki.net · DOI: 10.5281/zenodo.25111011`,
     contactLabel: "Contact & Open Contributions",
     contactText:
       "Submit primary sources, corrections, or classroom feedback via bilgi@saglikhakki.net · hafiza.saglikhakki.net.",
@@ -733,7 +737,7 @@ function buildGuideHtml(locale) {
       </div>
       <div class="doc-badge">
         <img src="${projectEmblem}" alt="" />
-        <span>${locale === "tr" ? "v2.1 · A4 EĞİTMEN KILAVUZU" : "v2.1 · A4 FACILITATOR GUIDE"}</span>
+        <span>${locale === "tr" ? `${VERSION} · A4 EĞİTMEN KILAVUZU` : `${VERSION} · A4 FACILITATOR GUIDE`}</span>
       </div>
     </div>
     <div class="top-kicker">${escapeHtml(c.topLabel)}</div>

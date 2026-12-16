@@ -190,6 +190,11 @@ export function SiteFooter({
                 {ui.labels.colophon_link}
               </Link>
             </div>
+            <div className="font-mono-code text-[10px] text-[var(--ink-muted)]/85">
+              {locale === "tr"
+                ? `Sürüm ${siteConfig.proje.surum} · Son güncelleme: ${siteConfig.proje.son_guncelleme.tr}`
+                : `Version ${siteConfig.proje.surum} · Last updated: ${siteConfig.proje.son_guncelleme.en}`}
+            </div>
           </div>
         </div>
       </div>

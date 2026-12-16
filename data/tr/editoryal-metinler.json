@@ -16,7 +16,7 @@
       "sahne": 3,
       "etiket": "KÜRESELDEN YERELE",
       "baslik": "Bu hikâye yalnızca 'uzak bir geçmişin' ya da 'başka kıtaların' hikâyesi değil.",
-      "metin": "Alabama'daki Anarcha ile Osmanlı'da 'cahil acuze' diye dışlanan geleneksel ebe; Ravensbrück'teki Polonyalı kadın mahkûm ile 1. Dünya Savaşı esir kamplarında travması görmezden gelinen Osmanlı eri; İstanbul Lepra Hastanesi'nde (1981–2002) cüzzam damgasını kıran Prof. Dr. Türkan Saylan, kot taşlama işçileriyle omuz omuza duran göğüs hastalıkları hekimleri ve bugün koyu ten tonunu okumakta zorlanan nabız oksimetresi aynı tarihsel eksenin parçalarıdır."
+      "metin": "Alabama'daki Anarcha ile Osmanlı'da 'cahil acuze' diye dışlanan geleneksel ebe; Ravensbrück'teki Polonyalı kadın mahkûm ile 1. Dünya Savaşı esir kamplarında travması görmezden gelinen Osmanlı eri; Sağlık Bakanlığı İstanbul Lepra Hastanesi'nde (Bakırköy, 1981–2002) cüzzam damgasını kıran Prof. Dr. Türkan Saylan, kot taşlama işçileriyle omuz omuza duran göğüs hastalıkları hekimleri ve bugün koyu ten tonunu okumakta zorlanan nabız oksimetresi aynı tarihsel eksenin parçalarıdır."
     },
     {
       "sahne": 4,
@@ -113,10 +113,17 @@
   ],
   "guncelleme_gunlugu": [
     {
+      "tarih": "17 Aralık 2026",
+      "surum": "v2.2.1",
+      "baslik": "Osmanlı Arşivi (BOA) Belgeleri, Bağımsız Denetim Düzeltmeleri, 2026 Güncellemeleri & PDF Sıkıştırma",
+      "aciklama": "T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı Osmanlı Arşivi'nden (BOA) temin edilen 9 belge kodu ve 4 tıpkıbasım (İ..HUS. 47/26, BEO 790/59230, İ..MSM. 90/2577, İ..MSM. 89/2547, İ..DH. 679/47296 vb.) Piliyoti, Karantina ve Toptaşı dosyalarına işlendi; 1527 Bursa Hicrî/Miladî çevrim farkı, 1966/1967 David Reimer, 1890 Ebb Cade, 15.000 Seydibeşir ve 839 sayılı Kanun düzeltmeleri yapıldı; 1931 Richtlinien için ZÄF s. 300 kamu malı baskısı eklendi; Lacks/Novartis (Şubat 2026), Gluzman (Şubat 2026), AB 2026/2648 ilaç paketi ve 27 Ekim 2026 Elektronik Rıza Yönetmeliği (RG 33413) eklendi; tek DOI (10.5281/zenodo.25111011) standardı korundu ve sunum PDF'leri <3 MB olacak biçimde yeniden derlendi.",
+      "bagli_vaka_id": "dr-safiye-ali-direnis-1923"
+    },
+    {
       "tarih": "14 Aralık 2026",
       "surum": "v2.2.0",
       "baslik": "Kapsamlı Arşiv, Kanıt Katmanı, Medya/Telif, Çok Dilli HTML, KVKK & Performans Yenilemesi",
-      "aciklama": "47 vaka dosyası ve ekli birincil belgeler eleştirel denetim doğrultusunda revize edildi: Seydibeşir (TBMM 1921 tutanak okuması), Erzurum 1915, Cüzzam/Saylan (Bankura bağlantısı kaldırılıp İstanbul Lepra & Lepr Rev PMID'leri eklendi), İnterseks/Reimer, 1936 TCK m.471 ve FDORA (taslak kılavuz) metinleri kanıt sınırlarına göre yeniden kalibre edildi; 151 doğrulanmış vaka kaynağı + 26 etik eşik (177 kayıt) eşitlendi. Telif/hassasiyet notu taşıyan 3 görsel kaldırıldı, 20 PNG görseli WebP'ye dönüştürüldü (%91 küçülme), çok dilli <html lang>, KVKK Aydınlatma özeti, Concept DOI (10.5281/zenodo.25111010), kök LICENSE, taranabilir vaka <Link> bağlantıları ve Türkçe karakter duyarsız arama eklendi.",
+      "aciklama": "47 vaka dosyası ve ekli birincil belgeler eleştirel denetim doğrultusunda revize edildi: Seydibeşir (TBMM 1921 tutanak okuması), Erzurum 1915, Cüzzam/Saylan (Bankura bağlantısı kaldırılıp İstanbul Lepra & Lepr Rev PMID'leri eklendi), İnterseks/Reimer, 1936 TCK m.471 ve FDORA (taslak kılavuz) metinleri kanıt sınırlarına göre yeniden kalibre edildi; 151 doğrulanmış vaka kaynağı + 26 etik eşik (177 kayıt) eşitlendi. Telif/hassasiyet notu taşıyan 3 görsel kaldırıldı, 20 PNG görseli WebP'ye dönüştürüldü (%91 küçülme), çok dilli <html lang>, KVKK Aydınlatma özeti, kök LICENSE, taranabilir vaka <Link> bağlantıları ve Türkçe karakter duyarsız arama eklendi.",
       "bagli_vaka_id": "osmanli-savas-esirleri-seydibesir-1914"
     },
     {
@@ -165,7 +172,7 @@
       "tarih": "11 Aralık 2026",
       "surum": "v1.2",
       "baslik": "Altı Yeni Vaka Dosyası ve Tarihsel Ayrıştırmalar (34 → 40 Vaka)",
-      "aciklama": "1524–1677 Osmanlı cerrahi rıza senetleri, Osmanlı-Cumhuriyet aşı hafızası, Lübeck/Elixir güvenliği, 224 sayılı Kanun ve Nusret Fişek, 1963 Brooklyn JCDH ve Havasupai dosyaları eklendi; Erzurum 1915 üç kanıt katmanına ayrıldı, Erken Cumhuriyet öjeni sınırına 1936 TCK 3038 sayılı Kanun eklendi ve İrini Anna Polidi ile Zaruhi Kavalcıyan kadın hekim tarihine işlendi.",
+      "aciklama": "1524–1677 Osmanlı cerrahi rıza senetleri, Osmanlı-Cumhuriyet aşı hafızası, Lübeck/Elixir güvenliği, 224 sayılı Kanun ve Nusret Fişek, 1963 Brooklyn JCDH ve Havasupai dosyaları eklendi; Erzurum 1915 üç kanıt katmanına ayrıldı, Erken Cumhuriyet öjeni sınırına 1936 TCK 3038 sayılı Kanun eklendi ve İrini Ana Piliyoti ile Zaruhi Kavalcıyan kadın hekim tarihine işlendi.",
       "bagli_vaka_id": "erzurum-tifus-etigi-tartismasi-1915"
     },
     {

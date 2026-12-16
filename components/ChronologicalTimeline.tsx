@@ -67,24 +67,24 @@ export function ChronologicalTimeline({
       key: "ERA_2",
       label:
         locale === "tr"
-          ? "Savaşlar, Öjeni & Karşı-Hafıza (1914–1948)"
-          : "Wars, Eugenics & Counter-Memory (1914–1948)",
+          ? "Savaşlar, Öjeni & Karşı-Hafıza (1900–1948)"
+          : "Wars, Eugenics & Counter-Memory (1900–1948)",
       range: [1900, 1948],
     },
     {
       key: "ERA_3",
       label:
         locale === "tr"
-          ? "Modern Tıp & İçeriden İfşa (1951–1979)"
-          : "Modern Medicine & Whistleblowing (1951–1979)",
+          ? "Modern Tıp & İçeriden İfşa (1949–1979)"
+          : "Modern Medicine & Whistleblowing (1949–1979)",
       range: [1949, 1979],
     },
     {
       key: "ERA_4",
       label:
         locale === "tr"
-          ? "21. Yüzyıl: Veri, Algoritma & Erişim (1983–Günümüz)"
-          : "21st C.: Data, Algorithms & Access (1983–Present)",
+          ? "Geç 20. ve 21. Yüzyıl (1980–Günümüz)"
+          : "Late 20th & 21st C. (1980–Present)",
       range: [1980, 10000],
     },
   ];
@@ -205,7 +205,7 @@ export function ChronologicalTimeline({
             <li
               key={vaka.id}
               className={`relative ${
-                !expanded && idx >= MOBILE_LIMIT ? "hidden sm:block" : ""
+                !expanded && idx >= MOBILE_LIMIT ? "hidden" : ""
               }`}
             >
               <span
@@ -294,7 +294,7 @@ export function ChronologicalTimeline({
               setExpanded(true);
             }
           }}
-          className="mt-5 w-full rounded border border-[var(--navy)]/40 bg-[var(--bg)] px-3 py-2 text-sm font-medium text-[var(--navy)] sm:hidden"
+          className="mt-5 w-full rounded border border-[var(--navy)]/40 bg-[var(--bg)] px-3 py-2 text-sm font-medium text-[var(--navy)] hover:border-[var(--navy)] hover:bg-[var(--surface)]"
         >
           {expanded
             ? locale === "tr"

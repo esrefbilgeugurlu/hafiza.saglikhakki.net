@@ -314,27 +314,14 @@ export default async function GizlilikPage({
                 ? "Kalıcı Akademik Atıf (DOI)"
                 : "Permanent Academic Citation (DOI)"}
             </dt>
-            <dd className="mt-1 flex flex-wrap items-center gap-x-4 gap-y-2">
+            <dd className="mt-1">
               <a
                 href="https://doi.org/10.5281/zenodo.25111011"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex flex-wrap items-center gap-1.5 font-mono-code text-xs font-medium text-[var(--navy)] hover:underline"
               >
-                <span>
-                  {locale === "tr" ? "Sürüm DOI:" : "Version DOI:"} 10.5281/zenodo.25111011
-                </span>
-                <ExternalLink className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              </a>
-              <a
-                href="https://doi.org/10.5281/zenodo.25111010"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex flex-wrap items-center gap-1.5 font-mono-code text-xs font-medium text-[var(--archive-blue)] hover:underline"
-              >
-                <span>
-                  {locale === "tr" ? "Kavram DOI (Tüm Sürümler):" : "Concept DOI (All Versions):"} 10.5281/zenodo.25111010
-                </span>
+                <span>10.5281/zenodo.25111011</span>
                 <ExternalLink className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
               </a>
             </dd>

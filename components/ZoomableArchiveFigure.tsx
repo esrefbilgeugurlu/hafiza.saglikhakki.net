@@ -3,7 +3,7 @@
 import React from "react";
 import { ZoomIn } from "lucide-react";
 import { useImageLightbox } from "./ImageLightboxContext";
-import { formatMediaDateLabel } from "@/lib/archive-data";
+import { formatMediaDateLabel, formatMediaLicense } from "@/lib/archive-data";
 import type { Locale } from "@/types/archive";
 
 export function ZoomableArchiveFigure({
@@ -61,7 +61,7 @@ export function ZoomableArchiveFigure({
         <div className="flex flex-wrap items-center justify-between gap-2 font-mono-code text-[10px] text-[var(--ink-muted)]">
           <span>{source}</span>
           <span>
-            {formatMediaDateLabel(year, source, locale)} · {license}
+            {formatMediaDateLabel(year, source, locale)} · {formatMediaLicense(license, locale)}
           </span>
         </div>
       </figcaption>

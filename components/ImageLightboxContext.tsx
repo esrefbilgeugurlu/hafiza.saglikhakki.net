@@ -3,7 +3,7 @@
 import React, { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";
 import { ExternalLink, X } from "lucide-react";
 import type { Locale } from "@/types/archive";
-import { formatMediaDateLabel } from "@/lib/archive-data";
+import { formatMediaDateLabel, formatMediaLicense } from "@/lib/archive-data";
 
 export interface LightboxPayload {
   src: string;
@@ -145,7 +145,7 @@ export function ImageLightboxProvider({
                                 locale
                               )
                             : null,
-                          item.license,
+                          item.license ? formatMediaLicense(item.license, locale) : null,
                         ]
                           .filter(Boolean)
                           .join(" · ")}

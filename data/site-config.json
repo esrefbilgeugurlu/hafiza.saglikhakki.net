@@ -28,7 +28,12 @@
       "tr",
       "en"
     ],
-    "program_baglantisi": "https://hafizavegenclik.org/projeler"
+    "program_baglantisi": "https://hafizavegenclik.org/projeler",
+    "surum": "v2.2.1",
+    "son_guncelleme": {
+      "tr": "17 Aralık 2026",
+      "en": "17 December 2026"
+    }
   },
   "kurumsal_kimlik": {
     "yurutucu_kurum": {

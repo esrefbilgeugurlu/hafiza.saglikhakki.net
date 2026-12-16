@@ -83,19 +83,19 @@ function main() {
   assert.equal(tr.golge.arsivsel_sessizlik.length, 11, "TR archival silence frames must be 11");
   assert.equal(en.golge.arsivsel_sessizlik.length, 11, "EN archival silence frames must be 11");
 
-  assert.equal(tr.etik.length, 26, "TR ethics milestones must be 26");
-  assert.equal(en.etik.length, 26, "EN ethics milestones must be 26");
+  assert.equal(tr.etik.length, 27, "TR ethics milestones must be 27");
+  assert.equal(en.etik.length, 27, "EN ethics milestones must be 27");
 
-  assert.equal(tr.belgeler.length, 12, "TR primary documents must be 12");
-  assert.equal(en.belgeler.length, 12, "EN primary documents must be 12");
+  assert.equal(tr.belgeler.length, 16, "TR primary documents must be 16");
+  assert.equal(en.belgeler.length, 16, "EN primary documents must be 16");
 
   const trCitations = tr.vakalar.reduce((sum, v) => sum + v.kaynaklar.length, 0);
   const enCitations = en.vakalar.reduce((sum, v) => sum + v.kaynaklar.length, 0);
   const expectedMasterBib = trCitations + tr.etik.length;
   assert.equal(trCitations, enCitations, "TR and EN total case citations must match");
-  assert.ok(trCitations >= 151, `Expected >= 151 case citations, got ${trCitations}`);
+  assert.ok(trCitations >= 171, `Expected >= 171 case citations, got ${trCitations}`);
 
-  // Regression guards against previously mislinked/deprecated URLs & addresses in data/
+  // Regression & Single-DOI guards across data/, app/, LICENSE, CITATION.cff
   for (const dirRel of ["data", "data/tr", "data/en"]) {
     const dirAbs = path.join(ROOT, dirRel);
     for (const ent of fs.readdirSync(dirAbs)) {
@@ -110,10 +110,21 @@ function main() {
         `Invalid email iletisim@saglikhakki.net found in ${dirRel}/${ent}`
       );
       assert.ok(
+        !raw.includes("25111010"),
+        `Duplicate Concept DOI 25111010 found in ${dirRel}/${ent}; single DOI 10.5281/zenodo.25111011 only`
+      );
+      assert.ok(
         !raw.includes("/archive-media/") || !/\/archive-media\/[^"]+\.png/.test(raw),
         `Unconverted .png reference under /archive-media/ in ${dirRel}/${ent}`
       );
     }
+  }
+  for (const singleFile of ["LICENSE", "CITATION.cff", "app/[locale]/gizlilik/page.tsx"]) {
+    const content = fs.readFileSync(path.join(ROOT, singleFile), "utf8");
+    assert.ok(
+      !content.includes("25111010"),
+      `Duplicate Concept DOI 25111010 found in ${singleFile}; single DOI 10.5281/zenodo.25111011 only`
+    );
   }
 
   const trTiers = new Set(tr.vakalar.map((v) => v.kanit_seviyesi));
@@ -121,8 +132,11 @@ function main() {
   assert.equal(trTiers.size, 5, "TR Atlas evidence tiers must stay strictly at 5");
   assert.equal(enTiers.size, 5, "EN Atlas evidence tiers must stay strictly at 5");
 
-  for (const doc of [...tr.belgeler, ...en.belgeler]) {
-    assert.ok(doc.faksimile?.src, `Missing faksimile metadata on primary doc: ${doc.id}`);
+  const trDocsWithFac = tr.belgeler.filter((d) => d.faksimile?.src);
+  const enDocsWithFac = en.belgeler.filter((d) => d.faksimile?.src);
+  assert.equal(trDocsWithFac.length, 15, "TR primary documents with facsimiles must be 15 (WHO cover excluded)");
+  assert.equal(enDocsWithFac.length, 15, "EN primary documents with facsimiles must be 15 (WHO cover excluded)");
+  for (const doc of [...trDocsWithFac, ...enDocsWithFac]) {
     const abs = path.join(ROOT, "public", doc.faksimile.src.replace(/^\//, ""));
     assert.ok(fs.existsSync(abs), `Missing facsimile file: ${doc.faksimile.src}`);
   }
@@ -135,6 +149,14 @@ function main() {
 
   assert.equal(tr.sunum.slaytlar.length, 20, "TR deck must contain 20 slides");
   assert.equal(en.sunum.slaytlar.length, 20, "EN deck must contain 20 slides");
+  assert.ok(
+    tr.sunum.slaytlar[0].vurgulu_metrikler.some((m) => m.includes("27")),
+    "TR Slide 01 must reflect 27 ethics milestones"
+  );
+  assert.ok(
+    en.sunum.slaytlar[0].vurgulu_metrikler.some((m) => m.includes("27")),
+    "EN Slide 01 must reflect 27 ethics milestones"
+  );
   assert.ok(
     tr.sunum.slaytlar[19].vurgulu_metrikler.some(
       (m) => m.includes(String(trCitations)) && m.includes(String(expectedMasterBib))

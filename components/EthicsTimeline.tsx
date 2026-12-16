@@ -6,6 +6,7 @@ import { ArrowUpRight, BookMarked, ExternalLink, ZoomIn } from "lucide-react";
 import type { EtikBelge, Locale, Vaka } from "@/types/archive";
 import {
   formatMediaDateLabel,
+  formatMediaLicense,
   getMilestoneMedia,
   resolveCitationLink,
   type UiStrings,
@@ -153,7 +154,7 @@ export function EthicsTimeline({
                             media.source[locale],
                             locale
                           )}{" "}
-                          · {media.source[locale]}
+                          · {media.source[locale]} · {formatMediaLicense(media.license, locale)}
                         </figcaption>
                       </figure>
                     );

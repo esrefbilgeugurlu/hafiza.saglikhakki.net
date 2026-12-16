@@ -21,7 +21,7 @@
   {
     "id": "bursa-seriyye-1524",
     "baslik": "Bursa Şer'iyye Sicili Cerrahi Rıza Senedi (Rıza-nâme)",
-    "tarih": "24 Ağustos 1524 (26 Zilkade 930)",
+    "tarih": "26 Zilkade 933 (24 Ağustos 1527; kaynak makalede 1524)",
     "arsiv_kunyesi": "Bursa Şer'iyye Sicilleri Defter No. A-40, Varak 221a (Şaylıgil & Özden 2014'te '26 Zilkade 933 / 24 Ağustos 1524' biçiminde verilir)",
     "belge_turu": "Kadı Sicili / Rıza Senedi",
     "ozgun_hukum_veya_ozet": "Hasta ile cerrah arasında kadı huzurunda kaydedilen senette; yapılacak cerrahi müdahalenin açık rıza ile talep edildiği, işlem sırasında ölüm veya komplikasyon meydana gelmesi hâlinde cerraha karşı dava açılmayacağına dair şartın taraflarca ve şahitlerce tescillendiği görülür.",
@@ -31,7 +31,7 @@
     "bagli_vaka_id": "osmanli-cerrahi-riza-senetleri-1524",
     "faksimile": {
       "src": "/archive-media/facsimiles/bursa-seriyye-1524-fig1.jpg",
-      "alt": "Bursa Şer'iyye Sicilleri Defter No. A-40, Varak 221a (24 Ağustos 1524): Dimitri bin Nikola ile Cerrah Seydî Ali arasındaki rıza-nâme kaydı (Şaylıgil & Özden, 2014, Fig. 1)",
+      "alt": "Bursa Şer'iyye Sicilleri Defter No. A-40, Varak 221a (26 Zilkade 933 / 24 Ağustos 1527; kaynak makalede 1524): Dimitri bin Nikola ile Cerrah Seydî Ali arasındaki rıza-nâme kaydı (Şaylıgil & Özden, 2014, Fig. 1)",
       "sayfa_etiketi": "Bursa Şer'iyye Sicili A-40 · Varak 221a (PMC6074556 Fig. 1)",
       "kaynak": "Şaylıgil & Özden (Annals of Saudi Medicine, 2014)",
       "lisans": "CC BY-NC-ND 4.0 · Şaylıgil & Özden, 2014, PMC6074556"
@@ -60,7 +60,7 @@
     "id": "osmanli-asi-nizamnameleri-1885-1894",
     "baslik": "Osmanlı Çiçek Aşısı Nizamnameleri (1885 & 1894)",
     "tarih": "30 Mayıs 1885 & 21 Temmuz 1894",
-    "arsiv_kunyesi": "Düstur I. Tertip (Cilt 5 ve Cilt 6) / BOA İ.DH. & İ.MMS.",
+    "arsiv_kunyesi": "Düstur I. Tertip (Cilt 5 ve Cilt 6)",
     "belge_turu": "Halk Sağlığı Nizamnamesi",
     "ozgun_hukum_veya_ozet": "30 Mayıs 1885 tarihli ilk 9 maddelik nizamname temel aşı yükümlülüğü ve ücretsiz uygulamayı öngörürken; 21 Temmuz 1894 tarihli 25 maddelik genişletilmiş nizamname okula kayıt, memuriyet ve seyahat için aşı şehadetnamesi zorunluluğunu, muafiyet koşullarını ve yeniden aşılama denetimini ayrıntılı kurallara bağladı.",
     "destekledigi_iddia": "1885'teki dar kapsamlı 9 maddelik ilk metinden 1894'teki 25 maddelik kapsamlı kamu sağlığı mevzuatına uzanan kurumsal gelişimi belgeler.",
@@ -98,12 +98,12 @@
     "id": "tbmm-seydibesir-1921",
     "baslik": "TBMM Seydibeşir ve Savaş Esirleri Sağlık Görüşmeleri",
     "tarih": "28 Mayıs 1921",
-    "arsiv_kunyesi": "TBMM Zabıt Ceridesi, Devre I, İçtima Senesi 2, Cilt 10, 37. İçtima, s. 328–331 (özellikle s. 329)",
+    "arsiv_kunyesi": "TBMM Zabıt Ceridesi, Devre I, Cilt 10, 37. İçtima (28 Mayıs 1337 / 1921), s. 328–329 ('Malta mevkuflarına dair takrir')",
     "belge_turu": "Meclis Tutanak Kaydı",
     "ozgun_hukum_veya_ozet": "Mehmed Şeref Bey ve arkadaşlarının 28 Mayıs 1921'de TBMM'ye sunduğu 'Malta mevkuflarına dair takrir', 1. Dünya Savaşı sonrası Mısır esir kamplarında yaklaşık 15.000 Osmanlı esirinin krezolle kasten kör edildiği iddiasını Meclis'e taşıdı ve ilgili İngiliz hekimlerin yargılanmasını talep etti (tutanakta trahomdan söz edilmez).",
     "destekledigi_iddia": "Seydibeşir iddiasının TBMM kürsüsündeki çağdaş birincil kaynağını belgeler; kamptaki görme kayıplarının tıbbi nedeni ise ayrıca tarihçi Yanıkdağ (2013) üzerinden değerlendirilir.",
     "acik_erisim_url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d01/c010/tbmm01010037.pdf",
-    "acik_erisim_etiketi": "TBMM Zabıt Ceridesi Resmî PDF (s. 328–330)",
+    "acik_erisim_etiketi": "TBMM Zabıt Ceridesi Resmî PDF (s. 328–329)",
     "bagli_vaka_id": "osmanli-savas-esirleri-seydibesir-1914",
     "faksimile": {
       "src": "/archive-media/facsimiles/tbmm-seydibesir-1921-p329.jpg",
@@ -121,15 +121,15 @@
     "belge_turu": "Ulusal Araştırma Etiği Kılavuzu",
     "ozgun_hukum_veya_ozet": "14 maddelik yönerge yenilikçi tedavi (neuartige Heilbehandlung) ile bilimsel deneyi (wissenschaftlicher Versuch) ayırdı; hayvan deneyi ön hazırlığı, ölmekte olan hastalarda deney yasağı, ekonomik/sosyal çaresizliğin istismar edilememesi ve çocuklarda rıza kısıtlarını açıkça tanımladı.",
     "destekledigi_iddia": "Lübeck BCG faciası sonrasında Weimar Almanyası'nın Nürnberg'den 16 yıl önce ayrıntılı klinik etik normları kodladığını; ancak hukuk devleti güvencesi çöktüğünde yazılı metnin tek başına koruma sağlayamadığını kanıtlar (PMC9998572 / PMID: 8973233).",
-    "acik_erisim_url": "https://dg-pflegewissenschaft.de/wp-content/uploads/2017/05/ForschungsrichtlinienReichsinnenministeriums.pdf",
-    "acik_erisim_etiketi": "Almanca 14 Maddelik Tam Metin PDF (DG-Pflegewissenschaft)",
+    "acik_erisim_url": "https://kpbc.umk.pl/Content/264176/EOD_OPEN_056_08_nr_09.pdf",
+    "acik_erisim_etiketi": "Zeitschrift für ärztliche Fortbildung (1931, PDF)",
     "bagli_vaka_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930",
     "faksimile": {
-      "src": "/archive-media/facsimiles/reich-richtlinien-1931.jpg",
-      "alt": "1931 tarihli Alman İmparatorluk İnsan Deneyleri Yönergesi (Richtlinien für neuartige Heilbehandlung und für die Vornahme wissenschaftlicher Versuche am Menschen), Madde 1–2 arşiv nüshası",
-      "sayfa_etiketi": "1931 Arşiv Nüshası · Staatsarchiv Freiburg",
-      "kaynak": "Aktarım: Moll & Krischel, Die Urologie, 2023, Abb. 6, PMC9998572",
-      "lisans": "CC BY 4.0"
+      "src": "/archive-media/facsimiles/reich-richtlinien-1931-zaf-p300.jpg",
+      "alt": "Zeitschrift für ärztliche Fortbildung (28. Jg., Nr. 9, 1 Mayıs 1931), s. 300: Richtlinien für neuartige Heilbehandlung und für die Vornahme wissenschaftlicher Versuche am Menschen",
+      "sayfa_etiketi": "Zeitschrift für ärztliche Fortbildung · 1 Mayıs 1931 · s. 300 (Madde 1–8)",
+      "kaynak": "Zeitschrift für ärztliche Fortbildung, 1 Mayıs 1931, s. 300 · Kujawsko-Pomorska Biblioteka Cyfrowa · resmî metin (kamu malı)",
+      "lisans": "Kamu Malı"
     }
   },
   {
@@ -157,7 +157,7 @@
     "tarih": "Kabul: 5 Ocak 1961 (RG: 12 Ocak 1961)",
     "arsiv_kunyesi": "T.C. Resmî Gazete, 12.01.1961, Sayı: 10705; Tertip 4, Cilt 1",
     "belge_turu": "Türkiye Cumhuriyeti Kanunu",
-    "ozgun_hukum_veya_ozet": "Madde 1 ve 2: Sağlık hizmetlerinin 'İnsan Hakları Evrensel Beyannamesi'nde yer alan sağlık hakkına uygun olarak', koruyucu ve tedavi edici hizmetlerin bütünleştirildiği sağlık ocağı örgütlenmesiyle eşitlikçi ve ücretsiz/kamusal erişim temelinde sunulmasını hüküm altına alır.",
+    "ozgun_hukum_veya_ozet": "Madde 1 ve 2: Sağlık hizmetlerinin 'İnsan Hakları Evrensel Beyannamesi'nde yer alan sağlık hakkına uygun olarak', koruyucu ve tedavi edici hizmetlerin bütünleştirildiği sağlık ocağı örgütlenmesiyle eşitlikçi ve kamusal erişim temelinde sunulmasını hüküm altına alır.",
     "destekledigi_iddia": "Dr. Nusret Fişek öncülüğünde Türkiye'de birinci basamak sağlık hizmetinin piyasa metası değil anayasal-insani hak olarak örgütlendiğini yasa metniyle kanıtlar.",
     "acik_erisim_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=224&MevzuatTur=1&MevzuatTertip=4",
     "acik_erisim_etiketi": "Resmî Mevzuat Bilgi Sistemi (Kanun No. 224)",
@@ -193,38 +193,111 @@
     "id": "kot-kumlama-genelgesi-2009",
     "baslik": "Kot Kumlama Yasağı Genelgesi (2009/24) ve 6111 Sayılı Kanun Düzenlemesi",
     "tarih": "27 Mart 2009 & 25 Şubat 2011",
-    "arsiv_kunyesi": "T.C. Sağlık Bakanlığı Genelge 2009/24 (Sayı: B100TSH0100006-140-01, 27.03.2009/9805; Yönergeler ve Genelgeler Kitabı, s. 473); 6111 Sayılı Kanun Geçici Madde 2 (RG 27857 Mük.)",
+    "arsiv_kunyesi": "T.C. Sağlık Bakanlığı Temel Sağlık Hizmetleri Genel Müdürlüğü, Genelge 2009/24 (Sayı: B100TSH0100006-140-01, 27.03.2009 / 9805); 6111 Sayılı Kanun Md. 67 (RG 25.02.2011 / 27857 Mükerrer)",
     "belge_turu": "Bakanlık Yasağı & Sosyal Güvenlik Yasası",
-    "ozgun_hukum_veya_ozet": "2009/24 sayılı Genelge ile işyerlerinde kot beyazlatma amacıyla silika/kum püskürtme yöntemi yasaklandı; 2011'de yürürlüğe giren 6111 sayılı Kanun ile kayıtdışı çalıştırıldığı için sigorta haklarından dışlanan silikozis hastalarına 2022 sayılı Kanun kapsamında aylık bağlanması hakkı tanındı.",
+    "ozgun_hukum_veya_ozet": "2009/24 sayılı Genelge ile işyerlerinde kot ve tekstil beyazlatmada silika kumlama yasaklanırken; 6111 sayılı Kanun (2011) ile sosyal güvenlik kapsamında çalışmayan ve gelir ya da aylık almayan silikozis hastalarına, meslekte kazanma gücünün en az %15 kaybı ve maddenin yürürlüğünden itibaren 3 ay içinde başvuru şartıyla 2022 sayılı Kanun kapsamında aylık bağlanması hakkı tanındı.",
     "destekledigi_iddia": "Göğüs hastalıkları hekimleri ve kot işçilerinin bilimsel/sendikal belgelemesinin Türkiye'de doğrudan işyeri yasağı ve sosyal güvenlik hakkı doğurduğunu belgeler.",
-    "acik_erisim_url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6111&MevzuatTur=1&MevzuatTertip=5",
-    "acik_erisim_etiketi": "Resmî Mevzuat Bilgi Sistemi (Kanun No. 6111)",
+    "acik_erisim_url": "https://www.resmigazete.gov.tr/eskiler/2011/02/20110225M1-1.htm",
+    "acik_erisim_etiketi": "Resmî Gazete Arşivi (6111 Sayılı Kanun)",
     "bagli_vaka_id": "silikozis-ve-kot-taslama-iscileri-2005",
     "faksimile": {
       "src": "/archive-media/facsimiles/kanun-6111-rg-27857-silikozis.jpg",
       "alt": "25 Şubat 2011 tarih ve 27857 (1. Mükerrer) sayılı T.C. Resmî Gazete: 6111 Sayılı Kanun Madde 67 ile 2022 sayılı Kanuna eklenen Silikozis Geçici Madde 2 hükmü",
-      "sayfa_etiketi": "T.C. Resmî Gazete 27857 (1. Mük.) · 25.02.2011 · Madde 67",
+      "sayfa_etiketi": "T.C. Resmî Gazete 27857 (Mükerrer) · 25.02.2011 · Madde 67 — metin aktarımı (tıpkıbasım değildir)",
       "kaynak": "T.C. Resmî Gazete Arşivi",
-      "lisans": "Kamu Malı"
+      "lisans": "Kamu Malı",
+      "buton_etiketi": "Metni Büyüt"
     }
   },
   {
     "id": "who-saygili-dogum-2014",
     "baslik": "DSÖ Doğumda Saygısızlık ve İstismarın Önlenmesi Bildirgesi",
     "tarih": "Eylül 2014",
-    "arsiv_kunyesi": "World Health Organization Document WHO/RHR/14.23",
+    "arsiv_kunyesi": "World Health Organization Belgesi WHO/RHR/14.23 (© World Health Organization 2014 · Tüm hakları saklıdır)",
     "belge_turu": "Uluslararası Sağlık Politikası Bildirgesi",
     "ozgun_hukum_veya_ozet": "Sağlık kuruluşlarındaki doğumlarda fiziksel/sözlü şiddet, rızasız müdahaleler, ayrımcı muamele ve mahremiyet ihlallerini temel insan hakkı ihlali olarak tanımlar; tüm hükümetlere izleme, saygılı anne bakımı protokolleri ve hesap verebilirlik mekanizmaları kurma çağrısı yapar.",
     "destekledigi_iddia": "Obstetrik şiddetin bireysel iletişim sorunu değil, küresel ölçekte belgelenmiş ve uluslararası sağlık kuruluşlarınca yasaklanan yapısal bir hak ihlali olduğunu kanıtlar.",
     "acik_erisim_url": "https://iris.who.int/handle/10665/134588",
     "acik_erisim_etiketi": "WHO IRIS Resmî Belge Kaydı",
-    "bagli_vaka_id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014",
+    "bagli_vaka_id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014"
+  },
+  {
+    "id": "boa-piliyoti-1896",
+    "baslik": "İrini Ana Piliyoti'ye hekimlik izni veren irade",
+    "tarih": "28 Mayıs 1896 (15 Zilhicce 1313 / 16 Mayıs 1312)",
+    "arsiv_kunyesi": "BOA, İ..HUS. 47/26",
+    "belge_turu": "İrade (Yıldız Sarayı Başkitabet Dairesi)",
+    "ozgun_hukum_veya_ozet": "Devlet-i Aliyye tebaasından, Rum milleti kadınlarından ve Paris Tıp Mektebi diplomalı İrini Ana Piliyoti'nin Osmanlı ülkesinde hekimlik yapmasına, Rum Patrikliği'nin başvurusu üzerine ve \"kâide-i mevzûa\"ya (önceden konmuş kurala) göre izin verildiğini bildirir.",
+    "destekledigi_iddia": "1896 izninin istisnai bir lütuf değil, önceden konmuş bir kurala dayanan resmî bir ruhsat olduğunu gösterir.",
+    "acik_erisim_url": "https://www.devletarsivleri.gov.tr/",
+    "acik_erisim_etiketi": "T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı (BOA)",
+    "bagli_vaka_id": "dr-safiye-ali-direnis-1923",
     "faksimile": {
-      "src": "/archive-media/facsimiles/who-rhr-14-23-p1.jpg",
-      "alt": "Dünya Sağlık Örgütü (WHO/RHR/14.23) Doğumda Saygısızlık ve İstismarın Önlenmesi Bildirgesi 1. sayfa",
-      "sayfa_etiketi": "WHO/RHR/14.23 · Bildirge Sayfa 1",
-      "kaynak": "World Health Organization IRIS",
-      "lisans": "CC BY-NC-SA 3.0 IGO"
+      "src": "/archive-media/facsimiles/boa_I-HUS-47-26_s1_web.jpg",
+      "alt": "BOA İ..HUS. 47/26: İrini Ana Piliyoti'ye hekimlik izni veren 28 Mayıs 1896 tarihli irade",
+      "sayfa_etiketi": "BOA, İ..HUS. 47/26 · 15 Zilhicce 1313",
+      "kaynak": "T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı, Osmanlı Arşivi (BOA)",
+      "lisans": "T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı Osmanlı Arşivi, İ..HUS. 47/26 · Kaynak gösterilerek ticari olmayan kullanım (Arşivlerden Yararlanma Yönetmeliği md. 12); yeniden kullanım için Başkanlığa başvurunuz."
+    }
+  },
+  {
+    "id": "boa-karantina-nizamname-1840",
+    "baslik": "1840 karantina nizamnamesinin kabulü ve basım kararı",
+    "tarih": "22 Haziran 1840 (21 Rebiülahir 1256)",
+    "arsiv_kunyesi": "BOA, İ..MSM. 90/2577",
+    "belge_turu": "Meclis mazbatası",
+    "ozgun_hukum_veya_ozet": "Meclis-i Tahaffuz'da bazı yabancı elçilik memurlarıyla müzakere edilen nizamnamenin kabulünü; sahil karantina memurlarına ve elçiliklere dağıtılmak üzere 1000 Türkçe ve 500 Fransızca nüsha basılmasına karar verildiğini; meclis kadrosu ve maaşlarını düzenler.",
+    "destekledigi_iddia": "1840 Karantina Nizamnamesi'nin uluslararası elçilik temsilcileriyle birlikte hazırlanıp Türkçe ve Fransızca yayımlandığını belgeler.",
+    "acik_erisim_url": "https://www.devletarsivleri.gov.tr/",
+    "acik_erisim_etiketi": "T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı (BOA)",
+    "bagli_vaka_id": "osmanli-karantina-ve-tahaffuzhaneler-1838",
+    "review_note": "REVIEW-AFTER-EXPERT",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/boa_I-MSM-90-2577_s1_web.jpg",
+      "alt": "BOA İ..MSM. 90/2577: 22 Haziran 1840 tarihli Meclis-i Tahaffuz nizamname mazbatası",
+      "sayfa_etiketi": "BOA, İ..MSM. 90/2577 · 21 Rebiülahir 1256",
+      "kaynak": "T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı, Osmanlı Arşivi (BOA)",
+      "lisans": "T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı Osmanlı Arşivi, İ..MSM. 90/2577 · Kaynak gösterilerek ticari olmayan kullanım (Arşivlerden Yararlanma Yönetmeliği md. 12); yeniden kullanım için Başkanlığa başvurunuz."
+    }
+  },
+  {
+    "id": "boa-toptasi-nakil-1874",
+    "baslik": "Toptaşı'na nakledilen hastaların giderleri",
+    "tarih": "5 Şubat 1874 (17 Zilhicce 1290)",
+    "arsiv_kunyesi": "BOA, İ..DH. 679/47296",
+    "belge_turu": "Sadaret tezkiresi ve irade",
+    "ozgun_hukum_veya_ozet": "Süleymaniye'deki bimarhanenin yetersizliği nedeniyle Toptaşı Kışlası'na nakledilen hastalar ve hizmetliler için elbise ve eşya bedelinin bimarhane tahsisatından ödenmesini bildirir.",
+    "destekledigi_iddia": "Süleymaniye Bimarhanesi'nden Üsküdar Toptaşı Kışlası'na yapılan 1873–1874 naklinin idari ve mali kaydını sunar.",
+    "acik_erisim_url": "https://www.devletarsivleri.gov.tr/",
+    "acik_erisim_etiketi": "T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı (BOA)",
+    "bagli_vaka_id": "toptasi-bimarhanesi-1873",
+    "review_note": "REVIEW-AFTER-EXPERT",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/boa_I-DH-679-47296_s1_web.jpg",
+      "alt": "BOA İ..DH. 679/47296: 5 Şubat 1874 tarihli Toptaşı hastalarının elbise ve eşya giderleri iradesi",
+      "sayfa_etiketi": "BOA, İ..DH. 679/47296 · 17 Zilhicce 1290",
+      "kaynak": "T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı, Osmanlı Arşivi (BOA)",
+      "lisans": "T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı Osmanlı Arşivi, İ..DH. 679/47296 · Kaynak gösterilerek ticari olmayan kullanım (Arşivlerden Yararlanma Yönetmeliği md. 12); yeniden kullanım için Başkanlığa başvurunuz."
+    }
+  },
+  {
+    "id": "boa-karantina-fetva-1839",
+    "baslik": "Karantina düzenlemelerinin şer'a uygunluğuna dair fetva metni (1839–40)",
+    "tarih": "1255 / 1839–40",
+    "arsiv_kunyesi": "BOA, İ..MSM. 89/2547",
+    "belge_turu": "Karantina nizamnamesi müzekkeresi ve fetva eki",
+    "ozgun_hukum_veya_ozet": "1840 Karantina Nizamnamesi'nin hazırlık aşamasında karantina tedbirlerinin şer'î uygunluğunu gerekçelendiren fetva ve meclis yazışmaları.",
+    "destekledigi_iddia": "Karantina tedbirlerinin Osmanlı hukuk ve dinî meşruiyet çerçevesiyle nasıl temellendirildiğini belgeler.",
+    "acik_erisim_url": "https://www.devletarsivleri.gov.tr/",
+    "acik_erisim_etiketi": "T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı (BOA)",
+    "bagli_vaka_id": "osmanli-karantina-ve-tahaffuzhaneler-1838",
+    "review_note": "REVIEW-AFTER-EXPERT",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/boa_I-MSM-89-2547_s15_web.jpg",
+      "alt": "BOA İ..MSM. 89/2547 (sıra 15): Karantina düzenlemelerinin şer'a uygunluğuna dair fetva metni (1839–40)",
+      "sayfa_etiketi": "BOA, İ..MSM. 89/2547 · Sıra 15 (1255 / 1839–40)",
+      "kaynak": "T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı, Osmanlı Arşivi (BOA)",
+      "lisans": "T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı Osmanlı Arşivi, İ..MSM. 89/2547 · Kaynak gösterilerek ticari olmayan kullanım (Arşivlerden Yararlanma Yönetmeliği md. 12); yeniden kullanım için Başkanlığa başvurunuz."
     }
   }
 ]
