@@ -5,12 +5,8 @@ import { notFound } from "next/navigation";
 import "../globals.css";
 import { buildJsonLd, buildLocaleMetadata } from "@/config/seo-next-metadata";
 import {
-  getEtikCizelge,
-  getGolgeArsiv,
-  getNesneler,
   getSiteConfig,
   getUiStrings,
-  getVakalar,
   isValidLocale,
 } from "@/lib/archive-data";
 import { ThemeProvider } from "@/components/ThemeProvider";
@@ -78,10 +74,6 @@ export default async function LocaleLayout({
 
   const siteConfig = getSiteConfig();
   const ui = getUiStrings(locale);
-  const vakalar = getVakalar(locale);
-  const nesneler = getNesneler(locale);
-  const golgeArsiv = getGolgeArsiv(locale);
-  const etikCizelge = getEtikCizelge(locale);
   const jsonLd = buildJsonLd(locale);
 
   return (
@@ -109,14 +101,7 @@ export default async function LocaleLayout({
             <ImageLightboxProvider locale={locale}>
               <ContentAdvisory ui={ui} />
 
-              <CaseDrawerProvider
-                locale={locale}
-                ui={ui}
-                vakalar={vakalar}
-                nesneler={nesneler}
-                golgeArsiv={golgeArsiv}
-                etikCizelge={etikCizelge}
-              >
+              <CaseDrawerProvider locale={locale} ui={ui}>
                 <SiteHeader locale={locale} ui={ui} siteConfig={siteConfig} />
                 <main
                   id="main-content"

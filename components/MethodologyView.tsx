@@ -20,7 +20,7 @@ import type {
 import {
   classifySourceTier,
   getSourceTierBadgeLabel,
-  isSpecialTransparencyCase,
+  getVerificationMethodLabel,
   resolveCitationLink,
   type AggregatedCitation,
   type MethodologyPrinciple,
@@ -32,7 +32,8 @@ export function MethodologyView({
   principles,
   glossary,
   primaryDocs,
-  vakalar,
+  specialCases,
+  caseCount,
   citations,
   locale,
   ui,
@@ -40,18 +41,14 @@ export function MethodologyView({
   principles: MethodologyPrinciple[];
   glossary: GlossaryTerm[];
   primaryDocs: BirincilBelgeKaydi[];
-  vakalar: Vaka[];
+  specialCases: Vaka[];
+  caseCount: number;
   citations: AggregatedCitation[];
   locale: Locale;
   ui: UiStrings;
 }) {
   const [query, setQuery] = useState("");
   const [typeFilter, setTypeFilter] = useState("ALL");
-
-  const specialCases = useMemo(
-    () => vakalar.filter((v) => isSpecialTransparencyCase(v)),
-    [vakalar]
-  );
 
   const caseCitationCount = useMemo(
     () => citations.filter((c) => c.sourceKind === "case").length,
@@ -304,8 +301,8 @@ export function MethodologyView({
             </div>
             <p className="text-xs leading-relaxed text-[var(--ink-muted)]">
               {locale === "tr"
-                ? `${vakalar.length} vaka dosyasında ${caseCitationCount} kaynak + ${milestoneCitationCount} etik dönüm noktası referansı (toplam ${citations.length} kayıt; ${primaryDocs.length} birincil belge seçkisi ayrıca yukarıda sunulur).`
-                : `${caseCitationCount} dossier sources across ${vakalar.length} cases + ${milestoneCitationCount} ethics milestone references (${citations.length} total entries; the ${primaryDocs.length} primary document records appear above).`}
+                ? `${caseCount} vaka dosyasında ${caseCitationCount} kaynak + ${milestoneCitationCount} etik dönüm noktası referansı (toplam ${citations.length} kayıt; ${primaryDocs.length} birincil belge seçkisi ayrıca yukarıda sunulur).`
+                : `${caseCitationCount} dossier sources across ${caseCount} cases + ${milestoneCitationCount} ethics milestone references (${citations.length} total entries; the ${primaryDocs.length} primary document records appear above).`}
             </p>
           </div>
 
@@ -400,6 +397,12 @@ export function MethodologyView({
                         {locale === "tr" ? "Dayanak: " : "Supports: "}
                       </strong>
                       {item.kanit_notu}
+                    </p>
+                  )}
+                  {item.verification && (
+                    <p className="font-mono-code text-[10px] text-[var(--ink-muted)]">
+                      {locale === "tr" ? "Doğrulama: " : "Verified: "}
+                      {getVerificationMethodLabel(item.verification.method, locale)} · {item.verification.verified_at}
                     </p>
                   )}
                 </div>

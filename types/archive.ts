@@ -3,6 +3,19 @@
 
 export type Locale = "tr" | "en";
 
+export type VerificationMethod =
+  | "pubmed_doi"
+  | "primary_archive"
+  | "institutional"
+  | "search_pointer"
+  | "bibliographic_ref";
+
+export interface CitationVerification {
+  verified_by: string;
+  verified_at: string;
+  method: VerificationMethod;
+}
+
 export interface Kaynak {
   tur: string;
   referans: string;

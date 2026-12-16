@@ -47,7 +47,7 @@ export function SiteSearchModal({
   open: boolean;
   onClose: () => void;
 }) {
-  const { locale, ui, vakalar, nesneler, golgeArsiv, etikCizelge, openCase } =
+  const { locale, ui, vakalar, nesneler, golgeArsiv, etikCizelge, openCase, ensureLoaded } =
     useCaseDrawer();
   const router = useRouter();
   const inputRef = useRef<HTMLInputElement>(null);
@@ -73,6 +73,7 @@ export function SiteSearchModal({
       return;
     }
 
+    void ensureLoaded();
     const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     const timer = window.setTimeout(() => {
@@ -91,7 +92,7 @@ export function SiteSearchModal({
       window.clearTimeout(timer);
       window.removeEventListener("keydown", handleKeyDown);
     };
-  }, [open, onClose]);
+  }, [open, onClose, ensureLoaded]);
 
   const index = useMemo<SearchItem[]>(() => {
     const items: SearchItem[] = [];

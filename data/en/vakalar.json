@@ -45,14 +45,14 @@
         "referans": "Heinrich von Staden, Herophilus: The Art of Medicine in Early Alexandria (Cambridge University Press, 1989)",
         "kanit_notu": "Analyzes surviving secondary classical testimonies regarding Alexandrian human dissection and prisoner experimentation.",
         "url": "https://search.worldcat.org/search?q=Heinrich+von+Staden+Herophilus+Cambridge+1989",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       },
       {
         "tur": "Academic Book",
         "referans": "Thomas Laqueur, Making Sex: Body and Gender from the Greeks to Freud (Harvard University Press, 1990)",
         "kanit_notu": "Documents how classical medicine constructed bodily hierarchy around a male-normative anatomical model.",
         "url": "https://search.worldcat.org/search?q=Thomas+Laqueur+Making+Sex+Harvard+1990",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       }
     ]
   },
@@ -78,6 +78,13 @@
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "Archival note: Şaylıgil & Özden (2014) transcribe the date as '26 Dhu al-Qi'dah 933 (24 August 1524)', which is internally inconsistent: 26 Dhu al-Qi'dah 933 corresponds exactly to 24 August 1527 (Julian), suggesting that the Hijri year is correct and the Gregorian year misprinted; paleographic inspection of Bursa A-40/221a is still required. Additional Konya/Gaziantep examples appear in broader Turkish medical historiography rather than these two open-access papers.",
     "kaynaklar": [
+      {
+        "tur": "Primary Archive",
+        "referans": "Bursa Sharia Court Register (Şer'iyye Sicili), Vol. A-40, Folio 221a (26 Dhu al-Qi'dah 933 AH / 24 August 1527; given as 1524 in source article · PMC6074556 Fig. 1)",
+        "kanit_notu": "Primary 16th-century Ottoman court register recording pre-surgical consent and liability waiver.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6074556/figure/f1-asm-5-433/",
+        "url_etiketi": "PMC Fig. 1 (A-40/221a)"
+      },
       {
         "tur": "Peer-Reviewed Article",
         "referans": "Ömür Şaylıgil & Hilmi Özden, 'A written consent form dating back to 1524 in Bursa Ser'iye (Sharia Court) records and a proposal of a new start date for consent forms', Annals of Saudi Medicine, 34(5), 2014, 433–436 (PMID: 25827701 / PMC6074556)",
@@ -128,7 +135,14 @@
         "referans": "Ruth Richardson, Death, Dissection and the Destitute (1987; 2nd ed., University of Chicago Press, 2001, ISBN 978-0-226-71240-6)",
         "kanit_notu": "Analyzes the class politics of the 1832 Anatomy Act, grave-robbing panic, and working-class resistance (2nd ed., 2001: Part II: The Act [Ch. 4–8, pp. 75–218] and Part III: The Aftermath [Ch. 9–11, pp. 219–284]).",
         "url": "https://search.worldcat.org/search?q=Ruth+Richardson+Death+Dissection+and+the+Destitute",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Matthew H. Kaufman, 'Transfer of bodies to the University of Edinburgh after the 1832 anatomy act', Journal of the Royal College of Physicians of Edinburgh, 34(3), 2004, 228–236 (PMID: 18828238)",
+        "kanit_notu": "Examines post-1832 institutional transfers of unclaimed bodies to university anatomy departments using archival records.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18828238/",
+        "url_etiketi": "PubMed"
       }
     ]
   },
@@ -174,7 +188,7 @@
         "referans": "Gülden Sarıyıldız, Hicaz Karantina Teşkilatı, 1865–1914 (TTK, 1996); Nuran Yıldırım, İstanbul'un Sağlık Tarihi (2010, Lazarettos section)",
         "kanit_notu": "Provides archival operating records for Kamaran, El-Tor, Urla Klazomenai, and Istanbul maritime stations.",
         "url": "https://search.worldcat.org/search?q=Gulden+Sariyildiz+Hicaz+Karantina+Teskilati",
-        "url_etiketi": "WorldCat / TTK"
+        "url_etiketi": "Search WorldCat"
       }
     ],
     "review_note": "REVIEW-AFTER-EXPERT"
@@ -207,7 +221,7 @@
         "referans": "Gülhan Balsoy, The Politics of Reproduction in Ottoman Society, 1838–1900 (Pickering & Chatto, 2013, ISBN 978-1-84893-326-2; Turkish ed.: Kahraman Doktor İhtiyar Acuzeye Karşı, Can Yayınları, 2015, ISBN 978-975-07-2637-8; 2nd ed., İstanbul Bilgi University Press, 2024, ISBN 978-605-399-629-3)",
         "kanit_notu": "Documents late-Ottoman childbirth reforms, licensing of midwives, and medical authority over women's bodies (Ch. 1: Besim Ömer and Writing the History of Midwifery and Childbirth [pp. 13–26] and Ch. 2: The Transformation of Midwifery [pp. 27–50]; Turkish 2nd ed., 2024: Part I [pp. 1–22], Part II [pp. 23–62]).",
         "url": "https://search.worldcat.org/search?q=Gulhan+Balsoy+Kahraman+Doktor+Ihtiyar+Acuzeye+Karsi",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       },
       {
         "tur": "Peer-Reviewed Article",
@@ -221,7 +235,7 @@
         "referans": "1915 Regulation on the Prevention of Venereal Diseases (Emraz-ı Zühreviyenin Men-i Sirayeti Nizamnamesi) & 1921 Syphilis Prevention Law (Düstur / Grand National Assembly Records)",
         "kanit_notu": "Substantiates statutory provisions on mandatory syphilis examination, reporting, and quarantine in 1915 and 1921.",
         "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=Frenginin+Men+ve+Tahdidi",
-        "url_etiketi": "TBMM Archive"
+        "url_etiketi": "Search TBMM Archive"
       }
     ]
   },
@@ -276,7 +290,7 @@
         "referans": "Harriet A. Washington, Medical Apartheid (Doubleday, 2006)",
         "kanit_notu": "Contextualizes antebellum medical experimentation on enslaved patients across nineteenth-century U.S. clinics.",
         "url": "https://search.worldcat.org/search?q=Harriet+Washington+Medical+Apartheid",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       },
       {
         "tur": "Peer-Reviewed Article",
@@ -290,7 +304,7 @@
         "referans": "Remembering Anarcha (Dir. Josh Carples, 2021)",
         "kanit_notu": "Documents community-led memorialization reclaiming the names of Anarcha, Betsey, and Lucy in Montgomery.",
         "url": "https://www.imdb.com/find/?q=Remembering+Anarcha",
-        "url_etiketi": "Film Record"
+        "url_etiketi": "Search IMDb"
       }
     ]
   },
@@ -328,7 +342,14 @@
         "referans": "Harriet A. Washington, Medical Apartheid (2006)",
         "kanit_notu": "Traces how racialized diagnostic categories persisted in medical literature and institutional practice.",
         "url": "https://search.worldcat.org/search?q=Harriet+Washington+Medical+Apartheid",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Ijeoma N. Opara, Latonya Riddle-Jones & Naomi Allen, 'Modern Day Drapetomania: Calling Out Scientific Racism', Journal of General Internal Medicine, 37(1), 2022, 225–226 (DOI: 10.1007/s11606-021-07163-z; PMID: 34647230)",
+        "kanit_notu": "Critically evaluates Cartwright's 1851 drapetomania construct within the history of scientific racism and its modern clinical legacy.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34647230/",
+        "url_etiketi": "PubMed"
       }
     ]
   },
@@ -359,7 +380,7 @@
         "referans": "Fatih Artvinli, Delilik, Siyaset ve Toplum: Toptaşı Bimarhanesi (1873–1927) (Istanbul: Boğaziçi University Press, 2013)",
         "kanit_notu": "Documents asylum conditions, overcrowding, reform decrees, and clinical governance at Toptaşı between 1873 and 1927.",
         "url": "https://search.worldcat.org/search?q=Fatih+Artvinli+Delilik+Siyaset+ve+Toplum+Toptasi+Bimarhanesi",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       },
       {
         "tur": "Primary Archive",
@@ -367,6 +388,13 @@
         "kanit_notu": "Documents the 1873 transfer decision and its grounds, the clothing and supply costs of the patients moved in 1874, and later correspondence on the asylum's administration. The 1927 move to Bakırköy is held in the Republican Archives; its reference has not yet been identified.",
         "url": "https://www.devletarsivleri.gov.tr/",
         "url_etiketi": "State Archives (BOA)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Fatih Artvinli, \"'Pinel of Istanbul': Dr Luigi Mongeri (1815-82) and the birth of modern psychiatry in the Ottoman Empire\", History of Psychiatry, 29(4), 2018, 424–437 (DOI: 10.1177/0957154X18792186; PMID: 30080098)",
+        "kanit_notu": "Documents Dr. Luigi Mongeri's institutional reforms across the transition from Süleymaniye to Toptaşı Asylum and the emergence of modern Ottoman psychiatry.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30080098/",
+        "url_etiketi": "PubMed"
       }
     ],
     "review_note": "REVIEW-AFTER-EXPERT"
@@ -399,14 +427,14 @@
         "referans": "Nuran Yıldırım, İstanbul'un Sağlık Tarihi (2010) & Türkiye'de Çiçek Aşısı Üretimi, 1840–1980",
         "kanit_notu": "Substantiates the founding of the 1892 Telkihhâne-i Şâhâne and domestic vaccine production continuity.",
         "url": "https://search.worldcat.org/search?q=Nuran+Yildirim+Istanbulun+Saglik+Tarihi+Cicek+Asisi",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       },
       {
         "tur": "Legislation / Transcript",
         "referans": "Düstur: Ottoman Smallpox Vaccination Regulations of May 30, 1885 (9 articles), July 21, 1894 (25 articles), 1904, and 1915; Central Hygiene Institute Law No. 1267 (Official Gazette, May 27, 1928)",
         "kanit_notu": "Verifies the legislative scope difference between the 1885 (9-art.) and 1894 (25-art.) decrees and Law No. 1267 (1928).",
         "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=Hifzissihha+1267",
-        "url_etiketi": "TBMM / Düstur"
+        "url_etiketi": "Search TBMM Archive"
       },
       {
         "tur": "Peer-Reviewed Article",
@@ -547,8 +575,8 @@
         "tur": "Academic Book",
         "referans": "Yücel Yanıkdağ, Healing the Nation: Prisoners of War, Medicine and Nationalism in Turkey, 1914–1939 (Edinburgh University Press, 2013, ISBN 978-0-7486-6579-2)",
         "kanit_notu": "Examines WWI POW camp diseases (pellagra, trachoma, malnutrition), barbed-wire psychosis, and the historiography of the Seydibeşir controversy.",
-        "url": "https://search.worldcat.org/search?q=9780748665792",
-        "url_etiketi": "WorldCat (ISBN 9780748665792)"
+        "url": "https://doi.org/10.3366/edinburgh/9780748665785.001.0001",
+        "url_etiketi": "DOI (Edinburgh UP)"
       }
     ]
   },
@@ -573,7 +601,7 @@
     "belirsizlik_ve_sinir": "Evidentiary weight matrix — (1) Competing interpretations: Vahakn Dadrian (1986) reads the 1919 Armistice testimonies as evidence implicating Third Army sanitary leadership and experimental practices in deportation crimes. Mustafa Karatepe (2008) and Başustaoğlu & Karakuş (2014) cite the 1919 commission's finding separating Tevfik Salim's heated-blood prophylaxis from Hamdi Suat's unconsented inoculations. (2) Document types: Hamdi Suat's 1916 paper (DOI: 10.1007/bf02174399) is contemporary published medical literature, whereas Tevfik Sağlam's 1941 book is a retrospective memoir (written 26 years later, not contemporaneous official minutes). (3) Unknowns: Complete subject rosters, legal statuses, and full-text originals of the 1919 commission files are not fully accessible online.",
     "kaynaklar": [
       {
-        "tur": "Peer-Reviewed Article",
+        "tur": "Primary Archive",
         "referans": "H. Hamdi [Hamdi Suat Aknar], 'Über die Ergebnisse der Immunisierungsversuche gegen Typhus exanthematicus', Zeitschrift für Hygiene und Infektionskrankheiten, 82(2), 1916, 235–242",
         "kanit_notu": "Contemporary 1916 medical journal report written by Hamdi Suat documenting his 1915 Erzurum/Erzincan infective typhus blood inoculations.",
         "url": "https://doi.org/10.1007/bf02174399",
@@ -584,7 +612,7 @@
         "referans": "Tevfik Sağlam, Büyük Harpte 3. Orduda Sıhhi Hizmet (Medical Services in the Third Army in WWI, Istanbul, 1941)",
         "kanit_notu": "Memoir written 26 years after 1915 by Third Army Chief Medical Officer Tevfik Salim; reflects retrospective self-account rather than contemporaneous minutes.",
         "url": "https://search.worldcat.org/search?q=Buyuk+Harpte+3.+Orduda+Sihhi+Hizmet+Tevfik+Saglam",
-        "url_etiketi": "WorldCat (1941 Memoir)"
+        "url_etiketi": "Search WorldCat (1941 Memoir)"
       },
       {
         "tur": "Peer-Reviewed Article",
@@ -650,7 +678,7 @@
         "referans": "Nuran Yıldırım, Türkiye'nin İlk Kadın Doktoru Safiye Ali (Istanbul: Tarih Vakfı Yurt Yayınları, 2011)",
         "kanit_notu": "Documents Safiye Ali's training, Süt Damlası maternal-infant clinic, and pioneering professional struggles.",
         "url": "https://search.worldcat.org/search?q=Nuran+Yildirim+Turkiyenin+Ilk+Kadin+Doktoru+Safiye+Ali",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       },
       {
         "tur": "Periodical · Professional Association Journal",
@@ -741,7 +769,7 @@
         "referans": "Henry Friedlander, The Origins of Nazi Genocide: From Euthanasia to the Final Solution (University of North Carolina Press, 1995)",
         "kanit_notu": "Documents the bureaucratic machinery, psychiatric institutions, and systematic killings of Aktion T4.",
         "url": "https://search.worldcat.org/search?q=Henry+Friedlander+Origins+of+Nazi+Genocide",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       },
       {
         "tur": "Legislation / Transcript",
@@ -755,7 +783,7 @@
         "referans": "Paul Weindling, Health, Race and German Politics between National Unification and Nazism (Cambridge University Press, 1989)",
         "kanit_notu": "Traces institutional continuity between German racial hygiene debates and Nazi biomedical policy.",
         "url": "https://search.worldcat.org/search?q=Paul+Weindling+Health+Race+and+German+Politics",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       }
     ]
   },
@@ -927,7 +955,7 @@
         "referans": "James H. Jones, Bad Blood: The Tuskegee Syphilis Experiment (Free Press, 1981 / 1993)",
         "kanit_notu": "Documents the 40-year U.S. Public Health Service study withholding effective therapy in Macon County.",
         "url": "https://search.worldcat.org/search?q=James+Jones+Bad+Blood+Tuskegee+Syphilis",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       },
       {
         "tur": "Legislation / Transcript",
@@ -941,7 +969,7 @@
         "referans": "The Deadly Deception (PBS / NOVA, 1993)",
         "kanit_notu": "Provides survivor testimony and archival television documentation from the Macon County study.",
         "url": "https://www.imdb.com/find/?q=The+Deadly+Deception+NOVA+1993",
-        "url_etiketi": "Film Record"
+        "url_etiketi": "Search IMDb"
       }
     ]
   },
@@ -978,7 +1006,7 @@
         "referans": "Arnold Reisman, Turkey's Modernization: Refugees from Nazism and Atatürk's Vision (New Academia Publishing, 2006, ISBN 0-9777908-8-6)",
         "kanit_notu": "Chronicles how émigré physicians fleeing Nazi Germany reshaped Turkish medical curricula, clinics, and public-health institutes after 1933 (relevant chapters: Atatürk's 'Üniversite Reformu', The Émigrés, The Healers).",
         "url": "https://search.worldcat.org/search?q=Arnold+Reisman+Turkey+Modernization+Refugees+from+Nazism",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       },
       {
         "tur": "Peer-Reviewed Article",
@@ -1025,7 +1053,7 @@
         "referans": "Mical Raz, The Lobotomy Letters: The Making of American Psychosurgery (University of Rochester Press, 2013); Jack El-Hai, The Lobotomist (Wiley, 2005)",
         "kanit_notu": "Documents transorbital lobotomy practice and Rosemary Kennedy's non-consensual procedure via primary letters.",
         "url": "https://search.worldcat.org/search?q=Mical+Raz+The+Lobotomy+Letters",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       },
       {
         "tur": "Peer-Reviewed Article",
@@ -1079,14 +1107,14 @@
         "referans": "Paul Weindling, Victims and Survivors of Nazi Human Experiments (Bloomsbury, 2014)",
         "kanit_notu": "Substantiates survivor rosters, victim biographies, and postwar documentation across Nazi medical experiments.",
         "url": "https://search.worldcat.org/search?q=Paul+Weindling+Victims+and+Survivors+of+Nazi+Human+Experiments",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       },
       {
         "tur": "Academic Book",
         "referans": "Sheldon H. Harris, Factories of Death: Japanese Biological Warfare, 1932–1945, and the American Cover-Up (Routledge, 1994 / 2002)",
         "kanit_notu": "Documents Unit 731 atrocities in Manchuria and the postwar U.S. immunity agreement granted in exchange for human data.",
         "url": "https://search.worldcat.org/search?q=Sheldon+Harris+Factories+of+Death",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       }
     ]
   },
@@ -1125,6 +1153,13 @@
         "kanit_notu": "Provides official Truth and Reconciliation Commission findings on residential school biomedical abuse.",
         "url": "https://nctr.ca/records/reports/",
         "url_etiketi": "TRC Canada Reports"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Ian Mosby & Tracey Galloway, '\"Hunger was never absent\": How residential school diets shaped current patterns of diabetes among Indigenous peoples in Canada', CMAJ, 189(32), 2017, E1043–E1045 (DOI: 10.1503/cmaj.170448; PMID: 30967370)",
+        "kanit_notu": "Analyzes the intergenerational metabolic and public-health consequences of chronic residential school malnutrition and the 1942–1952 nutrition experiments.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30967370/",
+        "url_etiketi": "PubMed"
       }
     ]
   },
@@ -1165,7 +1200,14 @@
         "referans": "Eileen Welsome, The Plutonium Files: America's Secret Medical Experiments in the Cold War (Dial Press, 1999)",
         "kanit_notu": "Traces classified hospital injection ledgers and identities of Cold War radiation subjects.",
         "url": "https://search.worldcat.org/search?q=Eileen+Welsome+The+Plutonium+Files",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Ruth R. Faden, Susan E. Lederer & Jonathan D. Moreno, 'US medical researchers, the Nuremberg Doctors Trial, and the Nuremberg Code. A review of findings of the Advisory Committee on Human Radiation Experiments', JAMA, 276(20), 1996, 1667–1671 (PMID: 8922454)",
+        "kanit_notu": "Peer-reviewed JAMA synthesis of ACHRE findings in relation to the Nuremberg Doctors Trial and postwar U.S. clinical research ethics.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8922454/",
+        "url_etiketi": "PubMed"
       }
     ]
   },
@@ -1204,6 +1246,13 @@
         "kanit_notu": "Documents the archival discovery of Dr. John Cutler's Guatemala files leading to the 2010 federal apology.",
         "url": "https://doi.org/10.1017/s0898030610000291",
         "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Susan M. Reverby, 'Restorative Justice and Restorative History for the Sexually Transmitted Disease Inoculation Experiments in Guatemala', American Journal of Public Health, 106(7), 2016, 1163–1164 (DOI: 10.2105/AJPH.2016.303205; PMID: 27285251)",
+        "kanit_notu": "Examines the archival rediscovery of the 1946–1948 Guatemala inoculation studies and ongoing debates over restorative justice and accountability.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27285251/",
+        "url_etiketi": "PubMed"
       }
     ]
   },
@@ -1231,7 +1280,7 @@
     "belirsizlik_ve_sinir": "Written consent for leftover surgical tissue was not legally required in the U.S. in 1951; the defining ethical breaches lay in keeping the Lacks family uninformed for decades and publicly releasing the full HeLa genome sequence in 2013 without informing living relatives.",
     "kaynaklar": [
       {
-        "tur": "Peer-Reviewed Article",
+        "tur": "Primary Archive",
         "referans": "George O. Gey et al., 'Tissue culture studies of the proliferative capacity of cervical carcinoma and normal epithelium', Cancer Research, 12(4), 1952, 264–265",
         "kanit_notu": "Original 1952 report establishing the proliferation of the HeLa cell line following the 1951 biopsy.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/23550136/",
@@ -1249,14 +1298,14 @@
         "referans": "Rebecca Skloot, The Immortal Life of Henrietta Lacks (Crown, 2010)",
         "kanit_notu": "Documents Henrietta Lacks's non-consensual 1951 Johns Hopkins biopsy and commercial proliferation of HeLa.",
         "url": "https://search.worldcat.org/search?q=Rebecca+Skloot+Immortal+Life+of+Henrietta+Lacks",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       },
       {
         "tur": "Documentary",
         "referans": "The Way of All Flesh (BBC, Dir. Adam Curtis, 1997)",
         "kanit_notu": "Presents Lacks family testimony and archival footage on biological specimen ownership.",
         "url": "https://www.imdb.com/find/?q=The+Way+of+All+Flesh+1997+Adam+Curtis",
-        "url_etiketi": "Film Record"
+        "url_etiketi": "Search IMDb"
       },
       {
         "tur": "Journalism / Current Legal Record",
@@ -1295,7 +1344,7 @@
         "referans": "Allen M. Hornblum, Acres of Skin: Human Experiments at Holmesburg Prison (Routledge, 1998)",
         "kanit_notu": "Documents Albert Kligman's 1951–1974 dermatological, dioxin, and isotope trials at Holmesburg Prison.",
         "url": "https://search.worldcat.org/search?q=Allen+Hornblum+Acres+of+Skin+Holmesburg",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       },
       {
         "tur": "Legislation / Transcript",
@@ -1303,6 +1352,13 @@
         "kanit_notu": "Establishes 1978 U.S. federal prisoner protection regulations enacted in response to custodial experimentation.",
         "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-46/subpart-C",
         "url_etiketi": "US Federal Code (eCFR)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Allen M. Hornblum, 'They were cheap and available: prisoners as research subjects in twentieth century America', BMJ, 315(7120), 1997, 1437–1441 (DOI: 10.1136/bmj.315.7120.1437; PMID: 9418095)",
+        "kanit_notu": "Peer-reviewed BMJ history of twentieth-century U.S. prison experimentation, Holmesburg Prison trials, and the path to 45 CFR 46 Subpart C.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9418095/",
+        "url_etiketi": "PubMed"
       }
     ]
   },
@@ -1400,21 +1456,21 @@
         "referans": "U.S. Senate Subcommittee on Monopoly, Competitive Problems in the Drug Industry: Oral Contraceptives (Nelson Pill Hearings, 1970)",
         "kanit_notu": "Preserves the 1970 Senate testimony scrutinizing high-dose pill side effects and patient consent shortcomings.",
         "url": "https://search.worldcat.org/search?q=Competitive+Problems+in+the+Drug+Industry+Oral+Contraceptives+1970",
-        "url_etiketi": "WorldCat (1970 Hearings)"
+        "url_etiketi": "Search WorldCat (1970 Hearings)"
       },
       {
         "tur": "Academic Book",
         "referans": "Laura Briggs, Reproducing Empire: Race, Sex, Science, and U.S. Imperialism in Puerto Rico (University of California Press, 2002)",
         "kanit_notu": "Situates the Río Piedras Enovid trial within U.S. colonial policy, documenting consent conditions and the three unautopsied deaths.",
         "url": "https://search.worldcat.org/search?q=Laura+Briggs+Reproducing+Empire+Puerto+Rico",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       },
       {
         "tur": "Academic Book",
         "referans": "Lara Marks, Sexual Chemistry: A History of the Contraceptive Pill (Yale University Press, 2001)",
         "kanit_notu": "Examines Pincus and Rock's Puerto Rico field trial design and regulatory gaps in oral contraceptive development.",
         "url": "https://search.worldcat.org/search?q=Lara+Marks+Sexual+Chemistry",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       }
     ]
   },
@@ -1463,7 +1519,7 @@
         "referans": "David J. Rothman & Sheila M. Rothman, The Willowbrook Wars (Harper & Row, 1984)",
         "kanit_notu": "Chronicles parent litigation and institutional reform at Willowbrook State School.",
         "url": "https://search.worldcat.org/search?q=Rothman+The+Willowbrook+Wars",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       }
     ]
   },
@@ -1493,14 +1549,14 @@
         "referans": "U.S. FDA History Archives – Frances Oldham Kelsey and the Kefauver-Harris Drug Amendments of 1962",
         "kanit_notu": "Establishes Frances Kelsey's FDA review files blocking thalidomide and the resulting 1962 Kefauver-Harris Amendments.",
         "url": "https://catalog.archives.gov/search?q=Frances+Oldham+Kelsey+thalidomide",
-        "url_etiketi": "US National Archives"
+        "url_etiketi": "Search NARA"
       },
       {
         "tur": "Academic Book",
         "referans": "Trent Stephens & Rock Brynner, Dark Remedy: The Impact of Thalidomide and Its Revival as a Vital Medicine (Perseus, 2001)",
         "kanit_notu": "Documents the global thalidomide birth-defect disaster and suppressed preclinical toxicity warnings.",
         "url": "https://search.worldcat.org/search?q=Trent+Stephens+Rock+Brynner+Dark+Remedy+Thalidomide",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       },
       {
         "tur": "Legislation / Transcript",
@@ -1545,7 +1601,7 @@
         "referans": "Sidney Bloch & Peter Reddaway, Russia's Political Hospitals: The Abuse of Psychiatry in the Soviet Union (Victor Gollancz, 1977)",
         "kanit_notu": "Documents Serbsky forensic records, punitive haloperidol/sulfazine use, and the Bukovsky and Gluzman cases.",
         "url": "https://search.worldcat.org/search?q=Bloch+Reddaway+Russias+Political+Hospitals",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       },
       {
         "tur": "Primary Archive",
@@ -1611,6 +1667,13 @@
         "kanit_notu": "Documents Nusret Fişek's public health model and the Muş regional socialization pilot in the open-access full text.",
         "url": "https://archive.org/details/halk-sagligina-giris-nusret-fisek",
         "url_etiketi": "Internet Archive (Halk Sağlığına Giriş)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Nusret H. Fişek, 'In Turkey, New Goals for Health Care', The Hastings Center Report, 19(4), 1989, 15 (DOI: 10.2307/3562314)",
+        "kanit_notu": "Prof. Dr. Nusret Fişek's own international bioethics commentary on primary healthcare equity and public health goals in Turkey.",
+        "url": "https://doi.org/10.2307/3562314",
+        "url_etiketi": "DOI"
       }
     ]
   },
@@ -1654,7 +1717,7 @@
         "referans": "Jay Katz, Experimentation with Human Beings (Russell Sage Foundation, 1972)",
         "kanit_notu": "Traces how the JCDH scandal triggered the 1966 U.S. Surgeon General IRB and prior-consent policy.",
         "url": "https://search.worldcat.org/search?q=Jay+Katz+Experimentation+with+Human+Beings+1972",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       }
     ]
   },
@@ -1795,6 +1858,13 @@
         "kanit_notu": "Provides clinical, epidemiological, and institutional overview of leprosy care in Turkey.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/3264376/",
         "url_etiketi": "PubMed (PMID: 3264376)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Türkan Saylan, Ayşe Karadeniz & N. İyier, 'A scholarship project for the children of leprosy patients in Turkey', Leprosy Review, 71(2), 2000, 212–216 (DOI: 10.5935/0305-7518.20000023; PMID: 10920616)",
+        "kanit_notu": "Documents the anti-stigma scholarship and social inclusion initiative for children of leprosy patients in Turkey.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10920616/",
+        "url_etiketi": "PubMed"
       }
     ],
     "kanit_alt_notu": "Peer-Reviewed Studies (1988 Lepr Rev) · Institutional Hospital Registers Awaiting Digitization"
@@ -1826,7 +1896,7 @@
         "referans": "TBMM Soma Mine Disaster Parliamentary Inquiry Commission Report (submitted January 2015)",
         "kanit_notu": "Verifies official parliamentary inquiry findings on occupational safety failures and the 301 Soma mine fatalities.",
         "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=Soma+Maden+Kazas%C4%B1",
-        "url_etiketi": "TBMM Inquiry Report"
+        "url_etiketi": "Search TBMM Archive"
       },
       {
         "tur": "Legislation / Transcript",
@@ -1893,6 +1963,13 @@
         "kanit_notu": "Establishes the 2001 WTO Doha Declaration on TRIPS and public health alongside TAC litigation.",
         "url": "https://www.wto.org/english/thewto_e/minist_e/min01_e/mindecl_trips_e.htm",
         "url_etiketi": "WTO Doha Text"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Robert E. Anderson, Lisa M. Dunkle & Laurie Smaldone, 'Design and implementation of the stavudine parallel-track program', The Journal of Infectious Diseases, 171(Suppl 2), 1995, S118–S122 (DOI: 10.1093/infdis/171.supplement_2.s118; PMID: 7861016)",
+        "kanit_notu": "Documents the clinical design and implementation of the FDA parallel-track expanded-access mechanism secured through AIDS patient activism.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7861016/",
+        "url_etiketi": "PubMed"
       }
     ]
   },
@@ -2036,7 +2113,7 @@
         "referans": "Ignaz Semmelweis, The Etiology, Concept, and Prophylaxis of Childbed Fever (1861; trans. K. Codell Carter, 1983)",
         "kanit_notu": "Primary 1861 clinical treatise analyzing the 1840–1846 maternal mortality gap between Vienna's two maternity clinics.",
         "url": "https://wellcomecollection.org/search/works?query=Ignaz+Semmelweis+childbed+fever",
-        "url_etiketi": "Wellcome / Semmelweis"
+        "url_etiketi": "Search Wellcome"
       },
       {
         "tur": "Peer-Reviewed Article",
@@ -2157,7 +2234,7 @@
         "referans": "Caroline Criado Perez, Invisible Women (2019)",
         "kanit_notu": "Synthesizes cross-sector evidence of clinical and ergonomic harm caused by gender data gaps.",
         "url": "https://search.worldcat.org/search?q=Caroline+Criado+Perez+Invisible+Women",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       },
       {
         "tur": "International Agency Document",
@@ -2198,21 +2275,35 @@
         "referans": "Jill A. Fisher, Adverse Events: Race, Inequality, and the Testing of New Pharmaceuticals (NYU Press, 2020)",
         "kanit_notu": "Documents overrepresentation of uninsured and low-income 'professional volunteers' in U.S. Phase I toxicity clinics.",
         "url": "https://search.worldcat.org/search?q=Jill+Fisher+Adverse+Events+Race+Inequality+Pharmaceuticals",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       },
       {
         "tur": "Academic Book",
         "referans": "Adriana Petryna, When Experiments Travel: Clinical Trials and the Global Search for Human Subjects (Princeton University Press, 2009)",
         "kanit_notu": "Analyzes cross-border offshoring of clinical trials and regulatory asymmetries since the 1990s.",
         "url": "https://search.worldcat.org/search?q=Adriana+Petryna+When+Experiments+Travel",
-        "url_etiketi": "WorldCat Record"
+        "url_etiketi": "Search WorldCat"
       },
       {
         "tur": "International Agency Document",
-        "referans": "ICH-GCP (E6, 1996); TRUST Global Code of Conduct (2018); WHO Surveillance System for Attacks on Health Care (SSA)",
-        "kanit_notu": "Establishes ICH-GCP (1996), the 2018 TRUST anti-ethics-dumping code, and WHO conflict healthcare attack tracking.",
+        "referans": "International Council for Harmonisation (ICH), Guideline for Good Clinical Practice E6 (1996; E6(R2)/E6(R3) revisions)",
+        "kanit_notu": "Defines the harmonized global regulatory baseline for participant safety, informed consent, and data integrity in clinical trials.",
+        "url": "https://www.ich.org/page/efficacy-guidelines",
+        "url_etiketi": "ICH Official Guideline"
+      },
+      {
+        "tur": "International Agency Document",
+        "referans": "TRUST Global Code of Conduct for Research in Resource-Poor Settings (2018)",
+        "kanit_notu": "Establishes fairness, respect, care, and honesty benchmarks against ethics dumping in research with resource-poor settings.",
         "url": "https://www.globalcodeofconduct.org/",
-        "url_etiketi": "TRUST & ICH"
+        "url_etiketi": "TRUST Code"
+      },
+      {
+        "tur": "International Agency Document",
+        "referans": "World Health Organization (WHO), Surveillance System for Attacks on Health Care (SSA)",
+        "kanit_notu": "Provides official WHO monitoring data on attacks affecting health facilities, personnel, and patients.",
+        "url": "https://extranet.who.int/ssa/LeftMenu/Index.aspx",
+        "url_etiketi": "WHO SSA"
       }
     ]
   },

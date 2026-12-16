@@ -136,9 +136,11 @@ function main() {
   const enCitations = en.vakalar.reduce((sum, v) => sum + v.kaynaklar.length, 0);
   const expectedMasterBib = trCitations + tr.etik.length;
   assert.equal(trCitations, enCitations, "TR and EN total case citations must match");
-  assert.ok(trCitations >= 171, `Expected >= 171 case citations, got ${trCitations}`);
+  assert.ok(trCitations >= 184, `Expected >= 184 case citations, got ${trCitations}`);
 
-  // Verify per-case TR === EN source-tier counts (primary / academic / other)
+  // Verify Y1 badge-vs-source-tier alignment, Y2 honest search labels, Y4 per-citation URL parity, and TR===EN tier counts
+  const searchUrlPattern =
+    /search\.worldcat\.org\/search\?|imdb\.com\/find\/\?|acikerisim\.tbmm\.gov\.tr\/simple-search\?|catalog\.archives\.gov\/search\?|wellcomecollection\.org\/search\/works\?/i;
   for (let i = 0; i < tr.vakalar.length; i++) {
     const trCase = tr.vakalar[i];
     const enCase = en.vakalar[i];
@@ -147,11 +149,55 @@ function main() {
       for (const k of kaynaklar) counts[classifySourceTier(k.tur)] += 1;
       return counts;
     };
+    const trCounts = countTiers(trCase.kaynaklar);
+    const enCounts = countTiers(enCase.kaynaklar);
     assert.deepEqual(
-      countTiers(trCase.kaynaklar),
-      countTiers(enCase.kaynaklar),
+      trCounts,
+      enCounts,
       `TR/EN source-tier counts mismatch on case #${i + 1} (${trCase.id})`
     );
+
+    if (trCase.kanit_seviyesi.includes("Birincil Arşiv") || trCase.kanit_seviyesi.includes("Mahkeme / Mevzuat")) {
+      assert.ok(trCounts.primary >= 1, `Y1 violation: ${trCase.id} claims primary/statutory badge without primary source`);
+    }
+    if (trCase.kanit_seviyesi.includes("Hakemli") || trCase.kanit_seviyesi.includes("Akademik Monografi")) {
+      assert.ok(trCounts.academic >= 1, `Y1 violation: ${trCase.id} claims academic/peer badge without academic source`);
+    }
+
+    for (let j = 0; j < trCase.kaynaklar.length; j++) {
+      const tk = trCase.kaynaklar[j];
+      const ek = enCase.kaynaklar[j];
+      assert.equal(
+        tk.url || "",
+        ek.url || "",
+        `Y4 TR/EN citation URL mismatch at ${trCase.id}[${j}]`
+      );
+      if (tk.url && searchUrlPattern.test(tk.url)) {
+        assert.ok(
+          (tk.url_etiketi || "").includes("Ara"),
+          `Y2 violation (TR): search URL lacks 'Ara' label at ${trCase.id}[${j}]: ${tk.url_etiketi}`
+        );
+        assert.ok(
+          (ek.url_etiketi || "").includes("Search"),
+          `Y2 violation (EN): search URL lacks 'Search' label at ${enCase.id}[${j}]: ${ek.url_etiketi}`
+        );
+      }
+    }
+  }
+
+  // Verify Y8 structured citation verification coverage across all 212 entries
+  const verificationMap = readJson("data/citation-verification.json");
+  for (const v of tr.vakalar) {
+    v.kaynaklar.forEach((_, idx) => {
+      const key = `case-${v.id}-${idx}`;
+      const rec = verificationMap[key];
+      assert.ok(rec && rec.verified_by && rec.verified_at && rec.method, `Y8 missing verification record for ${key}`);
+    });
+  }
+  for (const doc of tr.etik) {
+    const key = `milestone-${doc.id}`;
+    const rec = verificationMap[key];
+    assert.ok(rec && rec.verified_by && rec.verified_at && rec.method, `Y8 missing verification record for ${key}`);
   }
 
   // Regression & Single-DOI guards across data/, app/, LICENSE, CITATION.cff
@@ -310,8 +356,13 @@ function main() {
       );
     }
 
-    // Verify per-locale <html lang="tr"> / <html lang="en"> on static HTML output
     for (const loc of ["tr", "en"]) {
+      const drawerRaw = fs.readFileSync(path.join(ROOT, "public", "data", `drawer-${loc}.json`), "utf8");
+      assert.ok(!drawerRaw.includes("REVIEW-AFTER-EXPERT"), `Y5 draft marker leaked into public/data/drawer-${loc}.json`);
+      const metHtmlPath = path.join(ROOT, ".next/server/app", loc, "metodoloji.html");
+      if (fs.existsSync(metHtmlPath)) {
+        assert.ok(!fs.readFileSync(metHtmlPath, "utf8").includes("REVIEW-AFTER-EXPERT"), `Y5 draft marker leaked into ${loc}/metodoloji.html`);
+      }
       const rootHtmlPath = path.join(ROOT, ".next/server/app", `${loc}.html`);
       if (fs.existsSync(rootHtmlPath)) {
         const html = fs.readFileSync(rootHtmlPath, "utf8");
@@ -339,6 +390,10 @@ function main() {
           assert.ok(
             html.includes(`rel="canonical" href="${BASE}/${loc}/atlas/${vaka.id}"`),
             `Missing self-canonical in ${loc}/atlas/${vaka.id}.html`
+          );
+          assert.ok(
+            !html.includes("REVIEW-AFTER-EXPERT"),
+            `Y5 draft marker leaked into rendered HTML: ${loc}/atlas/${vaka.id}.html`
           );
           assert.ok(
             html.includes(`hrefLang="tr" href="${BASE}/tr/atlas/${vaka.id}"`) &&

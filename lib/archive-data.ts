@@ -1,5 +1,6 @@
 import type {
   BirincilBelgeKaydi,
+  CitationVerification,
   EtikBelge,
   GelecekRehberVerisi,
   GlossaryTerm,
@@ -9,11 +10,13 @@ import type {
   RevisionLogEntry,
   SunumVerisi,
   Vaka,
+  VerificationMethod,
 } from "@/types/archive";
 
 import siteConfig from "@/data/site-config.json";
 import i18nUi from "@/data/i18n-ui.json";
 import archiveMedia from "@/data/archive-media.json";
+import citationVerification from "@/data/citation-verification.json";
 
 import vakalarTr from "@/data/tr/vakalar.json";
 import nesnelerTr from "@/data/tr/nesneler.json";
@@ -97,6 +100,16 @@ export interface AggregatedCitation {
   linkedTitle: string;
   linkedCaseIds: string[];
   period: string;
+  verification?: CitationVerification;
+}
+
+function stripReviewNote<T extends { review_note?: string }>(item: T): T {
+  if (!("review_note" in item) || item.review_note === undefined) {
+    return item;
+  }
+  const rest = { ...item };
+  delete rest.review_note;
+  return rest;
 }
 
 export function isValidLocale(value: string): value is Locale {
@@ -112,7 +125,8 @@ export function getUiStrings(locale: Locale): UiStrings {
 }
 
 export function getVakalar(locale: Locale): Vaka[] {
-  return (locale === "tr" ? vakalarTr : vakalarEn) as Vaka[];
+  const list = (locale === "tr" ? vakalarTr : vakalarEn) as Vaka[];
+  return list.map(stripReviewNote);
 }
 
 export function getVakaById(locale: Locale, id: string): Vaka | undefined {
@@ -146,9 +160,10 @@ export function getSunum(locale: Locale): SunumVerisi {
 }
 
 export function getBirincilBelgeler(locale: Locale): BirincilBelgeKaydi[] {
-  return (locale === "tr"
+  const list = (locale === "tr"
     ? birincilBelgelerTr
     : birincilBelgelerEn) as BirincilBelgeKaydi[];
+  return list.map(stripReviewNote);
 }
 
 export function getBirincilBelgelerByVakaId(
@@ -789,15 +804,43 @@ export function formatMediaCardBadge(
   return locale === "tr" ? `Görsel: ${year}` : `Photo: ${year}`;
 }
 
+export function getVerificationMethodLabel(
+  method: VerificationMethod,
+  locale: Locale
+): string {
+  switch (method) {
+    case "pubmed_doi":
+      return locale === "tr" ? "PubMed / DOI Doğrulaması" : "PubMed / DOI Verification";
+    case "primary_archive":
+      return locale === "tr"
+        ? "Resmî Arşiv / Mevzuat (BOA / RG / TBMM)"
+        : "Official Archive / Statute (BOA / OG / TBMM)";
+    case "institutional":
+      return locale === "tr"
+        ? "Doğrudan Kurum / Yayınevi Kaydı"
+        : "Direct Institutional / Publisher Record";
+    case "search_pointer":
+      return locale === "tr"
+        ? "Katalog Arama Yönlendirmesi"
+        : "Catalog Search Pointer";
+    case "bibliographic_ref":
+      return locale === "tr"
+        ? "Basılı / Arşiv Künye Kaydı"
+        : "Print / Archival Bibliographic Record";
+  }
+}
+
 export function getAggregatedBibliography(locale: Locale): AggregatedCitation[] {
   const vakalar = getVakalar(locale);
   const milestones = getEtikCizelge(locale);
+  const verificationMap = citationVerification as Record<string, CitationVerification>;
   const items: AggregatedCitation[] = [];
 
   for (const vaka of vakalar) {
     vaka.kaynaklar.forEach((k, idx) => {
+      const id = `case-${vaka.id}-${idx}`;
       items.push({
-        id: `case-${vaka.id}-${idx}`,
+        id,
         tur: k.tur,
         referans: k.referans,
         kanit_notu: k.kanit_notu,
@@ -808,13 +851,15 @@ export function getAggregatedBibliography(locale: Locale): AggregatedCitation[] 
         linkedTitle: vaka.baslik,
         linkedCaseIds: [vaka.id],
         period: vaka.donem,
+        verification: verificationMap[id],
       });
     });
   }
 
   for (const doc of milestones) {
+    const id = `milestone-${doc.id}`;
     items.push({
-      id: `milestone-${doc.id}`,
+      id,
       tur: doc.kategori,
       referans: doc.referans,
       url: doc.url,
@@ -824,6 +869,7 @@ export function getAggregatedBibliography(locale: Locale): AggregatedCitation[] 
       linkedTitle: doc.belge_adi,
       linkedCaseIds: doc.bagli_vaka_idler,
       period: doc.donem_etiketi,
+      verification: verificationMap[id],
     });
   }
 

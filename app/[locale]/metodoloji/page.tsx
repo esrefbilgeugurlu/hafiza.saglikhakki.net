@@ -9,6 +9,7 @@ import {
   getEtikCizelge,
   getUiStrings,
   getVakalar,
+  isSpecialTransparencyCase,
   isValidLocale,
 } from "@/lib/archive-data";
 import { MethodologyView } from "@/components/MethodologyView";
@@ -41,6 +42,7 @@ export default async function MetodolojiPage({
 
   const editoryal = getEditoryalMetinler(locale);
   const vakalar = getVakalar(locale);
+  const specialCases = vakalar.filter(isSpecialTransparencyCase);
   const milestones = getEtikCizelge(locale);
   const citations = getAggregatedBibliography(locale);
   const primaryDocs = getBirincilBelgeler(locale);
@@ -68,7 +70,8 @@ export default async function MetodolojiPage({
         principles={editoryal.metodoloji_ilkeleri}
         glossary={editoryal.kavramlar_sozlugu ?? []}
         primaryDocs={primaryDocs}
-        vakalar={vakalar}
+        specialCases={specialCases}
+        caseCount={vakalar.length}
         citations={citations}
         locale={locale}
         ui={ui}
