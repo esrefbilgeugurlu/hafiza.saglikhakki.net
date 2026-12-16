@@ -9,6 +9,49 @@ function readJson(relPath) {
   return JSON.parse(fs.readFileSync(path.join(ROOT, relPath), "utf8"));
 }
 
+function classifySourceTier(tur) {
+  const normalized = tur.toLocaleLowerCase("en-US");
+  if (
+    normalized.includes("yönlendirme") ||
+    normalized.includes("pointer") ||
+    normalized.includes("otobiyografi") ||
+    normalized.includes("autobiography") ||
+    normalized.includes("anma") ||
+    normalized.includes("obituary")
+  ) {
+    return "other";
+  }
+  if (
+    normalized.includes("birincil") ||
+    normalized.includes("primary") ||
+    normalized.includes("mevzuat") ||
+    normalized.includes("legislation") ||
+    normalized.includes("tutanak") ||
+    normalized.includes("transcript") ||
+    normalized.includes("mahkeme") ||
+    normalized.includes("court") ||
+    normalized.includes("komisyon") ||
+    normalized.includes("commission") ||
+    normalized.includes("kurum") ||
+    normalized.includes("agency") ||
+    normalized.includes("institutional") ||
+    normalized.includes("statute") ||
+    normalized.includes("declaration") ||
+    normalized.includes("bildirge")
+  ) {
+    return "primary";
+  }
+  if (
+    normalized.includes("hakemli") ||
+    normalized.includes("peer") ||
+    normalized.includes("akademik") ||
+    normalized.includes("academic")
+  ) {
+    return "academic";
+  }
+  return "other";
+}
+
 function main() {
   const tr = {
     vakalar: readJson("data/tr/vakalar.json"),
@@ -95,6 +138,22 @@ function main() {
   assert.equal(trCitations, enCitations, "TR and EN total case citations must match");
   assert.ok(trCitations >= 171, `Expected >= 171 case citations, got ${trCitations}`);
 
+  // Verify per-case TR === EN source-tier counts (primary / academic / other)
+  for (let i = 0; i < tr.vakalar.length; i++) {
+    const trCase = tr.vakalar[i];
+    const enCase = en.vakalar[i];
+    const countTiers = (kaynaklar) => {
+      const counts = { primary: 0, academic: 0, other: 0 };
+      for (const k of kaynaklar) counts[classifySourceTier(k.tur)] += 1;
+      return counts;
+    };
+    assert.deepEqual(
+      countTiers(trCase.kaynaklar),
+      countTiers(enCase.kaynaklar),
+      `TR/EN source-tier counts mismatch on case #${i + 1} (${trCase.id})`
+    );
+  }
+
   // Regression & Single-DOI guards across data/, app/, LICENSE, CITATION.cff
   for (const dirRel of ["data", "data/tr", "data/en"]) {
     const dirAbs = path.join(ROOT, dirRel);
@@ -170,7 +229,27 @@ function main() {
     `EN Slide 20 must reflect both ${enCitations} case sources and ${expectedMasterBib} total bibliography entries`
   );
 
+  // Guard presentation decks against stale 26 / 1900-2023 / 12/12 counters
+  for (const [label, relPath] of [
+    ["TR sunum", "data/tr/sunum.json"],
+    ["EN sunum", "data/en/sunum.json"],
+  ]) {
+    const rawDeck = fs.readFileSync(path.join(ROOT, relPath), "utf8");
+    for (const stale of ["26 etik", "26 ethics", "(26)", "26 Dönüm", "26 Milestones", "1900–2023", "12/12"]) {
+      assert.ok(!rawDeck.includes(stale), `Stale counter '${stale}' found in ${label} (${relPath})`);
+    }
+  }
+
   if (CHECK_SITEMAP) {
+    const sitemapLastmod = readJson("data/sitemap-lastmod.json");
+    assert.equal(Object.keys(sitemapLastmod.routes).length, 9, "sitemap-lastmod routes count must be 9");
+    assert.equal(Object.keys(sitemapLastmod.cases).length, 47, "sitemap-lastmod cases count must be 47");
+    const expectedRouteAndCaseDates = new Set(
+      [...Object.values(sitemapLastmod.routes), ...Object.values(sitemapLastmod.cases)].map((d) =>
+        new Date(d).toISOString()
+      )
+    );
+
     const sitemapCandidates = [
       path.join(ROOT, ".next/server/app/sitemap.xml.body"),
       path.join(ROOT, ".next/server/app/sitemap.xml/route.js"),
@@ -187,10 +266,11 @@ function main() {
       for (const lm of lastmods) {
         assert.ok(!Number.isNaN(Date.parse(lm)), `Invalid ISO <lastmod> timestamp: ${lm}`);
       }
-      const distinctLastmods = new Set(lastmods);
-      assert.ok(
-        distinctLastmods.size >= 2,
-        `Expected >= 2 distinct <lastmod> timestamps across routes, got ${distinctLastmods.size}`
+      const distinctLastmods = new Set(lastmods.map((lm) => new Date(lm).toISOString()));
+      assert.deepEqual(
+        distinctLastmods,
+        expectedRouteAndCaseDates,
+        "Compiled sitemap <lastmod> set must exactly match data/sitemap-lastmod.json"
       );
     } else {
       assert.ok(

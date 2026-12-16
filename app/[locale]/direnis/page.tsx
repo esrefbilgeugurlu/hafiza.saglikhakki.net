@@ -43,7 +43,7 @@ export default async function DirenisPage({
     <div className="space-y-8">
       <header className="max-w-3xl space-y-3">
         <span className="font-mono-code text-xs uppercase tracking-wider text-[var(--green)]">
-          {locale === "tr" ? "SERGİ ODASI 04 · 1900–2023" : "EXHIBITION GALLERY 04 · 1900–2023"}
+          {locale === "tr" ? "SERGİ ODASI 04 · 1900–2026" : "EXHIBITION GALLERY 04 · 1900–2026"}
         </span>
         <h1 className="font-serif-display text-3xl font-semibold tracking-tight text-[var(--ink)] sm:text-4xl">
           {locale === "tr"

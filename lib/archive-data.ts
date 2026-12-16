@@ -658,7 +658,9 @@ export function classifySourceTier(tur: string): SourceTier {
     normalized.includes("yönlendirme") ||
     normalized.includes("pointer") ||
     normalized.includes("otobiyografi") ||
-    normalized.includes("autobiography")
+    normalized.includes("autobiography") ||
+    normalized.includes("anma") ||
+    normalized.includes("obituary")
   ) {
     return "other";
   }
@@ -674,7 +676,11 @@ export function classifySourceTier(tur: string): SourceTier {
     normalized.includes("komisyon") ||
     normalized.includes("commission") ||
     normalized.includes("kurum") ||
-    normalized.includes("agency")
+    normalized.includes("agency") ||
+    normalized.includes("institutional") ||
+    normalized.includes("statute") ||
+    normalized.includes("declaration") ||
+    normalized.includes("bildirge")
   ) {
     return "primary";
   }
