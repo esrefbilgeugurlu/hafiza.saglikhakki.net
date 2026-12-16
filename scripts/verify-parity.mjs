@@ -126,8 +126,8 @@ function main() {
   assert.equal(tr.golge.arsivsel_sessizlik.length, 11, "TR archival silence frames must be 11");
   assert.equal(en.golge.arsivsel_sessizlik.length, 11, "EN archival silence frames must be 11");
 
-  assert.equal(tr.etik.length, 27, "TR ethics milestones must be 27");
-  assert.equal(en.etik.length, 27, "EN ethics milestones must be 27");
+  assert.equal(tr.etik.length, 28, "TR ethics milestones must be 28");
+  assert.equal(en.etik.length, 28, "EN ethics milestones must be 28");
 
   assert.equal(tr.belgeler.length, 16, "TR primary documents must be 16");
   assert.equal(en.belgeler.length, 16, "EN primary documents must be 16");
@@ -209,12 +209,12 @@ function main() {
   assert.equal(tr.sunum.slaytlar.length, 20, "TR deck must contain 20 slides");
   assert.equal(en.sunum.slaytlar.length, 20, "EN deck must contain 20 slides");
   assert.ok(
-    tr.sunum.slaytlar[0].vurgulu_metrikler.some((m) => m.includes("27")),
-    "TR Slide 01 must reflect 27 ethics milestones"
+    tr.sunum.slaytlar[0].vurgulu_metrikler.some((m) => m.includes("28")),
+    "TR Slide 01 must reflect 28 ethics milestones"
   );
   assert.ok(
-    en.sunum.slaytlar[0].vurgulu_metrikler.some((m) => m.includes("27")),
-    "EN Slide 01 must reflect 27 ethics milestones"
+    en.sunum.slaytlar[0].vurgulu_metrikler.some((m) => m.includes("28")),
+    "EN Slide 01 must reflect 28 ethics milestones"
   );
   assert.ok(
     tr.sunum.slaytlar[19].vurgulu_metrikler.some(
@@ -227,6 +227,37 @@ function main() {
       (m) => m.includes(String(enCitations)) && m.includes(String(expectedMasterBib))
     ),
     `EN Slide 20 must reflect both ${enCitations} case sources and ${expectedMasterBib} total bibliography entries`
+  );
+
+  // Kısım F regression guards
+  const trRawAll = [
+    fs.readFileSync(path.join(ROOT, "data/tr/vakalar.json"), "utf8"),
+    fs.readFileSync(path.join(ROOT, "data/tr/etik-cizelge.json"), "utf8"),
+    fs.readFileSync(path.join(ROOT, "data/tr/birincil-belgeler.json"), "utf8"),
+    fs.readFileSync(path.join(ROOT, "data/tr/sunum.json"), "utf8"),
+    fs.readFileSync(path.join(ROOT, "data/archive-media.json"), "utf8"),
+  ].join("\n");
+  for (const forbidden of [
+    "storyofmylife00sims",
+    "Sayı: 384, s. 1465",
+    "Tıbbiye-i Şahane",
+    "Din, Eğitim ve Sağlık İşleri",
+    "Osmanlı Arşivi (BOA) · T.C.",
+    "15 büyütülebilir tıpkıbasım ve 4 BOA",
+  ]) {
+    assert.ok(!trRawAll.includes(forbidden), `Part F forbidden TR string present: ${forbidden}`);
+  }
+  const enRawAll = [
+    fs.readFileSync(path.join(ROOT, "data/en/vakalar.json"), "utf8"),
+    fs.readFileSync(path.join(ROOT, "data/en/birincil-belgeler.json"), "utf8"),
+  ].join("\n");
+  for (const forbiddenEn of ["storyofmylife00sims", "Ottoman Archives (BOA) · Presidency", "· Sıra 15"]) {
+    assert.ok(!enRawAll.includes(forbiddenEn), `Part F forbidden EN string present: ${forbiddenEn}`);
+  }
+  assert.ok(
+    fs.readFileSync(path.join(ROOT, "data/tr/vakalar.json"), "utf8").includes("On the treatment of vesico-vaginal fistula") &&
+      fs.readFileSync(path.join(ROOT, "data/en/vakalar.json"), "utf8").includes("On the treatment of vesico-vaginal fistula"),
+    "Sims 1852 article must be present in both TR and EN Anarcha dossiers"
   );
 
   // Guard presentation decks against stale 26 / 1900-2023 / 12/12 counters

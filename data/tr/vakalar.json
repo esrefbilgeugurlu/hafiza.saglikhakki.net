@@ -253,15 +253,15 @@
         "tur": "Otobiyografi (1884)",
         "referans": "J. Marion Sims, The Story of My Life (New York: D. Appleton & Co., 1884), s. 227–246 (Anarcha'nın iyileşmesi s. 241–246)",
         "kanit_notu": "Sims'in 1845–1849 arasında Anarcha, Betsey ve Lucy üzerinde anestezi olmadan gerçekleştirdiği 30'a varan ameliyat serisini anlatan geriye dönük birincil otobiyografi tanıklığı.",
-        "url": "https://archive.org/details/storyofmylife00sims",
-        "url_etiketi": "Internet Archive"
+        "url": "https://archive.org/details/storyofmylif00sims",
+        "url_etiketi": "Internet Archive (1884)"
       },
       {
         "tur": "Birincil Arşiv",
-        "referans": "J. Marion Sims, The Story of My Life (New York: D. Appleton & Co., 1884), s. 241–246",
-        "kanit_notu": "Anarcha'ya uygulanan yaklaşık 30 ameliyat (s. 241–246) ile Betsey ve Lucy üzerindeki müdahalelerin otobiyografik birincil kaynağını sunar.",
-        "url": "https://archive.org/details/storyofmylif00sims",
-        "url_etiketi": "Internet Archive (1884)"
+        "referans": "J. Marion Sims, 'On the treatment of vesico-vaginal fistula', American Journal of the Medical Sciences, 23, 1852, 59–82",
+        "kanit_notu": "J. Marion Sims'in 1852 tarihli ilk klinik olgu raporunu ve geliştirilen cerrahi tekniği belgeler.",
+        "url": "https://doi.org/10.1097/00000441-185201000-00004",
+        "url_etiketi": "DOI (1852)"
       },
       {
         "tur": "Akademik Kitap",
@@ -689,7 +689,7 @@
     "kaynaklar": [
       {
         "tur": "Mevzuat / Tutanak",
-        "referans": "839 Sayılı Sıtma Mücadelesi Kanunu (Kabul: 13.05.1926, Resmî Cerîde 29.05.1926, Sayı: 384, s. 1465; Md. 3 ücretsiz kinin, Md. 6 15–65 yaş drenaj yükümlülüğü, Md. 13 köy nakli)",
+        "referans": "839 Sayılı Sıtma Mücadelesi Kanunu (Kabul: 13.05.1926, Resmî Cerîde 29.05.1926, Sayı: 384; Md. 3 ücretsiz kinin, Md. 6 15–65 yaş drenaj yükümlülüğü, Md. 13 köy nakli)",
         "kanit_notu": "Ücretsiz kinin dağıtımı, 15–65 yaş arası drenaj yükümlülüğü ve sıtma mücadele bölgelerindeki yasal yetkilerin özgün kanun metnini doğrular.",
         "url": "https://www.resmigazete.gov.tr/arsiv/384.pdf",
         "url_etiketi": "Resmî Cerîde (Sayı: 384)"

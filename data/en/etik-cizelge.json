@@ -13,9 +13,9 @@
       "lubeck-bcg-ve-elixir-sulfanilamide-1930",
       "osmanli-ebelik-ve-frengi-denetimi"
     ],
-    "referans": "Prussian Minister of Religious, Educational and Medical Affairs Directive (December 29, 1900); J. Vollmann & R. Winau, 'Informed consent in human experimentation before the Nuremberg code', BMJ, 313(7070), 1996, 1445–1449 [article pp. 1445–1447] (PMID: 8973233)",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/8973233/",
-    "url_etiketi": "PubMed"
+    "referans": "Prussian Ministry for Religious, Educational, and Medical Affairs Directive (29 December 1900; Centralblatt für die gesamte Unterrichts-Verwaltung in Preußen, 1901, pp. 188–189)",
+    "url": "https://scripta.bbf.dipf.de/viewer/image/985843438_0043/189/",
+    "url_etiketi": "BBF / DIPF (Centralblatt 1901)"
   },
   {
     "id": "reich-insan-deneyleri-yonergesi-1931",
@@ -159,22 +159,22 @@
     "url_etiketi": "US Congress Statute"
   },
   {
-    "id": "wpa-hawaii-madrid-1977",
+    "id": "wpa-hawaii-1977",
     "yil": 1977,
-    "donem_etiketi": "1977 & 1996",
-    "belge_adi": "WPA Declaration of Hawaii (1977) & Madrid Declaration (1996)",
+    "donem_etiketi": "1977",
+    "belge_adi": "WPA Declaration of Hawaii (1977)",
     "kurum_veya_kaynak": "World Psychiatric Association (WPA)",
     "kategori": "International Ethics Code",
     "tetikleyen_tarihsel_baglam": "Systematic psychiatric confinement of Soviet political and religious dissidents under 'sluggish schizophrenia,' Vladimir Bukovsky's smuggling of Serbsky forensic dossiers abroad, and internal dissent led by clinicians such as Dr. Semyon Gluzman.",
-    "temel_kazanim": "The 1977 Declaration of Hawaii established the first international psychiatric ethics prohibition against political abuse (Article 7), precipitating the USSR's 1983 withdrawal ahead of expulsion; the 1996 Madrid Declaration codified strict bans on using psychiatric diagnosis or compulsory detention to suppress political, social, or religious dissent.",
+    "temel_kazanim": "The 1977 Declaration of Hawaii established the first international psychiatric ethics prohibition against political abuse (Article 7), precipitating the USSR's 1983 withdrawal ahead of expulsion.",
     "sinirlilik_ve_guncel_gerilim": "Enforcement of international professional codes depends on domestic judicial independence; coercive psychiatric evaluation remains an active human-rights concern under authoritarian governance.",
     "bagli_vaka_idler": [
       "sovyet-cezalandirici-psikiyatrisi-1960",
       "itaatsizligin-tibbilesmesi-1851"
     ],
-    "referans": "World Psychiatric Association (WPA), Declaration of Hawaii (1977, PMID: 589089) & Madrid Declaration on Ethical Standards for Psychiatric Practice (1996); R. van Voren, Schizophrenia Bulletin, 36(1), 2010, 33–35 (PMID: 19892821)",
-    "url": "https://www.globalhealthrights.org/instrument/madrid-declaration-on-ethical-standards-for-psychiatric-practice/",
-    "url_etiketi": "WPA / Global Health Rights"
+    "referans": "World Psychiatric Association (WPA), Declaration of Hawaii (1977; BMJ, 1977, 2(6096), 1204–1205, PMID: 589089)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/589089/",
+    "url_etiketi": "PubMed (BMJ 1977)"
   },
   {
     "id": "mahkum-koruma-subpart-c-1978",
@@ -281,6 +281,24 @@
     "referans": "International Council for Harmonisation (ICH), Guideline for Good Clinical Practice E6 (1996; E6(R2)/E6(R3) revisions)",
     "url": "https://www.ich.org/page/efficacy-guidelines",
     "url_etiketi": "ICH Official Guideline"
+  },
+  {
+    "id": "wpa-madrid-1996",
+    "yil": 1996,
+    "donem_etiketi": "1996",
+    "belge_adi": "WPA Madrid Declaration (1996)",
+    "kurum_veya_kaynak": "World Psychiatric Association (WPA)",
+    "kategori": "International Ethics Code",
+    "tetikleyen_tarihsel_baglam": "Following the 1977 Declaration of Hawaii, the need to codify comprehensive professional standards protecting patient autonomy and prohibiting the political, ideological, ethnic, or religious misuse of psychiatry.",
+    "temel_kazanim": "The 1996 Madrid Declaration codified strict international professional bans on using psychiatric diagnosis or compulsory detention to suppress political, ideological, ethnic, or religious dissent, affirming consent-centered psychiatric care.",
+    "sinirlilik_ve_guncel_gerilim": "Enforcement of international professional codes depends on domestic judicial independence; coercive psychiatric evaluation remains an active human-rights concern under authoritarian governance.",
+    "bagli_vaka_idler": [
+      "sovyet-cezalandirici-psikiyatrisi-1960",
+      "itaatsizligin-tibbilesmesi-1851"
+    ],
+    "referans": "World Psychiatric Association (WPA), Madrid Declaration on Ethical Standards for Psychiatric Practice (1996)",
+    "url": "https://www.globalhealthrights.org/instrument/madrid-declaration-on-ethical-standards-for-psychiatric-practice/",
+    "url_etiketi": "WPA / Global Health Rights"
   },
   {
     "id": "turkiye-hasta-haklari-yonetmeligi-1998",

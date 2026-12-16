@@ -39,7 +39,7 @@ const CONTENT = {
     subtitle:
       "Tıp ve Sağlık Bilimleri Dersleri, Gençlik Atölyeleri ve Sivil Toplum Buluşmaları İçin Uygulamalı Kullanım Rehberi",
     summaryStrip:
-      "47 Belgeli Vaka · 9 Tıbbi Nesne · 28 Gölge Arşiv Kaydı (17+11) · 27 Etik Dönüm Noktası · 20 Slaytlık Sunum · CC BY-NC-SA 4.0 · hafiza.saglikhakki.net",
+      "47 Belgeli Vaka · 9 Tıbbi Nesne · 28 Gölge Arşiv Kaydı (17+11) · 28 Etik Dönüm Noktası · 20 Slaytlık Sunum · CC BY-NC-SA 4.0 · hafiza.saglikhakki.net",
     footerLeft: `Tıbbın Hafızası · Eğitmen & Atölye Kılavuzu (${VERSION} · CC BY-NC-SA 4.0)`,
     footerRight: "hafiza.saglikhakki.net · bilgi@saglikhakki.net",
     sec1Title: "1. Amaç, Bilim Yanlısı Çerçeve ve Kolaylaştırıcı İlkeleri",
@@ -185,7 +185,7 @@ const CONTENT = {
     subtitle:
       "Practical Teaching & Discussion Handbook for Medical Humanities Seminars, Health-Science Classrooms, and Civil-Society Workshops",
     summaryStrip:
-      "47 Documented Dossiers · 9 Medical Objects · 28 Shadow Archive Records (17+11) · 27 Ethics Milestones · 20-Slide Deck · CC BY-NC-SA 4.0 · hafiza.saglikhakki.net",
+      "47 Documented Dossiers · 9 Medical Objects · 28 Shadow Archive Records (17+11) · 28 Ethics Milestones · 20-Slide Deck · CC BY-NC-SA 4.0 · hafiza.saglikhakki.net",
     footerLeft: `Memory of Medicine · Educator & Workshop Guide (${VERSION} · CC BY-NC-SA 4.0)`,
     footerRight: "hafiza.saglikhakki.net · bilgi@saglikhakki.net",
     sec1Title: "1. Purpose, Pro-Science Framework & Facilitation Principles",

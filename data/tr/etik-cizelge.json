@@ -4,7 +4,7 @@
     "yil": 1900,
     "donem_etiketi": "1900",
     "belge_adi": "Prusya İnsan Üzerinde Tıbbi Müdahaleler Yönergesi",
-    "kurum_veya_kaynak": "Prusya Din, Eğitim ve Sağlık İşleri Bakanlığı",
+    "kurum_veya_kaynak": "Prusya Din, Eğitim ve Tıp İşleri Bakanlığı",
     "kategori": "Yasal Düzenleme / Mevzuat",
     "tetikleyen_tarihsel_baglam": "1891'de Prusya İçişleri Bakanlığı'nın hapishanelerde hasta rızası dışında tüberkülin kullanılmasını yasaklayan sınırlı genelgesi ve 1894 İmparatorluk Mahkemesi (Reichsgericht) rıza kararının ardından; Prof. Albert Neisser'in 1898'de rızasız genç hastalar ve seks işçilerine frengi serumu enjekte ettiğinin ortaya çıkması üzerine büyüyen kamuoyu ve parlamento tepkisi.",
     "temel_kazanim": "1891'deki hapishane tüberkülin genelgesi ve 1894'teki hasta iradesi mahkeme kararının ardından 29 Aralık 1900 Prusya Yönergesi, tıbbi kurumlarda teşhis, tedavi ve bağışıklama dışındaki araştırmalar için kapsamlı ve sistematik kurallar getirdi; bilgilendirilmiş açık rızanın (Einwilligung) tıbbi kayda geçirilmesini ve reşit olmayanlar üzerindeki deneylerin yasaklanmasını şart koştu.",
@@ -13,9 +13,9 @@
       "lubeck-bcg-ve-elixir-sulfanilamide-1930",
       "osmanli-ebelik-ve-frengi-denetimi"
     ],
-    "referans": "Prusya Din, Eğitim ve Tıp İşleri Bakanlığı Yönergesi (29 Aralık 1900); J. Vollmann & R. Winau, 'Informed consent in human experimentation before the Nuremberg code', BMJ, 313(7070), 1996, 1445–1449 [makale s. 1445–1447] (PMID: 8973233)",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/8973233/",
-    "url_etiketi": "PubMed"
+    "referans": "Prusya Din, Eğitim ve Tıp İşleri Bakanlığı Yönergesi (29 Aralık 1900; Centralblatt für die gesamte Unterrichts-Verwaltung in Preußen, 1901, s. 188–189)",
+    "url": "https://scripta.bbf.dipf.de/viewer/image/985843438_0043/189/",
+    "url_etiketi": "BBF / DIPF (Centralblatt 1901)"
   },
   {
     "id": "reich-insan-deneyleri-yonergesi-1931",
@@ -159,22 +159,22 @@
     "url_etiketi": "ABD Kongre Yasası"
   },
   {
-    "id": "wpa-hawaii-madrid-1977",
+    "id": "wpa-hawaii-1977",
     "yil": 1977,
-    "donem_etiketi": "1977 & 1996",
-    "belge_adi": "WPA Hawaii Bildirgesi (1977) ve Madrid Bildirgesi (1996)",
+    "donem_etiketi": "1977",
+    "belge_adi": "WPA Hawaii Bildirgesi (1977)",
     "kurum_veya_kaynak": "Dünya Psikiyatri Birliği (WPA)",
     "kategori": "Uluslararası Etik Kod",
     "tetikleyen_tarihsel_baglam": "Sovyetler Birliği'nde siyasi ve dinsel muhaliflerin 'yavaş (sinsi) seyirli şizofreni' tanısıyla özel psikiyatri hastanelerine kapatılması, Vladimir Bukovsky'nin adli dosyaları Batı'ya ulaştırması ve Dr. Semyon Gluzman gibi içeriden itirazcı hekimlerin tanıklıkları.",
-    "temel_kazanim": "1977 Hawaii Bildirgesi psikiyatrinin siyasi amaçlarla kötüye kullanılmasını ilk kez uluslararası meslek etiğiyle yasakladı (Madde 7); 1983'te ihraç öncesinde SSCB'nin WPA'dan çekilmesine yol açtı. 1996 Madrid Bildirgesi ise hiçbir hekimin siyasi, ideolojik, etnik veya dinsel nedenlerle psikiyatrik tanı ve zorla yatış uygulayamayacağını uluslararası meslek etiği standardı hâline getirdi.",
+    "temel_kazanim": "1977 Hawaii Bildirgesi psikiyatrinin siyasi amaçlarla kötüye kullanılmasını ilk kez uluslararası meslek etiğiyle yasakladı (Madde 7); 1983'te ihraç öncesinde SSCB'nin WPA'dan çekilmesine yol açtı.",
     "sinirlilik_ve_guncel_gerilim": "Uluslararası meslek kodlarının ulusal hukukta bağlayıcılığı devletlerin yargı bağımsızlığına bağlıdır; otoriter rejimlerde zorunlu psikiyatrik değerlendirme ve tecrit riski günümüzde de insan hakları izleme gündemindedir.",
     "bagli_vaka_idler": [
       "sovyet-cezalandirici-psikiyatrisi-1960",
       "itaatsizligin-tibbilesmesi-1851"
     ],
-    "referans": "World Psychiatric Association (WPA), Declaration of Hawaii (1977, PMID: 589089) & Madrid Declaration on Ethical Standards for Psychiatric Practice (1996); R. van Voren, Schizophrenia Bulletin, 36(1), 2010, 33–35 (PMID: 19892821)",
-    "url": "https://www.globalhealthrights.org/instrument/madrid-declaration-on-ethical-standards-for-psychiatric-practice/",
-    "url_etiketi": "WPA / Global Health Rights"
+    "referans": "World Psychiatric Association (WPA), Declaration of Hawaii (1977; BMJ, 1977, 2(6096), 1204–1205, PMID: 589089)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/589089/",
+    "url_etiketi": "PubMed (BMJ 1977)"
   },
   {
     "id": "mahkum-koruma-subpart-c-1978",
@@ -281,6 +281,24 @@
     "referans": "International Council for Harmonisation (ICH), Guideline for Good Clinical Practice E6 (1996 ve E6(R2)/E6(R3) revizyonları)",
     "url": "https://www.ich.org/page/efficacy-guidelines",
     "url_etiketi": "ICH Resmî Kılavuz"
+  },
+  {
+    "id": "wpa-madrid-1996",
+    "yil": 1996,
+    "donem_etiketi": "1996",
+    "belge_adi": "WPA Madrid Bildirgesi (1996)",
+    "kurum_veya_kaynak": "Dünya Psikiyatri Birliği (WPA)",
+    "kategori": "Uluslararası Etik Kod",
+    "tetikleyen_tarihsel_baglam": "1977 Hawaii Bildirgesi'nin ardından psikiyatrinin siyasi, ideolojik, etnik veya dinsel baskı aracı olarak kullanılmasına karşı daha ayrıntılı meslek etiği kurallarının ve hasta özerkliği ilkelerinin kodlanması ihtiyacı.",
+    "temel_kazanim": "1996 Madrid Bildirgesi hiçbir hekimin siyasi, ideolojik, etnik veya dinsel nedenlerle psikiyatrik tanı ve zorla yatış uygulayamayacağını ve rızaya dayalı tedavi ilkelerini uluslararası meslek etiği standardı hâline getirdi.",
+    "sinirlilik_ve_guncel_gerilim": "Uluslararası meslek kodlarının ulusal hukukta bağlayıcılığı devletlerin yargı bağımsızlığına bağlıdır; otoriter rejimlerde zorunlu psikiyatrik değerlendirme ve tecrit riski günümüzde de insan hakları izleme gündemindedir.",
+    "bagli_vaka_idler": [
+      "sovyet-cezalandirici-psikiyatrisi-1960",
+      "itaatsizligin-tibbilesmesi-1851"
+    ],
+    "referans": "World Psychiatric Association (WPA), Madrid Declaration on Ethical Standards for Psychiatric Practice (1996)",
+    "url": "https://www.globalhealthrights.org/instrument/madrid-declaration-on-ethical-standards-for-psychiatric-practice/",
+    "url_etiketi": "WPA / Global Health Rights"
   },
   {
     "id": "turkiye-hasta-haklari-yonetmeligi-1998",

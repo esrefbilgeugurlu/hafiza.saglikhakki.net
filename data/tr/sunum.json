@@ -7,11 +7,11 @@
       "sira": 1,
       "bolum_etiketi": "BÖLÜM I · GİRİŞ VE KAVRAMSAL ÇERÇEVE",
       "baslik": "Tıbbın Hafızası: Beden, İktidar ve Onam Arşivi",
-      "alt_baslik": "Antik çağdan 21. yüzyıl algoritmalarına uzanan 47 belgeli vaka, 9 nesne, 28 gölge arşiv kaydı (17 isim + 11 boş çerçeve) ve 27 etik dönüm noktası.",
+      "alt_baslik": "Antik çağdan 21. yüzyıl algoritmalarına uzanan 47 belgeli vaka, 9 nesne, 28 gölge arşiv kaydı (17 isim + 11 boş çerçeve) ve 28 etik dönüm noktası.",
       "tema": "koyu",
       "vurgulu_metrikler": [
         "47 Belgeli Vaka (Antik Çağ–Günümüz)",
-        "27 Etik Eşik (1900–2026)",
+        "28 Etik Eşik (1900–2026)",
         "TR & EN Açık Erişim Arşivi"
       ],
       "maddeler": [
@@ -60,7 +60,7 @@
         },
         {
           "baslik": "Sergi Mimarisi",
-          "aciklama": "Nesnelerin Faturası, Gölge Arşiv (17+11), Zaman & Mekân Atlası, Direniş & Etik (27), Adil Tıp Rehberi ve Metodoloji salonları tek kronolojik omurgada birleşir."
+          "aciklama": "Nesnelerin Faturası, Gölge Arşiv (17+11), Zaman & Mekân Atlası, Direniş & Etik (28), Adil Tıp Rehberi ve Metodoloji salonları tek kronolojik omurgada birleşir."
         }
       ],
       "alt_not": "Her vaka dosyası tarihsel bağlamı, doğrudan zarar görenleri ve ortaya çıkardığı hukuki-etik kazanımı birlikte sergiler.",
@@ -515,7 +515,7 @@
       "alt_baslik": "Tıbbi etik ilkeler kendiliğinden olgunlaşmadı; her madde itiraz eden hekimlerin, hasta örgütlerinin ve hayatta kalanların mücadelesiyle yürürlüğe girdi.",
       "tema": "acik",
       "vurgulu_metrikler": [
-        "27 Dönüm Noktası (1900–2026)",
+        "28 Dönüm Noktası (1900–2026)",
         "Hasta & Hekim Etik İtirazı",
         "Hukuki & Kurumsal Kazanımlar"
       ],
@@ -686,7 +686,7 @@
       "alt_baslik": "Adı arşivlerde geri verilen tanıklara, etik itirazıyla tıbbı dönüştüren sağlık emekçilerine, araştırmacılara ve hak savunucularına saygıyla.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "47 Vaka · 171 Vaka Kaynağı + 27 Etik Eşik (198 Kayıt)",
+        "47 Vaka · 171 Vaka Kaynağı + 28 Etik Eşik (199 Kayıt)",
         "CC BY-NC-SA 4.0 Açık Erişim",
         "TR & EN Çift Dilli Sergi"
       ],
@@ -701,7 +701,7 @@
         },
         {
           "baslik": "Kalıcı Çevrimiçi Arşiv",
-          "aciklama": "Tüm 47 vaka dosyasına, APA/BibTeX atıf kartlarına, 16 birincil belge seçkisine (15 büyütülebilir tıpkıbasım ve 4 BOA belgesi), coğrafi haritaya ve açık arşiv kapılarına hafiza.saglikhakki.net üzerinden erişebilirsiniz."
+          "aciklama": "Tüm 47 vaka dosyasına, APA/BibTeX atıf kartlarına, 16 birincil belge seçkisine (4'ü Osmanlı Arşivi belgesi olmak üzere 15 büyütülebilir tıpkıbasım), coğrafi haritaya ve açık arşiv kapılarına hafiza.saglikhakki.net üzerinden erişebilirsiniz."
         }
       ],
       "alt_not": "Sağlık Hakkı Derneği · Hafıza Merkezi – Hafıza ve Gençlik Programı · bilgi@saglikhakki.net · hafiza.saglikhakki.net · v2.2.1 · DOI: 10.5281/zenodo.25111011",

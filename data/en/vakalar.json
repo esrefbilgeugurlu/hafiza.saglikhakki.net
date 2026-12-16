@@ -254,15 +254,15 @@
         "tur": "Autobiography (1884)",
         "referans": "J. Marion Sims, The Story of My Life (New York: D. Appleton & Co., 1884), pp. 227–246 (Anarcha's recovery pp. 241–246)",
         "kanit_notu": "Retrospective primary autobiographical testimony documenting Sims's non-anesthetized operations on Anarcha, Betsey, and Lucy during 1845–1849.",
-        "url": "https://archive.org/details/storyofmylife00sims",
-        "url_etiketi": "Internet Archive"
+        "url": "https://archive.org/details/storyofmylif00sims",
+        "url_etiketi": "Internet Archive (1884)"
       },
       {
         "tur": "Primary Archive",
-        "referans": "J. Marion Sims, The Story of My Life (New York: D. Appleton & Co., 1884), pp. 241–246",
-        "kanit_notu": "Provides the primary retrospective source for Anarcha's ~30 operations (pp. 241–246) and distinct interventions on Betsey and Lucy.",
-        "url": "https://archive.org/details/storyofmylif00sims",
-        "url_etiketi": "Internet Archive (1884)"
+        "referans": "J. Marion Sims, 'On the treatment of vesico-vaginal fistula', American Journal of the Medical Sciences, 23, 1852, 59–82",
+        "kanit_notu": "Documents Sims's 1852 clinical report detailing the surgical technique developed in Montgomery.",
+        "url": "https://doi.org/10.1097/00000441-185201000-00004",
+        "url_etiketi": "DOI (1852)"
       },
       {
         "tur": "Academic Book",
