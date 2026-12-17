@@ -114,6 +114,13 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "December 18, 2026",
+      "surum": "v2.5.1",
+      "baslik": "G26–G39 Evidentiary Calibration, Shadow Archive (22+19) & Objects (14) Expansion, G27 & G37 Guards",
+      "aciklama": "Applied Section 4 audit refinements (G26–G39): corrected Prof. Dr. Y. İzzettin Barış's dates (1931–2013) and erionite caption; updated FDORA's Feb 2025 court restoration, Law No. 2827 Art. 6 sterilisation scope & CEDAW paragraphs, UN GA Res. 55/89 non-binding wording, Lacks v. Ultragenyx dismissal denial, Regulation (EU) 2026/2648 repeal date, Dilovası report date removal, Rothman 2017 reprint note, and Harris Routledge DOI. Elevated #14 Erzurum 1915 to 'high' sensitivity and strengthened #22 University Reform opening K2 framing. Expanded Shadow Archive to 22+19=41 (adding David Reimer, María Mamérita Mestanza Chávez, and 6 archival silence frames) and Objects to 14 (Thalidomide, Lübeck BCG, 1926 Quinine); enforced diff-preserving verified_at tracking (G37) and a Facilitator Guide #NN CI parity guard (G27).",
+      "bagli_vaka_id": "nufus-planlamasi-kanunu-ve-es-rizasi-1983"
+    },
+    {
+      "tarih": "December 18, 2026",
       "surum": "v2.5.0",
       "baslik": "Full Tone & Legal Audit, Cross-Link CI Guard, Dec 2026 Updates, V2 & V8 Publication (54 Cases) & Gallery Expansions",
       "aciklama": "Audited all dossiers, ethics milestones, objects, and presentation slides for multi-stakeholder balance, legal precision, and TR-EN parity (fixing Belmont/Madrid 'binding' phrasing, #01 TR parity, #24 Harvard NMT 1 link, #42/#50/#52 balance, and Treloar's broken internal cross-link, locked by a new verify-parity.mjs cross-link CI guard). Added December 2026 updates for Lacks v. Ultragenyx (1:23-cv-02171, D. Md.), FDA FDORA guidance status, and Regulation (EU) 2026/2648 (applying 24 Dec 2028). Published V2 (1983 Population Planning Law No. 2827) and V8 (Istanbul Protocol 1999–2022) following Editorial Board review—expanding the archive to 54 dossiers, 11 objects (adding the 1900 Yellow Fever Contract & Factor VIII Vial), 20+13=33 Shadow Archive records (Carrie Buck, Prof. Dr. Y. İzzettin Barış & Alder Hey children), 35 ethics milestones (UN GA Res. 55/89), and 228+35=263 total bibliography entries.",

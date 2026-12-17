@@ -40,7 +40,7 @@ const CONTENT = {
     subtitle:
       "Tıp ve Sağlık Bilimleri Dersleri, Gençlik Atölyeleri ve Sivil Toplum Buluşmaları İçin Uygulamalı Kullanım Rehberi",
     summaryStrip:
-      "54 Belgeli Vaka · 11 Tıbbi Nesne · 33 Gölge Arşiv Kaydı (20+13) · 35 Etik Dönüm Noktası · 20 Slaytlık Sunum · CC BY-NC-SA 4.0 · hafiza.saglikhakki.net",
+      "54 Belgeli Vaka · 14 Tıbbi Nesne · 41 Gölge Arşiv Kaydı (22+19) · 35 Etik Dönüm Noktası · 20 Slaytlık Sunum · CC BY-NC-SA 4.0 · hafiza.saglikhakki.net",
     footerLeft: `Tıbbın Hafızası · Eğitmen & Atölye Kılavuzu (${VERSION} · CC BY-NC-SA 4.0)`,
     footerRight: "hafiza.saglikhakki.net · bilgi@saglikhakki.net",
     sec1Title: "1. Amaç, Bilim Yanlısı Çerçeve ve Kolaylaştırıcı İlkeleri",
@@ -99,7 +99,7 @@ const CONTENT = {
           "0–30 dk: Tanışma, İçerik Notu, 20 Slaytlık Sunum ve `/tr/nesneler` Atölye Modu ısınması.",
           "30–75 dk: Zaman & Mekân Atlası Harita keşfi ve 4 Tematik Grup Çalışması.",
           "75–90 dk: Ara.",
-          '90–130 dk: Gölge Arşiv (20 İsim + 13 Boş Çerçeve) okuması ve "Hekim–Hasta 5 Onam Sorusu Rol Oyunu".',
+          '90–130 dk: Gölge Arşiv (22 İsim + 19 Boş Çerçeve) okuması ve "Hekim–Hasta 5 Onam Sorusu Rol Oyunu".',
           "130–165 dk: Çok paydaşlı Adil Tıp Gündemi (FDORA 2022, Hasta Danışma Kurulları, MPP, DNDi, Mind the Gap) üzerine aksiyon fikirleri.",
           "165–180 dk: Yansıtma, geri bildirim ve açık arşiv katkı çağrısı.",
         ],
@@ -112,7 +112,7 @@ const CONTENT = {
       {
         title: "Modül A — Rıza Bir İmza Kâğıdı Değildir (Araştırma Etiği & Beden)",
         cases:
-          "#02 Osmanlı Şer'iyye Sicilleri Cerrahi Rıza Senetleri (1527–1677), #11 Walter Reed Sarı Humma Sözleşmeleri (1900), #21 Tuskegee (1932–1972) & 1979 Belmont Raporu, #28 Henrietta Lacks (1951–2026), #38 Birleşik Krallık Kontamine Kan Soruşturması (1970–2024), #43 Alder Hey & 2004 İnsan Dokusu Yasası (1988–2006), #44 Havasupai (1990–2010).",
+          "#02 Osmanlı Şer'iyye Sicilleri Cerrahi Rıza Senetleri (1527–1677), #11 Walter Reed Sarı Humma Sözleşmeleri (1900), #21 Tuskegee (1932–1972) & 1979 Belmont Raporu, #28 Henrietta Lacks (1951–2026), #38 Birleşik Krallık Kontamine Kan Soruşturması (1970–2024), #44 Alder Hey & 2004 İnsan Dokusu Yasası (1988–2006), #45 Havasupai (1990–2010).",
         prompts:
           '1527 kadı sicili ibra belgesi ile 1900 Walter Reed sözleşmesi ve modern aydınlatılmış onam arasındaki temel fark nedir? Alder Hey (2004) ve Kontamine Kan (2024) soruşturmaları kurumsal güvensizlik ve "uygun onam" ilkesi hakkında ne öğretir?',
       },
@@ -126,16 +126,16 @@ const CONTENT = {
       {
         title: "Modül C — İçeriden Etik İtiraz, Damga & Beden Özerkliği",
         cases:
-          "#15 Öncü Kadın Hekimler (İrini Ana Piliyoti, Dr. Zaruhi Kavalcıyan & Dr. Safiye Ali), #16 Heybeliada Sanatoryumu ve Verem Damgası (1924–2005), #33 Talidomid (Dr. Frances Kelsey), #32 Willowbrook & Dr. Henry Beecher (1966), #34 Sovyet Cezalandırıcı Psikiyatrisi (Dr. Semyon Gluzman), #40 Prof. Dr. Türkan Saylan (Cüzzam), #41 Asbest/Dilovası & Bilim Özgürlüğü, #45 Bekâret Muayeneleri & TCK 287 (1994–2004), #46 Kot Taşlama İşçileri ve Hekim Dayanışması.",
+          "#15 Öncü Kadın Hekimler (İrini Ana Piliyoti, Dr. Zaruhi Kavalcıyan & Dr. Safiye Ali), #16 Heybeliada Sanatoryumu ve Verem Damgası (1924–2005), #33 Talidomid (Dr. Frances Kelsey), #32 Willowbrook & Dr. Henry Beecher (1966), #34 Sovyet Cezalandırıcı Psikiyatrisi (Dr. Semyon Gluzman), #40 Prof. Dr. Türkan Saylan (Cüzzam), #41 Asbest/Dilovası & Bilim Özgürlüğü, #42 Nüfus Planlaması Kanunu ve Eş Rızası (1983), #46 Bekâret Muayeneleri & TCK 287 (1994–2004), #47 İstanbul Protokolü (1999–2022), #48 Kot Taşlama İşçileri ve Hekim Dayanışması.",
         prompts:
-          'Hangi koşullarda hekimler ve sağlık emekçileri kendi kurumsal/hukuki sistemlerinin içinden etik itiraz üretebilmiştir? Sanatoryum tecridi, TCK m. 287 ve Dilovası bulguları üzerinden "kurumsal damga vs. kamunun bilme hakkı" gerilimi nasıl tartışılır?',
+          'Hangi koşullarda hekimler ve sağlık emekçileri kendi kurumsal/hukuki sistemlerinin içinden etik itiraz üretebilmiştir? Sanatoryum tecridi, 2827 s. Kanun md. 6 eş rızası hükmü, TCK m. 287, İstanbul Protokolü ve Dilovası bulguları üzerinden "beden özerkliği, hekim bağımsızlığı ve kamunun bilme hakkı" gerilimi nasıl tartışılır?',
       },
       {
         title: "Modül D — 21. Yüzyılda Veri, Algoritma ve Çok Paydaşlı Adil Erişim",
         cases:
-          "#48 Varsayılan İnsan Normu (%78 GWAS — Sirugo et al. 2019, eGFR/spirometri reformları), #49 Nabız Oksimetresi & Algoritma Önyargısı (2019–2020), #50 Güncel Klinik Araştırma Ekolojisi (ICH-GCP, TRUST Kodu), #51 10/90 Açığı, #52 Nadir Hastalıklar ve Pazar Münhasırlığı.",
+          "#50 Varsayılan İnsan Normu (%78 GWAS — Sirugo et al. 2019, eGFR/spirometri reformları), #51 Nabız Oksimetresi & Algoritma Önyargısı (2019–2020), #52 Güncel Klinik Araştırma Ekolojisi (ICH-GCP, TRUST Kodu), #53 10/90 Açığı, #54 Nadir Hastalıklar ve Pazar Münhasırlığı.",
         prompts:
-          "Kötü niyet olmaksızın da klinik cihazlar ve yapay zekâ neden eşitsizlik üretebilir? Kamu, akademi, ilaç/sağlık teknolojisi ekosistemi ve hasta örgütleri (FDORA 2022 — Aralık 2026 itibarıyla taslak kılavuz aşamasında, hasta danışma kurulları, MPP, DNDi) bu açığı kapatmak için hangi somut rolleri üstlenebilir?",
+          "Kötü niyet olmaksızın da klinik cihazlar ve yapay zekâ neden eşitsizlik üretebilir? Kamu, akademi, ilaç/sağlık teknolojisi ekosistemi ve hasta örgütleri (FDORA 2022 — Haziran 2024 taslağı Şubat 2025'te mahkeme kararıyla geri yüklendi, Aralık 2026 itibarıyla nihai kılavuz yok; hasta danışma kurulları, MPP, DNDi) bu açığı kapatmak için hangi somut rolleri üstlenebilir?",
       },
     ],
     sec4Title: "4. Uygulamalı Egzersizler ve Zor Sorular Rehberi",
@@ -186,7 +186,7 @@ const CONTENT = {
     subtitle:
       "Practical Teaching & Discussion Handbook for Medical Humanities Seminars, Health-Science Classrooms, and Civil-Society Workshops",
     summaryStrip:
-      "54 Documented Dossiers · 11 Medical Objects · 33 Shadow Archive Records (20+13) · 35 Ethics Milestones · 20-Slide Deck · CC BY-NC-SA 4.0 · hafiza.saglikhakki.net",
+      "54 Documented Dossiers · 14 Medical Objects · 41 Shadow Archive Records (22+19) · 35 Ethics Milestones · 20-Slide Deck · CC BY-NC-SA 4.0 · hafiza.saglikhakki.net",
     footerLeft: `Memory of Medicine · Educator & Workshop Guide (${VERSION} · CC BY-NC-SA 4.0)`,
     footerRight: "hafiza.saglikhakki.net · bilgi@saglikhakki.net",
     sec1Title: "1. Purpose, Pro-Science Framework & Facilitation Principles",
@@ -245,7 +245,7 @@ const CONTENT = {
           "0–30 min: Welcome, Content Advisory, 20-Slide Deck overview, and `/en/nesneler` Workshop Mode icebreaker.",
           "30–75 min: Interactive Time & Space Atlas map exploration + 4 Thematic Group Case Labs.",
           "75–90 min: Break.",
-          "90–130 min: Shadow Archive reading (20 Reclaimed Names + 13 Archival Silence Frames) and the 5-Question Informed Consent Role-Play.",
+          "90–130 min: Shadow Archive reading (22 Reclaimed Names + 19 Archival Silence Frames) and the 5-Question Informed Consent Role-Play.",
           "130–165 min: Co-designing practical takeaways around modern benchmarks (FDORA 2022, Patient Advisory Boards, MPP, DNDi, Mind the Gap).",
           "165–180 min: Reflection, wrap-up, and invitation to submit archival feedback.",
         ],
@@ -258,7 +258,7 @@ const CONTENT = {
       {
         title: "Module A — Consent Is an Active Process, Not a Signature",
         cases:
-          "#02 Ottoman Sharia Court Surgical Consent Deeds (1527–1677), #11 Walter Reed Yellow Fever Contracts (1900), #21 Tuskegee (1932–1972) & 1979 Belmont Report, #28 Henrietta Lacks (1951–2026), #38 UK Infected Blood Inquiry (1970–2024), #43 Alder Hey & Human Tissue Act 2004 (1988–2006), #44 Havasupai (1990–2010).",
+          "#02 Ottoman Sharia Court Surgical Consent Deeds (1527–1677), #11 Walter Reed Yellow Fever Contracts (1900), #21 Tuskegee (1932–1972) & 1979 Belmont Report, #28 Henrietta Lacks (1951–2026), #38 UK Infected Blood Inquiry (1970–2024), #44 Alder Hey & Human Tissue Act 2004 (1988–2006), #45 Havasupai (1990–2010).",
         prompts:
           'How do a 1527 Ottoman liability waiver (rıza-nâme) and a 1900 Walter Reed volunteer contract differ from modern informed consent? What do Alder Hey (2004) and the UK Infected Blood Inquiry (2024) teach about institutional accountability and "appropriate consent"?',
       },
@@ -272,16 +272,16 @@ const CONTENT = {
       {
         title: "Module C — Internal Dissent, Stigma & Bodily Autonomy",
         cases:
-          "#15 Pioneer Women Physicians (İrini Ana Piliyoti, Dr. Zaruhi Kavalcıyan & Dr. Safiye Ali), #16 Heybeliada Sanatorium & Tuberculosis Stigma (1924–2005), #33 Thalidomide (Dr. Frances Kelsey), #32 Willowbrook & Dr. Henry Beecher (1966), #34 Soviet Punitive Psychiatry (Dr. Semyon Gluzman), #40 Prof. Dr. Türkan Saylan (Leprosy), #41 Asbestos, Mesothelioma & Dilovası Right-to-Know (1978–2014), #45 Virginity Examinations & Penal Code Art. 287 (1994–2004), #46 Denim Sandblasters & Physician Solidarity.",
+          "#15 Pioneer Women Physicians (İrini Ana Piliyoti, Dr. Zaruhi Kavalcıyan & Dr. Safiye Ali), #16 Heybeliada Sanatorium & Tuberculosis Stigma (1924–2005), #33 Thalidomide (Dr. Frances Kelsey), #32 Willowbrook & Dr. Henry Beecher (1966), #34 Soviet Punitive Psychiatry (Dr. Semyon Gluzman), #40 Prof. Dr. Türkan Saylan (Leprosy), #41 Asbestos, Mesothelioma & Dilovası Right-to-Know (1978–2014), #42 Population Planning Law & Spousal Consent (1983), #46 Virginity Examinations & Penal Code Art. 287 (1994–2004), #47 Istanbul Protocol (1999–2022), #48 Denim Sandblasters & Physician Solidarity.",
         prompts:
-          "What enabled clinicians and health workers to challenge unethical practices from within their own institutions? Using Heybeliada, Art. 287, and Dilovası, how should classes discuss the tension between institutional stigma, bodily autonomy, and the public's right to know?",
+          "What enabled clinicians and health workers to challenge unethical practices from within their own institutions? Using Heybeliada, Law No. 2827 Art. 6, Art. 287, the Istanbul Protocol, and Dilovası, how should classes discuss the tension between bodily autonomy, clinician independence, and the public's right to know?",
       },
       {
         title: "Module D — 21st-Century Data, Algorithms & Multi-Stakeholder Access",
         cases:
-          "#48 Default Human Norm (~78% European GWAS — Sirugo et al., Cell 2019; eGFR & spirometry reforms), #49 Pulse Oximetry & Algorithmic Bias (2019–2020), #50 Contemporary Clinical Trial Ecology (ICH-GCP, TRUST Code), #51 The 10/90 Gap, #52 Rare Diseases & Market Exclusivity.",
+          "#50 Default Human Norm (~78% European GWAS — Sirugo et al., Cell 2019; eGFR & spirometry reforms), #51 Pulse Oximetry & Algorithmic Bias (2019–2020), #52 Contemporary Clinical Trial Ecology (ICH-GCP, TRUST Code), #53 The 10/90 Gap, #54 Rare Diseases & Market Exclusivity.",
         prompts:
-          "How can clinical hardware and AI reproduce exclusion even without malicious intent? How can regulators, academia, health-tech/pharma ecosystems, and patient coalitions collaborate through concrete benchmarks (FDORA 2022 draft guidance as of December 2026, patient advisory boards, MPP, DNDi) to narrow access and representation gaps?",
+          "How can clinical hardware and AI reproduce exclusion even without malicious intent? How can regulators, academia, health-tech/pharma ecosystems, and patient coalitions collaborate through concrete benchmarks (FDORA 2022 June 2024 draft restored by court order in Feb 2025 with no final guidance as of Dec 2026, patient advisory boards, MPP, DNDi) to narrow access and representation gaps?",
       },
     ],
     sec4Title: "4. Hands-On Exercises & Handling Tough Questions",

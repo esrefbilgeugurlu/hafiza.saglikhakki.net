@@ -164,6 +164,44 @@ export function ObjectIllustration({ id }: { id: string }) {
         </svg>
       );
 
+    case "talidomid-tableti-1957":
+      return (
+        <svg viewBox="0 0 120 90" className="h-20 w-28" fill="none" aria-hidden="true">
+          <circle cx="46" cy="46" r="19" stroke={stroke} strokeWidth="1.7" />
+          <path d="M31 46 L61 46" stroke="#8C2D2D" strokeWidth="1.5" />
+          <circle cx="78" cy="36" r="11" stroke="#2B4C6F" strokeWidth="1.5" strokeDasharray="2.5 2" />
+          <path d="M71 36 L85 36" stroke="#2B4C6F" strokeWidth="1.3" />
+          <rect x="24" y="16" width="72" height="58" rx="4" stroke={stroke} strokeWidth="1.1" strokeOpacity="0.35" />
+        </svg>
+      );
+
+    case "bcg-asisi-lubeck-1930":
+      return (
+        <svg viewBox="0 0 120 90" className="h-20 w-28" fill="none" aria-hidden="true">
+          <rect x="44" y="15" width="32" height="8" rx="1.5" stroke={stroke} strokeWidth="1.7" />
+          <path
+            d="M48 23 L48 31 L39 38 L39 72 C39 75 41 77 44 77 L76 77 C79 77 81 75 81 72 L81 38 L72 31 L72 23"
+            stroke={stroke}
+            strokeWidth="1.7"
+            strokeLinejoin="round"
+          />
+          <rect x="45" y="45" width="30" height="20" stroke="#2B4C6F" strokeWidth="1.3" />
+          <path d="M51 52 L69 52 M51 58 L64 58" stroke="#8C2D2D" strokeWidth="1.3" />
+          <circle cx="60" cy="37" r="3" stroke="#8C2D2D" strokeWidth="1.3" />
+        </svg>
+      );
+
+    case "kinin-tableti-1926":
+      return (
+        <svg viewBox="0 0 120 90" className="h-20 w-28" fill="none" aria-hidden="true">
+          <circle cx="48" cy="48" r="18" stroke={stroke} strokeWidth="1.7" />
+          <path d="M35 48 L61 48 M48 35 L48 61" stroke="#3A5A40" strokeWidth="1.5" strokeLinecap="round" />
+          <path d="M74 64 L96 64 M76 56 L94 56" stroke={stroke} strokeWidth="1.4" strokeLinecap="round" />
+          <path d="M78 32 C82 26, 90 26, 94 32 C90 38, 82 38, 78 32 Z" stroke="#2B4C6F" strokeWidth="1.5" />
+          <path d="M86 38 L86 50" stroke="#2B4C6F" strokeWidth="1.3" strokeDasharray="2 2" />
+        </svg>
+      );
+
     case "yetim-ilac-flakonu":
     default:
       return (

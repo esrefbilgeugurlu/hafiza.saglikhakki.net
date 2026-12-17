@@ -86,7 +86,7 @@
     "donem": "1900",
     "cografya": "Havana, Cuba",
     "gorunen_yuz": "One of the earliest surviving written research consent contracts in modern medicine.",
-    "gizli_fatura": "Signed in Spanish by immigrant Antonio Benigno, the contract disclosed fatal disease risk while offering $100 in gold (plus $100 if infected) and limiting the Walter Reed Commission's liability in the event of injury or death—highlighting the enduring tension between written consent and economic vulnerability.",
+    "gizli_fatura": "Prepared in Spanish and signed by immigrant Antonio Benigno, the contract disclosed the risk of contracting yellow fever while offering $100 in gold (plus $100 if infected)—highlighting the enduring tension between written consent and economic vulnerability.",
     "bagli_vaka_id": "walter-reed-sari-humma-onam-sozlesmeleri-1900"
   },
   {
@@ -97,5 +97,32 @@
     "gorunen_yuz": "Freeze-dried clotting factor enabling hemophilia patients to treat bleeds rapidly at home.",
     "gizli_fatura": "Pooled from thousands of paid commercial donors prior to routine viral screening and heat inactivation. As documented by the UK Infected Blood Inquiry (2024), patients—including boarding pupils at Lord Mayor Treloar College—received concentrates without full risk disclosure, exposing thousands to HIV and hepatitis C.",
     "bagli_vaka_id": "birlesik-krallik-kontamine-kan-skandali-1970"
+  },
+  {
+    "id": "talidomid-tableti-1957",
+    "nesne_adi": "Thalidomide (Contergan) Tablet",
+    "donem": "1957–1962",
+    "cografya": "West Germany / U.S. & Global",
+    "gorunen_yuz": "A sedative and anti-nausea tablet marketed in the late 1950s as safe during pregnancy.",
+    "gizli_fatura": "Marketed without adequate pregnancy safety data, causing severe limb and organ anomalies in roughly 10,000 infants globally. FDA reviewer Dr. Frances Kelsey's repeated refusal to grant U.S. approval propelled the 1962 Kefauver-Harris Drug Amendments requiring proof of safety and efficacy.",
+    "bagli_vaka_id": "talidomid-ve-frances-kelsey-1957"
+  },
+  {
+    "id": "bcg-asisi-lubeck-1930",
+    "nesne_adi": "Oral BCG Vaccine (Lübeck 1930)",
+    "donem": "1930–1931",
+    "cografya": "Lübeck, Germany",
+    "gorunen_yuz": "A foundational tuberculosis vaccine that remains an essential public-health tool today.",
+    "gizli_fatura": "In 1930 Lübeck, laboratory cross-contamination with a virulent tuberculosis strain turned an oral vaccine batch lethal: 251 newborns received the suspension and 72 died (67 confirmed tuberculosis deaths in a 2022 pathology review), forming the backdrop to the 1931 Reich experimentation guidelines.",
+    "bagli_vaka_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930"
+  },
+  {
+    "id": "kinin-tableti-1926",
+    "nesne_adi": "Quinine Tablet (Malaria Campaign, 1926)",
+    "donem": "1926–1930",
+    "cografya": "Anatolia, Turkey",
+    "gorunen_yuz": "Lifesaving antimalarial medication distributed free to impoverished villagers under Law No. 839 (1926).",
+    "gizli_fatura": "While mandating free quinine distribution for the rural poor (Art. 3), the same statute imposed compulsory physical swamp-drainage labor on residents aged 15–65 (Art. 6) and authorized village relocation (Art. 13)—highlighting the tension between public-health gains and state compulsion.",
+    "bagli_vaka_id": "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926"
   }
 ]

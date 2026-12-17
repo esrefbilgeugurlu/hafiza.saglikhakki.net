@@ -1048,10 +1048,10 @@
     "kind": "case",
     "linked_id": "lobotomi-ve-vipeholm-engellilik-1935",
     "period": "1935–1955",
-    "tier_label": "Nonfiction / Investigative Journalism",
+    "tier_label": "Academic Book",
     "referans": "Mical Raz, The Lobotomy Letters: The Making of American Psychosurgery (University of Rochester Press, 2013); Jack El-Hai, The Lobotomist (Wiley, 2005)",
     "url": "https://doi.org/10.1515/9781580467940",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.1)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1110,10 +1110,10 @@
     "period": "1935–1947",
     "tier_label": "Academic Book",
     "referans": "Sheldon H. Harris, Factories of Death: Japanese Biological Warfare, 1932–1945, and the American Cover-Up (Routledge, 1994 / 2002)",
-    "url": "https://search.worldcat.org/search?q=Sheldon+Harris+Factories+of+Death",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "url": "https://doi.org/10.4324/9780203435366",
+    "verified_by": "Editorial Archive Audit (v2.5.1)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "pubmed_doi"
   },
   {
     "key": "case-kanada-yerli-yatili-okul-beslenme-deneyleri-1942-0",
@@ -1279,7 +1279,7 @@
     "tier_label": "Journalism / Current Legal Record",
     "referans": "Associated Press, 'Family of Henrietta Lacks settles lawsuit with Novartis over stolen HeLa cells' (February 2026) & U.S. District Court for the District of Maryland settlement record",
     "url": "https://apnews.com/article/henrietta-lacks-lawsuit-novartis-cells-medicine-89fa08519ee04a2ef68fa296c31c55b9",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.1)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -1469,9 +1469,9 @@
     "linked_id": "willowbrook-ve-beecher-ifsasi-1956",
     "period": "1956–1970",
     "tier_label": "Academic Book",
-    "referans": "David J. Rothman & Sheila M. Rothman, The Willowbrook Wars (Harper & Row, 1984)",
+    "referans": "David J. Rothman & Sheila M. Rothman, The Willowbrook Wars (Harper & Row, 1984; Routledge reprint, 2017)",
     "url": "https://doi.org/10.4324/9781315135441",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.1)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1817,9 +1817,9 @@
     "linked_id": "yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973",
     "period": "1973–2000",
     "tier_label": "Official Commission Report",
-    "referans": "Defensoría del Pueblo (Perú), La aplicación de la anticoncepción quirúrgica y los derechos reproductivos; IACHR, María Mamérita Mestanza Chávez v. Peru (Case 12.191, 2003)",
-    "url": "https://www.oas.org/en/iachr/",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "Defensoría del Pueblo (Perú), La aplicación de la anticoncepción quirúrgica y los derechos reproductivos; IACHR, María Mamérita Mestanza Chávez v. Peru, Petition 12.191, Report No. 71/03 (Friendly Settlement, 22 October 2003), OEA/Ser.L/V/II.118 Doc. 70 rev. 2, p. 668",
+    "url": "https://hrlibrary.umn.edu/cases/71-03.html",
+    "verified_by": "Editorial Archive Audit (v2.5.1)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -1925,9 +1925,9 @@
     "linked_id": "asbest-mezotelyoma-ve-dilovasi-1978",
     "period": "1978–2014",
     "tier_label": "Official Commission Report",
-    "referans": "TBMM Parliamentary Inquiry Commission Report on the Environmental and Human Health Effects of Industrial Waste in Dilovası, Gebze, Kocaeli (22nd Term; Refs. 10/254 and 10/258; Print No. 1273, 3 November 2006)",
+    "referans": "TBMM Parliamentary Inquiry Commission Report on the Environmental and Human Health Effects of Industrial Waste in Dilovası, Gebze, Kocaeli (22nd Term; Refs. 10/254 and 10/258; Print No. 1273, 2006)",
     "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=Dilovas%C4%B1+Ara%C5%9Ft%C4%B1rma+Komisyonu",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.1)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -2033,9 +2033,9 @@
     "linked_id": "nufus-planlamasi-kanunu-ve-es-rizasi-1983",
     "period": "1983–Present",
     "tier_label": "International Institutional Report",
-    "referans": "UN Committee on the Elimination of Discrimination against Women (CEDAW), Concluding observations on Turkey, CEDAW/C/TUR/CO/7 (25 July 2016)",
+    "referans": "UN Committee on the Elimination of Discrimination against Women (CEDAW), Concluding observations on Turkey, CEDAW/C/TUR/CO/7 (25 July 2016), paras. 18(b), 19(b), 47(b), 48(b)",
     "url": "https://docs.un.org/en/CEDAW/C/TUR/CO/7",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.1)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2491,7 +2491,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "FDA Draft Guidance: Diversity Action Plans to Improve Enrollment of Participants From Underrepresented Populations in Clinical Studies (FDORA 2022, June 2024 Draft)",
     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/diversity-action-plans-improve-enrollment-participants-underrepresented-populations-clinical-studies",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.1)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2731,7 +2731,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "Regulation (EU) 2026/2648 & Directive (EU) 2026/2649 (EU Pharma Package, adopted 25 Nov 2026, OJ 3 Dec 2026, entry into force 23 Dec 2026; applying from 24 Dec 2028)",
     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2648",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.1)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2767,7 +2767,7 @@
     "tier_label": "Legislation / Regulation",
     "referans": "Federal Food, Drug, and Cosmetic Act of 1938, Public Law 75-717, U.S. FDA History Archives",
     "url": "https://www.fda.gov/files/about%20fda/published/The-Sulfanilamide-Disaster.pdf",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.1)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2863,7 +2863,7 @@
     "tier_label": "International Ethics Code",
     "referans": "World Psychiatric Association (WPA), Declaration of Hawaii (1977; BMJ, 1977, 2(6096), 1204–1205, PMID: 589089)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/589089/",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.1)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2971,7 +2971,7 @@
     "tier_label": "Legislation / Regulation",
     "referans": "Regulation (EC) No 141/2000 of the European Parliament and of the Council (16 December 1999; OJ 22.01.2000)",
     "url": "https://eur-lex.europa.eu/eli/reg/2000/141/oj",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.1)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2983,7 +2983,7 @@
     "tier_label": "International Declaration / Ethics Standard",
     "referans": "UN General Assembly Resolution 55/89, Principles on the Effective Investigation and Documentation of Torture (4 December 2000) & OHCHR Istanbul Protocol Rev.2 (2022)",
     "url": "https://docs.un.org/en/A/RES/55/89",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.1)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },

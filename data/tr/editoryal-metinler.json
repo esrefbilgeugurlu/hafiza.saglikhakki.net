@@ -114,6 +114,13 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "18 Aralık 2026",
+      "surum": "v2.5.1",
+      "baslik": "G26–G39 Doğruluk Kalibrasyonu, Gölge Arşiv (22+19) & Nesneler (14) Genişletmesi, G27 & G37 Kilitleri",
+      "aciklama": "Bölüm 4 denetim bulguları (G26–G39) uygulandı: Prof. Dr. Y. İzzettin Barış tarihleri (1931–2013) ve erionit alt yazısı düzeltildi; FDORA Şubat 2025 mahkeme iadesi, 2827 s. Kanun md. 6 sterilizasyon/eş rızası ve CEDAW paragraf künyeleri, BM GK 55/89 bağlayıcılık ayrımı, Lacks v. Ultragenyx ret kararı, AB 2026/2648 yürürlükten kaldırma kaydı, Dilovası raporu, Rothman yeniden basımı ve Harris DOI künyesi işlendi. #14 Erzurum 1915 'high' hassasiyet sınıfına alındı; #22 Üniversite Reformu açılış cümlesi güçlendirildi. Gölge Arşiv 22+19=41'e (David Reimer, María Mamérita Mestanza Chávez ve 6 yeni boş çerçeve), Nesneler 14'e (Talidomid, Lübeck BCG, 1926 Kinin) çıkarıldı; citation-verification.json için fark temelli verified_at disiplini (G37) ve Eğitmen Kılavuzu #NN CI kilidi (G27) eklendi.",
+      "bagli_vaka_id": "nufus-planlamasi-kanunu-ve-es-rizasi-1983"
+    },
+    {
+      "tarih": "18 Aralık 2026",
       "surum": "v2.5.0",
       "baslik": "Kapsamlı Ton/Hukuk Denetimi, Çapraz Link CI Kilidi, 2026 Güncellemeleri, V2 & V8 (54 Vaka) ve Modül Genişletmesi",
       "aciklama": "Tüm 52 vaka, etik çizelge ve sunum metinleri ton, çok paydaşlı kurumsal denge ve hukuki kesinlik açısından denetlendi (WPA Madrid & Belmont 'bağlayıcı' ifadeleri, #01 TR-EN denkliği, #24 Harvard NMT 1 linki ve #42/#50/#52 paydaş dili düzeltildi; Gölge Arşiv'deki Treloar's kırık iç linki onarılıp verify-parity.mjs içine kalıcı çapraz-bağlantı CI kilidi eklendi). Lacks v. Ultragenyx (1:23-cv-02171, D. Md.), FDA FDORA taslak kaldırma/aralık 2026 durumu ve AB 2026/2648 (24.12.2028 uygulama) ayrıntıları işlendi. Editoryal Kurul incelemesiyle V2 (1983 Nüfus Planlaması Kanunu ve Eş Rızası) ve V8 (İstanbul Protokolü 1999–2022) yayımlanarak arşiv 54 vakaya ulaştı; Nesneler 11'e (1900 Sarı Humma Sözleşmesi & Faktör VIII Şişesi), Gölge Arşiv 20+13=33'e (Carrie Buck, Prof. Dr. Y. İzzettin Barış & Alder Hey çocukları), Etik Çizelge 35'e (BM GK 55/89) ve toplu kaynakça 228+35=263 kayda yükseldi.",

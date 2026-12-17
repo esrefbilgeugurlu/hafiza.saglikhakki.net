@@ -44,7 +44,7 @@
     "kurum_veya_kaynak": "U.S. Congress & FDA",
     "kategori": "Legislation / Regulation",
     "tetikleyen_tarihsel_baglam": "The 1937 Elixir Sulfanilamide disaster, in which toxic diethylene glycol solvent marketed without toxicity testing killed over 100 children and adults.",
-    "temel_kazanim": "For the first time in U.S. history, required manufacturers to submit premarket proof of drug safety prior to marketing, founding modern drug regulatory review.",
+    "temel_kazanim": "For the first time in U.S. history, required manufacturers to submit premarket proof of drug safety prior to marketing, established the legal basis for premarket safety review.",
     "sinirlilik_ve_guncel_gerilim": "While establishing premarket safety, proof of efficacy was not legally mandated until the 1962 Kefauver-Harris Drug Amendments following thalidomide.",
     "bagli_vaka_idler": [
       "lubeck-bcg-ve-elixir-sulfanilamide-1930",
@@ -350,7 +350,7 @@
     "kategori": "Legislation / Regulation",
     "tetikleyen_tarihsel_baglam": "Need for harmonized European Union incentives to spur clinical development for conditions affecting fewer than 5 in 10,000 residents across member states.",
     "temel_kazanim": "Established EU-wide 10-year post-authorization market exclusivity and scientific protocol support for orphan medicinal products.",
-    "sinirlilik_ve_guncel_gerilim": "Over 90% of defined rare diseases still lack an approved treatment. Regulation (EC) No 141/2000 is being repealed by the EU pharmaceutical reform package published in the Official Journal on 3 December 2026 and entering into force on 23 December 2026 (Regulation (EU) 2026/2648 and Directive (EU) 2026/2649); taking full effect on 24 December 2028, it replaces the flat 10-year exclusivity with a modulated framework (9 years standard, 11 years breakthrough, 4 years well-established use) tied to member-state launch obligations.",
+    "sinirlilik_ve_guncel_gerilim": "Over 90% of defined rare diseases still lack an approved treatment. Repealed by Regulation (EU) 2026/2648; the new EU regime applies largely from 24 December 2028 (published in the Official Journal on 3 December 2026 alongside Directive (EU) 2026/2649, entering into force on 23 December 2026). It replaces the flat 10-year exclusivity with a modulated framework (9 years standard, 11 years breakthrough, 4 years well-established use) tied to member-state launch obligations.",
     "bagli_vaka_idler": [
       "nadir-hastaliklar-yetim-ilac-paradoksu"
     ],
@@ -366,7 +366,7 @@
     "kurum_veya_kaynak": "United Nations General Assembly / TTB, TİHV & International Coalition",
     "kategori": "International Declaration / Ethics Standard",
     "tetikleyen_tarihsel_baglam": "Drafting of the 1999 Istanbul Protocol (HR/P/PT/8) by an international coalition including the Turkish Medical Association (TTB), TİHV, and forensic medicine specialists.",
-    "temel_kazanim": "Adopted on 4 December 2000 (A/RES/55/89), elevating independent forensic clinical documentation, non-coerced examination settings, and thorough medical-psychological evaluation of torture to a global UN standard, later updated in 2022 (Rev.2).",
+    "temel_kazanim": "UN General Assembly Resolution A/RES/55/89 (4 December 2000) annexed the Istanbul Protocol principles—independent and confidential examination, detailed reporting of findings, impartiality—and commended them to states; though not legally binding, they became a global reference standard through the Protocol, updated in 2022 (Rev.2).",
     "sinirlilik_ve_guncel_gerilim": "While authoritative as an international medical-legal standard, domestic implementation depends on judicial independence and institutional protections safeguarding examining clinicians.",
     "bagli_vaka_idler": [
       "istanbul-protokolu-1999"

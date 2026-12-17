@@ -139,7 +139,7 @@
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "low",
     "kaynak_sayisi": 4,
-    "ozet": "In 1900 the US Army Yellow Fever Commission (Walter Reed, James Carroll, Aristides Agramonte and Jesse W. Lazear) tested, on human volunteers in US-occupied Cuba, the hypothesis that yellow fever is transmitted by mosquitoes. The Commission drafted contracts remembered as the first written consent documents used systematically in research: the Spanish-language agreement with Antonio Benigno, dated 26 November 1900, set a minimum age, limited the Commission's liability and fixed the payment to the volunteer. Commission member Jesse Lazear died of yellow fever in September 1900. The experiments proved the route of transmission, but exposing people to a deadly disease for payment, and the voluntariness of immigrants under military occupation, remain ethically contested. In 1901, nurse Clara Maass died in the immunisation experiments that continued in Havana.",
+    "ozet": "In 1900 the US Army Yellow Fever Commission (Walter Reed, James Carroll, Aristides Agramonte and Jesse W. Lazear) tested, on human volunteers in US-occupied Cuba, the hypothesis that yellow fever is transmitted by mosquitoes. The Commission drafted contracts remembered as the first written consent documents used systematically in research: the Spanish-language agreement with Antonio Benigno, dated 26 November 1900, set a minimum age, disclosed the risk of contracting the disease and fixed the payment to the volunteer. Commission member Jesse Lazear died of yellow fever in September 1900. The experiments proved the route of transmission, but exposing people to a deadly disease for payment, and the voluntariness of immigrants under military occupation, remain ethically contested. In 1901, nurse Clara Maass died in the immunisation experiments that continued in Havana.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/walter-reed-sari-humma-onam-sozlesmeleri-1900"
   },
   {
@@ -176,7 +176,7 @@
     "cografya": "Erzurum and Erzincan (Eastern Front) / Istanbul, Ottoman Empire",
     "kapsam": "Ottoman Empire",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "sensitivity": "medium",
+    "sensitivity": "high",
     "kaynak_sayisi": 5,
     "ozet": "During the typhus epidemic that devastated the Ottoman Third Army on the Eastern Front, the army's chief medical officer Dr. Tevfik Salim (Sağlam) prepared a vaccine from patients' blood heated to 60°C and ordered that it never be used unheated. Dr. Hamdi Suat (Aknar), in an article published in Zeitschrift für Hygiene in 1916, wrote that he had also given an 'absolute immunisation' dose of unheated typhus blood to people he described as 'condemned to death'. After a December 1918 newspaper claim that these people were Armenian deportees, the Ottoman Interior Ministry opened an inquiry; according to Karatepe (2008), it found the claims unsubstantiated and no one was charged. Dadrian (1986) interprets the same events as a deliberate crime in the context of the Armenian deportations. The episode remains contested in the historiography.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/erzurum-tifus-etigi-tartismasi-1915"
@@ -282,7 +282,7 @@
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "low",
     "kaynak_sayisi": 4,
-    "ozet": "Under Law No. 2252 (enacted May 31, 1933), Turkey dissolved the Ottoman-era Istanbul Darülfünunu and established Istanbul University, fundamentally restructuring medical education and scientific research. Émigré medical scientists fleeing Nazi Germany's 1933 purges—including Philipp Schwartz, Erich Frank, Julius Hirsch, Rudolf Nissen, Hugo Braun, and Siegfried Oberndorfer—played decisive roles in rebuilding clinical chairs, pathology, microbiology, and public-health institutes across Istanbul and Ankara's Hygiene Institute. Simultaneously, the dismissal of a substantial share of incumbent Darülfünun faculty and strong central state planning shaped long-running debates on academic autonomy and institutional governance.",
+    "ozet": "Turkey's 1933 University Reform (Law No. 2252, enacted May 31, 1933) reshaped institutional power over medical knowledge and education through central state planning—dismissing a large share of incumbent Istanbul Darülfünunu faculty while recruiting émigré scientists fleeing Nazi Germany. Émigré medical scientists fleeing Nazi Germany's 1933 purges—including Philipp Schwartz, Erich Frank, Julius Hirsch, Rudolf Nissen, Hugo Braun, and Siegfried Oberndorfer—played decisive roles in rebuilding clinical chairs, pathology, microbiology, and public-health institutes across Istanbul and Ankara's Hygiene Institute. Simultaneously, the dismissal of a substantial share of incumbent Darülfünun faculty and strong central state planning shaped long-running debates on academic autonomy and institutional governance.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/universite-reformu-tip-bilimi-1933"
   },
   {
@@ -360,7 +360,7 @@
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "low",
     "kaynak_sayisi": 5,
-    "ozet": "Tissue excised without consent in February 1951 from Henrietta Lacks, a Black cervical cancer patient at Johns Hopkins Hospital, became the first immortalized human cell line (HeLa). While biotech revenues multiplied for decades, her family remained uninformed until the 1970s. Following controversy after the HeLa genome was published in March 2013 without family input, months of negotiations produced the 2013 NIH–Lacks Genome Data Access Agreement (Hudson & Collins, Nature 2013), and the Lacks estate reached confidential settlements with Thermo Fisher Scientific (August 2023), Novartis (February 2026), and Viatris (March 2026); as of December 2026, the suit against Ultragenyx (1:23-cv-02171, D. Md.) remains active in pre-trial discovery.",
+    "ozet": "Tissue excised without consent in February 1951 from Henrietta Lacks, a Black cervical cancer patient at Johns Hopkins Hospital, became the first immortalized human cell line (HeLa). While biotech revenues multiplied for decades, her family remained uninformed until the 1970s. Following controversy after the HeLa genome was published in March 2013 without family input, months of negotiations produced the 2013 NIH–Lacks Genome Data Access Agreement (Hudson & Collins, Nature 2013), and the Lacks estate reached confidential settlements with Thermo Fisher Scientific (August 2023), Novartis (February 2026), and Viatris (March 2026); As of December 2026, the suit against Ultragenyx (1:23-cv-02171, D. Md.) remains pending after the court declined to dismiss it.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/henrietta-lacks-hela-1951"
   },
   {
@@ -542,7 +542,7 @@
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "sensitivity": "high",
     "kaynak_sayisi": 4,
-    "ozet": "Turkey's Population Planning Law No. 2827 (27 May 1983) created a statutory framework permitting voluntary termination up to 10 weeks, broadening lawful access compared to the prior criminal prohibition. However, Article 6 required a married woman to obtain her spouse's consent alongside her own. Peer-reviewed national surveys and qualitative studies (O'Neil, 2017; MacFarlane et al., 2017) subsequently documented steep declines in public-hospital provision despite statutory legality and showed how spousal consent and hospital-level refusals constrain adult bodily autonomy.",
+    "ozet": "Adopted on 24 May 1983 and published in the Official Gazette on 27 May 1983, Turkey's Population Planning Law No. 2827 created a statutory framework permitting voluntary termination up to 10 weeks, broadening lawful access compared to the prior criminal prohibition. Article 6, however, requires spousal consent in addition to the person's own consent for abortion and sterilisation when the person is married—a clause that in practice has weighed most heavily on married women seeking abortion. O'Neil (2017) documented that only a small fraction of public hospitals provide the service, MacFarlane et al. (2017) recorded hospital- and clinician-level barriers faced by women, and in 2016 the CEDAW Committee listed the spousal consent rule among discriminatory legal provisions.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/nufus-planlamasi-kanunu-ve-es-rizasi-1983"
   },
   {
@@ -607,7 +607,7 @@
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "high",
     "kaynak_sayisi": 6,
-    "ozet": "Developed between 1996 and 1999 by an international coalition including the Turkish Medical Association (TTB), the Human Rights Foundation of Turkey (TİHV), the Society of Forensic Medicine Specialists, and Physicians for Human Rights (PHR), the Istanbul Protocol (UN OHCHR Professional Training Series No. 8) established the first global manual for medical and psychological investigation and documentation of torture and ill-treatment. Endorsed by UN General Assembly Resolution 55/89 on 4 December 2000, the standard was updated in 2022 as Rev.2.",
+    "ozet": "Developed between 1996 and 1999 by an international coalition including the Turkish Medical Association (TTB), the Human Rights Foundation of Turkey (TİHV), the Society of Forensic Medicine Specialists, and Physicians for Human Rights (PHR), the Istanbul Protocol (UN OHCHR Professional Training Series No. 8) established the first global manual for medical and psychological investigation and documentation of torture and ill-treatment. Annexed and commended to states by UN General Assembly Resolution A/RES/55/89 on 4 December 2000, this non-binding instrument became a global reference standard updated in 2022 as Rev.2.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/istanbul-protokolu-1999"
   },
   {

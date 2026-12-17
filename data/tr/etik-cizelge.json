@@ -44,7 +44,7 @@
     "kurum_veya_kaynak": "ABD Kongresi ve FDA",
     "kategori": "Yasal Düzenleme / Mevzuat",
     "tetikleyen_tarihsel_baglam": "Zehirli dietilen glikol çözücüsüyle toksisite testi yapılmadan piyasaya sürülen 'Elixir Sulfanilamide' ilacının 100'den fazla çocuk ve yetişkini öldürmesi (1937).",
-    "temel_kazanim": "Tarihte ilk kez bir ilacın piyasaya sunulabilmesi için üreticinin satış öncesinde düzenleyici otoriteye güvenlik kanıtı sunmasını yasal zorunluluk haline getirdi ve modern ilaç ruhsatlandırma sisteminin temelini attı.",
+    "temel_kazanim": "Tarihte ilk kez bir ilacın piyasaya sunulabilmesi için üreticinin satış öncesinde düzenleyici otoriteye güvenlik kanıtı sunmasını yasal zorunluluk haline getirdi ve modern ruhsat öncesi güvenlik incelemesinin yasal dayanağını oluşturdu.",
     "sinirlilik_ve_guncel_gerilim": "1938 yasası güvenliği şart koşsa da ilacın 'etkinliğini' kanıtlama yükümlülüğü ancak 1962 Talidomid krizi ve Kefauver-Harris değişikliğiyle tamamlanabildi.",
     "bagli_vaka_idler": [
       "lubeck-bcg-ve-elixir-sulfanilamide-1930",
@@ -189,7 +189,7 @@
     "kurum_veya_kaynak": "Dünya Psikiyatri Birliği (WPA)",
     "kategori": "Uluslararası Etik Kod",
     "tetikleyen_tarihsel_baglam": "Sovyetler Birliği'nde siyasi ve dinsel muhaliflerin 'yavaş (sinsi) seyirli şizofreni' tanısıyla özel psikiyatri hastanelerine kapatılması, Vladimir Bukovsky'nin adli dosyaları Batı'ya ulaştırması ve Dr. Semyon Gluzman gibi içeriden itirazcı hekimlerin tanıklıkları.",
-    "temel_kazanim": "1977 Hawaii Bildirgesi psikiyatrinin siyasi amaçlarla kötüye kullanılmasını ilk kez uluslararası meslek etiğiyle yasakladı (Madde 7); 1983'te ihraç öncesinde SSCB'nin WPA'dan çekilmesine yol açtı.",
+    "temel_kazanim": "1977 Hawaii Bildirgesi psikiyatrinin siyasi amaçlarla kötüye kullanılmasını ilk kez uluslararası meslek etiği ilkesi olarak reddetti (Madde 7); 1983'te ihraç öncesinde SSCB'nin WPA'dan çekilmesine yol açtı.",
     "sinirlilik_ve_guncel_gerilim": "Uluslararası meslek kodlarının ulusal hukukta bağlayıcılığı devletlerin yargı bağımsızlığına bağlıdır; otoriter rejimlerde zorunlu psikiyatrik değerlendirme ve tecrit riski günümüzde de insan hakları izleme gündemindedir.",
     "bagli_vaka_idler": [
       "sovyet-cezalandirici-psikiyatrisi-1960",
@@ -350,11 +350,11 @@
     "kategori": "Yasal Düzenleme / Mevzuat",
     "tetikleyen_tarihsel_baglam": "Avrupa Birliği genelinde 10.000'de 5'ten az kişiyi etkileyen nadir hastalıklarda klinik geliştirme teşviklerinin üye devletler arasında ortak çerçeveye bağlanması ihtiyacı.",
     "temel_kazanim": "AB genelinde nadir hastalık ilaçlarına ruhsat sonrası 10 yıllık pazar münhasırlığı ve bilimsel danışmanlık teşvikleri getirerek Avrupa yetim ilaç geliştirme ekosistemini kurdu.",
-    "sinirlilik_ve_guncel_gerilim": "Tanımlı nadir hastalıkların yüzde 90'ından fazlasında hâlâ onaylı tedavi bulunmamaktadır. 141/2000 sayılı Tüzük, 3 Aralık 2026'da AB Resmî Gazetesi'nde yayımlanan ve 23 Aralık 2026'da yürürlüğe giren yeni ilaç paketiyle (Tüzük (AB) 2026/2648 ve Direktif (AB) 2026/2649) yürürlükten kaldırılmaktadır; 24 Aralık 2028'de uygulanacak yeni sistemde sabit 10 yıllık münhasırlık yerine kademeli yapıya (9 yıl standart, 11 yıl çığır açıcı, 4 yıl yerleşik kullanım) ve üye devletlerde piyasaya sunma yükümlülüğüne geçilmektedir.",
+    "sinirlilik_ve_guncel_gerilim": "Tanımlı nadir hastalıkların yüzde 90'ından fazlasında hâlâ onaylı tedavi bulunmamaktadır. 141/2000 sayılı Tüzük, 3 Aralık 2026'da AB Resmî Gazetesi'nde yayımlanan ve 23 Aralık 2026'da yürürlüğe giren yeni ilaç paketiyle (Tüzük (AB) 2026/2648 ve Direktif (AB) 2026/2649) 2026/2648 sayılı Tüzük ile yürürlükten kaldırılmış olup yeni AB rejimi büyük ölçüde 24 Aralık 2028'den itibaren uygulanacaktır; yeni sistemde sabit 10 yıllık münhasırlık yerine kademeli yapıya (9 yıl standart, 11 yıl çığır açıcı, 4 yıl yerleşik kullanım) ve üye devletlerde piyasaya sunma yükümlülüğüne geçilmektedir.",
     "bagli_vaka_idler": [
       "nadir-hastaliklar-yetim-ilac-paradoksu"
     ],
-    "referans": "Regulation (EC) No 141/2000 of the European Parliament and of the Council (16 Aralık 1999; Resmî Gazete 22.01.2000)",
+    "referans": "Regulation (EC) No 141/2000 of the European Parliament and of the Council (16 Aralık 1999; AB Resmî Gazetesi L 18, 22.01.2000)",
     "url": "https://eur-lex.europa.eu/eli/reg/2000/141/oj",
     "url_etiketi": "EUR-Lex (141/2000)"
   },
@@ -366,7 +366,7 @@
     "kurum_veya_kaynak": "Birleşmiş Milletler Genel Kurulu / TTB & TİHV Uluslararası Koalisyonu",
     "kategori": "Uluslararası Bildirge / Etik Standart",
     "tetikleyen_tarihsel_baglam": "Türk Tabipleri Birliği (TTB), Türkiye İnsan Hakları Vakfı (TİHV), Adli Tıp Uzmanları Derneği ve uluslararası uzmanların 1996–1999 arasında hazırladığı İstanbul Protokolü (HR/P/PT/8).",
-    "temel_kazanim": "4 Aralık 2000'de kabul edilen A/RES/55/89 sayılı Karar ile işkence ve kötü muamele iddialarının tıbbi ve psikolojik belgelenmesinde bağımsız klinik muayene, ayrıntılı bulgu raporu ve tarafsızlık ilkelerini küresel BM standardına dönüştürdü; 2022'de Rev.2 baskısıyla güncellendi.",
+    "temel_kazanim": "4 Aralık 2000 tarihli A/RES/55/89 sayılı Genel Kurul kararı, İstanbul Protokolü ilkelerini (bağımsız ve gizli muayene, ayrıntılı bulgu raporu, tarafsızlık) ekinde yayımlayarak devletlere tavsiye etti; hukuken bağlayıcı olmayan bu ilkeler, 2022'de Rev.2 baskısıyla güncellenen Protokol aracılığıyla dünya genelinde başvuru standardı hâline geldi.",
     "sinirlilik_ve_guncel_gerilim": "Protokol uluslararası referans standart niteliğinde olsa da devletlerin ceza ve infaz sistemlerindeki fiilî etkisi yargı bağımsızlığına ve muayene yapan hekimlerin idari baskıdan korunmasına bağlıdır.",
     "bagli_vaka_idler": [
       "istanbul-protokolu-1999"

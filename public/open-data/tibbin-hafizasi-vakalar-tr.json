@@ -139,7 +139,7 @@
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "sensitivity": "low",
     "kaynak_sayisi": 4,
-    "ozet": "1900'de ABD Ordusu Sarı Humma Komisyonu (Walter Reed, James Carroll, Aristides Agramonte ve Jesse W. Lazear), ABD askerî yönetimi altındaki Küba'da hastalığın sivrisinekle bulaştığı hipotezini insan gönüllüler üzerinde sınadı. Komisyon, araştırmada sistematik biçimde kullanılan ilk yazılı onam belgeleri olarak anılan sözleşmeler hazırladı: Antonio Benigno ile yapılan 26 Kasım 1900 tarihli İspanyolca sözleşme alt yaş sınırını, komisyonun sınırlı sorumluluğunu ve gönüllüye yapılacak ödemeyi düzenliyordu. Komisyon üyesi Jesse Lazear Eylül 1900'de sarı hummadan öldü. Deneyler bulaşma yolunu kanıtladı; ancak ödeme karşılığında ölümcül bir hastalığa maruz bırakmanın ve askerî işgal koşullarında göçmenlerin gönüllülüğünün etik sorunları bugün de tartışılır. 1901'de Havana'da süren bağışıklık deneylerinde hemşire Clara Maass yaşamını yitirdi.",
+    "ozet": "1900'de ABD Ordusu Sarı Humma Komisyonu (Walter Reed, James Carroll, Aristides Agramonte ve Jesse W. Lazear), ABD askerî yönetimi altındaki Küba'da hastalığın sivrisinekle bulaştığı hipotezini insan gönüllüler üzerinde sınadı. Komisyon, araştırmada sistematik biçimde kullanılan ilk yazılı onam belgeleri olarak anılan sözleşmeler hazırladı: Antonio Benigno ile yapılan 26 Kasım 1900 tarihli İspanyolca sözleşme alt yaş sınırını, hastalığa yakalanma riskini ve gönüllüye yapılacak ödemeyi düzenliyordu. Komisyon üyesi Jesse Lazear Eylül 1900'de sarı hummadan öldü. Deneyler bulaşma yolunu kanıtladı; ancak ödeme karşılığında ölümcül bir hastalığa maruz bırakmanın ve askerî işgal koşullarında göçmenlerin gönüllülüğünün etik sorunları bugün de tartışılır. 1901'de Havana'da süren bağışıklık deneylerinde hemşire Clara Maass yaşamını yitirdi.",
     "url": "https://hafiza.saglikhakki.net/tr/atlas/walter-reed-sari-humma-onam-sozlesmeleri-1900"
   },
   {
@@ -176,7 +176,7 @@
     "cografya": "Erzurum ve Erzincan (Doğu Cephesi) / İstanbul, Osmanlı İmparatorluğu",
     "kapsam": "Osmanlı",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
-    "sensitivity": "medium",
+    "sensitivity": "high",
     "kaynak_sayisi": 5,
     "ozet": "1. Dünya Savaşı'nın Doğu Cephesi'nde 3. Ordu'yu kıran tifüs salgını sırasında 3. Ordu Sıhhiye Reisi Dr. Tevfik Salim (Sağlam), tifüslü hastaların kanını 60°C'de ısıtarak bir aşı hazırladı ve aşının ısıtılmadan uygulanmamasını emretti. Dr. Hamdi Suat (Aknar) ise 1916'da Zeitschrift für Hygiene'de yayımlanan makalesinde, ısıtılmamış tifüslü kandan oluşan bir 'kesin bağışıklık' dozunu 'ölüme mahkûm' olarak tanımladığı kişilere de verdiğini yazdı. Aralık 1918'de basında çıkan, bu kişilerin tehcire tabi Ermeniler olduğu iddiası üzerine Dahiliye Nezareti soruşturma açtı; Karatepe'ye (2008) göre soruşturma iddiaları doğrulamadı ve kimse suçlanmadı. Dadrian (1986) ise aynı olayları Ermeni tehciri bağlamında kasıtlı bir suç olarak yorumlar. Olay tarih yazımında bugün de tartışmalıdır.",
     "url": "https://hafiza.saglikhakki.net/tr/atlas/erzurum-tifus-etigi-tartismasi-1915"
@@ -282,7 +282,7 @@
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "sensitivity": "low",
     "kaynak_sayisi": 4,
-    "ozet": "31 Mayıs 1933 tarihli 2252 Sayılı Kanun ile İstanbul Darülfünunu ilga edilerek yerine İstanbul Üniversitesi kuruldu ve tıp eğitimi ile bilimsel araştırma yapısı köklü biçimde yeniden düzenlendi. Reform kapsamında Nazi Almanyası'ndaki 1933 temizlik yasaları nedeniyle ülkelerini terk etmek zorunda kalan Philipp Schwartz, Erich Frank, Julius Hirsch, Rudolf Nissen, Hugo Braun ve Siegfried Oberndorfer gibi göçmen tıp insanları İstanbul Tıp Fakültesi ile Ankara'daki Hıfzıssıhha kurumlarında klinik, patoloji, mikrobiyoloji ve halk sağlığı enstitülerinin inşasında belirleyici rol oynadı. Aynı süreçte yerli öğretim üyelerinin önemli bir bölümünün kadro dışı bırakılması, kurumların devlet merkezî planlamasına bağlanması ve akademik özerklik tartışmaları reformun çift yönlü mirasını oluşturdu.",
+    "ozet": "1933 Üniversite Reformu (31 Mayıs 1933 tarihli 2252 Sayılı Kanun), mevcut İstanbul Darülfünunu kadrosunun büyük bölümünü tasfiye edip yerine Nazi rejiminden kaçan bilim insanlarını davet ederek Türkiye'de tıp bilgisi ve eğitimi üzerindeki kurumsal iktidarı devlet merkezî planlamasıyla yeniden kurdu. Reform kapsamında Nazi Almanyası'ndaki 1933 temizlik yasaları nedeniyle ülkelerini terk etmek zorunda kalan Philipp Schwartz, Erich Frank, Julius Hirsch, Rudolf Nissen, Hugo Braun ve Siegfried Oberndorfer gibi göçmen tıp insanları İstanbul Tıp Fakültesi ile Ankara'daki Hıfzıssıhha kurumlarında klinik, patoloji, mikrobiyoloji ve halk sağlığı enstitülerinin inşasında belirleyici rol oynadı. Aynı süreçte yerli öğretim üyelerinin önemli bir bölümünün kadro dışı bırakılması, kurumların devlet merkezî planlamasına bağlanması ve akademik özerklik tartışmaları reformun çift yönlü mirasını oluşturdu.",
     "url": "https://hafiza.saglikhakki.net/tr/atlas/universite-reformu-tip-bilimi-1933"
   },
   {
@@ -360,7 +360,7 @@
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "sensitivity": "low",
     "kaynak_sayisi": 5,
-    "ozet": "Baltimore'daki Johns Hopkins Hastanesi'nde rahim ağzı kanseri tedavisi gören Siyah hasta Henrietta Lacks'ten Şubat 1951'de bilgi ve rızası olmaksızın alınan doku örneği, laboratuvarda ölümsüzleşen ilk insan hücre dizisi (HeLa) oldu. Yıllar boyunca milyonlarca dolara ulaşan ticari kullanımın aksine Lacks ailesi 1970'lere dek bilgilendirilmedi. Mart 2013'te HeLa genomunun ailenin onayı olmadan yayımlanmasının ardından birkaç ay süren görüşmeler sonucu NIH–Lacks Genom Erişim Anlaşması imzalandı (Hudson & Collins, Nature 2013); Lacks mirası Ağustos 2023'te Thermo Fisher Scientific, Şubat 2026'da Novartis ve Mart 2026'da Viatris ile koşulları gizli tutulan anlaşmalarla uzlaştı; Aralık 2026 itibarıyla Ultragenyx'e karşı dava (1:23-cv-02171, D. Md.) delil ibrazı aşamasında sürüyor.",
+    "ozet": "Baltimore'daki Johns Hopkins Hastanesi'nde rahim ağzı kanseri tedavisi gören Siyah hasta Henrietta Lacks'ten Şubat 1951'de bilgi ve rızası olmaksızın alınan doku örneği, laboratuvarda ölümsüzleşen ilk insan hücre dizisi (HeLa) oldu. Yıllar boyunca milyonlarca dolara ulaşan ticari kullanımın aksine Lacks ailesi 1970'lere dek bilgilendirilmedi. Mart 2013'te HeLa genomunun ailenin onayı olmadan yayımlanmasının ardından birkaç ay süren görüşmeler sonucu NIH–Lacks Genom Erişim Anlaşması imzalandı (Hudson & Collins, Nature 2013); Lacks mirası Ağustos 2023'te Thermo Fisher Scientific, Şubat 2026'da Novartis ve Mart 2026'da Viatris ile koşulları gizli tutulan anlaşmalarla uzlaştı; Aralık 2026 itibarıyla Ultragenyx'e karşı dava (1:23-cv-02171, D. Md.) sürmektedir; mahkeme davalının davanın reddi taleplerini kabul etmemiştir.",
     "url": "https://hafiza.saglikhakki.net/tr/atlas/henrietta-lacks-hela-1951"
   },
   {
@@ -542,7 +542,7 @@
     "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
     "sensitivity": "high",
     "kaynak_sayisi": 4,
-    "ozet": "27 Mayıs 1983 tarihli 2827 sayılı Nüfus Planlaması Hakkında Kanun, gebeliğin ilk 10 haftasına kadar istemli tahliyeye yasal çerçeve getirerek önceki yasak dönemine kıyasla erişimi genişletti. Ancak Kanun'un 6. maddesi, gebe kadının evli olması hâlinde kendi rızasına ek olarak eşinin de rızasını zorunlu koştu. Hakemli saha araştırmaları (O'Neil, 2017; MacFarlane vd., 2017), yasal sürenin içinde olmasına rağmen kamu hastanelerinde hizmet sunumunun fiilen daraldığını ve eş rızası şartının yetişkin kadınların tıbbi özerkliği açısından erişim engeli doğurduğunu belgeledi.",
+    "ozet": "24 Mayıs 1983'te kabul edilip 27 Mayıs 1983'te Resmî Gazete'de yayımlanan 2827 sayılı Nüfus Planlaması Hakkında Kanun, gebeliğin ilk 10 haftasına kadar istemli tahliyeye yasal çerçeve getirerek önceki yasak dönemine kıyasla erişimi genişletti. Ancak Kanun'un 6. maddesi, evli kişilerde gebeliğin sonlandırılması ve sterilizasyon için kişinin kendi rızasına ek olarak eşin rızasını da şart koştu; bu hüküm uygulamada en çok gebeliğin sonlandırılmasını isteyen evli kadınları etkiledi. O'Neil (2017) devlet hastanelerinin yalnızca küçük bir bölümünün bu hizmeti sunduğunu, MacFarlane vd. (2017) kadınların hastane ve hekim düzeyinde karşılaştığı engelleri belgeledi; CEDAW Komitesi 2016'da eş izni şartını ayrımcı mevzuat arasında saydı.",
     "url": "https://hafiza.saglikhakki.net/tr/atlas/nufus-planlamasi-kanunu-ve-es-rizasi-1983"
   },
   {
@@ -607,7 +607,7 @@
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "sensitivity": "high",
     "kaynak_sayisi": 6,
-    "ozet": "1996–1999 yılları arasında Türk Tabipleri Birliği (TTB), Türkiye İnsan Hakları Vakfı (TİHV), Adli Tıp Uzmanları Derneği ve İnsan Hakları İçin Hekimler (PHR) uzmanlarının dahil olduğu uluslararası çalışma grubu tarafından hazırlanan İstanbul Protokolü (BM OHCHR Serisi No. 8), işkence ve kötü muamelenin tıbbi ve psikolojik olarak etkin biçimde belgelenmesi için ilk küresel kılavuzu oluşturdu. 4 Aralık 2000 tarihli BM Genel Kurulu 55/89 sayılı Kararı ile uluslararası ilkelere bağlanan belge, 2022'de genişletilmiş güncel sürümüyle (HR/P/PT/8/Rev.2) yenilendi.",
+    "ozet": "1996–1999 yılları arasında Türk Tabipleri Birliği (TTB), Türkiye İnsan Hakları Vakfı (TİHV), Adli Tıp Uzmanları Derneği ve İnsan Hakları İçin Hekimler (PHR) uzmanlarının dahil olduğu uluslararası çalışma grubu tarafından hazırlanan İstanbul Protokolü (BM OHCHR Serisi No. 8), işkence ve kötü muamelenin tıbbi ve psikolojik olarak etkin biçimde belgelenmesi için ilk küresel kılavuzu oluşturdu. 4 Aralık 2000 tarihli BM Genel Kurulu A/RES/55/89 sayılı kararla ekinde yayımlanıp devletlere tavsiye edilen bu ilkeler, hukuken bağlayıcı olmamakla birlikte 2022'de genişletilmiş Rev.2 sürümüyle (HR/P/PT/8/Rev.2) küresel başvuru standardı hâline geldi.",
     "url": "https://hafiza.saglikhakki.net/tr/atlas/istanbul-protokolu-1999"
   },
   {

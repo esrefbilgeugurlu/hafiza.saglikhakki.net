@@ -177,7 +177,7 @@
       "donem": "1876–1901",
       "cografya": "Havana, Küba / ABD",
       "resmi_tarihin_golgesi": "1900–1901 sarı humma deneyleri tıp tarihinde çoğunlukla askeri hekim Walter Reed'in buluşu olarak anılırken, 1901'de Las Animas Hastanesi'nde gönüllü olarak katıldığı enfekte sivrisinek deneyinde hayatını kaybeden hemşire Clara Maass'ın ödediği bedel uzun süre dipnotlarda kaldı.",
-      "geri_kazanilan_hafiza": "İspanyol-Amerikan Savaşı'nda cephe hemşiresi olarak görev yapan 25 yaşındaki Clara Maass, Havana'daki sarı humma deneyinde yalnızca tek kadın ve tek ABD'li sivil gönüllü olarak ikinci ısırılma sonrası 24 Ağustos 1901'de yaşamını yitirdi; ölümü ABD ordusunun insanlar üzerinde sarı humma deneylerini sonlandırmasında belirleyici oldu.",
+      "geri_kazanilan_hafiza": "Havana'daki sarı humma deneylerinde hayatını kaybeden tek kadın ve tek ABD'li olan 25 yaşındaki hemşire Clara Maass, ikinci kez ısırıldıktan sonra 24 Ağustos 1901'de öldü; ölümünün yarattığı kamuoyu tepkisi, insanlar üzerindeki sarı humma deneylerinin sona ermesinde etkili oldu.",
       "bagli_vaka_id": "walter-reed-sari-humma-onam-sozlesmeleri-1900"
     },
     {
@@ -193,12 +193,32 @@
     {
       "id": "prof-dr-izzettin-baris",
       "isim": "Prof. Dr. Y. İzzettin Barış",
-      "rol_etiketi": "İhbarcı / Etik Direniş",
-      "donem": "1929–2012",
+      "rol_etiketi": "Direniş ve Karşı-Bellek",
+      "donem": "1931–2013",
       "cografya": "Karain / Ürgüp & Ankara, Türkiye",
       "resmi_tarihin_golgesi": "Kapadokya köylerindeki yüksek mezotelyoma ölümleri uzun yıllar yerel halk sağlığı ve çevre politikalarının gündemine yeterince girememişti.",
-      "geri_kazanilan_hafiza": "Göğüs hastalıkları uzmanı Prof. Dr. Yusuf İzzettin Barış ve çalışma arkadaşları, 1975'ten itibaren Karain ve Tuzköy köylerinde yürüttükleri klinik-epidemiyolojik saha çalışmalarıyla (Thorax, 1978, PMID: 663877) çevresel erionit ve asbest maruziyetinin yol açtığı mezotelyoma salgınını uluslararası tıp literatürüne kanıtlayarak Anadolu'da çevre sağlığı savunusunun temelini attı.",
+      "geri_kazanilan_hafiza": "Göğüs hastalıkları uzmanı Prof. Dr. Yusuf İzzettin Barış ve çalışma arkadaşları, 1975'ten itibaren Karain ve Tuzköy köylerinde yürüttükleri klinik-epidemiyolojik saha çalışmalarıyla (Thorax, 1978, PMID: 663877) çevresel erionit ve asbest maruziyetinin yol açtığı mezotelyoma salgınını uluslararası tıp literatürüne belgeleyerek Anadolu'da çevre sağlığı araştırmalarına öncü katkı sundu.",
       "bagli_vaka_id": "asbest-mezotelyoma-ve-dilovasi-1978"
+    },
+    {
+      "id": "david-reimer",
+      "isim": "David Reimer",
+      "rol_etiketi": "Bedel Ödeyen / Tanık",
+      "donem": "1965–2004",
+      "cografya": "Winnipeg, Kanada / Baltimore, ABD",
+      "resmi_tarihin_golgesi": "İnterseks olmadığı hâlde bebeklik sünneti sırasında ağır zarar gördükten sonra Dr. John Money'nin ekibi tarafından kız cinsiyetiyle büyütüldü; tıp literatüründe yıllarca yalnızca 'John/Joan' takma adıyla erken dönem cinsiyet atamalarının başarısına örnek gösterildi.",
+      "geri_kazanilan_hafiza": "Diamond & Sigmundson (1997, PMID: 9080940) tarafından yayımlanan uzun dönemli klinik takip çalışması, David Reimer'ın kendisine dayatılan cinsiyet kimliğini reddettiğini ve ağır travma yaşadığını belgeledi; kimliğini açıklayarak çocuklara yönelik tıbben acil olmayan geri dönüşsüz cinsiyet atama müdahalelerinin sorgulanmasında belirleyici bir tanıklık bıraktı.",
+      "bagli_vaka_id": "interseks-cerrahileri-ve-david-reimer-1967"
+    },
+    {
+      "id": "maria-mamerita-mestanza-chavez",
+      "isim": "María Mamérita Mestanza Chávez",
+      "rol_etiketi": "Bedel Ödeyen / Tanık",
+      "donem": "ö. 1998",
+      "cografya": "Cajamarca, Peru",
+      "resmi_tarihin_golgesi": "Peru'nun 1996–2001 arasındaki kota baskılı cerrahi kontrasepsiyon programı kapsamında yerel sağlık çalışanlarının baskısı ve ceza tehdidi altında ameliyata yönlendirilen binlerce kırsal ve yerli kadından biri olarak yerel kayıtlarda göz ardı edildi.",
+      "geri_kazanilan_hafiza": "Amerikalılar Arası İnsan Hakları Komisyonu'nun 22 Ekim 2003 tarihli 71/03 sayılı dostane çözüm raporunda (Dilekçe 12.191, OEA/Ser.L/V/II.118 Doc. 70 rev. 2, s. 668) rızasız tüp ligasyonu ve ameliyat sonrası ihmal nedeniyle ölümü resmen kayda geçirildi; adı zorla kısırlaştırmaya karşı Latin Amerika hafıza mücadelesinin simgelerinden biri oldu.",
+      "bagli_vaka_id": "yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973"
     }
   ],
   "arsivsel_sessizlik": [
@@ -318,6 +338,60 @@
       "adini_neden_bilmiyoruz": "Redfern Raporu'na (2001) göre yalnızca Alder Hey Çocuk Hastanesi'nde otopsi sonrasında 2.000'i aşkın çocuğun kalbi ile 1.500'ü aşkın ölü doğum ya da fetüs ailelerinin bilgisi ve aydınlatılmış onamı olmadan çıkarılıp saklandı. Bu boş çerçeve, hasta mahremiyeti gereği kamusal listede adı paylaşılmayan bu çocukları ve yıllar sonra ikinci kez cenaze töreni yapmak zorunda kalan aileleri anar.",
       "kayit_turu": "Royal Liverpool Children's Inquiry (Redfern Raporu, HC 12, 2001) & Human Tissue Act 2004",
       "bagli_vaka_id": "alder-hey-organ-saklama-ve-insan-dokusu-yasasi-1988"
+    },
+    {
+      "id": "sessizlik-toptasi-kimsesizler",
+      "cerceve_etiketi": "[ SEVK MAKAMI KAYITLI — YAŞAM ÖYKÜSÜ YOK ]",
+      "donem_ve_yer": "Üsküdar / İstanbul, 1873–1927",
+      "baslik": "Toptaşı Bimarhanesi'nde Kimsesiz ve Yoksul Olarak Ölen Akıl Hastaları",
+      "adini_neden_bilmiyoruz": "Geç Osmanlı bimarhane ve belediye evrakları, kuruma nakledilen kimsesiz ve yoksul akıl hastalarını bütüncül yaşam öyküleriyle değil, çoğunlukla yalnızca sevk makamı, koğuş sayısı ve kısa idari tanımlarla kaydetti.",
+      "kayit_turu": "BOA Arşiv Belgeleri ve Şer'iyye / Hastane Defterleri (BOA İ..DH. 683/47704)",
+      "bagli_vaka_id": "toptasi-bimarhanesi-1873"
+    },
+    {
+      "id": "sessizlik-heybeliada-numaralar",
+      "cerceve_etiketi": "[ HASTA NUMARASI #... — TECRİT KARTI ]",
+      "donem_ve_yer": "Heybeliada, İstanbul, 1924–2005",
+      "baslik": "Sanatoryum Kayıtlarında Yalnızca Hasta Numarasıyla Geçen Verem Hastaları",
+      "adini_neden_bilmiyoruz": "Tüberküloz damgasının toplumsal hayattan dışladığı binlerce hasta, sanatoryum defterlerinde ve istatistik cetvellerinde mahremiyet ile kurumsal düzenleme arasında hasta numaraları ve yatak sıraları olarak temsil edildi.",
+      "kayit_turu": "Sanatoryum Klinik ve Arşiv Kayıtları (Heybeliada 1924–2005)",
+      "bagli_vaka_id": "heybeliada-sanatoryumu-ve-verem-damgasi-1924"
+    },
+    {
+      "id": "sessizlik-lubeck-yenidoganlar",
+      "cerceve_etiketi": "[ BEBEK DOSYASI — 251 YENİDOĞAN ]",
+      "donem_ve_yer": "Lübeck, Almanya, 1930",
+      "baslik": "Lübeck'te Ağızdan BCG Verilen 251 Yenidoğan",
+      "adini_neden_bilmiyoruz": "Laboratuvardaki suş karışıklığı nedeniyle virülan tüberküloz basiliyle kontamine edilmiş ağızdan BCG süspansiyonu verilen 251 yenidoğanın adları hasta mahremiyeti çerçevesinde bireysel kamusal listeye dökülmedi; tarihsel kaynaklar 72 ölümü (2022 patoloji yeniden değerlendirmesi 67 tüberküloz ölümünü) toplu sayılarla kaydetti.",
+      "kayit_turu": "1931 Ceza Davası ve Pädiatrische Pathologie Yeniden Değerlendirmesi (PMID: 36019085)",
+      "bagli_vaka_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930"
+    },
+    {
+      "id": "sessizlik-guatemala-1300",
+      "cerceve_etiketi": "[ GİZLENMİŞ DOSYA — 1.300+ DENEK ]",
+      "donem_ve_yer": "Guatemala, 1946–1948",
+      "baslik": "Kasıtlı Bulaştırmaya Maruz Bırakılan 1.300'den Fazla Akıl Hastanesi Hastası, Mahkûm ve Asker",
+      "adini_neden_bilmiyoruz": "ABD Halk Sağlığı Servisi araştırmacıları tarafından rızasız biçimde frengi, bel soğukluğu ve şankroid bulaştırılan 1.300'den fazla kişi on yıllarca gizli kalan deney defterlerinde yalnızca maruziyet tablolarıyla yer aldı; tam kayıtlar ancak 2010'daki ifşadan sonra 2011 PCSBI incelemesiyle gün ışığına çıkarılabildi.",
+      "kayit_turu": "2011 ABD Başkanlık Biyoetik Komisyonu (PCSBI) 'Ethically Impossible' Raporu",
+      "bagli_vaka_id": "guatemala-frengi-deneyleri-1946"
+    },
+    {
+      "id": "sessizlik-jcdh-22-hasta",
+      "cerceve_etiketi": "[ KRONİK BAKIM SERVİSİ — 22 HASTA ]",
+      "donem_ve_yer": "Brooklyn, New York, 1963",
+      "baslik": "Bilgilendirilmeden Canlı Kanser Hücresi Enjekte Edilen 22 Yaşlı ve Kronik Hasta",
+      "adini_neden_bilmiyoruz": "Jewish Chronic Disease Hospital'da bağışıklık yanıtını ölçmek amacıyla kanser hücresi enjekte edilen 22 yaşlı ve debil hastaya işlemin kanser hücresi içerdiği söylenmedi; hastaların isimleri klinik mahremiyet gereği Hyman davası ve yargı tutanaklarında anonimleştirildi.",
+      "kayit_turu": "New York Mahkeme Kararı (Hyman v. Jewish Chronic Disease Hospital, 1965)",
+      "bagli_vaka_id": "jewish-chronic-disease-hospital-kanser-deneyi-1963"
+    },
+    {
+      "id": "sessizlik-madrigal-los-angeles",
+      "cerceve_etiketi": "[ RIZA FORMU İNGİLİZCE — DOĞUM SERVİSİ ]",
+      "donem_ve_yer": "Los Angeles, Kaliforniya, 1971–1974",
+      "baslik": "Los Angeles'ta Doğum Sırasında Rızası Alınmadan Kısırlaştırılan Meksika Kökenli Kadınlar",
+      "adini_neden_bilmiyoruz": "LAC-USC Tıp Merkezi'nde aktif doğum sancısı altında İngilizce onam formları imzalatılarak kısırlaştırılan kadınların önemli bir bölümü dava belgeleri ve mahremiyet sınırları nedeniyle bireysel kamusal profillerin dışında kaldı (yaşayan kişiler ilkesi K5 gereği anonim çerçeveyle anılır).",
+      "kayit_turu": "Madrigal v. Quilligan (1978) Dava Kayıtları & Elena R. Gutiérrez (2008)",
+      "bagli_vaka_id": "yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973"
     }
   ]
 }

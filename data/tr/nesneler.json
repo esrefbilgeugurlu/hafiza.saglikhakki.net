@@ -86,7 +86,7 @@
     "donem": "1900",
     "cografya": "Havana, Küba",
     "gorunen_yuz": "Modern klinik araştırmalarda bilinen en erken yazılı katılımcı onam sözleşmelerinden biri.",
-    "gizli_fatura": "İspanyol göçmen Antonio Benigno tarafından imzalanan bu iki dilli sözleşme, hastalığa yakalanma riskini açıkça belirtmekle birlikte gönüllüye 100 dolar altın (ve enfeksiyon hâlinde ek 100 dolar) ödeme vadedip Walter Reed Komisyonunu ölüm dahil sonuçlardan mali ve hukuki sorumluluktan muaf tutuyordu. Onam ile ekonomik kırılganlık arasındaki tarihî gerilimi görünür kılar.",
+    "gizli_fatura": "İspanyolca hazırlanan ve İspanyol göçmen Antonio Benigno'nun imzaladığı sözleşme, hastalığa yakalanma riskini açıkça belirtiyor ve gönüllüye 100 dolar altın (enfeksiyon hâlinde ek 100 dolar) ödeme vadediyordu; yazılı onam ile ekonomik kırılganlık arasındaki tarihî gerilimi görünür kılar.",
     "bagli_vaka_id": "walter-reed-sari-humma-onam-sozlesmeleri-1900"
   },
   {
@@ -97,5 +97,32 @@
     "gorunen_yuz": "Hemofili hastalarının kanamalarını evde hızla durdurmasını sağlayan liyofilize pıhtılaşma faktörü.",
     "gizli_fatura": "Binlerce donörden toplanan ticari havuz plazmalarından viral tarama ve ısı inaktivasyonu yaygınlaşmadan üretildi. Birleşik Krallık Enfekte Kan Soruşturması'nın (2024) belgelediği üzere, hastalar ve Lord Mayor Treloar College yatılı öğrencileri viral bulaşma riski konusunda yeterince bilgilendirilmeden kullanıldı ve binlerce kişi HIV ile hepatit C enfeksiyonuna maruz kaldı.",
     "bagli_vaka_id": "birlesik-krallik-kontamine-kan-skandali-1970"
+  },
+  {
+    "id": "talidomid-tableti-1957",
+    "nesne_adi": "Talidomid (Contergan) Tableti",
+    "donem": "1957–1962",
+    "cografya": "Batı Almanya / ABD & Küresel",
+    "gorunen_yuz": "1950'lerde güvenli bir yatıştırıcı ve gebelik bulantısı ilacı olarak pazarlanan tablet.",
+    "gizli_fatura": "Gebelikte yeterli güvenlik verisi olmadan piyasaya sürüldü ve dünya genelinde yaklaşık 10.000 bebek ağır uzuv ve organ anomalileriyle etkilendi. FDA inceleme uzmanı Dr. Frances Kelsey'nin ABD onayını reddetmesi, 1962 Kefauver-Harris ilaç güvenliği ve etkinlik reformuna yol açtı.",
+    "bagli_vaka_id": "talidomid-ve-frances-kelsey-1957"
+  },
+  {
+    "id": "bcg-asisi-lubeck-1930",
+    "nesne_adi": "Ağızdan BCG Aşısı (Lübeck 1930)",
+    "donem": "1930–1931",
+    "cografya": "Lübeck, Almanya",
+    "gorunen_yuz": "Günümüzde de dünya çapında kullanılan hayat kurtarıcı verem aşısı.",
+    "gizli_fatura": "Lübeck hastane laboratuvarındaki suş karışıklığı nedeniyle virülan tüberküloz basiliyle kirlenen ağızdan aşı süspansiyonu 251 yenidoğana uygulandı ve 72 bebek öldü (2022 patoloji incelemesinde 67'si doğrulanmış tüberküloz). Bu trajedi, 1931 tarihli Alman insan deneyleri yönergesinin arka planında yer aldı.",
+    "bagli_vaka_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930"
+  },
+  {
+    "id": "kinin-tableti-1926",
+    "nesne_adi": "Kinin Tableti (Sıtma Mücadelesi, 1926)",
+    "donem": "1926–1930",
+    "cografya": "Anadolu, Türkiye",
+    "gorunen_yuz": "1926 tarihli 839 sayılı Sıtma Mücadelesi Kanunu ile yoksul köylüye ücretsiz dağıtılan hayat kurtarıcı sıtma ilacı.",
+    "gizli_fatura": "Aynı kanun yoksullara ücretsiz kinin ve tedavi sağlarken (Md. 3), 15–65 yaş aralığındaki mahallî ahaliye bataklık kurutma işlerinde bedenî çalışma yükümlülüğü getirdi (Md. 6) ve köy nakline izin verdi (Md. 13); halk sağlığı kazanımı ile devlet zorunluluğu arasındaki tarihî gerilimi görünür kılar.",
+    "bagli_vaka_id": "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926"
   }
 ]

@@ -191,13 +191,13 @@ function main() {
     walkCode(path.join(ROOT, codeDir));
   }
 
-  assert.equal(tr.nesneler.length, 11, "TR objects count must be 11");
-  assert.equal(en.nesneler.length, 11, "EN objects count must be 11");
+  assert.equal(tr.nesneler.length, 14, "TR objects count must be 14");
+  assert.equal(en.nesneler.length, 14, "EN objects count must be 14");
 
-  assert.equal(tr.golge.ismi_geri_verilenler.length, 20, "TR reclaimed names must be 20");
-  assert.equal(en.golge.ismi_geri_verilenler.length, 20, "EN reclaimed names must be 20");
-  assert.equal(tr.golge.arsivsel_sessizlik.length, 13, "TR archival silence frames must be 13");
-  assert.equal(en.golge.arsivsel_sessizlik.length, 13, "EN archival silence frames must be 13");
+  assert.equal(tr.golge.ismi_geri_verilenler.length, 22, "TR reclaimed names must be 22");
+  assert.equal(en.golge.ismi_geri_verilenler.length, 22, "EN reclaimed names must be 22");
+  assert.equal(tr.golge.arsivsel_sessizlik.length, 19, "TR archival silence frames must be 19");
+  assert.equal(en.golge.arsivsel_sessizlik.length, 19, "EN archival silence frames must be 19");
 
   assert.equal(tr.etik.length, 35, "TR ethics milestones must be 35");
   assert.equal(en.etik.length, 35, "EN ethics milestones must be 35");
@@ -465,14 +465,78 @@ function main() {
     "Sims 1852 article must be present in both TR and EN Anarcha dossiers"
   );
 
-  // Guard presentation decks against stale 26 / 1900-2023 / 12/12 counters
+  // Guard presentation decks and facilitator guide against stale counters & shifted #NN dossier numbers (G27/G35)
   for (const [label, relPath] of [
     ["TR sunum", "data/tr/sunum.json"],
     ["EN sunum", "data/en/sunum.json"],
+    ["Facilitator guide script", "scripts/generate-facilitator-guide-pdfs.mjs"],
   ]) {
-    const rawDeck = fs.readFileSync(path.join(ROOT, relPath), "utf8");
-    for (const stale of ["26 etik", "26 ethics", "(26)", "26 Dönüm", "26 Milestones", "28 Etik", "28 Ethics", "28 etik", "28 ethics", "(28)", "28 Dönüm", "28 Milestones", "34 Etik", "34 Ethics", "34 etik", "34 ethics", "(34)", "34 Dönüm", "34 Milestones", "52 Belgeli", "52 Case", "52 Vaka", "52 Dossiers", "17+11", "18+12", "246 Kayıt", "246 Entries", "252 Kayıt", "252 Entries", "1900–2023", "12/12"]) {
-      assert.ok(!rawDeck.includes(stale), `Stale counter '${stale}' found in ${label} (${relPath})`);
+    const rawDoc = fs.readFileSync(path.join(ROOT, relPath), "utf8");
+    for (const stale of ["26 etik", "26 ethics", "(26)", "26 Dönüm", "26 Milestones", "28 Etik", "28 Ethics", "28 etik", "28 ethics", "(28)", "28 Dönüm", "28 Milestones", "34 Etik", "34 Ethics", "34 etik", "34 ethics", "(34)", "34 Dönüm", "34 Milestones", "52 Belgeli", "52 Case", "52 Vaka", "52 Dossiers", "17+11", "18+12", "20+13", "33 Gölge", "33 Shadow", "20 İsim + 13", "20 Reclaimed Names + 13", "11 Tıbbi", "11 Medical", "Nesnelerin Faturası (11)", "Ledger of Objects (11)", "246 Kayıt", "246 Entries", "252 Kayıt", "252 Entries", "1900–2023", "12/12"]) {
+      assert.ok(!rawDoc.includes(stale), `Stale counter '${stale}' found in ${label} (${relPath})`);
+    }
+  }
+
+  // G27 Facilitator Guide #NN dossier-number parity check against sorted vakalar.json
+  const guideRaw = fs.readFileSync(path.join(ROOT, "scripts/generate-facilitator-guide-pdfs.mjs"), "utf8");
+  const trGuideSection = guideRaw.slice(guideRaw.indexOf("  tr: {"), guideRaw.indexOf("  en: {"));
+  const enGuideSection = guideRaw.slice(guideRaw.indexOf("  en: {"), guideRaw.indexOf("function buildGuideHtml"));
+  const STOP_WORDS = new Set([
+    "the", "and", "for", "bir", "veya", "ile", "icin", "olan", "gibi", "yasa", "yasasi", "kanun",
+    "kanunu", "kodu", "vaka", "case", "with", "from", "that", "this", "laws", "acts", "code",
+    "human", "rights", "medical",
+  ]);
+  const normToks = (s) =>
+    s
+      .toLocaleLowerCase("tr-TR")
+      .replace(/['’".,:;()&/%–—-]/g, " ")
+      .replace(/ç/g, "c")
+      .replace(/ğ/g, "g")
+      .replace(/ı/g, "i")
+      .replace(/ö/g, "o")
+      .replace(/ş/g, "s")
+      .replace(/ü/g, "u")
+      .replace(/â|î|û/g, (ch) => ({ "â": "a", "î": "i", "û": "u" }[ch]))
+      .split(/\s+/)
+      .filter((w) => (w.length >= 3 || /^\d{2,}$/.test(w)) && !STOP_WORDS.has(w));
+  const TOKEN_ALIASES = {
+    "normu": ["doz", "formuller", "norm", "baseline", "dosing"],
+    "algoritma": ["onyargisi", "karanlik", "bias", "dark"],
+    "ekolojisi": ["gonulluler", "faz", "ecology", "volunteers", "trials"],
+    "dina": ["silikozis"],
+    "hekim": ["oncu", "kadin"],
+  };
+  for (const [locLabel, sectionText, sortedArr] of [
+    ["TR", trGuideSection, sortedTr],
+    ["EN", enGuideSection, sortedEn],
+  ]) {
+    for (const m of sectionText.matchAll(/#(\d{2})\s+([^,#.;()"\n]+(?:\([^)]*\))?)/g)) {
+      const idx = Number(m[1]) - 1;
+      assert.ok(idx >= 0 && idx < sortedArr.length, `G27 out-of-range #${m[1]} in ${locLabel} facilitator guide`);
+      const target = sortedArr[idx];
+      const hay = normToks(`${target.baslik} ${target.kisa_baslik} ${target.id}`).join(" ");
+      const refToks = normToks(m[2]);
+      const matched = refToks.some((tok) => {
+        if (hay.includes(tok) || hay.includes(tok.slice(0, Math.max(4, tok.length - 1)))) return true;
+        const aliases = TOKEN_ALIASES[tok];
+        return aliases ? aliases.some((a) => hay.includes(a)) : false;
+      });
+      assert.ok(
+        matched,
+        `G27 #${m[1]} mismatch in ${locLabel} guide: '${m[0].trim()}' does not match sorted case #${m[1]} (${target.id}: ${target.baslik})`
+      );
+    }
+  }
+
+  // G35 regression check: no 'kanıtlar' or 'Proves ' claims inside kanit_notu
+  for (const v of tr.vakalar) {
+    for (const k of v.kaynaklar) {
+      assert.ok(!/kanıtlar/i.test(k.kanit_notu), `G35 regression: 'kanıtlar' in TR ${v.id} kanit_notu`);
+    }
+  }
+  for (const v of en.vakalar) {
+    for (const k of v.kaynaklar) {
+      assert.ok(!/\bproves\b/i.test(k.kanit_notu), `G35 regression: 'proves' in EN ${v.id} kanit_notu`);
     }
   }
 

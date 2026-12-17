@@ -177,7 +177,7 @@
       "donem": "1876–1901",
       "cografya": "Havana, Cuba / USA",
       "resmi_tarihin_golgesi": "While the 1900–1901 yellow fever trials are remembered chiefly as Walter Reed's triumph, the fatal cost paid by nurse Clara Maass—who died after infected mosquito bites at Las Animas Hospital in 1901—was long relegated to footnotes.",
-      "geri_kazanilan_hafiza": "A 25-year-old Spanish-American War nurse, Clara Maass was the only woman and only American civilian to die in the Havana yellow fever experiments on August 24, 1901; her death spurred public outcry that helped bring human yellow fever inoculation experiments to an end.",
+      "geri_kazanilan_hafiza": "The only woman and the only American to die in the Havana yellow fever experiments, 25-year-old nurse Clara Maass died on 24 August 1901 after a second infected bite; public reaction to her death helped end human yellow fever experiments.",
       "bagli_vaka_id": "walter-reed-sari-humma-onam-sozlesmeleri-1900"
     },
     {
@@ -193,12 +193,32 @@
     {
       "id": "prof-dr-izzettin-baris",
       "isim": "Prof. Dr. Y. İzzettin Barış",
-      "rol_etiketi": "Whistleblower / Ethical Dissent",
-      "donem": "1929–2012",
+      "rol_etiketi": "Resistance & Counter-Memory",
+      "donem": "1931–2013",
       "cografya": "Karain / Ürgüp & Ankara, Turkey",
       "resmi_tarihin_golgesi": "High clusters of pleural mesothelioma in Cappadocian villages remained overlooked outside formal environmental health surveillance for decades.",
-      "geri_kazanilan_hafiza": "Starting in 1975, Turkish pulmonologist Prof. Dr. Yusuf İzzettin Barış and colleagues documented environmental erionite and asbestos exposure across Karain and Tuzköy in peer-reviewed studies (Thorax, 1978, PMID: 663877), founding environmental occupational medicine advocacy in Anatolia.",
+      "geri_kazanilan_hafiza": "Starting in 1975, Turkish pulmonologist Prof. Dr. Yusuf İzzettin Barış and colleagues documented environmental erionite and asbestos exposure across Karain and Tuzköy in peer-reviewed studies (Thorax, 1978, PMID: 663877), pioneering environmental-health research in Anatolia.",
       "bagli_vaka_id": "asbest-mezotelyoma-ve-dilovasi-1978"
+    },
+    {
+      "id": "david-reimer",
+      "isim": "David Reimer",
+      "rol_etiketi": "Paid the Price / Witness",
+      "donem": "1965–2004",
+      "cografya": "Winnipeg, Canada / Baltimore, USA",
+      "resmi_tarihin_golgesi": "Though not intersex, after severe injury during an infant circumcision he was raised as a girl under Dr. John Money's guidance and cited across medical literature for decades solely under the pseudonym 'John/Joan' as proof of early gender reassignment success.",
+      "geri_kazanilan_hafiza": "A long-term follow-up published by Diamond & Sigmundson (1997, PMID: 9080940) documented that Reimer rejected the assigned gender and suffered profound trauma; going public, he left crucial testimony questioning medically non-urgent, irreversible childhood gender interventions.",
+      "bagli_vaka_id": "interseks-cerrahileri-ve-david-reimer-1967"
+    },
+    {
+      "id": "maria-mamerita-mestanza-chavez",
+      "isim": "María Mamérita Mestanza Chávez",
+      "rol_etiketi": "Paid the Price / Witness",
+      "donem": "d. 1998",
+      "cografya": "Cajamarca, Peru",
+      "resmi_tarihin_golgesi": "Pressured under threats and quotas in Peru's 1996–2001 surgical contraception campaign, her death after forced tubal ligation and postoperative neglect initially received no effective domestic accountability.",
+      "geri_kazanilan_hafiza": "Recognized in the Inter-American Commission on Human Rights Friendly Settlement Report No. 71/03 (Petition 12.191, 22 October 2003, OEA/Ser.L/V/II.118 Doc. 70 rev. 2, p. 668), her name became an enduring legal and public symbol against coerced sterilization.",
+      "bagli_vaka_id": "yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973"
     }
   ],
   "arsivsel_sessizlik": [
@@ -318,6 +338,60 @@
       "adini_neden_bilmiyoruz": "According to the Redfern Report (2001), Alder Hey Children's Hospital alone retained over 2,000 children's hearts and more than 1,500 stillbirths or foetuses after post-mortems without parents' informed knowledge or consent. This silence frame honors the children protected by privacy and the bereaved families later compelled to hold second burials.",
       "kayit_turu": "Royal Liverpool Children's Inquiry (Redfern Report, HC 12, 2001) & Human Tissue Act 2004",
       "bagli_vaka_id": "alder-hey-organ-saklama-ve-insan-dokusu-yasasi-1988"
+    },
+    {
+      "id": "sessizlik-toptasi-kimsesizler",
+      "cerceve_etiketi": "[ REFERRAL AUTHORITY ONLY — NO BIOGRAPHY ]",
+      "donem_ve_yer": "Üsküdar / Istanbul, 1873–1927",
+      "baslik": "Destitute Psychiatric Patients Who Died at Toptaşı Asylum",
+      "adini_neden_bilmiyoruz": "Late-Ottoman asylum and municipal registers recorded impoverished, friendless patients not through personal biographies, but chiefly via referring authorities, ward numbers, and brief administrative labels.",
+      "kayit_turu": "Ottoman State Archives (BOA İ..DH. 683/47704) & Asylum Ledgers",
+      "bagli_vaka_id": "toptasi-bimarhanesi-1873"
+    },
+    {
+      "id": "sessizlik-heybeliada-numaralar",
+      "cerceve_etiketi": "[ PATIENT NUMBER #... — ISOLATION CARD ]",
+      "donem_ve_yer": "Heybeliada, Istanbul, 1924–2005",
+      "baslik": "Tuberculosis Patients Recorded Only by Patient Number",
+      "adini_neden_bilmiyoruz": "Confronting severe social stigma surrounding tuberculosis, thousands of sanatorium residents appeared in institutional registers and statistical tables primarily as bed assignments and patient numbers.",
+      "kayit_turu": "Heybeliada Sanatorium Clinical & Archival Records (1924–2005)",
+      "bagli_vaka_id": "heybeliada-sanatoryumu-ve-verem-damgasi-1924"
+    },
+    {
+      "id": "sessizlik-lubeck-yenidoganlar",
+      "cerceve_etiketi": "[ INFANT FILE — 251 NEWBORNS ]",
+      "donem_ve_yer": "Lübeck, Germany, 1930",
+      "baslik": "The 251 Newborns Given Oral BCG in Lübeck",
+      "adini_neden_bilmiyoruz": "Given an oral BCG suspension inadvertently contaminated with virulent tubercle bacilli in the laboratory, the 251 infants were shielded from public roll-calls and recorded mainly as aggregate tallies (72 deaths historically; 67 tuberculosis deaths in a 2022 pathology re-evaluation).",
+      "kayit_turu": "1931 Criminal Trial & 2022 Pathology Re-evaluation (PMID: 36019085)",
+      "bagli_vaka_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930"
+    },
+    {
+      "id": "sessizlik-guatemala-1300",
+      "cerceve_etiketi": "[ SEALED LOGBOOK — 1,300+ SUBJECTS ]",
+      "donem_ve_yer": "Guatemala, 1946–1948",
+      "baslik": "More Than 1,300 Psychiatric Patients, Prisoners and Soldiers Deliberately Exposed",
+      "adini_neden_bilmiyoruz": "Deliberately inoculated with syphilis, gonorrhea, or chancroid by U.S. Public Health Service researchers without consent, over 1,300 subjects remained concealed inside unindexed notebooks until the 2010 archival discovery and 2011 PCSBI investigation.",
+      "kayit_turu": "2011 U.S. Presidential Commission (PCSBI) 'Ethically Impossible' Report",
+      "bagli_vaka_id": "guatemala-frengi-deneyleri-1946"
+    },
+    {
+      "id": "sessizlik-jcdh-22-hasta",
+      "cerceve_etiketi": "[ CHRONIC CARE WARD — 22 PATIENTS ]",
+      "donem_ve_yer": "Brooklyn, New York, 1963",
+      "baslik": "The 22 Elderly and Chronically Ill Patients Injected With Live Cancer Cells Without Being Told",
+      "adini_neden_bilmiyoruz": "At the Jewish Chronic Disease Hospital, 22 elderly, debilitated patients were injected with live cancer cells without being told the suspension contained cancer cells; their names remained anonymized in court and disciplinary records.",
+      "kayit_turu": "New York Court & Disciplinary Records (Hyman v. JCDH, 1965)",
+      "bagli_vaka_id": "jewish-chronic-disease-hospital-kanser-deneyi-1963"
+    },
+    {
+      "id": "sessizlik-madrigal-los-angeles",
+      "cerceve_etiketi": "[ ENGLISH CONSENT FORM — DELIVERY WARD ]",
+      "donem_ve_yer": "Los Angeles, California, 1971–1974",
+      "baslik": "Mexican-Origin Women Sterilised Without Consent During Childbirth in Los Angeles",
+      "adini_neden_bilmiyoruz": "Handed English consent forms during active labor at LAC-USC Medical Center, many women sterilized without informed consent remain unnamed in public court summaries—preserved here anonymously in compliance with our living-persons principle (C5).",
+      "kayit_turu": "Madrigal v. Quilligan (1978) Case Records & Elena R. Gutiérrez (2008)",
+      "bagli_vaka_id": "yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973"
     }
   ]
 }

@@ -615,7 +615,7 @@
       "Racism and Colonialism",
       "Class Divide and Poverty"
     ],
-    "ozet": "In 1900 the US Army Yellow Fever Commission (Walter Reed, James Carroll, Aristides Agramonte and Jesse W. Lazear) tested, on human volunteers in US-occupied Cuba, the hypothesis that yellow fever is transmitted by mosquitoes. The Commission drafted contracts remembered as the first written consent documents used systematically in research: the Spanish-language agreement with Antonio Benigno, dated 26 November 1900, set a minimum age, limited the Commission's liability and fixed the payment to the volunteer. Commission member Jesse Lazear died of yellow fever in September 1900. The experiments proved the route of transmission, but exposing people to a deadly disease for payment, and the voluntariness of immigrants under military occupation, remain ethically contested. In 1901, nurse Clara Maass died in the immunisation experiments that continued in Havana.",
+    "ozet": "In 1900 the US Army Yellow Fever Commission (Walter Reed, James Carroll, Aristides Agramonte and Jesse W. Lazear) tested, on human volunteers in US-occupied Cuba, the hypothesis that yellow fever is transmitted by mosquitoes. The Commission drafted contracts remembered as the first written consent documents used systematically in research: the Spanish-language agreement with Antonio Benigno, dated 26 November 1900, set a minimum age, disclosed the risk of contracting the disease and fixed the payment to the volunteer. Commission member Jesse Lazear died of yellow fever in September 1900. The experiments proved the route of transmission, but exposing people to a deadly disease for payment, and the voluntariness of immigrants under military occupation, remain ethically contested. In 1901, nurse Clara Maass died in the immunisation experiments that continued in Havana.",
     "iktidar_faili_ve_mekanizma": "US military rule in Cuba after 1898; soldier volunteers within the army hierarchy; civilian immigrants in need of cash payment; risk transferred to the volunteer by contract while the Commission's liability was limited.",
     "silinen_isimler": [
       "Antonio Benigno and the other civilian volunteers who signed contracts; while the story centred on the Commission members, their names survived only in archival files",
@@ -624,12 +624,12 @@
     "direnis_ve_karsi_bellek": "The consent contract was itself the product of a social process involving the American Public Health Association, the US and Spanish governments, the press, and civilian and military volunteers (Güereña-Burgueño, 2002). The contracts preserved in the archive make the volunteers' names visible beyond the heroic narrative.",
     "bugunku_izi": "The written consent document as a basic tool of research ethics; the principle of voluntariness in the Nuremberg Code (1947); the debate on paid risk continuing today in the Phase 1 professional volunteers dossier.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Calling it the \"first consent\" is debated: the contract is closer to an acceptance of risk and a limitation of liability than to informed consent in today's sense. How payment affected voluntariness is debated in the sources. That the Cuban physician Carlos J. Finlay proposed the mosquito hypothesis before the Commission keeps the question of credit open.",
+    "belirsizlik_ve_sinir": "Calling it the \"first consent\" is debated: the contract is closer to a disclosure of risk and a paid participation contract than to informed consent in today's sense. How payment affected voluntariness is debated in the sources. That the Cuban physician Carlos J. Finlay proposed the mosquito hypothesis before the Commission keeps the question of credit open.",
     "kaynaklar": [
       {
         "tur": "Primary Archive",
         "referans": "Informed consent agreement between Antonio Benigno and Walter Reed, 26 November 1900. Philip S. Hench Walter Reed Yellow Fever Collection (MS-1), Claude Moore Health Sciences Library, University of Virginia; Box 70, Folder 3, 07003001 (English translation: 07004001)",
-        "kanit_notu": "Documents through the archival record that the agreement set an age limit, limited liability and payment terms.",
+        "kanit_notu": "Documents through the archival record that the agreement set an age limit, disease risk disclosure, and payment terms.",
         "url": "https://archives.lib.virginia.edu/repositories/uva-hs/archival_objects/informed_consent_agreement_between_antonio_benigno",
         "url_etiketi": "UVA Archive (07003001)"
       },
@@ -832,8 +832,8 @@
       "k4": true,
       "k5": true
     },
-    "sensitivity": "medium",
-    "boardApproval": null,
+    "sensitivity": "high",
+    "boardApproval": "2026-12-18 (Editorial Board Review)",
     "pairMechanism": null
   },
   {
@@ -1304,7 +1304,7 @@
     "eksenler": [
       "Public Health Governance and Transparency"
     ],
-    "ozet": "Under Law No. 2252 (enacted May 31, 1933), Turkey dissolved the Ottoman-era Istanbul Darülfünunu and established Istanbul University, fundamentally restructuring medical education and scientific research. Émigré medical scientists fleeing Nazi Germany's 1933 purges—including Philipp Schwartz, Erich Frank, Julius Hirsch, Rudolf Nissen, Hugo Braun, and Siegfried Oberndorfer—played decisive roles in rebuilding clinical chairs, pathology, microbiology, and public-health institutes across Istanbul and Ankara's Hygiene Institute. Simultaneously, the dismissal of a substantial share of incumbent Darülfünun faculty and strong central state planning shaped long-running debates on academic autonomy and institutional governance.",
+    "ozet": "Turkey's 1933 University Reform (Law No. 2252, enacted May 31, 1933) reshaped institutional power over medical knowledge and education through central state planning—dismissing a large share of incumbent Istanbul Darülfünunu faculty while recruiting émigré scientists fleeing Nazi Germany. Émigré medical scientists fleeing Nazi Germany's 1933 purges—including Philipp Schwartz, Erich Frank, Julius Hirsch, Rudolf Nissen, Hugo Braun, and Siegfried Oberndorfer—played decisive roles in rebuilding clinical chairs, pathology, microbiology, and public-health institutes across Istanbul and Ankara's Hygiene Institute. Simultaneously, the dismissal of a substantial share of incumbent Darülfünun faculty and strong central state planning shaped long-running debates on academic autonomy and institutional governance.",
     "iktidar_faili_ve_mekanizma": "Centralized state restructuring of higher education and medical faculties under Law No. 2252, balancing institutional modernization with executive faculty dismissals and debates over academic autonomy.",
     "silinen_isimler": [
       "Refugee physicians and assistants displaced from Nazi Germany who found a scientific refuge in Istanbul and Ankara",
@@ -1380,7 +1380,7 @@
     "belirsizlik_ve_sinir": "While the Vipeholm study established the link between sugar frequency and dental caries, modern bioethics unequivocally condemns producing scientific knowledge through non-consensual, harmful institutional experimentation. Lobotomy gender proportions varied across hospitals and countries.",
     "kaynaklar": [
       {
-        "tur": "Nonfiction / Investigative Journalism",
+        "tur": "Academic Book",
         "referans": "Mical Raz, The Lobotomy Letters: The Making of American Psychosurgery (University of Rochester Press, 2013); Jack El-Hai, The Lobotomist (Wiley, 2005)",
         "kanit_notu": "Documents transorbital lobotomy practice and Rosemary Kennedy's non-consensual procedure via primary letters.",
         "url": "https://doi.org/10.1515/9781580467940",
@@ -1454,8 +1454,8 @@
         "tur": "Academic Book",
         "referans": "Sheldon H. Harris, Factories of Death: Japanese Biological Warfare, 1932–1945, and the American Cover-Up (Routledge, 1994 / 2002)",
         "kanit_notu": "Documents Unit 731 atrocities in Manchuria and the postwar U.S. immunity agreement granted in exchange for human data.",
-        "url": "https://search.worldcat.org/search?q=Sheldon+Harris+Factories+of+Death",
-        "url_etiketi": "Search WorldCat"
+        "url": "https://doi.org/10.4324/9780203435366",
+        "url_etiketi": "DOI"
       }
     ],
     "inclusion": {
@@ -1649,7 +1649,7 @@
       "Patriarchy and the Female Body",
       "R&D, Intellectual Property and Global Access"
     ],
-    "ozet": "Tissue excised without consent in February 1951 from Henrietta Lacks, a Black cervical cancer patient at Johns Hopkins Hospital, became the first immortalized human cell line (HeLa). While biotech revenues multiplied for decades, her family remained uninformed until the 1970s. Following controversy after the HeLa genome was published in March 2013 without family input, months of negotiations produced the 2013 NIH–Lacks Genome Data Access Agreement (Hudson & Collins, Nature 2013), and the Lacks estate reached confidential settlements with Thermo Fisher Scientific (August 2023), Novartis (February 2026), and Viatris (March 2026); as of December 2026, the suit against Ultragenyx (1:23-cv-02171, D. Md.) remains active in pre-trial discovery.",
+    "ozet": "Tissue excised without consent in February 1951 from Henrietta Lacks, a Black cervical cancer patient at Johns Hopkins Hospital, became the first immortalized human cell line (HeLa). While biotech revenues multiplied for decades, her family remained uninformed until the 1970s. Following controversy after the HeLa genome was published in March 2013 without family input, months of negotiations produced the 2013 NIH–Lacks Genome Data Access Agreement (Hudson & Collins, Nature 2013), and the Lacks estate reached confidential settlements with Thermo Fisher Scientific (August 2023), Novartis (February 2026), and Viatris (March 2026); As of December 2026, the suit against Ultragenyx (1:23-cv-02171, D. Md.) remains pending after the court declined to dismiss it.",
     "iktidar_faili_ve_mekanizma": "Racially segregated charity wards assuming unilateral entitlement over leftover clinical tissue, followed by global commercialization of biological material without consent.",
     "silinen_isimler": [
       "Henrietta Lacks",
@@ -1937,7 +1937,7 @@
       },
       {
         "tur": "Academic Book",
-        "referans": "David J. Rothman & Sheila M. Rothman, The Willowbrook Wars (Harper & Row, 1984)",
+        "referans": "David J. Rothman & Sheila M. Rothman, The Willowbrook Wars (Harper & Row, 1984; Routledge reprint, 2017)",
         "kanit_notu": "Chronicles parent litigation and institutional reform at Willowbrook State School.",
         "url": "https://doi.org/10.4324/9781315135441",
         "url_etiketi": "DOI"
@@ -2376,10 +2376,10 @@
       },
       {
         "tur": "Official Commission Report",
-        "referans": "Defensoría del Pueblo (Perú), La aplicación de la anticoncepción quirúrgica y los derechos reproductivos; IACHR, María Mamérita Mestanza Chávez v. Peru (Case 12.191, 2003)",
+        "referans": "Defensoría del Pueblo (Perú), La aplicación de la anticoncepción quirúrgica y los derechos reproductivos; IACHR, María Mamérita Mestanza Chávez v. Peru, Petition 12.191, Report No. 71/03 (Friendly Settlement, 22 October 2003), OEA/Ser.L/V/II.118 Doc. 70 rev. 2, p. 668",
         "kanit_notu": "Documents Defensoría del Pueblo audits (~272,000 tubal ligations recorded in 1996–2001) and IACHR proceedings on thousands of reported coerced sterilizations.",
-        "url": "https://www.oas.org/en/iachr/",
-        "url_etiketi": "IACHR Archive"
+        "url": "https://hrlibrary.umn.edu/cases/71-03.html",
+        "url_etiketi": "IACHR Report 71/03 (UMN)"
       },
       {
         "tur": "Peer-Reviewed Article",
@@ -2505,7 +2505,7 @@
       },
       {
         "tur": "Official Commission Report",
-        "referans": "TBMM Parliamentary Inquiry Commission Report on the Environmental and Human Health Effects of Industrial Waste in Dilovası, Gebze, Kocaeli (22nd Term; Refs. 10/254 and 10/258; Print No. 1273, 3 November 2006)",
+        "referans": "TBMM Parliamentary Inquiry Commission Report on the Environmental and Human Health Effects of Industrial Waste in Dilovası, Gebze, Kocaeli (22nd Term; Refs. 10/254 and 10/258; Print No. 1273, 2006)",
         "kanit_notu": "Contains Parliament's official findings and recommendations on the health effects of industrial pollution in Dilovası.",
         "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=Dilovas%C4%B1+Ara%C5%9Ft%C4%B1rma+Komisyonu",
         "url_etiketi": "Search TBMM Archive"
@@ -2582,7 +2582,7 @@
       "Patriarchy and the Female Body",
       "Non-Consensual Intervention and Power"
     ],
-    "ozet": "Turkey's Population Planning Law No. 2827 (27 May 1983) created a statutory framework permitting voluntary termination up to 10 weeks, broadening lawful access compared to the prior criminal prohibition. However, Article 6 required a married woman to obtain her spouse's consent alongside her own. Peer-reviewed national surveys and qualitative studies (O'Neil, 2017; MacFarlane et al., 2017) subsequently documented steep declines in public-hospital provision despite statutory legality and showed how spousal consent and hospital-level refusals constrain adult bodily autonomy.",
+    "ozet": "Adopted on 24 May 1983 and published in the Official Gazette on 27 May 1983, Turkey's Population Planning Law No. 2827 created a statutory framework permitting voluntary termination up to 10 weeks, broadening lawful access compared to the prior criminal prohibition. Article 6, however, requires spousal consent in addition to the person's own consent for abortion and sterilisation when the person is married—a clause that in practice has weighed most heavily on married women seeking abortion. O'Neil (2017) documented that only a small fraction of public hospitals provide the service, MacFarlane et al. (2017) recorded hospital- and clinician-level barriers faced by women, and in 2016 the CEDAW Committee listed the spousal consent rule among discriminatory legal provisions.",
     "iktidar_faili_ve_mekanizma": "Statutory conditioning of an adult married woman's medical consent on spousal authorization combined with institutional service barriers inside public hospitals.",
     "silinen_isimler": [
       "Married women legally within the statutory 10-week window whose care was denied or delayed by spousal authorization requirements, largely unrecorded in routine clinical registries",
@@ -2597,14 +2597,14 @@
       {
         "tur": "Statute / Transcript",
         "referans": "Law No. 2827 on Population Planning (Adopted 24.05.1983, Official Gazette 27.05.1983, No. 18059, Arts. 5–6)",
-        "kanit_notu": "Directly establishes the 10-week statutory framework alongside Article 6's requirement of spousal consent for married women.",
+        "kanit_notu": "Directly establishes the 10-week statutory framework alongside Article 6's requirement of spousal consent for married persons in abortion and sterilisation.",
         "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2827&MevzuatTur=1&MevzuatTertip=5",
         "url_etiketi": "Official Statute (Law 2827)"
       },
       {
         "tur": "International Institutional Report",
-        "referans": "UN Committee on the Elimination of Discrimination against Women (CEDAW), Concluding observations on Turkey, CEDAW/C/TUR/CO/7 (25 July 2016)",
-        "kanit_notu": "Documents international human-rights recommendations calling for removal of the spousal authorization clause and expansion of accessible public-hospital services.",
+        "referans": "UN Committee on the Elimination of Discrimination against Women (CEDAW), Concluding observations on Turkey, CEDAW/C/TUR/CO/7 (25 July 2016), paras. 18(b), 19(b), 47(b), 48(b)",
+        "kanit_notu": "Documents the Committee's concern over the spousal authorization requirement (para. 18(b)) and its recommendations for decision-making solely by the pregnant woman and barrier-free access up to 10 weeks (paras. 19(b), 47(b), 48(b)).",
         "url": "https://docs.un.org/en/CEDAW/C/TUR/CO/7",
         "url_etiketi": "UN Docs (CEDAW/C/TUR/CO/7)"
       },
@@ -2897,7 +2897,7 @@
       "Resistance and Bioethical Struggles",
       "Public Health Governance and Transparency"
     ],
-    "ozet": "Developed between 1996 and 1999 by an international coalition including the Turkish Medical Association (TTB), the Human Rights Foundation of Turkey (TİHV), the Society of Forensic Medicine Specialists, and Physicians for Human Rights (PHR), the Istanbul Protocol (UN OHCHR Professional Training Series No. 8) established the first global manual for medical and psychological investigation and documentation of torture and ill-treatment. Endorsed by UN General Assembly Resolution 55/89 on 4 December 2000, the standard was updated in 2022 as Rev.2.",
+    "ozet": "Developed between 1996 and 1999 by an international coalition including the Turkish Medical Association (TTB), the Human Rights Foundation of Turkey (TİHV), the Society of Forensic Medicine Specialists, and Physicians for Human Rights (PHR), the Istanbul Protocol (UN OHCHR Professional Training Series No. 8) established the first global manual for medical and psychological investigation and documentation of torture and ill-treatment. Annexed and commended to states by UN General Assembly Resolution A/RES/55/89 on 4 December 2000, this non-binding instrument became a global reference standard updated in 2022 as Rev.2.",
     "iktidar_faili_ve_mekanizma": "Building an independent clinical documentation standard to counter perfunctory custodial exams and administrative or judicial pressure placed on examining physicians.",
     "silinen_isimler": [
       "Detainees and torture survivors whose physical and psychological findings went undocumented where confidential clinical exams were denied",
@@ -2905,7 +2905,7 @@
     ],
     "arastirma_notu_adsizlik": "The drafting history and international adoption are thoroughly documented in public medical and UN records from the 1999 Lancet report and UN GA Resolution 55/89 through the 2022 OHCHR Rev.2 update.",
     "direnis_ve_karsi_bellek": "Collaborative clinical methodology authored by more than 75 medical, legal, and human-rights specialists from Turkey and worldwide, reinforced by the 2022 OHCHR Rev.2 edition.",
-    "bugunku_izi": "Serves globally as the authoritative medical-legal reference for forensic physicians, primary-care doctors, mental-health clinicians, and courts evaluating ill-treatment, underscoring clinician independence.",
+    "bugunku_izi": "Serves globally as the authoritative medical-legal reference for forensic physicians, primary-care doctors, mental-health clinicians, and courts evaluating ill-treatment, serving as a core international reference for clinicians' independent, uncoerced examinations.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "While the Istanbul Protocol is recognized internationally as a benchmark standard, its practical protection depends on judicial independence and institutional conditions allowing physicians to conduct confidential, uncoerced clinical examinations (Uçpınar & Baykal, 2006).",
     "kaynaklar": [
@@ -2919,7 +2919,7 @@
       {
         "tur": "Statute / Transcript",
         "referans": "United Nations General Assembly, Resolution 55/89: Principles on the Effective Investigation and Documentation of Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment (A/RES/55/89, 4 December 2000)",
-        "kanit_notu": "Official UN General Assembly resolution annexing the Istanbul Protocol principles.",
+        "kanit_notu": "Official UN General Assembly resolution annexing and commending the Istanbul Protocol principles to member states.",
         "url": "https://docs.un.org/en/A/RES/55/89",
         "url_etiketi": "UN Docs (A/RES/55/89)"
       },
@@ -3111,7 +3111,7 @@
     "direnis_ve_karsi_bellek": "The 1993 NIH Revitalization Act and 2022 U.S. FDORA diversity action plan mandates; medical societies formally removing race adjustments from eGFR (2021) and spirometry (2023); and inclusive biobank initiatives such as NIH's 'All of Us.'",
     "bugunku_izi": "Provides the scientific basis for mandatory demographic representation and sex-aware dosing across clinical trials.",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
-    "belirsizlik_ve_sinir": "Device and formula disparities generally reflect historical sampling bias rather than deliberate exclusion. Although the 2022 U.S. FDORA statute enacted the Diversity Action Plan framework, following 2025 executive policy shifts the FDA removed its June 2024 draft guidance page and, as of December 2026, no final guidance has triggered the statutory 180-day enforcement window—while major sponsors continue voluntary representation planning.",
+    "belirsizlik_ve_sinir": "FDORA (2022) created the Diversity Action Plan requirement, which takes effect only for studies enrolling 180 days after final guidance is published. The June 2024 draft guidance was removed from FDA's website in January 2025 and restored under a court order on 11 February 2025; as of December 2026 no final guidance has been issued. FDA has reported to Congress that it received voluntary diversity plans for some studies in the meantime.",
     "kaynaklar": [
       {
         "tur": "Peer-Reviewed Article",
@@ -3186,7 +3186,7 @@
       {
         "tur": "Peer-Reviewed Article",
         "referans": "M. W. Sjoding et al., 'Racial Bias in Pulse Oximetry Measurement', New England Journal of Medicine (NEJM), 383, 2020, 2477–2478",
-        "kanit_notu": "Proves pulse oximeters missed occult hypoxemia roughly three times more frequently in Black patients than white patients.",
+        "kanit_notu": "Reports that pulse oximeters missed occult hypoxemia roughly three times more frequently in Black patients than white patients.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/33326721/",
         "url_etiketi": "PubMed (NEJM)"
       },
@@ -3394,7 +3394,7 @@
     "direnis_ve_karsi_bellek": "Rare-disease patient coalitions advocating for universal newborn screening, affordability clauses attached to publicly funded discoveries, pricing transparency, and cross-country joint procurement.",
     "bugunku_izi": "Forging transparent public-interest pricing and access frameworks that sustain high-risk biomedical innovation without overwhelming public healthcare budgets in middle-income countries.",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
-    "belirsizlik_ve_sinir": "High clinical failure rates and late-stage development costs in rare diseases are genuine; the policy critique targets not innovation itself, but the conversion of publicly and philanthropically seeded discoveries into opaque high exclusive pricing that strains public access. The EU orphan medicines regulation (EC) No 141/2000 is being repealed by the pharmaceutical package published in the Official Journal of the EU on 3 December 2026 and entering into force on 23 December 2026 (Regulation (EU) 2026/2648 and Directive (EU) 2026/2649); the new rules apply after a two-year transition.",
+    "belirsizlik_ve_sinir": "High clinical failure rates and late-stage development costs in rare diseases are genuine; the policy critique targets not innovation itself, but the conversion of publicly and philanthropically seeded discoveries into opaque high exclusive pricing that strains public access. The EU orphan medicines regulation (EC) No 141/2000 is being repealed by the pharmaceutical package published in the Official Journal of the EU on 3 December 2026 and entering into force on 23 December 2026 (Regulation (EU) 2026/2648 and Directive (EU) 2026/2649); Repealed by Regulation (EU) 2026/2648; the new EU regime applies largely from 24 December 2028.",
     "kaynaklar": [
       {
         "tur": "Peer-Reviewed Article",

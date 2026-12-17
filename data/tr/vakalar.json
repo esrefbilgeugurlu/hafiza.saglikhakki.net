@@ -337,7 +337,7 @@
       {
         "tur": "Akademik Kitap",
         "referans": "Deirdre Cooper Owens, Medical Bondage: Race, Gender, and the Origins of American Gynecology (University of Georgia Press, 2017)",
-        "kanit_notu": "Anarcha, Betsey ve Lucy ile diğer köleleştirilmiş kadınların jinekoloji tarihindeki belirleyici emeğini ve rıza yokluğunu kanıtlar.",
+        "kanit_notu": "Anarcha, Betsey ve Lucy ile diğer köleleştirilmiş kadınların jinekoloji tarihindeki belirleyici emeğini ve rıza yokluğunu belgeler.",
         "url": "https://doi.org/10.2307/j.ctt1pwt69x",
         "url_etiketi": "DOI"
       },
@@ -614,7 +614,7 @@
       "Irkçılık ve Sömürgecilik",
       "Sınıf Ayrımı ve Yoksulluk"
     ],
-    "ozet": "1900'de ABD Ordusu Sarı Humma Komisyonu (Walter Reed, James Carroll, Aristides Agramonte ve Jesse W. Lazear), ABD askerî yönetimi altındaki Küba'da hastalığın sivrisinekle bulaştığı hipotezini insan gönüllüler üzerinde sınadı. Komisyon, araştırmada sistematik biçimde kullanılan ilk yazılı onam belgeleri olarak anılan sözleşmeler hazırladı: Antonio Benigno ile yapılan 26 Kasım 1900 tarihli İspanyolca sözleşme alt yaş sınırını, komisyonun sınırlı sorumluluğunu ve gönüllüye yapılacak ödemeyi düzenliyordu. Komisyon üyesi Jesse Lazear Eylül 1900'de sarı hummadan öldü. Deneyler bulaşma yolunu kanıtladı; ancak ödeme karşılığında ölümcül bir hastalığa maruz bırakmanın ve askerî işgal koşullarında göçmenlerin gönüllülüğünün etik sorunları bugün de tartışılır. 1901'de Havana'da süren bağışıklık deneylerinde hemşire Clara Maass yaşamını yitirdi.",
+    "ozet": "1900'de ABD Ordusu Sarı Humma Komisyonu (Walter Reed, James Carroll, Aristides Agramonte ve Jesse W. Lazear), ABD askerî yönetimi altındaki Küba'da hastalığın sivrisinekle bulaştığı hipotezini insan gönüllüler üzerinde sınadı. Komisyon, araştırmada sistematik biçimde kullanılan ilk yazılı onam belgeleri olarak anılan sözleşmeler hazırladı: Antonio Benigno ile yapılan 26 Kasım 1900 tarihli İspanyolca sözleşme alt yaş sınırını, hastalığa yakalanma riskini ve gönüllüye yapılacak ödemeyi düzenliyordu. Komisyon üyesi Jesse Lazear Eylül 1900'de sarı hummadan öldü. Deneyler bulaşma yolunu kanıtladı; ancak ödeme karşılığında ölümcül bir hastalığa maruz bırakmanın ve askerî işgal koşullarında göçmenlerin gönüllülüğünün etik sorunları bugün de tartışılır. 1901'de Havana'da süren bağışıklık deneylerinde hemşire Clara Maass yaşamını yitirdi.",
     "iktidar_faili_ve_mekanizma": "ABD'nin 1898 sonrası Küba'daki askerî yönetimi; ordu hiyerarşisi içindeki asker gönüllüler; nakit ödemeye ihtiyaç duyan sivil göçmenler; riskin sözleşmeyle gönüllüye aktarılması ve komisyonun sorumluluğunun sınırlandırılması.",
     "silinen_isimler": [
       "Antonio Benigno ve sözleşme imzalayan diğer sivil gönüllüler; anlatı komisyon üyelerini öne çıkarırken adları yalnızca arşiv dosyalarında kaldı",
@@ -623,12 +623,12 @@
     "direnis_ve_karsi_bellek": "Onam sözleşmesinin kendisi, Amerikan Halk Sağlığı Derneği, ABD ve İspanya hükümetleri, basın ve sivil ile askerî gönüllülerin dahil olduğu toplumsal bir sürecin ürünüydü (Güereña-Burgueño, 2002). Arşivde korunan sözleşmeler, gönüllülerin adlarını kahramanlık anlatısının dışında görünür kılar.",
     "bugunku_izi": "Yazılı onam belgesinin araştırma etiğinin temel aracı haline gelmesi; Nürnberg Kodu'ndaki (1947) gönüllülük ilkesi; ödeme karşılığı risk tartışmasının bugün Faz 1 profesyonel gönüllüler dosyasında sürmesi.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
-    "belirsizlik_ve_sinir": "\"İlk onam\" nitelemesi tartışmalıdır: sözleşme, bugünkü anlamda aydınlatılmış onamdan çok riskin kabulü ve sorumluluğun sınırlandırılmasıdır. Ödemenin gönüllülüğü nasıl etkilediği kaynaklarda tartışmalıdır. Kübalı hekim Carlos J. Finlay'in sivrisinek hipotezini komisyondan önce ortaya atmış olması, keşfin kime ait olduğu tartışmasını canlı tutar.",
+    "belirsizlik_ve_sinir": "\"İlk onam\" nitelemesi tartışmalıdır: sözleşme, bugünkü anlamda aydınlatılmış onamdan çok riskin bildirimi ve parasal teşvik karşılığı katılım sözleşmesidir. Ödemenin gönüllülüğü nasıl etkilediği kaynaklarda tartışmalıdır. Kübalı hekim Carlos J. Finlay'in sivrisinek hipotezini komisyondan önce ortaya atmış olması, keşfin kime ait olduğu tartışmasını canlı tutar.",
     "kaynaklar": [
       {
         "tur": "Birincil Arşiv",
         "referans": "Informed consent agreement between Antonio Benigno and Walter Reed, 26 Kasım 1900. Philip S. Hench Walter Reed Yellow Fever Collection (MS-1), Claude Moore Health Sciences Library, University of Virginia; Kutu 70, Klasör 3, 07003001 (İngilizce çevirisi: 07004001)",
-        "kanit_notu": "Sözleşmenin yaş sınırı, sınırlı sorumluluk ve ödeme hükümleri içerdiğini arşiv kaydıyla belgeler.",
+        "kanit_notu": "Sözleşmenin yaş sınırı, hastalık riski ve ödeme hükümleri içerdiğini arşiv kaydıyla belgeler.",
         "url": "https://archives.lib.virginia.edu/repositories/uva-hs/archival_objects/informed_consent_agreement_between_antonio_benigno",
         "url_etiketi": "Virginia Üniv. Arşivi (07003001)"
       },
@@ -699,7 +699,7 @@
       {
         "tur": "Hakemli Makale",
         "referans": "Sara Lowes & Eduardo Montero, 'The Legacy of Colonial Medicine in Central Africa', American Economic Review, 111(4), 2021, 1284-1314",
-        "kanit_notu": "Fransız Ekvator Afrikası ve Kamerun'daki sömürge Lomidine kampanyalarının coğrafi yayılımını (1921–1956) ve sonraki kuşaklarda yarattığı tıbbi güvensizliği ekonometrik veriyle kanıtlar (s. 1284–1314).",
+        "kanit_notu": "Fransız Ekvator Afrikası ve Kamerun'daki sömürge Lomidine kampanyalarının coğrafi yayılımını (1921–1956) ve sonraki kuşaklarda yarattığı tıbbi güvensizliği ekonometrik veriyle gösterir (s. 1284–1314).",
         "url": "https://doi.org/10.1257/aer.20180284",
         "url_etiketi": "DOI"
       },
@@ -831,8 +831,8 @@
       "k4": true,
       "k5": true
     },
-    "sensitivity": "medium",
-    "boardApproval": null,
+    "sensitivity": "high",
+    "boardApproval": "2026-12-18 (Editöryal Kurul İncelemesi)",
     "pairMechanism": null
   },
   {
@@ -1053,7 +1053,7 @@
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "Buck v. Bell, 274 U.S. 200 (1927); Swedish Government Commission Report on Sterilizations (SOU 2000:20)",
-        "kanit_notu": "ABD 1927 Buck v. Bell kararını ve İsveç resmî komisyonunun zorla kısırlaştırma bilançosunu birincil hukuk metinleriyle kanıtlar.",
+        "kanit_notu": "ABD 1927 Buck v. Bell kararını ve İsveç resmî komisyonunun zorla kısırlaştırma bilançosunu birincil hukuk metinleriyle belgeler.",
         "url": "https://supreme.justia.com/cases/federal/us/274/200/",
         "url_etiketi": "ABD Yüksek Mahkeme"
       },
@@ -1302,7 +1302,7 @@
     "eksenler": [
       "Kamu Sağlığı Yönetişimi ve Şeffaflık"
     ],
-    "ozet": "31 Mayıs 1933 tarihli 2252 Sayılı Kanun ile İstanbul Darülfünunu ilga edilerek yerine İstanbul Üniversitesi kuruldu ve tıp eğitimi ile bilimsel araştırma yapısı köklü biçimde yeniden düzenlendi. Reform kapsamında Nazi Almanyası'ndaki 1933 temizlik yasaları nedeniyle ülkelerini terk etmek zorunda kalan Philipp Schwartz, Erich Frank, Julius Hirsch, Rudolf Nissen, Hugo Braun ve Siegfried Oberndorfer gibi göçmen tıp insanları İstanbul Tıp Fakültesi ile Ankara'daki Hıfzıssıhha kurumlarında klinik, patoloji, mikrobiyoloji ve halk sağlığı enstitülerinin inşasında belirleyici rol oynadı. Aynı süreçte yerli öğretim üyelerinin önemli bir bölümünün kadro dışı bırakılması, kurumların devlet merkezî planlamasına bağlanması ve akademik özerklik tartışmaları reformun çift yönlü mirasını oluşturdu.",
+    "ozet": "1933 Üniversite Reformu (31 Mayıs 1933 tarihli 2252 Sayılı Kanun), mevcut İstanbul Darülfünunu kadrosunun büyük bölümünü tasfiye edip yerine Nazi rejiminden kaçan bilim insanlarını davet ederek Türkiye'de tıp bilgisi ve eğitimi üzerindeki kurumsal iktidarı devlet merkezî planlamasıyla yeniden kurdu. Reform kapsamında Nazi Almanyası'ndaki 1933 temizlik yasaları nedeniyle ülkelerini terk etmek zorunda kalan Philipp Schwartz, Erich Frank, Julius Hirsch, Rudolf Nissen, Hugo Braun ve Siegfried Oberndorfer gibi göçmen tıp insanları İstanbul Tıp Fakültesi ile Ankara'daki Hıfzıssıhha kurumlarında klinik, patoloji, mikrobiyoloji ve halk sağlığı enstitülerinin inşasında belirleyici rol oynadı. Aynı süreçte yerli öğretim üyelerinin önemli bir bölümünün kadro dışı bırakılması, kurumların devlet merkezî planlamasına bağlanması ve akademik özerklik tartışmaları reformun çift yönlü mirasını oluşturdu.",
     "iktidar_faili_ve_mekanizma": "Yükseköğretim ve tıp eğitiminin 2252 Sayılı Kanun aracılığıyla merkezî devlet planlamasıyla yeniden yapılandırılması; kadro tasfiyesi yetkisi ile akademik özerklik gerilimi.",
     "silinen_isimler": [
       "1933'te Nazi Almanyası'ndan sürgün edilip yeni bir akademik yuva bulan göçmen tıp araştırmacıları ve asistanları",
@@ -1378,7 +1378,7 @@
     "belirsizlik_ve_sinir": "Vipeholm çalışması diyet şekerinin diş çürüğüne etkisini bilimsel olarak kanıtlamış olsa da modern biyoetik, bilimsel bilginin rızasız ve zarar verici kurumsal deneylerle üretilmesini kesin biçimde mahkûm eder. Lobotomi oranları ülkelere ve hastane türlerine göre değişir.",
     "kaynaklar": [
       {
-        "tur": "Popüler Bilim / Araştırmacı Gazetecilik",
+        "tur": "Akademik Kitap",
         "referans": "Mical Raz, The Lobotomy Letters: The Making of American Psychosurgery (University of Rochester Press, 2013); Jack El-Hai, The Lobotomist (Wiley, 2005)",
         "kanit_notu": "Walter Freeman'ın buz kıracağı lobotomileri ile Rosemary Kennedy vakasındaki rıza dışı müdahale sürecini mektuplar üzerinden belgeler.",
         "url": "https://doi.org/10.1515/9781580467940",
@@ -1452,8 +1452,8 @@
         "tur": "Akademik Kitap",
         "referans": "Sheldon H. Harris, Factories of Death: Japanese Biological Warfare, 1932-1945, and the American Cover-Up (Routledge, 1994 / 2002)",
         "kanit_notu": "Harbin/Pingfang Birim 731 biyolojik silah ve dondurma deneylerini ve veriler karşılığı verilen ABD dokunulmazlık anlaşmasını belgeler.",
-        "url": "https://search.worldcat.org/search?q=Sheldon+Harris+Factories+of+Death",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://doi.org/10.4324/9780203435366",
+        "url_etiketi": "DOI"
       }
     ],
     "inclusion": {
@@ -1647,7 +1647,7 @@
       "Ataerkillik ve Kadın Bedeni",
       "Ar-Ge, Fikri Mülkiyet ve Küresel Erişim"
     ],
-    "ozet": "Baltimore'daki Johns Hopkins Hastanesi'nde rahim ağzı kanseri tedavisi gören Siyah hasta Henrietta Lacks'ten Şubat 1951'de bilgi ve rızası olmaksızın alınan doku örneği, laboratuvarda ölümsüzleşen ilk insan hücre dizisi (HeLa) oldu. Yıllar boyunca milyonlarca dolara ulaşan ticari kullanımın aksine Lacks ailesi 1970'lere dek bilgilendirilmedi. Mart 2013'te HeLa genomunun ailenin onayı olmadan yayımlanmasının ardından birkaç ay süren görüşmeler sonucu NIH–Lacks Genom Erişim Anlaşması imzalandı (Hudson & Collins, Nature 2013); Lacks mirası Ağustos 2023'te Thermo Fisher Scientific, Şubat 2026'da Novartis ve Mart 2026'da Viatris ile koşulları gizli tutulan anlaşmalarla uzlaştı; Aralık 2026 itibarıyla Ultragenyx'e karşı dava (1:23-cv-02171, D. Md.) delil ibrazı aşamasında sürüyor.",
+    "ozet": "Baltimore'daki Johns Hopkins Hastanesi'nde rahim ağzı kanseri tedavisi gören Siyah hasta Henrietta Lacks'ten Şubat 1951'de bilgi ve rızası olmaksızın alınan doku örneği, laboratuvarda ölümsüzleşen ilk insan hücre dizisi (HeLa) oldu. Yıllar boyunca milyonlarca dolara ulaşan ticari kullanımın aksine Lacks ailesi 1970'lere dek bilgilendirilmedi. Mart 2013'te HeLa genomunun ailenin onayı olmadan yayımlanmasının ardından birkaç ay süren görüşmeler sonucu NIH–Lacks Genom Erişim Anlaşması imzalandı (Hudson & Collins, Nature 2013); Lacks mirası Ağustos 2023'te Thermo Fisher Scientific, Şubat 2026'da Novartis ve Mart 2026'da Viatris ile koşulları gizli tutulan anlaşmalarla uzlaştı; Aralık 2026 itibarıyla Ultragenyx'e karşı dava (1:23-cv-02171, D. Md.) sürmektedir; mahkeme davalının davanın reddi taleplerini kabul etmemiştir.",
     "iktidar_faili_ve_mekanizma": "Irksal olarak ayrılmış yardım koğuşlarında artık klinik dokular üzerinde tek taraflı tasarruf yetkisi; hastanın ve ailesinin bilgisi dışında biyolojik materyalin küresel ticarileştirilmesi.",
     "silinen_isimler": [
       "Henrietta Lacks",
@@ -1793,7 +1793,7 @@
       {
         "tur": "Hakemli Makale",
         "referans": "Arthur L. Herbst, Howard Ulfelder & David C. Poskanzer, 'Adenocarcinoma of the vagina', New England Journal of Medicine, 284, 1971, 878–881",
-        "kanit_notu": "DES'e rahim içi maruziyet ile genç kızlarda nadir görülen berrak hücreli adenokarsinom arasındaki nedensel bağı kanıtlar.",
+        "kanit_notu": "DES'e rahim içi maruziyet ile genç kızlarda nadir görülen berrak hücreli adenokarsinom arasındaki nedensel bağı inceler.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/5549830/",
         "url_etiketi": "PubMed (Herbst 1971)"
       },
@@ -1929,13 +1929,13 @@
       {
         "tur": "Hakemli Makale",
         "referans": "Henry K. Beecher, 'Ethics and Clinical Research', New England Journal of Medicine, 274(24), 1966, 1354-1360",
-        "kanit_notu": "Henry Beecher'ın 1966'da NEJM'de rızasız 22 akademik çalışmayı (Willowbrook dahil) ifşa ederek etik kurul zorunluluğunu tetiklemesini kanıtlar.",
+        "kanit_notu": "Henry Beecher'ın 1966'da NEJM'de rızasız 22 akademik çalışmayı (Willowbrook dahil) ifşa ederek etik kurul zorunluluğunu tetiklemesini belgeler.",
         "url": "https://doi.org/10.1056/nejm196606162742405",
         "url_etiketi": "DOI (NEJM 1966)"
       },
       {
         "tur": "Akademik Kitap",
-        "referans": "David J. Rothman & Sheila M. Rothman, The Willowbrook Wars (Harper & Row, 1984)",
+        "referans": "David J. Rothman & Sheila M. Rothman, The Willowbrook Wars (Harper & Row, 1984; Routledge yeniden basım, 2017)",
         "kanit_notu": "Willowbrook Devlet Okulu'ndaki kurumsal ihmal, aile davaları ve engelli hakları hareketinin doğuşunu arşivler.",
         "url": "https://doi.org/10.4324/9781315135441",
         "url_etiketi": "DOI"
@@ -2174,7 +2174,7 @@
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "Matter of Hyman v. Jewish Chronic Disease Hospital, 15 N.Y.2d 317 (N.Y. Ct. App. 1965); Board of Regents of the State of New York Discipline Record (1966)",
-        "kanit_notu": "New York Temyiz Mahkemesi'nin 1965 Hyman kararını ve Chester Southam'a verilen 1966 mesleki disiplin cezasını kanıtlar.",
+        "kanit_notu": "New York Temyiz Mahkemesi'nin 1965 Hyman kararını ve Chester Southam'a verilen 1966 mesleki disiplin cezasını belgeler.",
         "url": "https://law.justia.com/cases/new-york/court-of-appeals/1965/15-n-y-2d-317-0.html",
         "url_etiketi": "NY Temyiz Kararı"
       },
@@ -2374,10 +2374,10 @@
       },
       {
         "tur": "Resmî Komisyon Raporu",
-        "referans": "Defensoría del Pueblo (Perú), La aplicación de la anticoncepción quirúrgica y los derechos reproductivos; IACHR, María Mamérita Mestanza Chávez v. Peru (Case 12.191, 2003)",
+        "referans": "Defensoría del Pueblo (Perú), La aplicación de la anticoncepción quirúrgica y los derechos reproductivos; IACHR, María Mamérita Mestanza Chávez v. Peru, Petition 12.191, Report No. 71/03 (Friendly Settlement, 22 October 2003), OEA/Ser.L/V/II.118 Doc. 70 rev. 2, p. 668",
         "kanit_notu": "1996–2001 Peru aile planlaması programındaki yaklaşık 272.000 tüp ligasyonu kaydına ve binlerce kadının bildirdiği baskı/rızasızlık vakalarına dair Ombudsman (Defensoría del Pueblo) ve IACHR dosyalarını sunar.",
-        "url": "https://www.oas.org/en/iachr/",
-        "url_etiketi": "IACHR Kaydı"
+        "url": "https://hrlibrary.umn.edu/cases/71-03.html",
+        "url_etiketi": "IACHR Rapor 71/03 (UMN)"
       },
       {
         "tur": "Hakemli Makale",
@@ -2503,7 +2503,7 @@
       },
       {
         "tur": "Resmî Komisyon Raporu",
-        "referans": "TBMM, Kocaeli'nin Gebze İlçesinin Dilovası Beldesindeki sanayi atıklarının çevre ve insan sağlığı üzerindeki olumsuz etkilerinin araştırılması amacıyla kurulan Meclis Araştırması Komisyonu Raporu (22. Dönem; esas no. 10/254 ve 10/258; Sıra Sayısı: 1273, 3 Kasım 2006)",
+        "referans": "TBMM, Kocaeli'nin Gebze İlçesinin Dilovası Beldesindeki sanayi atıklarının çevre ve insan sağlığı üzerindeki olumsuz etkilerinin araştırılması amacıyla kurulan Meclis Araştırması Komisyonu Raporu (22. Dönem; esas no. 10/254 ve 10/258; Sıra Sayısı: 1273, 2006)",
         "kanit_notu": "Meclisin Dilovası'nda sanayi kirliliğinin sağlık etkilerine ilişkin resmî bulgularını ve önerilerini içerir.",
         "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=Dilovas%C4%B1+Ara%C5%9Ft%C4%B1rma+Komisyonu",
         "url_etiketi": "TBMM Arşivi'nde Ara"
@@ -2525,7 +2525,7 @@
       {
         "tur": "Hakemli Makale",
         "referans": "Selma Metintaş, Güntülü Ak & Muzaffer Metintaş, 'Potential years of life and productivity loss due to malignant mesothelioma in Turkey', Arch Environ Occup Health, 75(8), 2020, 464–470 (PMID: 32282287)",
-        "kanit_notu": "Türkiye'de çevresel ve mesleki asbest maruziyetine bağlı mezotelyoma yükünü epidemiyolojik veriyle kanıtlar (PMID: 32282287).",
+        "kanit_notu": "Türkiye'de çevresel ve mesleki asbest maruziyetine bağlı mezotelyoma yükünü epidemiyolojik veriyle inceler (PMID: 32282287).",
         "url": "https://pubmed.ncbi.nlm.nih.gov/32282287/",
         "url_etiketi": "PubMed"
       },
@@ -2580,7 +2580,7 @@
       "Ataerkillik ve Kadın Bedeni",
       "Onamsız Müdahale ve İktidar"
     ],
-    "ozet": "27 Mayıs 1983 tarihli 2827 sayılı Nüfus Planlaması Hakkında Kanun, gebeliğin ilk 10 haftasına kadar istemli tahliyeye yasal çerçeve getirerek önceki yasak dönemine kıyasla erişimi genişletti. Ancak Kanun'un 6. maddesi, gebe kadının evli olması hâlinde kendi rızasına ek olarak eşinin de rızasını zorunlu koştu. Hakemli saha araştırmaları (O'Neil, 2017; MacFarlane vd., 2017), yasal sürenin içinde olmasına rağmen kamu hastanelerinde hizmet sunumunun fiilen daraldığını ve eş rızası şartının yetişkin kadınların tıbbi özerkliği açısından erişim engeli doğurduğunu belgeledi.",
+    "ozet": "24 Mayıs 1983'te kabul edilip 27 Mayıs 1983'te Resmî Gazete'de yayımlanan 2827 sayılı Nüfus Planlaması Hakkında Kanun, gebeliğin ilk 10 haftasına kadar istemli tahliyeye yasal çerçeve getirerek önceki yasak dönemine kıyasla erişimi genişletti. Ancak Kanun'un 6. maddesi, evli kişilerde gebeliğin sonlandırılması ve sterilizasyon için kişinin kendi rızasına ek olarak eşin rızasını da şart koştu; bu hüküm uygulamada en çok gebeliğin sonlandırılmasını isteyen evli kadınları etkiledi. O'Neil (2017) devlet hastanelerinin yalnızca küçük bir bölümünün bu hizmeti sunduğunu, MacFarlane vd. (2017) kadınların hastane ve hekim düzeyinde karşılaştığı engelleri belgeledi; CEDAW Komitesi 2016'da eş izni şartını ayrımcı mevzuat arasında saydı.",
     "iktidar_faili_ve_mekanizma": "Kadının kendi bedeni üzerindeki tıbbi karar yetkisini evlilik bağı üzerinden eş onayına bağlayan yasal hüküm ile kamu sağlık tesislerindeki kurumsal hizmet kısıtları.",
     "silinen_isimler": [
       "Yasal 10 haftalık başvuru hakkına sahip olduğu hâlde eş onayı prosedürü nedeniyle sağlık hizmetine erişimi engellenen evli kadınların klinik kayıt dışı kalan deneyimleri",
@@ -2595,14 +2595,14 @@
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "2827 Sayılı Nüfus Planlaması Hakkında Kanun (Kabul: 24.05.1983, RG 27.05.1983, Sayı: 18059, Md. 5–6)",
-        "kanit_notu": "Gebeliğin ilk 10 haftası içindeki müdahale koşullarını ve 6. maddede yer alan evli kadınlar için eş rızası zorunluluğunu doğrudan mevzuat metniyle doğrular.",
+        "kanit_notu": "Gebeliğin ilk 10 haftası içindeki müdahale koşullarını ve 6. maddede yer alan evli kişilerde sterilizasyon ile rahim tahliyesi için eş rızası zorunluluğunu doğrudan mevzuat metniyle doğrular.",
         "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2827&MevzuatTur=1&MevzuatTertip=5",
         "url_etiketi": "Mevzuat (2827 s. Kanun)"
       },
       {
         "tur": "Uluslararası Kurum Raporu",
-        "referans": "UN Committee on the Elimination of Discrimination against Women (CEDAW), Concluding observations on Turkey, CEDAW/C/TUR/CO/7 (25 Temmuz 2016)",
-        "kanit_notu": "Evli kadınlar için eş rızası zorunluluğunun ve kamu hastanelerindeki hizmet kısıtlarının kaldırılmasına yönelik uluslararası insan hakları denetim bulgusunu sunar.",
+        "referans": "UN Committee on the Elimination of Discrimination against Women (CEDAW), Concluding observations on Turkey, CEDAW/C/TUR/CO/7 (25 Temmuz 2016), paras. 18(b), 19(b), 47(b), 48(b)",
+        "kanit_notu": "Evli kadınlar için eş izni şartını endişe konusu sayan (18(b)) ve kararın yalnızca gebe kadına bırakılması ile 10. haftaya kadar ek koşulsuz erişim tavsiyesi veren (19(b), 47(b), 48(b)) uluslararası denetim bulgusunu sunar.",
         "url": "https://docs.un.org/en/CEDAW/C/TUR/CO/7",
         "url_etiketi": "UN Docs (CEDAW/C/TUR/CO/7)"
       },
@@ -2663,7 +2663,7 @@
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "WTO, Declaration on the TRIPS Agreement and Public Health (Doha Declaration, WT/MIN(01)/DEC/2, 2001); Treatment Action Campaign (TAC) & FDA Parallel Track Archives",
-        "kanit_notu": "2001 DTÖ Doha Bildirgesi'ni ve Güney Afrika TAC'nin uygun fiyatlı antiretrovirallere erişim zaferini birincil belgelerle kanıtlar.",
+        "kanit_notu": "2001 DTÖ Doha Bildirgesi'ni ve Güney Afrika TAC'nin uygun fiyatlı antiretrovirallere erişim zaferini birincil belgelerle belgeler.",
         "url": "https://www.wto.org/english/thewto_e/minist_e/min01_e/mindecl_trips_e.htm",
         "url_etiketi": "DTÖ Doha Metni"
       },
@@ -2785,7 +2785,7 @@
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "Havasupai Tribe v. Arizona Board of Regents, 220 Ariz. 214, 204 P.3d 1063 (Ariz. Ct. App. 2008); Settlement Agreement between Havasupai Tribe & Arizona Board of Regents (20 Nisan 2010)",
-        "kanit_notu": "Arizona Temyiz Mahkemesi kararını (2008) ve kan örneklerinin iadesini sağlayan 20 Nisan 2010 uzlaşma anlaşmasını kanıtlar.",
+        "kanit_notu": "Arizona Temyiz Mahkemesi kararını (2008) ve kan örneklerinin iadesini sağlayan 20 Nisan 2010 uzlaşma anlaşmasını belgeler.",
         "url": "https://law.justia.com/cases/arizona/court-of-appeals-division-one/2008/1cacv070454.html",
         "url_etiketi": "Arizona Temyiz Kararı"
       },
@@ -2895,7 +2895,7 @@
       "Direnç ve Biyoetik Mücadeleler",
       "Kamu Sağlığı Yönetişimi ve Şeffaflık"
     ],
-    "ozet": "1996–1999 yılları arasında Türk Tabipleri Birliği (TTB), Türkiye İnsan Hakları Vakfı (TİHV), Adli Tıp Uzmanları Derneği ve İnsan Hakları İçin Hekimler (PHR) uzmanlarının dahil olduğu uluslararası çalışma grubu tarafından hazırlanan İstanbul Protokolü (BM OHCHR Serisi No. 8), işkence ve kötü muamelenin tıbbi ve psikolojik olarak etkin biçimde belgelenmesi için ilk küresel kılavuzu oluşturdu. 4 Aralık 2000 tarihli BM Genel Kurulu 55/89 sayılı Kararı ile uluslararası ilkelere bağlanan belge, 2022'de genişletilmiş güncel sürümüyle (HR/P/PT/8/Rev.2) yenilendi.",
+    "ozet": "1996–1999 yılları arasında Türk Tabipleri Birliği (TTB), Türkiye İnsan Hakları Vakfı (TİHV), Adli Tıp Uzmanları Derneği ve İnsan Hakları İçin Hekimler (PHR) uzmanlarının dahil olduğu uluslararası çalışma grubu tarafından hazırlanan İstanbul Protokolü (BM OHCHR Serisi No. 8), işkence ve kötü muamelenin tıbbi ve psikolojik olarak etkin biçimde belgelenmesi için ilk küresel kılavuzu oluşturdu. 4 Aralık 2000 tarihli BM Genel Kurulu A/RES/55/89 sayılı kararla ekinde yayımlanıp devletlere tavsiye edilen bu ilkeler, hukuken bağlayıcı olmamakla birlikte 2022'de genişletilmiş Rev.2 sürümüyle (HR/P/PT/8/Rev.2) küresel başvuru standardı hâline geldi.",
     "iktidar_faili_ve_mekanizma": "Gözaltı ve kapatılma mekânlarında gerçeği görünmez kılan eksik/formalite muayenelere ve hekimler üzerindeki idari/adli baskılara karşı bağımsız klinik belgeleme normunun inşa edilmesi.",
     "silinen_isimler": [
       "Bağımsız ve gizli muayene ortamı sağlanmadığı için bulguları resmî tutanaklara eksiksiz yansımayan gözaltı ve kötü muamele mağdurları",
@@ -2903,7 +2903,7 @@
     ],
     "arastirma_notu_adsizlik": "Protokolün oluşturulma süreci 1999 Lancet bildirisi, 2000 BM Genel Kurulu Kararı (A/RES/55/89) ve 2022 revizyon yayınları üzerinden bütünüyle kamuya açık tıp ve BM belgeleriyle izlenebilir.",
     "direnis_ve_karsi_bellek": "Türkiye'den ve dünyadan 75'i aşkın tıp, hukuk ve insan hakları uzmanının ortaklaşa geliştirdiği klinik belgeleme metodolojisi ve 2022 OHCHR Rev.2 güncellemesi.",
-    "bugunku_izi": "Dünya genelinde adli tıp uzmanları, birinci basamak hekimleri, ruh sağlığı çalışanları ve mahkemeler için işkence iddialarının incelenmesinde geçerli temel referans standardı; hekimin bağımsız ve baskıdan uzak muayene hakkının güvencesi.",
+    "bugunku_izi": "Dünya genelinde adli tıp uzmanları, birinci basamak hekimleri, ruh sağlığı çalışanları ve mahkemeler için işkence iddialarının incelenmesinde geçerli temel referans standardı; hekimin bağımsız ve baskıdan uzak muayene yapabilmesi için temel uluslararası referans.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "İstanbul Protokolü tıbbi ve adli belgeleme alanında küresel referans standart kabul edilmekle birlikte, ulusal düzeydeki fiilî etkisi yargı makamlarının bağımsızlığına ve hekimlerin güvenli, denetimsiz muayene yapabilme koşullarına bağlıdır (Uçpınar & Baykal, 2006).",
     "kaynaklar": [
@@ -2917,7 +2917,7 @@
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "United Nations General Assembly, Resolution 55/89: Principles on the Effective Investigation and Documentation of Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment (A/RES/55/89, 4 December 2000)",
-        "kanit_notu": "İstanbul Protokolü ilkelerinin Birleşmiş Milletler Genel Kurulu tarafından kabul edilen resmî karar metnidir.",
+        "kanit_notu": "İstanbul Protokolü ilkelerini ekinde yayımlayarak devletlere tavsiye eden Birleşmiş Milletler Genel Kurulu karar metnidir.",
         "url": "https://docs.un.org/en/A/RES/55/89",
         "url_etiketi": "UN Docs (A/RES/55/89)"
       },
@@ -3057,7 +3057,7 @@
       {
         "tur": "Hakemli Makale",
         "referans": "E. E. Petersen et al., 'Racial/Ethnic Disparities in Pregnancy-Related Deaths — United States, 2007–2016', CDC MMWR, 68(35), 2019, 762-765",
-        "kanit_notu": "ABD 2007–2016 verilerinde Siyah ve Yerli kadınların anne ölüm oranlarının beyaz kadınlara kıyasla 2–3 kat yüksek olduğunu kanıtlar.",
+        "kanit_notu": "ABD 2007–2016 verilerinde Siyah ve Yerli kadınların anne ölüm oranlarının beyaz kadınlara kıyasla 2–3 kat yüksek olduğunu gösterir.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31487273/",
         "url_etiketi": "PubMed (CDC MMWR)"
       },
@@ -3109,12 +3109,12 @@
     "direnis_ve_karsi_bellek": "1993 NIH Yasası ve 2022 ABD FDORA (Klinik Araştırma Çeşitlilik Planları) düzenlemesi; akademik derneklerin 2021'de eGFR'den, 2023'te spirometreden ırk katsayısını kaldırması; NIH 'All of Us' gibi kapsayıcı biyobanka girişimleri.",
     "bugunku_izi": "Kadınların ve farklı genetik nüfusların klinik araştırmalarda güvenli ve eşit biçimde temsil edilmesi gerektiğini gösteren bilimsel temel oluşturur.",
     "kanit_seviyesi": "Hakemli Güncel Bilimsel Makale",
-    "belirsizlik_ve_sinir": "Tüm cihaz hataları kasıtlı değil, tarihsel örneklem yanlılığından kaynaklanmıştır. 2022 ABD FDORA yasası çeşitlilik eylem planı çerçevesini kurmuş olsa da, Haziran 2024 FDA taslak kılavuzu 2025 politika değişikliklerinin ardından kurum sayfasından kaldırılmış ve Aralık 2026 itibarıyla bağlayıcı 180 günlük yürürlük takvimini başlatan nihai kılavuz yayımlanmamıştır; buna karşın büyük araştırma sponsorları gönüllü temsil planlamasını sürdürmektedir.",
+    "belirsizlik_ve_sinir": "2022 FDORA yasası çeşitlilik eylem planı yükümlülüğünü getirdi; ancak yükümlülük, nihai kılavuzun yayımlanmasından 180 gün sonra başlayan çalışmalar için yürürlüğe girecektir. Haziran 2024 taslak kılavuzu Ocak 2025'te FDA sitesinden kaldırılmış, 11 Şubat 2025'te mahkeme kararıyla geri yüklenmiştir; Aralık 2026 itibarıyla nihai kılavuz yayımlanmış değildir. FDA, yürürlük öncesinde de bazı çalışmalar için gönüllü çeşitlilik planları aldığını Kongre'ye raporlamıştır.",
     "kaynaklar": [
       {
         "tur": "Hakemli Makale",
         "referans": "I. Zucker & B. J. Prendergast, 'Sex differences in pharmacokinetics predict adverse drug reactions in women', Biology of Sex Differences, 11(32), 2020",
-        "kanit_notu": "Zolpidem başta olmak üzere kadınlarda yüksek advers ilaç reaksiyonu oranlarını ve 70 kg erkek normunun farmakokinetik bedelini kanıtlar.",
+        "kanit_notu": "Zolpidem başta olmak üzere kadınlarda yüksek advers ilaç reaksiyonu oranlarını ve 70 kg erkek normunun farmakokinetik bedelini gösterir.",
         "url": "https://doi.org/10.1186/s13293-020-00308-5",
         "url_etiketi": "DOI"
       },
@@ -3184,7 +3184,7 @@
       {
         "tur": "Hakemli Makale",
         "referans": "M. W. Sjoding et al., 'Racial Bias in Pulse Oximetry Measurement', New England Journal of Medicine (NEJM), 383, 2020, 2477-2478",
-        "kanit_notu": "Koyu ten pigmentine sahip hastalarda nabız oksimetrelerinin gizli hipoksemiyi ~3 kat daha sık kaçırdığını klinik veriyle kanıtlar.",
+        "kanit_notu": "Koyu ten pigmentine sahip hastalarda nabız oksimetrelerinin gizli hipoksemiyi ~3 kat daha sık kaçırdığını klinik veriyle gösterir.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/33326721/",
         "url_etiketi": "PubMed (NEJM)"
       },
@@ -3325,7 +3325,7 @@
       {
         "tur": "Hakemli Makale",
         "referans": "B. Pedrique et al., 'The drug and vaccine landscape for neglected diseases (2000-11): a systematic assessment', The Lancet Global Health, 1(6), 2013, e371-e379",
-        "kanit_notu": "2000–2011 arası onaylanan 850 yeni ilaç/aşının yalnızca %4'ünün ihmal edilen hastalıklara yönelik olduğunu sistematik incelemeyle kanıtlar.",
+        "kanit_notu": "2000–2011 arası onaylanan 850 yeni ilaç/aşının yalnızca %4'ünün ihmal edilen hastalıklara yönelik olduğunu sistematik incelemeyle gösterir.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25104602/",
         "url_etiketi": "PubMed"
       },
@@ -3392,12 +3392,12 @@
     "direnis_ve_karsi_bellek": "Uluslararası nadir hastalık hasta örgütlerinin yenidoğan taramalarının yaygınlaştırılması, kamu fonlu keşiflere 'erişilebilir fiyat' şartı eklenmesi, fiyat şeffaflığı ve ülkeler arası ortak satın alma (joint procurement) mekanizmaları için yürüttüğü savunuculuk.",
     "bugunku_izi": "Yüksek riskli biyomedikal inovasyonu finanse etme zorunluluğu ile orta gelirli ülkelerin (Türkiye dahil) kamu sağlık bütçelerinin sürdürülebilirliği arasında şeffaf, kamusal çıkarı gözeten yeni fiyatlama ve erişim sözleşmeleri kurmak.",
     "kanit_seviyesi": "Hakemli Güncel Bilimsel Makale",
-    "belirsizlik_ve_sinir": "Yetim ilaç geliştirme süreçlerinde klinik başarısızlık riski ve geç aşama geliştirme maliyetleri gerçektir; bu nedenle buradaki eleştiri inovasyonun kendisine değil, kamu/vakıf destekli temel araştırmaların münhasırlık döneminde şeffaf olmayan yüksek fiyatlamaya dönüşmesine ve kamu bütçeleri üzerindeki erişim baskısına yöneliktir. AB'nin 141/2000 sayılı yetim ilaç tüzüğü, 3 Aralık 2026'da AB Resmî Gazetesi'nde yayımlanan ve 23 Aralık 2026'da yürürlüğe giren ilaç mevzuatı paketiyle (Tüzük (AB) 2026/2648 ve Direktif (AB) 2026/2649) yürürlükten kaldırılmaktadır; yeni kurallar iki yıllık geçiş süresinin ardından uygulanacaktır.",
+    "belirsizlik_ve_sinir": "Yetim ilaç geliştirme süreçlerinde klinik başarısızlık riski ve geç aşama geliştirme maliyetleri gerçektir; bu nedenle buradaki eleştiri inovasyonun kendisine değil, kamu/vakıf destekli temel araştırmaların münhasırlık döneminde şeffaf olmayan yüksek fiyatlamaya dönüşmesine ve kamu bütçeleri üzerindeki erişim baskısına yöneliktir. AB'nin 141/2000 sayılı yetim ilaç tüzüğü, 3 Aralık 2026'da AB Resmî Gazetesi'nde yayımlanan ve 23 Aralık 2026'da yürürlüğe giren ilaç mevzuatı paketiyle (Tüzük (AB) 2026/2648 ve Direktif (AB) 2026/2649) 2026/2648 sayılı Tüzük ile yürürlükten kaldırılmış olup yeni AB rejimi büyük ölçüde 24 Aralık 2028'den itibaren uygulanacaktır.",
     "kaynaklar": [
       {
         "tur": "Hakemli Makale",
         "referans": "F. Farooq et al., 'Comparison of US Federal and Foundation Funding of Research for Sickle Cell Disease and Cystic Fibrosis', JAMA Network Open, 3(3), 2020, e201737",
-        "kanit_notu": "Kistik fibrozis ile orak hücre anemisi arasındaki federal ve vakıf Ar-Ge fonu uçurumunu 2020 karşılaştırmalı verisiyle kanıtlar.",
+        "kanit_notu": "Kistik fibrozis ile orak hücre anemisi arasındaki federal ve vakıf Ar-Ge fonu uçurumunu 2020 karşılaştırmalı verisiyle gösterir.",
         "url": "https://doi.org/10.1001/jamanetworkopen.2020.1737",
         "url_etiketi": "DOI"
       },
