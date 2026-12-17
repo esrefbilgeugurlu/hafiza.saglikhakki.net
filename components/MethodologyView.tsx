@@ -7,9 +7,11 @@ import {
   ArrowUpRight,
   BookMarked,
   BookOpen,
+  Download,
   ExternalLink,
   FileText,
   Search,
+  ShieldCheck,
 } from "lucide-react";
 import type {
   BirincilBelgeKaydi,
@@ -206,6 +208,128 @@ export function MethodologyView({
           </ul>
         </div>
       </section>
+
+      {/* Living Persons & Personality Rights Policy + Open Data Downloads */}
+      <div className="grid gap-5 lg:grid-cols-2">
+        <section className="rounded-md border border-[var(--border)] bg-[var(--surface)] p-6 space-y-3">
+          <div className="flex items-center gap-2">
+            <ShieldCheck className="h-5 w-5 text-[var(--burgundy)]" aria-hidden="true" />
+            <h2 className="font-serif-display text-xl font-semibold text-[var(--ink)]">
+              {locale === "tr"
+                ? "Yaşayan Kişiler ve Kişilik Hakları Politikası"
+                : "Living Persons & Personality Rights Policy"}
+            </h2>
+          </div>
+          <p className="text-xs leading-relaxed text-[var(--ink)]/90 sm:text-sm">
+            {locale === "tr"
+              ? "Arşivde yaşayan kişilere ilişkin tüm aktarımlar yalnızca kesinleşmiş yargı kararlarına, resmî komisyon/kurum raporlarına veya ilgili kişinin kendi kamusal açıklamalarına dayanır. Devam eden yargılama veya soruşturmalarda sonuç öngörülmez; son durum yalnızca kesin tarihiyle aktarılır."
+              : "All references to living persons rely strictly on final court judgments, official commission/institutional reports, or the person's own public statements. Ongoing proceedings are never prejudged; only their latest verified procedural status and date are recorded."}
+          </p>
+          <ul className="space-y-1.5 text-xs leading-relaxed text-[var(--ink-muted)]">
+            {(locale === "tr"
+              ? [
+                  "• Kişileri suçlayan veya damgalayan dil yerine kurumsal sorumluluk, mevzuat ve yapısal mekanizma dili kullanılır.",
+                  "• Yüksek hassasiyet sınıfındaki dosyalarda kişisel fotoğraf yerine editoryal plaka ve kurul onayı (E-b) uygulanır.",
+                  "• Maddi hata, güncellenen yargı kararı veya kişilik hakkı başvuruları için bilgi@saglikhakki.net üzerinden hızlı düzeltme ve değerlendirme sağlanır.",
+                ]
+              : [
+                  "• Institutional, statutory, and structural framing is prioritized over personalized blame.",
+                  "• High-sensitivity dossiers substitute editorial plates for personal photographs and require pre-publication review (R-b).",
+                  "• Factual corrections, updated judicial outcomes, or personality-rights requests are reviewed promptly via bilgi@saglikhakki.net.",
+                ]
+            ).map((line) => (
+              <li key={line}>{line}</li>
+            ))}
+          </ul>
+        </section>
+
+        <section
+          id="acik-veri"
+          className="rounded-md border border-[var(--border)] bg-[var(--surface)] p-6 space-y-3"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-2">
+              <Download className="h-5 w-5 text-[var(--navy)]" aria-hidden="true" />
+              <h2 className="font-serif-display text-xl font-semibold text-[var(--ink)]">
+                {locale === "tr"
+                  ? "Açık Veri Paketi (CSV & JSON)"
+                  : "Open Data Package (CSV & JSON)"}
+              </h2>
+            </div>
+            <span className="rounded border border-[var(--navy)]/25 bg-[var(--bg)] px-2 py-0.5 font-mono-code text-[10px] font-semibold text-[var(--navy)]">
+              CC BY-NC-SA 4.0
+            </span>
+          </div>
+          <p className="text-xs leading-relaxed text-[var(--ink)]/90 sm:text-sm">
+            {locale === "tr"
+              ? `Araştırmacılar, veri gazetecileri ve eğitmenler için ${caseCount} vaka dosyasının ve ${citations.length} kaynak/provenans kaydının tamamı açık formatta indirilebilir:`
+              : `For researchers, educators, and civic technologists, all ${caseCount} dossiers and ${citations.length} bibliography/provenance records are published for direct open download:`}
+          </p>
+          <div className="grid gap-2.5 sm:grid-cols-2">
+            {(locale === "tr"
+              ? [
+                  {
+                    label: `Vakalar (${caseCount} Dosya) · CSV`,
+                    href: "/open-data/tibbin-hafizasi-vakalar-tr.csv",
+                  },
+                  {
+                    label: `Vakalar (${caseCount} Dosya) · JSON`,
+                    href: "/open-data/tibbin-hafizasi-vakalar-tr.json",
+                  },
+                  {
+                    label: `Kaynakça & Provenans (${citations.length}) · CSV`,
+                    href: "/open-data/tibbin-hafizasi-kaynaklar-tr.csv",
+                  },
+                  {
+                    label: `Kaynakça & Provenans (${citations.length}) · JSON`,
+                    href: "/open-data/tibbin-hafizasi-kaynaklar-tr.json",
+                  },
+                ]
+              : [
+                  {
+                    label: `Dossiers (${caseCount} Cases) · CSV`,
+                    href: "/open-data/memory-of-medicine-dossiers-en.csv",
+                  },
+                  {
+                    label: `Dossiers (${caseCount} Cases) · JSON`,
+                    href: "/open-data/memory-of-medicine-dossiers-en.json",
+                  },
+                  {
+                    label: `Bibliography & Provenance (${citations.length}) · CSV`,
+                    href: "/open-data/memory-of-medicine-sources-en.csv",
+                  },
+                  {
+                    label: `Bibliography & Provenance (${citations.length}) · JSON`,
+                    href: "/open-data/memory-of-medicine-sources-en.json",
+                  },
+                ]
+            ).map((dl) => (
+              <a
+                key={dl.href}
+                href={dl.href}
+                download
+                className="inline-flex items-center justify-between gap-2 rounded border border-[var(--border)] bg-[var(--bg)] px-3 py-2 font-mono-code text-xs font-medium text-[var(--navy)] transition-colors hover:border-[var(--navy)] hover:bg-[var(--navy-solid)] hover:text-[#F5F2EB]"
+              >
+                <span>{dl.label}</span>
+                <Download className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              </a>
+            ))}
+          </div>
+          <p className="font-mono-code text-[11px] text-[var(--ink-muted)]">
+            {locale === "tr"
+              ? "Kalıcı Atıf (Tek Kavram DOI): "
+              : "Permanent Citation (Concept DOI): "}
+            <a
+              href="https://doi.org/10.5281/zenodo.25111010"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[var(--navy)] hover:underline"
+            >
+              10.5281/zenodo.25111010
+            </a>
+          </p>
+        </section>
+      </div>
 
       {/* Myth vs Archive & Lost Primary Records Showcase */}
       <section className="space-y-4">

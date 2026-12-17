@@ -114,6 +114,13 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "December 18, 2026",
+      "surum": "v2.4.0",
+      "baslik": "Shadow Archive (18+12) & Ethics Milestones (34) Expansion, Y4 Split, Open Data CSV/JSON, Living Persons Policy & Permanent DOI Upgrades",
+      "aciklama": "Added nurse Clara Maass (named entry with public-domain portrait) and Lord Mayor Treloar College haemophilia pupils (archival silence frame) to the Shadow Archive (18+12=30 records). Expanded the Resistance & Ethics timeline from 28 to 34 milestones by splitting four multi-instrument cards (1974/1979, 1983/2000, 2009/2011, 2021/2023) and adding Turkish Penal Code Art. 287 (2004) and the UK Human Tissue Act 2004—bringing the Master Bibliography to 218+34=252 verified entries. Added a standalone Living Persons & Personality Rights Policy box and downloadable TR/EN CC BY-NC-SA 4.0 CSV/JSON Open Data files to Methodology, upgraded 8 scholarly monographs from search links to permanent Crossref DOIs, and verified exact print citations for Law No. 2252 (RG 2420, pp. 2635–2636) and the 2006 Dilovası Parliamentary Commission Report (Print No. 1273).",
+      "bagli_vaka_id": "walter-reed-sari-humma-onam-sozlesmeleri-1900"
+    },
+    {
+      "tarih": "December 18, 2026",
       "surum": "v2.3.1",
       "baslik": "Round-5 Live Audit Verification & Archival Link/Media Caption Calibration (G18–G25)",
       "aciklama": "Synchronized the English Slide 01 subtitle dossier count to 52; calibrated the TCK Art. 287 wording on TR and EN Slide 08 to remove unintended causal phrasing; updated the WHO/OHCHR interagency citation link to the direct WHO-RHR-18.15 item page, the Walter Reed 1900 consent contract link to the UVA ArchivesSpace item URI, and the TTB source label to 'Search TTB Site'; updated the Heybeliada exterior photo credit (May 31, 2008 · Homonihilis · Public Domain) and asbestiform tremolite caption; removed the mismatched 2014 WHO Respectful Maternity Care cross-link from Art. 287 and aligned the Lobotomy/Vipeholm opening summary across both languages.",

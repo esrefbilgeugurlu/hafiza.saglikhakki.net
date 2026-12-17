@@ -169,6 +169,16 @@
       "resmi_tarihin_golgesi": "Diyabet araştırması için verilen kan örnekleri, geniş ve belirsiz onam ifadelerine dayanılarak topluluğun bilgisi dışında şizofreni ve akrabalık çalışmalarına aktarıldı.",
       "geri_kazanilan_hafiza": "2003'te bir doktora sunumunda örneklerin amaç dışı kullanıldığını fark eden Carletta Tilousi'nin açtığı hukuki mücadele, 2010'da dondurulmuş kan örneklerinin törenle iadesini ve yerli genetik veri egemenliği kurallarını kazandı.",
       "bagli_vaka_id": "havasupai-kabilesi-genetik-onam-davasi-1990"
+    },
+    {
+      "id": "clara-maass",
+      "isim": "Clara Maass",
+      "rol_etiketi": "Bedel Ödeyen / Tanık",
+      "donem": "1876–1901",
+      "cografya": "Havana, Küba / ABD",
+      "resmi_tarihin_golgesi": "1900–1901 sarı humma deneyleri tıp tarihinde çoğunlukla askeri hekim Walter Reed'in buluşu olarak anılırken, 1901'de Las Animas Hastanesi'nde gönüllü olarak katıldığı enfekte sivrisinek deneyinde hayatını kaybeden hemşire Clara Maass'ın ödediği bedel uzun süre dipnotlarda kaldı.",
+      "geri_kazanilan_hafiza": "İspanyol-Amerikan Savaşı'nda cephe hemşiresi olarak görev yapan 25 yaşındaki Clara Maass, Havana'daki sarı humma deneyinde yalnızca tek kadın ve tek ABD'li sivil gönüllü olarak ikinci ısırılma sonrası 24 Ağustos 1901'de yaşamını yitirdi; ölümü ABD ordusunun insanlar üzerinde sarı humma deneylerini sonlandırmasında belirleyici oldu.",
+      "bagli_vaka_id": "walter-reed-sari-humma-onam-sozlesmeleri-1900"
     }
   ],
   "arsivsel_sessizlik": [
@@ -270,6 +280,15 @@
       "adini_neden_bilmiyoruz": "Kayıt dışı atölyelerde çalışan genç kot işçileri, iş akdi ve sosyal güvenlik kaydı bulunmadığı için hastalandıklarında ne işveren bordrolarında ne de resmî meslek hastalığı istatistiklerinde yer alabildi. Onların adları ancak işçilerin kendi dayanışma komitesi ve hekimlerin saha taramalarıyla kayda geçti.",
       "kayit_turu": "Göğüs Hastalıkları Klinik Verileri ve 6111 Sayılı Kanun Tutanakları",
       "bagli_vaka_id": "silikozis-ve-kot-taslama-iscileri-2005"
+    },
+    {
+      "id": "sessizlik-treloars-ogrencileri",
+      "cerceve_etiketi": "[ YATILI OKUL KLİNİĞİ — FAKTÖR VIII / IX KAYITLARI ]",
+      "donem_ve_yer": "Alton, Hampshire, Birleşik Krallık, 1970–1987",
+      "baslik": "Lord Mayor Treloar College'daki Hemofili Öğrencileri",
+      "adini_neden_bilmiyoruz": "Engelli çocuklar için yatılı okul bünyesindeki klinikte tedavi gören hemofili öğrencileri, ailelerin ve çocukların risklerden yeterince bilgilendirilmediği ithal plazma ürünleriyle tedavi edilirken aynı zamanda klinik izlem verisi üretilen bir kohorta dönüştürüldü; Infected Blood Inquiry (2024) bulgularına göre 122 öğrenciden en az 75'i HIV ve hepatit enfeksiyonları sonucu hayatını kaybetti.",
+      "kayit_turu": "Birleşik Krallık Infected Blood Inquiry Nihai Raporu (2024)",
+      "bagli_vaka_id": "ingiltere-kontamine-kan-sorusturmasi-1970"
     }
   ]
 }

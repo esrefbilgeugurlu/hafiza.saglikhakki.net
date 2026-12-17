@@ -39,7 +39,7 @@ const CONTENT = {
     subtitle:
       "Tıp ve Sağlık Bilimleri Dersleri, Gençlik Atölyeleri ve Sivil Toplum Buluşmaları İçin Uygulamalı Kullanım Rehberi",
     summaryStrip:
-      "52 Belgeli Vaka · 9 Tıbbi Nesne · 28 Gölge Arşiv Kaydı (17+11) · 28 Etik Dönüm Noktası · 20 Slaytlık Sunum · CC BY-NC-SA 4.0 · hafiza.saglikhakki.net",
+      "52 Belgeli Vaka · 9 Tıbbi Nesne · 30 Gölge Arşiv Kaydı (18+12) · 34 Etik Dönüm Noktası · 20 Slaytlık Sunum · CC BY-NC-SA 4.0 · hafiza.saglikhakki.net",
     footerLeft: `Tıbbın Hafızası · Eğitmen & Atölye Kılavuzu (${VERSION} · CC BY-NC-SA 4.0)`,
     footerRight: "hafiza.saglikhakki.net · bilgi@saglikhakki.net",
     sec1Title: "1. Amaç, Bilim Yanlısı Çerçeve ve Kolaylaştırıcı İlkeleri",
@@ -98,7 +98,7 @@ const CONTENT = {
           "0–30 dk: Tanışma, İçerik Notu, 20 Slaytlık Sunum ve `/tr/nesneler` Atölye Modu ısınması.",
           "30–75 dk: Zaman & Mekân Atlası Harita keşfi ve 4 Tematik Grup Çalışması.",
           "75–90 dk: Ara.",
-          '90–130 dk: Gölge Arşiv (17 İsim + 11 Boş Çerçeve) okuması ve "Hekim–Hasta 5 Onam Sorusu Rol Oyunu".',
+          '90–130 dk: Gölge Arşiv (18 İsim + 12 Boş Çerçeve) okuması ve "Hekim–Hasta 5 Onam Sorusu Rol Oyunu".',
           "130–165 dk: Çok paydaşlı Adil Tıp Gündemi (FDORA 2022, Hasta Danışma Kurulları, MPP, DNDi, Mind the Gap) üzerine aksiyon fikirleri.",
           "165–180 dk: Yansıtma, geri bildirim ve açık arşiv katkı çağrısı.",
         ],
@@ -185,7 +185,7 @@ const CONTENT = {
     subtitle:
       "Practical Teaching & Discussion Handbook for Medical Humanities Seminars, Health-Science Classrooms, and Civil-Society Workshops",
     summaryStrip:
-      "52 Documented Dossiers · 9 Medical Objects · 28 Shadow Archive Records (17+11) · 28 Ethics Milestones · 20-Slide Deck · CC BY-NC-SA 4.0 · hafiza.saglikhakki.net",
+      "52 Documented Dossiers · 9 Medical Objects · 30 Shadow Archive Records (18+12) · 34 Ethics Milestones · 20-Slide Deck · CC BY-NC-SA 4.0 · hafiza.saglikhakki.net",
     footerLeft: `Memory of Medicine · Educator & Workshop Guide (${VERSION} · CC BY-NC-SA 4.0)`,
     footerRight: "hafiza.saglikhakki.net · bilgi@saglikhakki.net",
     sec1Title: "1. Purpose, Pro-Science Framework & Facilitation Principles",
@@ -244,7 +244,7 @@ const CONTENT = {
           "0–30 min: Welcome, Content Advisory, 20-Slide Deck overview, and `/en/nesneler` Workshop Mode icebreaker.",
           "30–75 min: Interactive Time & Space Atlas map exploration + 4 Thematic Group Case Labs.",
           "75–90 min: Break.",
-          "90–130 min: Shadow Archive reading (17 Reclaimed Names + 11 Archival Silence Frames) and the 5-Question Informed Consent Role-Play.",
+          "90–130 min: Shadow Archive reading (18 Reclaimed Names + 12 Archival Silence Frames) and the 5-Question Informed Consent Role-Play.",
           "130–165 min: Co-designing practical takeaways around modern benchmarks (FDORA 2022, Patient Advisory Boards, MPP, DNDi, Mind the Gap).",
           "165–180 min: Reflection, wrap-up, and invitation to submit archival feedback.",
         ],

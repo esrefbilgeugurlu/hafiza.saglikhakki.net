@@ -266,8 +266,8 @@
         "tur": "Akademik Kitap",
         "referans": "Gülhan Balsoy, Kahraman Doktor İhtiyar Acuzeye Karşı: Geç Osmanlı Doğum Politikaları (Can Yayınları, 2015, ISBN 978-975-07-2637-8; 2. baskı İstanbul Bilgi Üniversitesi Yayınları, 2024, ISBN 978-605-399-629-3; İng. aslı: The Politics of Reproduction in Ottoman Society, 1838–1900, Pickering & Chatto, 2013, ISBN 978-1-84893-326-2)",
         "kanit_notu": "Geç Osmanlı doğumevleri, ebelerin ruhsatlandırılması ve kadın bedeni üzerindeki tıbbi otorite mücadelesini belgeler (2. baskı, İstanbul Bilgi Üni. Yay., 2024: Birinci Kısım: Besim Ömer ve Ebelik ve Doğum Tarihi Yazımı [s. 1–22]; İkinci Kısım: Ebeliğin Dönüşümü [s. 23–62] · İng. 2013: Ch. 1: Besim Ömer and Writing the History of Midwifery and Childbirth [s. 13–26] ve Ch. 2: The Transformation of Midwifery [s. 27–50]).",
-        "url": "https://search.worldcat.org/search?q=Gulhan+Balsoy+Kahraman+Doktor+Ihtiyar+Acuzeye+Karsi",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://doi.org/10.4324/9781315655031",
+        "url_etiketi": "DOI"
       },
       {
         "tur": "Hakemli Makale",
@@ -1315,7 +1315,7 @@
     "kaynaklar": [
       {
         "tur": "Mevzuat / Tutanak",
-        "referans": "2252 Sayılı İstanbul Darülfünununun İlgasına ve Maarif Vekâletince Yeni Bir Üniversite Kurulmasına Dair Kanun (Kabul: 31.05.1933, Resmî Gazete 06.06.1933, Sayı: 2420, s. 2635)",
+        "referans": "2252 Sayılı İstanbul Darülfünununun İlgasına ve Maarif Vekâletince Yeni Bir Üniversite Kurulmasına Dair Kanun (Kabul: 31.05.1933, Resmî Gazete 06.06.1933, Sayı: 2420, s. 2635–2636)",
         "kanit_notu": "Darülfünun'un kaldırılması, İstanbul Üniversitesi'nin kuruluşu ve kadro tasarruf yetkisinin birincil yasa metnini doğrular.",
         "url": "https://www.resmigazete.gov.tr/arsiv/2420.pdf",
         "url_etiketi": "Resmî Gazete (Sayı: 2420)"
@@ -1381,8 +1381,8 @@
         "tur": "Popüler Bilim / Araştırmacı Gazetecilik",
         "referans": "Mical Raz, The Lobotomy Letters: The Making of American Psychosurgery (University of Rochester Press, 2013); Jack El-Hai, The Lobotomist (Wiley, 2005)",
         "kanit_notu": "Walter Freeman'ın buz kıracağı lobotomileri ile Rosemary Kennedy vakasındaki rıza dışı müdahale sürecini mektuplar üzerinden belgeler.",
-        "url": "https://search.worldcat.org/search?q=Mical+Raz+The+Lobotomy+Letters",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://doi.org/10.1515/9781580467940",
+        "url_etiketi": "DOI"
       },
       {
         "tur": "Hakemli Makale",
@@ -1732,8 +1732,8 @@
         "tur": "Akademik Kitap",
         "referans": "Allen M. Hornblum, Acres of Skin: Human Experiments at Holmesburg Prison (Routledge, 1998)",
         "kanit_notu": "1951–1974 arası Holmesburg Hapishanesi'nde Albert Kligman yönetiminde yürütülen dioksin, izotop ve kozmetik deri deneylerini belgeler.",
-        "url": "https://search.worldcat.org/search?q=Allen+Hornblum+Acres+of+Skin+Holmesburg",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://doi.org/10.4324/9780203903957",
+        "url_etiketi": "DOI"
       },
       {
         "tur": "Mevzuat / Tutanak",
@@ -1871,15 +1871,15 @@
         "tur": "Akademik Kitap",
         "referans": "Laura Briggs, Reproducing Empire: Race, Sex, Science, and U.S. Imperialism in Puerto Rico (University of California Press, 2002)",
         "kanit_notu": "Río Piedras Enovid denemelerinin sömürge politikalarıyla bağlamını, otopsisiz kapanan üç ölümü ve saha onam koşullarını belgeler.",
-        "url": "https://search.worldcat.org/search?q=Laura+Briggs+Reproducing+Empire+Puerto+Rico",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://doi.org/10.1525/9780520936317",
+        "url_etiketi": "DOI"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "Lara Marks, Sexual Chemistry: A History of the Contraceptive Pill (Yale University Press, 2001)",
         "kanit_notu": "Doğum kontrol hapının geliştirilmesinde Pincus/Rock ekibinin Porto Riko deneme tasarımı ve düzenleyici boşluklarını inceler.",
-        "url": "https://search.worldcat.org/search?q=Lara+Marks+Sexual+Chemistry",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://doi.org/10.12987/9780300180114",
+        "url_etiketi": "DOI"
       }
     ],
     "inclusion": {
@@ -1937,8 +1937,8 @@
         "tur": "Akademik Kitap",
         "referans": "David J. Rothman & Sheila M. Rothman, The Willowbrook Wars (Harper & Row, 1984)",
         "kanit_notu": "Willowbrook Devlet Okulu'ndaki kurumsal ihmal, aile davaları ve engelli hakları hareketinin doğuşunu arşivler.",
-        "url": "https://search.worldcat.org/search?q=Rothman+The+Willowbrook+Wars",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://doi.org/10.4324/9781315135441",
+        "url_etiketi": "DOI"
       }
     ],
     "inclusion": {
@@ -2503,7 +2503,7 @@
       },
       {
         "tur": "Resmî Komisyon Raporu",
-        "referans": "TBMM, Kocaeli'nin Gebze İlçesinin Dilovası Beldesindeki sanayi atıklarının çevre ve insan sağlığı üzerindeki olumsuz etkilerinin araştırılması amacıyla kurulan Meclis Araştırması Komisyonu Raporu (22. Dönem; esas no. 10/254 ve 10/258; 2006)",
+        "referans": "TBMM, Kocaeli'nin Gebze İlçesinin Dilovası Beldesindeki sanayi atıklarının çevre ve insan sağlığı üzerindeki olumsuz etkilerinin araştırılması amacıyla kurulan Meclis Araştırması Komisyonu Raporu (22. Dönem; esas no. 10/254 ve 10/258; Sıra Sayısı: 1273, 3 Kasım 2006)",
         "kanit_notu": "Meclisin Dilovası'nda sanayi kirliliğinin sağlık etkilerine ilişkin resmî bulgularını ve önerilerini içerir.",
         "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=Dilovas%C4%B1+Ara%C5%9Ft%C4%B1rma+Komisyonu",
         "url_etiketi": "TBMM Arşivi'nde Ara"
@@ -3119,15 +3119,15 @@
         "tur": "Akademik Kitap",
         "referans": "Jill A. Fisher, Adverse Events: Race, Inequality, and the Testing of New Pharmaceuticals (NYU Press, 2020)",
         "kanit_notu": "ABD Faz-I kliniklerinde güvencesiz ve azınlık 'profesyonel gönüllülerin' yoğunlaşmasını saha sosyolojisi bulgularıyla belgeler.",
-        "url": "https://search.worldcat.org/search?q=Jill+Fisher+Adverse+Events+Race+Inequality+Pharmaceuticals",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://doi.org/10.18574/nyu/9781479877997.001.0001",
+        "url_etiketi": "DOI"
       },
       {
         "tur": "Akademik Kitap",
         "referans": "Adriana Petryna, When Experiments Travel: Clinical Trials and the Global Search for Human Subjects (Princeton University Press, 2009)",
         "kanit_notu": "1990'lardan itibaren Küresel Güney ve Doğu Avrupa'ya kaydırılan Faz II/III araştırmalarının etik ihracı dinamiklerini analiz eder.",
-        "url": "https://search.worldcat.org/search?q=Adriana+Petryna+When+Experiments+Travel",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://doi.org/10.1515/9781400830824",
+        "url_etiketi": "DOI"
       },
       {
         "tur": "Uluslararası Kurum Belgesi",

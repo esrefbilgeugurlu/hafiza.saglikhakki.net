@@ -145,6 +145,25 @@
     "url_etiketi": "APA Archive"
   },
   {
+    "id": "national-research-act-1974",
+    "yil": 1974,
+    "donem_etiketi": "1974",
+    "belge_adi": "U.S. National Research Act (P.L. 93-348)",
+    "kurum_veya_kaynak": "U.S. Congress",
+    "kategori": "National Legislation / Research Ethics",
+    "tetikleyen_tarihsel_baglam": "Peter Buxtun's 1972 Tuskegee whistleblowing, Dr. Henry Beecher's 1966 NEJM exposé of 22 unethical studies, the 1963 Brooklyn live cancer-cell injections, and the 1973 U.S. Senate Health Subcommittee hearings.",
+    "temel_kazanim": "Mandated Institutional Review Board (IRB) oversight for federally funded human-subjects research in the United States and established the National Commission for the Protection of Human Subjects.",
+    "sinirlilik_ve_guncel_gerilim": "When IRB review becomes procedural paperwork, it cannot by itself resolve structural justice inequities in early-phase trials concentrated among low-income participants.",
+    "bagli_vaka_idler": [
+      "tuskegee-frengi-deneyi-1932",
+      "willowbrook-ve-beecher-ifsasi-1956",
+      "jewish-chronic-disease-hospital-kanser-deneyi-1963"
+    ],
+    "referans": "National Research Act, Public Law 93-348, 88 Stat. 342 (July 12, 1974)",
+    "url": "https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg342.pdf",
+    "url_etiketi": "U.S. Public Law 93-348 (PDF)"
+  },
+  {
     "id": "tibbi-cihaz-yasasi-1976",
     "yil": 1976,
     "donem_etiketi": "1976",
@@ -200,40 +219,38 @@
   {
     "id": "belmont-raporu-1979",
     "yil": 1979,
-    "donem_etiketi": "1974–1979",
-    "belge_adi": "National Research Act & The Belmont Report",
+    "donem_etiketi": "1979",
+    "belge_adi": "The Belmont Report",
     "kurum_veya_kaynak": "U.S. National Commission for the Protection of Human Subjects",
     "kategori": "National Bioethics Report",
-    "tetikleyen_tarihsel_baglam": "Peter Buxtun's 1972 Tuskegee whistleblowing, Dr. Henry Beecher's 1966 NEJM exposé of 22 unethical studies (alongside the 1963 Brooklyn live cancer-cell injections), and U.S. Senate hearings.",
-    "temel_kazanim": "Mandated Institutional Review Boards (IRBs) in 1974 and articulated the three pillars of modern bioethics in 1979: Respect for Persons, Beneficence, and Justice (fair distribution of research burdens and benefits).",
+    "tetikleyen_tarihsel_baglam": "The statutory mandate created under the 1974 National Research Act to codify binding ethical principles for human research following Tuskegee, Willowbrook, and JCDH.",
+    "temel_kazanim": "Articulated the three foundational pillars of modern bioethics: Respect for Persons (autonomy and informed consent), Beneficence, and Justice (fair distribution of research burdens and benefits).",
     "sinirlilik_ve_guncel_gerilim": "Despite formal endorsement of the Justice principle, economically vulnerable populations continue to shoulder a disproportionate share of early-phase Phase I toxicity testing.",
     "bagli_vaka_idler": [
       "tuskegee-frengi-deneyi-1932",
-      "willowbrook-ve-beecher-ifsasi-1956",
-      "jewish-chronic-disease-hospital-kanser-deneyi-1963",
       "faz-1-profesyonel-gonulluler-ve-etik-ihraci",
       "alder-hey-organ-saklama-ve-insan-dokusu-yasasi-1988"
     ],
-    "referans": "National Research Act (1974); The Belmont Report (April 18, 1979)",
+    "referans": "The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research (April 18, 1979, 44 FR 23192)",
     "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html",
     "url_etiketi": "HHS / Belmont"
   },
   {
-    "id": "yetim-ilac-yasasi-1983-2000",
+    "id": "abd-yetim-ilac-yasasi-1983",
     "yil": 1983,
-    "donem_etiketi": "1983 (U.S.) / 2000 (EU)",
-    "belge_adi": "Orphan Drug Legislation (U.S. Orphan Drug Act & EU Reg. 141/2000)",
-    "kurum_veya_kaynak": "U.S. Congress & European Parliament",
+    "donem_etiketi": "1983",
+    "belge_adi": "U.S. Orphan Drug Act (P.L. 97-414)",
+    "kurum_veya_kaynak": "U.S. Congress",
     "kategori": "Legislation / Regulation",
-    "tetikleyen_tarihsel_baglam": "Grassroots advocacy by rare-disease patients and family coalitions (such as NORD) confronting commercial neglect of small-market conditions.",
-    "temel_kazanim": "Introduced tax credits, regulatory guidance, and market exclusivity (7 years in the U.S., 10 years in the EU), spurring hundreds of life-changing rare-disease therapies.",
-    "sinirlilik_ve_guncel_gerilim": "The 'orphan drug paradox': market exclusivity enabled multi-million-dollar pricing that strains public healthcare systems, while over 90% of rare diseases remain without approved treatments. The EU orphan medicines regulation (EC) No 141/2000 is being repealed by the pharmaceutical package published in the Official Journal of the EU on 3 December 2026 and entering into force on 23 December 2026 (Regulation (EU) 2026/2648 and Directive (EU) 2026/2649); the new rules apply after a two-year transition.",
+    "tetikleyen_tarihsel_baglam": "Sustained advocacy by rare-disease patients and coalitions such as NORD after pharmaceutical firms abandoned therapies deemed commercially unviable.",
+    "temel_kazanim": "Created tax credits, clinical protocol assistance, and 7-year market exclusivity for therapies targeting rare diseases, leading to hundreds of approved treatments.",
+    "sinirlilik_ve_guncel_gerilim": "Seven-year exclusivity and privatization of publicly funded basic discoveries have fueled million-dollar gene and biologic pricing—the 'orphan drug paradox.'",
     "bagli_vaka_idler": [
       "nadir-hastaliklar-yetim-ilac-paradoksu"
     ],
-    "referans": "U.S. Orphan Drug Act (Public Law 97-414, 1983); Regulation (EC) No 141/2000 (being repealed by Regulation (EU) 2026/2648)",
-    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32000R0141",
-    "url_etiketi": "EUR-Lex / US Act"
+    "referans": "U.S. Orphan Drug Act, Public Law 97-414, 96 Stat. 2049 (January 4, 1983)",
+    "url": "https://www.govinfo.gov/content/pkg/STATUTE-96/pdf/STATUTE-96-Pg2049.pdf",
+    "url_etiketi": "U.S. Public Law 97-414 (PDF)"
   },
   {
     "id": "nih-revitalization-act-1993",
@@ -325,6 +342,23 @@
     "url_etiketi": "Official Regulation"
   },
   {
+    "id": "ab-yetim-ilac-tuzugu-2000",
+    "yil": 2000,
+    "donem_etiketi": "2000",
+    "belge_adi": "EU Orphan Medicinal Products Regulation (EC No 141/2000)",
+    "kurum_veya_kaynak": "European Parliament and Council",
+    "kategori": "Legislation / Regulation",
+    "tetikleyen_tarihsel_baglam": "Need for harmonized European Union incentives to spur clinical development for conditions affecting fewer than 5 in 10,000 residents across member states.",
+    "temel_kazanim": "Established EU-wide 10-year post-authorization market exclusivity and scientific protocol support for orphan medicinal products.",
+    "sinirlilik_ve_guncel_gerilim": "Over 90% of defined rare diseases still lack an approved treatment. Regulation (EC) No 141/2000 is being repealed by the EU pharmaceutical reform package published in the Official Journal on 3 December 2026 and entering into force on 23 December 2026 (Regulation (EU) 2026/2648 and Directive (EU) 2026/2649), which will apply after a two-year transition period.",
+    "bagli_vaka_idler": [
+      "nadir-hastaliklar-yetim-ilac-paradoksu"
+    ],
+    "referans": "Regulation (EC) No 141/2000 of the European Parliament and of the Council (16 December 1999; OJ 22.01.2000)",
+    "url": "https://eur-lex.europa.eu/eli/reg/2000/141/oj",
+    "url_etiketi": "EUR-Lex (141/2000)"
+  },
+  {
     "id": "doha-bildirgesi-2001",
     "yil": 2001,
     "donem_etiketi": "2001",
@@ -343,21 +377,55 @@
     "url_etiketi": "WTO Doha Text"
   },
   {
+    "id": "tck-madde-287-genital-muayene-2004",
+    "yil": 2004,
+    "donem_etiketi": "2004",
+    "belge_adi": "Turkish Penal Code No. 5237 — Article 287 (Genital Examination)",
+    "kurum_veya_kaynak": "Grand National Assembly of Turkey (TBMM)",
+    "kategori": "National Legislation / Bodily Autonomy",
+    "tetikleyen_tarihsel_baglam": "Sustained campaign since the 1990s by women's rights organizations, the Turkish Medical Association (TTB), and forensic physicians against forced and non-indicated virginity examinations.",
+    "temel_kazanim": "Criminalized sending a person for or conducting a genital examination without an order from a competent judge or prosecutor, curbing arbitrary administrative, school, and family-mandated examinations.",
+    "sinirlilik_ve_guncel_gerilim": "Exempts examinations carried out under statutory communicable-disease control laws; moreover, the statutory text did not require the examined person's explicit informed consent when a judicial order exists.",
+    "bagli_vaka_idler": [
+      "bekaret-muayeneleri-ve-tck-287-1994"
+    ],
+    "referans": "Turkish Penal Code Law No. 5237, Article 287 (Adopted 26.09.2004, Official Gazette 12.10.2004, No. 25611)",
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5237&MevzuatTur=1&MevzuatTertip=5",
+    "url_etiketi": "Official Statute (TCK 5237)"
+  },
+  {
+    "id": "uk-human-tissue-act-2004",
+    "yil": 2004,
+    "donem_etiketi": "2004",
+    "belge_adi": "UK Human Tissue Act 2004",
+    "kurum_veya_kaynak": "Parliament of the United Kingdom",
+    "kategori": "National Legislation / Bodily Autonomy",
+    "tetikleyen_tarihsel_baglam": "The Royal Liverpool Children's Inquiry (Redfern Report, 2001) and Bristol Royal Infirmary Inquiry exposing the non-consensual retention of thousands of children's organs and tissues.",
+    "temel_kazanim": "Established 'appropriate consent' as the foundational legal standard for removing, storing, and using human organs and tissue from living or deceased persons, and created the Human Tissue Authority (HTA).",
+    "sinirlilik_ve_guncel_gerilim": "Includes statutory exemptions for coronial post-mortem authority and legacy collections, and was enacted only after years of sustained public mobilization by bereaved families.",
+    "bagli_vaka_idler": [
+      "alder-hey-organ-saklama-ve-insan-dokusu-yasasi-1988"
+    ],
+    "referans": "Human Tissue Act 2004, 2004 Chapter 30 (Royal Assent: 15 November 2004; fully in force 1 September 2006)",
+    "url": "https://www.legislation.gov.uk/ukpga/2004/30/contents",
+    "url_etiketi": "UK Legislation (2004 c. 30)"
+  },
+  {
     "id": "turkiye-kot-kumlama-yasagi-2009",
     "yil": 2009,
-    "donem_etiketi": "2009–2011",
-    "belge_adi": "Turkey's Denim Sandblasting Ban & Law No. 6111 Silicosis Disability Entitlement",
-    "kurum_veya_kaynak": "Turkish Ministry of Health (Circular 2009/24) & Grand National Assembly (Law No. 6111)",
-    "kategori": "National Law / Patient Rights",
-    "tetikleyen_tarihsel_baglam": "Clinical and public documentation by Turkish chest physicians (Dr. Metin Akgün, Prof. Dr. Zeki Kılıçaslan, TTB) and the Denim Sandblasters Solidarity Committee exposing acute silicosis among uninsured garment workers.",
-    "temel_kazanim": "On March 27, 2009, Turkey became one of the early countries to ban workplace textile silica sandblasting under Circular No. 2009/24; on February 25, 2011 Law No. 6111 added Provisional Article 2 to Law No. 2022 extending disability pensions to uninsured workers.",
-    "sinirlilik_ve_guncel_gerilim": "Supply chains risked shifting sandblasting to poorly regulated countries abroad, while worker advocates continue to call for full occupational-disease insurance recognition beyond means-tested Law No. 2022 pensions.",
+    "donem_etiketi": "2009",
+    "belge_adi": "Ban on Silica Sandblasting in Denim (Circular No. 2009/24)",
+    "kurum_veya_kaynak": "Turkish Ministry of Health",
+    "kategori": "National Legislation / Occupational Health",
+    "tetikleyen_tarihsel_baglam": "Advocacy by unregistered denim-sandblasting workers who contracted acute silicosis alongside pulmonologists who documented and publicized the occupational outbreak.",
+    "temel_kazanim": "Circular No. 2009/24 (27 March 2009) took a pioneering national step by banning silica sandblasting in textile and denim workshops across Turkey.",
+    "sinirlilik_ve_guncel_gerilim": "Ongoing inspection of informal subcontracted workshops remained critical, and uninsured workers exposed before the ban waited until 2011 legislation for disability income and health coverage.",
     "bagli_vaka_idler": [
       "silikozis-ve-kot-taslama-iscileri-2005"
     ],
-    "referans": "Turkish Ministry of Health Circular No. 2009/24 (27 March 2009); Law No. 6111 (Official Gazette 25 Feb 2011, No. 27857)",
-    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6111&MevzuatTur=1&MevzuatTertip=5",
-    "url_etiketi": "Official Statute"
+    "referans": "Turkish Ministry of Health Circular No. 2009/24 (27 March 2009)",
+    "url": "https://dosyasb.saglik.gov.tr/Eklenti/48333/0/kot-kum-genelgesipdf.pdf",
+    "url_etiketi": "Ministry of Health Circular (PDF)"
   },
   {
     "id": "guatemala-resmi-ozur-ve-pcsbi-2010",
@@ -375,6 +443,23 @@
     "referans": "PCSBI, 'Ethically Impossible': STD Research in Guatemala from 1946 to 1948 (2011)",
     "url": "https://bioethicsarchive.georgetown.edu/pcsbi/",
     "url_etiketi": "PCSBI Official Report"
+  },
+  {
+    "id": "silikozis-sosyal-guvence-kanunu-6111-2011",
+    "yil": 2011,
+    "donem_etiketi": "2011",
+    "belge_adi": "Law No. 6111 — Disability Pensions for Uninsured Silicosis Workers",
+    "kurum_veya_kaynak": "Grand National Assembly of Turkey (TBMM)",
+    "kategori": "National Legislation / Occupational Health",
+    "tetikleyen_tarihsel_baglam": "Mobilization by former denim sandblasters and the Solidarity Committee for Denim Sandblasting Workers who lacked social security coverage for occupational silicosis after the 2009 workplace ban.",
+    "temel_kazanim": "Enacted on 25 February 2011 (adding Provisional Article 2 to Law No. 2022), granting monthly disability pensions and health coverage to uninsured silicosis patients with >=15% loss of earning capacity.",
+    "sinirlilik_ve_guncel_gerilim": "Application time windows, impairment-threshold requirements, and limited survivor compensation left gaps for families of workers who died early.",
+    "bagli_vaka_idler": [
+      "silikozis-ve-kot-taslama-iscileri-2005"
+    ],
+    "referans": "Law No. 6111 (Official Gazette 25 February 2011, No. 27857 1st Repeated; Law No. 2022 Provisional Art. 2)",
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6111&MevzuatTur=1&MevzuatTertip=5",
+    "url_etiketi": "Official Statute (Law 6111)"
   },
   {
     "id": "hela-genom-anlasmasi-2013",
@@ -466,22 +551,40 @@
     "url_etiketi": "TRUST Code"
   },
   {
-    "id": "irksal-katsayilarin-kaldirilmasi-2021-2023",
+    "id": "nkf-asn-egfr-irk-reformu-2021",
     "yil": 2021,
-    "donem_etiketi": "2021 & 2023",
-    "belge_adi": "Removal of Race Adjustments from Clinical Formulas (eGFR & Spirometry)",
-    "kurum_veya_kaynak": "NKF-ASN Task Force (2021) & American Thoracic Society – ATS (2023)",
+    "donem_etiketi": "2021",
+    "belge_adi": "Removal of Race Coefficient from Kidney Function (eGFR) Equations",
+    "kurum_veya_kaynak": "NKF-ASN Joint Task Force (National Kidney Foundation & American Society of Nephrology)",
     "kategori": "Clinical Standard Reform",
-    "tetikleyen_tarihsel_baglam": "Research led by medical students, clinicians, and epidemiologists proving that legacy race coefficients delayed kidney transplant listing and pulmonary care for Black patients.",
-    "temel_kazanim": "Formally retired race-based adjustment factors from estimated glomerular filtration rate (eGFR, 2021) and pulmonary spirometry reference standards (2023), transitioning to race-neutral equations.",
+    "tetikleyen_tarihsel_baglam": "Research led by medical students, clinicians, and epidemiologists demonstrating that race-based eGFR coefficients delayed kidney transplant listing and specialist care for Black patients.",
+    "temel_kazanim": "Formally recommended removing race from estimated glomerular filtration rate (eGFR) equations in 2021 and adopting race-free estimation across U.S. clinical laboratories.",
+    "sinirlilik_ve_guncel_gerilim": "Laboratory adoption lags and retroactive transplant wait-time restitution require continued institutional follow-through.",
+    "bagli_vaka_idler": [
+      "ilac-dozlari-genetik-ve-klinik-formuller",
+      "bugunun-karanlik-odalari-veri-onyargisi"
+    ],
+    "referans": "C. Delgado et al. (NKF-ASN Task Force), 'A Unifying Approach for GFR Estimation: Recommendations of the NKF-ASN Task Force on Reassessing the Inclusion of Race in Diagnosing Kidney Diseases', J Am Soc Nephrol, 32(12), 2021, 2994–3015 (PMID: 34556489)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34556489/",
+    "url_etiketi": "PubMed (JASN 2021)"
+  },
+  {
+    "id": "ats-spirometri-irk-reformu-2023",
+    "yil": 2023,
+    "donem_etiketi": "2023",
+    "belge_adi": "Retirement of Race-Specific Reference Equations in Spirometry",
+    "kurum_veya_kaynak": "American Thoracic Society (ATS)",
+    "kategori": "Clinical Standard Reform",
+    "tetikleyen_tarihsel_baglam": "Clinical and historical studies proving that race-corrected pulmonary reference equations normalized lower lung volumes for minoritized populations and distorted disability determinations.",
+    "temel_kazanim": "Recommended replacing race- and ethnicity-specific spirometry reference equations with a single race-neutral Global Lung Function Initiative (GLI) standard in 2023.",
     "sinirlilik_ve_guncel_gerilim": "Addressing embedded bias in hardware calibration (pulse oximeters) and clinical AI algorithms remains an active regulatory frontier.",
     "bagli_vaka_idler": [
       "ilac-dozlari-genetik-ve-klinik-formuller",
       "bugunun-karanlik-odalari-veri-onyargisi"
     ],
-    "referans": "C. Delgado et al. (NKF-ASN Task Force), AJKD/JASN (2021); N. R. Bhakta et al. (ATS Official Statement), AJRCCM (2023)",
+    "referans": "N. R. Bhakta et al. (ATS Official Statement), 'Race and Ethnicity in Pulmonary Function Test Interpretation: An Official American Thoracic Society Statement', AJRCCM, 207(8), 2023, 978–995 (PMID: 36973004)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36973004/",
-    "url_etiketi": "PubMed (ATS/NKF)"
+    "url_etiketi": "PubMed (ATS 2023)"
   },
   {
     "id": "elektronik-bilgilendirilmis-riza-yonetmeligi-2026",

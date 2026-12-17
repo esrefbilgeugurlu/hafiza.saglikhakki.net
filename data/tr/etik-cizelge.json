@@ -145,6 +145,25 @@
     "url_etiketi": "APA Arşivi"
   },
   {
+    "id": "national-research-act-1974",
+    "yil": 1974,
+    "donem_etiketi": "1974",
+    "belge_adi": "Ulusal Araştırma Yasası (National Research Act · P.L. 93-348)",
+    "kurum_veya_kaynak": "ABD Kongresi",
+    "kategori": "Ulusal Mevzuat / Araştırma Etiği",
+    "tetikleyen_tarihsel_baglam": "Peter Buxtun'un 1972'de Tuskegee Frengi Deneyi'ni ifşa etmesi, Henry Beecher'ın 1966 NEJM makalesi, 1963 Brooklyn canlı kanser hücresi enjeksiyonları ve 1973 ABD Senatosu Sağlık Alt Komitesi oturumları.",
+    "temel_kazanim": "ABD'de insan denekler içeren federal destekli biyomedikal ve davranışsal araştırmalar için Kurumsal Etik Kurulları (IRB) incelemesini yasal zorunluluk hâline getirdi ve etik ilkeleri tanımlayacak Ulusal Komisyonu kurdu.",
+    "sinirlilik_ve_guncel_gerilim": "Yasal IRB zorunluluğu şeklî onam formlarına indirgendiğinde, özellikle yoksul ve güvencesiz katılımcıların yoğunlaştığı erken evre klinik araştırmalarda yapısal adalet sorunlarını tek başına çözememektedir.",
+    "bagli_vaka_idler": [
+      "tuskegee-frengi-deneyi-1932",
+      "willowbrook-ve-beecher-ifsasi-1956",
+      "jewish-chronic-disease-hospital-kanser-deneyi-1963"
+    ],
+    "referans": "National Research Act, Public Law 93-348, 88 Stat. 342 (12 Temmuz 1974)",
+    "url": "https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg342.pdf",
+    "url_etiketi": "ABD Public Law 93-348 (PDF)"
+  },
+  {
     "id": "tibbi-cihaz-yasasi-1976",
     "yil": 1976,
     "donem_etiketi": "1976",
@@ -200,40 +219,38 @@
   {
     "id": "belmont-raporu-1979",
     "yil": 1979,
-    "donem_etiketi": "1974–1979",
-    "belge_adi": "Ulusal Araştırma Yasası ve Belmont Raporu",
+    "donem_etiketi": "1979",
+    "belge_adi": "Belmont Raporu",
     "kurum_veya_kaynak": "ABD Biyomedikal ve Davranışsal Araştırma Deneklerini Koruma Ulusal Komisyonu",
     "kategori": "Ulusal Biyoetik Raporu",
-    "tetikleyen_tarihsel_baglam": "Peter Buxtun'un 1972'de Tuskegee Frengi Deneyi'ni basına ifşa etmesi, Henry Beecher'ın 1966'da Willowbrook dahil 22 etik dışı çalışmayı ve 1963 Brooklyn canlı kanser hücresi enjeksiyonlarını gündeme taşıması ve ABD Senatosu soruşturmaları.",
-    "temel_kazanim": "1974'te Kurumsal Etik Kurulları (IRB) zorunlu hale getirdi; 1979 Belmont Raporu ile modern biyoetiğin üç temel ilkesini belirledi: Kişiye Saygı (özerklik ve onam), Yararlılık (zarar vermeme) ve Adalet (araştırmanın yükü ile faydasının adil dağılımı).",
-    "sinirlilik_ve_guncel_gerilim": "Adalet ilkesi yazılı olarak kabul edilmesine karşın, yüksek gelirli ülkelerdeki Faz I deneylerinde ekonomik çaresizlik içindeki yoksul ve azınlık bireylerin orantısız biçimde yük üstlenmesi (profesyonel gönüllülük) sürmektedir.",
+    "tetikleyen_tarihsel_baglam": "1974 Ulusal Araştırma Yasası ile kurulan komisyonun Tuskegee, Willowbrook ve JCDH skandalları sonrasında insan araştırmaları için bağlayıcı etik ilkeleri sistematize etme görevi.",
+    "temel_kazanim": "Modern biyoetiğin üç temel ilkesini belirledi: Kişiye Saygı (özerklik ve aydınlatılmış onam), Yararlılık (risk-fayda dengesi ve zarar vermeme) ve Adalet (araştırmanın yükü ile faydasının adil dağılımı).",
+    "sinirlilik_ve_guncel_gerilim": "Adalet ilkesi yazılı olarak kabul edilmesine karşın, yüksek gelirli ülkelerdeki Faz I deneylerinde ekonomik çaresizlik içindeki bireylerin orantısız biçimde yük üstlenmesi (profesyonel gönüllülük) sürmektedir.",
     "bagli_vaka_idler": [
       "tuskegee-frengi-deneyi-1932",
-      "willowbrook-ve-beecher-ifsasi-1956",
-      "jewish-chronic-disease-hospital-kanser-deneyi-1963",
       "faz-1-profesyonel-gonulluler-ve-etik-ihraci",
       "alder-hey-organ-saklama-ve-insan-dokusu-yasasi-1988"
     ],
-    "referans": "National Research Act (1974); The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research (18 Nisan 1979)",
+    "referans": "The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research (18 Nisan 1979, 44 FR 23192)",
     "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html",
     "url_etiketi": "HHS / Belmont"
   },
   {
-    "id": "yetim-ilac-yasasi-1983-2000",
+    "id": "abd-yetim-ilac-yasasi-1983",
     "yil": 1983,
-    "donem_etiketi": "1983 (ABD) / 2000 (AB)",
-    "belge_adi": "Yetim İlaç Düzenlemeleri (Orphan Drug Act ve AB 141/2000)",
-    "kurum_veya_kaynak": "ABD Kongresi ve Avrupa Parlamentosu",
+    "donem_etiketi": "1983",
+    "belge_adi": "ABD Yetim İlaç Yasası (Orphan Drug Act · P.L. 97-414)",
+    "kurum_veya_kaynak": "ABD Kongresi",
     "kategori": "Yasal Düzenleme / Mevzuat",
-    "tetikleyen_tarihsel_baglam": "Ticari kârlılığı düşük görüldüğü için ilaç şirketlerince terk edilen nadir hastalık hastalarının ve aile örgütlerinin (NORD gibi) yoğun kamuoyu baskısı.",
-    "temel_kazanim": "Nadir hastalıklara yönelik ilaç geliştiren kurumlara vergi indirimleri, klinik danışmanlık ve pazar münhasırlığı (ABD'de 7 yıl, AB'de 10 yıl) tanıyarak yüzlerce yeni nadir hastalık tedavisinin geliştirilmesini sağladı.",
-    "sinirlilik_ve_guncel_gerilim": "'Yetim ilaç paradoksu': Pazar münhasırlığı dönemindeki yüksek fiyatlama, gen tedavileri ve biyolojik ilaçların milyon dolarlık fiyatlara çıkmasına yol açtı; tanımlı nadir hastalıkların yüzde 90'ından fazlasında hâlâ onaylı tedavi bulunmuyor ve fonlar sosyoekonomik/ırksal olarak eşitsiz dağılıyor. AB'nin 141/2000 sayılı yetim ilaç tüzüğü, 3 Aralık 2026'da AB Resmî Gazetesi'nde yayımlanan ve 23 Aralık 2026'da yürürlüğe giren ilaç mevzuatı paketiyle (Tüzük (AB) 2026/2648 ve Direktif (AB) 2026/2649) yürürlükten kaldırılmaktadır; yeni kurallar iki yıllık geçiş süresinin ardından uygulanacaktır.",
+    "tetikleyen_tarihsel_baglam": "Ticari kârlılığı düşük görüldüğü için ilaç şirketlerince terk edilen nadir hastalık hastalarının ve hasta/aile örgütlerinin (NORD) yoğun kamuoyu baskısı.",
+    "temel_kazanim": "Nadir hastalıklara yönelik ilaç geliştiren kurumlara vergi indirimi, protokol danışmanlığı ve 7 yıllık pazar münhasırlığı tanıyarak yüzlerce yeni tedavinin ruhsat almasını sağladı.",
+    "sinirlilik_ve_guncel_gerilim": "7 yıllık münhasırlık ve kamu fonlu temel keşiflerin ticarileşmesi, gen tedavileri ile biyolojik ilaçlarda milyon dolarlık fiyatlara ve 'yetim ilaç paradoksu'na yol açmıştır.",
     "bagli_vaka_idler": [
       "nadir-hastaliklar-yetim-ilac-paradoksu"
     ],
-    "referans": "U.S. Orphan Drug Act (Public Law 97-414, 1983); Regulation (EC) No 141/2000 (Tüzük (AB) 2026/2648 ile yürürlükten kaldırılmaktadır)",
-    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32000R0141",
-    "url_etiketi": "EUR-Lex / ABD Yasası"
+    "referans": "U.S. Orphan Drug Act, Public Law 97-414, 96 Stat. 2049 (4 Ocak 1983)",
+    "url": "https://www.govinfo.gov/content/pkg/STATUTE-96/pdf/STATUTE-96-Pg2049.pdf",
+    "url_etiketi": "ABD Public Law 97-414 (PDF)"
   },
   {
     "id": "nih-revitalization-act-1993",
@@ -325,6 +342,23 @@
     "url_etiketi": "Resmî Mevzuat"
   },
   {
+    "id": "ab-yetim-ilac-tuzugu-2000",
+    "yil": 2000,
+    "donem_etiketi": "2000",
+    "belge_adi": "AB Yetim İlaç Tüzüğü (Tüzük (AT) No 141/2000)",
+    "kurum_veya_kaynak": "Avrupa Parlamentosu ve Konseyi",
+    "kategori": "Yasal Düzenleme / Mevzuat",
+    "tetikleyen_tarihsel_baglam": "Avrupa Birliği genelinde 10.000'de 5'ten az kişiyi etkileyen nadir hastalıklarda klinik geliştirme teşviklerinin üye devletler arasında ortak çerçeveye bağlanması ihtiyacı.",
+    "temel_kazanim": "AB genelinde nadir hastalık ilaçlarına ruhsat sonrası 10 yıllık pazar münhasırlığı ve bilimsel danışmanlık teşvikleri getirerek Avrupa yetim ilaç geliştirme ekosistemini kurdu.",
+    "sinirlilik_ve_guncel_gerilim": "Tanımlı nadir hastalıkların yüzde 90'ından fazlasında hâlâ onaylı tedavi bulunmamaktadır. 141/2000 sayılı Tüzük, 3 Aralık 2026'da AB Resmî Gazetesi'nde yayımlanan ve 23 Aralık 2026'da yürürlüğe giren yeni ilaç paketiyle (Tüzük (AB) 2026/2648 ve Direktif (AB) 2026/2649) yürürlükten kaldırılmaktadır; yeni kurallar iki yıllık geçiş süresinin ardından uygulanacaktır.",
+    "bagli_vaka_idler": [
+      "nadir-hastaliklar-yetim-ilac-paradoksu"
+    ],
+    "referans": "Regulation (EC) No 141/2000 of the European Parliament and of the Council (16 Aralık 1999; Resmî Gazete 22.01.2000)",
+    "url": "https://eur-lex.europa.eu/eli/reg/2000/141/oj",
+    "url_etiketi": "EUR-Lex (141/2000)"
+  },
+  {
     "id": "doha-bildirgesi-2001",
     "yil": 2001,
     "donem_etiketi": "2001",
@@ -343,21 +377,55 @@
     "url_etiketi": "DTÖ Doha Metni"
   },
   {
+    "id": "tck-madde-287-genital-muayene-2004",
+    "yil": 2004,
+    "donem_etiketi": "2004",
+    "belge_adi": "5237 Sayılı Türk Ceza Kanunu — Madde 287 (Genital Muayene)",
+    "kurum_veya_kaynak": "Türkiye Büyük Millet Meclisi (TBMM)",
+    "kategori": "Ulusal Mevzuat / Beden Özerkliği",
+    "tetikleyen_tarihsel_baglam": "1990'lı yıllardan itibaren kadın hakları örgütlerinin, Türk Tabipleri Birliğinin (TTB) ve Adli Tıp Uzmanlarının rızasız ve tıbbi endikasyon dışı bekâret muayenelerine karşı yürüttüğü etik ve hukuki mücadele.",
+    "temel_kazanim": "Yetkili hâkim ve savcı kararı olmaksızın kişiyi genital muayeneye gönderen veya bu muayeneyi yapan fail hakkında hapis cezası öngörerek idari/okul/aile kaynaklı keyfî genital muayene pratiklerini ceza hukuku kapsamına aldı.",
+    "sinirlilik_ve_guncel_gerilim": "Bulaşıcı hastalıklarla mücadele amacıyla kanun/tüzük hükümleri çerçevesinde yapılan muayeneler istisna tutulmuştur; ayrıca düzenleme, yetkili savcı veya hâkim kararı bulunduğunda bireyin kendi aydınlatılmış rızasını açık bir ön şart olarak aramamıştır.",
+    "bagli_vaka_idler": [
+      "bekaret-muayeneleri-ve-tck-287-1994"
+    ],
+    "referans": "5237 Sayılı Türk Ceza Kanunu, Madde 287 (Kabul: 26.09.2004, RG 12.10.2004, Sayı: 25611)",
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5237&MevzuatTur=1&MevzuatTertip=5",
+    "url_etiketi": "Mevzuat (5237 s. TCK)"
+  },
+  {
+    "id": "uk-human-tissue-act-2004",
+    "yil": 2004,
+    "donem_etiketi": "2004",
+    "belge_adi": "Birleşik Krallık İnsan Dokusu Yasası (Human Tissue Act 2004)",
+    "kurum_veya_kaynak": "Birleşik Krallık Parlamentosu",
+    "kategori": "Ulusal Mevzuat / Beden Özerkliği",
+    "tetikleyen_tarihsel_baglam": "Liverpool Alder Hey Çocuk Hastanesi (Redfern Raporu, 2001) ve Bristol Royal Infirmary soruşturmalarında binlerce çocuğun organ ve dokularının ebeveynlerin aydınlatılmış bilgisi ve açık rızası olmadan alınıp saklandığının ortaya çıkması.",
+    "temel_kazanim": "Yaşayan bireylerden veya ölümden sonra insan organı ve dokularının alınması, saklanması ve araştırma/eğitim amaçlı kullanılmasında 'uygun onam' (appropriate consent) ilkesini temel yasal standart hâline getirdi ve İnsan Dokusu Kurumunu (HTA) kurdu.",
+    "sinirlilik_ve_guncel_gerilim": "Adli otopsi yetkileri ile mevcut geçmiş dönem arşiv materyalleri açısından geçiş istisnaları bulunmakta olup, yasalaşma süreci acılı ailelerin yıllarca süren kamusal mücadelesinin ardından gelebilmiştir.",
+    "bagli_vaka_idler": [
+      "alder-hey-organ-saklama-ve-insan-dokusu-yasasi-1988"
+    ],
+    "referans": "Human Tissue Act 2004, 2004 Chapter 30 (Royal Assent: 15 November 2004; fully in force 1 September 2006)",
+    "url": "https://www.legislation.gov.uk/ukpga/2004/30/contents",
+    "url_etiketi": "UK Legislation (2004 c. 30)"
+  },
+  {
     "id": "turkiye-kot-kumlama-yasagi-2009",
     "yil": 2009,
-    "donem_etiketi": "2009–2011",
-    "belge_adi": "Türkiye Kot Kumlama Yasağı Genelgesi ve 6111 Sayılı Kanun Silikozis Hakkı",
-    "kurum_veya_kaynak": "T.C. Sağlık Bakanlığı (Genelge 2009/24) ve TBMM (6111 Sayılı Kanun)",
-    "kategori": "Ulusal Mevzuat / Hasta Hakları",
-    "tetikleyen_tarihsel_baglam": "Kayıt dışı tekstil atölyelerinde genç işçilerde görülen ölümcül akut silikozis salgınının hekimler (Dr. Metin Akgün, Prof. Dr. Zeki Kılıçaslan, TTB) ve Kot Kumlama İşçileri Dayanışma Komitesi tarafından belgelenmesi.",
-    "temel_kazanim": "Türkiye, 27 Mart 2009'da yayımlanan 2009/24 sayılı Genelge ile kot ve tekstilde silika kumlamayı ulusal düzeyde yasaklayan erken ülkelerden biri oldu; 25 Şubat 2011 tarihli 6111 sayılı Kanun ile 2022 sayılı Kanun Geçici Madde 2 üzerinden sigortasız hastalara da aylık bağlanması sağlandı.",
-    "sinirlilik_ve_guncel_gerilim": "Ölümcül üretim sürecinin yasaklanmasından sonra üretimin denetimsiz başka ülkelere kayma riski sürerken, hak savunucuları bağlanan aylığın 2022 sayılı sosyal yardım yasası yerine tam meslek hastalığı sigortası statüsüne alınmasını savunmaya devam etmektedir.",
+    "donem_etiketi": "2009",
+    "belge_adi": "Kot Taşlamada Silika Kumlama Yasağı (2009/24 Sayılı Genelge)",
+    "kurum_veya_kaynak": "T.C. Sağlık Bakanlığı",
+    "kategori": "Ulusal Mevzuat / İş Sağlığı",
+    "tetikleyen_tarihsel_baglam": "Kayıt dışı kot kumlama atölyelerinde silika tozu nedeniyle akut silikozis gelişen işçilerin hak arayışı ve göğüs hastalıkları hekimlerinin vakaları klinik ve kamuoyu düzeyinde belgeleyen çalışmaları.",
+    "temel_kazanim": "27 Mart 2009 tarihli 2009/24 sayılı Genelge ile Türkiye'de tekstil ve kot beyazlatma işlerinde kumlama işlemi ulusal düzeyde yasaklandı; işyeri silikozis maruziyetini durduran öncü ulusal adım atıldı.",
+    "sinirlilik_ve_guncel_gerilim": "Yasağın fiilî uygulamasında denetim ve kayıt dışı atölye takibi kritik önem taşırken, genelge öncesi maruz kalmış ve sigortasız çalıştırılmış işçilerin gelir/sağlık güvencesi sorunu 2011 yasal düzenlemesine kadar çözümsüz kaldı.",
     "bagli_vaka_idler": [
       "silikozis-ve-kot-taslama-iscileri-2005"
     ],
-    "referans": "T.C. Sağlık Bakanlığı Genelge 2009/24 (27.03.2009); 6111 sayılı Kanun Geçici Madde 2 (RG 25.02.2011, 27857)",
-    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6111&MevzuatTur=1&MevzuatTertip=5",
-    "url_etiketi": "Resmî Mevzuat"
+    "referans": "T.C. Sağlık Bakanlığı Temel Sağlık Hizmetleri Genel Müdürlüğü, 2009/24 Sayılı Genelge (27 Mart 2009)",
+    "url": "https://dosyasb.saglik.gov.tr/Eklenti/48333/0/kot-kum-genelgesipdf.pdf",
+    "url_etiketi": "Sağlık Bakanlığı Genelgesi (PDF)"
   },
   {
     "id": "guatemala-resmi-ozur-ve-pcsbi-2010",
@@ -375,6 +443,23 @@
     "referans": "PCSBI, 'Ethically Impossible': STD Research in Guatemala from 1946 to 1948 (2011)",
     "url": "https://bioethicsarchive.georgetown.edu/pcsbi/",
     "url_etiketi": "PCSBI Resmî Rapor"
+  },
+  {
+    "id": "silikozis-sosyal-guvence-kanunu-6111-2011",
+    "yil": 2011,
+    "donem_etiketi": "2011",
+    "belge_adi": "6111 Sayılı Kanun — Sigortasız Silikozis Hastalarına Aylık Bağlanması",
+    "kurum_veya_kaynak": "Türkiye Büyük Millet Meclisi (TBMM)",
+    "kategori": "Ulusal Mevzuat / İş Sağlığı",
+    "tetikleyen_tarihsel_baglam": "2009 kot kumlama yasağı sonrasında, geçmişte kayıt dışı atölyelerde çalıştırıldığı için meslek hastalığı maluliyetinden yararlanamayan yüzlerce silikozis işçisi ile Kot Taşlama İşçileri Dayanışma Komitesinin mücadelesi.",
+    "temel_kazanim": "25 Şubat 2011 tarihli 6111 sayılı Kanun'la 2022 sayılı Kanun'a Geçici Madde 2 eklenerek sigortasız çalıştırılmış ve meslekte kazanma gücünü %15 ve üzeri kaybetmiş silikozis hastalarına düzenli aylık ve sağlık güvencesi sağlandı.",
+    "sinirlilik_ve_guncel_gerilim": "Başvuru süre kısıtlamaları, sağlık kurulu oran eşikleri ve erken yaşta yaşamını yitiren genç işçilerin geride kalan ailelerine yönelik tazminat mekanizmaları eksik kalmıştır.",
+    "bagli_vaka_idler": [
+      "silikozis-ve-kot-taslama-iscileri-2005"
+    ],
+    "referans": "6111 Sayılı Kanun (Kabul: 13.02.2011, RG 25.02.2011, Sayı: 27857 1. Mükerrer; 2022 sayılı Kanun Geçici Madde 2)",
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6111&MevzuatTur=1&MevzuatTertip=5",
+    "url_etiketi": "Mevzuat (6111 s. Kanun)"
   },
   {
     "id": "hela-genom-anlasmasi-2013",
@@ -466,22 +551,40 @@
     "url_etiketi": "TRUST Kodu"
   },
   {
-    "id": "irksal-katsayilarin-kaldirilmasi-2021-2023",
+    "id": "nkf-asn-egfr-irk-reformu-2021",
     "yil": 2021,
-    "donem_etiketi": "2021 & 2023",
-    "belge_adi": "Klinik Formüllerden Irk Katsayılarının Kaldırılması (eGFR ve Spirometri)",
-    "kurum_veya_kaynak": "NKF-ASN Görev Gücü (2021) ve Amerikan Toraks Derneği - ATS (2023)",
+    "donem_etiketi": "2021",
+    "belge_adi": "Böbrek Fonksiyonu (eGFR) Hesabından Irk Katsayısının Kaldırılması",
+    "kurum_veya_kaynak": "NKF-ASN Ortak Görev Gücü (ABD Ulusal Böbrek Vakfı & Amerikan Nefroloji Derneği)",
     "kategori": "Klinik Standart Reformu",
-    "tetikleyen_tarihsel_baglam": "Tıp öğrencileri, klinisyenler ve araştırmacıların, kölelik dönemi önyargılarından miras kalan ırksal düzeltme katsayılarının siyah hastaların böbrek nakli ve solunum tedavisine erişimini geciktirdiğini kanıtlayan çalışmaları.",
-    "temel_kazanim": "2021'de böbrek fonksiyonu (eGFR) hesabından, 2023'te ise solunum fonksiyon testlerinden (spirometri) ırka dayalı referans düzeltmeleri resmen kaldırılarak ırktan bağımsız yeni standartlara geçildi.",
-    "sinirlilik_ve_guncel_gerilim": "Tıbbi cihaz kalibrasyonlarındaki (nabız oksimetresi) ve sağlık yönetiminde kullanılan yapay zekâ algoritmalarındaki tarihsel veri önyargılarının giderilmesi hâlâ devam eden bir düzenleyici mücadele alanıdır.",
+    "tetikleyen_tarihsel_baglam": "Tıp öğrencileri, klinisyenler ve epidemiyologların, tarihsel ırk düzeltme katsayılarının siyah hastaların böbrek nakli bekleme listelerine ve uzman bakımına erişimini geciktirdiğini kanıtlayan çalışmaları.",
+    "temel_kazanim": "2021 yılında yayımlanan NKF-ASN Görev Gücü uzlaşısı ile tahmini glomerüler filtrasyon hızı (eGFR) formüllerinden ırk katsayısı çıkarılarak ırktan bağımsız yeni standartlara geçildi.",
+    "sinirlilik_ve_guncel_gerilim": "Formül değişikliğinin tüm hastane laboratuvar sistemlerine eşzamanlı entegrasyonu ve geriye dönük bekleme süresi kayıplarının telafisi uzun vadeli izlem gerektirmektedir.",
     "bagli_vaka_idler": [
       "ilac-dozlari-genetik-ve-klinik-formuller",
       "bugunun-karanlik-odalari-veri-onyargisi"
     ],
-    "referans": "C. Delgado et al. (NKF-ASN Task Force), AJKD/JASN (2021); N. R. Bhakta et al. (ATS Official Statement), AJRCCM (2023)",
+    "referans": "C. Delgado et al. (NKF-ASN Task Force), 'A Unifying Approach for GFR Estimation: Recommendations of the NKF-ASN Task Force on Reassessing the Inclusion of Race in Diagnosing Kidney Diseases', J Am Soc Nephrol, 32(12), 2021, 2994–3015 (PMID: 34556489)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34556489/",
+    "url_etiketi": "PubMed (JASN 2021)"
+  },
+  {
+    "id": "ats-spirometri-irk-reformu-2023",
+    "yil": 2023,
+    "donem_etiketi": "2023",
+    "belge_adi": "Solunum Fonksiyon Testlerinden (Spirometri) Irk Düzeltmelerinin Kaldırılması",
+    "kurum_veya_kaynak": "Amerikan Toraks Derneği (ATS)",
+    "kategori": "Klinik Standart Reformu",
+    "tetikleyen_tarihsel_baglam": "Spirometri cihazlarındaki varsayılan ırk/etnisite düzeltmelerinin tarihsel önyargılara dayandığını ve meslek hastalığı ile maluliyet değerlendirmelerinde eşitsizlik ürettiğini gösteren klinik araştırmalar.",
+    "temel_kazanim": "2023 ATS Resmî Bildirisi ile spirometri yorumlamasında ırk ve etnisiteye özgü referans denklemlerinin yerine ırktan bağımsız ortak (race-neutral) GLI referans standardına geçilmesi önerildi.",
+    "sinirlilik_ve_guncel_gerilim": "Cihaz donanımlarındaki tarihsel kalibrasyon önyargıları (nabız oksimetresi) ile sağlık yapay zekâsı modellerindeki veri temsil açığı hâlâ aktif düzenleyici mücadele alanıdır.",
+    "bagli_vaka_idler": [
+      "ilac-dozlari-genetik-ve-klinik-formuller",
+      "bugunun-karanlik-odalari-veri-onyargisi"
+    ],
+    "referans": "N. R. Bhakta et al. (ATS Official Statement), 'Race and Ethnicity in Pulmonary Function Test Interpretation: An Official American Thoracic Society Statement', AJRCCM, 207(8), 2023, 978–995 (PMID: 36973004)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36973004/",
-    "url_etiketi": "PubMed (ATS/NKF)"
+    "url_etiketi": "PubMed (ATS 2023)"
   },
   {
     "id": "elektronik-bilgilendirilmis-riza-yonetmeligi-2026",

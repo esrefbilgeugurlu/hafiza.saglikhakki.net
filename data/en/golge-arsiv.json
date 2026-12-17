@@ -169,6 +169,16 @@
       "resmi_tarihin_golgesi": "Blood samples donated for Type 2 diabetes research were repurposed under vague broad consent language for unapproved studies on schizophrenia, inbreeding, and migration.",
       "geri_kazanilan_hafiza": "After discovering the secondary use at a 2003 dissertation presentation, councilwoman Carletta Tilousi spearheaded a landmark lawsuit resulting in the 2010 return of remaining frozen vials and Indigenous genomic consent safeguards.",
       "bagli_vaka_id": "havasupai-kabilesi-genetik-onam-davasi-1990"
+    },
+    {
+      "id": "clara-maass",
+      "isim": "Clara Maass",
+      "rol_etiketi": "Paid the Price / Witness",
+      "donem": "1876–1901",
+      "cografya": "Havana, Cuba / USA",
+      "resmi_tarihin_golgesi": "While the 1900–1901 yellow fever trials are remembered chiefly as Walter Reed's triumph, the fatal cost paid by nurse Clara Maass—who died after infected mosquito bites at Las Animas Hospital in 1901—was long relegated to footnotes.",
+      "geri_kazanilan_hafiza": "A 25-year-old Spanish-American War nurse, Clara Maass was the only woman and only American civilian to die in the Havana yellow fever experiments on August 24, 1901; her death spurred public outcry that helped bring human yellow fever inoculation experiments to an end.",
+      "bagli_vaka_id": "walter-reed-sari-humma-onam-sozlesmeleri-1900"
     }
   ],
   "arsivsel_sessizlik": [
@@ -270,6 +280,15 @@
       "adini_neden_bilmiyoruz": "Working in unregistered, unventilated workshops without social security contracts meant that once young workers developed acute silicosis, they appeared in neither employer payrolls nor official occupational-disease statistics until fellow workers and pulmonologists documented them.",
       "kayit_turu": "Clinical Registry Data & Law No. 6111 Parliamentary Records",
       "bagli_vaka_id": "silikozis-ve-kot-taslama-iscileri-2005"
+    },
+    {
+      "id": "sessizlik-treloars-ogrencileri",
+      "cerceve_etiketi": "[ BOARDING SCHOOL CLINIC — FACTOR VIII / IX LEDGERS ]",
+      "donem_ve_yer": "Alton, Hampshire, United Kingdom, 1970–1987",
+      "baslik": "Haemophilia Pupils at Lord Mayor Treloar College",
+      "adini_neden_bilmiyoruz": "Boys with haemophilia boarding at the residential school were treated with imported blood concentrates while families were not adequately warned of viral risks and clinical data were collected without meaningful consent; as documented by the Infected Blood Inquiry (2024), at least 75 of 122 pupils died following HIV and hepatitis infections.",
+      "kayit_turu": "UK Infected Blood Inquiry Final Report (2024)",
+      "bagli_vaka_id": "ingiltere-kontamine-kan-sorusturmasi-1970"
     }
   ]
 }

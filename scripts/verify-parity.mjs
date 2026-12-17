@@ -170,13 +170,27 @@ function main() {
   assert.equal(tr.nesneler.length, 9, "TR objects count must be 9");
   assert.equal(en.nesneler.length, 9, "EN objects count must be 9");
 
-  assert.equal(tr.golge.ismi_geri_verilenler.length, 17, "TR reclaimed names must be 17");
-  assert.equal(en.golge.ismi_geri_verilenler.length, 17, "EN reclaimed names must be 17");
-  assert.equal(tr.golge.arsivsel_sessizlik.length, 11, "TR archival silence frames must be 11");
-  assert.equal(en.golge.arsivsel_sessizlik.length, 11, "EN archival silence frames must be 11");
+  assert.equal(tr.golge.ismi_geri_verilenler.length, 18, "TR reclaimed names must be 18");
+  assert.equal(en.golge.ismi_geri_verilenler.length, 18, "EN reclaimed names must be 18");
+  assert.equal(tr.golge.arsivsel_sessizlik.length, 12, "TR archival silence frames must be 12");
+  assert.equal(en.golge.arsivsel_sessizlik.length, 12, "EN archival silence frames must be 12");
 
-  assert.equal(tr.etik.length, 28, "TR ethics milestones must be 28");
-  assert.equal(en.etik.length, 28, "EN ethics milestones must be 28");
+  assert.equal(tr.etik.length, 34, "TR ethics milestones must be 34");
+  assert.equal(en.etik.length, 34, "EN ethics milestones must be 34");
+
+  for (const openFile of [
+    "tibbin-hafizasi-vakalar-tr.csv",
+    "tibbin-hafizasi-vakalar-tr.json",
+    "tibbin-hafizasi-kaynaklar-tr.csv",
+    "tibbin-hafizasi-kaynaklar-tr.json",
+    "memory-of-medicine-dossiers-en.csv",
+    "memory-of-medicine-dossiers-en.json",
+    "memory-of-medicine-sources-en.csv",
+    "memory-of-medicine-sources-en.json",
+  ]) {
+    const absOpen = path.join(ROOT, "public", "open-data", openFile);
+    assert.ok(fs.existsSync(absOpen) && fs.statSync(absOpen).size > 200, `Missing/empty open-data file: ${openFile}`);
+  }
 
   assert.equal(tr.belgeler.length, 16, "TR primary documents must be 16");
   assert.equal(en.belgeler.length, 16, "EN primary documents must be 16");
@@ -366,12 +380,12 @@ function main() {
   assert.equal(tr.sunum.slaytlar.length, 20, "TR deck must contain 20 slides");
   assert.equal(en.sunum.slaytlar.length, 20, "EN deck must contain 20 slides");
   assert.ok(
-    tr.sunum.slaytlar[0].vurgulu_metrikler.some((m) => m.includes("28")),
-    "TR Slide 01 must reflect 28 ethics milestones"
+    tr.sunum.slaytlar[0].vurgulu_metrikler.some((m) => m.includes("34")),
+    "TR Slide 01 must reflect 34 ethics milestones"
   );
   assert.ok(
-    en.sunum.slaytlar[0].vurgulu_metrikler.some((m) => m.includes("28")),
-    "EN Slide 01 must reflect 28 ethics milestones"
+    en.sunum.slaytlar[0].vurgulu_metrikler.some((m) => m.includes("34")),
+    "EN Slide 01 must reflect 34 ethics milestones"
   );
   assert.ok(
     tr.sunum.slaytlar[0].alt_baslik.includes("52") && en.sunum.slaytlar[0].alt_baslik.includes("52"),
@@ -433,7 +447,7 @@ function main() {
     ["EN sunum", "data/en/sunum.json"],
   ]) {
     const rawDeck = fs.readFileSync(path.join(ROOT, relPath), "utf8");
-    for (const stale of ["26 etik", "26 ethics", "(26)", "26 Dönüm", "26 Milestones", "1900–2023", "12/12"]) {
+    for (const stale of ["26 etik", "26 ethics", "(26)", "26 Dönüm", "26 Milestones", "28 Etik", "28 Ethics", "28 etik", "28 ethics", "(28)", "28 Dönüm", "28 Milestones", "17+11", "246 Kayıt", "246 Entries", "1900–2023", "12/12"]) {
       assert.ok(!rawDeck.includes(stale), `Stale counter '${stale}' found in ${label} (${relPath})`);
     }
   }

@@ -1073,6 +1073,22 @@
         "tr": "Kot işçileri ve hekimlerin 2009 ulusal yasağıyla durdurduğu akut silikozis tablosunu belgeleyen ILO akciğer radyografisi.",
         "en": "ILO standard chest radiograph illustrating the occupational silicosis halted through Turkey's 2009 sandblasting ban."
       }
+    },
+    "clara-maass": {
+      "src": "/archive-media/clara-maass.webp",
+      "year": {
+        "tr": "y. 1900",
+        "en": "c. 1900"
+      },
+      "source": {
+        "tr": "Tarihî Portre / Wikimedia (File:Clara Maass.jpg · Kamu Malı / PD-US)",
+        "en": "Historical Portrait / Wikimedia (File:Clara Maass.jpg · Public Domain / PD-US)"
+      },
+      "license": "Public Domain",
+      "caption": {
+        "tr": "Havana sarı humma deneylerinde 1901'de yaşamını yitiren hemşire Clara Maass.",
+        "en": "Nurse Clara Maass, who died during the 1901 Havana yellow fever experiments."
+      }
     }
   },
   "milestones": {
@@ -1191,8 +1207,8 @@
     "turkiye-kot-kumlama-yasagi-2009": {
       "src": "/archive-media/silicosis-ilo-radiograph.jpg",
       "year": {
-        "tr": "2009–2011",
-        "en": "2009–2011"
+        "tr": "27 Mart 2009 (ILO Standart Radyografisi)",
+        "en": "March 27, 2009 (ILO Standard Radiograph)"
       },
       "source": {
         "tr": "ILO Silicosis Standard / Wikimedia Commons",
@@ -1200,8 +1216,8 @@
       },
       "license": "CC0",
       "caption": {
-        "tr": "2009 kot kumlama yasağı ve 6111 sayılı Kanun ile silikozis işçilerine maluliyet hakkı.",
-        "en": "2009 textile sandblasting ban and Law No. 6111 silicosis pension reform."
+        "tr": "27 Mart 2009 tarihli 2009/24 sayılı Genelge ile yasaklanan kot kumlama kaynaklı silikozis bulgularını gösteren ILO standart radyografisi.",
+        "en": "ILO standard silicosis radiograph illustrating occupational silicosis addressed by the March 27, 2009 Circular No. 2009/24 ban."
       }
     },
     "reich-insan-deneyleri-yonergesi-1931": {

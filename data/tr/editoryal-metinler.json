@@ -114,6 +114,13 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "18 Aralık 2026",
+      "surum": "v2.4.0",
+      "baslik": "Gölge Arşiv (18+12) & Etik Çizelge (34) Genişletmesi, Y4 Kart Ayrımı, Açık Veri CSV/JSON, Yaşayan Kişiler Politikası & Kalıcı DOI Yükseltmeleri",
+      "aciklama": "Gölge Arşiv'e hemşire Clara Maass (kamu malı portresiyle adlı kayıt) ve Lord Mayor Treloar College hemofili öğrencileri (boş çerçeve) eklendi (18+12=30 kayıt). Direniş & Etik çizelgesi 28'den 34 dönüm noktasına çıkarıldı: birleşik 4 kart (1974/1979, 1983/2000, 2009/2011, 2021/2023) tek belge bazında ayrıştırıldı ve 2004 TCK m. 287 ile 2004 Birleşik Krallık Human Tissue Act eklendi; böylece toplu kaynakça 218+34=252 kayda ulaştı. Metodoloji sayfasına bağımsız Yaşayan Kişiler ve Kişilik Hakları Politikası kutusu ile CC BY-NC-SA 4.0 TR/EN CSV & JSON Açık Veri Paketi indirme alanı eklendi; ayrıca 8 akademik kitap kaynağı kalıcı Crossref DOI bağlantılarına yükseltildi ve 2252 s. Kanun (RG 2420, s. 2635–2636) ile Dilovası 2006 TBMM Raporu (Sıra Sayısı: 1273) künyeleri kesinleştirildi.",
+      "bagli_vaka_id": "walter-reed-sari-humma-onam-sozlesmeleri-1900"
+    },
+    {
+      "tarih": "18 Aralık 2026",
       "surum": "v2.3.1",
       "baslik": "5. Tur Canlı Denetim Doğrulamaları, Arşiv Linki/Görsel Künyesi Kalibrasyonu (G18–G25)",
       "aciklama": "İngilizce Slayt 01 alt başlığındaki vaka sayacı 52 olarak eşitlendi; TR ve EN Slayt 08'deki TCK m. 287 nedensellik anlatımı düzeltildi; bekâret muayeneleri dosyasındaki DSÖ/WHO/OHCHR bağlantısı doğrudan WHO-RHR-18.15 yayın sayfasına, Walter Reed 1900 sözleşme bağlantısı Virginia Üniversitesi ArchivesSpace öğe sayfasına ve TTB kaynak etiketi 'TTB Sitesinde Ara' açıklamasına geçirildi; Heybeliada dış cephe fotoğrafı künyesi (31 Mayıs 2008 · Homonihilis · Kamu Malı) ve asbest tremolit görsel altı doğrulandı; 2014 DSÖ Saygılı Doğum Bildirgesi vaka eşlemesi ve Lobotomi/Vipeholm dosyası açılış cümlesi çift ortak mekanizma yapısıyla hizalandı.",
