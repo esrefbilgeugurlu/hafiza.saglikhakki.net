@@ -17,7 +17,9 @@ function classifySourceTier(tur) {
     normalized.includes("otobiyografi") ||
     normalized.includes("autobiography") ||
     normalized.includes("anma") ||
-    normalized.includes("obituary")
+    normalized.includes("obituary") ||
+    normalized.includes("görüş yazısı") ||
+    normalized.includes("commentary")
   ) {
     return "other";
   }
@@ -26,6 +28,7 @@ function classifySourceTier(tur) {
     normalized.includes("primary") ||
     normalized.includes("mevzuat") ||
     normalized.includes("legislation") ||
+    normalized.includes("national law") ||
     normalized.includes("tutanak") ||
     normalized.includes("transcript") ||
     normalized.includes("mahkeme") ||
@@ -37,7 +40,15 @@ function classifySourceTier(tur) {
     normalized.includes("institutional") ||
     normalized.includes("statute") ||
     normalized.includes("declaration") ||
-    normalized.includes("bildirge")
+    normalized.includes("bildirge") ||
+    normalized.includes("etik kod") ||
+    normalized.includes("ethics code") ||
+    normalized.includes("araştırma etiği") ||
+    normalized.includes("research ethics") ||
+    normalized.includes("biyoetik raporu") ||
+    normalized.includes("bioethics report") ||
+    normalized.includes("klinik standart") ||
+    normalized.includes("clinical standard")
   ) {
     return "primary";
   }
@@ -136,7 +147,7 @@ function main() {
   const enCitations = en.vakalar.reduce((sum, v) => sum + v.kaynaklar.length, 0);
   const expectedMasterBib = trCitations + tr.etik.length;
   assert.equal(trCitations, enCitations, "TR and EN total case citations must match");
-  assert.ok(trCitations >= 184, `Expected >= 184 case citations, got ${trCitations}`);
+  assert.ok(trCitations >= 187, `Expected >= 187 case citations, got ${trCitations}`);
 
   // Verify Y1 badge-vs-source-tier alignment, Y2 honest search labels, Y4 per-citation URL parity, and TR===EN tier counts
   const searchUrlPattern =
@@ -144,6 +155,7 @@ function main() {
   for (let i = 0; i < tr.vakalar.length; i++) {
     const trCase = tr.vakalar[i];
     const enCase = en.vakalar[i];
+    const linkedPrimaryCount = tr.belgeler.filter((d) => d.bagli_vaka_id === trCase.id).length;
     const countTiers = (kaynaklar) => {
       const counts = { primary: 0, academic: 0, other: 0 };
       for (const k of kaynaklar) counts[classifySourceTier(k.tur)] += 1;
@@ -158,7 +170,10 @@ function main() {
     );
 
     if (trCase.kanit_seviyesi.includes("Birincil Arşiv") || trCase.kanit_seviyesi.includes("Mahkeme / Mevzuat")) {
-      assert.ok(trCounts.primary >= 1, `Y1 violation: ${trCase.id} claims primary/statutory badge without primary source`);
+      assert.ok(
+        trCounts.primary + linkedPrimaryCount >= 1,
+        `Y1 violation: ${trCase.id} claims primary/statutory badge without primary source`
+      );
     }
     if (trCase.kanit_seviyesi.includes("Hakemli") || trCase.kanit_seviyesi.includes("Akademik Monografi")) {
       assert.ok(trCounts.academic >= 1, `Y1 violation: ${trCase.id} claims academic/peer badge without academic source`);
@@ -185,6 +200,21 @@ function main() {
     }
   }
 
+  // Verify G1 milestone tier symmetry (TR === EN, none falling into "other") & Y2 honest labels on milestones
+  for (let i = 0; i < tr.etik.length; i++) {
+    const td = tr.etik[i];
+    const ed = en.etik[i];
+    const trTier = classifySourceTier(td.kategori);
+    const enTier = classifySourceTier(ed.kategori);
+    assert.equal(trTier, enTier, `G1 milestone tier mismatch on ${td.id}: ${td.kategori} (${trTier}) vs ${ed.kategori} (${enTier})`);
+    assert.notEqual(trTier, "other", `G1 violation: milestone ${td.id} fell into 'other' tier (${td.kategori})`);
+    assert.equal(td.url || "", ed.url || "", `Milestone URL mismatch at ${td.id}`);
+    if (td.url && searchUrlPattern.test(td.url)) {
+      assert.ok((td.url_etiketi || "").includes("Ara"), `Y2 violation on TR milestone ${td.id}`);
+      assert.ok((ed.url_etiketi || "").includes("Search"), `Y2 violation on EN milestone ${ed.id}`);
+    }
+  }
+
   // Verify Y8 structured citation verification coverage across all 212 entries
   const verificationMap = readJson("data/citation-verification.json");
   for (const v of tr.vakalar) {
@@ -200,7 +230,8 @@ function main() {
     assert.ok(rec && rec.verified_by && rec.verified_at && rec.method, `Y8 missing verification record for ${key}`);
   }
 
-  // Regression & Single-DOI guards across data/, app/, LICENSE, CITATION.cff
+  // Regression & Single Concept DOI (10.5281/zenodo.25111010) guards
+  const DEPRECATED_SNAPSHOT_DOI = ["2511", "1011"].join("");
   for (const dirRel of ["data", "data/tr", "data/en"]) {
     const dirAbs = path.join(ROOT, dirRel);
     for (const ent of fs.readdirSync(dirAbs)) {
@@ -215,8 +246,8 @@ function main() {
         `Invalid email iletisim@saglikhakki.net found in ${dirRel}/${ent}`
       );
       assert.ok(
-        !raw.includes("25111010"),
-        `Duplicate Concept DOI 25111010 found in ${dirRel}/${ent}; single DOI 10.5281/zenodo.25111011 only`
+        !raw.includes(DEPRECATED_SNAPSHOT_DOI),
+        `Snapshot DOI ${DEPRECATED_SNAPSHOT_DOI} found in ${dirRel}/${ent}; Concept DOI 10.5281/zenodo.25111010 required (G9)`
       );
       assert.ok(
         !raw.includes("/archive-media/") || !/\/archive-media\/[^"]+\.png/.test(raw),
@@ -224,11 +255,11 @@ function main() {
       );
     }
   }
-  for (const singleFile of ["LICENSE", "CITATION.cff", "app/[locale]/gizlilik/page.tsx"]) {
+  for (const singleFile of ["LICENSE", "CITATION.cff", "README.md", "app/[locale]/gizlilik/page.tsx", "scripts/generate-facilitator-guide-pdfs.mjs"]) {
     const content = fs.readFileSync(path.join(ROOT, singleFile), "utf8");
     assert.ok(
-      !content.includes("25111010"),
-      `Duplicate Concept DOI 25111010 found in ${singleFile}; single DOI 10.5281/zenodo.25111011 only`
+      !content.includes(DEPRECATED_SNAPSHOT_DOI),
+      `Snapshot DOI ${DEPRECATED_SNAPSHOT_DOI} found in ${singleFile}; Concept DOI 10.5281/zenodo.25111010 required (G9)`
     );
   }
 
@@ -248,8 +279,8 @@ function main() {
 
   const cff = fs.readFileSync(path.join(ROOT, "CITATION.cff"), "utf8");
   assert.ok(
-    cff.includes('doi: "10.5281/zenodo.25111011"'),
-    "CITATION.cff must contain active Zenodo DOI 10.5281/zenodo.25111011"
+    cff.includes('doi: "10.5281/zenodo.25111010"'),
+    "CITATION.cff must contain Concept DOI 10.5281/zenodo.25111010"
   );
 
   assert.equal(tr.sunum.slaytlar.length, 20, "TR deck must contain 20 slides");

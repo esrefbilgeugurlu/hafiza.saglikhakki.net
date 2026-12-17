@@ -78,13 +78,6 @@
     "belirsizlik_ve_sinir": "Tarihsel sınırlar: Kaynak makale Şaylıgil & Özden (2014) belgenin tarihini '26 Zilkade 933 (24 Ağustos 1524)' olarak vermekte olup Hicrî/Miladî çevrim kendi içinde tutarsızdır (26 Zilkade 933 Jülyen takvimiyle 24 Ağustos 1527'ye denk gelir; gün ve ayın tam örtüşmesi Hicrî yılın doğru, Miladî yılın hatalı verildiğini düşündürür); defter aslı (Bursa A-40/221a) paleografik inceleme gerektirdiğinden makale künyesi uyumsuzluk notuyla korunmuştur. Konya, Gaziantep ve Trablusşam'daki ek örnekler bu iki açık erişimli makalede değil genel Osmanlı tıp tarihi literatüründe anılmaktadır.",
     "kaynaklar": [
       {
-        "tur": "Birincil Arşiv",
-        "referans": "Bursa Şer'iyye Sicili, Defter A-40, Varak 221a (26 Zilkade 933 / 24 Ağustos 1527; kaynak makalede 1524 · PMC6074556 Fig. 1)",
-        "kanit_notu": "Ameliyat öncesi rıza ve tazminattan feragat (ibra) şartını kayda geçiren 16. yüzyıl Osmanlı kadı sicili birincil kaydı.",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6074556/figure/f1-asm-5-433/",
-        "url_etiketi": "PMC Fig. 1 (A-40/221a)"
-      },
-      {
         "tur": "Hakemli Makale",
         "referans": "Ömür Şaylıgil & Hilmi Özden, 'A written consent form dating back to 1524 in Bursa Ser'iye (Sharia Court) records and a proposal of a new start date for consent forms', Annals of Saudi Medicine, 34(5), 2014, 433–436 (PMID: 25827701 / PMC6074556)",
         "kanit_notu": "Bursa A-40/221a sicil kaydının tam metin sunumunu ve Figür 1 elyazması taramasını sağlar.",
@@ -97,6 +90,20 @@
         "kanit_notu": "Üsküdar Şer'iyye Sicilleri'nde (1622–1623 ve 1677) kadın cerrah Küpeli Saliha Hatun'un cerrahi müdahaleleri öncesinde düzenlenen rıza senetlerini belgeler.",
         "url": "https://doi.org/10.18521/ktd.523900",
         "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "M. A. Kara & Ş. Aksoy, 'On the Ottoman consent documents for medical interventions and the modern concept of informed consent', Saudi Medical Journal, 27(9), 2006, 1306–1310 (PMID: 16951763)",
+        "kanit_notu": "Şer'iyye sicillerindeki cerrahi rıza belgelerini çağdaş aydınlatılmış onam kavramı ve tıp etiği literatürüyle karşılaştırmalı olarak inceleyen bağımsız hakemli çalışma.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16951763/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Özlem Yenerer Çakmut, A. Özeroğlu & Gürkan Sert, 'How far back does medical consent go? A journey through Ottoman legal records in Ottoman Empire', Medical Humanities, 52(2), 2026, 199–204 (DOI: 10.1136/medhum-2025-013477; PMID: 40897539)",
+        "kanit_notu": "Osmanlı yargı kayıtlarındaki tıbbi rıza belgelerinin hukuki kapsamını ve tarihsel sürekliliğini inceleyen bağımsız hakemli makale.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40897539/",
+        "url_etiketi": "PubMed"
       }
     ],
     "review_note": "REVIEW-AFTER-EXPERT"
@@ -166,7 +173,7 @@
     "direnis_ve_karsi_bellek": "İstanbul ve Anadolu limanlarında zorunlu ceset muayenesi ve keyfî karantina sürelerine karşı yükselen toplumsal itirazlar; yerli Osmanlı hekimlerinin uluslararası sıhhiye meclisindeki kapitülasyon ayrıcalıklarına karşı yürüttüğü egemenlik ve halk sağlığı mücadelesi.",
     "bugunku_izi": "Salgın dönemlerinde karantina ve seyahat kısıtlamalarının bilimsel gerekliliğinin yanı sıra sosyal destek, barınma güvencesi ve eşit uygulanabilirlikle desteklenmesi zorunluluğu.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
-    "belirsizlik_ve_sinir": "Osmanlı karantinaları salgın hastalıkların yayılımını azaltmada somut başarı göstermiştir; arşiv tartışması karantinanın kendisinden ziyade sosyoekonomik yükün ve uluslararası müdahalenin nasıl dağıtıldığı üzerinedir.",
+    "belirsizlik_ve_sinir": "Osmanlı karantinaları salgın hastalıkların yayılımını azaltmada somut başarı göstermiştir; arşiv tartışması karantinanın kendisinden ziyade sosyoekonomik yükün ve uluslararası müdahalenin nasıl dağıtıldığı üzerinedir. Bu belgenin Osmanlıca metni uzman okumasındadır. Kod, tarih ve konu özeti Devlet Arşivleri kataloğundan alınmıştır; diğer ayrıntılar ön okumaya dayanır ve okuma tamamlandığında güncellenecektir.",
     "kaynaklar": [
       {
         "tur": "Birincil Arşiv",
@@ -372,7 +379,7 @@
     "direnis_ve_karsi_bellek": "Luigi Mongeri'nin zincirleme pratiğine son veren reform çabaları; günümüzde ruh sağlığı alanında kapatılma yerine toplum temelli bakım ve hasta hakları hareketleri.",
     "bugunku_izi": "Ruh sağlığı hastalarının damgalanmasıyla mücadele ve zorunlu yatış süreçlerinde şeffaf hukuki güvencelerin güçlendirilmesi.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
-    "belirsizlik_ve_sinir": "Toptaşı'ndaki ağır koşullar tek başına tıbbi ihmalin değil, 19. yüzyıl sonu ve 1. Dünya Savaşı yıllarındaki imparatorluk çapındaki ekonomik çöküşün ve kıtlığın da doğrudan sonucudur.",
+    "belirsizlik_ve_sinir": "Toptaşı'ndaki ağır koşullar tek başına tıbbi ihmalin değil, 19. yüzyıl sonu ve 1. Dünya Savaşı yıllarındaki imparatorluk çapındaki ekonomik çöküşün ve kıtlığın da doğrudan sonucudur. Bu belgenin Osmanlıca metni uzman okumasındadır. Kod, tarih ve konu özeti Devlet Arşivleri kataloğundan alınmıştır; diğer ayrıntılar ön okumaya dayanır ve okuma tamamlandığında güncellenecektir.",
     "kaynaklar": [
       {
         "tur": "Akademik Kitap",
@@ -657,7 +664,7 @@
     "direnis_ve_karsi_bellek": "Kadınların yurt dışına (Almanya/İsviçre) tıp öğrenimine yönelmesi, Dr. Zaruhi Kavalcıyan (1903 mezuniyeti) ve Dr. Safiye Ali'nin 1923 ruhsat mücadelesiyle Darülfünun Tıp Fakültesi'nin kapılarının 1922'de kadın öğrencilere açılması.",
     "bugunku_izi": "Sağlık alanında toplumsal cinsiyet eşitliği, azınlık kadın öncülerin tarihsel görünürlüğü ve kadın hekimlerin liderlik/uzmanlık alanlarındaki temsil hakkı.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
-    "belirsizlik_ve_sinir": "'İlk kadın hekim' tanımı yurt dışından diploma alma, padişah iradesiyle meslek icra etme veya Cumhuriyet mevzuatıyla bağımsız muayenehane ruhsatı alma ölçütlerine göre farklılaştığından, bu dosya Piliyoti (1896), Kavalcıyan (1903), 1922 Darülfünun kuşağı ve Safiye Ali'yi (1923) bütünlüklü bir tarihsel süreklilik içinde belgeler. Piliyoti'nin adı 1896 tarihli Osmanlıca belgelerde \"İrini Ana Piliyoti / Pilyoti\" olarak geçer; bazı ikincil anlatılardaki \"Polidi\" biçimi belgelerde yoktur ve Rumca yazımı henüz kesinleştirilmemiştir.",
+    "belirsizlik_ve_sinir": "'İlk kadın hekim' tanımı yurt dışından diploma alma, padişah iradesiyle meslek icra etme veya Cumhuriyet mevzuatıyla bağımsız muayenehane ruhsatı alma ölçütlerine göre farklılaştığından, bu dosya Piliyoti (1896), Kavalcıyan (1903), 1922 Darülfünun kuşağı ve Safiye Ali'yi (1923) bütünlüklü bir tarihsel süreklilik içinde belgeler. Piliyoti'nin adı 1896 tarihli Osmanlıca belgelerde \"İrini Ana Piliyoti / Pilyoti\" olarak geçer; bazı ikincil anlatılardaki \"Polidi\" biçimi belgelerde yoktur ve Rumca yazımı henüz kesinleştirilmemiştir. Bu belgenin Osmanlıca metni uzman okumasındadır. Kod, tarih ve konu özeti Devlet Arşivleri kataloğundan alınmıştır; diğer ayrıntılar ön okumaya dayanır ve okuma tamamlandığında güncellenecektir.",
     "kaynaklar": [
       {
         "tur": "Birincil Arşiv",
@@ -1667,11 +1674,18 @@
         "url_etiketi": "Internet Archive (Halk Sağlığına Giriş)"
       },
       {
-        "tur": "Hakemli Makale",
+        "tur": "Süreli Yayın · Görüş Yazısı",
         "referans": "Nusret H. Fişek, 'In Turkey, New Goals for Health Care', The Hastings Center Report, 19(4), 1989, 15 (DOI: 10.2307/3562314)",
         "kanit_notu": "Prof. Dr. Nusret Fişek'in Türkiye'de birinci basamak sağlık hizmetleri, eşitlik ve toplum sağlığı hedeflerini uluslararası biyoetik literatüründe aktardığı hakemli değerlendirme.",
         "url": "https://doi.org/10.2307/3562314",
         "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Mehtap Tatar & F. Tatar, 'Primary health care in Turkey: a passing fashion?', Health Policy and Planning, 12(3), 1997, 224–233 (DOI: 10.1093/heapol/12.3.224; PMID: 10173403)",
+        "kanit_notu": "Türkiye'de 224 sayılı Kanun sonrası birinci basamak sağlık hizmetleri deneyimini ve uygulama darboğazlarını değerlendiren bağımsız hakemli çalışma.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10173403/",
+        "url_etiketi": "PubMed"
       }
     ]
   },
@@ -1859,9 +1873,16 @@
       },
       {
         "tur": "Hakemli Makale",
-        "referans": "Türkan Saylan, Ayşe Karadeniz & N. İyier, 'A scholarship project for the children of leprosy patients in Turkey', Leprosy Review, 71(2), 2000, 212–216 (DOI: 10.5935/0305-7518.20000023; PMID: 10920616)",
+        "referans": "T. Saylan, A. Karadeniz, N. İyier, M. Soydan & D. Pamuk, 'A scholarship project for the children of leprosy patients in Turkey', Leprosy Review, 71(2), 2000, 212–216 (DOI: 10.5935/0305-7518.20000023; PMID: 10920616)",
         "kanit_notu": "Cüzzamlı hastaların çocuklarına yönelik damgalama karşıtı eğitim ve toplumsal içerme programını 2000 tarihli hakemli çalışma ile belgeler.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/10920616/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "T. Çakıner, A. Yüksel, A. S. Eğit, G. Çağrı, M. Karaçorlu & A. Kültür, 'The extent of leprosy-related disabilities in Istanbul Leprosy Hospital, Turkey', Leprosy Review, 68(1), 1997, 43–49 (DOI: 10.5935/0305-7518.19970007; PMID: 9121331)",
+        "kanit_notu": "Sağlık Bakanlığı İstanbul Lepra Hastanesi hastalarındaki klinik sekel ve damgalanma yükünü Saylan dışı klinisyenlerce belgeleyen hakemli araştırma.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9121331/",
         "url_etiketi": "PubMed"
       }
     ],
@@ -1964,7 +1985,7 @@
       },
       {
         "tur": "Hakemli Makale",
-        "referans": "Robert E. Anderson, Lisa M. Dunkle & Laurie Smaldone, 'Design and implementation of the stavudine parallel-track program', The Journal of Infectious Diseases, 171(Suppl 2), 1995, S118–S122 (DOI: 10.1093/infdis/171.supplement_2.s118; PMID: 7861016)",
+        "referans": "R. E. Anderson, L. M. Dunkle, L. Smaldone vd., 'Design and implementation of the stavudine parallel-track program', The Journal of Infectious Diseases, 171(Suppl 2), 1995, S118–S122 (DOI: 10.1093/infdis/171.supplement_2.s118; PMID: 7861016)",
         "kanit_notu": "Hasta aktivizmiyle kazanılan FDA 'paralel hat' (parallel track) erken erişim mekanizmasının HIV/AIDS klinik uygulamasına geçişini hakemli makaleyle belgeler.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/7861016/",
         "url_etiketi": "PubMed"

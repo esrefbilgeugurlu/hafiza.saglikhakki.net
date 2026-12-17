@@ -98,9 +98,11 @@ export function CaseDrawer() {
   const media = getCaseMedia(activeCase.id);
   const openArchives = getOpenArchiveLinks(activeCase, locale);
   const matchedPrimaryDocs = getBirincilBelgelerByVakaId(locale, activeCase.id);
-  const primarySourceCount = activeCase.kaynaklar.filter(
+  const rawPrimarySourceCount = activeCase.kaynaklar.filter(
     (k) => classifySourceTier(k.tur) === "primary"
   ).length;
+  const primarySourceCount =
+    rawPrimarySourceCount > 0 ? rawPrimarySourceCount : matchedPrimaryDocs.length;
   const academicSourceCount = activeCase.kaynaklar.filter(
     (k) => classifySourceTier(k.tur) === "academic"
   ).length;

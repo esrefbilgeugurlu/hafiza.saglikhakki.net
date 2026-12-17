@@ -101,9 +101,9 @@
     "bagli_vaka_idler": [
       "talidomid-ve-frances-kelsey-1957"
     ],
-    "referans": "Drug Amendments of 1962 (Kefauver-Harris Amendments), Public Law 87-781, U.S. FDA History Archives",
-    "url": "https://catalog.archives.gov/search?q=Kefauver+Harris+Drug+Amendments+1962",
-    "url_etiketi": "ABD Ulusal Arşivi"
+    "referans": "Drug Amendments of 1962 (Kefauver-Harris Amendments), Public Law 87-781, 76 Stat. 780 (Oct 10, 1962)",
+    "url": "https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg780.pdf",
+    "url_etiketi": "U.S. GovInfo PDF (PL 87-781)"
   },
   {
     "id": "helsinki-bildirgesi-1964",
@@ -377,7 +377,7 @@
     "donem_etiketi": "2013",
     "belge_adi": "HeLa Genom Veri Erişim Anlaşması",
     "kurum_veya_kaynak": "ABD Ulusal Sağlık Enstitüleri (NIH) ve Lacks Ailesi",
-    "kategori": "Küresel Araştırma Etiği",
+    "kategori": "Hakemli Politika Makalesi",
     "tetikleyen_tarihsel_baglam": "1951'de Henrietta Lacks'ten izinsiz alınan hücrelerin tam genom dizisinin 2013'te ailesinin izni ve haberi olmadan kamuya açık biçimde yayımlanmasının yarattığı etik tepki.",
     "temel_kazanim": "Lacks ailesinin iki temsilcisinin, HeLa genom verilerine erişim başvurularını onaylayan NIH çalışma grubunda doğrudan söz hakkına sahip olması ve bilimsel yayınlarda Henrietta Lacks'e açık teşekkür edilmesi kararlaştırıldı.",
     "sinirlilik_ve_guncel_gerilim": "Anlaşma yalnızca NIH kontrolündeki HeLa genom verileri için geçerlidir; geçmişte izinsiz alınmış diğer biyolojik materyaller veya ticari kâr paylaşımı için evrensel bir hukuki tazminat mekanizması kurmaz.",
@@ -403,7 +403,7 @@
       "turkiye-maden-asbest-ve-cevre-sagligi-1986",
       "silikozis-ve-kot-taslama-iscileri-2005"
     ],
-    "referans": "Asbestle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik (RG: 25.01.2013, Sayı: 28539); S. Metintaş, G. Ak & M. Metintaş, Archives of Environmental & Occupational Health, 75(7), 2020, 406–412 (PMID: 32282287)",
+    "referans": "Asbestle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik (RG: 25.01.2013, Sayı: 28539)",
     "url": "https://www.resmigazete.gov.tr/eskiler/2013/01/20130125-24.htm",
     "url_etiketi": "Resmî Gazete (28539)"
   },

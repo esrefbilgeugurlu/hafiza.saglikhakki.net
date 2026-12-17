@@ -96,8 +96,8 @@ export default async function HomePage({
       title: locale === "tr" ? "Direniş & Biyoetik Çizelgesi" : "Resistance & Ethics Timeline",
       desc:
         locale === "tr"
-          ? `1900 Prusya Yönergesi, 1931 Alman Düzenlemesi ve 1947 Nürnberg Kodu'ndan 2023 ırktan arındırılmış klinik formül reformlarına ${etik.length} etik ve hukuki dönüm noktası.`
-          : `${etik.length} bioethical and legal milestones from the 1900 Prussian Directive, 1931 German Guidelines, and 1947 Nuremberg Code to 2023 race-neutral clinical formulas.`,
+          ? `1900 Prusya Yönergesi, 1931 Alman Düzenlemesi ve 1947 Nürnberg Kodu'ndan 2026 elektronik rıza yönetmeliğine uzanan ${etik.length} etik ve hukuki dönüm noktası.`
+          : `${etik.length} bioethical and legal milestones from the 1900 Prussian Directive, 1931 German Guidelines, and 1947 Nuremberg Code to the 2026 Turkish regulation on electronic informed consent.`,
     },
     {
       href: `/${locale}/gelecek`,

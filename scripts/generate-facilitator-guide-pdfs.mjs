@@ -172,7 +172,7 @@ const CONTENT = {
       "Tüm materyaller CC BY-NC-SA 4.0 lisansıyla ticari olmayan eğitim ve araştırma amaçlı serbestçe kullanılabilir ve çoğaltılabilir.",
     citationLabel: "Önerilen Atıf (APA 7)",
     citationText:
-      `Uğurlu, E. B., & Sağlık Hakkı Derneği. (2026). Tıbbın Hafızası: Beden, İktidar ve Adil Tıp İçin Dijital Arşiv (${VERSION}). Sağlık Hakkı Derneği · Hafıza Merkezi – Hafıza ve Gençlik Programı. https://hafiza.saglikhakki.net · DOI: 10.5281/zenodo.25111011`,
+      "Uğurlu, E. B., & Sağlık Hakkı Derneği. (2026). Tıbbın Hafızası / Memory of Medicine: Digital Archive on Bodies, Power, and Equitable Healthcare [Dijital arşiv]. Zenodo. https://doi.org/10.5281/zenodo.25111010",
     contactLabel: "İletişim ve Açık Katkı",
     contactText:
       "Yeni birincil belge, düzeltme önerisi veya atölye geri bildirimleri için: bilgi@saglikhakki.net · hafiza.saglikhakki.net",
@@ -318,7 +318,7 @@ const CONTENT = {
       "Freely usable and adaptable for non-commercial teaching and research under CC BY-NC-SA 4.0.",
     citationLabel: "Suggested Citation (APA 7)",
     citationText:
-      `Uğurlu, E. B., & Health Right Association. (2026). Memory of Medicine: Digital Archive on Bodies, Power, and Equitable Healthcare (${VERSION}). Health Right Association · Truth Justice Memory Center – Memory and Youth Program. https://hafiza.saglikhakki.net · DOI: 10.5281/zenodo.25111011`,
+      "Uğurlu, E. B., & Health Right Association. (2026). Tıbbın Hafızası / Memory of Medicine: Digital Archive on Bodies, Power, and Equitable Healthcare [Digital archive]. Zenodo. https://doi.org/10.5281/zenodo.25111010",
     contactLabel: "Contact & Open Contributions",
     contactText:
       "Submit primary sources, corrections, or classroom feedback via bilgi@saglikhakki.net · hafiza.saglikhakki.net.",

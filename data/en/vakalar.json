@@ -79,13 +79,6 @@
     "belirsizlik_ve_sinir": "Archival note: Şaylıgil & Özden (2014) transcribe the date as '26 Dhu al-Qi'dah 933 (24 August 1524)', which is internally inconsistent: 26 Dhu al-Qi'dah 933 corresponds exactly to 24 August 1527 (Julian), suggesting that the Hijri year is correct and the Gregorian year misprinted; paleographic inspection of Bursa A-40/221a is still required. Additional Konya/Gaziantep examples appear in broader Turkish medical historiography rather than these two open-access papers.",
     "kaynaklar": [
       {
-        "tur": "Primary Archive",
-        "referans": "Bursa Sharia Court Register (Şer'iyye Sicili), Vol. A-40, Folio 221a (26 Dhu al-Qi'dah 933 AH / 24 August 1527; given as 1524 in source article · PMC6074556 Fig. 1)",
-        "kanit_notu": "Primary 16th-century Ottoman court register recording pre-surgical consent and liability waiver.",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6074556/figure/f1-asm-5-433/",
-        "url_etiketi": "PMC Fig. 1 (A-40/221a)"
-      },
-      {
         "tur": "Peer-Reviewed Article",
         "referans": "Ömür Şaylıgil & Hilmi Özden, 'A written consent form dating back to 1524 in Bursa Ser'iye (Sharia Court) records and a proposal of a new start date for consent forms', Annals of Saudi Medicine, 34(5), 2014, 433–436 (PMID: 25827701 / PMC6074556)",
         "kanit_notu": "Supplies the primary transcription and Figure 1 manuscript scan of Bursa A-40/221a.",
@@ -98,6 +91,20 @@
         "kanit_notu": "Documents 1622–1623 and 1677 surgical consent deeds executed before Üsküdar Sharia courts for female surgeon Küpeli Saliha Hatun.",
         "url": "https://doi.org/10.18521/ktd.523900",
         "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "M. A. Kara & Ş. Aksoy, 'On the Ottoman consent documents for medical interventions and the modern concept of informed consent', Saudi Medical Journal, 27(9), 2006, 1306–1310 (PMID: 16951763)",
+        "kanit_notu": "Independent peer-reviewed study comparing Ottoman Sharia-court surgical consent deeds with modern informed consent.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16951763/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Özlem Yenerer Çakmut, A. Özeroğlu & Gürkan Sert, 'How far back does medical consent go? A journey through Ottoman legal records in Ottoman Empire', Medical Humanities, 52(2), 2026, 199–204 (DOI: 10.1136/medhum-2025-013477; PMID: 40897539)",
+        "kanit_notu": "Independent peer-reviewed article tracing the legal scope of medical consent records in Ottoman court registers.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40897539/",
+        "url_etiketi": "PubMed"
       }
     ],
     "review_note": "REVIEW-AFTER-EXPERT"
@@ -167,7 +174,7 @@
     "direnis_ve_karsi_bellek": "Local urban protests across Ottoman ports against compulsory corpse inspection and arbitrary detention lengths, paired with Ottoman physicians contesting capitulatory privileges inside the International Sanitary Council.",
     "bugunku_izi": "Recognition that public-health quarantine measures must pair epidemiological necessity with equitable housing, social support, and non-discriminatory oversight.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Ottoman maritime quarantines demonstrably reduced epidemic transmission; historical scrutiny focuses on how socioeconomic burdens and diplomatic powers shaped enforcement.",
+    "belirsizlik_ve_sinir": "Ottoman maritime quarantines demonstrably reduced epidemic transmission; historical scrutiny focuses on how socioeconomic burdens and diplomatic powers shaped enforcement. The Ottoman Turkish text of this document is being read by a specialist. The code, date and subject summary come from the State Archives catalogue; other details rest on a preliminary reading and will be updated once the reading is complete.",
     "kaynaklar": [
       {
         "tur": "Primary Archive",
@@ -373,7 +380,7 @@
     "direnis_ve_karsi_bellek": "Luigi Mongeri's humane reform movement against physical restraint, echoed today by patient-rights advocacy and community-based mental healthcare models.",
     "bugunku_izi": "Combating mental health stigma and reinforcing transparent legal safeguards around involuntary psychiatric admission.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Severe living conditions at Toptaşı reflected not only institutional neglect, but also broader late-Ottoman fiscal collapse, mass wartime displacement, and supply shortages.",
+    "belirsizlik_ve_sinir": "Severe living conditions at Toptaşı reflected not only institutional neglect, but also broader late-Ottoman fiscal collapse, mass wartime displacement, and supply shortages. The Ottoman Turkish text of this document is being read by a specialist. The code, date and subject summary come from the State Archives catalogue; other details rest on a preliminary reading and will be updated once the reading is complete.",
     "kaynaklar": [
       {
         "tur": "Academic Book",
@@ -659,7 +666,7 @@
     "direnis_ve_karsi_bellek": "Women pursuing medical degrees abroad (such as Dr. Zaruhi Kavalcıyan in 1903), Dr. Safiye Ali's 1923 licensure, and the 1922 admission of women to Istanbul's Medical Faculty.",
     "bugunku_izi": "Gender equity in medical leadership alongside historical recognition of both minority and Republican pioneer women physicians.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Because definitions of the 'first woman physician' shift across earning a foreign medical degree, holding an imperial permit, or obtaining unrestricted Republican licensure, this dossier documents Piliyoti (1896), Kavalcıyan (1903), the 1922 Darülfünun cohort, and Safiye Ali (1923) as a shared trajectory. In the 1896 Ottoman documents her name appears as 'İrini Ana Piliyoti / Pilyoti'; the form 'Polidi' used in some secondary accounts does not occur in the documents, and the Greek spelling has not yet been established.",
+    "belirsizlik_ve_sinir": "Because definitions of the 'first woman physician' shift across earning a foreign medical degree, holding an imperial permit, or obtaining unrestricted Republican licensure, this dossier documents Piliyoti (1896), Kavalcıyan (1903), the 1922 Darülfünun cohort, and Safiye Ali (1923) as a shared trajectory. In the 1896 Ottoman documents her name appears as 'İrini Ana Piliyoti / Pilyoti'; the form 'Polidi' used in some secondary accounts does not occur in the documents, and the Greek spelling has not yet been established. The Ottoman Turkish text of this document is being read by a specialist. The code, date and subject summary come from the State Archives catalogue; other details rest on a preliminary reading and will be updated once the reading is complete.",
     "kaynaklar": [
       {
         "tur": "Primary Archive",
@@ -1669,11 +1676,18 @@
         "url_etiketi": "Internet Archive (Halk Sağlığına Giriş)"
       },
       {
-        "tur": "Peer-Reviewed Article",
+        "tur": "Periodical · Commentary",
         "referans": "Nusret H. Fişek, 'In Turkey, New Goals for Health Care', The Hastings Center Report, 19(4), 1989, 15 (DOI: 10.2307/3562314)",
         "kanit_notu": "Prof. Dr. Nusret Fişek's own international bioethics commentary on primary healthcare equity and public health goals in Turkey.",
         "url": "https://doi.org/10.2307/3562314",
         "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Mehtap Tatar & F. Tatar, 'Primary health care in Turkey: a passing fashion?', Health Policy and Planning, 12(3), 1997, 224–233 (DOI: 10.1093/heapol/12.3.224; PMID: 10173403)",
+        "kanit_notu": "Independent peer-reviewed evaluation of primary healthcare policy and implementation outcomes in Turkey following Law No. 224.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10173403/",
+        "url_etiketi": "PubMed"
       }
     ]
   },
@@ -1861,9 +1875,16 @@
       },
       {
         "tur": "Peer-Reviewed Article",
-        "referans": "Türkan Saylan, Ayşe Karadeniz & N. İyier, 'A scholarship project for the children of leprosy patients in Turkey', Leprosy Review, 71(2), 2000, 212–216 (DOI: 10.5935/0305-7518.20000023; PMID: 10920616)",
+        "referans": "T. Saylan, A. Karadeniz, N. İyier, M. Soydan & D. Pamuk, 'A scholarship project for the children of leprosy patients in Turkey', Leprosy Review, 71(2), 2000, 212–216 (DOI: 10.5935/0305-7518.20000023; PMID: 10920616)",
         "kanit_notu": "Documents the anti-stigma scholarship and social inclusion initiative for children of leprosy patients in Turkey.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/10920616/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "T. Çakıner, A. Yüksel, A. S. Eğit, G. Çağrı, M. Karaçorlu & A. Kültür, 'The extent of leprosy-related disabilities in Istanbul Leprosy Hospital, Turkey', Leprosy Review, 68(1), 1997, 43–49 (DOI: 10.5935/0305-7518.19970007; PMID: 9121331)",
+        "kanit_notu": "Peer-reviewed clinical study by non-Saylan investigators documenting disability and clinical care patterns at Istanbul Leprosy Hospital.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9121331/",
         "url_etiketi": "PubMed"
       }
     ],
@@ -1966,7 +1987,7 @@
       },
       {
         "tur": "Peer-Reviewed Article",
-        "referans": "Robert E. Anderson, Lisa M. Dunkle & Laurie Smaldone, 'Design and implementation of the stavudine parallel-track program', The Journal of Infectious Diseases, 171(Suppl 2), 1995, S118–S122 (DOI: 10.1093/infdis/171.supplement_2.s118; PMID: 7861016)",
+        "referans": "R. E. Anderson, L. M. Dunkle, L. Smaldone et al., 'Design and implementation of the stavudine parallel-track program', The Journal of Infectious Diseases, 171(Suppl 2), 1995, S118–S122 (DOI: 10.1093/infdis/171.supplement_2.s118; PMID: 7861016)",
         "kanit_notu": "Documents the clinical design and implementation of the FDA parallel-track expanded-access mechanism secured through AIDS patient activism.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/7861016/",
         "url_etiketi": "PubMed"

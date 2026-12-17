@@ -39,6 +39,11 @@
     "verified_at": "2026-12-17",
     "method": "pubmed_doi"
   },
+  "case-osmanli-cerrahi-riza-senetleri-1524-3": {
+    "verified_by": "Editorial Archive Audit (v2.2.1)",
+    "verified_at": "2026-12-17",
+    "method": "pubmed_doi"
+  },
   "case-ingiltere-anatomi-yasasi-1832-0": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
     "verified_at": "2026-12-17",
@@ -87,7 +92,7 @@
   "case-anarcha-betsey-lucy-1845-0": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
     "verified_at": "2026-12-17",
-    "method": "primary_archive"
+    "method": "digital_library"
   },
   "case-anarcha-betsey-lucy-1845-1": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
@@ -117,7 +122,7 @@
   "case-itaatsizligin-tibbilesmesi-1851-0": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
     "verified_at": "2026-12-17",
-    "method": "primary_archive"
+    "method": "digital_library"
   },
   "case-itaatsizligin-tibbilesmesi-1851-1": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
@@ -162,7 +167,7 @@
   "case-britanya-hindistani-veba-kamplari-1897-0": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
     "verified_at": "2026-12-17",
-    "method": "primary_archive"
+    "method": "digital_library"
   },
   "case-britanya-hindistani-veba-kamplari-1897-1": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
@@ -317,7 +322,7 @@
   "case-lubeck-bcg-ve-elixir-sulfanilamide-1930-2": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
     "verified_at": "2026-12-17",
-    "method": "institutional"
+    "method": "digital_library"
   },
   "case-lubeck-bcg-ve-elixir-sulfanilamide-1930-3": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
@@ -327,12 +332,12 @@
   "case-lubeck-bcg-ve-elixir-sulfanilamide-1930-4": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
     "verified_at": "2026-12-17",
-    "method": "institutional"
+    "method": "primary_archive"
   },
   "case-lubeck-bcg-ve-elixir-sulfanilamide-1930-5": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
     "verified_at": "2026-12-17",
-    "method": "institutional"
+    "method": "primary_archive"
   },
   "case-lubeck-bcg-ve-elixir-sulfanilamide-1930-6": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
@@ -362,7 +367,7 @@
   "case-tuskegee-frengi-deneyi-1932-1": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
     "verified_at": "2026-12-17",
-    "method": "institutional"
+    "method": "primary_archive"
   },
   "case-tuskegee-frengi-deneyi-1932-2": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
@@ -407,7 +412,7 @@
   "case-ravensbruck-ve-birim-731-0": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
     "verified_at": "2026-12-17",
-    "method": "primary_archive"
+    "method": "digital_library"
   },
   "case-ravensbruck-ve-birim-731-1": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
@@ -527,7 +532,7 @@
   "case-des-ve-dalkon-shield-kadin-sagligi-1953-4": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
     "verified_at": "2026-12-17",
-    "method": "institutional"
+    "method": "primary_archive"
   },
   "case-porto-riko-enovid-denemeleri-1956-0": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
@@ -582,7 +587,7 @@
   "case-talidomid-ve-frances-kelsey-1957-2": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
     "verified_at": "2026-12-17",
-    "method": "institutional"
+    "method": "primary_archive"
   },
   "case-sovyet-cezalandirici-psikiyatrisi-1960-0": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
@@ -597,7 +602,7 @@
   "case-sovyet-cezalandirici-psikiyatrisi-1960-2": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
     "verified_at": "2026-12-17",
-    "method": "institutional"
+    "method": "digital_library"
   },
   "case-sovyet-cezalandirici-psikiyatrisi-1960-3": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
@@ -622,9 +627,14 @@
   "case-nusret-fisek-sagligin-sosyallestirilmesi-1961-1": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
     "verified_at": "2026-12-17",
-    "method": "primary_archive"
+    "method": "digital_library"
   },
   "case-nusret-fisek-sagligin-sosyallestirilmesi-1961-2": {
+    "verified_by": "Editorial Archive Audit (v2.2.1)",
+    "verified_at": "2026-12-17",
+    "method": "pubmed_doi"
+  },
+  "case-nusret-fisek-sagligin-sosyallestirilmesi-1961-3": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
     "verified_at": "2026-12-17",
     "method": "pubmed_doi"
@@ -695,6 +705,11 @@
     "method": "pubmed_doi"
   },
   "case-cuzzam-damgalamasi-ve-turkan-saylan-1976-2": {
+    "verified_by": "Editorial Archive Audit (v2.2.1)",
+    "verified_at": "2026-12-17",
+    "method": "pubmed_doi"
+  },
+  "case-cuzzam-damgalamasi-ve-turkan-saylan-1976-3": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
     "verified_at": "2026-12-17",
     "method": "pubmed_doi"
@@ -817,7 +832,7 @@
   "case-ilac-dozlari-genetik-ve-klinik-formuller-4": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
     "verified_at": "2026-12-17",
-    "method": "institutional"
+    "method": "primary_archive"
   },
   "case-bugunun-karanlik-odalari-veri-onyargisi-0": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
@@ -842,7 +857,7 @@
   "case-bugunun-karanlik-odalari-veri-onyargisi-4": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
     "verified_at": "2026-12-17",
-    "method": "institutional"
+    "method": "primary_archive"
   },
   "case-faz-1-profesyonel-gonulluler-ve-etik-ihraci-0": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
@@ -877,7 +892,7 @@
   "case-10-90-acigi-ve-asi-adaletsizligi-1": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
     "verified_at": "2026-12-17",
-    "method": "institutional"
+    "method": "digital_library"
   },
   "case-10-90-acigi-ve-asi-adaletsizligi-2": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
@@ -922,7 +937,7 @@
   "milestone-prusya-insan-deneyleri-yonergesi-1900": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
     "verified_at": "2026-12-17",
-    "method": "primary_archive"
+    "method": "digital_library"
   },
   "milestone-reich-insan-deneyleri-yonergesi-1931": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
@@ -932,12 +947,12 @@
   "milestone-abd-fdc-ilac-guvenligi-yasasi-1938": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
     "verified_at": "2026-12-17",
-    "method": "institutional"
+    "method": "primary_archive"
   },
   "milestone-nurnberg-kodu-1947": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
     "verified_at": "2026-12-17",
-    "method": "primary_archive"
+    "method": "digital_library"
   },
   "milestone-turkiye-224-sosyallestirme-kanunu-1961": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
@@ -947,7 +962,7 @@
   "milestone-kefauver-harris-1962": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
     "verified_at": "2026-12-17",
-    "method": "search_pointer"
+    "method": "primary_archive"
   },
   "milestone-helsinki-bildirgesi-1964": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
@@ -977,7 +992,7 @@
   "milestone-belmont-raporu-1979": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
     "verified_at": "2026-12-17",
-    "method": "institutional"
+    "method": "primary_archive"
   },
   "milestone-yetim-ilac-yasasi-1983-2000": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
@@ -1032,7 +1047,7 @@
   "milestone-turkiye-asbest-yonetmeligi-2013": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",
     "verified_at": "2026-12-17",
-    "method": "pubmed_doi"
+    "method": "primary_archive"
   },
   "milestone-dso-saygili-dogum-bildirgesi-2014": {
     "verified_by": "Editorial Archive Audit (v2.2.1)",

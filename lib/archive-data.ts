@@ -675,7 +675,9 @@ export function classifySourceTier(tur: string): SourceTier {
     normalized.includes("otobiyografi") ||
     normalized.includes("autobiography") ||
     normalized.includes("anma") ||
-    normalized.includes("obituary")
+    normalized.includes("obituary") ||
+    normalized.includes("görüş yazısı") ||
+    normalized.includes("commentary")
   ) {
     return "other";
   }
@@ -684,6 +686,7 @@ export function classifySourceTier(tur: string): SourceTier {
     normalized.includes("primary") ||
     normalized.includes("mevzuat") ||
     normalized.includes("legislation") ||
+    normalized.includes("national law") ||
     normalized.includes("tutanak") ||
     normalized.includes("transcript") ||
     normalized.includes("mahkeme") ||
@@ -695,7 +698,15 @@ export function classifySourceTier(tur: string): SourceTier {
     normalized.includes("institutional") ||
     normalized.includes("statute") ||
     normalized.includes("declaration") ||
-    normalized.includes("bildirge")
+    normalized.includes("bildirge") ||
+    normalized.includes("etik kod") ||
+    normalized.includes("ethics code") ||
+    normalized.includes("araştırma etiği") ||
+    normalized.includes("research ethics") ||
+    normalized.includes("biyoetik raporu") ||
+    normalized.includes("bioethics report") ||
+    normalized.includes("klinik standart") ||
+    normalized.includes("clinical standard")
   ) {
     return "primary";
   }
@@ -813,8 +824,12 @@ export function getVerificationMethodLabel(
       return locale === "tr" ? "PubMed / DOI Doğrulaması" : "PubMed / DOI Verification";
     case "primary_archive":
       return locale === "tr"
-        ? "Resmî Arşiv / Mevzuat (BOA / RG / TBMM)"
-        : "Official Archive / Statute (BOA / OG / TBMM)";
+        ? "Resmî Arşiv / Mevzuat / Kurum Kaydı"
+        : "Official Archive / Statute / Agency Record";
+    case "digital_library":
+      return locale === "tr"
+        ? "Dijital Kütüphane / Tarihî Tarama"
+        : "Digital Library / Historical Scan";
     case "institutional":
       return locale === "tr"
         ? "Doğrudan Kurum / Yayınevi Kaydı"

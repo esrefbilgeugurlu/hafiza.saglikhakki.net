@@ -6,6 +6,7 @@ export type Locale = "tr" | "en";
 export type VerificationMethod =
   | "pubmed_doi"
   | "primary_archive"
+  | "digital_library"
   | "institutional"
   | "search_pointer"
   | "bibliographic_ref";

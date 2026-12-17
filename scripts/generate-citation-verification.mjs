@@ -31,7 +31,15 @@ function classifyMethod(referans = "", url = "") {
   }
 
   if (
-    /resmigazete\.gov\.tr|mevzuat\.gov\.tr|devletarsivleri\.gov\.tr|archives\.gov|congress\.gov|eur-lex\.europa\.eu|who\.int|iris\.who\.int|wto\.org|dipf\.de|nuremberg\.law|tbmm\.gov\.tr|archive\.org/i.test(
+    /archive\.org|nuremberg\.law\.harvard\.edu|dipf\.de|kpbc\.umk\.pl|wellcomecollection\.org\/works\/|search\.worldcat\.org\/title\//i.test(
+      u
+    )
+  ) {
+    return "digital_library";
+  }
+
+  if (
+    /resmigazete\.gov\.tr|mevzuat\.gov\.tr|devletarsivleri\.gov\.tr|archives\.gov|congress\.gov|govinfo\.gov|eur-lex\.europa\.eu|who\.int|iris\.who\.int|wto\.org|hhs\.gov|fda\.gov|tbmm\.gov\.tr/i.test(
       u
     ) ||
     /\b(BOA|TBMM|RG |Resmî Gazete|Resmî Cerîde|Düstur|BEO |İ\.\.HUS\.|İ\.\.MSM\.|İ\.\.DH\.|HAT |C\.\.SH\.|A\.}MKT\.MHM\.|DH\.)\b/.test(

@@ -127,9 +127,11 @@ export default async function CaseDetailPage({
     m.bagli_vaka_idler.includes(vaka.id)
   );
 
-  const primarySourceCount = vaka.kaynaklar.filter(
+  const rawPrimarySourceCount = vaka.kaynaklar.filter(
     (k) => classifySourceTier(k.tur) === "primary"
   ).length;
+  const primarySourceCount =
+    rawPrimarySourceCount > 0 ? rawPrimarySourceCount : matchedPrimaryDocs.length;
   const academicSourceCount = vaka.kaynaklar.filter(
     (k) => classifySourceTier(k.tur) === "academic"
   ).length;

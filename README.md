@@ -1,33 +1,30 @@
-# Tıbbın Hafızası / Memory of Medicine
+# Tıbbın Hafızası / Memory of Medicine (`v2.2.1`)
 
-**Hedef Alan Adı:** `https://hafiza.saglikhakki.net` (`/tr` ve `/en`)
-**Yürütücü:** Sağlık Hakkı Derneği (`https://saglikhakki.net` · `bilgi@saglikhakki.net`)
-**Program Bağlamı:** Hafıza ve Gençlik Programı (`https://hafizavegenclik.org/projeler`)
+**Canlı Adresler:** `https://hafiza.saglikhakki.net/tr` · `https://hafiza.saglikhakki.net/en`  
+**Yürütücü:** Sağlık Hakkı Derneği (`https://saglikhakki.net` · `bilgi@saglikhakki.net`)  
+**Program Bağlamı:** Hafıza Merkezi – Hafıza ve Gençlik Programı (`https://hafizavegenclik.org/`)  
+**Kalıcı Akademik Atıf (Tek Kavram DOI):** `https://doi.org/10.5281/zenodo.25111010`
 
 ## Mimari ve İçerik Yapısı (Next.js App Router + TypeScript + Tailwind CSS)
 
 - **Tek Gerçeklik Kaynağı (`data/`):**
-  - `data/site-config.json` — Kurumsal kimlik, `#13294B` SH Mavisi (Pantone 2767), logolar, SEO, künye, çerezsiz gizlilik
+  - `data/site-config.json` — Kurumsal kimlik, `#13294B` SH Mavisi, logolar, SEO, künye, çerezsiz gizlilik ve canlı sürüm/güncelleme bilgisi
   - `data/i18n-ui.json` — Tüm TR & EN arayüz metinleri, sekmeler, filtreler ve İçerik Notu
-  - `data/archive-media.json` — Tüm 34 vakanın (%100 görsel kapsayıcılık) doğrulanan kamu malı arşiv görselleri ve müze gravürleri
-  - `data/tr/` & `data/en/` — %100 ID eşli 34 doğrulanmış vaka, 9 nesne, 14+11 Gölge Arşiv kaydı, 20 biyoetik dönüm noktası, 16 slaytlık sunum verisi (`sunum.json`), Adil Tıp rehberi ve editoryal metinler
+  - `data/archive-media.json` — 47 vaka, 9 nesne, 17+11 Gölge Arşiv ve etik eşik görselleri (lisans ve telif kredileriyle)
+  - `data/citation-verification.json` — Tüm 215 kaynak kaydı için doğrulanmış provenans bilgisi (`verified_by`, `verified_at`, `method`)
+  - `data/tr/` & `data/en/` — `%100` ID eşli 47 vaka (`187` vaka kaynağı), `9` nesne, `17+11` Gölge Arşiv kaydı, `28` biyoetik dönüm noktası, `16` birincil belge seçkisi (`15` tıpkıbasım + `4` BOA belgesi), `20` slaytlık sunum verisi (`sunum.json`), Adil Tıp rehberi ve editoryal metinler
 - **Şema & SEO (`types/`, `config/`):**
   - `types/archive.ts`, `config/seo-next-metadata.ts`, `config/sitemap.ts`
-- **Logolar, Arşiv Medyası & Statik Dosyalar (`public/`):**
-  - `public/logos/` (`project-emblem.svg`, `saglik-hakki-dernegi-light.png`, `saglik-hakki-dernegi-dark.png`, `hafiza-ve-genclik.png`, `og-cover-tr-1200x630.png`, `og-cover-en-1200x630.png`, `favicon-512.png`)
-  - `public/archive-media/` (Doğrulanmış tarihî belgeler + özel müze gravürleri)
-  - `public/sunum/` (`tibbin-hafizasi-sunum-tr.pdf`, `memory-of-medicine-deck-en.pdf` — 16 slaytlık TR & EN PDF sunumları; etkileşimli sunum rotası `/tr/sunum` ve `/en/sunum`)
-- **Belgeler (`docs/`):**
-  - `ANTIGRAVITY-SYSTEM-PROMPT.md`, `PROJE-BASVURU-METNI.md`, `PROJECT-BRIEF-EN.md`, `GENCLIK-ATOLYESI-REHBERI.md`, `OSMANLI-TURKIYE-ARSIV-REHBERI.md`
+- **Otomasyon & Kalite Denetimi (`scripts/`, `.github/workflows/`):**
+  - `scripts/verify-parity.mjs` — 47 vaka, per-case TR/EN kaynak katmanı eşitliği, `Y1/Y2/Y4/Y5/Y8`, etik eşik paritesi, HTML/PDF sızıntı ve Concept DOI koruması
+  - `scripts/build-client-data.mjs` — Çekmece ve arama için tembel yüklenen (`/data/drawer-{tr,en}.json`) temizlenmiş paketler
+  - `scripts/generate-presentation-pdfs.mjs` & `scripts/generate-facilitator-guide-pdfs.mjs` — `< 3 MB` TR/EN sunum ve 4 sayfalık Eğitmen Kılavuzu PDF üreteçleri
 
 ## Geliştirme ve Yayın Komutları
 
 ```bash
 npm install
 npm run dev      # Yerel geliştirme sunucusu (http://localhost:3000)
-npm run build    # Üretim derlemesi
+npm run build    # Üretim derlemesi (prebuild otomatik çalışır)
 npm run start    # Üretim sunucusu
 ```
-
-## Yayına Alma
-Künye, logolar, 34 vaka veri seti, %100 görsel kapsama ve iki dilli içerik tamamlanmıştır. `hafiza.saglikhakki.net` GitHub + Firebase App Hosting üzerinde aktif ve yayındadır.
