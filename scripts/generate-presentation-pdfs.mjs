@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 
@@ -489,20 +490,35 @@ function generatePdf(locale, outFileName) {
   fs.mkdirSync(outDir, { recursive: true });
   const tmpHtml = `/tmp/tibbin-hafizasi-${locale}.html`;
   const outPdf = path.join(outDir, outFileName);
+  const profileDir = fs.mkdtempSync(path.join(os.tmpdir(), "chrome-pdf-"));
 
   fs.writeFileSync(tmpHtml, buildHtml(locale), "utf8");
-  execFileSync(
-    CHROME,
-    [
-      "--headless",
-      "--disable-gpu",
-      "--no-sandbox",
-      "--no-pdf-header-footer",
-      `--print-to-pdf=${outPdf}`,
-      `file://${tmpHtml}`,
-    ],
-    { stdio: "inherit" }
-  );
+  if (fs.existsSync(outPdf)) fs.unlinkSync(outPdf);
+  try {
+    execFileSync(
+      CHROME,
+      [
+        "--headless=new",
+        `--user-data-dir=${profileDir}`,
+        "--disable-gpu",
+        "--no-sandbox",
+        "--disable-extensions",
+        "--disable-background-networking",
+        "--disable-crash-reporter",
+        "--no-pdf-header-footer",
+        `--print-to-pdf=${outPdf}`,
+        `file://${tmpHtml}`,
+      ],
+      { stdio: "inherit" }
+    );
+  } catch (err) {
+    if (!fs.existsSync(outPdf) || fs.statSync(outPdf).size < 10000) {
+      throw err;
+    }
+    console.warn("Chrome exited non-zero after writing PDF; continuing to validate output.");
+  } finally {
+    fs.rmSync(profileDir, { recursive: true, force: true });
+  }
 
   const sunum = JSON.parse(
     fs.readFileSync(path.join(ROOT, `data/${locale}/sunum.json`), "utf8")

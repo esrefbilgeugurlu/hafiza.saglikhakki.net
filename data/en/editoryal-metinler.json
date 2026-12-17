@@ -114,6 +114,13 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "December 18, 2026",
+      "surum": "v2.5.0",
+      "baslik": "Full Tone & Legal Audit, Cross-Link CI Guard, Dec 2026 Updates, V2 & V8 Publication (54 Cases) & Gallery Expansions",
+      "aciklama": "Audited all dossiers, ethics milestones, objects, and presentation slides for multi-stakeholder balance, legal precision, and TR-EN parity (fixing Belmont/Madrid 'binding' phrasing, #01 TR parity, #24 Harvard NMT 1 link, #42/#50/#52 balance, and Treloar's broken internal cross-link, locked by a new verify-parity.mjs cross-link CI guard). Added December 2026 updates for Lacks v. Ultragenyx (1:23-cv-02171, D. Md.), FDA FDORA guidance status, and Regulation (EU) 2026/2648 (applying 24 Dec 2028). Published V2 (1983 Population Planning Law No. 2827) and V8 (Istanbul Protocol 1999–2022) following Editorial Board review—expanding the archive to 54 dossiers, 11 objects (adding the 1900 Yellow Fever Contract & Factor VIII Vial), 20+13=33 Shadow Archive records (Carrie Buck, Prof. Dr. Y. İzzettin Barış & Alder Hey children), 35 ethics milestones (UN GA Res. 55/89), and 228+35=263 total bibliography entries.",
+      "bagli_vaka_id": "istanbul-protokolu-1999"
+    },
+    {
+      "tarih": "December 18, 2026",
       "surum": "v2.4.0",
       "baslik": "Shadow Archive (18+12) & Ethics Milestones (34) Expansion, Y4 Split, Open Data CSV/JSON, Living Persons Policy & Permanent DOI Upgrades",
       "aciklama": "Added nurse Clara Maass (named entry with public-domain portrait) and Lord Mayor Treloar College haemophilia pupils (archival silence frame) to the Shadow Archive (18+12=30 records). Expanded the Resistance & Ethics timeline from 28 to 34 milestones by splitting four multi-instrument cards (1974/1979, 1983/2000, 2009/2011, 2021/2023) and adding Turkish Penal Code Art. 287 (2004) and the UK Human Tissue Act 2004—bringing the Master Bibliography to 218+34=252 verified entries. Added a standalone Living Persons & Personality Rights Policy box and downloadable TR/EN CC BY-NC-SA 4.0 CSV/JSON Open Data files to Methodology, upgraded 8 scholarly monographs from search links to permanent Crossref DOIs, and verified exact print citations for Law No. 2252 (RG 2420, pp. 2635–2636) and the 2006 Dilovası Parliamentary Commission Report (Print No. 1273).",

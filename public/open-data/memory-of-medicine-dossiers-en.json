@@ -360,7 +360,7 @@
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "low",
     "kaynak_sayisi": 5,
-    "ozet": "Tissue excised without consent in February 1951 from Henrietta Lacks, a Black cervical cancer patient at Johns Hopkins Hospital, became the first immortalized human cell line (HeLa). While biotech revenues multiplied for decades, her family remained uninformed until the 1970s. Following controversy after the HeLa genome was published in March 2013 without family input, months of negotiations produced the 2013 NIH–Lacks Genome Data Access Agreement (Hudson & Collins, Nature 2013), and the Lacks estate reached confidential settlements with Thermo Fisher Scientific (August 2023), Novartis (February 2026), and Viatris (March 2026); as of December 2026, the suit against Ultragenyx continues.",
+    "ozet": "Tissue excised without consent in February 1951 from Henrietta Lacks, a Black cervical cancer patient at Johns Hopkins Hospital, became the first immortalized human cell line (HeLa). While biotech revenues multiplied for decades, her family remained uninformed until the 1970s. Following controversy after the HeLa genome was published in March 2013 without family input, months of negotiations produced the 2013 NIH–Lacks Genome Data Access Agreement (Hudson & Collins, Nature 2013), and the Lacks estate reached confidential settlements with Thermo Fisher Scientific (August 2023), Novartis (February 2026), and Viatris (March 2026); as of December 2026, the suit against Ultragenyx (1:23-cv-02171, D. Md.) remains active in pre-trial discovery.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/henrietta-lacks-hela-1951"
   },
   {
@@ -373,7 +373,7 @@
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "sensitivity": "low",
     "kaynak_sayisi": 3,
-    "ozet": "From 1951 to 1974, University of Pennsylvania dermatologist Dr. Albert Kligman used predominantly poor, Black incarcerated men at Philadelphia's Holmesburg Prison—famously describing the prison population as 'acres of skin'—for small cash payments to test cosmetics, commercial pharmaceuticals (including Retin-A), radioisotopes, and dioxin compounds. The scandal underscored why incarcerated people cannot exercise uncoerced consent in commercial research.",
+    "ozet": "From 1951 to 1974, University of Pennsylvania dermatologist Dr. Albert Kligman used predominantly poor, Black incarcerated men at Philadelphia's Holmesburg Prison—famously describing the prison population as 'acres of skin'—for small cash payments to test cosmetics, commercial pharmaceuticals (including Retin-A), radioisotopes, and dioxin compounds. These findings underscored why incarcerated people cannot exercise uncoerced consent in commercial research.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/holmesburg-hapishanesi-deneyleri-1951"
   },
   {
@@ -533,6 +533,19 @@
     "url": "https://hafiza.saglikhakki.net/en/atlas/asbest-mezotelyoma-ve-dilovasi-1978"
   },
   {
+    "id": "nufus-planlamasi-kanunu-ve-es-rizasi-1983",
+    "yil_siralama": 1983,
+    "donem": "1983–Present",
+    "baslik": "Turkey's 1983 Population Planning Law and the Spousal Consent Clause",
+    "cografya": "Turkey",
+    "kapsam": "Turkey / Republic",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "sensitivity": "high",
+    "kaynak_sayisi": 4,
+    "ozet": "Turkey's Population Planning Law No. 2827 (27 May 1983) created a statutory framework permitting voluntary termination up to 10 weeks, broadening lawful access compared to the prior criminal prohibition. However, Article 6 required a married woman to obtain her spouse's consent alongside her own. Peer-reviewed national surveys and qualitative studies (O'Neil, 2017; MacFarlane et al., 2017) subsequently documented steep declines in public-hospital provision despite statutory legality and showed how spousal consent and hospital-level refusals constrain adult bodily autonomy.",
+    "url": "https://hafiza.saglikhakki.net/en/atlas/nufus-planlamasi-kanunu-ve-es-rizasi-1983"
+  },
+  {
     "id": "hiv-aids-act-up-ve-hasta-devrimi-1987",
     "yil_siralama": 1987,
     "donem": "1981–2001",
@@ -555,7 +568,7 @@
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "medium",
     "kaynak_sayisi": 5,
-    "ozet": "Evidence given to the Bristol Royal Infirmary inquiry in 1999 revealed that hearts of children who died in NHS hospitals had been retained without asking their families. The Royal Liverpool Children's Inquiry, set up in December 1999, published its report (the Redfern Report) on 30 January 2001, documenting that organs and tissue had been removed, retained and disposed of after post-mortems at Alder Hey Children's Hospital without parental consent. As the Health Secretary told the House of Commons that day, the report recorded over 2,000 children's hearts as well as over 1,500 stillbirths or foetuses. According to the statement in the House of Lords, the number of organs retained rose dramatically after a pathologist was appointed by the hospital and the University of Liverpool in 1988. The scandal led to the Human Tissue Act 2004, in force from 1 September 2006, which made appropriate consent a legal requirement and created the Human Tissue Authority.",
+    "ozet": "Evidence given to the Bristol Royal Infirmary inquiry in 1999 revealed that hearts of children who died in NHS hospitals had been retained without asking their families. The Royal Liverpool Children's Inquiry, set up in December 1999, published its report (the Redfern Report) on 30 January 2001, documenting that organs and tissue had been removed, retained and disposed of after post-mortems at Alder Hey Children's Hospital without parental consent. As the Health Secretary told the House of Commons that day, the report recorded over 2,000 children's hearts as well as over 1,500 stillbirths or foetuses. According to the statement in the House of Lords, the number of organs retained rose dramatically after a pathologist was appointed by the hospital and the University of Liverpool in 1988. These findings led to the Human Tissue Act 2004, in force from 1 September 2006, which made appropriate consent a legal requirement and created the Human Tissue Authority.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/alder-hey-organ-saklama-ve-insan-dokusu-yasasi-1988"
   },
   {
@@ -583,6 +596,19 @@
     "kaynak_sayisi": 6,
     "ozet": "In 1990s Turkey, women and girls were sent for virginity examinations both in forensic proceedings linked to sexual assault allegations and for social reasons. A 1994 Human Rights Watch report documented examinations in custody and in state institutions, and state participation in family-initiated examinations. In a 1998 survey of 118 physicians by Physicians for Human Rights and Turkish forensic specialists (JAMA, 1999), respondents reported 5,901 examinations in the previous 12 months, 1,856 of them for social reasons. Although 68% considered examinations inappropriate without an assault allegation, 45% had conducted them for social reasons; 93% considered them psychologically traumatic. The Turkish Medical Association had described such examinations as gender-based violence. Article 287 of the Turkish Penal Code (Law No. 5237, adopted in 2004) made it an offence to send a person for, or to perform, a genital examination without an order from a competent judge or prosecutor.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/bekaret-muayeneleri-ve-tck-287-1994"
+  },
+  {
+    "id": "istanbul-protokolu-1999",
+    "yil_siralama": 1999,
+    "donem": "1996–2022",
+    "baslik": "The Istanbul Protocol (1999–2022): Global Medical Standards Against Torture",
+    "cografya": "Istanbul, Turkey & Geneva (UN)",
+    "kapsam": "Turkey / Republic",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "sensitivity": "high",
+    "kaynak_sayisi": 6,
+    "ozet": "Developed between 1996 and 1999 by an international coalition including the Turkish Medical Association (TTB), the Human Rights Foundation of Turkey (TİHV), the Society of Forensic Medicine Specialists, and Physicians for Human Rights (PHR), the Istanbul Protocol (UN OHCHR Professional Training Series No. 8) established the first global manual for medical and psychological investigation and documentation of torture and ill-treatment. Endorsed by UN General Assembly Resolution 55/89 on 4 December 2000, the standard was updated in 2022 as Rev.2.",
+    "url": "https://hafiza.saglikhakki.net/en/atlas/istanbul-protokolu-1999"
   },
   {
     "id": "silikozis-ve-kot-taslama-iscileri-2005",
@@ -646,7 +672,7 @@
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
     "sensitivity": "low",
     "kaynak_sayisi": 5,
-    "ozet": "Under International Good Clinical Practice (ICH-GCP, 1996) and independent ethics boards, modern clinical research is governed far more rigorously than in the past. Yet structural inequalities persist in subtler forms: most high-risk Phase I toxicity trials occur in the U.S. and Western Europe, where sociological studies document a disproportionate reliance on uninsured, low-income, and minority 'professional volunteers.' Large-scale Phase II/III trials shifted rapidly to the Global South and Eastern Europe from the 1990s onward (including early crises such as the 1996 Kano meningitis controversy in Nigeria), raising 'ethics dumping' and post-trial access concerns. In active war zones, meanwhile, the primary medical violence is not secret commercial testing, but attacks on hospitals and the blockade of essential medicines and vaccines.",
+    "ozet": "Under International Good Clinical Practice (ICH-GCP, 1996) and independent ethics boards, modern clinical research is governed far more rigorously than in the past. Yet structural inequalities persist in subtler forms: most high-risk Phase I toxicity trials occur in the U.S. and Western Europe, where sociological studies document a disproportionate reliance on uninsured, low-income, and minority 'professional volunteers.' Large-scale Phase II/III trials shifted rapidly to the Global South and Eastern Europe from the 1990s onward (including early crises such as the 1996 Kano meningitis controversy in Nigeria), raising 'ethics dumping' and post-trial access concerns. In active war zones, meanwhile, the primary humanitarian health crisis is not secret commercial testing, but attacks on hospitals and disruptions to essential medicines and vaccines.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/faz-1-profesyonel-gonulluler-ve-etik-ihraci"
   },
   {
@@ -672,7 +698,7 @@
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
     "sensitivity": "low",
     "kaynak_sayisi": 5,
-    "ozet": "More than 90% of the 6,000–7,000 known rare diseases still lack an approved treatment because small patient populations rarely constitute profitable markets. Even within rare-disease research, funding reflects racial and economic disparities: a 2020 JAMA Network Open study showed that Sickle Cell Disease (affecting predominantly Black patients in the U.S.) receives far less per-patient federal and foundation funding than Cystic Fibrosis (predominantly white patients), despite being three times as prevalent. While Orphan Drug legislation (1983 U.S. / 2000 EU) unlocked hundreds of new therapies, it also exposed a structural paradox: foundational discoveries for many advanced gene therapies (including in areas like SMA) rely heavily on public grants and philanthropic patient-foundation funding, yet late-stage licensing and acquisitions produce private market exclusivities and 'value-based' multi-million-dollar prices detached from manufacturing cost.",
+    "ozet": "More than 90% of the 6,000–7,000 known rare diseases still lack an approved treatment reflecting small patient populations, high clinical development risks, and limited market scale. Even within rare-disease research, funding reflects racial and economic disparities: a 2020 JAMA Network Open study showed that Sickle Cell Disease (affecting predominantly Black patients in the U.S.) receives far less per-patient federal and foundation funding than Cystic Fibrosis (predominantly white patients), despite being three times as prevalent. While Orphan Drug legislation (1983 U.S. / 2000 EU) unlocked hundreds of new therapies, it also exposed a structural paradox: foundational discoveries for many advanced gene therapies (including in areas like SMA) rely heavily on public grants and philanthropic patient-foundation funding, yet late-stage licensing and acquisitions produce private market exclusivities and 'value-based' multi-million-dollar prices detached from manufacturing cost.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/nadir-hastaliklar-yetim-ilac-paradoksu"
   }
 ]

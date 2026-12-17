@@ -7,11 +7,11 @@
       "sira": 1,
       "bolum_etiketi": "BÖLÜM I · GİRİŞ VE KAVRAMSAL ÇERÇEVE",
       "baslik": "Tıbbın Hafızası: Beden, İktidar ve Onam Arşivi",
-      "alt_baslik": "Antik çağdan 21. yüzyıl algoritmalarına uzanan 52 belgeli vaka, 9 nesne, 30 gölge arşiv kaydı (18 isim + 12 boş çerçeve) ve 34 etik dönüm noktası.",
+      "alt_baslik": "Antik çağdan 21. yüzyıl algoritmalarına uzanan 54 belgeli vaka, 11 nesne, 33 gölge arşiv kaydı (20 isim + 13 boş çerçeve) ve 35 etik dönüm noktası.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "52 Belgeli Vaka (Antik Çağ–Günümüz)",
-        "34 Etik Eşik (1900–2026)",
+        "54 Belgeli Vaka (Antik Çağ–Günümüz)",
+        "35 Etik Eşik (1900–2026)",
         "TR & EN Açık Erişim Arşivi"
       ],
       "maddeler": [
@@ -60,7 +60,7 @@
         },
         {
           "baslik": "Sergi Mimarisi",
-          "aciklama": "Nesnelerin Faturası, Gölge Arşiv (18+12), Zaman & Mekân Atlası, Direniş & Etik (34), Adil Tıp Rehberi ve Metodoloji salonları tek kronolojik omurgada birleşir."
+          "aciklama": "Nesnelerin Faturası (11), Gölge Arşiv (20+13), Zaman & Mekân Atlası (54), Direniş & Etik (35), Adil Tıp Rehberi ve Metodoloji salonları tek kronolojik omurgada birleşir."
         }
       ],
       "alt_not": "Her vaka dosyası tarihsel bağlamı, doğrudan zarar görenleri ve ortaya çıkardığı hukuki-etik kazanımı birlikte sergiler.",
@@ -518,7 +518,7 @@
       "alt_baslik": "Tıbbi etik ilkeler kendiliğinden olgunlaşmadı; her madde itiraz eden hekimlerin, hasta örgütlerinin ve hayatta kalanların mücadelesiyle yürürlüğe girdi.",
       "tema": "acik",
       "vurgulu_metrikler": [
-        "34 Dönüm Noktası (1900–2026)",
+        "35 Dönüm Noktası (1900–2026)",
         "Hasta & Hekim Etik İtirazı",
         "Hukuki & Kurumsal Kazanımlar"
       ],
@@ -549,7 +549,7 @@
     {
       "sira": 16,
       "bolum_etiketi": "BÖLÜM III · SONUÇ VE ADİL TIP GÜNDEMİ",
-      "baslik": "Sonuç ve Sentez: 52 Dosyadan Çıkan 4 Temel Ders",
+      "baslik": "Sonuç ve Sentez: 54 Dosyadan Çıkan 4 Temel Ders",
       "alt_baslik": "Farklı yüzyıl ve kıtalardan derlenen vakalar, tıp tarihi boyunca kendini tekrarlayan dört yapısal kırılmayı ve çözüm yönünü ortaya koyar.",
       "tema": "acik",
       "vurgulu_metrikler": [
@@ -596,7 +596,7 @@
       "maddeler": [
         {
           "baslik": "Araştırmacı ve Etik Kurullar",
-          "aciklama": "Cinsiyet, yaş, pigment ve sosyoekonomik çeşitliliği zorunlu örneklem kriteri yapmak; etik kurullarda hasta ve toplum temsilcilerine etkin ve bağlayıcı söz hakkı tanımak."
+          "aciklama": "Cinsiyet, yaş, pigment ve sosyoekonomik çeşitliliği zorunlu örneklem kriteri yapmak; etik kurullarda hasta ve toplum temsilcilerine etkin ve karar süreçlerine gerçek katılım hakkı tanımak."
         },
         {
           "baslik": "Tıp Fakülteleri ve Eğitim Müfredatı",
@@ -632,7 +632,7 @@
       "maddeler": [
         {
           "baslik": "Araştırmada Çeşitlilik ve Hasta Katılımı",
-          "aciklama": "FDA FDORA (2022) çeşitlilik eylem planı yasal çerçevesi (Haziran 2024 kılavuzu Aralık 2026 itibarıyla kesinleşmedi), hasta danışma kurulları ve 'Mind the Gap' açık erişim atlasları daha kapsayıcı araştırma standartları kuruyor."
+          "aciklama": "FDA FDORA (2022) yasal çeşitlilik çerçevesi (Haziran 2024 taslak kılavuzu 2025 politika değişiklikleri sonrası kaldırıldı ve Aralık 2026 itibarıyla nihai hâli yayımlanmadı; ancak büyük sponsorlar gönüllü temsil planlarını sürdürüyor), hasta danışma kurulları ve 'Mind the Gap' açık erişim atlasları daha kapsayıcı araştırma standartları kuruyor."
         },
         {
           "baslik": "Sürdürülebilir Erişim ve Şeffaf Sözleşmeler",
@@ -672,7 +672,7 @@
         },
         {
           "baslik": "Dijital Sergiyi Keşfedin",
-          "aciklama": "Tüm 52 dosyaya, kronolojik Zaman & Mekân Atlası'na, Gölge Arşiv'e ve Adil Tıp rehberine hafiza.saglikhakki.net adresinden erişebilirsiniz."
+          "aciklama": "Tüm 54 dosyaya, kronolojik Zaman & Mekân Atlası'na, Gölge Arşiv'e ve Adil Tıp rehberine hafiza.saglikhakki.net adresinden erişebilirsiniz."
         }
       ],
       "alt_not": "Sağlık Hakkı Derneği · Hafıza Merkezi – Hafıza ve Gençlik Programı · bilgi@saglikhakki.net · hafiza.saglikhakki.net",
@@ -689,7 +689,7 @@
       "alt_baslik": "Adı arşivlerde geri verilen tanıklara, etik itirazıyla tıbbı dönüştüren sağlık emekçilerine, araştırmacılara ve hak savunucularına saygıyla.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "52 Vaka · 218 Vaka Kaynağı + 34 Etik Eşik (252 Kayıt)",
+        "54 Vaka · 228 Vaka Kaynağı + 35 Etik Eşik (263 Kayıt)",
         "CC BY-NC-SA 4.0 Açık Erişim",
         "TR & EN Çift Dilli Sergi"
       ],
@@ -704,7 +704,7 @@
         },
         {
           "baslik": "Kalıcı Çevrimiçi Arşiv",
-          "aciklama": "Tüm 52 vaka dosyasına, APA/BibTeX atıf kartlarına, 16 birincil belge seçkisine (4'ü Osmanlı Arşivi belgesi olmak üzere 15 büyütülebilir tıpkıbasım), coğrafi haritaya ve açık arşiv kapılarına hafiza.saglikhakki.net üzerinden erişebilirsiniz."
+          "aciklama": "Tüm 54 vaka dosyasına, APA/BibTeX atıf kartlarına, 16 birincil belge seçkisine (4'ü Osmanlı Arşivi belgesi olmak üzere 15 büyütülebilir tıpkıbasım), coğrafi haritaya ve açık arşiv kapılarına hafiza.saglikhakki.net üzerinden erişebilirsiniz."
         }
       ],
       "alt_not": "Sağlık Hakkı Derneği · Hafıza Merkezi – Hafıza ve Gençlik Programı · bilgi@saglikhakki.net · hafiza.saglikhakki.net · DOI: 10.5281/zenodo.25111010",

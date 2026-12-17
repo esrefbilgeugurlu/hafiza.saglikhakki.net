@@ -815,6 +815,38 @@
         "tr": "Yetkili hâkim veya savcı kararı olmadan genital muayeneyi suç sayan 5237 sayılı TCK m. 287'yi ve bedensel özerklik tartışmasını simgeleyen temsili editoryal plaka.",
         "en": "Representative editorial plate illustrating Turkish Penal Code Article 287 (Law No. 5237, 2004) and the bodily-autonomy debate."
       }
+    },
+    "nufus-planlamasi-kanunu-ve-es-rizasi-1983": {
+      "src": "/archive-media/plate-kanun-2827-onam.webp",
+      "year": {
+        "tr": "1983 (Editoryal Plaka)",
+        "en": "1983 (Editorial Plate)"
+      },
+      "source": {
+        "tr": "Editoryal Arşiv İllüstrasyonu · Sağlık Hakkı Derneği (Tıbbın Hafızası)",
+        "en": "Editorial Archival Plate · Health Right Association (Memory of Medicine)"
+      },
+      "license": "CC BY-NC-SA 4.0",
+      "caption": {
+        "tr": "2827 sayılı Kanun (1983) md. 5–6 çerçevesi, eş rızası hükmü ve hakemli erişim çalışmaları için editoryal arşiv plakası.",
+        "en": "Editorial archival plate illustrating Law No. 2827 (1983, Arts. 5–6), the spousal consent requirement, and clinical access research."
+      }
+    },
+    "istanbul-protokolu-1999": {
+      "src": "/archive-media/plate-istanbul-protokolu-1999.webp",
+      "year": {
+        "tr": "1999–2022 (Editoryal Plaka)",
+        "en": "1999–2022 (Editorial Plate)"
+      },
+      "source": {
+        "tr": "Editoryal Arşiv İllüstrasyonu · Sağlık Hakkı Derneği (Tıbbın Hafızası)",
+        "en": "Editorial Archival Plate · Health Right Association (Memory of Medicine)"
+      },
+      "license": "CC BY-NC-SA 4.0",
+      "caption": {
+        "tr": "İstanbul Protokolü (1999), BM Genel Kurulu A/RES/55/89 (2000) ve 2022 OHCHR Rev.2 standardı için editoryal arşiv plakası.",
+        "en": "Editorial archival plate illustrating the Istanbul Protocol (1999), UN GA Resolution A/RES/55/89 (2000), and OHCHR Rev.2 (2022)."
+      }
     }
   },
   "shadows": {
@@ -1088,6 +1120,38 @@
       "caption": {
         "tr": "Havana sarı humma deneylerinde 1901'de yaşamını yitiren hemşire Clara Maass.",
         "en": "Nurse Clara Maass, who died during the 1901 Havana yellow fever experiments."
+      }
+    },
+    "carrie-buck": {
+      "src": "/archive-media/carrie-buck-1924.jpg",
+      "year": {
+        "tr": "1924",
+        "en": "1924"
+      },
+      "source": {
+        "tr": "Historical Archive / Wikimedia Commons",
+        "en": "Historical Archive / Wikimedia Commons"
+      },
+      "license": "Public Domain",
+      "caption": {
+        "tr": "Carrie Buck ve annesi Emma Buck (1924) — ABD Yüksek Mahkemesi'nin 1927 tarihli zorunlu kısırlaştırma kararının (Buck v. Bell) öznesi ve annesi.",
+        "en": "Carrie Buck and her mother Emma Buck (1924) — Subject of the 1927 U.S. Supreme Court Buck v. Bell compulsory sterilization ruling and her mother."
+      }
+    },
+    "prof-dr-izzettin-baris": {
+      "src": "/archive-media/tremolite-asbestos-epa.jpg",
+      "year": {
+        "tr": "EPA Referans Görseli",
+        "en": "EPA Reference Image"
+      },
+      "source": {
+        "tr": "U.S. EPA / Wikimedia Commons (Kamu Malı)",
+        "en": "U.S. EPA / Wikimedia Commons (Public Domain)"
+      },
+      "license": "Public Domain",
+      "caption": {
+        "tr": "Prof. Dr. Y. İzzettin Barış ve ekibinin Anadolu köylerinde belgelediği lifli mineral maruziyetini temsilen tremolit asbest örneği (U.S. EPA).",
+        "en": "Asbestiform tremolite sample (U.S. EPA) representing the fibrous mineral exposure documented by Prof. Dr. Y. İzzettin Barış and colleagues."
       }
     }
   },

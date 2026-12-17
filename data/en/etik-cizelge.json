@@ -223,7 +223,7 @@
     "belge_adi": "The Belmont Report",
     "kurum_veya_kaynak": "U.S. National Commission for the Protection of Human Subjects",
     "kategori": "National Bioethics Report",
-    "tetikleyen_tarihsel_baglam": "The statutory mandate created under the 1974 National Research Act to codify binding ethical principles for human research following Tuskegee, Willowbrook, and JCDH.",
+    "tetikleyen_tarihsel_baglam": "The statutory mandate created under the 1974 National Research Act to articulate foundational ethical principles for human research following Tuskegee, Willowbrook, and JCDH (with binding federal rules codified under 45 CFR 46).",
     "temel_kazanim": "Articulated the three foundational pillars of modern bioethics: Respect for Persons (autonomy and informed consent), Beneficence, and Justice (fair distribution of research burdens and benefits).",
     "sinirlilik_ve_guncel_gerilim": "Despite formal endorsement of the Justice principle, economically vulnerable populations continue to shoulder a disproportionate share of early-phase Phase I toxicity testing.",
     "bagli_vaka_idler": [
@@ -350,13 +350,30 @@
     "kategori": "Legislation / Regulation",
     "tetikleyen_tarihsel_baglam": "Need for harmonized European Union incentives to spur clinical development for conditions affecting fewer than 5 in 10,000 residents across member states.",
     "temel_kazanim": "Established EU-wide 10-year post-authorization market exclusivity and scientific protocol support for orphan medicinal products.",
-    "sinirlilik_ve_guncel_gerilim": "Over 90% of defined rare diseases still lack an approved treatment. Regulation (EC) No 141/2000 is being repealed by the EU pharmaceutical reform package published in the Official Journal on 3 December 2026 and entering into force on 23 December 2026 (Regulation (EU) 2026/2648 and Directive (EU) 2026/2649), which will apply after a two-year transition period.",
+    "sinirlilik_ve_guncel_gerilim": "Over 90% of defined rare diseases still lack an approved treatment. Regulation (EC) No 141/2000 is being repealed by the EU pharmaceutical reform package published in the Official Journal on 3 December 2026 and entering into force on 23 December 2026 (Regulation (EU) 2026/2648 and Directive (EU) 2026/2649); taking full effect on 24 December 2028, it replaces the flat 10-year exclusivity with a modulated framework (9 years standard, 11 years breakthrough, 4 years well-established use) tied to member-state launch obligations.",
     "bagli_vaka_idler": [
       "nadir-hastaliklar-yetim-ilac-paradoksu"
     ],
     "referans": "Regulation (EC) No 141/2000 of the European Parliament and of the Council (16 December 1999; OJ 22.01.2000)",
     "url": "https://eur-lex.europa.eu/eli/reg/2000/141/oj",
     "url_etiketi": "EUR-Lex (141/2000)"
+  },
+  {
+    "id": "bm-gk-55-89-istanbul-protokolu-2000",
+    "yil": 2000,
+    "donem_etiketi": "2000",
+    "belge_adi": "UN General Assembly Resolution 55/89 (Istanbul Protocol Principles)",
+    "kurum_veya_kaynak": "United Nations General Assembly / TTB, TİHV & International Coalition",
+    "kategori": "International Declaration / Ethics Standard",
+    "tetikleyen_tarihsel_baglam": "Drafting of the 1999 Istanbul Protocol (HR/P/PT/8) by an international coalition including the Turkish Medical Association (TTB), TİHV, and forensic medicine specialists.",
+    "temel_kazanim": "Adopted on 4 December 2000 (A/RES/55/89), elevating independent forensic clinical documentation, non-coerced examination settings, and thorough medical-psychological evaluation of torture to a global UN standard, later updated in 2022 (Rev.2).",
+    "sinirlilik_ve_guncel_gerilim": "While authoritative as an international medical-legal standard, domestic implementation depends on judicial independence and institutional protections safeguarding examining clinicians.",
+    "bagli_vaka_idler": [
+      "istanbul-protokolu-1999"
+    ],
+    "referans": "UN General Assembly Resolution 55/89, Principles on the Effective Investigation and Documentation of Torture (4 December 2000) & OHCHR Istanbul Protocol Rev.2 (2022)",
+    "url": "https://docs.un.org/en/A/RES/55/89",
+    "url_etiketi": "UN Docs (A/RES/55/89)"
   },
   {
     "id": "doha-bildirgesi-2001",

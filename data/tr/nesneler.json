@@ -79,5 +79,23 @@
     "gorunen_yuz": "Endüstriyel atölyelerde temel iş güvenliği ekipmanı ve tekstil üretiminde kot eskitme işlemi.",
     "gizli_fatura": "Türkiye'de 2000'lerde havalandırmasız ve kayıt dışı kot taşlama atölyelerinde çalışan genç işçiler koruyucu maske ve sosyal güvenlik kaydı olmadan silika tozuna maruz kalarak akut silikozise yakalandı; işçi ve hekim dayanışmasıyla 2009'da ulusal düzeyde öncü yasak kazanıldı.",
     "bagli_vaka_id": "silikozis-ve-kot-taslama-iscileri-2005"
+  },
+  {
+    "id": "sari-humma-onam-sozlesmesi-1900",
+    "nesne_adi": "26 Kasım 1900 Sarı Humma Onam Sözleşmesi",
+    "donem": "1900",
+    "cografya": "Havana, Küba",
+    "gorunen_yuz": "Modern klinik araştırmalarda bilinen en erken yazılı katılımcı onam sözleşmelerinden biri.",
+    "gizli_fatura": "İspanyol göçmen Antonio Benigno tarafından imzalanan bu iki dilli sözleşme, hastalığa yakalanma riskini açıkça belirtmekle birlikte gönüllüye 100 dolar altın (ve enfeksiyon hâlinde ek 100 dolar) ödeme vadedip Walter Reed Komisyonunu ölüm dahil sonuçlardan mali ve hukuki sorumluluktan muaf tutuyordu. Onam ile ekonomik kırılganlık arasındaki tarihî gerilimi görünür kılar.",
+    "bagli_vaka_id": "walter-reed-sari-humma-onam-sozlesmeleri-1900"
+  },
+  {
+    "id": "faktor-viii-plazma-sisesi-1970",
+    "nesne_adi": "Faktör VIII Plazma Konsantresi Şişesi",
+    "donem": "1970–1987",
+    "cografya": "Birleşik Krallık / ABD Plazma Tedarik Hattı",
+    "gorunen_yuz": "Hemofili hastalarının kanamalarını evde hızla durdurmasını sağlayan liyofilize pıhtılaşma faktörü.",
+    "gizli_fatura": "Binlerce donörden toplanan ticari havuz plazmalarından viral tarama ve ısı inaktivasyonu yaygınlaşmadan üretildi. Birleşik Krallık Enfekte Kan Soruşturması'nın (2024) belgelediği üzere, hastalar ve Lord Mayor Treloar College yatılı öğrencileri viral bulaşma riski konusunda yeterince bilgilendirilmeden kullanıldı ve binlerce kişi HIV ile hepatit C enfeksiyonuna maruz kaldı.",
+    "bagli_vaka_id": "birlesik-krallik-kontamine-kan-skandali-1970"
   }
 ]

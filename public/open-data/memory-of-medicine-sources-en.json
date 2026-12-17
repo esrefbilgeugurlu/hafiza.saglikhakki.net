@@ -7,7 +7,7 @@
     "tier_label": "Primary Archive",
     "referans": "Code of Hammurabi (Louvre Stele Sb 8, c. 1750 BCE, Laws 215–223)",
     "url": "https://collections.louvre.fr/en/ark:/53355/cl010174436",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -19,7 +19,7 @@
     "tier_label": "Primary Archive",
     "referans": "Plato, Laws (Nomoi, Book IV, 720c–e)",
     "url": "",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "bibliographic_ref"
   },
@@ -31,7 +31,7 @@
     "tier_label": "Primary Archive",
     "referans": "Aulus Cornelius Celsus, De Medicina (Prooemium, 1st century CE)",
     "url": "",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "bibliographic_ref"
   },
@@ -43,7 +43,7 @@
     "tier_label": "Academic Book",
     "referans": "Heinrich von Staden, Herophilus: The Art of Medicine in Early Alexandria (Cambridge University Press, 1989)",
     "url": "https://search.worldcat.org/search?q=Heinrich+von+Staden+Herophilus+Cambridge+1989",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -55,7 +55,7 @@
     "tier_label": "Academic Book",
     "referans": "Thomas Laqueur, Making Sex: Body and Gender from the Greeks to Freud (Harvard University Press, 1990)",
     "url": "https://search.worldcat.org/search?q=Thomas+Laqueur+Making+Sex+Harvard+1990",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -67,7 +67,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Ömür Şaylıgil & Hilmi Özden, 'A written consent form dating back to 1524 in Bursa Ser'iye (Sharia Court) records and a proposal of a new start date for consent forms', Annals of Saudi Medicine, 34(5), 2014, 433–436 (PMID: 25827701 / PMC6074556)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6074556/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -79,7 +79,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Nilüfer Demirsoy, Ömür Şaylıgil, Mehmet Topal & Hilmi Özden, '17. Yüzyılda Bir Kadın Cerrah: Küpeli Saliha Hatun ve Cerrahileri İlgili Rıza Formlarının Değerlendirilmesi' [A 17th-century female surgeon: Küpeli Saliha Hatun and the consent forms for her surgeries], Konuralp Tıp Dergisi, 11(3), 2019, 468–474 (DOI: 10.18521/ktd.523900)",
     "url": "https://doi.org/10.18521/ktd.523900",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -91,7 +91,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "M. A. Kara & Ş. Aksoy, 'On the Ottoman consent documents for medical interventions and the modern concept of informed consent', Saudi Medical Journal, 27(9), 2006, 1306–1310 (PMID: 16951763)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/16951763/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -103,7 +103,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Özlem Yenerer Çakmut, A. Özeroğlu & Gürkan Sert, 'How far back does medical consent go? A journey through Ottoman legal records in Ottoman Empire', Medical Humanities, 52(2), 2026, 199–204 (DOI: 10.1136/medhum-2025-013477; PMID: 40897539)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40897539/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -115,7 +115,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "Anatomy Act 1832 (2 & 3 Will. 4 c. 75), UK Parliament Archives",
     "url": "https://www.legislation.gov.uk/ukpga/Will4/2-3/75/contents",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -127,7 +127,7 @@
     "tier_label": "Academic Book",
     "referans": "Ruth Richardson, Death, Dissection and the Destitute (1987; 2nd ed., University of Chicago Press, 2001, ISBN 978-0-226-71240-6)",
     "url": "https://search.worldcat.org/search?q=Ruth+Richardson+Death+Dissection+and+the+Destitute",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -139,7 +139,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Matthew H. Kaufman, 'Transfer of bodies to the University of Edinburgh after the 1832 anatomy act', Journal of the Royal College of Physicians of Edinburgh, 34(3), 2004, 228–236 (PMID: 18828238)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/18828238/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -151,7 +151,7 @@
     "tier_label": "Primary Archive",
     "referans": "Presidency of State Archives of the Republic of Türkiye, Ottoman Archives (BOA): C..SH. 7/347 (Rebiülevvel 1254 / May–June 1838); HAT 523/25555 (4 Cemaziyelahir 1254 / 25 August 1838); HAT 523/25563-A (1254 / 1838); İ..MSM. 89/2547 (1255 / 1839–40); İ..MSM. 90/2577 (21 Rebiülahir 1256 / 22 June 1840)",
     "url": "https://www.devletarsivleri.gov.tr/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -163,7 +163,7 @@
     "tier_label": "Academic Book",
     "referans": "Birsen Bulmuş, Plague, Quarantines and Geopolitics in the Ottoman Empire (Edinburgh University Press, 2012, DOI: 10.1515/9781474423397)",
     "url": "https://doi.org/10.1515/9781474423397",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -175,7 +175,7 @@
     "tier_label": "Academic Book",
     "referans": "Gülden Sarıyıldız, Hicaz Karantina Teşkilatı, 1865–1914 (TTK, 1996); Nuran Yıldırım, İstanbul'un Sağlık Tarihi (2010, Lazarettos section)",
     "url": "https://search.worldcat.org/search?q=Gulden+Sariyildiz+Hicaz+Karantina+Teskilati",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -187,7 +187,7 @@
     "tier_label": "Academic Book",
     "referans": "Gülhan Balsoy, The Politics of Reproduction in Ottoman Society, 1838–1900 (Pickering & Chatto, 2013, ISBN 978-1-84893-326-2; Turkish ed.: Kahraman Doktor İhtiyar Acuzeye Karşı, Can Yayınları, 2015, ISBN 978-975-07-2637-8; 2nd ed., İstanbul Bilgi University Press, 2024, ISBN 978-605-399-629-3)",
     "url": "https://doi.org/10.4324/9781315655031",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -199,7 +199,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Tuba Demirci & Selçuk Akşin Somel, 'Women's Bodies, Demography, and Public Health: Abortion Policy and Perspectives in the Ottoman Empire of the Nineteenth Century', Journal of the History of Sexuality, 17(3), 2008",
     "url": "https://doi.org/10.1353/sex.0.0025",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -211,7 +211,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "1915 Regulation on the Prevention of Venereal Diseases (Emraz-ı Zühreviyenin Men-i Sirayeti Nizamnamesi) & 1921 Syphilis Prevention Law (Düstur / Grand National Assembly Records)",
     "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=Frenginin+Men+ve+Tahdidi",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -223,7 +223,7 @@
     "tier_label": "Autobiography (1884)",
     "referans": "J. Marion Sims, The Story of My Life (New York: D. Appleton & Co., 1884), pp. 227–246 (Anarcha's recovery pp. 241–246)",
     "url": "https://archive.org/details/storyofmylif00sims",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "digital_library"
   },
@@ -235,7 +235,7 @@
     "tier_label": "Primary Archive",
     "referans": "J. Marion Sims, 'On the treatment of vesico-vaginal fistula', American Journal of the Medical Sciences, 23, 1852, 59–82",
     "url": "https://doi.org/10.1097/00000441-185201000-00004",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -247,7 +247,7 @@
     "tier_label": "Academic Book",
     "referans": "Deirdre Cooper Owens, Medical Bondage: Race, Gender, and the Origins of American Gynecology (University of Georgia Press, 2017)",
     "url": "https://doi.org/10.2307/j.ctt1pwt69x",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -259,7 +259,7 @@
     "tier_label": "Academic Book",
     "referans": "Harriet A. Washington, Medical Apartheid (Doubleday, 2006)",
     "url": "https://search.worldcat.org/search?q=Harriet+Washington+Medical+Apartheid",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -271,7 +271,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "L. Lewis Wall, 'Did J. Marion Sims deliberately addict his first fistula patients to opium?', Journal of the History of Medicine and Allied Sciences, 62(3), July 2007, 336–356 (PMID: 17082217)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/17082217/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -283,7 +283,7 @@
     "tier_label": "Documentary",
     "referans": "Remembering Anarcha (Dir. Josh Carples, 2021)",
     "url": "https://www.imdb.com/find/?q=Remembering+Anarcha",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -295,7 +295,7 @@
     "tier_label": "Primary Archive",
     "referans": "Samuel A. Cartwright, 'Report on the Diseases and Physical Peculiarities of the Negro Race', New Orleans Medical and Surgical Journal (1851)",
     "url": "https://archive.org/details/neworleansmedica7185unse",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "digital_library"
   },
@@ -307,7 +307,7 @@
     "tier_label": "Nonfiction / Investigative Journalism",
     "referans": "Harriet A. Washington, Medical Apartheid (2006)",
     "url": "https://search.worldcat.org/search?q=Harriet+Washington+Medical+Apartheid",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -319,7 +319,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Ijeoma N. Opara, Latonya Riddle-Jones & Naomi Allen, 'Modern Day Drapetomania: Calling Out Scientific Racism', Journal of General Internal Medicine, 37(1), 2022, 225–226 (DOI: 10.1007/s11606-021-07163-z; PMID: 34647230)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/34647230/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -331,7 +331,7 @@
     "tier_label": "Academic Book",
     "referans": "Fatih Artvinli, Delilik, Siyaset ve Toplum: Toptaşı Bimarhanesi (1873–1927) (Istanbul: Boğaziçi University Press, 2013)",
     "url": "https://search.worldcat.org/search?q=Fatih+Artvinli+Delilik+Siyaset+ve+Toplum+Toptasi+Bimarhanesi",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -343,7 +343,7 @@
     "tier_label": "Primary Archive",
     "referans": "Presidency of State Archives of the Republic of Türkiye, Ottoman Archives (BOA): A.}MKT.MHM. 467/95 (12 Ramazan 1290 / 3 November 1873); İ..DH. 679/47296 (17 Zilhicce 1290 / 5 February 1874); İ..MMS. 51/2218 (3 Muharrem 1292 / 9 February 1875); DH.MKT. 1504/29 (14 Şaban 1305 / 26 April 1888); DH.MKT. 2279/8 (29 Receb 1317 / 3 December 1899); DH.UMVM. 95/9",
     "url": "https://www.devletarsivleri.gov.tr/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -355,7 +355,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Fatih Artvinli, \"'Pinel of Istanbul': Dr Luigi Mongeri (1815-82) and the birth of modern psychiatry in the Ottoman Empire\", History of Psychiatry, 29(4), 2018, 424–437 (DOI: 10.1177/0957154X18792186; PMID: 30080098)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/30080098/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -367,7 +367,7 @@
     "tier_label": "Academic Book",
     "referans": "Nuran Yıldırım, İstanbul'un Sağlık Tarihi (2010) & Türkiye'de Çiçek Aşısı Üretimi, 1840–1980",
     "url": "https://search.worldcat.org/search?q=Nuran+Yildirim+Istanbulun+Saglik+Tarihi+Cicek+Asisi",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -379,7 +379,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "Düstur: Ottoman Smallpox Vaccination Regulations of May 30, 1885 (9 articles), July 21, 1894 (25 articles), 1904, and 1915; Central Hygiene Institute Law No. 1267 (Official Gazette, May 27, 1928)",
     "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=Hifzissihha+1267",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -391,7 +391,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Emanuel Timoni (Philosophical Transactions, 29(339), 1714, pp. 72–82) & Giacomo Pylarini (Philosophical Transactions, 29(347), 1716, pp. 393–399)",
     "url": "https://doi.org/10.1098/rstl.1714.0010",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -403,7 +403,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "Government of India, The Epidemic Diseases Act, 1897 (Act No. III of 1897, Feb 4, 1897) & Indian Plague Commission Reports (1898–1901)",
     "url": "https://archive.org/details/proceedings-of-the-indian-plague-commission_1898_1",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "digital_library"
   },
@@ -415,7 +415,7 @@
     "tier_label": "Academic Book",
     "referans": "David Arnold, Colonizing the Body: State Medicine and Epidemic Disease in Nineteenth-Century India (University of California Press, 1993, DOI: 10.1525/9780520913929)",
     "url": "https://doi.org/10.1525/9780520913929",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -427,7 +427,7 @@
     "tier_label": "Academic Book",
     "referans": "Pratik Chakrabarti, Bacteriology in British India: Laboratory Medicine and the Tropics (University of Rochester Press, 2012)",
     "url": "https://doi.org/10.1515/9781580467919",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -439,7 +439,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Eli Chernin, 'Ross defends Haffkine: the aftermath of the vaccine-associated Mulkowal disaster of 1902', Journal of the History of Medicine and Allied Sciences, 46(2), 1991, 201–218 (PMID: 2056169)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/2056169/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -451,7 +451,7 @@
     "tier_label": "Primary Archive",
     "referans": "Informed consent agreement between Antonio Benigno and Walter Reed, 26 November 1900. Philip S. Hench Walter Reed Yellow Fever Collection (MS-1), Claude Moore Health Sciences Library, University of Virginia; Box 70, Folder 3, 07003001 (English translation: 07004001)",
     "url": "https://archives.lib.virginia.edu/repositories/uva-hs/archival_objects/informed_consent_agreement_between_antonio_benigno",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -463,7 +463,7 @@
     "tier_label": "Primary Archive · Period Report",
     "referans": "Military Medicine 2001;166(Suppl. 1), 'Solving the Mystery of Yellow Fever: The 1900 US Army Yellow Fever Board' (DTIC ADA399177); 'Contract between Antonio Benigno and Yellow Fever Board, November 26, 1900', p. 37",
     "url": "https://apps.dtic.mil/sti/citations/ADA399177",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -475,7 +475,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "F. Güereña-Burgueño, 'The centennial of the Yellow Fever Commission and the use of informed consent in medical research', Salud Pública de México, 44(2), 2002, 140–144 (PMID: 12053781; DOI: 10.1590/s0036-36342002000200009)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/12053781/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -487,7 +487,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "E. Chaves-Carballo, 'Clara Maass, yellow fever and human experimentation', Military Medicine, 178(5), 2013, 557–562 (DOI: 10.7205/MILMED-D-12-00430)",
     "url": "https://doi.org/10.7205/MILMED-D-12-00430",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -499,7 +499,7 @@
     "tier_label": "Academic Book",
     "referans": "Guillaume Lachenal, The Lomidine Files: The Untold Story of a Medical Disaster in Colonial Africa (Johns Hopkins University Press, 2017, ISBN 978-1-4214-2323-4)",
     "url": "https://doi.org/10.1353/book.56358",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -511,7 +511,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Sara Lowes & Eduardo Montero, 'The Legacy of Colonial Medicine in Central Africa', American Economic Review, 111(4), 2021, 1284–1314",
     "url": "https://doi.org/10.1257/aer.20180284",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -523,7 +523,7 @@
     "tier_label": "Primary Archive",
     "referans": "'Professor Koch on Sleeping Sickness', Br Med J, 1907 Jan 19; 1(2403): 152–153 (PMC2356542 / PMID: 20763029)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2356542/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -535,7 +535,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "TBMM Proceedings (Zabıt Ceridesi), Term I, Vol. 10, Session 37 (28 May 1337 / 1921), pp. 328–329 ('Malta mevkuflarına dair takrir', motion on detainees in Malta)",
     "url": "https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d01/c010/tbmm01010037.pdf",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -547,7 +547,7 @@
     "tier_label": "Academic Book",
     "referans": "Yücel Yanıkdağ, Healing the Nation: Prisoners of War, Medicine and Nationalism in Turkey, 1914–1939 (Edinburgh University Press, 2013, ISBN 978-0-7486-6579-2)",
     "url": "https://doi.org/10.3366/edinburgh/9780748665785.001.0001",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -559,7 +559,7 @@
     "tier_label": "Primary Archive",
     "referans": "H. Hamdi [Hamdi Suat Aknar], 'Über die Ergebnisse der Immunisierungsversuche gegen Typhus exanthematicus', Zeitschrift für Hygiene und Infektionskrankheiten, 82(2), 1916, 235–242",
     "url": "https://doi.org/10.1007/bf02174399",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -571,7 +571,7 @@
     "tier_label": "Retrospective Memoir",
     "referans": "Tevfik Sağlam, Büyük Harpte 3. Orduda Sıhhi Hizmet (Medical Services in the Third Army in WWI, Istanbul, 1941)",
     "url": "https://search.worldcat.org/search?q=Buyuk+Harpte+3.+Orduda+Sihhi+Hizmet+Tevfik+Saglam",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -583,7 +583,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Mustafa Karatepe, 'I. Dünya Savaşı Yıllarında Tifüs Aşısının Uygulanmasında Türk Hekimlerinin Rolü' [The role of Turkish physicians in the vaccination against typhus during the years of World War I], Mikrobiyoloji Bülteni, 42(2), 2008, 301–313 (PMID: 18697428)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/18697428/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -595,7 +595,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Vahakn N. Dadrian, 'The Role of Turkish Physicians in the World War I Genocide of Ottoman Armenians', Holocaust and Genocide Studies, 1(2), 1986, 169–192",
     "url": "https://doi.org/10.1093/hgs/1.2.169",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -607,7 +607,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Ahmet C. Başustaoğlu & Sadık Emre Karakuş, 'The fight against typhus in the Ottoman Army during World War I', Microbiology Australia, 35(3), 2014, 148–152",
     "url": "https://doi.org/10.1071/ma14055",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -619,7 +619,7 @@
     "tier_label": "Primary Archive",
     "referans": "Presidency of State Archives of the Republic of Türkiye, Ottoman Archives (BOA), İ..HUS. 47/26 (15 Zilhicce 1313 / 28 May 1896) and BEO 790/59230 (24 Zilhicce 1313 / 6 June 1896) – permission for İrini Ana Piliyoti to practice medicine in the Ottoman lands",
     "url": "https://www.devletarsivleri.gov.tr/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -631,7 +631,7 @@
     "tier_label": "Archival Pointer (Code Pending)",
     "referans": "Istanbul Darülfünun Faculty of Medicine council resolution admitting women students (September 1922) and Dr. Safiye Ali's medical license (1923)",
     "url": "",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "bibliographic_ref"
   },
@@ -643,7 +643,7 @@
     "tier_label": "Academic Book",
     "referans": "Nuran Yıldırım, Türkiye'nin İlk Kadın Doktoru Safiye Ali (Istanbul: Tarih Vakfı Yurt Yayınları, 2011)",
     "url": "https://search.worldcat.org/search?q=Nuran+Yildirim+Turkiyenin+Ilk+Kadin+Doktoru+Safiye+Ali",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -655,7 +655,7 @@
     "tier_label": "Periodical · Professional Association Journal",
     "referans": "Şeref Etker, 'Dr. Zaruhi S. Kavalcıyan, Türkiye'nin İlk Kadın Hekimi', Hekim Sözü (Istanbul Medical Chamber), Issue 16, 2021, 33–34",
     "url": "https://istabip.org.tr/edergi/hekim-sozu/sayi_16/hs16.pdf",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -667,7 +667,7 @@
     "tier_label": "Periodical · Science Supplement",
     "referans": "Şeref Etker, 'Dr. Zaruhi S. Kavalcıyan'a İlişkin Notlar' [Notes on Dr. Zaruhi S. Kavalcıyan], Cumhuriyet Bilim ve Teknoloji, Issue 1313, May 18, 2012, p. 14",
     "url": "",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "bibliographic_ref"
   },
@@ -679,7 +679,7 @@
     "tier_label": "Primary Archive · Period Report",
     "referans": "T. Gökçe, '[Clinical experiments with isonicotinic acid hydrazide in the sanatorium of Heybeliada]', J Med Liban, 5(5), 1952, 406–410 (PMID: 13023340)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/13023340/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -691,7 +691,7 @@
     "tier_label": "Academic Thesis / Monograph",
     "referans": "K. Yılmaz, Tarihsel Süreçte Sanatoryum: Heybeliada Devlet Sanatoryumu (PhD diss., Marmara University Institute of Social Sciences, 2014; YÖK Thesis No. 363042; advisor Prof. Dr. Tiğinçe Oktar)",
     "url": "https://tez.yok.gov.tr/UlusalTezMerkezi/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -703,7 +703,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "D. Avcı-Hoşanlı & C. Değirmencioğlu, \"From 'prototype' to 'model': Architectural and spatial development of Block A (1924–1945) of Istanbul's Heybeliada Sanatorium\", Frontiers of Architectural Research, 13(1), 2024, 1–20 (DOI: 10.1016/j.foar.2023.09.006)",
     "url": "https://doi.org/10.1016/j.foar.2023.09.006",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -715,7 +715,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "H. G. Kaynak Altıngüzgün & M. Atik, 'Tarihi sağlık yapılarının peyzaj restorasyonu: Heybeliada Sanatoryumu örneği' [Landscape restoration of historical health buildings: Heybeliada Sanatorium], PEYZAJ, 6(2), 2024, 122–139 (DOI: 10.53784/peyzaj.1584796)",
     "url": "https://doi.org/10.53784/peyzaj.1584796",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -727,7 +727,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "Law No. 839 on Malaria Control (Enacted May 13, 1926; Resmî Cerîde May 29, 1926, No. 384; Art. 3 free quinine, Art. 6 drainage obligation ages 15–65, Art. 13 village relocation)",
     "url": "https://www.resmigazete.gov.tr/arsiv/384.pdf",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -739,7 +739,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "Public Hygiene Law No. 1593 (Enacted April 24, 1930, Malaria & Trachoma Control Chapters)",
     "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1593&MevzuatTur=1&MevzuatTertip=3",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -751,7 +751,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Kyle T. Evered & Emine Ö. Evered, 'Governing population, public health, and malaria in the early Turkish Republic', Journal of Historical Geography, 37(4), 2011, 470–482",
     "url": "https://doi.org/10.1016/j.jhg.2011.02.002",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -763,7 +763,7 @@
     "tier_label": "Academic Book",
     "referans": "Henry Friedlander, The Origins of Nazi Genocide: From Euthanasia to the Final Solution (University of North Carolina Press, 1995)",
     "url": "https://search.worldcat.org/search?q=Henry+Friedlander+Origins+of+Nazi+Genocide",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -775,7 +775,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "Buck v. Bell, 274 U.S. 200 (1927); Swedish Government Commission Report on Sterilizations (SOU 2000:20)",
     "url": "https://supreme.justia.com/cases/federal/us/274/200/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -787,7 +787,7 @@
     "tier_label": "Academic Book",
     "referans": "Paul Weindling, Health, Race and German Politics between National Unification and Nazism (Cambridge University Press, 1989)",
     "url": "https://search.worldcat.org/search?q=Paul+Weindling+Health+Race+and+German+Politics",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -799,7 +799,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Ayça Alemdaroğlu, 'Politics of the Body and Eugenic Discourse in Early Republican Turkey', Body & Society, 11(3), 2005, 61–76",
     "url": "https://doi.org/10.1177/1357034x05056191",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -811,7 +811,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Murat Ergin, 'Biometrics and Anthropometrics: The Twins of Turkish Modernity', Patterns of Prejudice, 42(3), 2008, 281–304",
     "url": "https://doi.org/10.1080/00313220802204038",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -823,7 +823,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "Law No. 1593 on Public Hygiene (1930) & Law No. 3038 / Turkish Penal Code Art. 471 (1936)",
     "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.1593.pdf",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -835,7 +835,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Rahime Erbaş, 'Türk Ceza Hukuku Açısından Kısırlaştırma (TCK md. 101)' [Sterilization under Turkish Criminal Law (TPC Art. 101)], İstanbul Üniversitesi Hukuk Fakültesi Mecmuası, Vol. LXXIII, No. 1 (2015), pp. 91–128",
     "url": "https://dergipark.org.tr/tr/pub/iuhfm/article/264141",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -847,7 +847,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Peter R. Donald, Stefan H. E. Kaufmann et al., 'Pathogenesis of tuberculosis: the 1930 Lübeck disaster revisited', European Respiratory Review, 31(164), 2022, 220046 (PMID: 35768133)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35768133/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -859,7 +859,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "Prussian Minister of Religious, Educational and Medical Affairs Directive (December 29, 1900)",
     "url": "",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "bibliographic_ref"
   },
@@ -871,7 +871,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "Reich Ministry of the Interior Richtlinien (Feb 28, 1931: Reichsgesundheitsblatt 1931, No. 10, pp. 174–175; DMW, Vol. 57, No. 12, Mar 20, 1931, p. 509; Zeitschrift für ärztliche Fortbildung, Vol. 28, No. 9, May 1, 1931, p. 300)",
     "url": "https://kpbc.umk.pl/Content/264176/EOD_OPEN_056_08_nr_09.pdf",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "digital_library"
   },
@@ -883,7 +883,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "J. Vollmann & R. Winau, 'Informed consent in human experimentation before the Nuremberg code', BMJ, 313(7070), 1996, 1445–1449 [article pp. 1445–1447] (PMID: 8973233)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/8973233/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -895,7 +895,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "U.S. Federal Food, Drug, and Cosmetic Act of 1938 (Public Law 75-717, 52 Stat. 1040)",
     "url": "https://www.govinfo.gov/content/pkg/STATUTE-52/pdf/STATUTE-52-Pg1040.pdf",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -907,7 +907,7 @@
     "tier_label": "Institutional Archive Article",
     "referans": "Carol Ballentine, 'Taste of Raspberries, Taste of Death: The 1937 Elixir Sulfanilamide Incident', U.S. FDA History Archives (1981)",
     "url": "https://www.fda.gov/files/about%20fda/published/The-Sulfanilamide-Disaster.pdf",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -919,7 +919,7 @@
     "tier_label": "Academic Book",
     "referans": "Christian Bonah, Etienne Lepicard & Volker Roelcke (eds.), La tragédie de Lübeck: vaccination, expérimentation humaine et éthique médicale (2007)",
     "url": "https://search.worldcat.org/search?q=Christian+Bonah+tragedie+de+Lubeck+vaccination",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -931,7 +931,7 @@
     "tier_label": "Academic Book",
     "referans": "Paul Weindling, Health, Race and German Politics between National Unification and Nazism, 1870–1945 (Cambridge University Press, 1989)",
     "url": "",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "bibliographic_ref"
   },
@@ -943,7 +943,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Friedrich H. Moll & Matthis Krischel, 'Die Genese des Informed Consent im Kontext der medizinischen Forschungsethik 1900–1931', Die Urologie, 62(3), 2023, 261–270 (DOI: 10.1007/s00120-023-02042-3 / PMC9998572)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9998572/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -955,7 +955,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Volker Roelcke, 'Informed Consent and Social Vulnerability in Human Subject Research: The 1931 German Guidelines in Historical Context', World Medical Journal, 63(3), 2017, 27–30",
     "url": "https://search.worldcat.org/search?q=Volker+Roelcke+Informed+Consent+and+Social+Vulnerability+1931+German+Guidelines",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -967,7 +967,7 @@
     "tier_label": "Academic Book",
     "referans": "James H. Jones, Bad Blood: The Tuskegee Syphilis Experiment (Free Press, 1981 / 1993)",
     "url": "https://search.worldcat.org/search?q=James+Jones+Bad+Blood+Tuskegee+Syphilis",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -979,7 +979,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "National Research Act of 1974 (Public Law 93-348, 88 Stat. 342) & The Belmont Report (44 FR 23192, 1979)",
     "url": "https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg342.pdf",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -991,7 +991,7 @@
     "tier_label": "Documentary",
     "referans": "The Deadly Deception (PBS / NOVA, 1993)",
     "url": "https://www.imdb.com/find/?q=The+Deadly+Deception+NOVA+1993",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -1003,7 +1003,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "Law No. 2252 on the Abolition of Istanbul Darülfünunu and Establishment of a New University (Enacted May 31, 1933; Official Gazette June 6, 1933, No. 2420, pp. 2635–2636)",
     "url": "https://www.resmigazete.gov.tr/arsiv/2420.pdf",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -1015,7 +1015,7 @@
     "tier_label": "Academic Book",
     "referans": "Arnold Reisman, Turkey's Modernization: Refugees from Nazism and Atatürk's Vision (New Academia Publishing, 2006, ISBN 0-9777908-8-6)",
     "url": "https://search.worldcat.org/search?q=Arnold+Reisman+Turkey+Modernization+Refugees+from+Nazism",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -1027,7 +1027,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "N. Paksoy, 'Role of German-speaking scholars in the development of pathology in Turkey', Wiener Medizinische Wochenschrift, 170(3–4), 2020, 92–100 (PMID: 30778883)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/30778883/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1039,7 +1039,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "N. Paksoy, 'German pathology professor Philipp Schwartz: His enduring life from Frankfurt to Istanbul during the Second World War era: A \"forgotten savior\"', Annals of Diagnostic Pathology, 59, 2022, 151955 (PMID: 35724542)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35724542/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1051,7 +1051,7 @@
     "tier_label": "Nonfiction / Investigative Journalism",
     "referans": "Mical Raz, The Lobotomy Letters: The Making of American Psychosurgery (University of Rochester Press, 2013); Jack El-Hai, The Lobotomist (Wiley, 2005)",
     "url": "https://doi.org/10.1515/9781580467940",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1063,7 +1063,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Bo Krasse, 'The Vipeholm Dental Caries Study: Recollections and Reflections 50 Years Later', Journal of Dental Research, 80(9), 2001, 1785–1788",
     "url": "https://doi.org/10.1177/00220345010800090201",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1075,7 +1075,7 @@
     "tier_label": "Primary Archive",
     "referans": "The Nobel Prize in Physiology or Medicine 1949 (António Egas Moniz) Archive",
     "url": "https://www.nobelprize.org/prizes/medicine/1949/moniz/facts/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -1084,10 +1084,10 @@
     "kind": "case",
     "linked_id": "ravensbruck-ve-birim-731",
     "period": "1935–1947",
-    "tier_label": "Primary Archive",
+    "tier_label": "Court Record / Primary Archive",
     "referans": "Harvard Law School Nuremberg Trials Project – Medical Case (United States v. Karl Brandt et al., 1946–1947)",
-    "url": "https://nuremberg.law.harvard.edu/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "url": "https://nuremberg.law.harvard.edu/nmt_1_intro",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "digital_library"
   },
@@ -1099,7 +1099,7 @@
     "tier_label": "Academic Book",
     "referans": "Paul Weindling, Victims and Survivors of Nazi Human Experiments (Bloomsbury, 2014)",
     "url": "https://search.worldcat.org/search?q=Paul+Weindling+Victims+and+Survivors+of+Nazi+Human+Experiments",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -1111,7 +1111,7 @@
     "tier_label": "Academic Book",
     "referans": "Sheldon H. Harris, Factories of Death: Japanese Biological Warfare, 1932–1945, and the American Cover-Up (Routledge, 1994 / 2002)",
     "url": "https://search.worldcat.org/search?q=Sheldon+Harris+Factories+of+Death",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -1123,7 +1123,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Ian Mosby, 'Administering Colonial Science: Nutrition Research and Human Biomedical Experimentation in Aboriginal Communities and Residential Schools, 1942–1952', Histoire sociale / Social History, 46(91), 2013, 145–172",
     "url": "https://doi.org/10.1353/his.2013.0015",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1135,7 +1135,7 @@
     "tier_label": "Official Commission Report",
     "referans": "Truth and Reconciliation Commission of Canada (TRC), Final Report: Honouring the Truth, Reconciling for the Future (2015)",
     "url": "https://nctr.ca/records/reports/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -1147,7 +1147,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Ian Mosby & Tracey Galloway, '\"Hunger was never absent\": How residential school diets shaped current patterns of diabetes among Indigenous peoples in Canada', CMAJ, 189(32), 2017, E1043–E1045 (DOI: 10.1503/cmaj.170448; PMID: 30967370)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/30967370/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1159,7 +1159,7 @@
     "tier_label": "Official Commission Report",
     "referans": "Advisory Committee on Human Radiation Experiments (ACHRE), Final Report (U.S. Government Printing Office, 1995)",
     "url": "https://bioethicsarchive.georgetown.edu/achre/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -1171,7 +1171,7 @@
     "tier_label": "Nonfiction / Investigative Journalism",
     "referans": "Eileen Welsome, The Plutonium Files: America's Secret Medical Experiments in the Cold War (Dial Press, 1999)",
     "url": "https://search.worldcat.org/search?q=Eileen+Welsome+The+Plutonium+Files",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -1183,7 +1183,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Ruth R. Faden, Susan E. Lederer & Jonathan D. Moreno, 'US medical researchers, the Nuremberg Doctors Trial, and the Nuremberg Code. A review of findings of the Advisory Committee on Human Radiation Experiments', JAMA, 276(20), 1996, 1667–1671 (PMID: 8922454)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/8922454/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1195,7 +1195,7 @@
     "tier_label": "Official Commission Report",
     "referans": "Presidential Commission for the Study of Bioethical Issues (PCSBI), 'Ethically Impossible': STD Research in Guatemala from 1946 to 1948 (2011)",
     "url": "https://drum.lib.umd.edu/handle/1903/26900",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -1207,7 +1207,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Susan M. Reverby, 'Normal Exposure and Inoculation Syphilis: A PHS Tuskegee Doctor in Guatemala, 1946–1948', Journal of Policy History, 23(1), 2011",
     "url": "https://doi.org/10.1017/s0898030610000291",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1219,7 +1219,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Susan M. Reverby, 'Restorative Justice and Restorative History for the Sexually Transmitted Disease Inoculation Experiments in Guatemala', American Journal of Public Health, 106(7), 2016, 1163–1164 (DOI: 10.2105/AJPH.2016.303205; PMID: 27285251)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/27285251/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1231,7 +1231,7 @@
     "tier_label": "Primary Archive",
     "referans": "George O. Gey et al., 'Tissue culture studies of the proliferative capacity of cervical carcinoma and normal epithelium', Cancer Research, 12(4), 1952, 264–265",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23550136/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1243,7 +1243,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Kathy L. Hudson & Francis S. Collins, 'Biospecimen policy: Family matters', Nature, 500, 2013, 141–142 (DOI: 10.1038/500141a)",
     "url": "https://doi.org/10.1038/500141a",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1255,7 +1255,7 @@
     "tier_label": "Nonfiction / Investigative Journalism",
     "referans": "Rebecca Skloot, The Immortal Life of Henrietta Lacks (Crown, 2010)",
     "url": "https://search.worldcat.org/search?q=Rebecca+Skloot+Immortal+Life+of+Henrietta+Lacks",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -1267,7 +1267,7 @@
     "tier_label": "Documentary",
     "referans": "The Way of All Flesh (BBC, Dir. Adam Curtis, 1997)",
     "url": "https://www.imdb.com/find/?q=The+Way+of+All+Flesh+1997+Adam+Curtis",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -1279,7 +1279,7 @@
     "tier_label": "Journalism / Current Legal Record",
     "referans": "Associated Press, 'Family of Henrietta Lacks settles lawsuit with Novartis over stolen HeLa cells' (February 2026) & U.S. District Court for the District of Maryland settlement record",
     "url": "https://apnews.com/article/henrietta-lacks-lawsuit-novartis-cells-medicine-89fa08519ee04a2ef68fa296c31c55b9",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -1291,7 +1291,7 @@
     "tier_label": "Academic Book",
     "referans": "Allen M. Hornblum, Acres of Skin: Human Experiments at Holmesburg Prison (Routledge, 1998)",
     "url": "https://doi.org/10.4324/9780203903957",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1303,7 +1303,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "U.S. Department of Health, Education, and Welfare, 45 CFR 46 Subpart C: Additional Protections Pertaining to Biomedical and Behavioral Research Involving Prisoners as Subjects (1978)",
     "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-46/subpart-C",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -1315,7 +1315,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Allen M. Hornblum, 'They were cheap and available: prisoners as research subjects in twentieth century America', BMJ, 315(7120), 1997, 1437–1441 (DOI: 10.1136/bmj.315.7120.1437; PMID: 9418095)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/9418095/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1327,7 +1327,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "W. J. Dieckmann et al., 'Does the administration of diethylstilbestrol during pregnancy have therapeutic value?', Am J Obstet Gynecol, 66(5), 1953, 1062–1081",
     "url": "https://pubmed.ncbi.nlm.nih.gov/13104505/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1339,7 +1339,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Arthur L. Herbst, Howard Ulfelder & David C. Poskanzer, 'Adenocarcinoma of the vagina', New England Journal of Medicine, 284, 1971, 878–881",
     "url": "https://pubmed.ncbi.nlm.nih.gov/5549830/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1351,7 +1351,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Howard J. Tatum, Frederick H. Schmidt, D. Phillips, M. McCarty & William M. O'Leary, 'The Dalkon Shield controversy: structural and bacteriological studies of IUD tails', JAMA, 231(7), 1975, 711–717 (PMID: 1172860)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/1172860/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1363,7 +1363,7 @@
     "tier_label": "Primary Archive",
     "referans": "Centers for Disease Control (CDC), 'Current Trends: Elevated Risk of Pelvic Inflammatory Disease among Women Using the Dalkon Shield', MMWR Morb Mortal Wkly Rep, 32(17), 1983, 221–222",
     "url": "https://pubmed.ncbi.nlm.nih.gov/6405160/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1375,7 +1375,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "Medical Device Amendments of 1976 (Public Law 94-295, 90 Stat. 539, May 28, 1976)",
     "url": "https://www.govinfo.gov/content/pkg/STATUTE-90/pdf/STATUTE-90-Pg539.pdf",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -1387,7 +1387,7 @@
     "tier_label": "Primary Archive",
     "referans": "Gregory Pincus, John Rock, Celso-Ramón García et al., 'Fertility control with oral medication', American Journal of Obstetrics and Gynecology, 75(6), June 1958, 1333–1346 (PMID: 13545267)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/13545267/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1399,7 +1399,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "U.S. Senate Subcommittee on Monopoly, Competitive Problems in the Drug Industry: Oral Contraceptives (Nelson Pill Hearings, 1970)",
     "url": "https://search.worldcat.org/search?q=Competitive+Problems+in+the+Drug+Industry+Oral+Contraceptives+1970",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -1411,7 +1411,7 @@
     "tier_label": "Academic Book",
     "referans": "Laura Briggs, Reproducing Empire: Race, Sex, Science, and U.S. Imperialism in Puerto Rico (University of California Press, 2002)",
     "url": "https://doi.org/10.1525/9780520936317",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1423,7 +1423,7 @@
     "tier_label": "Academic Book",
     "referans": "Lara Marks, Sexual Chemistry: A History of the Contraceptive Pill (Yale University Press, 2001)",
     "url": "https://doi.org/10.12987/9780300180114",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1435,7 +1435,7 @@
     "tier_label": "Court Ruling / Transcript",
     "referans": "New York State Association for Retarded Children v. Carey (Willowbrook Consent Judgment), 393 F. Supp. 715 (E.D.N.Y. 1975)",
     "url": "",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "bibliographic_ref"
   },
@@ -1447,7 +1447,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Saul Krugman, Joan P. Giles & Jack Hammond, 'Infectious hepatitis: evidence for two distinctive clinical, epidemiological, and immunological types of infection', JAMA, 200(5), 1967, 365–373",
     "url": "https://doi.org/10.1001/jama.1967.03120180053006",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1459,7 +1459,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Henry K. Beecher, 'Ethics and Clinical Research', New England Journal of Medicine, 274(24), 1966, 1354–1360",
     "url": "https://doi.org/10.1056/nejm196606162742405",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1471,7 +1471,7 @@
     "tier_label": "Academic Book",
     "referans": "David J. Rothman & Sheila M. Rothman, The Willowbrook Wars (Harper & Row, 1984)",
     "url": "https://doi.org/10.4324/9781315135441",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1483,7 +1483,7 @@
     "tier_label": "Primary Archive",
     "referans": "U.S. FDA History Archives – Frances Oldham Kelsey and the Kefauver-Harris Drug Amendments of 1962",
     "url": "https://catalog.archives.gov/search?q=Frances+Oldham+Kelsey+thalidomide",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -1495,7 +1495,7 @@
     "tier_label": "Academic Book",
     "referans": "Trent Stephens & Rock Brynner, Dark Remedy: The Impact of Thalidomide and Its Revival as a Vital Medicine (Perseus, 2001)",
     "url": "https://search.worldcat.org/search?q=Trent+Stephens+Rock+Brynner+Dark+Remedy+Thalidomide",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -1507,7 +1507,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "Kefauver-Harris Drug Amendments of 1962 (Public Law 87-781, 76 Stat. 780, Oct 10, 1962)",
     "url": "https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg780.pdf",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -1519,7 +1519,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Robert van Voren, 'Political abuse of psychiatry—an historical overview', Schizophrenia Bulletin, 36(1), 2010, 33–35 (PMID: 19892821)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/19892821/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1531,7 +1531,7 @@
     "tier_label": "Academic Book",
     "referans": "Sidney Bloch & Peter Reddaway, Russia's Political Hospitals: The Abuse of Psychiatry in the Soviet Union (Victor Gollancz, 1977)",
     "url": "https://search.worldcat.org/search?q=Bloch+Reddaway+Russias+Political+Hospitals",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -1543,7 +1543,7 @@
     "tier_label": "Primary Archive",
     "referans": "Vladimir Bukovsky & Semyon Gluzman, 'A Manual on Psychiatry for Dissidents' (Samizdat, 1974; Amnesty International English ed., 1975; OCLC: 872337790)",
     "url": "https://search.worldcat.org/title/872337790",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "digital_library"
   },
@@ -1555,7 +1555,7 @@
     "tier_label": "International Ethics Code",
     "referans": "World Psychiatric Association (WPA), Declaration of Hawaii (1977; BMJ, 1977, 2(6096), 1204–1205, PMID: 589089)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/589089/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1567,7 +1567,7 @@
     "tier_label": "International Ethics Code",
     "referans": "World Psychiatric Association (WPA), Madrid Declaration on Ethical Standards for Psychiatric Practice (1996)",
     "url": "https://www.globalhealthrights.org/instrument/madrid-declaration-on-ethical-standards-for-psychiatric-practice/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -1579,7 +1579,7 @@
     "tier_label": "Institutional Obituary (2026)",
     "referans": "World Psychiatric Association (WPA) / Prof. Danuta Wasserman, 'Tribute to Dr. Semyon Gluzman (1946–2026)' (21 February 2026)",
     "url": "https://www.wpanet.org/recent-news",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -1591,7 +1591,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "Law No. 224 on the Socialization of Health Services (Sağlık Hizmetlerinin Sosyalleştirilmesi Hakkında Kanun, Jan 5, 1961; Official Gazette Jan 12, 1961, No. 10705)",
     "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=224&MevzuatTur=1&MevzuatTertip=4",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -1603,7 +1603,7 @@
     "tier_label": "Academic Book",
     "referans": "Nusret H. Fişek, Halk Sağlığına Giriş (Hacettepe University – WHO Center, 1983)",
     "url": "https://archive.org/details/halk-sagligina-giris-nusret-fisek",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "digital_library"
   },
@@ -1615,7 +1615,7 @@
     "tier_label": "Periodical · Commentary",
     "referans": "Nusret H. Fişek, 'In Turkey, New Goals for Health Care', The Hastings Center Report, 19(4), 1989, 15 (DOI: 10.2307/3562314)",
     "url": "https://doi.org/10.2307/3562314",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1627,7 +1627,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Mehtap Tatar & F. Tatar, 'Primary health care in Turkey: a passing fashion?', Health Policy and Planning, 12(3), 1997, 224–233 (DOI: 10.1093/heapol/12.3.224; PMID: 10173403)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/10173403/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1639,7 +1639,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Ayşe Akın, 'Büyük Bir Bilim İnsanı; Hocam Prof. Dr. Nusret H. Fişek (1914–1990)' [A Great Scientist: My Mentor Prof. Dr. Nusret H. Fişek], Osmangazi Journal of Medicine, 45(Special Issue), 2023, 52–75 (DOI: 10.20515/otd.1382023)",
     "url": "https://doi.org/10.20515/otd.1382023",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1651,7 +1651,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "Matter of Hyman v. Jewish Chronic Disease Hospital, 15 N.Y.2d 317 (N.Y. Ct. App. 1965); New York Board of Regents Discipline Decision (1966)",
     "url": "https://law.justia.com/cases/new-york/court-of-appeals/1965/15-n-y-2d-317-0.html",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -1663,7 +1663,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Elinor Langer, 'Human Experimentation: Cancer Studies at Sloan-Kettering Stir Public Debate on Medical Ethics', Science, 143(3606), 1964, 551–553",
     "url": "https://doi.org/10.1126/science.143.3606.551",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1675,7 +1675,7 @@
     "tier_label": "Academic Book",
     "referans": "Jay Katz, Experimentation with Human Beings (Russell Sage Foundation, 1972)",
     "url": "https://search.worldcat.org/search?q=Jay+Katz+Experimentation+with+Human+Beings+1972",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -1687,7 +1687,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "John Money, Joan G. Hampson & John L. Hampson, 'Hermaphroditism: recommendations concerning assignment of sex, change of sex and psychological management', Bull Johns Hopkins Hosp, 97(4), 1955, 284–300 (PMID: 13260819)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/13260819/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1699,7 +1699,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Milton Diamond & H. Keith Sigmundson, 'Sex Reassignment at Birth: Long-term Review and Clinical Implications', Archives of Pediatrics & Adolescent Medicine, 151(3), 1997, 298–304 (PMID: 9080940)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/9080940/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1711,7 +1711,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Peter A. Lee et al., 'Consensus Statement on Management of Intersex Disorders', Pediatrics, 118(2), 2006, e488–e500 (PMID: 16882788)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/16882788/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1723,7 +1723,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "Malta Gender Identity, Gender Expression and Sex Characteristics Act (2015, Cap. 540); UN OHCHR (2019) & Council of Europe CommDH/IssuePaper(2015)1",
     "url": "https://legislation.mt/eli/cap/540/eng",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -1735,7 +1735,7 @@
     "tier_label": "Official Commission Report",
     "referans": "Infected Blood Inquiry, The Report, HC 569, 20 May 2024 (7 vols; Open Government Licence v3.0)",
     "url": "https://www.gov.uk/government/publications/infected-blood-inquiry-reports",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -1747,7 +1747,7 @@
     "tier_label": "Primary Institutional Record",
     "referans": "UK Prime Minister's Commons Statement on the Infected Blood Inquiry (20 May 2024, gov.uk)",
     "url": "https://www.gov.uk/government/speeches/pm-statement-on-the-infected-blood-inquiry-20-may-2024",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -1759,7 +1759,7 @@
     "tier_label": "Primary Institutional Record",
     "referans": "Government Response to the Infected Blood Inquiry, 17 December 2024; Full Government Response, CP 1318 (gov.uk)",
     "url": "https://www.gov.uk/government/publications/full-government-response-to-the-infected-blood-inquirys-may-2024-report",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -1771,7 +1771,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "Victims and Prisoners Act 2024, Part 3, s. 48 (Infected Blood Compensation Authority); Royal Assent 24 May 2024",
     "url": "https://www.legislation.gov.uk/ukpga/2024/21/section/48",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -1783,7 +1783,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "R. Gorman, 'The Value of Public Inquiries, Ethical Accountability, and Patient Voices: Reflections on the Infected Blood Inquiry', Haemophilia, 32(3), 2026, 593–599 (DOI: 10.1111/hae.70296)",
     "url": "https://doi.org/10.1111/hae.70296",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1795,7 +1795,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "C. A. Ludlam, 'UK Infected Blood Inquiry — An Historical Appraisal', Haemophilia, 32(4), 2026, 897–904 (DOI: 10.1111/hae.70307)",
     "url": "https://doi.org/10.1111/hae.70307",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1807,7 +1807,7 @@
     "tier_label": "Official Commission Report",
     "referans": "U.S. General Accounting Office (GAO, 1976), Investigation of Allegations Concerning Indian Health Service (HRD-77-3)",
     "url": "https://www.gao.gov/products/hrd-77-3",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -1819,7 +1819,7 @@
     "tier_label": "Official Commission Report",
     "referans": "Defensoría del Pueblo (Perú), La aplicación de la anticoncepción quirúrgica y los derechos reproductivos; IACHR, María Mamérita Mestanza Chávez v. Peru (Case 12.191, 2003)",
     "url": "https://www.oas.org/en/iachr/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -1831,7 +1831,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Jane Lawrence, 'The Indian Health Service and the Sterilization of Native American Women', American Indian Quarterly, 24(3), 2000, 400–419",
     "url": "https://doi.org/10.1353/aiq.2000.0008",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1843,7 +1843,7 @@
     "tier_label": "Academic Book",
     "referans": "Elena R. Gutiérrez, Fertile Matters: The Politics of Mexican-Origin Women's Reproduction (Austin: University of Texas Press, 2008)",
     "url": "",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "bibliographic_ref"
   },
@@ -1855,7 +1855,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "A. H. Aytekin & Türkan Saylan, 'Close-contact surveys and mass-screening studies for leprosy in Turkey', Leprosy Review, 59(3), 1988, 225–229 (PMID: 3264375)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/3264375/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1867,7 +1867,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "A. H. Aytekin & Türkan Saylan, 'Leprosy in Turkey', Leprosy Review, 59(3), 1988, 231–234 (PMID: 3264376)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/3264376/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1879,7 +1879,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "T. Saylan, A. Karadeniz, N. İyier, M. Soydan & D. Pamuk, 'A scholarship project for the children of leprosy patients in Turkey', Leprosy Review, 71(2), 2000, 212–216 (DOI: 10.5935/0305-7518.20000023; PMID: 10920616)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/10920616/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1891,7 +1891,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "T. Çakıner, A. Yüksel, A. S. Eğit, G. Çağrı, M. Karaçorlu & A. Kültür, 'The extent of leprosy-related disabilities in Istanbul Leprosy Hospital, Turkey', Leprosy Review, 68(1), 1997, 43–49 (DOI: 10.5935/0305-7518.19970007; PMID: 9121331)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/9121331/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1903,7 +1903,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "Regulation on Restrictions on the Production, Placing on the Market and Use of Certain Dangerous Substances, Preparations and Articles (Official Gazette 26.12.2008/27092, duplicate issue; amended 29.08.2010/27687: full asbestos ban from 31 December 2010)",
     "url": "https://www.resmigazete.gov.tr/eskiler/2010/08/20100829-3.htm",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -1915,7 +1915,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "Regulation on Health and Safety Measures in Work with Asbestos (Official Gazette 25.01.2013/28539)",
     "url": "https://www.resmigazete.gov.tr/eskiler/2013/01/20130125-24.htm",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -1927,7 +1927,7 @@
     "tier_label": "Official Commission Report",
     "referans": "TBMM Parliamentary Inquiry Commission Report on the Environmental and Human Health Effects of Industrial Waste in Dilovası, Gebze, Kocaeli (22nd Term; Refs. 10/254 and 10/258; Print No. 1273, 3 November 2006)",
     "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=Dilovas%C4%B1+Ara%C5%9Ft%C4%B1rma+Komisyonu",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -1939,7 +1939,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Y. I. Barış, A. A. Şahin, M. Özesmi, İ. Kerse, E. Özen, B. Kolaçan, M. Altınörs & A. Göktepeli, 'An outbreak of pleural mesothelioma and chronic fibrosing pleurisy in the village of Karain/Ürgüp in Anatolia', Thorax, 33(2), 1978, 181–192 (PMID: 663877; DOI: 10.1136/thx.33.2.181)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/663877/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1951,7 +1951,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Selma Metintaş, H. F. Batırel, H. Bayram, Ü. Yılmaz, M. Karadağ, G. Ak & M. Metintaş, 'Turkey National Mesothelioma Surveillance and Environmental Asbestos Exposure Control Program', Int J Environ Res Public Health, 14(11), 2017, 1293 (PMID: 29068368; DOI: 10.3390/ijerph14111293)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29068368/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1963,7 +1963,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Selma Metintaş, Güntülü Ak & Muzaffer Metintaş, 'Potential years of life and productivity loss due to malignant mesothelioma in Turkey', Arch Environ Occup Health, 75(8), 2020, 464–470 (PMID: 32282287)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32282287/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1975,7 +1975,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "O. Hamzaoğlu, N. Etiler, C. İ. Yavuz & Ç. Çağlayan, 'The causes of deaths in an industry-dense area: example of Dilovası (Kocaeli)', Turk J Med Sci, 41(3), 2011, 369–375 (DOI: 10.3906/sag-1007-943)",
     "url": "https://doi.org/10.3906/sag-1007-943",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -1987,7 +1987,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "O. Hamzaoğlu, M. Yavuz, G. Türker & H. Savlı, 'Air pollution and heavy metal concentration in colostrum and meconium in two different districts of an industrial city: a preliminary report', International Medical Journal, 21(1), 2014, 77–82",
     "url": "https://search.worldcat.org/search?q=Hamzaoglu+Air+pollution+heavy+metal+colostrum+meconium",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -1999,7 +1999,7 @@
     "tier_label": "Professional Association Report",
     "referans": "Turkish Medical Association (TTB), Dilovası Report (2011)",
     "url": "https://www.ttb.org.tr/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -2011,9 +2011,57 @@
     "tier_label": "Press Record / Testimony",
     "referans": "bianet news archive (\"Hamzaoğlu'na Araştırma Etiği Ödülü\"; \"Prof. Hamzaoğlu'nun Davasında Karar Çıkmadı\") and memurlar.net (31.05.2011)",
     "url": "https://bianet.org/haber/hamzaoglu-na-arastirma-etigi-odulu-141596",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
+  },
+  {
+    "key": "case-nufus-planlamasi-kanunu-ve-es-rizasi-1983-0",
+    "kind": "case",
+    "linked_id": "nufus-planlamasi-kanunu-ve-es-rizasi-1983",
+    "period": "1983–Present",
+    "tier_label": "Statute / Transcript",
+    "referans": "Law No. 2827 on Population Planning (Adopted 24.05.1983, Official Gazette 27.05.1983, No. 18059, Arts. 5–6)",
+    "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2827&MevzuatTur=1&MevzuatTertip=5",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_at": "2026-12-18",
+    "method": "primary_archive"
+  },
+  {
+    "key": "case-nufus-planlamasi-kanunu-ve-es-rizasi-1983-1",
+    "kind": "case",
+    "linked_id": "nufus-planlamasi-kanunu-ve-es-rizasi-1983",
+    "period": "1983–Present",
+    "tier_label": "International Institutional Report",
+    "referans": "UN Committee on the Elimination of Discrimination against Women (CEDAW), Concluding observations on Turkey, CEDAW/C/TUR/CO/7 (25 July 2016)",
+    "url": "https://docs.un.org/en/CEDAW/C/TUR/CO/7",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_at": "2026-12-18",
+    "method": "primary_archive"
+  },
+  {
+    "key": "case-nufus-planlamasi-kanunu-ve-es-rizasi-1983-2",
+    "kind": "case",
+    "linked_id": "nufus-planlamasi-kanunu-ve-es-rizasi-1983",
+    "period": "1983–Present",
+    "tier_label": "Peer-Reviewed Article",
+    "referans": "Mary Lou O'Neil, 'The availability of abortion at state hospitals in Turkey: A national study', Contraception, 95(2), 2017, 148–153 (PMID: 27634450)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27634450/",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-nufus-planlamasi-kanunu-ve-es-rizasi-1983-3",
+    "kind": "case",
+    "linked_id": "nufus-planlamasi-kanunu-ve-es-rizasi-1983",
+    "period": "1983–Present",
+    "tier_label": "Peer-Reviewed Article",
+    "referans": "K. A. MacFarlane, M. L. O'Neil, D. Tekdemir & A. M. Foster, '\"It was as if society didn't want a woman to get an abortion\": a qualitative study in Istanbul, Turkey', Contraception, 95(2), 2017, 154–160 (PMID: 27477064)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27477064/",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi"
   },
   {
     "key": "case-hiv-aids-act-up-ve-hasta-devrimi-1987-0",
@@ -2023,7 +2071,7 @@
     "tier_label": "Academic Book",
     "referans": "Steven Epstein, Impure Science: AIDS, Activism, and the Politics of Knowledge (University of California Press, 1996)",
     "url": "https://doi.org/10.1525/9780520921252",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2035,7 +2083,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "WTO, Declaration on the TRIPS Agreement and Public Health (Doha Declaration, WT/MIN(01)/DEC/2, 2001); Treatment Action Campaign (TAC) & FDA Parallel Track Archives",
     "url": "https://www.wto.org/english/thewto_e/minist_e/min01_e/mindecl_trips_e.htm",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2047,7 +2095,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "R. E. Anderson, L. M. Dunkle, L. Smaldone et al., 'Design and implementation of the stavudine parallel-track program', The Journal of Infectious Diseases, 171(Suppl 2), 1995, S118–S122 (DOI: 10.1093/infdis/171.supplement_2.s118; PMID: 7861016)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/7861016/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2059,7 +2107,7 @@
     "tier_label": "Official Commission Report",
     "referans": "M. Redfern & J. Keeling, The Royal Liverpool Children's Inquiry Report (The Stationery Office, 30 January 2001; gov.uk)",
     "url": "https://www.gov.uk/government/publications/the-royal-liverpool-childrens-inquiry-report",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -2071,7 +2119,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "HC Deb 30 January 2001, vol 362, cc175–192 & HL Deb 30 January 2001, vol 621, cc571–587 (Hansard)",
     "url": "https://hansard.parliament.uk/commons/2001-01-30/debates/b734e5e1-3e38-49f1-825f-51fb9a3a86b3/RoyalLiverpoolChildrensInquiry",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -2083,7 +2131,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "Human Tissue Act 2004 (c. 30), Royal Assent 15 November 2004; Commencement No. 5 Order 2006 (SI 2006/1997), in force 1 September 2006 (legislation.gov.uk)",
     "url": "https://www.legislation.gov.uk/ukpga/2004/30",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2095,7 +2143,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "S. Dewar & P. Boddington, 'Returning to the Alder Hey report and its reporting: addressing confusions and improving inquiries', Journal of Medical Ethics, 30(5), 2004, 463–469 (PMID: 15467079; DOI: 10.1136/jme.2002.002774)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/15467079/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2107,7 +2155,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "V. English, 'Presumed consent for transplantation: a dead issue after Alder Hey?', Journal of Medical Ethics, 29(3), 2003, 147–152 (PMID: 12796433; DOI: 10.1136/jme.29.3.147)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/12796433/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2119,7 +2167,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Michelle M. Mello & Leslie E. Wolf, 'The Havasupai Indian Tribe Case — Lessons for Research Involving Stored Biologic Samples', New England Journal of Medicine, 363(3), 2010, 204–207 (PMID: 20538622)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/20538622/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2131,7 +2179,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "Havasupai Tribe v. Arizona Board of Regents, 220 Ariz. 214, 204 P.3d 1063 (Ariz. Ct. App. 2008); Settlement Agreement & Release (Arizona Board of Regents / Havasupai Tribe, April 20, 2010)",
     "url": "https://law.justia.com/cases/arizona/court-of-appeals-division-one/2008/1cacv070454.html",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -2143,7 +2191,7 @@
     "tier_label": "Primary Archive",
     "referans": "Stephen Hart & Keith Sobraske, Investigative Report Concerning the Medical Genetics Project at Havasupai (Prepared for the Arizona Board of Regents, 2003); analyzed in Nanibaa' A. Garrison, Sci Technol Human Values 2013; 38(2): 201–223 (PMC5310710)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5310710/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2155,7 +2203,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "M. W. Frank, H. M. Bauer, N. Arıcan, Ş. K. Fincancı & V. Iacopino, 'Virginity examinations in Turkey: role of forensic physicians in controlling female sexuality', JAMA, 282(5), 1999, 485–490 (PMID: 10442667; DOI: 10.1001/jama.282.5.485)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/10442667/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2167,7 +2215,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "S. Ş. Pelin, 'The question of virginity testing in Turkey', Bioethics, 13(3–4), 1999, 256–261 (PMID: 11657236; DOI: 10.1111/1467-8519.00154)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/11657236/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2179,7 +2227,7 @@
     "tier_label": "Human Rights Report / Testimony",
     "referans": "Human Rights Watch, 'A Matter of Power: State Control of Women's Virginity in Turkey' (June 1994, Vol. 6, No. 7) & HRW letter to the Prime Minister (24 July 2001)",
     "url": "https://www.hrw.org/reports/1994/turkey/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -2191,7 +2239,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "Turkish Penal Code (Law No. 5237), Article 287 (Official Gazette 12.10.2004, No. 25611)",
     "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5237&MevzuatTur=1&MevzuatTertip=5",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2203,7 +2251,7 @@
     "tier_label": "Primary Institutional Report",
     "referans": "CEDAW Committee Concluding Observations, CEDAW/C/TUR/CO/6 (2010) and CEDAW/C/TUR/CO/7 (2016)",
     "url": "https://digitallibrary.un.org/record/840825",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -2215,9 +2263,81 @@
     "tier_label": "Primary Institutional Report",
     "referans": "WHO, OHCHR, UN Women, 'Eliminating virginity testing: an interagency statement', WHO/RHR/18.15, 2018 (CC BY-NC-SA 3.0 IGO)",
     "url": "https://www.who.int/publications/i/item/WHO-RHR-18.15",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
+  },
+  {
+    "key": "case-istanbul-protokolu-1999-0",
+    "kind": "case",
+    "linked_id": "istanbul-protokolu-1999",
+    "period": "1996–2022",
+    "tier_label": "International Institutional Report",
+    "referans": "UN Office of the High Commissioner for Human Rights (OHCHR), Istanbul Protocol: Manual on the Effective Investigation and Documentation of Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment (HR/P/PT/8, 1999 & Rev.2, 2022)",
+    "url": "https://www.ohchr.org/en/publications/policy-and-methodological-publications/istanbul-protocol-manual-effective-0",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_at": "2026-12-18",
+    "method": "primary_archive"
+  },
+  {
+    "key": "case-istanbul-protokolu-1999-1",
+    "kind": "case",
+    "linked_id": "istanbul-protokolu-1999",
+    "period": "1996–2022",
+    "tier_label": "Statute / Transcript",
+    "referans": "United Nations General Assembly, Resolution 55/89: Principles on the Effective Investigation and Documentation of Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment (A/RES/55/89, 4 December 2000)",
+    "url": "https://docs.un.org/en/A/RES/55/89",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_at": "2026-12-18",
+    "method": "primary_archive"
+  },
+  {
+    "key": "case-istanbul-protokolu-1999-2",
+    "kind": "case",
+    "linked_id": "istanbul-protokolu-1999",
+    "period": "1996–2022",
+    "tier_label": "Peer-Reviewed Article",
+    "referans": "Vincent Iacopino, Önder Özkalıpçı & Caroline Schlar, 'The Istanbul Protocol: international standards for the effective investigation and documentation of torture and ill treatment', The Lancet, 354(9184), 1999, 1117 (PMID: 10509518)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10509518/",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-istanbul-protokolu-1999-3",
+    "kind": "case",
+    "linked_id": "istanbul-protokolu-1999",
+    "period": "1996–2022",
+    "tier_label": "Peer-Reviewed Article",
+    "referans": "Vincent Iacopino, 'Health professionals cannot be silent witnesses', Western Journal of Medicine, 172(5), 2000, 304–305 (PMID: 10832421)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10832421/",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-istanbul-protokolu-1999-4",
+    "kind": "case",
+    "linked_id": "istanbul-protokolu-1999",
+    "period": "1996–2022",
+    "tier_label": "Peer-Reviewed Article",
+    "referans": "Hülya Uçpınar & Türkcan Baykal, 'An important step for prevention of torture. The Istanbul protocol and challenges', Torture, 16(3), 2006, 252–267 (PMID: 17251653)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17251653/",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-istanbul-protokolu-1999-5",
+    "kind": "case",
+    "linked_id": "istanbul-protokolu-1999",
+    "period": "1996–2022",
+    "tier_label": "Peer-Reviewed Article",
+    "referans": "Vincent Iacopino, Rohini J. Haar, Michele Heisler, James Lin, Şebnem Korur Fincancı et al., 'Istanbul Protocol 2022 empowers health professionals to end torture', The Lancet, 400(10347), 2022, 143–145 (PMID: 35779555)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35779555/",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi"
   },
   {
     "key": "case-silikozis-ve-kot-taslama-iscileri-2005-0",
@@ -2227,7 +2347,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Metin Akgun et al., 'An epidemic of silicosis among former denim sandblasters', European Respiratory Journal, 32(5), 2008, 1295-1303",
     "url": "https://pubmed.ncbi.nlm.nih.gov/18579544/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2239,7 +2359,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "Turkish Ministry of Health, General Directorate of Primary Health Care Services, Circular No. 2009/24 (27 March 2009, Ref. B100TSH0100006-140-01 / 9805 — Workplace Ban on Denim Sandblasting)",
     "url": "https://dosyasb.saglik.gov.tr/Eklenti/48333/0/kot-kum-genelgesipdf.pdf",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -2251,7 +2371,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "Law No. 6111 (25 Feb 2011, Official Gazette No. 27857, duplicate issue) adding Provisional Article 2 to Law No. 2022",
     "url": "https://www.resmigazete.gov.tr/eskiler/2011/02/20110225M1-1.htm",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2263,7 +2383,7 @@
     "tier_label": "Academic Book",
     "referans": "David Rosner & Gerald Markowitz, Deadly Dust: Silicosis and the Politics of Occupational Disease in Twentieth-Century America (Ann Arbor: University of Michigan Press, 2006; first edition Princeton University Press, 1991)",
     "url": "https://doi.org/10.3998/mpub.124394",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2275,7 +2395,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "World Health Organization (WHO), 'The prevention and elimination of disrespect and abuse during facility-based childbirth' (WHO/RHR/14.23, 2014)",
     "url": "https://iris.who.int/handle/10665/134588",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2287,7 +2407,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "E. E. Petersen et al., 'Racial/Ethnic Disparities in Pregnancy-Related Deaths — United States, 2007–2016', CDC MMWR, 68(35), 2019, 762-765",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31487273/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2299,7 +2419,7 @@
     "tier_label": "Academic Book",
     "referans": "Ignaz Semmelweis, The Etiology, Concept, and Prophylaxis of Childbed Fever (1861; trans. K. Codell Carter, 1983)",
     "url": "https://wellcomecollection.org/search/works?query=Ignaz+Semmelweis+childbed+fever",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -2311,7 +2431,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Irvine Loudon, 'Ignaz Phillip Semmelweis' studies of death in childbirth', Journal of the Royal Society of Medicine, 106(11), 2013, 461–463 (PMC3807776 / PMID: 24158918)",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2323,7 +2443,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "I. Zucker & B. J. Prendergast, 'Sex differences in pharmacokinetics predict adverse drug reactions in women', Biology of Sex Differences, 11(32), 2020",
     "url": "https://doi.org/10.1186/s13293-020-00308-5",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2335,7 +2455,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "G. Sirugo, S. M. Williams & S. A. Tishkoff, 'The Missing Diversity in Human Genetic Studies', Cell, 177(1), 2019, 26–31",
     "url": "https://doi.org/10.1016/j.cell.2019.02.048",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2347,7 +2467,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Cynthia Delgado et al. (NKF-ASN Task Force), 'A Unifying Approach for GFR Estimation', J Am Soc Nephrol, 32(12), 2021, 2994–3015 (PMID: 34556489) & Am J Kidney Dis, 79(2), 2022, 268–288 (PMID: 34563581)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/34556489/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2359,7 +2479,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "N. R. Bhakta et al. (ATS Official Statement), 'Race and Ethnicity in Pulmonary Function Test Interpretation', Am J Respir Crit Care Med, 207(8), 2023, 978–995 (PMID: 36973004)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36973004/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2371,7 +2491,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "FDA Draft Guidance: Diversity Action Plans to Improve Enrollment of Participants From Underrepresented Populations in Clinical Studies (FDORA 2022, June 2024 Draft)",
     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/diversity-action-plans-improve-enrollment-participants-underrepresented-populations-clinical-studies",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2383,7 +2503,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "M. W. Sjoding et al., 'Racial Bias in Pulse Oximetry Measurement', New England Journal of Medicine (NEJM), 383, 2020, 2477–2478",
     "url": "https://pubmed.ncbi.nlm.nih.gov/33326721/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2395,7 +2515,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Z. Obermeyer et al., 'Dissecting racial bias in an algorithm used to manage the health of populations', Science, 366(6464), 2019, 447–453",
     "url": "https://doi.org/10.1126/science.aax2342",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2407,7 +2527,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "P. Louie & R. Wilkes, 'Representations of race and skin tone in medical textbook imagery', Social Science & Medicine, 202, 2018, 38–42",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29501717/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2419,7 +2539,7 @@
     "tier_label": "Nonfiction / Investigative Journalism",
     "referans": "Caroline Criado Perez, Invisible Women (2019)",
     "url": "https://search.worldcat.org/search?q=Caroline+Criado+Perez+Invisible+Women",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -2431,7 +2551,7 @@
     "tier_label": "International Agency Document",
     "referans": "U.S. FDA Draft Guidance: Pulse Oximeters for Medical Purposes – Non-Clinical and Clinical Performance Testing, Labeling, and Premarket Submission Recommendations (January 2025 Draft)",
     "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/pulse-oximeters-medical-purposes-non-clinical-and-clinical-performance-testing-labeling-and",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2443,7 +2563,7 @@
     "tier_label": "Academic Book",
     "referans": "Jill A. Fisher, Adverse Events: Race, Inequality, and the Testing of New Pharmaceuticals (NYU Press, 2020)",
     "url": "https://doi.org/10.18574/nyu/9781479877997.001.0001",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2455,7 +2575,7 @@
     "tier_label": "Academic Book",
     "referans": "Adriana Petryna, When Experiments Travel: Clinical Trials and the Global Search for Human Subjects (Princeton University Press, 2009)",
     "url": "https://doi.org/10.1515/9781400830824",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2467,7 +2587,7 @@
     "tier_label": "International Agency Document",
     "referans": "International Council for Harmonisation (ICH), Guideline for Good Clinical Practice E6 (1996; E6(R2)/E6(R3) revisions)",
     "url": "https://www.ich.org/page/efficacy-guidelines",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -2479,7 +2599,7 @@
     "tier_label": "International Agency Document",
     "referans": "TRUST Global Code of Conduct for Research in Resource-Poor Settings (2018)",
     "url": "https://www.globalcodeofconduct.org/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -2491,7 +2611,7 @@
     "tier_label": "International Agency Document",
     "referans": "World Health Organization (WHO), Surveillance System for Attacks on Health Care (SSA)",
     "url": "https://extranet.who.int/ssa/LeftMenu/Index.aspx",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2503,7 +2623,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "B. Pedrique et al., 'The drug and vaccine landscape for neglected diseases (2000–11): a systematic assessment', The Lancet Global Health, 1(6), 2013, e371–e379",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25104602/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2515,7 +2635,7 @@
     "tier_label": "Institutional Report",
     "referans": "Global Forum for Health Research, The 10/90 Report on Health Research 2000 (Geneva, 2000)",
     "url": "https://wellcomecollection.org/works/k35kwubf",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "digital_library"
   },
@@ -2527,7 +2647,7 @@
     "tier_label": "International Declaration / Statute",
     "referans": "World Trade Organization (WTO), Doha Declaration on the TRIPS Agreement and Public Health (WT/MIN(01)/DEC/2, 2001)",
     "url": "https://www.wto.org/english/thewto_e/minist_e/min01_e/mindecl_trips_e.htm",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2539,7 +2659,7 @@
     "tier_label": "Institutional Report",
     "referans": "Medicines Patent Pool (MPP) Progress & Impact Reports",
     "url": "https://medicinespatentpool.org/progress-achievements/impact",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -2551,7 +2671,7 @@
     "tier_label": "Institutional Report",
     "referans": "Drugs for Neglected Diseases initiative (DNDi), Annual & Medical Impact Reports",
     "url": "https://dndi.org/about/annual-reports/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -2563,7 +2683,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "F. Farooq et al., 'Comparison of US Federal and Foundation Funding of Research for Sickle Cell Disease and Cystic Fibrosis', JAMA Network Open, 3(3), 2020, e201737",
     "url": "https://doi.org/10.1001/jamanetworkopen.2020.1737",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2575,7 +2695,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Ekaterina G. Cleary, Jennifer M. Beierlein, Navleen S. Khanuja, Laura M. McNamee & Fred D. Ledley, 'Contribution of NIH funding to new drug approvals 2010–2016', PNAS, 115(10), 2018, 2329–2334",
     "url": "https://doi.org/10.1073/pnas.1715368115",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2587,7 +2707,7 @@
     "tier_label": "Peer-Reviewed Article",
     "referans": "Rahul K. Nayak, Jerry Avorn & Aaron S. Kesselheim, 'Public sector financial support for late stage discovery of new drugs in the United States: cohort study', BMJ, 367, 2019, l5766 (PMID: 31645328)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31645328/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2599,7 +2719,7 @@
     "tier_label": "Legislation / Transcript",
     "referans": "European Parliament & Council Regulation (EC) No 141/2000 on orphan medicinal products (EUR-Lex) (being repealed by Regulation (EU) 2026/2648)",
     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32000R0141",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2609,9 +2729,9 @@
     "linked_id": "nadir-hastaliklar-yetim-ilac-paradoksu",
     "period": "1983–Present",
     "tier_label": "Legislation / Transcript",
-    "referans": "Regulation (EU) 2026/2648 & Directive (EU) 2026/2649 (EU Pharma Package, Official Journal of the EU, 3 December 2026; entry into force 23 December 2026)",
+    "referans": "Regulation (EU) 2026/2648 & Directive (EU) 2026/2649 (EU Pharma Package, adopted 25 Nov 2026, OJ 3 Dec 2026, entry into force 23 Dec 2026; applying from 24 Dec 2028)",
     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2648",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2623,7 +2743,7 @@
     "tier_label": "Legislation / Regulation",
     "referans": "Prussian Ministry for Religious, Educational, and Medical Affairs Directive (29 December 1900; Centralblatt für die gesamte Unterrichts-Verwaltung in Preußen, 1901, pp. 188–189)",
     "url": "https://scripta.bbf.dipf.de/viewer/image/985843438_0043/189/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "digital_library"
   },
@@ -2635,7 +2755,7 @@
     "tier_label": "Legislation / Regulation",
     "referans": "Reichsminister des Innern, Richtlinien für neuartige Heilbehandlung und für die Vornahme wissenschaftlicher Versuche am Menschen (Feb 28, 1931; Reichsgesundheitsblatt 1931, No. 10, pp. 174–175; DMW, Vol. 57, No. 12, Mar 20, 1931, p. 509); F. H. Moll & M. Krischel, Die Urologie, 62(3), 2023, 261–270 (PMC9998572); V. Roelcke, World Medical Journal, 63(3), 2017, 27–30",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9998572/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2647,7 +2767,7 @@
     "tier_label": "Legislation / Regulation",
     "referans": "Federal Food, Drug, and Cosmetic Act of 1938, Public Law 75-717, U.S. FDA History Archives",
     "url": "https://www.fda.gov/files/about%20fda/published/The-Sulfanilamide-Disaster.pdf",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2659,7 +2779,7 @@
     "tier_label": "International Ethics Code",
     "referans": "Trials of War Criminals before the Nuernberg Military Tribunals under Control Council Law No. 10, Vol. 2 (1949), pp. 181–182",
     "url": "https://nuremberg.law.harvard.edu/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "digital_library"
   },
@@ -2671,7 +2791,7 @@
     "tier_label": "National Law / Patient Rights",
     "referans": "Law No. 224 (Sağlık Hizmetlerinin Sosyalleştirilmesi Hakkında Kanun, Jan 5, 1961; Official Gazette Jan 12, 1961, No. 10705)",
     "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=224&MevzuatTur=1&MevzuatTertip=4",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2683,7 +2803,7 @@
     "tier_label": "Legislation / Regulation",
     "referans": "Drug Amendments of 1962 (Kefauver-Harris Amendments), Public Law 87-781, 76 Stat. 780 (Oct 10, 1962)",
     "url": "https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg780.pdf",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2695,7 +2815,7 @@
     "tier_label": "International Ethics Code",
     "referans": "World Medical Association (WMA), Declaration of Helsinki – Ethical Principles for Medical Research Involving Human Subjects (1964 & current revisions)",
     "url": "https://www.wma.net/policies-post/wma-declaration-of-helsinki/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -2707,7 +2827,7 @@
     "tier_label": "Clinical Standard Reform",
     "referans": "American Psychiatric Association, DSM-II 7th Printing Decision (1973) & DSM-III (1980)",
     "url": "https://www.psychiatry.org/psychiatrists/practice/dsm",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -2719,7 +2839,7 @@
     "tier_label": "National Legislation / Research Ethics",
     "referans": "National Research Act, Public Law 93-348, 88 Stat. 342 (July 12, 1974)",
     "url": "https://www.govinfo.gov/content/pkg/STATUTE-88/pdf/STATUTE-88-Pg342.pdf",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2731,7 +2851,7 @@
     "tier_label": "Legislation / Regulation",
     "referans": "Medical Device Amendments of 1976, Public Law 94-295, U.S. FDA History Archives",
     "url": "https://www.congress.gov/bill/94th-congress/house-bill/11124",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2743,7 +2863,7 @@
     "tier_label": "International Ethics Code",
     "referans": "World Psychiatric Association (WPA), Declaration of Hawaii (1977; BMJ, 1977, 2(6096), 1204–1205, PMID: 589089)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/589089/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2755,7 +2875,7 @@
     "tier_label": "Legislation / Regulation",
     "referans": "U.S. Department of Health, Education, and Welfare, 45 CFR 46 Subpart C (Federal Register, Vol. 43, 1978)",
     "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-46/subpart-C",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -2767,7 +2887,7 @@
     "tier_label": "National Bioethics Report",
     "referans": "The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research (April 18, 1979, 44 FR 23192)",
     "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2779,7 +2899,7 @@
     "tier_label": "Legislation / Regulation",
     "referans": "U.S. Orphan Drug Act, Public Law 97-414, 96 Stat. 2049 (January 4, 1983)",
     "url": "https://www.govinfo.gov/content/pkg/STATUTE-96/pdf/STATUTE-96-Pg2049.pdf",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2791,7 +2911,7 @@
     "tier_label": "Legislation / Regulation",
     "referans": "National Institutes of Health Revitalization Act of 1993 (Public Law 103-43)",
     "url": "https://www.congress.gov/bill/103rd-congress/senate-bill/1",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2803,7 +2923,7 @@
     "tier_label": "Global Research Ethics",
     "referans": "Advisory Committee on Human Radiation Experiments (ACHRE), Final Report (U.S. GPO, 1995)",
     "url": "https://bioethicsarchive.georgetown.edu/achre/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -2815,7 +2935,7 @@
     "tier_label": "Global Research Ethics",
     "referans": "International Council for Harmonisation (ICH), Guideline for Good Clinical Practice E6 (1996; E6(R2)/E6(R3) revisions)",
     "url": "https://www.ich.org/page/efficacy-guidelines",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -2827,7 +2947,7 @@
     "tier_label": "International Ethics Code",
     "referans": "World Psychiatric Association (WPA), Madrid Declaration on Ethical Standards for Psychiatric Practice (1996)",
     "url": "https://www.globalhealthrights.org/instrument/madrid-declaration-on-ethical-standards-for-psychiatric-practice/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -2839,7 +2959,7 @@
     "tier_label": "National Law / Patient Rights",
     "referans": "Hasta Hakları Yönetmeliği, Official Gazette of the Republic of Turkey, August 1, 1998, No. 23420 (as amended)",
     "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4847&MevzuatTur=7&MevzuatTertip=5",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2851,7 +2971,19 @@
     "tier_label": "Legislation / Regulation",
     "referans": "Regulation (EC) No 141/2000 of the European Parliament and of the Council (16 December 1999; OJ 22.01.2000)",
     "url": "https://eur-lex.europa.eu/eli/reg/2000/141/oj",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_at": "2026-12-18",
+    "method": "primary_archive"
+  },
+  {
+    "key": "milestone-bm-gk-55-89-istanbul-protokolu-2000",
+    "kind": "milestone",
+    "linked_id": "bm-gk-55-89-istanbul-protokolu-2000",
+    "period": "2000",
+    "tier_label": "International Declaration / Ethics Standard",
+    "referans": "UN General Assembly Resolution 55/89, Principles on the Effective Investigation and Documentation of Torture (4 December 2000) & OHCHR Istanbul Protocol Rev.2 (2022)",
+    "url": "https://docs.un.org/en/A/RES/55/89",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2863,7 +2995,7 @@
     "tier_label": "International Ethics Code",
     "referans": "World Trade Organization, Declaration on the TRIPS Agreement and Public Health, WT/MIN(01)/DEC/2 (November 14, 2001)",
     "url": "https://www.wto.org/english/thewto_e/minist_e/min01_e/mindecl_trips_e.htm",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2875,7 +3007,7 @@
     "tier_label": "National Legislation / Bodily Autonomy",
     "referans": "Turkish Penal Code Law No. 5237, Article 287 (Adopted 26.09.2004, Official Gazette 12.10.2004, No. 25611)",
     "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5237&MevzuatTur=1&MevzuatTertip=5",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2887,7 +3019,7 @@
     "tier_label": "National Legislation / Bodily Autonomy",
     "referans": "Human Tissue Act 2004, 2004 Chapter 30 (Royal Assent: 15 November 2004; fully in force 1 September 2006)",
     "url": "https://www.legislation.gov.uk/ukpga/2004/30/contents",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2899,7 +3031,7 @@
     "tier_label": "National Legislation / Occupational Health",
     "referans": "Turkish Ministry of Health Circular No. 2009/24 (27 March 2009)",
     "url": "https://dosyasb.saglik.gov.tr/Eklenti/48333/0/kot-kum-genelgesipdf.pdf",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -2911,7 +3043,7 @@
     "tier_label": "Global Research Ethics",
     "referans": "PCSBI, 'Ethically Impossible': STD Research in Guatemala from 1946 to 1948 (2011)",
     "url": "https://bioethicsarchive.georgetown.edu/pcsbi/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -2923,7 +3055,7 @@
     "tier_label": "National Legislation / Occupational Health",
     "referans": "Law No. 6111 (Official Gazette 25 February 2011, No. 27857 1st Repeated; Law No. 2022 Provisional Art. 2)",
     "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6111&MevzuatTur=1&MevzuatTertip=5",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2935,7 +3067,7 @@
     "tier_label": "Journal Comment (Nature Comment)",
     "referans": "K. L. Hudson & F. S. Collins, 'Biospecimen policy: Family matters', Nature, 500, 2013, 141–142",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23925224/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -2947,7 +3079,7 @@
     "tier_label": "National Law / Patient Rights",
     "referans": "Regulation on Health and Safety Measures in Working with Asbestos (Official Gazette No. 28539, Jan 25, 2013)",
     "url": "https://www.resmigazete.gov.tr/eskiler/2013/01/20130125-24.htm",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2959,7 +3091,7 @@
     "tier_label": "Global Research Ethics",
     "referans": "WHO, 'The prevention and elimination of disrespect and abuse during facility-based childbirth' (WHO/RHR/14.23, 2014)",
     "url": "https://iris.who.int/handle/10665/134588",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -2971,7 +3103,7 @@
     "tier_label": "Legislation / Regulation",
     "referans": "Malta Gender Identity, Gender Expression and Sex Characteristics Act (Act XI of 2015)",
     "url": "https://legislation.mt/eli/cap/540/eng",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -2983,7 +3115,7 @@
     "tier_label": "Global Research Ethics",
     "referans": "TRUST Global Code of Conduct for Research in Resource-Poor Settings (2018)",
     "url": "https://www.globalcodeofconduct.org/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "institutional"
   },
@@ -2995,7 +3127,7 @@
     "tier_label": "Clinical Standard Reform",
     "referans": "C. Delgado et al. (NKF-ASN Task Force), 'A Unifying Approach for GFR Estimation: Recommendations of the NKF-ASN Task Force on Reassessing the Inclusion of Race in Diagnosing Kidney Diseases', J Am Soc Nephrol, 32(12), 2021, 2994–3015 (PMID: 34556489)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/34556489/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -3007,7 +3139,7 @@
     "tier_label": "Clinical Standard Reform",
     "referans": "N. R. Bhakta et al. (ATS Official Statement), 'Race and Ethnicity in Pulmonary Function Test Interpretation: An Official American Thoracic Society Statement', AJRCCM, 207(8), 2023, 978–995 (PMID: 36973004)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36973004/",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi"
   },
@@ -3019,7 +3151,7 @@
     "tier_label": "National Law / Patient Rights",
     "referans": "Ministry of Health, 'Bilgilendirilmiş Rızanın Elektronik Ortamda Alınması Hakkında Yönetmelik' [Regulation on Obtaining Informed Consent Electronically], Official Gazette No. 33413, 27 October 2026",
     "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261027-4.htm",
-    "verified_by": "Editorial Archive Audit (v2.4.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   }

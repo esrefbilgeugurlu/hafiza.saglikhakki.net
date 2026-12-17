@@ -142,6 +142,28 @@ export function ObjectIllustration({ id }: { id: string }) {
         </svg>
       );
 
+    case "sari-humma-onam-sozlesmesi-1900":
+      return (
+        <svg viewBox="0 0 120 90" className="h-20 w-28" fill="none" aria-hidden="true">
+          <rect x="26" y="12" width="68" height="66" rx="2" stroke={stroke} strokeWidth="1.7" />
+          <path d="M36 24 L84 24 M36 33 L78 33 M36 42 L80 42 M36 51 L68 51" stroke={stroke} strokeWidth="1.3" />
+          <circle cx="74" cy="61" r="9" stroke="#8C2D2D" strokeWidth="1.6" />
+          <path d="M70 61 L78 61 M74 57 L74 65" stroke="#8C2D2D" strokeWidth="1.3" />
+          <path d="M36 64 C42 58, 48 67, 56 61" stroke="#2B4C6F" strokeWidth="1.6" strokeLinecap="round" />
+        </svg>
+      );
+
+    case "faktor-viii-plazma-sisesi-1970":
+      return (
+        <svg viewBox="0 0 120 90" className="h-20 w-28" fill="none" aria-hidden="true">
+          <rect x="44" y="14" width="32" height="9" rx="1.5" stroke={stroke} strokeWidth="1.7" />
+          <path d="M47 23 L47 29 L40 36 L40 73 C40 76 42 78 45 78 L75 78 C78 78 80 76 80 73 L80 36 L73 29 L73 23" stroke={stroke} strokeWidth="1.7" />
+          <path d="M40 53 L80 53" stroke="#8C2D2D" strokeWidth="1.4" strokeDasharray="3 2" />
+          <path d="M60 36 C56 42, 55 46, 60 49 C65 46, 64 42, 60 36 Z" stroke="#8C2D2D" strokeWidth="1.5" />
+          <path d="M49 62 L71 62 M49 68 L65 68" stroke="#2B4C6F" strokeWidth="1.3" />
+        </svg>
+      );
+
     case "yetim-ilac-flakonu":
     default:
       return (

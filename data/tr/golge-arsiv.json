@@ -179,6 +179,26 @@
       "resmi_tarihin_golgesi": "1900–1901 sarı humma deneyleri tıp tarihinde çoğunlukla askeri hekim Walter Reed'in buluşu olarak anılırken, 1901'de Las Animas Hastanesi'nde gönüllü olarak katıldığı enfekte sivrisinek deneyinde hayatını kaybeden hemşire Clara Maass'ın ödediği bedel uzun süre dipnotlarda kaldı.",
       "geri_kazanilan_hafiza": "İspanyol-Amerikan Savaşı'nda cephe hemşiresi olarak görev yapan 25 yaşındaki Clara Maass, Havana'daki sarı humma deneyinde yalnızca tek kadın ve tek ABD'li sivil gönüllü olarak ikinci ısırılma sonrası 24 Ağustos 1901'de yaşamını yitirdi; ölümü ABD ordusunun insanlar üzerinde sarı humma deneylerini sonlandırmasında belirleyici oldu.",
       "bagli_vaka_id": "walter-reed-sari-humma-onam-sozlesmeleri-1900"
+    },
+    {
+      "id": "carrie-buck",
+      "isim": "Carrie Buck",
+      "rol_etiketi": "Bedel Ödeyen / Tanık",
+      "donem": "1906–1983",
+      "cografya": "Charlottesville, Virginia, ABD",
+      "resmi_tarihin_golgesi": "1927 tarihli ABD Yüksek Mahkemesi kararı (Buck v. Bell), Virginia eyaletinin zorla kısırlaştırma yasasını meşrulaştırırken Carrie Buck'ı bilimsel temelsiz biçimde 'kalıtsal zihinsel yetersiz' olarak damgaladı.",
+      "geri_kazanilan_hafiza": "Tarihsel incelemeler (Paul Lombardo, Three Generations, No Imbeciles), genç yaşta evlatlık verildiği hanede cinsel saldırıya uğrayan ve bunu gizlemek için kuruma kapatılan Carrie Buck'ın zihinsel bir yetersizliğinin bulunmadığını ve okul kayıtlarının olağan başarı gösterdiğini ortaya koydu; adı öjeni tarihinin hak ihlali simgesi olarak geri kazanıldı.",
+      "bagli_vaka_id": "kuresel-ojeni-ve-aktion-t4-1927"
+    },
+    {
+      "id": "prof-dr-izzettin-baris",
+      "isim": "Prof. Dr. Y. İzzettin Barış",
+      "rol_etiketi": "İhbarcı / Etik Direniş",
+      "donem": "1929–2012",
+      "cografya": "Karain / Ürgüp & Ankara, Türkiye",
+      "resmi_tarihin_golgesi": "Kapadokya köylerindeki yüksek mezotelyoma ölümleri uzun yıllar yerel halk sağlığı ve çevre politikalarının gündemine yeterince girememişti.",
+      "geri_kazanilan_hafiza": "Göğüs hastalıkları uzmanı Prof. Dr. Yusuf İzzettin Barış ve çalışma arkadaşları, 1975'ten itibaren Karain ve Tuzköy köylerinde yürüttükleri klinik-epidemiyolojik saha çalışmalarıyla (Thorax, 1978, PMID: 663877) çevresel erionit ve asbest maruziyetinin yol açtığı mezotelyoma salgınını uluslararası tıp literatürüne kanıtlayarak Anadolu'da çevre sağlığı savunusunun temelini attı.",
+      "bagli_vaka_id": "asbest-mezotelyoma-ve-dilovasi-1978"
     }
   ],
   "arsivsel_sessizlik": [
@@ -288,7 +308,16 @@
       "baslik": "Lord Mayor Treloar College'daki Hemofili Öğrencileri",
       "adini_neden_bilmiyoruz": "Engelli çocuklar için yatılı okul bünyesindeki klinikte tedavi gören hemofili öğrencileri, ailelerin ve çocukların risklerden yeterince bilgilendirilmediği ithal plazma ürünleriyle tedavi edilirken aynı zamanda klinik izlem verisi üretilen bir kohorta dönüştürüldü; Infected Blood Inquiry (2024) bulgularına göre 122 öğrenciden en az 75'i HIV ve hepatit enfeksiyonları sonucu hayatını kaybetti.",
       "kayit_turu": "Birleşik Krallık Infected Blood Inquiry Nihai Raporu (2024)",
-      "bagli_vaka_id": "ingiltere-kontamine-kan-sorusturmasi-1970"
+      "bagli_vaka_id": "birlesik-krallik-kontamine-kan-skandali-1970"
+    },
+    {
+      "id": "sessizlik-alder-hey-cocuklari",
+      "cerceve_etiketi": "[ PATOLOJİ KOLEKSİYONU — AİLE ONAMI ALINMADI ]",
+      "donem_ve_yer": "Liverpool ve Bristol, Birleşik Krallık, 1988–1995",
+      "baslik": "Alder Hey ve Bristol'daki Onamsız Organ Saklama Mağduru Çocuklar",
+      "adini_neden_bilmiyoruz": "Redfern Raporu'na (2001) göre yalnızca Alder Hey Çocuk Hastanesi'nde otopsi sonrasında 2.000'i aşkın çocuğun kalbi ile 1.500'ü aşkın ölü doğum ya da fetüs ailelerinin bilgisi ve aydınlatılmış onamı olmadan çıkarılıp saklandı. Bu boş çerçeve, hasta mahremiyeti gereği kamusal listede adı paylaşılmayan bu çocukları ve yıllar sonra ikinci kez cenaze töreni yapmak zorunda kalan aileleri anar.",
+      "kayit_turu": "Royal Liverpool Children's Inquiry (Redfern Raporu, HC 12, 2001) & Human Tissue Act 2004",
+      "bagli_vaka_id": "alder-hey-organ-saklama-ve-insan-dokusu-yasasi-1988"
     }
   ]
 }

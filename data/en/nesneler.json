@@ -59,7 +59,7 @@
     "donem": "1983–Present",
     "cografya": "Global Medicines Access",
     "gorunen_yuz": "Cutting-edge therapy offering life-saving hope for rare genetic conditions.",
-    "gizli_fatura": "Over 90% of 6,000–7,000 rare diseases remain untreated as commercially unattractive markets, while approved orphan therapies frequently carry high exclusive prices straining public health budgets.",
+    "gizli_fatura": "Over 90% of 6,000–7,000 rare diseases remain untreated amid small patient populations and high development risk, while approved orphan therapies frequently carry high exclusive prices straining public health budgets.",
     "bagli_vaka_id": "nadir-hastaliklar-yetim-ilac-paradoksu"
   },
   {
@@ -79,5 +79,23 @@
     "gorunen_yuz": "Standard occupational dust protection and textile finishing hardware in global garment workshops.",
     "gizli_fatura": "In 2000s Turkey, young uninsured workers in unventilated workshops sandblasted denim without proper respirators, triggering fatal acute silicosis until joint worker-physician advocacy won a pioneering national ban in 2009.",
     "bagli_vaka_id": "silikozis-ve-kot-taslama-iscileri-2005"
+  },
+  {
+    "id": "sari-humma-onam-sozlesmesi-1900",
+    "nesne_adi": "November 26, 1900 Yellow Fever Consent Contract",
+    "donem": "1900",
+    "cografya": "Havana, Cuba",
+    "gorunen_yuz": "One of the earliest surviving written research consent contracts in modern medicine.",
+    "gizli_fatura": "Signed in Spanish by immigrant Antonio Benigno, the contract disclosed fatal disease risk while offering $100 in gold (plus $100 if infected) and limiting the Walter Reed Commission's liability in the event of injury or death—highlighting the enduring tension between written consent and economic vulnerability.",
+    "bagli_vaka_id": "walter-reed-sari-humma-onam-sozlesmeleri-1900"
+  },
+  {
+    "id": "faktor-viii-plazma-sisesi-1970",
+    "nesne_adi": "Factor VIII Plasma Concentrate Vial",
+    "donem": "1970–1987",
+    "cografya": "United Kingdom / U.S. Plasma Supply Chain",
+    "gorunen_yuz": "Freeze-dried clotting factor enabling hemophilia patients to treat bleeds rapidly at home.",
+    "gizli_fatura": "Pooled from thousands of paid commercial donors prior to routine viral screening and heat inactivation. As documented by the UK Infected Blood Inquiry (2024), patients—including boarding pupils at Lord Mayor Treloar College—received concentrates without full risk disclosure, exposing thousands to HIV and hepatitis C.",
+    "bagli_vaka_id": "birlesik-krallik-kontamine-kan-skandali-1970"
   }
 ]

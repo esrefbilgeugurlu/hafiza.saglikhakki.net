@@ -922,7 +922,7 @@
       "The nurses, support staff and workshop instructors who kept the institution running"
     ],
     "direnis_ve_karsi_bellek": "Patients learning trades in rehabilitation workshops and returning to society; civil initiatives such as the Istanbul Tuberculosis Association (1927); writers treated there (e.g. Rıfat Ilgaz) bringing the experience of tuberculosis into literature.",
-    "bugunku_izi": "Tuberculosis persists in Turkey and worldwide; debates on isolation, compulsory treatment and stigma remain current. Museum and conservation proposals for the closed buildings (Avcı-Hoşanlı and Değirmencioğlu, 2024; Kaynak Altıngüzgün and Atik, 2024). Related dossiers: Leprosy Stigma and Türkan Saylan; Early Republican Malaria and Trachoma Campaigns.",
+    "bugunku_izi": "Tuberculosis persists in Turkey and worldwide; debates on isolation, compulsory treatment and stigma remain current. Museum and conservation proposals for the closed buildings (Avcı-Hoşanlı and Değirmencioğlu, 2024; Kaynak Altıngüzgün and Atik, 2024).",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "Sources give the closing year as either 2004 or 2005. How patients were informed and how their consent was obtained in the 1952 isoniazid experiments is unknown; the dossier flags this as an open archival question, not an accusation. Sources differ on when the chief physicians' tenures began.",
     "kaynaklar": [
@@ -1437,11 +1437,11 @@
     "belirsizlik_ve_sinir": "Nuremberg trial archives are extraordinarily detailed; Unit 731's exact death toll is reported in scholarly ranges due to the Japanese military's 1945 destruction of primary records.",
     "kaynaklar": [
       {
-        "tur": "Primary Archive",
+        "tur": "Court Record / Primary Archive",
         "referans": "Harvard Law School Nuremberg Trials Project – Medical Case (United States v. Karl Brandt et al., 1946–1947)",
         "kanit_notu": "Provides primary trial exhibits on Ravensbrück experiments on 74 Polish women and the resulting Nuremberg Code.",
-        "url": "https://nuremberg.law.harvard.edu/",
-        "url_etiketi": "Harvard Nuremberg"
+        "url": "https://nuremberg.law.harvard.edu/nmt_1_intro",
+        "url_etiketi": "Harvard Nuremberg (NMT 1)"
       },
       {
         "tur": "Academic Book",
@@ -1649,7 +1649,7 @@
       "Patriarchy and the Female Body",
       "R&D, Intellectual Property and Global Access"
     ],
-    "ozet": "Tissue excised without consent in February 1951 from Henrietta Lacks, a Black cervical cancer patient at Johns Hopkins Hospital, became the first immortalized human cell line (HeLa). While biotech revenues multiplied for decades, her family remained uninformed until the 1970s. Following controversy after the HeLa genome was published in March 2013 without family input, months of negotiations produced the 2013 NIH–Lacks Genome Data Access Agreement (Hudson & Collins, Nature 2013), and the Lacks estate reached confidential settlements with Thermo Fisher Scientific (August 2023), Novartis (February 2026), and Viatris (March 2026); as of December 2026, the suit against Ultragenyx continues.",
+    "ozet": "Tissue excised without consent in February 1951 from Henrietta Lacks, a Black cervical cancer patient at Johns Hopkins Hospital, became the first immortalized human cell line (HeLa). While biotech revenues multiplied for decades, her family remained uninformed until the 1970s. Following controversy after the HeLa genome was published in March 2013 without family input, months of negotiations produced the 2013 NIH–Lacks Genome Data Access Agreement (Hudson & Collins, Nature 2013), and the Lacks estate reached confidential settlements with Thermo Fisher Scientific (August 2023), Novartis (February 2026), and Viatris (March 2026); as of December 2026, the suit against Ultragenyx (1:23-cv-02171, D. Md.) remains active in pre-trial discovery.",
     "iktidar_faili_ve_mekanizma": "Racially segregated charity wards assuming unilateral entitlement over leftover clinical tissue, followed by global commercialization of biological material without consent.",
     "silinen_isimler": [
       "Henrietta Lacks",
@@ -1719,7 +1719,7 @@
       "Racism and Colonialism",
       "Prisoners of War and State Violence"
     ],
-    "ozet": "From 1951 to 1974, University of Pennsylvania dermatologist Dr. Albert Kligman used predominantly poor, Black incarcerated men at Philadelphia's Holmesburg Prison—famously describing the prison population as 'acres of skin'—for small cash payments to test cosmetics, commercial pharmaceuticals (including Retin-A), radioisotopes, and dioxin compounds. The scandal underscored why incarcerated people cannot exercise uncoerced consent in commercial research.",
+    "ozet": "From 1951 to 1974, University of Pennsylvania dermatologist Dr. Albert Kligman used predominantly poor, Black incarcerated men at Philadelphia's Holmesburg Prison—famously describing the prison population as 'acres of skin'—for small cash payments to test cosmetics, commercial pharmaceuticals (including Retin-A), radioisotopes, and dioxin compounds. These findings underscored why incarcerated people cannot exercise uncoerced consent in commercial research.",
     "iktidar_faili_ve_mekanizma": "Carceral poverty and deprivation of liberty converted into an inexpensive human testing pool for pharmaceutical firms, academia, and military contractors.",
     "silinen_isimler": [
       "Hundreds of predominantly Black and low-income men incarcerated at Holmesburg Prison"
@@ -2026,7 +2026,7 @@
       "Anonymous patients stripped of legal defense capacity through sealed forensic psychiatric decrees"
     ],
     "direnis_ve_karsi_bellek": "Ukrainian psychiatrist Dr. Semyon Gluzman authoring a 1971 independent counter-diagnosis for General Pyotr Grigorenko (receiving 10 years of camp/exile), Bukovsky smuggling Serbsky dossiers abroad, the 1977 WPA Declaration of Hawaii, and the USSR's 1983 withdrawal ahead of expulsion.",
-    "bugunku_izi": "Binding World Psychiatric Association ethical norms (Madrid Declaration) strictly forbidding the use of psychiatric diagnosis or confinement to suppress political, social, or religious dissent.",
+    "bugunku_izi": "International professional ethics standards—notably the World Psychiatric Association's 1996 Madrid Declaration—forbidding the use of psychiatric diagnosis or confinement to suppress political, social, or religious dissent.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "While segments of Soviet forensic archives remain restricted, corroborated clinical dossiers and human-rights audits confirm thousands of documented political commitments.",
     "kaynaklar": [
@@ -2572,6 +2572,68 @@
     "pairMechanism": null
   },
   {
+    "id": "nufus-planlamasi-kanunu-ve-es-rizasi-1983",
+    "baslik": "Turkey's 1983 Population Planning Law and the Spousal Consent Clause",
+    "donem": "1983–Present",
+    "yil_siralama": 1983,
+    "cografya": "Turkey",
+    "kapsam": "Turkey / Republic",
+    "eksenler": [
+      "Patriarchy and the Female Body",
+      "Non-Consensual Intervention and Power"
+    ],
+    "ozet": "Turkey's Population Planning Law No. 2827 (27 May 1983) created a statutory framework permitting voluntary termination up to 10 weeks, broadening lawful access compared to the prior criminal prohibition. However, Article 6 required a married woman to obtain her spouse's consent alongside her own. Peer-reviewed national surveys and qualitative studies (O'Neil, 2017; MacFarlane et al., 2017) subsequently documented steep declines in public-hospital provision despite statutory legality and showed how spousal consent and hospital-level refusals constrain adult bodily autonomy.",
+    "iktidar_faili_ve_mekanizma": "Statutory conditioning of an adult married woman's medical consent on spousal authorization combined with institutional service barriers inside public hospitals.",
+    "silinen_isimler": [
+      "Married women legally within the statutory 10-week window whose care was denied or delayed by spousal authorization requirements, largely unrecorded in routine clinical registries",
+      "Low-income patients redirected away from public hospitals by de facto institutional refusals"
+    ],
+    "arastirma_notu_adsizlik": "De facto hospital access barriers are documented through nationwide public-hospital capacity audits (O'Neil, 2017) and qualitative clinical interviews (MacFarlane et al., 2017) rather than individual medical files.",
+    "direnis_ve_karsi_bellek": "Public-health and women's health scholarship alongside the UN CEDAW Committee's 2016 Concluding Observations on Turkey (CEDAW/C/TUR/CO/7) recommending repeal of the spousal authorization clause.",
+    "bugunku_izi": "Aligning clinical law with the bioethical principle that an adult patient's own informed consent suffices for medical care, backed by accessible public-hospital standards.",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "belirsizlik_ve_sinir": "Law No. 2827 marked an expansion of legal healthcare access in 1983 relative to the pre-1983 statutory ban; this dossier specifically examines the autonomy and access implications of Article 6's spousal consent clause and hospital-level implementation gaps.",
+    "kaynaklar": [
+      {
+        "tur": "Statute / Transcript",
+        "referans": "Law No. 2827 on Population Planning (Adopted 24.05.1983, Official Gazette 27.05.1983, No. 18059, Arts. 5–6)",
+        "kanit_notu": "Directly establishes the 10-week statutory framework alongside Article 6's requirement of spousal consent for married women.",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2827&MevzuatTur=1&MevzuatTertip=5",
+        "url_etiketi": "Official Statute (Law 2827)"
+      },
+      {
+        "tur": "International Institutional Report",
+        "referans": "UN Committee on the Elimination of Discrimination against Women (CEDAW), Concluding observations on Turkey, CEDAW/C/TUR/CO/7 (25 July 2016)",
+        "kanit_notu": "Documents international human-rights recommendations calling for removal of the spousal authorization clause and expansion of accessible public-hospital services.",
+        "url": "https://docs.un.org/en/CEDAW/C/TUR/CO/7",
+        "url_etiketi": "UN Docs (CEDAW/C/TUR/CO/7)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Mary Lou O'Neil, 'The availability of abortion at state hospitals in Turkey: A national study', Contraception, 95(2), 2017, 148–153 (PMID: 27634450)",
+        "kanit_notu": "Demonstrates via a nationwide hospital survey that only a small minority of state hospitals actually provide services permitted under the 1983 statute.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27634450/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "K. A. MacFarlane, M. L. O'Neil, D. Tekdemir & A. M. Foster, '\"It was as if society didn't want a woman to get an abortion\": a qualitative study in Istanbul, Turkey', Contraception, 95(2), 2017, 154–160 (PMID: 27477064)",
+        "kanit_notu": "Documents institutional refusal and procedural barriers encountered by women in Istanbul despite statutory eligibility.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27477064/",
+        "url_etiketi": "PubMed"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "high",
+    "boardApproval": "2026-12-18 (Editorial Board Review)"
+  },
+  {
     "id": "hiv-aids-act-up-ve-hasta-devrimi-1987",
     "baslik": "HIV/AIDS Activism, ACT UP, and the Doha Declaration: Patients Rewriting Science and Patent Law",
     "donem": "1981–2001",
@@ -2589,7 +2651,7 @@
       "Millions of people living with HIV who died excluded from early trials or priced out of antiretroviral therapy"
     ],
     "direnis_ve_karsi_bellek": "ACT UP democratizing clinical trial design and FDA review, followed by Zackie Achmat, TAC, and MSF securing generic antiretroviral access and the November 2001 WTO Doha Declaration.",
-    "bugunku_izi": "Affirming that patient coalitions are legitimate co-designers of clinical trials and that public health supersedes rigid patent barriers during global health crises.",
+    "bugunku_izi": "Affirming that patient coalitions are legitimate co-designers of clinical trials and co-architects of equitable global medicine-access policies.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "While ACT UP and TAC reshaped clinical participation and generic HIV access worldwide, patent and affordability tensions persist for newer biologics and emerging therapies.",
     "kaynaklar": [
@@ -2636,14 +2698,14 @@
     "eksenler": [
       "Public Health Governance and Transparency"
     ],
-    "ozet": "Evidence given to the Bristol Royal Infirmary inquiry in 1999 revealed that hearts of children who died in NHS hospitals had been retained without asking their families. The Royal Liverpool Children's Inquiry, set up in December 1999, published its report (the Redfern Report) on 30 January 2001, documenting that organs and tissue had been removed, retained and disposed of after post-mortems at Alder Hey Children's Hospital without parental consent. As the Health Secretary told the House of Commons that day, the report recorded over 2,000 children's hearts as well as over 1,500 stillbirths or foetuses. According to the statement in the House of Lords, the number of organs retained rose dramatically after a pathologist was appointed by the hospital and the University of Liverpool in 1988. The scandal led to the Human Tissue Act 2004, in force from 1 September 2006, which made appropriate consent a legal requirement and created the Human Tissue Authority.",
+    "ozet": "Evidence given to the Bristol Royal Infirmary inquiry in 1999 revealed that hearts of children who died in NHS hospitals had been retained without asking their families. The Royal Liverpool Children's Inquiry, set up in December 1999, published its report (the Redfern Report) on 30 January 2001, documenting that organs and tissue had been removed, retained and disposed of after post-mortems at Alder Hey Children's Hospital without parental consent. As the Health Secretary told the House of Commons that day, the report recorded over 2,000 children's hearts as well as over 1,500 stillbirths or foetuses. According to the statement in the House of Lords, the number of organs retained rose dramatically after a pathologist was appointed by the hospital and the University of Liverpool in 1988. These findings led to the Human Tissue Act 2004, in force from 1 September 2006, which made appropriate consent a legal requirement and created the Human Tissue Authority.",
     "iktidar_faili_ve_mekanizma": "A culture of presumed consent built on the assumption that doctors could decide on families' behalf; grieving families left uninformed; failed oversight by the hospital, the university and the coroner system.",
     "silinen_isimler": [
       "Children whose organs were retained without asking their families; the families fought for years for an apology and the return of the organs",
       "Stillbirths and foetuses recorded in institutional collections only by container number"
     ],
     "direnis_ve_karsi_bellek": "Families organising to campaign for a public inquiry, an apology and the return of organs (e.g. PITY II); the Retained Organs Commission overseeing returns; legal reform built on families' demands.",
-    "bugunku_izi": "The Human Tissue Act 2004 made appropriate consent a legal requirement and made regulated activities without consent an offence; the Human Tissue Authority licenses such activities. An international precedent for consent debates on biobanks, post-mortem material and residual tissue. Related dossiers: the Anatomy Act 1832, Henrietta Lacks / HeLa.",
+    "bugunku_izi": "The Human Tissue Act 2004 made appropriate consent a legal requirement and made regulated activities without consent an offence; the Human Tissue Authority licenses such activities. An international precedent for consent debates on biobanks, post-mortem material and residual tissue.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "Some of the Redfern Report's findings and their press coverage were later criticised as blurring the distinction between retention without consent and established practices for medical education and research (Dewar and Boddington, 2004). National counts of retained organs are estimates that vary with census methods and definitions. The pathologist and managers named in the report are not named on the site; institutional, mechanism-focused language is used.",
     "kaynaklar": [
@@ -2766,7 +2828,7 @@
       "Students of vocational health schools faced in 2001 with a rule reinstating virginity examinations"
     ],
     "direnis_ve_karsi_bellek": "The Turkish Medical Association defining the examinations as gender-based violence; Turkish forensic specialists' joint research documenting the practice; Human Rights Watch's 2001 letter to the Prime Minister against a rule reinstating virginity examinations for students of vocational health schools.",
-    "bugunku_izi": "Article 287 of the Turkish Penal Code; the 2018 joint statement of WHO, OHCHR and UN Women (no scientific basis, documented in at least 20 countries; a call for elimination). Related dossier: Obstetric Violence and Maternal Mortality Inequity.",
+    "bugunku_izi": "Article 287 of the Turkish Penal Code; the 2018 joint statement of WHO, OHCHR and UN Women (no scientific basis, documented in at least 20 countries; a call for elimination).",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "Article 287 does not expressly require the woman's own consent; a judge's or prosecutor's order can stand in for it. The CEDAW Committee recommended in 2010 that consent be a prerequisite and repeated its concern about virginity testing in 2016. No current national data exist on the practice; the JAMA survey reflects 1998 and voluntary respondents.",
     "kaynaklar": [
@@ -2823,6 +2885,82 @@
     "sensitivity": "medium",
     "boardApproval": null,
     "pairMechanism": null
+  },
+  {
+    "id": "istanbul-protokolu-1999",
+    "baslik": "The Istanbul Protocol (1999–2022): Global Medical Standards Against Torture",
+    "donem": "1996–2022",
+    "yil_siralama": 1999,
+    "cografya": "Istanbul, Turkey & Geneva (UN)",
+    "kapsam": "Turkey / Republic",
+    "eksenler": [
+      "Resistance and Bioethical Struggles",
+      "Public Health Governance and Transparency"
+    ],
+    "ozet": "Developed between 1996 and 1999 by an international coalition including the Turkish Medical Association (TTB), the Human Rights Foundation of Turkey (TİHV), the Society of Forensic Medicine Specialists, and Physicians for Human Rights (PHR), the Istanbul Protocol (UN OHCHR Professional Training Series No. 8) established the first global manual for medical and psychological investigation and documentation of torture and ill-treatment. Endorsed by UN General Assembly Resolution 55/89 on 4 December 2000, the standard was updated in 2022 as Rev.2.",
+    "iktidar_faili_ve_mekanizma": "Building an independent clinical documentation standard to counter perfunctory custodial exams and administrative or judicial pressure placed on examining physicians.",
+    "silinen_isimler": [
+      "Detainees and torture survivors whose physical and psychological findings went undocumented where confidential clinical exams were denied",
+      "Collective forensic and medical-ethics work by Turkish and international physicians establishing the first global documentation manual"
+    ],
+    "arastirma_notu_adsizlik": "The drafting history and international adoption are thoroughly documented in public medical and UN records from the 1999 Lancet report and UN GA Resolution 55/89 through the 2022 OHCHR Rev.2 update.",
+    "direnis_ve_karsi_bellek": "Collaborative clinical methodology authored by more than 75 medical, legal, and human-rights specialists from Turkey and worldwide, reinforced by the 2022 OHCHR Rev.2 edition.",
+    "bugunku_izi": "Serves globally as the authoritative medical-legal reference for forensic physicians, primary-care doctors, mental-health clinicians, and courts evaluating ill-treatment, underscoring clinician independence.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "While the Istanbul Protocol is recognized internationally as a benchmark standard, its practical protection depends on judicial independence and institutional conditions allowing physicians to conduct confidential, uncoerced clinical examinations (Uçpınar & Baykal, 2006).",
+    "kaynaklar": [
+      {
+        "tur": "International Institutional Report",
+        "referans": "UN Office of the High Commissioner for Human Rights (OHCHR), Istanbul Protocol: Manual on the Effective Investigation and Documentation of Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment (HR/P/PT/8, 1999 & Rev.2, 2022)",
+        "kanit_notu": "Provides the official UN standard across both the foundational 1999 edition and the expanded 2022 Rev.2 manual.",
+        "url": "https://www.ohchr.org/en/publications/policy-and-methodological-publications/istanbul-protocol-manual-effective-0",
+        "url_etiketi": "UN OHCHR (HR/P/PT/8)"
+      },
+      {
+        "tur": "Statute / Transcript",
+        "referans": "United Nations General Assembly, Resolution 55/89: Principles on the Effective Investigation and Documentation of Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment (A/RES/55/89, 4 December 2000)",
+        "kanit_notu": "Official UN General Assembly resolution annexing the Istanbul Protocol principles.",
+        "url": "https://docs.un.org/en/A/RES/55/89",
+        "url_etiketi": "UN Docs (A/RES/55/89)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Vincent Iacopino, Önder Özkalıpçı & Caroline Schlar, 'The Istanbul Protocol: international standards for the effective investigation and documentation of torture and ill treatment', The Lancet, 354(9184), 1999, 1117 (PMID: 10509518)",
+        "kanit_notu": "Foundational Lancet publication introducing the Istanbul Protocol drafting process and core forensic standards.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10509518/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Vincent Iacopino, 'Health professionals cannot be silent witnesses', Western Journal of Medicine, 172(5), 2000, 304–305 (PMID: 10832421)",
+        "kanit_notu": "Evaluates the Protocol's significance for clinical ethics and physicians' evidentiary witness responsibilities.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10832421/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Hülya Uçpınar & Türkcan Baykal, 'An important step for prevention of torture. The Istanbul protocol and challenges', Torture, 16(3), 2006, 252–267 (PMID: 17251653)",
+        "kanit_notu": "Analyzes training, field implementation, and institutional barriers in applying the Protocol in Turkey.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17251653/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Vincent Iacopino, Rohini J. Haar, Michele Heisler, James Lin, Şebnem Korur Fincancı et al., 'Istanbul Protocol 2022 empowers health professionals to end torture', The Lancet, 400(10347), 2022, 143–145 (PMID: 35779555)",
+        "kanit_notu": "Summarizes the expanded clinical, psychological, and pediatric documentation guidance introduced in the 2022 Rev.2 edition.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35779555/",
+        "url_etiketi": "PubMed"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "high",
+    "boardApproval": "2026-12-18 (Editorial Board Review)"
   },
   {
     "id": "silikozis-ve-kot-taslama-iscileri-2005",
@@ -2973,7 +3111,7 @@
     "direnis_ve_karsi_bellek": "The 1993 NIH Revitalization Act and 2022 U.S. FDORA diversity action plan mandates; medical societies formally removing race adjustments from eGFR (2021) and spirometry (2023); and inclusive biobank initiatives such as NIH's 'All of Us.'",
     "bugunku_izi": "Provides the scientific basis for mandatory demographic representation and sex-aware dosing across clinical trials.",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
-    "belirsizlik_ve_sinir": "Regulators, academia, and pharmaceutical developers have expanded diversity frameworks over the past decade, yet legacy drugs and historical datasets mean representational gaps are closing only gradually. FDA removed the draft guidance from its website in January 2025 and restored it in February 2025 under a court order; the statutory deadline for final guidance passed in June 2025.",
+    "belirsizlik_ve_sinir": "Device and formula disparities generally reflect historical sampling bias rather than deliberate exclusion. Although the 2022 U.S. FDORA statute enacted the Diversity Action Plan framework, following 2025 executive policy shifts the FDA removed its June 2024 draft guidance page and, as of December 2026, no final guidance has triggered the statutory 180-day enforcement window—while major sponsors continue voluntary representation planning.",
     "kaynaklar": [
       {
         "tur": "Peer-Reviewed Article",
@@ -3104,7 +3242,7 @@
       "R&D, Intellectual Property and Global Access",
       "Prisoners of War and State Violence"
     ],
-    "ozet": "Under International Good Clinical Practice (ICH-GCP, 1996) and independent ethics boards, modern clinical research is governed far more rigorously than in the past. Yet structural inequalities persist in subtler forms: most high-risk Phase I toxicity trials occur in the U.S. and Western Europe, where sociological studies document a disproportionate reliance on uninsured, low-income, and minority 'professional volunteers.' Large-scale Phase II/III trials shifted rapidly to the Global South and Eastern Europe from the 1990s onward (including early crises such as the 1996 Kano meningitis controversy in Nigeria), raising 'ethics dumping' and post-trial access concerns. In active war zones, meanwhile, the primary medical violence is not secret commercial testing, but attacks on hospitals and the blockade of essential medicines and vaccines.",
+    "ozet": "Under International Good Clinical Practice (ICH-GCP, 1996) and independent ethics boards, modern clinical research is governed far more rigorously than in the past. Yet structural inequalities persist in subtler forms: most high-risk Phase I toxicity trials occur in the U.S. and Western Europe, where sociological studies document a disproportionate reliance on uninsured, low-income, and minority 'professional volunteers.' Large-scale Phase II/III trials shifted rapidly to the Global South and Eastern Europe from the 1990s onward (including early crises such as the 1996 Kano meningitis controversy in Nigeria), raising 'ethics dumping' and post-trial access concerns. In active war zones, meanwhile, the primary humanitarian health crisis is not secret commercial testing, but attacks on hospitals and disruptions to essential medicines and vaccines.",
     "iktidar_faili_ve_mekanizma": "Economic precarity narrowing the practical freedom of 'voluntary participation,' cross-country regulatory asymmetries, and the failure to protect healthcare infrastructure in conflict zones.",
     "silinen_isimler": [
       "Economically precarious volunteers enrolling serially in Phase I clinics under anonymized codes",
@@ -3246,7 +3384,7 @@
       "Racism and Colonialism",
       "Disability and Eugenics"
     ],
-    "ozet": "More than 90% of the 6,000–7,000 known rare diseases still lack an approved treatment because small patient populations rarely constitute profitable markets. Even within rare-disease research, funding reflects racial and economic disparities: a 2020 JAMA Network Open study showed that Sickle Cell Disease (affecting predominantly Black patients in the U.S.) receives far less per-patient federal and foundation funding than Cystic Fibrosis (predominantly white patients), despite being three times as prevalent. While Orphan Drug legislation (1983 U.S. / 2000 EU) unlocked hundreds of new therapies, it also exposed a structural paradox: foundational discoveries for many advanced gene therapies (including in areas like SMA) rely heavily on public grants and philanthropic patient-foundation funding, yet late-stage licensing and acquisitions produce private market exclusivities and 'value-based' multi-million-dollar prices detached from manufacturing cost.",
+    "ozet": "More than 90% of the 6,000–7,000 known rare diseases still lack an approved treatment reflecting small patient populations, high clinical development risks, and limited market scale. Even within rare-disease research, funding reflects racial and economic disparities: a 2020 JAMA Network Open study showed that Sickle Cell Disease (affecting predominantly Black patients in the U.S.) receives far less per-patient federal and foundation funding than Cystic Fibrosis (predominantly white patients), despite being three times as prevalent. While Orphan Drug legislation (1983 U.S. / 2000 EU) unlocked hundreds of new therapies, it also exposed a structural paradox: foundational discoveries for many advanced gene therapies (including in areas like SMA) rely heavily on public grants and philanthropic patient-foundation funding, yet late-stage licensing and acquisitions produce private market exclusivities and 'value-based' multi-million-dollar prices detached from manufacturing cost.",
     "iktidar_faili_ve_mekanizma": "An intellectual property pipeline where public and charitable actors absorb early scientific risk while private exclusivity sets opaque prices, creating severe bargaining asymmetry and fiscal pressure on middle-income public reimbursement budgets via confidential managed-entry agreements and public pressure.",
     "silinen_isimler": [
       "Ultra-rare disease patients with no active clinical trials due to insufficient commercial market size",
@@ -3288,7 +3426,7 @@
       },
       {
         "tur": "Legislation / Transcript",
-        "referans": "Regulation (EU) 2026/2648 & Directive (EU) 2026/2649 (EU Pharma Package, Official Journal of the EU, 3 December 2026; entry into force 23 December 2026)",
+        "referans": "Regulation (EU) 2026/2648 & Directive (EU) 2026/2649 (EU Pharma Package, adopted 25 Nov 2026, OJ 3 Dec 2026, entry into force 23 Dec 2026; applying from 24 Dec 2028)",
         "kanit_notu": "Reforms EU orphan medicinal governance and repeals Regulation (EC) No 141/2000 after a two-year transition (as of December 2026).",
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2648",
         "url_etiketi": "EUR-Lex (2026/2648)"

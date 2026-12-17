@@ -179,6 +179,26 @@
       "resmi_tarihin_golgesi": "While the 1900–1901 yellow fever trials are remembered chiefly as Walter Reed's triumph, the fatal cost paid by nurse Clara Maass—who died after infected mosquito bites at Las Animas Hospital in 1901—was long relegated to footnotes.",
       "geri_kazanilan_hafiza": "A 25-year-old Spanish-American War nurse, Clara Maass was the only woman and only American civilian to die in the Havana yellow fever experiments on August 24, 1901; her death spurred public outcry that helped bring human yellow fever inoculation experiments to an end.",
       "bagli_vaka_id": "walter-reed-sari-humma-onam-sozlesmeleri-1900"
+    },
+    {
+      "id": "carrie-buck",
+      "isim": "Carrie Buck",
+      "rol_etiketi": "Paid the Price / Witness",
+      "donem": "1906–1983",
+      "cografya": "Charlottesville, Virginia, USA",
+      "resmi_tarihin_golgesi": "In upholding Virginia's compulsory sterilization statute in Buck v. Bell (1927), the U.S. Supreme Court branded Carrie Buck 'feeble-minded' as part of a fabricated hereditary classification.",
+      "geri_kazanilan_hafiza": "Historical scholarship (Paul Lombardo, Three Generations, No Imbeciles) established that Carrie Buck was an assault survivor institutionalized by her foster family to conceal a pregnancy, with normal school records—reclaiming her voice and history from eugenics jurisprudence.",
+      "bagli_vaka_id": "kuresel-ojeni-ve-aktion-t4-1927"
+    },
+    {
+      "id": "prof-dr-izzettin-baris",
+      "isim": "Prof. Dr. Y. İzzettin Barış",
+      "rol_etiketi": "Whistleblower / Ethical Dissent",
+      "donem": "1929–2012",
+      "cografya": "Karain / Ürgüp & Ankara, Turkey",
+      "resmi_tarihin_golgesi": "High clusters of pleural mesothelioma in Cappadocian villages remained overlooked outside formal environmental health surveillance for decades.",
+      "geri_kazanilan_hafiza": "Starting in 1975, Turkish pulmonologist Prof. Dr. Yusuf İzzettin Barış and colleagues documented environmental erionite and asbestos exposure across Karain and Tuzköy in peer-reviewed studies (Thorax, 1978, PMID: 663877), founding environmental occupational medicine advocacy in Anatolia.",
+      "bagli_vaka_id": "asbest-mezotelyoma-ve-dilovasi-1978"
     }
   ],
   "arsivsel_sessizlik": [
@@ -288,7 +308,16 @@
       "baslik": "Haemophilia Pupils at Lord Mayor Treloar College",
       "adini_neden_bilmiyoruz": "Boys with haemophilia boarding at the residential school were treated with imported blood concentrates while families were not adequately warned of viral risks and clinical data were collected without meaningful consent; as documented by the Infected Blood Inquiry (2024), at least 75 of 122 pupils died following HIV and hepatitis infections.",
       "kayit_turu": "UK Infected Blood Inquiry Final Report (2024)",
-      "bagli_vaka_id": "ingiltere-kontamine-kan-sorusturmasi-1970"
+      "bagli_vaka_id": "birlesik-krallik-kontamine-kan-skandali-1970"
+    },
+    {
+      "id": "sessizlik-alder-hey-cocuklari",
+      "cerceve_etiketi": "[ PATHOLOGY COLLECTION — NO PARENTAL CONSENT ]",
+      "donem_ve_yer": "Liverpool & Bristol, United Kingdom, 1988–1995",
+      "baslik": "Unnamed Children Affected by Unconsented Organ Retention (Alder Hey & Bristol)",
+      "adini_neden_bilmiyoruz": "According to the Redfern Report (2001), Alder Hey Children's Hospital alone retained over 2,000 children's hearts and more than 1,500 stillbirths or foetuses after post-mortems without parents' informed knowledge or consent. This silence frame honors the children protected by privacy and the bereaved families later compelled to hold second burials.",
+      "kayit_turu": "Royal Liverpool Children's Inquiry (Redfern Report, HC 12, 2001) & Human Tissue Act 2004",
+      "bagli_vaka_id": "alder-hey-organ-saklama-ve-insan-dokusu-yasasi-1988"
     }
   ]
 }

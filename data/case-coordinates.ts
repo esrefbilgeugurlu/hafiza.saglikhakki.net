@@ -711,6 +711,34 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
       en: "Brussels (EC 141/2000), U.S. & Turkey Rare Disease Access",
     },
   },
+  "nufus-planlamasi-kanunu-ve-es-rizasi-1983": {
+    lat: 39.93,
+    lng: 32.86,
+    site: {
+      tr: "Ankara (2827 Sayılı Kanun · Kamu Hastaneleri)",
+      en: "Ankara (Law No. 2827 · Public Hospitals)",
+    },
+    regionHighlight: true,
+  },
+  "istanbul-protokolu-1999": {
+    lat: 41.01,
+    lng: 28.98,
+    site: {
+      tr: "İstanbul (TTB, TİHV & Adli Tıp Çalışma Grubu)",
+      en: "Istanbul (TTB, TİHV & Forensic Medicine Working Group)",
+    },
+    regionHighlight: true,
+    secondary: [
+      {
+        lat: 46.2,
+        lng: 6.14,
+        site: {
+          tr: "Cenevre (BM OHCHR HR/P/PT/8 & A/RES/55/89)",
+          en: "Geneva (UN OHCHR HR/P/PT/8 & A/RES/55/89)",
+        },
+      },
+    ],
+  },
 };
 
 export const REGIONAL_HEALTH_LANDMARKS: RegionalHeritageSite[] = [

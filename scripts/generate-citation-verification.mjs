@@ -3,7 +3,7 @@ import path from "node:path";
 
 const ROOT = process.cwd();
 const OUT_PATH = path.join(ROOT, "data", "citation-verification.json");
-const VERIFIED_BY = "Editorial Archive Audit (v2.4.0)";
+const VERIFIED_BY = "Editorial Archive Audit (v2.5.0)";
 const VERIFIED_AT = "2026-12-18";
 
 function classifyMethod(referans = "", url = "") {
@@ -39,7 +39,7 @@ function classifyMethod(referans = "", url = "") {
   }
 
   if (
-    /resmigazete\.gov\.tr|mevzuat\.gov\.tr|devletarsivleri\.gov\.tr|archives\.gov|congress\.gov|govinfo\.gov|eur-lex\.europa\.eu|legislation\.gov\.uk|who\.int|iris\.who\.int|wto\.org|hhs\.gov|fda\.gov|tbmm\.gov\.tr/i.test(
+    /resmigazete\.gov\.tr|mevzuat\.gov\.tr|devletarsivleri\.gov\.tr|archives\.gov|congress\.gov|govinfo\.gov|eur-lex\.europa\.eu|legislation\.gov\.uk|docs\.un\.org|ohchr\.org|who\.int|iris\.who\.int|wto\.org|hhs\.gov|fda\.gov|tbmm\.gov\.tr/i.test(
       u
     ) ||
     /\b(BOA|TBMM|RG |Resmî Gazete|Resmî Cerîde|Düstur|BEO |İ\.\.HUS\.|İ\.\.MSM\.|İ\.\.DH\.|HAT |C\.\.SH\.|A\.}MKT\.MHM\.|DH\.)\b/.test(
