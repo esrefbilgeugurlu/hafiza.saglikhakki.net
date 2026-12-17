@@ -476,10 +476,40 @@ const CASE_ARCHIVE_QUERIES: Record<string, CaseArchiveQueryConfig> = {
     wellcome: "Soviet psychiatry",
     internetArchive: "Soviet psychiatry political",
   },
-  "turkiye-maden-asbest-ve-cevre-sagligi-1986": {
-    pubmed: "32282287 OR (Turkey asbestos mesothelioma Dilovasi Soma mine)",
-    dergipark: { tr: "asbest mezotelyoma Soma maden Dilovası Çernobil", en: "Turkey asbestos mesothelioma" },
-    tbmm: "Soma Maden Kazası",
+  "asbest-mezotelyoma-ve-dilovasi-1978": {
+    pubmed: "663877 OR 29068368 OR 32282287 OR (Dilovasi heavy metal)",
+    dergipark: { tr: "asbest mezotelyoma erionit Dilovası", en: "Turkey asbestos erionite mesothelioma Dilovası" },
+    tbmm: "Dilovası Araştırma Komisyonu",
+  },
+  "walter-reed-sari-humma-onam-sozlesmeleri-1900": {
+    pubmed: "12053781 OR (Walter Reed Yellow Fever informed consent 1900)",
+    wellcome: "Walter Reed yellow fever Cuba",
+    internetArchive: "Yellow Fever Commission 1900 Walter Reed",
+  },
+  "heybeliada-sanatoryumu-ve-verem-damgasi-1924": {
+    pubmed: "13023340 OR (Heybeliada Sanatorium tuberculosis)",
+    dergipark: { tr: "Heybeliada Sanatoryumu verem Tevfik İsmail Gökçe", en: "Heybeliada Sanatorium tuberculosis Turkey" },
+    salt: "Heybeliada Sanatoryumu",
+  },
+  "birlesik-krallik-kontamine-kan-skandali-1970": {
+    pubmed: "Infected Blood Inquiry Treloar haemophilia",
+    wellcome: "haemophilia factor VIII HIV UK",
+    internetArchive: "Infected Blood Inquiry HC 569",
+  },
+  "alder-hey-organ-saklama-ve-insan-dokusu-yasasi-1988": {
+    pubmed: "15467079 OR 12796433 OR (Alder Hey Human Tissue Act 2004)",
+    wellcome: "Alder Hey Redfern Inquiry organ retention",
+    internetArchive: "Royal Liverpool Children's Inquiry Redfern 2001",
+  },
+  "bekaret-muayeneleri-ve-tck-287-1994": {
+    pubmed: "10442667 OR 11657236",
+    dergipark: { tr: "bekaret muayenesi genital muayene TCK 287", en: "virginity examination forensic medicine Turkey" },
+    mevzuatNo: {
+      no: "5237",
+      tertip: "5",
+      labelTr: "5237 Sayılı TCK (m. 287)",
+      labelEn: "Turkish Penal Code No. 5237 (Art. 287)",
+    },
   },
 };
 

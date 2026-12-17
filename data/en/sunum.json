@@ -10,7 +10,7 @@
       "alt_baslik": "47 documented case dossiers, 9 material objects, 28 shadow archive records (17 named figures + 11 silence frames), and 28 ethics milestones spanning Antiquity to 21st-century algorithms.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "47 Case Dossiers (Antiquity–Present)",
+        "52 Case Dossiers (Antiquity–Present)",
         "28 Ethics Milestones (1900–2026)",
         "Bilingual TR & EN Open Archive"
       ],
@@ -261,7 +261,7 @@
       "vurgulu_metrikler": [
         "Dr. Safiye Ali (1923)",
         "Prof. Dr. Türkan Saylan (1976)",
-        "Silicosis, Asbestos & Soma (1986–2014)"
+        "Silicosis, Asbestos & Dilovası (1978–2014)"
       ],
       "maddeler": [
         {
@@ -273,8 +273,8 @@
           "aciklama": "By replacing forced isolation with outreach, housing, and outpatient follow-up in Bakırköy, Saylan showed how medical care defeats social stigma."
         },
         {
-          "baslik": "Environmental Transparency, Mining & Workers' Health",
-          "aciklama": "Post-1986 Chernobyl data-disclosure debates, judicial proceedings over Dilovası environmental health research (Onur Hamzaoğlu), Zonguldak/Soma (2014) mining safety, and the 2009 denim sandblasting ban anchor occupational health advocacy."
+          "baslik": "Environmental Health, Asbestos, Article 287 & Workers' Health",
+          "aciklama": "Chest physicians documenting environmental mesothelioma in Cappadocian and Central Anatolian villages, scientific freedom in Dilovası environmental health research (Onur Hamzaoğlu), TTB opposition to virginity examinations leading to Penal Code Art. 287 (2004), and the 2009 denim sandblasting ban anchor health advocacy."
         }
       ],
       "alt_not": "The first women admitted to Istanbul's Darülfünun Faculty of Medicine in 1922: Müfide Kâzım (Küley), Suat Rasim (Giz), Sabiha Süleyman (Sayın), İffet Naim (Onur), Fitnat Celal (Taygun), and Hamdiye Abdürrahim (Maral).",
@@ -284,8 +284,10 @@
       },
       "bagli_vaka_idler": [
         "dr-safiye-ali-direnis-1923",
+        "heybeliada-sanatoryumu-ve-verem-damgasi-1924",
         "cuzzam-damgalamasi-ve-turkan-saylan-1976",
-        "turkiye-maden-asbest-ve-cevre-sagligi-1986",
+        "asbest-mezotelyoma-ve-dilovasi-1978",
+        "bekaret-muayeneleri-ve-tck-287-1994",
         "silikozis-ve-kot-taslama-iscileri-2005"
       ]
     },
@@ -303,7 +305,7 @@
       "maddeler": [
         {
           "baslik": "1891–1900 Prussian & 1931 Reich Guidelines",
-          "aciklama": "Building on the 1891 prison circular and 1894 Reichsgericht consent ruling, the December 29, 1900 Prussian Directive and 1931 Richtlinien codified research consent."
+          "aciklama": "Building on the 1891 prison circular and 1894 Reichsgericht consent ruling, the December 29, 1900 Prussian Directive and 1931 Richtlinien codified research consent. The same year in Cuba, the US Army Yellow Fever Commission used written consent contracts (26 November 1900)."
         },
         {
           "baslik": "1930 Lübeck BCG Tragedy",
@@ -320,6 +322,7 @@
         "alt": "Illustration linking the 1930 Lübeck BCG disaster and 1937 Elixir Sulfanilamide crisis to modern regulatory safety laws"
       },
       "bagli_vaka_idler": [
+        "walter-reed-sari-humma-onam-sozlesmeleri-1900",
         "lubeck-bcg-ve-elixir-sulfanilamide-1930",
         "ravensbruck-ve-birim-731"
       ]
@@ -546,7 +549,7 @@
     {
       "sira": 16,
       "bolum_etiketi": "PART III · CONCLUSION & EQUITABLE MEDICINE AGENDA",
-      "baslik": "Conclusion & Synthesis: 4 Core Lessons from 47 Dossiers",
+      "baslik": "Synthesis: 4 Core Lessons Across 52 Dossiers",
       "alt_baslik": "Across centuries and continents, four structural patterns consistently separate coercive clinical power from trustworthy, equitable medicine.",
       "tema": "acik",
       "vurgulu_metrikler": [
@@ -669,7 +672,7 @@
         },
         {
           "baslik": "Explore the Full Digital Exhibition",
-          "aciklama": "Browse all 47 dossiers, the Atlas of Time & Space, the Shadow Archive, and the Equitable Medicine guide at hafiza.saglikhakki.net."
+          "aciklama": "Browse all 52 dossiers, the Atlas of Time & Space, the Shadow Archive, and the Equitable Medicine guide at hafiza.saglikhakki.net."
         }
       ],
       "alt_not": "Health Right Association · Truth Justice Memory Center – Memory and Youth Program · bilgi@saglikhakki.net · hafiza.saglikhakki.net",
@@ -686,7 +689,7 @@
       "alt_baslik": "With gratitude to witnesses reclaimed from archival silence, clinicians who defended research ethics from within, scholars, and patient-rights advocates.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "47 Dossiers · 188 Dossier Sources + 28 Milestones (216 Entries)",
+        "52 Dossiers · 218 Dossier Sources + 28 Milestones (246 Entries)",
         "CC BY-NC-SA 4.0 Open License",
         "Bilingual TR & EN Exhibition"
       ],
@@ -701,7 +704,7 @@
         },
         {
           "baslik": "Permanent Open Archive",
-          "aciklama": "Explore all 47 dossiers, one-click APA/BibTeX citations, 16 primary document records (15 zoomable facsimiles including 4 BOA records), the multi-pin map, and open-archive portals at hafiza.saglikhakki.net."
+          "aciklama": "Explore all 52 dossiers, one-click APA/BibTeX citations, 16 primary document records (15 zoomable facsimiles including 4 BOA records), the multi-pin map, and open-archive portals at hafiza.saglikhakki.net."
         }
       ],
       "alt_not": "Health Right Association · Truth Justice Memory Center – Memory and Youth Program · bilgi@saglikhakki.net · hafiza.saglikhakki.net · DOI: 10.5281/zenodo.25111010",

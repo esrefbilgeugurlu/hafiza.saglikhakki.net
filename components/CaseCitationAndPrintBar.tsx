@@ -145,7 +145,10 @@ export function CaseCitationAndPrintBar({
                 className="rounded border border-[var(--border)] bg-[var(--surface)] p-3 space-y-1.5"
               >
                 <div className="flex items-center justify-between gap-2">
-                  <span className="font-mono-code text-[10px] font-semibold uppercase tracking-wider text-[var(--burgundy)]">
+                  <span
+                    lang="en"
+                    className="font-mono-code text-[10px] font-semibold uppercase tracking-wider text-[var(--burgundy)]"
+                  >
                     {item.label}
                   </span>
                   <button

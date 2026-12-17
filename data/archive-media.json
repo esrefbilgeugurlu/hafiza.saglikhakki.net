@@ -720,20 +720,100 @@
         "en": "Exterior of the Serbsky Forensic Psychiatry Institute in Moscow, central to Soviet political psychiatric diagnoses."
       }
     },
-    "turkiye-maden-asbest-ve-cevre-sagligi-1986": {
-      "src": "/archive-media/soma-mine-2014.jpg",
+    "asbest-mezotelyoma-ve-dilovasi-1978": {
+      "src": "/archive-media/tremolite-asbestos-epa.jpg",
       "year": {
-        "tr": "15 Mayıs 2014",
-        "en": "May 15, 2014"
+        "tr": "Tarihsiz (EPA Referans Örneği)",
+        "en": "Undated (EPA Reference Sample)"
       },
       "source": {
-        "tr": "Belgesel Fotoğraf / Wikimedia Commons (File:Soma mine disaster30.JPG · CC BY 3.0)",
-        "en": "Documentary Photograph / Wikimedia Commons (File:Soma mine disaster30.JPG · CC BY 3.0)"
+        "tr": "U.S. EPA / Wikimedia Commons (File:Tremolite Asbestos 250.jpg · Kamu Malı)",
+        "en": "U.S. EPA / Wikimedia Commons (File:Tremolite Asbestos 250.jpg · Public Domain)"
       },
-      "license": "CC BY 3.0",
+      "license": "Public Domain",
       "caption": {
-        "tr": "301 madencinin yaşamını yitirdiği Mayıs 2014 Soma maden faciasının ardından kömür ocağının giriş ağzı.",
-        "en": "Entrance portal of the Soma coal mine photographed after the May 2014 disaster that killed 301 miners."
+        "tr": "Lifli (asbest formunda) tremolit: taramalı elektron mikroskobu görüntüsü (U.S. EPA referans örneği).",
+        "en": "Asbestiform tremolite mineral fibers: scanning electron micrograph (U.S. EPA reference sample)."
+      }
+    },
+    "walter-reed-sari-humma-onam-sozlesmeleri-1900": {
+      "src": "/archive-media/walter-reed-nmhm.jpg",
+      "year": {
+        "tr": "1876",
+        "en": "1876"
+      },
+      "source": {
+        "tr": "National Museum of Health and Medicine / Wikimedia Commons (NCP 000876 · CC BY 2.0)",
+        "en": "National Museum of Health and Medicine / Wikimedia Commons (NCP 000876 · CC BY 2.0)"
+      },
+      "license": "CC BY 2.0",
+      "caption": {
+        "tr": "ABD Ordusu Sarı Humma Komisyonu başkanı Dr. Walter Reed portresi; komisyonun 1900 Küba sözleşmeleri yazılı araştırma onamının erken örneklerinden biri sayılır.",
+        "en": "Portrait of U.S. Army Yellow Fever Commission chair Dr. Walter Reed, whose 1900 Cuba contracts are cited among early written research consent agreements."
+      }
+    },
+    "heybeliada-sanatoryumu-ve-verem-damgasi-1924": {
+      "src": "/archive-media/heybeliada-sanatoryumu.jpg",
+      "year": {
+        "tr": "2006 (Dış Cephe)",
+        "en": "2006 (Exterior)"
+      },
+      "source": {
+        "tr": "Wikimedia Commons (File:Heybeli sanatoryum.JPG · Kamu Malı)",
+        "en": "Wikimedia Commons (File:Heybeli sanatoryum.JPG · Public Domain)"
+      },
+      "license": "Public Domain",
+      "caption": {
+        "tr": "1924'te 16 yatakla açılan Cumhuriyet'in ilk devlet verem hastanesi Heybeliada Sanatoryumu yerleşkesi.",
+        "en": "Exterior view of the Heybeliada Sanatorium complex in Istanbul, opened in 1924 as Turkey's first state tuberculosis sanatorium."
+      }
+    },
+    "birlesik-krallik-kontamine-kan-skandali-1970": {
+      "src": "/archive-media/plate-uk-infected-blood-hc569.webp",
+      "year": {
+        "tr": "2024",
+        "en": "2024"
+      },
+      "source": {
+        "tr": "Editoryal Plaka (Temsilî İllüstrasyon) · Sağlık Hakkı Derneği",
+        "en": "Editorial Plate (Representative Illustration) · Health Right Association"
+      },
+      "license": "CC BY-NC-SA 4.0",
+      "caption": {
+        "tr": "Birleşik Krallık Infected Blood Inquiry (HC 569, 2024) ve 2024 Mağdurlar ve Mahkûmlar Yasası'nı simgeleyen temsili editoryal plaka.",
+        "en": "Representative editorial plate marking the UK Infected Blood Inquiry Report (HC 569, 2024) and Victims and Prisoners Act 2024."
+      }
+    },
+    "alder-hey-organ-saklama-ve-insan-dokusu-yasasi-1988": {
+      "src": "/archive-media/plate-alder-hey-hta-2004.webp",
+      "year": {
+        "tr": "2004–2006",
+        "en": "2004–2006"
+      },
+      "source": {
+        "tr": "Editoryal Plaka (Temsilî İllüstrasyon) · Sağlık Hakkı Derneği",
+        "en": "Editorial Plate (Representative Illustration) · Health Right Association"
+      },
+      "license": "CC BY-NC-SA 4.0",
+      "caption": {
+        "tr": "Redfern Raporu (2001) sonrasında uygun onamı yasal şart kılan Birleşik Krallık 2004 İnsan Dokusu Yasası'nı simgeleyen temsili editoryal plaka.",
+        "en": "Representative editorial plate marking the UK Human Tissue Act 2004 enacted after the Redfern Inquiry (2001) to mandate appropriate consent."
+      }
+    },
+    "bekaret-muayeneleri-ve-tck-287-1994": {
+      "src": "/archive-media/plate-tck-287-onam.webp",
+      "year": {
+        "tr": "2004",
+        "en": "2004"
+      },
+      "source": {
+        "tr": "Editoryal Plaka (Temsilî İllüstrasyon) · Sağlık Hakkı Derneği",
+        "en": "Editorial Plate (Representative Illustration) · Health Right Association"
+      },
+      "license": "CC BY-NC-SA 4.0",
+      "caption": {
+        "tr": "Yetkili hâkim veya savcı kararı olmadan genital muayeneyi suç sayan 5237 sayılı TCK m. 287'yi ve bedensel özerklik tartışmasını simgeleyen temsili editoryal plaka.",
+        "en": "Representative editorial plate illustrating Turkish Penal Code Article 287 (Law No. 5237, 2004) and the bodily-autonomy debate."
       }
     }
   },

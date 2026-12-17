@@ -65,6 +65,16 @@ export interface Vaka {
   kanit_seviyesi: string;
   kanit_alt_notu?: string;
   belirsizlik_ve_sinir: string;
+  inclusion?: {
+    k1: boolean;
+    k2: boolean;
+    k3: boolean;
+    k4: boolean;
+    k5: boolean;
+  };
+  sensitivity?: "low" | "medium" | "high";
+  boardApproval?: string | null;
+  pairMechanism?: string | null;
   kaynaklar: Kaynak[];
 }
 

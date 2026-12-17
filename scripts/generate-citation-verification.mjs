@@ -3,7 +3,7 @@ import path from "node:path";
 
 const ROOT = process.cwd();
 const OUT_PATH = path.join(ROOT, "data", "citation-verification.json");
-const VERIFIED_BY = "Editorial Archive Audit (v2.2.2)";
+const VERIFIED_BY = "Editorial Archive Audit (v2.3.0)";
 const VERIFIED_AT = "2026-12-17";
 
 function classifyMethod(referans = "", url = "") {

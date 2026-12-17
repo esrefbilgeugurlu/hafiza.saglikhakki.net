@@ -114,9 +114,16 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "17 Aralık 2026",
+      "surum": "v2.3.0",
+      "baslik": "Kapsam & Dahil Etme Kuralı (K1–K5), Asbest/Dilovası Daraltması ve 5 Yeni Vaka (52 Dosya)",
+      "aciklama": "Metodoloji sayfasına beş zorunlu koşuldan (K1–K5) ve ek ilkelerden (E-a..E-c) oluşan Kapsam ve Dahil Etme Kuralı eklendi; tüm dosyalar inclusion/sensitivity/pairMechanism şemasıyla CI kilidine alındı. K1 ve E-a uyumlaştırması kapsamında 1978–2014 çevre sağlığı dosyası Karain/Ürgüp erionit-mezotelyoma ve Dilovası ağır metal bildirimi ekseninde daraltılarak 10 doğrulanmış kaynakla yenilendi (eski URL'den 301 kalıcı yönlendirme eklendi). Düşük/Orta hassasiyetli 5 yeni vaka arşive eklendi: Walter Reed Sarı Humma Sözleşmeleri (1900), Heybeliada Sanatoryumu (1924), Birleşik Krallık Kontamine Kan Soruşturması (1970–2024), Alder Hey & İnsan Dokusu Yasası (1988–2006) ve Bekâret Muayeneleri & TCK 287 (1994–2004). Böylece arşiv 52 vaka, 218 vaka kaynağı ve 28 etik eşiğe (toplam 246 kayıt) ulaştı; Yüksek hassasiyetli adaylar (V2, V8) ise E-b gereği Danışma Kurulu onayı için bekletildi.",
+      "bagli_vaka_id": "asbest-mezotelyoma-ve-dilovasi-1978"
+    },
+    {
+      "tarih": "17 Aralık 2026",
       "surum": "v2.2.2",
       "baslik": "3. Tur Doğruluk, Hukuki Hassasiyet, Atıf Modalı & K6/K71 Kalibrasyonu (G10–G17 · H1–H7)",
-      "aciklama": "Erzurum 1915 metinleri ve kaynak dayanak notları (Karatepe 2008 PMID: 18697428 ve Başustaoğlu & Karakuş 2014) birebir düzeltildi; HeLa dosyasına Mart 2026 Viatris uzlaşması eklendi; Peru 1996–2001 verisi Defensoría del Pueblo ~272.000 tüp ligasyonu kaydına kalibre edildi; Bursa A-40/221a kanıt özeti matematiksel olarak eşitlendi (Birincil 0 · Hakemli 4 · Toplam 4); BOA dosyalarındaki ön okuma ve fetva nüansları kalibre edildi; Fişek dosyasına Ayşe Akın (2023, DOI: 10.20515/otd.1382023) eklenerek 188 vaka kaynağı + 28 etik eşik (216 kayıt) senkronlandı; APA/BibTeX modalı Tek Kavram DOI (10.5281/zenodo.25111010) ve yürütücü künyesiyle hizalandı; HeLa 2013 eşiği 'Dergi Yorumu'na, Elixir ölüm notu '100'den fazla'ya, İnterseks dosyası CGF/DSD terminolojisine, Soma görseli yüz içermeyen maden girişi fotoğrafına ve 1922 Darülfünun kuşağı listesi birincil isimlere güncellendi.",
+      "aciklama": "Erzurum 1915 metinleri ve kaynak dayanak notları (Karatepe 2008 PMID: 18697428 ve Başustaoğlu & Karakuş 2014) birebir düzeltildi; HeLa dosyasına Mart 2026 Viatris uzlaşması eklendi; Peru 1996–2001 verisi Defensoría del Pueblo ~272.000 tüp ligasyonu kaydına kalibre edildi; Bursa A-40/221a kanıt özeti matematiksel olarak eşitlendi (Birincil 0 · Hakemli 4 · Toplam 4); BOA dosyalarındaki ön okuma ve fetva nüansları kalibre edildi; Fişek dosyasına Ayşe Akın (2023, DOI: 10.20515/otd.1382023) eklenerek 188 vaka kaynağı + 28 etik eşik (216 kayıt) senkronlandı; APA/BibTeX modalı Tek Kavram DOI (10.5281/zenodo.25111010) ve yürütücü künyesiyle hizalandı; HeLa 2013 eşiği 'Dergi Yorumu'na, Elixir ölüm notu '100'den fazla'ya, İnterseks dosyası CGF/DSD terminolojisine, çevre sağlığı görseli kamu malı tremolit fotoğrafına ve 1922 Darülfünun kuşağı listesi birincil isimlere güncellendi.",
       "bagli_vaka_id": "erzurum-tifus-etigi-tartismasi-1915"
     },
     {
@@ -151,7 +158,7 @@
       "tarih": "12 Aralık 2026",
       "surum": "v1.6",
       "baslik": "5 Yeni Tarihsel Dosya (40 → 45 Vaka), %100 Doğrulanmış Kaynak URL'leri, 14 Gerçek Arşiv Fotoğrafı & Çoklu Pin / Yazdırma Araçları",
-      "aciklama": "Arşive Osmanlı Tahaffuzhaneleri (1838), Britanya Hindistanı Veba Kampları ve Mulkowal (1897–1902), Erken Cumhuriyet Sıtma/Trahom Mücadelesi ve 1933 Reformu (1926), Sovyet Cezalandırıcı Psikiyatrisi (1960–1989) ve Türkiye Maden, Asbest, Çernobil ve Dilovası Çevre Sağlığı (1986–2014) dosyaları eklendi. 45 vaka dosyasındaki 125 kaynağın ve 24 etik dönüm noktasının %100'üne doğrulanmış PMID/DOI/resmî arşiv bağlantısı eklendi; 14 gerçek kamu malı/Commons arşiv fotoğrafı entegre edilerek vaka görsellerinin 40/45'i otantik fotoğraflara geçirildi. Haritaya 21 çoklu saha dosyası için ikincil pinler, zoom/pan ve URL ile paylaşılan filtre durumu eklendi; her vaka sayfasına APA/Chicago/BibTeX kaynak kopyalama ve A4 PDF/Yazdır aracı eklendi.",
+      "aciklama": "Arşive Osmanlı Tahaffuzhaneleri (1838), Britanya Hindistanı Veba Kampları ve Mulkowal (1897–1902), Erken Cumhuriyet Sıtma/Trahom Mücadelesi ve 1933 Reformu (1926), Sovyet Cezalandırıcı Psikiyatrisi (1960–1989) ve Türkiye Çevresel Asbest ve Dilovası Çevre Sağlığı (1978–2014) dosyaları eklendi. 45 vaka dosyasındaki 125 kaynağın ve 24 etik dönüm noktasının %100'üne doğrulanmış PMID/DOI/resmî arşiv bağlantısı eklendi; 14 gerçek kamu malı/Commons arşiv fotoğrafı entegre edilerek vaka görsellerinin 40/45'i otantik fotoğraflara geçirildi. Haritaya 21 çoklu saha dosyası için ikincil pinler, zoom/pan ve URL ile paylaşılan filtre durumu eklendi; her vaka sayfasına APA/Chicago/BibTeX kaynak kopyalama ve A4 PDF/Yazdır aracı eklendi.",
       "bagli_vaka_id": "sovyet-cezalandirici-psikiyatrisi-1960"
     },
     {

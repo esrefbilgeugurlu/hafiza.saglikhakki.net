@@ -11,7 +11,8 @@
     "sinirlilik_ve_guncel_gerilim": "Yalnızca Prusya hastanelerini bağlayan bakanlık genelgesi niteliğindeydi; ceza yaptırımı zayıf olduğu için 1931 Weimar yönergesiyle daha ayrıntılı çerçeveyle yeniden düzenlenmesi gerekti.",
     "bagli_vaka_idler": [
       "lubeck-bcg-ve-elixir-sulfanilamide-1930",
-      "osmanli-ebelik-ve-frengi-denetimi"
+      "osmanli-ebelik-ve-frengi-denetimi",
+      "walter-reed-sari-humma-onam-sozlesmeleri-1900"
     ],
     "referans": "Prusya Din, Eğitim ve Tıp İşleri Bakanlığı Yönergesi (29 Aralık 1900; Centralblatt für die gesamte Unterrichts-Verwaltung in Preußen, 1901, s. 188–189)",
     "url": "https://scripta.bbf.dipf.de/viewer/image/985843438_0043/189/",
@@ -64,7 +65,8 @@
     "temel_kazanim": "1947 Doktorlar Davası kararı içinde 10 maddelik uluslararası araştırma etiği çerçevesini formüle etti. 1. maddesiyle 'insan deneğinin gönüllü ve aydınlatılmış rızasının mutlak şart olduğunu' ve deneğin deneyi istediği an sonlandırma hakkını kayda geçirdi.",
     "sinirlilik_ve_guncel_gerilim": "Doğrudan bağlayıcı bir ulusal yasa olmadığı için ABD ve Avrupa'daki pek çok araştırmacı tarafından 'yalnızca Nazi suçları için geçerli' görüldü; Tuskegee ve Willowbrook gibi etik dışı çalışmalar on yıllar boyunca devam etti.",
     "bagli_vaka_idler": [
-      "ravensbruck-ve-birim-731"
+      "ravensbruck-ve-birim-731",
+      "walter-reed-sari-humma-onam-sozlesmeleri-1900"
     ],
     "referans": "Trials of War Criminals before the Nuernberg Military Tribunals under Control Council Law No. 10, Vol. 2 (1949), pp. 181-182",
     "url": "https://nuremberg.law.harvard.edu/",
@@ -117,7 +119,9 @@
     "sinirlilik_ve_guncel_gerilim": "Hukuki yaptırım gücü ulusal mevzuatlara entegrasyonuna bağlıdır; özellikle düşük gelirli ülkelerde yürütülen Faz III çalışmalarında 'deney sonrası erişim' maddesi pratikte sıkça ihlal edilmektedir.",
     "bagli_vaka_idler": [
       "willowbrook-ve-beecher-ifsasi-1956",
-      "faz-1-profesyonel-gonulluler-ve-etik-ihraci"
+      "faz-1-profesyonel-gonulluler-ve-etik-ihraci",
+      "alder-hey-organ-saklama-ve-insan-dokusu-yasasi-1988",
+      "birlesik-krallik-kontamine-kan-skandali-1970"
     ],
     "referans": "World Medical Association (WMA), Declaration of Helsinki – Ethical Principles for Medical Research Involving Human Subjects (1964 ve güncel revizyonlar)",
     "url": "https://www.wma.net/policies-post/wma-declaration-of-helsinki/",
@@ -207,7 +211,8 @@
       "tuskegee-frengi-deneyi-1932",
       "willowbrook-ve-beecher-ifsasi-1956",
       "jewish-chronic-disease-hospital-kanser-deneyi-1963",
-      "faz-1-profesyonel-gonulluler-ve-etik-ihraci"
+      "faz-1-profesyonel-gonulluler-ve-etik-ihraci",
+      "alder-hey-organ-saklama-ve-insan-dokusu-yasasi-1988"
     ],
     "referans": "National Research Act (1974); The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research (18 Nisan 1979)",
     "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html",
@@ -400,7 +405,7 @@
     "temel_kazanim": "31 Aralık 2010'da asbestin üretimi, piyasaya arzı ve kullanımı yasaklandı; 25 Ocak 2013 tarihli Yönetmelik (RG Sayı: 28539) ile söküm/yıkım işlerinde uzman denetimi, ortam lif ölçümü, koruyucu donanım, sağlık gözetimi ve kayıtların 40 yıl saklanması zorunlu kılındı.",
     "sinirlilik_ve_guncel_gerilim": "Yasak öncesi yapılardaki asbest stoğu, kentsel dönüşüm ve afet sonrası enkaz kaldırma süreçlerinde (ör. 2023 depremleri sonrası) denetimsiz toz maruziyeti riskini canlı tutmaktadır.",
     "bagli_vaka_idler": [
-      "turkiye-maden-asbest-ve-cevre-sagligi-1986",
+      "asbest-mezotelyoma-ve-dilovasi-1978",
       "silikozis-ve-kot-taslama-iscileri-2005"
     ],
     "referans": "Asbestle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik (RG: 25.01.2013, Sayı: 28539)",
@@ -419,7 +424,8 @@
     "sinirlilik_ve_guncel_gerilim": "Klinik personel yetersizliği ve kurumsal önyargılar nedeniyle yüksek gelirli ülkelerde dahi siyah ve yerli kadınların anne ölümü oranları ortalamanın katbekat üzerinde seyretmektedir.",
     "bagli_vaka_idler": [
       "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014",
-      "osmanli-ebelik-ve-frengi-denetimi"
+      "osmanli-ebelik-ve-frengi-denetimi",
+      "bekaret-muayeneleri-ve-tck-287-1994"
     ],
     "referans": "WHO, 'The prevention and elimination of disrespect and abuse during facility-based childbirth' (WHO/RHR/14.23, 2014)",
     "url": "https://iris.who.int/handle/10665/134588",

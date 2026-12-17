@@ -16,6 +16,11 @@ const nextConfig: NextConfig = {
         destination: "/:locale/atlas/henrietta-lacks-hela-1951",
         permanent: true,
       },
+      {
+        source: "/:locale(tr|en)/atlas/turkiye-maden-asbest-ve-cevre-sagligi-1986",
+        destination: "/:locale/atlas/asbest-mezotelyoma-ve-dilovasi-1978",
+        statusCode: 301,
+      },
     ];
   },
 };

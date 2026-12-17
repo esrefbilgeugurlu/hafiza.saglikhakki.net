@@ -39,7 +39,7 @@ const CONTENT = {
     subtitle:
       "Tıp ve Sağlık Bilimleri Dersleri, Gençlik Atölyeleri ve Sivil Toplum Buluşmaları İçin Uygulamalı Kullanım Rehberi",
     summaryStrip:
-      "47 Belgeli Vaka · 9 Tıbbi Nesne · 28 Gölge Arşiv Kaydı (17+11) · 28 Etik Dönüm Noktası · 20 Slaytlık Sunum · CC BY-NC-SA 4.0 · hafiza.saglikhakki.net",
+      "52 Belgeli Vaka · 9 Tıbbi Nesne · 28 Gölge Arşiv Kaydı (17+11) · 28 Etik Dönüm Noktası · 20 Slaytlık Sunum · CC BY-NC-SA 4.0 · hafiza.saglikhakki.net",
     footerLeft: `Tıbbın Hafızası · Eğitmen & Atölye Kılavuzu (${VERSION} · CC BY-NC-SA 4.0)`,
     footerRight: "hafiza.saglikhakki.net · bilgi@saglikhakki.net",
     sec1Title: "1. Amaç, Bilim Yanlısı Çerçeve ve Kolaylaştırıcı İlkeleri",
@@ -48,7 +48,7 @@ const CONTENT = {
       "Tıp, hemşirelik, ebelik, eczacılık, halk sağlığı, hukuk ve sosyoloji akademisyenleri; öğrenci toplulukları ve gençlik/STK atölye kolaylaştırıcıları.",
     stanceLabel: "Temel Yaklaşım",
     stanceText:
-      "Tıbbın Hafızası modern tıbba, aşılara veya klinik araştırmalara karşı değil; bilimin kimseyi dışlamadan, kimsenin kırılganlığını istismar etmeden, şeffaflık ve rıza güvencesiyle ilerlemesi için oluşturulmuş açık eğitim kaynağıdır.",
+      "Tıbbın Hafızası modern tıbba, aşılara veya klinik araştırmalara karşı değil; bilimin kimseyi dışlamadan, kimsenin kırılganlığını istismar etmeden, şeffaflık ve rıza güvencesiyle ilerlemesi için oluşturulmuş açık eğitim kaynağıdır. Arşive giren her dosya beş zorunlu koşulu (tıp öznesi K1, beden-rıza-iktidar bağı K2, en az iki bağımsız kanıt K3, bugüne uzanan iz K4 ve yaşayan kişiler ilkesi K5) ile tek konu ve hassasiyet kurallarını karşılamak zorundadır.",
     principlesHeading: "4 Kolaylaştırıcı İlkesi",
     principles: [
       {
@@ -109,30 +109,30 @@ const CONTENT = {
     promptsLabel: "Tartışma Soruları:",
     modules: [
       {
-        title: "Modül A — Rıza Bir İmza Kâğıdı Değildir",
+        title: "Modül A — Rıza Bir İmza Kâğıdı Değildir (Araştırma Etiği & Beden)",
         cases:
-          "#02 Osmanlı Şer'iyye Sicilleri Cerrahi Rıza Senetleri (1527–1677), #19 Tuskegee (1932–1972) & 1979 Belmont Raporu, #26 Henrietta Lacks (1951–2026), #40 Havasupai (1990–2010).",
+          "#02 Osmanlı Şer'iyye Sicilleri Cerrahi Rıza Senetleri (1527–1677), #11 Walter Reed Sarı Humma Sözleşmeleri (1900), #21 Tuskegee (1932–1972) & 1979 Belmont Raporu, #28 Henrietta Lacks (1951–2026), #38 Birleşik Krallık Kontamine Kan Soruşturması (1970–2024), #43 Alder Hey & 2004 İnsan Dokusu Yasası (1988–2006), #44 Havasupai (1990–2010).",
         prompts:
-          '1527 (kaynak makalede 1524) tarihli bir kadı sicili ibra belgesi ile modern aydınlatılmış onam süreci arasındaki temel fark nedir? "Geniş onam" formları biyobankalarda ve genetik araştırmalarda hangi riskleri doğurur?',
+          '1527 kadı sicili ibra belgesi ile 1900 Walter Reed sözleşmesi ve modern aydınlatılmış onam arasındaki temel fark nedir? Alder Hey (2004) ve Kontamine Kan (2024) soruşturmaları kurumsal güvensizlik ve "uygun onam" ilkesi hakkında ne öğretir?',
       },
       {
         title: "Modül B — Söylenti vs. Arşiv ve Bilimsel Dürüstlük",
         cases:
-          "#12 Seydibeşir Belge Sınavı (1914–1921, 1921 TBMM Zabıt Ceridesi s. 328–329 tıpkıbasımı), #10 Britanya Hindistanı & Mulkowal Olayı (1896–1907, Haffkine'in aklanması), #18 Lübeck BCG (1930) & Elixir Sulfanilamide (1937).",
+          "#13 Seydibeşir Belge Sınavı (1914–1921, 1921 TBMM Zabıt Ceridesi s. 328–329 tıpkıbasımı), #10 Britanya Hindistanı & Mulkowal Olayı (1896–1907, Haffkine'in aklanması), #20 Lübeck BCG (1930) & Elixir Sulfanilamide (1937).",
         prompts:
           "Popüler söylentiyi birincil arşivle test etmek sağlık okuryazarlığını nasıl güçlendirir? Üretim/sterilite kazalarını tartışırken aşı ve bilim karşıtlığına düşmeden kalite kontrolü (GMP) ve şeffaf soruşturmanın önemi nasıl anlatılır?",
       },
       {
-        title: "Modül C — İçeriden Etik İtiraz ve Hekim Dayanışması",
+        title: "Modül C — İçeriden Etik İtiraz, Damga & Beden Özerkliği",
         cases:
-          "#14 Öncü Kadın Hekimler (İrini Ana Piliyoti, Dr. Zaruhi Kavalcıyan & Dr. Safiye Ali), #31 Talidomid (Dr. Frances Kelsey), #30 Willowbrook & Dr. Henry Beecher (1966), #32 Sovyet Cezalandırıcı Psikiyatrisi (Dr. Semyon Gluzman), #37 Prof. Dr. Türkan Saylan (İstanbul Lepra Hastanesi), #41 Kot Taşlama İşçileri ve Hekim Dayanışması.",
+          "#15 Öncü Kadın Hekimler (İrini Ana Piliyoti, Dr. Zaruhi Kavalcıyan & Dr. Safiye Ali), #16 Heybeliada Sanatoryumu ve Verem Damgası (1924–2005), #33 Talidomid (Dr. Frances Kelsey), #32 Willowbrook & Dr. Henry Beecher (1966), #34 Sovyet Cezalandırıcı Psikiyatrisi (Dr. Semyon Gluzman), #40 Prof. Dr. Türkan Saylan (Cüzzam), #41 Asbest/Dilovası & Bilim Özgürlüğü, #45 Bekâret Muayeneleri & TCK 287 (1994–2004), #46 Kot Taşlama İşçileri ve Hekim Dayanışması.",
         prompts:
-          'Hangi koşullarda hekimler ve sağlık emekçileri kendi mesleki/kurumsal sistemlerinin içinden etik itiraz üretebilmiştir? Bugün kliniklerde veya araştırmalarda "içeriden öz-denetim" nasıl güvence altına alınır?',
+          'Hangi koşullarda hekimler ve sağlık emekçileri kendi kurumsal/hukuki sistemlerinin içinden etik itiraz üretebilmiştir? Sanatoryum tecridi, TCK m. 287 ve Dilovası bulguları üzerinden "kurumsal damga vs. kamunun bilme hakkı" gerilimi nasıl tartışılır?',
       },
       {
         title: "Modül D — 21. Yüzyılda Veri, Algoritma ve Çok Paydaşlı Adil Erişim",
         cases:
-          "#43 Varsayılan İnsan Normu (%78 GWAS — Sirugo et al. 2019, eGFR/spirometri reformları), #44 Nabız Oksimetresi & Algoritma Önyargısı (2019–2020), #45 Güncel Klinik Araştırma Ekolojisi (ICH-GCP, TRUST Kodu), #46 10/90 Açığı, #47 Nadir Hastalıklar ve Pazar Münhasırlığı.",
+          "#48 Varsayılan İnsan Normu (%78 GWAS — Sirugo et al. 2019, eGFR/spirometri reformları), #49 Nabız Oksimetresi & Algoritma Önyargısı (2019–2020), #50 Güncel Klinik Araştırma Ekolojisi (ICH-GCP, TRUST Kodu), #51 10/90 Açığı, #52 Nadir Hastalıklar ve Pazar Münhasırlığı.",
         prompts:
           "Kötü niyet olmaksızın da klinik cihazlar ve yapay zekâ neden eşitsizlik üretebilir? Kamu, akademi, ilaç/sağlık teknolojisi ekosistemi ve hasta örgütleri (FDORA 2022 — Aralık 2026 itibarıyla taslak kılavuz aşamasında, hasta danışma kurulları, MPP, DNDi) bu açığı kapatmak için hangi somut rolleri üstlenebilir?",
       },
@@ -185,7 +185,7 @@ const CONTENT = {
     subtitle:
       "Practical Teaching & Discussion Handbook for Medical Humanities Seminars, Health-Science Classrooms, and Civil-Society Workshops",
     summaryStrip:
-      "47 Documented Dossiers · 9 Medical Objects · 28 Shadow Archive Records (17+11) · 28 Ethics Milestones · 20-Slide Deck · CC BY-NC-SA 4.0 · hafiza.saglikhakki.net",
+      "52 Documented Dossiers · 9 Medical Objects · 28 Shadow Archive Records (17+11) · 28 Ethics Milestones · 20-Slide Deck · CC BY-NC-SA 4.0 · hafiza.saglikhakki.net",
     footerLeft: `Memory of Medicine · Educator & Workshop Guide (${VERSION} · CC BY-NC-SA 4.0)`,
     footerRight: "hafiza.saglikhakki.net · bilgi@saglikhakki.net",
     sec1Title: "1. Purpose, Pro-Science Framework & Facilitation Principles",
@@ -194,7 +194,7 @@ const CONTENT = {
       "Faculty in medicine, nursing, midwifery, pharmacy, public health, bioethics, law, and sociology; student societies; and youth/civil-society facilitators.",
     stanceLabel: "Core Stance",
     stanceText:
-      "Memory of Medicine is not against science, vaccines, or clinical research. It is an open educational archive built to strengthen trustworthy, transparent, and inclusive healthcare grounded in informed consent and shared accountability.",
+      "Memory of Medicine is not against science, vaccines, or clinical research. It is an open educational archive built to strengthen trustworthy, transparent, and inclusive healthcare grounded in informed consent and shared accountability. Every published dossier passes five mandatory inclusion conditions (medicine as actor C1, body/consent/power link C2, >=2 independent sources C3, present-day trace C4, living-persons discipline C5) plus single-subject and sensitivity checks.",
     principlesHeading: "4 Facilitation Principles",
     principles: [
       {
@@ -257,28 +257,28 @@ const CONTENT = {
       {
         title: "Module A — Consent Is an Active Process, Not a Signature",
         cases:
-          "#02 Ottoman Sharia Court Surgical Consent Deeds (1527–1677), #19 Tuskegee (1932–1972) & 1979 Belmont Report, #26 Henrietta Lacks (1951–2026), #40 Havasupai (1990–2010).",
+          "#02 Ottoman Sharia Court Surgical Consent Deeds (1527–1677), #11 Walter Reed Yellow Fever Contracts (1900), #21 Tuskegee (1932–1972) & 1979 Belmont Report, #28 Henrietta Lacks (1951–2026), #38 UK Infected Blood Inquiry (1970–2024), #43 Alder Hey & Human Tissue Act 2004 (1988–2006), #44 Havasupai (1990–2010).",
         prompts:
-          'How does a 1527 (1524 in source article) Ottoman surgical liability waiver (rıza-nâme) differ from contemporary biomedical informed consent? What risks arise when vague "broad consent" clauses govern modern biobanks and genomic data?',
+          'How do a 1527 Ottoman liability waiver (rıza-nâme) and a 1900 Walter Reed volunteer contract differ from modern informed consent? What do Alder Hey (2004) and the UK Infected Blood Inquiry (2024) teach about institutional accountability and "appropriate consent"?',
       },
       {
         title: "Module B — Myth vs. Archive & Scientific Rigor",
         cases:
-          "#12 Ottoman WWI POWs & Seydibeşir (1914–1921, featuring the May 28, 1921 TBMM Proceedings pp. 328–329 facsimile), #10 British India & the Mulkowal Incident (1896–1907, Haffkine's 1907 exoneration), #18 Lübeck BCG (1930) & Elixir Sulfanilamide (1937).",
+          "#13 Ottoman WWI POWs & Seydibeşir (1914–1921, featuring the May 28, 1921 TBMM Proceedings pp. 328–329 facsimile), #10 British India & the Mulkowal Incident (1896–1907, Haffkine's 1907 exoneration), #20 Lübeck BCG (1930) & Elixir Sulfanilamide (1937).",
         prompts:
           "How does checking popular rumors against primary parliamentary or scientific records strengthen public health literacy? How can we examine historical contamination or safety tragedies transparently to reinforce GMP and regulatory oversight without feeding anti-vaccine misinformation?",
       },
       {
-        title: "Module C — Internal Clinical Dissent & Solidarity",
+        title: "Module C — Internal Dissent, Stigma & Bodily Autonomy",
         cases:
-          "#14 Pioneer Women Physicians (İrini Ana Piliyoti, Dr. Zaruhi Kavalcıyan & Dr. Safiye Ali), #31 Thalidomide (Dr. Frances Kelsey), #30 Willowbrook & Dr. Henry Beecher (1966), #32 Soviet Punitive Psychiatry (Dr. Semyon Gluzman), #37 Prof. Dr. Türkan Saylan (Istanbul Leprosy Hospital), #41 Denim Sandblasters & Physician Solidarity.",
+          "#15 Pioneer Women Physicians (İrini Ana Piliyoti, Dr. Zaruhi Kavalcıyan & Dr. Safiye Ali), #16 Heybeliada Sanatorium & Tuberculosis Stigma (1924–2005), #33 Thalidomide (Dr. Frances Kelsey), #32 Willowbrook & Dr. Henry Beecher (1966), #34 Soviet Punitive Psychiatry (Dr. Semyon Gluzman), #40 Prof. Dr. Türkan Saylan (Leprosy), #41 Asbestos, Mesothelioma & Dilovası Right-to-Know (1978–2014), #45 Virginity Examinations & Penal Code Art. 287 (1994–2004), #46 Denim Sandblasters & Physician Solidarity.",
         prompts:
-          "What enabled clinicians and health workers to challenge unethical practices from within their own institutions? What institutional safeguards protect internal ethical dissent today?",
+          "What enabled clinicians and health workers to challenge unethical practices from within their own institutions? Using Heybeliada, Art. 287, and Dilovası, how should classes discuss the tension between institutional stigma, bodily autonomy, and the public's right to know?",
       },
       {
         title: "Module D — 21st-Century Data, Algorithms & Multi-Stakeholder Access",
         cases:
-          "#43 Default Human Norm (~78% European GWAS — Sirugo et al., Cell 2019; eGFR & spirometry reforms), #44 Pulse Oximetry & Algorithmic Bias (2019–2020), #45 Contemporary Clinical Trial Ecology (ICH-GCP, TRUST Code), #46 The 10/90 Gap, #47 Rare Diseases & Market Exclusivity.",
+          "#48 Default Human Norm (~78% European GWAS — Sirugo et al., Cell 2019; eGFR & spirometry reforms), #49 Pulse Oximetry & Algorithmic Bias (2019–2020), #50 Contemporary Clinical Trial Ecology (ICH-GCP, TRUST Code), #51 The 10/90 Gap, #52 Rare Diseases & Market Exclusivity.",
         prompts:
           "How can clinical hardware and AI reproduce exclusion even without malicious intent? How can regulators, academia, health-tech/pharma ecosystems, and patient coalitions collaborate through concrete benchmarks (FDORA 2022 draft guidance as of December 2026, patient advisory boards, MPP, DNDi) to narrow access and representation gaps?",
       },

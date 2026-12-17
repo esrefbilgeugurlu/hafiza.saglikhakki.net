@@ -105,6 +105,108 @@ export function MethodologyView({
         </div>
       </section>
 
+      {/* Scope and Inclusion Rule (4.2) */}
+      <section className="rounded-md border border-[var(--border)] bg-[var(--surface)] p-6 space-y-5">
+        <div className="space-y-1.5">
+          <span className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--navy)]">
+            {locale === "tr" ? "ARŞİV YÖNTEM KURALI" : "ARCHIVAL METHOD RULE"}
+          </span>
+          <h2 className="font-serif-display text-2xl font-semibold text-[var(--ink)]">
+            {locale === "tr"
+              ? "Kapsam ve Dahil Etme Kuralı"
+              : "Scope and Inclusion Rule"}
+          </h2>
+          <p className="text-sm text-[var(--ink-muted)]">
+            {locale === "tr"
+              ? "Bir olay ya da mekanizma, aşağıdaki beş koşulun tamamını karşıladığında arşive dosya olarak girer:"
+              : "An event or mechanism enters the archive as a dossier only when it meets all five conditions below:"}
+          </p>
+        </div>
+
+        <dl className="grid gap-3 md:grid-cols-2">
+          {(locale === "tr"
+            ? [
+                {
+                  code: "K1 · Tıp öznesi",
+                  body: "Hekimlik, tıbbi araştırma, sağlık kurumu, halk sağlığı otoritesi ya da tıbbi bilgi üretimi olayın merkezinde etkin özne olarak yer alır (uygulayan, karar veren, belgeleyen ya da direnen). Tıbbın yalnızca sonradan müdahale ettiği kazalar, afetler ve savaş olayları bu koşulu tek başına karşılamaz.",
+                },
+                {
+                  code: "K2 · Beden, rıza ve iktidar",
+                  body: "Olay; rıza, beden üzerinde karar hakkı, damgalama, eşitsizlik, bilme hakkı ya da hesap verebilirlik sorularından en az birini açıkça gündeme getirir.",
+                },
+                {
+                  code: "K3 · Kanıt eşiği",
+                  body: "En az iki bağımsız kaynak (farklı yazar ya da kurum) bulunur; bunlardan en az biri birincil (mevzuat, resmî rapor, arşiv belgesi, dönemin tıbbi yayını) ya da hakemlidir. Tartışmalı her olgusal iddia kaynağıyla işaretlenir.",
+                },
+                {
+                  code: "K4 · Bugüne uzanan iz",
+                  body: "Olayın bugünkü bir yasa, kurum, etik ilke ya da süregiden tartışmayla doğrulanabilir bağı vardır.",
+                },
+                {
+                  code: "K5 · Yaşayan kişiler",
+                  body: "Yaşayan kişilere ilişkin bilgi yalnızca kesinleşmiş yargı kararlarına, resmî raporlara ya da kişinin kendi kamusal açıklamalarına dayanır. Süren yargılamalarda sonuç öngörülmez; son durum tarihiyle yazılır. Kişiyi suçlayan dil yerine kurum ve mekanizma dili kullanılır.",
+                },
+              ]
+            : [
+                {
+                  code: "C1 · Medicine as actor",
+                  body: "Medical practice, medical research, a health institution, a public-health authority or the production of medical knowledge is an active agent at the centre of the event (carrying it out, deciding, documenting or resisting). Accidents, disasters and wartime events in which medicine only intervenes afterwards do not meet this condition on their own.",
+                },
+                {
+                  code: "C2 · Body, consent and power",
+                  body: "The event explicitly raises at least one question of consent, bodily self-determination, stigma, inequity, the right to know, or accountability.",
+                },
+                {
+                  code: "C3 · Evidence threshold",
+                  body: "At least two independent sources (different authors or institutions), at least one of them primary (legislation, official report, archival document, contemporaneous medical publication) or peer-reviewed. Every contested factual claim carries its source.",
+                },
+                {
+                  code: "C4 · Present-day trace",
+                  body: "The event has a verifiable link to a current law, institution, ethical principle or ongoing debate.",
+                },
+                {
+                  code: "C5 · Living persons",
+                  body: "Information about living persons rests only on final court decisions, official reports or the person's own public statements. The outcome of ongoing proceedings is not anticipated; the latest status is given with its date. Institutional, mechanism-focused language is used instead of language that accuses individuals.",
+                },
+              ]
+          ).map((item) => (
+            <div
+              key={item.code}
+              className="rounded border border-[var(--border)] bg-[var(--bg)] p-4 space-y-1.5"
+            >
+              <dt className="font-mono-code text-xs font-semibold text-[var(--burgundy)]">
+                {item.code}
+              </dt>
+              <dd className="text-xs leading-relaxed text-[var(--ink)]/90">
+                {item.body}
+              </dd>
+            </div>
+          ))}
+        </dl>
+
+        <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-4 space-y-2">
+          <div className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--archive-blue)]">
+            {locale === "tr" ? "Ek Kurallar" : "Additional Rules"}
+          </div>
+          <ul className="space-y-1.5 text-xs leading-relaxed text-[var(--ink)]/90">
+            {(locale === "tr"
+              ? [
+                  "E-a · Tek konu: Her dosya tek bir olayı ya da tek bir mekanizmayı anlatır. Birden fazla olay, ancak ortak tıbbi özne ve ortak mekanizma özette açıkça yazıldığında aynı dosyada yer alır (karşılaştırmalı çiftler, ör. Lübeck BCG ve Elixir Sulfanilamide).",
+                  "E-b · Hassasiyet sınıfı: Her dosya Düşük, Orta ya da Yüksek hassasiyet etiketi alır. Yüksek sınıftaki dosyalar yayından önce Danışma Kurulu onayından geçer ve kişi fotoğrafı yerine editoryal plaka kullanır.",
+                  "E-c · Gözden geçirme: Kurala uyum her sürümde kontrol edilir. Uymayan dosya daraltılır ya da arşivden çıkarılır; çıkarma gerekçesiyle sürüm notuna yazılır.",
+                ]
+              : [
+                  "R-a · Single subject: Each dossier covers one event or one mechanism. Several events share a dossier only when their common medical actor and common mechanism are stated explicitly in the summary (comparative pairs, e.g. Lübeck BCG and Elixir Sulfanilamide).",
+                  "R-b · Sensitivity tier: Every dossier is tagged Low, Medium or High sensitivity. High-tier dossiers pass Advisory Board review before publication and use an editorial plate instead of photographs of people.",
+                  "R-c · Review: Compliance is checked at every release. A non-compliant dossier is narrowed or withdrawn, and a withdrawal is recorded with its rationale in the release notes.",
+                ]
+            ).map((rule) => (
+              <li key={rule}>{rule}</li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       {/* Myth vs Archive & Lost Primary Records Showcase */}
       <section className="space-y-4">
         <div className="flex items-center gap-2">

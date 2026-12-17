@@ -84,8 +84,8 @@ function main() {
     sunum: readJson("data/en/sunum.json"),
   };
 
-  assert.equal(tr.vakalar.length, 47, "TR cases count must be 47");
-  assert.equal(en.vakalar.length, 47, "EN cases count must be 47");
+  assert.equal(tr.vakalar.length, 52, "TR cases count must be 52");
+  assert.equal(en.vakalar.length, 52, "EN cases count must be 52");
   assert.deepEqual(
     tr.vakalar.map((v) => v.id),
     en.vakalar.map((v) => v.id),
@@ -97,8 +97,43 @@ function main() {
   assert.deepEqual(
     sortedTr.map((v) => v.id),
     sortedEn.map((v) => v.id),
-    "Sorted TR and EN case numbering sequence (#01/47..#47/47) must match identically"
+    "Sorted TR and EN case numbering sequence (#01/52..#52/52) must match identically"
   );
+
+  // 4.2 Scope & Inclusion Rule + Sensitivity + Comparative-Pair Mechanism CI Gate
+  const COMPARATIVE_PAIR_IDS = new Set([
+    "somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906",
+    "kuresel-ojeni-ve-aktion-t4-1927",
+    "lubeck-bcg-ve-elixir-sulfanilamide-1930",
+    "lobotomi-ve-vipeholm-engellilik-1935",
+    "ravensbruck-ve-birim-731",
+    "des-ve-dalkon-shield-kadin-sagligi-1953",
+    "yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973",
+  ]);
+  for (const [locLabel, arr] of [["TR", tr.vakalar], ["EN", en.vakalar]]) {
+    for (const c of arr) {
+      assert.ok(c.inclusion, `4.2 missing inclusion block on ${locLabel} ${c.id}`);
+      for (const k of ["k1", "k2", "k3", "k4", "k5"]) {
+        assert.equal(c.inclusion[k], true, `4.2 inclusion.${k} must be true on ${locLabel} ${c.id}`);
+      }
+      assert.ok(
+        ["low", "medium", "high"].includes(c.sensitivity),
+        `4.2 invalid sensitivity '${c.sensitivity}' on ${locLabel} ${c.id}`
+      );
+      if (c.sensitivity === "high") {
+        assert.ok(
+          c.boardApproval && String(c.boardApproval).trim().length > 0,
+          `4.2 E-b block: High-sensitivity dossier ${locLabel} ${c.id} requires boardApproval date`
+        );
+      }
+      if (COMPARATIVE_PAIR_IDS.has(c.id)) {
+        assert.ok(
+          c.pairMechanism && c.pairMechanism.trim().length > 15,
+          `4.2 E-a block: Comparative dossier ${locLabel} ${c.id} missing pairMechanism`
+        );
+      }
+    }
+  }
 
   // Verify zero missing local asset paths across all data files
   const dataDirs = ["data", "data/tr", "data/en"];
@@ -150,7 +185,7 @@ function main() {
   const enCitations = en.vakalar.reduce((sum, v) => sum + v.kaynaklar.length, 0);
   const expectedMasterBib = trCitations + tr.etik.length;
   assert.equal(trCitations, enCitations, "TR and EN total case citations must match");
-  assert.ok(trCitations >= 188, `Expected >= 188 case citations, got ${trCitations}`);
+  assert.ok(trCitations >= 218, `Expected >= 218 case citations, got ${trCitations}`);
 
   // Verify Y1 badge-vs-source-tier alignment, Y2 honest search labels, Y4 per-citation URL parity, and TR===EN tier counts
   const searchUrlPattern =
@@ -296,12 +331,37 @@ function main() {
     "CITATION.cff must contain Concept DOI 10.5281/zenodo.25111010"
   );
 
-  // G16 Citation modal alignment guard
+  // G16 Citation modal alignment guard (+ lang="en" for CHICAGO)
   const citeBar = fs.readFileSync(path.join(ROOT, "components/CaseCitationAndPrintBar.tsx"), "utf8");
   for (const forbiddenCite of ["Hafıza Merkezi", "Truth Justice Memory Center", "Beden, İktidar ve Onam Arşivi"]) {
     assert.ok(!citeBar.includes(forbiddenCite), `G16 forbidden string in CaseCitationAndPrintBar: ${forbiddenCite}`);
   }
   assert.ok(citeBar.includes("10.5281/zenodo.25111010"), "G16 Concept DOI missing from CaseCitationAndPrintBar");
+  assert.ok(citeBar.includes('lang="en"'), 'G16 lang="en" missing on citation format label (CHİCAGO fix)');
+
+  // 4.5 Zero-hit scope check across data files, coordinates & facilitator scripts
+  const FORBIDDEN_45 = /\b(soma|çernobil|cernobil|chernobyl|zonguldak|pnömokonyoz|pneumoconiosis|minamata)\b|soma-mine-2014|turkiye-maden-asbest-ve-cevre-sagligi-1986/i;
+  for (const relCheck of [
+    "data/tr/vakalar.json",
+    "data/en/vakalar.json",
+    "data/tr/etik-cizelge.json",
+    "data/en/etik-cizelge.json",
+    "data/tr/sunum.json",
+    "data/en/sunum.json",
+    "data/tr/editoryal-metinler.json",
+    "data/en/editoryal-metinler.json",
+    "data/tr/golge-arsiv.json",
+    "data/en/golge-arsiv.json",
+    "data/tr/nesneler.json",
+    "data/en/nesneler.json",
+    "data/archive-media.json",
+    "data/case-coordinates.ts",
+    "scripts/generate-facilitator-guide-pdfs.mjs",
+  ]) {
+    const rawCheck = fs.readFileSync(path.join(ROOT, relCheck), "utf8");
+    const m = rawCheck.match(FORBIDDEN_45);
+    assert.ok(!m, `4.5 forbidden scoped term '${m?.[0]}' found in ${relCheck}`);
+  }
 
   assert.equal(tr.sunum.slaytlar.length, 20, "TR deck must contain 20 slides");
   assert.equal(en.sunum.slaytlar.length, 20, "EN deck must contain 20 slides");
@@ -373,7 +433,7 @@ function main() {
   if (CHECK_SITEMAP) {
     const sitemapLastmod = readJson("data/sitemap-lastmod.json");
     assert.equal(Object.keys(sitemapLastmod.routes).length, 9, "sitemap-lastmod routes count must be 9");
-    assert.equal(Object.keys(sitemapLastmod.cases).length, 47, "sitemap-lastmod cases count must be 47");
+    assert.equal(Object.keys(sitemapLastmod.cases).length, 52, "sitemap-lastmod cases count must be 52");
     const expectedRouteAndCaseDates = new Set(
       [...Object.values(sitemapLastmod.routes), ...Object.values(sitemapLastmod.cases)].map((d) =>
         new Date(d).toISOString()
@@ -389,10 +449,10 @@ function main() {
       const xml = fs.readFileSync(bodyPath, "utf8");
       const trLocs = (xml.match(/\/tr\/atlas\//g) || []).length;
       const enLocs = (xml.match(/\/en\/atlas\//g) || []).length;
-      assert.ok(trLocs >= 47, `Expected >= 47 TR case URLs in sitemap, got ${trLocs}`);
-      assert.ok(enLocs >= 47, `Expected >= 47 EN case URLs in sitemap, got ${enLocs}`);
+      assert.ok(trLocs >= 52, `Expected >= 52 TR case URLs in sitemap, got ${trLocs}`);
+      assert.ok(enLocs >= 52, `Expected >= 52 EN case URLs in sitemap, got ${enLocs}`);
       const lastmods = Array.from(xml.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)).map((m) => m[1]);
-      assert.ok(lastmods.length >= 112, `Expected >= 112 <lastmod> entries in sitemap, got ${lastmods.length}`);
+      assert.ok(lastmods.length >= 122, `Expected >= 122 <lastmod> entries in sitemap, got ${lastmods.length}`);
       for (const lm of lastmods) {
         assert.ok(!Number.isNaN(Date.parse(lm)), `Invalid ISO <lastmod> timestamp: ${lm}`);
       }
@@ -426,7 +486,7 @@ function main() {
       }
     }
 
-    // Verify all 47 TR + 47 EN static case pages have matching #01/47..#47/47 labels, canonical, and hreflang
+    // Verify all 52 TR + 52 EN static case pages have matching #01/52..#52/52 labels, canonical, and hreflang
     const BASE = "https://hafiza.saglikhakki.net";
     for (let idx = 0; idx < sortedTr.length; idx++) {
       const vaka = sortedTr[idx];
@@ -435,7 +495,7 @@ function main() {
         const htmlPath = path.join(ROOT, ".next/server/app", loc, "atlas", `${vaka.id}.html`);
         if (fs.existsSync(htmlPath)) {
           const html = fs.readFileSync(htmlPath, "utf8");
-          const expectedTag = loc === "tr" ? `DOSYA #${num} / 47` : `DOSSIER #${num} / 47`;
+          const expectedTag = loc === "tr" ? `DOSYA #${num} / 52` : `DOSSIER #${num} / 52`;
           assert.ok(
             html.includes(expectedTag),
             `Expected '${expectedTag}' in ${loc}/atlas/${vaka.id}.html`

@@ -114,9 +114,16 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "December 17, 2026",
+      "surum": "v2.3.0",
+      "baslik": "Scope & Inclusion Rule (C1–C5), Narrowed Asbestos/Dilovası Dossier & 5 New Dossiers (52 Total)",
+      "aciklama": "Added the formal Scope and Inclusion Rule (C1–C5 and R-a..R-c) to Methodology and encoded structured inclusion, sensitivity, and pairMechanism fields in the schema and CI gate. Re-scoped the environmental health dossier cleanly to Cappadocia mesothelioma and Dilovası right-to-know under asbest-mezotelyoma-ve-dilovasi-1978 with 10 verified sources and a 301 redirect from the legacy URL. Added 5 Low/Medium-sensitivity verified dossiers: Walter Reed Yellow Fever Consent Contracts (1900), Heybeliada Sanatorium (1924), UK Infected Blood Inquiry (1970–2024), Alder Hey & Human Tissue Act 2004 (1988–2006), and Virginity Examinations & Penal Code Art. 287 (1994–2004)—expanding the archive to 52 dossiers, 218 dossier sources, and 28 ethics milestones (246 entries total), while holding High-sensitivity candidates (V2, V8) pending Advisory Board review under R-b.",
+      "bagli_vaka_id": "asbest-mezotelyoma-ve-dilovasi-1978"
+    },
+    {
+      "tarih": "December 17, 2026",
       "surum": "v2.2.2",
       "baslik": "Round-3 Accuracy, Legal/Sensitivity Calibration, Citation Modal & K6/K71 Fixes (G10–G17 · H1–H7)",
-      "aciklama": "Aligned Erzurum 1915 summaries and source notes accurately with Karatepe (2008) and Başustaoğlu & Karakuş (2014); added the March 2026 Viatris confidential settlement to HeLa leaving Ultragenyx active; calibrated Peru 1996–2001 figures to ~272,000 Defensoría del Pueblo tubal ligations; fixed dossier evidence summary math across all 47 cases (0+4+0=4 for Bursa); tightened BOA preliminary-reading disclaimers and removed unverified fatwa/print-run phrasing; added Ayşe Akın (2023, DOI: 10.20515/otd.1382023) to Fişek syncing 188 case sources + 28 milestones (216 total); aligned the APA/Chicago/BibTeX citation modal with Concept DOI 10.5281/zenodo.25111010 without attributing authorship to the supporting center; reclassified HeLa 2013 to Journal Comment, unified Elixir deaths to 'more than 100', added DSD terminology to Intersex, replaced the Soma image with a no-face mine entrance photo, and verified the six-student 1922 Darülfünun women's cohort.",
+      "aciklama": "Aligned Erzurum 1915 summaries and source notes accurately with Karatepe (2008) and Başustaoğlu & Karakuş (2014); added the March 2026 Viatris confidential settlement to HeLa leaving Ultragenyx active; calibrated Peru 1996–2001 figures to ~272,000 Defensoría del Pueblo tubal ligations; fixed dossier evidence summary math across all 47 cases (0+4+0=4 for Bursa); tightened BOA preliminary-reading disclaimers and removed unverified fatwa/print-run phrasing; added Ayşe Akın (2023, DOI: 10.20515/otd.1382023) to Fişek syncing 188 case sources + 28 milestones (216 total); aligned the APA/Chicago/BibTeX citation modal with Concept DOI 10.5281/zenodo.25111010 without attributing authorship to the supporting center; reclassified HeLa 2013 to Journal Comment, unified Elixir deaths to 'more than 100', added DSD terminology to Intersex, updated the environmental asbestos visual to a public-domain EPA tremolite image, and verified the six-student 1922 Darülfünun women's cohort.",
       "bagli_vaka_id": "erzurum-tifus-etigi-tartismasi-1915"
     },
     {
@@ -151,7 +158,7 @@
       "tarih": "December 12, 2026",
       "surum": "v1.6",
       "baslik": "5 New Dossiers (40 → 45 Cases), 100% Direct Citation URLs, 14 Authentic Photographs & Multi-Pin / Citation Tools",
-      "aciklama": "Expanded the archive to 45 dossiers covering Ottoman Quarantine Lazarettos (1838), British India's 1897 Plague Camps & 1902 Mulkowal Tragedy, Early Republican Malaria/Trachoma Campaigns & 1933 University Reform (1926), Soviet Punitive Psychiatry (1960–1989), and Mining, Asbestos, Chernobyl & Dilovası Environmental Health in Turkey (1986–2014). Attached verified PMID/DOI/archival URLs to 100% of 125 case citations and 24 ethics milestones; integrated 14 public-domain/CC archival photographs (bringing authentic photographic coverage to 40/45 dossiers). Upgraded the Atlas with secondary multi-site pins, zoom/pan, regional presets, URL-synced shareable filters, and per-dossier APA/Chicago/BibTeX copy and A4 PDF/print formatting.",
+      "aciklama": "Expanded the archive to 45 dossiers covering Ottoman Quarantine Lazarettos (1838), British India's 1897 Plague Camps & 1902 Mulkowal Tragedy, Early Republican Malaria/Trachoma Campaigns & 1933 University Reform (1926), Soviet Punitive Psychiatry (1960–1989), and Asbestos, Mesothelioma & Dilovası Environmental Health in Turkey (1978–2014). Attached verified PMID/DOI/archival URLs to 100% of 125 case citations and 24 ethics milestones; integrated 14 public-domain/CC archival photographs (bringing authentic photographic coverage to 40/45 dossiers). Upgraded the Atlas with secondary multi-site pins, zoom/pan, regional presets, URL-synced shareable filters, and per-dossier APA/Chicago/BibTeX copy and A4 PDF/print formatting.",
       "bagli_vaka_id": "sovyet-cezalandirici-psikiyatrisi-1960"
     },
     {

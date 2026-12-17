@@ -54,7 +54,17 @@
         "url": "https://search.worldcat.org/search?q=Thomas+Laqueur+Making+Sex+Harvard+1990",
         "url_etiketi": "Search WorldCat"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "osmanli-cerrahi-riza-senetleri-1524",
@@ -107,7 +117,17 @@
         "url_etiketi": "PubMed"
       }
     ],
-    "review_note": "REVIEW-AFTER-EXPERT"
+    "review_note": "REVIEW-AFTER-EXPERT",
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "ingiltere-anatomi-yasasi-1832",
@@ -151,7 +171,17 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/18828238/",
         "url_etiketi": "PubMed"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "osmanli-karantina-ve-tahaffuzhaneler-1838",
@@ -198,7 +228,17 @@
         "url_etiketi": "Search WorldCat"
       }
     ],
-    "review_note": "REVIEW-AFTER-EXPERT"
+    "review_note": "REVIEW-AFTER-EXPERT",
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "osmanli-ebelik-ve-frengi-denetimi",
@@ -244,7 +284,17 @@
         "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=Frenginin+Men+ve+Tahdidi",
         "url_etiketi": "Search TBMM Archive"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "anarcha-betsey-lucy-1845",
@@ -313,7 +363,17 @@
         "url": "https://www.imdb.com/find/?q=Remembering+Anarcha",
         "url_etiketi": "Search IMDb"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "itaatsizligin-tibbilesmesi-1851",
@@ -358,7 +418,17 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/34647230/",
         "url_etiketi": "PubMed"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "toptasi-bimarhanesi-1873",
@@ -404,7 +474,17 @@
         "url_etiketi": "PubMed"
       }
     ],
-    "review_note": "REVIEW-AFTER-EXPERT"
+    "review_note": "REVIEW-AFTER-EXPERT",
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892",
@@ -450,7 +530,17 @@
         "url": "https://doi.org/10.1098/rstl.1714.0010",
         "url_etiketi": "DOI (Royal Society 1714)"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "britanya-hindistani-veba-kamplari-1897",
@@ -502,7 +592,79 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/2056169/",
         "url_etiketi": "PubMed"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
+  },
+  {
+    "id": "walter-reed-sari-humma-onam-sozlesmeleri-1900",
+    "baslik": "The Walter Reed Yellow Fever Experiments and the First Written Consent Contracts",
+    "donem": "1900–1901",
+    "yil_siralama": 1900,
+    "cografya": "Havana and Marianao (Camp Lazear), Cuba",
+    "kapsam": "Global",
+    "eksenler": [
+      "Racism and Colonialism",
+      "Class Divide and Poverty"
+    ],
+    "ozet": "In 1900 the US Army Yellow Fever Commission (Walter Reed, James Carroll, Aristides Agramonte and Jesse W. Lazear) tested, on human volunteers in US-occupied Cuba, the hypothesis that yellow fever is transmitted by mosquitoes. The Commission drafted contracts remembered as the first written consent documents used systematically in research: the Spanish-language agreement with Antonio Benigno, dated 26 November 1900, set a minimum age, limited the Commission's liability and fixed the payment to the volunteer. Commission member Jesse Lazear died of yellow fever in September 1900. The experiments proved the route of transmission, but exposing people to a deadly disease for payment, and the voluntariness of immigrants under military occupation, remain ethically contested. In 1901, nurse Clara Maass died in the immunisation experiments that continued in Havana.",
+    "iktidar_faili_ve_mekanizma": "US military rule in Cuba after 1898; soldier volunteers within the army hierarchy; civilian immigrants in need of cash payment; risk transferred to the volunteer by contract while the Commission's liability was limited.",
+    "silinen_isimler": [
+      "Antonio Benigno and the other civilian volunteers who signed contracts; while the story centred on the Commission members, their names survived only in archival files",
+      "Clara Maass (1876–1901), the nurse who died in the 1901 immunisation experiments"
+    ],
+    "direnis_ve_karsi_bellek": "The consent contract was itself the product of a social process involving the American Public Health Association, the US and Spanish governments, the press, and civilian and military volunteers (Güereña-Burgueño, 2002). The contracts preserved in the archive make the volunteers' names visible beyond the heroic narrative.",
+    "bugunku_izi": "The written consent document as a basic tool of research ethics; the principle of voluntariness in the Nuremberg Code (1947); the debate on paid risk continuing today in the Phase 1 professional volunteers dossier.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "Calling it the \"first consent\" is debated: the contract is closer to an acceptance of risk and a limitation of liability than to informed consent in today's sense. How payment affected voluntariness is debated in the sources. That the Cuban physician Carlos J. Finlay proposed the mosquito hypothesis before the Commission keeps the question of credit open.",
+    "kaynaklar": [
+      {
+        "tur": "Primary Archive",
+        "referans": "Informed consent agreement between Antonio Benigno and Walter Reed, 26 November 1900. Philip S. Hench Walter Reed Yellow Fever Collection (MS-1), Claude Moore Health Sciences Library, University of Virginia; Box 70, Folder 3, 07003001 (English translation: 07004001)",
+        "kanit_notu": "Documents through the archival record that the agreement set an age limit, limited liability and payment terms.",
+        "url": "https://search.lib.virginia.edu/catalog/uva-lib:2513789",
+        "url_etiketi": "UVA Library Archive"
+      },
+      {
+        "tur": "Primary Archive · Period Report",
+        "referans": "Military Medicine 2001;166(Suppl. 1), 'Solving the Mystery of Yellow Fever: The 1900 US Army Yellow Fever Board' (DTIC ADA399177); 'Contract between Antonio Benigno and Yellow Fever Board, November 26, 1900', p. 37",
+        "kanit_notu": "Published texts of the contract and the Board's correspondence.",
+        "url": "https://apps.dtic.mil/sti/citations/ADA399177",
+        "url_etiketi": "DTIC (ADA399177)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "F. Güereña-Burgueño, 'The centennial of the Yellow Fever Commission and the use of informed consent in medical research', Salud Pública de México, 44(2), 2002, 140–144 (PMID: 12053781; DOI: 10.1590/s0036-36342002000200009)",
+        "kanit_notu": "Examines the first systematic use of consent in research and the social process behind it.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12053781/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "E. Chaves-Carballo, 'Clara Maass, yellow fever and human experimentation', Military Medicine, 178(5), 2013, 557–562 (DOI: 10.7205/MILMED-D-12-00430)",
+        "kanit_notu": "Discusses Clara Maass's death in the 1901 experiments and the ethics of human experimentation.",
+        "url": "https://doi.org/10.7205/MILMED-D-12-00430",
+        "url_etiketi": "DOI"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906",
@@ -549,7 +711,17 @@
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2356542/",
         "url_etiketi": "PubMed Central (PMC2356542)"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": "Colonial public health running mass drug campaigns in Africa without consent or clinical safety safeguards."
   },
   {
     "id": "osmanli-savas-esirleri-seydibesir-1914",
@@ -585,7 +757,17 @@
         "url": "https://doi.org/10.3366/edinburgh/9780748665785.001.0001",
         "url_etiketi": "DOI (Edinburgh UP)"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "erzurum-tifus-etigi-tartismasi-1915",
@@ -642,7 +824,17 @@
         "url": "https://doi.org/10.1071/ma14055",
         "url_etiketi": "DOI (2014)"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "dr-safiye-ali-direnis-1923",
@@ -700,7 +892,79 @@
         "kanit_notu": "Provides supplementary historical documentation on Dr. Zaruhi Kavalcıyan's medical practice."
       }
     ],
-    "review_note": "REVIEW-AFTER-EXPERT"
+    "review_note": "REVIEW-AFTER-EXPERT",
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
+  },
+  {
+    "id": "heybeliada-sanatoryumu-ve-verem-damgasi-1924",
+    "baslik": "Heybeliada Sanatorium: Tuberculosis, Stigma and Institutional Life",
+    "donem": "1924–2005",
+    "yil_siralama": 1924,
+    "cografya": "Heybeliada, Istanbul, Turkey",
+    "kapsam": "Turkey / Republic",
+    "eksenler": [
+      "Public Health Governance and Transparency",
+      "Class Divide and Poverty"
+    ],
+    "ozet": "Heybeliada Sanatorium, the first state sanatorium of the Republic of Turkey, opened on 15 August 1924 with 16 beds and a limited budget. Under the long tenures of chief physicians Dr. Tevfik İsmail Gökçe and Dr. Zülfü Sami Özgen it became the centre of a tuberculosis model based on open-air cure, nutrition and rest. The sanatorium set up a rehabilitation centre teaching patients able to work trades such as watch repair, photography, hosiery, saddlery and typing. It was also a site of clinical research in the early antibiotic era: in 1952 Gökçe published clinical experiments with isoniazid conducted at the sanatorium. Antibiotics ended the sanatorium era; the institution closed in the mid-2000s and its buildings are now the subject of conservation debates.",
+    "iktidar_faili_ve_mekanizma": "Separation of tuberculosis patients from society and internal discipline; the sanatorium as both a health and a supervisory institution (Yılmaz, 2014); the relationship between poor patients' access and state patronage.",
+    "silinen_isimler": [
+      "Tuberculosis patients, many of them young and poor, recorded only by patient number",
+      "The nurses, support staff and workshop instructors who kept the institution running"
+    ],
+    "direnis_ve_karsi_bellek": "Patients learning trades in rehabilitation workshops and returning to society; civil initiatives such as the Istanbul Tuberculosis Association (1927); writers treated there (e.g. Rıfat Ilgaz) bringing the experience of tuberculosis into literature.",
+    "bugunku_izi": "Tuberculosis persists in Turkey and worldwide; debates on isolation, compulsory treatment and stigma remain current. Museum and conservation proposals for the closed buildings (Avcı-Hoşanlı and Değirmencioğlu, 2024; Kaynak Altıngüzgün and Atik, 2024). Related dossiers: Leprosy Stigma and Türkan Saylan; Early Republican Malaria and Trachoma Campaigns.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "Sources give the closing year as either 2004 or 2005. How patients were informed and how their consent was obtained in the 1952 isoniazid experiments is unknown; the dossier flags this as an open archival question, not an accusation. Sources differ on when the chief physicians' tenures began.",
+    "kaynaklar": [
+      {
+        "tur": "Primary Archive · Period Report",
+        "referans": "T. Gökçe, '[Clinical experiments with isonicotinic acid hydrazide in the sanatorium of Heybeliada]', J Med Liban, 5(5), 1952, 406–410 (PMID: 13023340)",
+        "kanit_notu": "The chief physician's contemporaneous report of isoniazid experiments at the sanatorium.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/13023340/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Academic Thesis / Monograph",
+        "referans": "K. Yılmaz, Tarihsel Süreçte Sanatoryum: Heybeliada Devlet Sanatoryumu (PhD diss., Marmara University Institute of Social Sciences, 2014; YÖK Thesis No. 363042; advisor Prof. Dr. Tiğinçe Oktar)",
+        "kanit_notu": "Economic and social history, chief physicians' tenures and the rehabilitation centre.",
+        "url": "https://tez.yok.gov.tr/UlusalTezMerkezi/",
+        "url_etiketi": "YÖK Thesis Center"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "D. Avcı-Hoşanlı & C. Değirmencioğlu, \"From 'prototype' to 'model': Architectural and spatial development of Block A (1924–1945) of Istanbul's Heybeliada Sanatorium\", Frontiers of Architectural Research, 13(1), 2024, 1–20 (DOI: 10.1016/j.foar.2023.09.006)",
+        "kanit_notu": "Early spatial development of the institution using Gökçe's writings and archival drawings.",
+        "url": "https://doi.org/10.1016/j.foar.2023.09.006",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "H. G. Kaynak Altıngüzgün & M. Atik, 'Tarihi sağlık yapılarının peyzaj restorasyonu: Heybeliada Sanatoryumu örneği' [Landscape restoration of historical health buildings: Heybeliada Sanatorium], PEYZAJ, 6(2), 2024, 122–139 (DOI: 10.53784/peyzaj.1584796)",
+        "kanit_notu": "Present condition of the buildings and conservation proposals.",
+        "url": "https://doi.org/10.53784/peyzaj.1584796",
+        "url_etiketi": "DOI"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926",
@@ -745,7 +1009,17 @@
         "url": "https://doi.org/10.1016/j.jhg.2011.02.002",
         "url_etiketi": "DOI"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "kuresel-ojeni-ve-aktion-t4-1927",
@@ -792,7 +1066,17 @@
         "url": "https://search.worldcat.org/search?q=Paul+Weindling+Health+Race+and+German+Politics",
         "url_etiketi": "Search WorldCat"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": "State-sponsored eugenic selection escalating from coerced sterilization to institutional killing."
   },
   {
     "id": "erken-cumhuriyet-ojeni-tartismasi-1930",
@@ -842,7 +1126,17 @@
         "url": "https://dergipark.org.tr/tr/pub/iuhfm/article/264141",
         "url_etiketi": "DergiPark"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "lubeck-bcg-ve-elixir-sulfanilamide-1930",
@@ -932,7 +1226,17 @@
         "url": "https://search.worldcat.org/search?q=Volker+Roelcke+Informed+Consent+and+Social+Vulnerability+1931+German+Guidelines",
         "url_etiketi": "Search WorldCat"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": "Mass fatalities caused by absent pre-market and laboratory safety controls triggering binding drug-safety legislation."
   },
   {
     "id": "tuskegee-frengi-deneyi-1932",
@@ -978,7 +1282,17 @@
         "url": "https://www.imdb.com/find/?q=The+Deadly+Deception+NOVA+1993",
         "url_etiketi": "Search IMDb"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "universite-reformu-tip-bilimi-1933",
@@ -1029,7 +1343,17 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/35724542/",
         "url_etiketi": "PubMed"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "lobotomi-ve-vipeholm-engellilik-1935",
@@ -1076,7 +1400,17 @@
         "url": "https://www.nobelprize.org/prizes/medicine/1949/moniz/facts/",
         "url_etiketi": "Nobel Archive"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": "Institutionalized mental-health and disabled residents subjected to hazardous interventions and nutritional experiments without valid consent."
   },
   {
     "id": "ravensbruck-ve-birim-731",
@@ -1123,7 +1457,17 @@
         "url": "https://search.worldcat.org/search?q=Sheldon+Harris+Factories+of+Death",
         "url_etiketi": "Search WorldCat"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": "Wartime medical regimes conducting lethal human experiments on prisoners for military and ideological ends."
   },
   {
     "id": "kanada-yerli-yatili-okul-beslenme-deneyleri-1942",
@@ -1168,7 +1512,17 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/30967370/",
         "url_etiketi": "PubMed"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "insan-radyasyon-deneyleri-achre-1945",
@@ -1216,7 +1570,17 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/8922454/",
         "url_etiketi": "PubMed"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "guatemala-frengi-deneyleri-1946",
@@ -1261,7 +1625,17 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/27285251/",
         "url_etiketi": "PubMed"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "henrietta-lacks-hela-1951",
@@ -1321,7 +1695,17 @@
         "url": "https://apnews.com/article/henrietta-lacks-lawsuit-novartis-cells-medicine-89fa08519ee04a2ef68fa296c31c55b9",
         "url_etiketi": "AP News (Feb 2026)"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "holmesburg-hapishanesi-deneyleri-1951",
@@ -1367,7 +1751,17 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/9418095/",
         "url_etiketi": "PubMed"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "des-ve-dalkon-shield-kadin-sagligi-1953",
@@ -1380,7 +1774,7 @@
       "Patriarchy and the Female Body",
       "R&D, Intellectual Property and Global Access"
     ],
-    "ozet": "[DES · 1953–1971]: Synthetic estrogen DES (diethylstilbestrol) continued to be prescribed to millions of pregnant women for 18 years even after Dieckmann et al. (1953) showed it failed to prevent miscarriages; in 1971, Herbst et al. linked prenatal DES exposure to rare clear-cell vaginal adenocarcinoma in 'DES daughters.' [Dalkon Shield · 1970–1976]: Over the same era, Tatum et al. (1975) demonstrated in JAMA how the Dalkon Shield IUD's sheathed multifilament tail could wick vaginal bacteria upward via capillary action, while the CDC's 1983 epidemiological assessment documented an approximately fivefold higher risk of pelvic inflammatory disease compared with other IUDs.",
+    "ozet": "Two distinct reproductive health products illustrate a shared mechanism in which clinical efficacy, regulatory oversight, and risk disclosure to women failed. [DES · 1953–1971]: Synthetic estrogen DES (diethylstilbestrol) continued to be prescribed to millions of pregnant women for 18 years even after Dieckmann et al. (1953) showed it failed to prevent miscarriages; in 1971, Herbst et al. linked prenatal DES exposure to rare clear-cell vaginal adenocarcinoma in 'DES daughters.' [Dalkon Shield · 1970–1976]: Over the same era, Tatum et al. (1975) demonstrated in JAMA how the Dalkon Shield IUD's sheathed multifilament tail could wick vaginal bacteria upward via capillary action, while the CDC's 1983 epidemiological assessment documented an approximately fivefold higher risk of pelvic inflammatory disease compared with other IUDs.",
     "iktidar_faili_ve_mekanizma": "Absence of premarket safety regulation for medical devices, aggressive marketing overriding null clinical trial evidence, and lax oversight of women's reproductive products.",
     "silinen_isimler": [
       "Mothers and 'DES daughters' facing intergenerational cancer and reproductive risks",
@@ -1426,7 +1820,17 @@
         "url": "https://www.govinfo.gov/content/pkg/STATUTE-90/pdf/STATUTE-90-Pg539.pdf",
         "url_etiketi": "U.S. GovInfo PDF (PL 94-295)"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": "Widespread marketing of reproductive drugs and devices without sound clinical safety proof and delayed risk disclosure."
   },
   {
     "id": "porto-riko-enovid-denemeleri-1956",
@@ -1479,7 +1883,17 @@
         "url": "https://search.worldcat.org/search?q=Lara+Marks+Sexual+Chemistry",
         "url_etiketi": "Search WorldCat"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "willowbrook-ve-beecher-ifsasi-1956",
@@ -1528,7 +1942,17 @@
         "url": "https://search.worldcat.org/search?q=Rothman+The+Willowbrook+Wars",
         "url_etiketi": "Search WorldCat"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "talidomid-ve-frances-kelsey-1957",
@@ -1572,7 +1996,17 @@
         "url": "https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg780.pdf",
         "url_etiketi": "U.S. GovInfo PDF (PL 87-781)"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "sovyet-cezalandirici-psikiyatrisi-1960",
@@ -1638,7 +2072,17 @@
         "url": "https://www.wpanet.org/recent-news",
         "url_etiketi": "WPA Newsroom"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "nusret-fisek-sagligin-sosyallestirilmesi-1961",
@@ -1696,7 +2140,17 @@
         "url": "https://doi.org/10.20515/otd.1382023",
         "url_etiketi": "DOI (DergiPark)"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "jewish-chronic-disease-hospital-kanser-deneyi-1963",
@@ -1740,7 +2194,17 @@
         "url": "https://search.worldcat.org/search?q=Jay+Katz+Experimentation+with+Human+Beings+1972",
         "url_etiketi": "Search WorldCat"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "interseks-cerrahileri-ve-david-reimer-1967",
@@ -1791,7 +2255,93 @@
         "url": "https://legislation.mt/eli/cap/540/eng",
         "url_etiketi": "Malta Legislation (Cap. 540)"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": null
+  },
+  {
+    "id": "birlesik-krallik-kontamine-kan-skandali-1970",
+    "baslik": "The UK Infected Blood Scandal and the Pupils of Treloar's",
+    "donem": "1970–2024",
+    "yil_siralama": 1970,
+    "cografya": "United Kingdom; Lord Mayor Treloar College, Alton (Hampshire)",
+    "kapsam": "Global",
+    "eksenler": [
+      "Public Health Governance and Transparency",
+      "Disability and Eugenics"
+    ],
+    "ozet": "From the 1970s to the early 1990s, more than 30,000 people treated with blood and blood products in the UK were infected with HIV or hepatitis. The final report of the Infected Blood Inquiry, chaired by Sir Brian Langstaff and published on 20 May 2024, found that more than 3,000 deaths are attributable to infected blood, blood products and tissue, that the disaster could largely have been avoided, and that patients were knowingly exposed to unacceptable risks. It found that pupils with haemophilia at Lord Mayor Treloar College were regarded as \"objects for research\" rather than children and were given multiple, riskier products; of the 122 pupils with haemophilia at the school between 1970 and 1987, about 30 were alive in 2024. The Prime Minister called it \"a day of shame for the British state\" and apologised; the Victims and Prisoners Act 2024 created the Infected Blood Compensation Authority.",
+    "iktidar_faili_ve_mekanizma": "Patient safety placed behind institutional interests and supply decisions; risks not disclosed to patients and families; false public reassurance and destroyed documents (Inquiry findings); disabled children at a boarding school made objects of research decisions.",
+    "silinen_isimler": [
+      "The 122 pupils with haemophilia at Treloar's, remembered on the memorial as \"infected as children, victims of unethical research\"",
+      "Transfusion recipients who died without learning they had received infected blood, or who remain undiagnosed"
+    ],
+    "direnis_ve_karsi_bellek": "Decades of campaigning by people with haemophilia and their families (e.g. Tainted Blood) and the public inquiry announced in 2017; testimony from former Treloar's pupils; the memorial unveiled at Treloar's on 26 September 2026.",
+    "bugunku_izi": "The Infected Blood Compensation Scheme and IBCA; the government response of 17 December 2024 and the full response to the Inquiry's 12 recommendations (CP 1318); the Inquiry's call to build its clinical lessons into every doctor's training.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "Numbers of infected people and deaths are estimates and continue to rise after the report; some people remain undiagnosed. Historical appraisals differ on the benefit–risk balance of haemophilia treatment at the time (e.g. Ludlam, 2026); the dossier relies on the Inquiry's findings and notes this debate. Clinicians who worked at Treloar's are not named (living persons and institutional language).",
+    "kaynaklar": [
+      {
+        "tur": "Official Commission Report",
+        "referans": "Infected Blood Inquiry, The Report, HC 569, 20 May 2024 (7 vols; Open Government Licence v3.0)",
+        "kanit_notu": "Contains the infection and death estimates, the Treloar's findings and the recommendations.",
+        "url": "https://www.gov.uk/government/publications/infected-blood-inquiry-reports",
+        "url_etiketi": "GOV.UK (HC 569)"
+      },
+      {
+        "tur": "Primary Institutional Record",
+        "referans": "UK Prime Minister's Commons Statement on the Infected Blood Inquiry (20 May 2024, gov.uk)",
+        "kanit_notu": "Records the state's apology.",
+        "url": "https://www.gov.uk/government/speeches/pm-statement-on-the-infected-blood-inquiry-20-may-2024",
+        "url_etiketi": "GOV.UK Speech"
+      },
+      {
+        "tur": "Primary Institutional Record",
+        "referans": "Government Response to the Infected Blood Inquiry, 17 December 2024; Full Government Response, CP 1318 (gov.uk)",
+        "kanit_notu": "Government response to the recommendations and the compensation scheme.",
+        "url": "https://www.gov.uk/government/publications/full-government-response-to-the-infected-blood-inquirys-may-2024-report",
+        "url_etiketi": "GOV.UK (CP 1318)"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "Victims and Prisoners Act 2024, Part 3, s. 48 (Infected Blood Compensation Authority); Royal Assent 24 May 2024",
+        "kanit_notu": "Legal basis of the compensation authority.",
+        "url": "https://www.legislation.gov.uk/ukpga/2024/21/section/48",
+        "url_etiketi": "UK Legislation (2024 c. 21)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "R. Gorman, 'The Value of Public Inquiries, Ethical Accountability, and Patient Voices: Reflections on the Infected Blood Inquiry', Haemophilia, 32(3), 2026, 593–599 (DOI: 10.1111/hae.70296)",
+        "kanit_notu": "Assessment of the Inquiry in terms of ethical accountability.",
+        "url": "https://doi.org/10.1111/hae.70296",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "C. A. Ludlam, 'UK Infected Blood Inquiry — An Historical Appraisal', Haemophilia, 32(4), 2026, 897–904 (DOI: 10.1111/hae.70307)",
+        "kanit_notu": "A differing historical view of clinical decisions at the time; cited in the uncertainty section.",
+        "url": "https://doi.org/10.1111/hae.70307",
+        "url_etiketi": "DOI"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973",
@@ -1843,7 +2393,17 @@
         "referans": "Elena R. Gutiérrez, Fertile Matters: The Politics of Mexican-Origin Women's Reproduction (Austin: University of Texas Press, 2008)",
         "kanit_notu": "Documents non-consensual tubal ligations of Mexican-origin women at Los Angeles County–USC Medical Center and Madrigal v. Quilligan."
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": "Permanent sterilizations performed on Indigenous and migrant women under language barriers, poverty, and population-quota pressure without valid consent."
   },
   {
     "id": "cuzzam-damgalamasi-ve-turkan-saylan-1976",
@@ -1895,37 +2455,40 @@
         "url_etiketi": "PubMed"
       }
     ],
-    "kanit_alt_notu": "Peer-Reviewed Studies (1988 Lepr Rev) · Institutional Hospital Registers Awaiting Digitization"
+    "kanit_alt_notu": "Peer-Reviewed Studies (1988 Lepr Rev) · Institutional Hospital Registers Awaiting Digitization",
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
-    "id": "turkiye-maden-asbest-ve-cevre-sagligi-1986",
-    "baslik": "Mining Health, Asbestos, Chernobyl Secrecy & Environmental Research Freedom in Turkey",
-    "donem": "1986–2014",
-    "yil_siralama": 1986,
-    "cografya": "Zonguldak, Black Sea Coast, Dilovası (Kocaeli) & Soma (Manisa), Turkey",
+    "id": "asbest-mezotelyoma-ve-dilovasi-1978",
+    "baslik": "Asbestos, Mesothelioma and Dilovası: Physicians' Warnings and the Public's Right to Know",
+    "donem": "1978–2014",
+    "yil_siralama": 1978,
+    "cografya": "Cappadocia (Karain, Ürgüp), rural Central Anatolia and Dilovası (Kocaeli), Turkey",
     "kapsam": "Turkey / Republic",
     "eksenler": [
       "Class Divide and Poverty",
       "Public Health Governance and Transparency"
     ],
-    "ozet": "In modern Turkey, workplace and environmental health has repeatedly collided with disclosure and safety challenges: public-health and Turkish Medical Association (TTB) critiques of delayed and incomplete sharing of Black Sea radiation measurements after the 1986 Chernobyl disaster, rural Anatolian environmental asbestos exposure causing malignant mesothelioma, subcontracted Zonguldak coal-mine pneumoconiosis, and the May 13, 2014 Soma mine disaster killing 301 miners, where occupational safety inspection failures were documented in the 2015 TBMM Parliamentary Inquiry Commission and 2014 TTB reports. Meanwhile, when public-health professor Dr. Onur Hamzaoğlu published findings of heavy-metal contamination in infant meconium and breast milk in industrial Dilovası in 2011, administrative and judicial proceedings triggered nationwide defense of scientific transparency; Hamzaoğlu subsequently received the Turkish Bioethics Association Research Ethics Award and won a defamation lawsuit against a local official who had called him a 'charlatan.'",
-    "iktidar_faili_ve_mekanizma": "Subcontracted mining production pressure undermining safety enforcement (as documented in the 2015 TBMM and 2014 TTB reports), critiques of delayed and incomplete public disclosure of environmental radiation and pollution data, and administrative or legal retaliation against researchers publishing industrial health hazards.",
+    "ozet": "This dossier follows physicians who documented environmental cancer risk and the struggle to bring that knowledge to the public. In 1978 Dr. Y. İzzettin Barış and colleagues reported that in Karain (Ürgüp), a village of 575 people, 11 residents died of pleural mesothelioma in 1975–76, with 25 cases in the preceding five years; later studies linked the Cappadocian cases to the fibrous mineral erionite. In Eskişehir, Metintaş and colleagues documented that asbestos-containing \"white soil\" used in village homes caused a high mesothelioma risk in rural Anatolia; Turkey banned asbestos completely from 31 December 2010. In Dilovası, a parliamentary inquiry commission set up in 2006 examined the health effects of industrial waste. In January 2011, Prof. Dr. Onur Hamzaoğlu, head of public health at Kocaeli University, and his team made public that they had found heavy metals in mothers' colostrum and newborns' meconium. Following complaints by local officials, a criminal complaint was filed against him for \"inciting public fear and panic\", and the university ethics board issued a warning; the Turkish Bioethics Association gave him its Research Ethics Award.",
+    "iktidar_faili_ve_mekanizma": "Industrial investment and local development placed ahead of environmental health data; a criminal complaint and a university ethics-board warning for \"ethical carelessness\" against the physician who disclosed the findings; rural poverty keeping asbestos-containing soil in use in village homes, with exposure beginning at birth.",
     "silinen_isimler": [
-      "301 miners killed in the May 13, 2014 Soma coal-mine disaster and subcontracted workers developing fatal pneumoconiosis",
-      "Anatolian villagers exposed to natural environmental asbestos alongside families and mothers bearing industrial pollution burdens in Dilovası"
+      "Villagers in Karain, Tuzköy and Anatolian villages using \"white soil\" who died of mesothelioma and appear in records mostly as statistics",
+      "The mothers and newborns who took part in the Dilovası study; their names are confidential under research ethics"
     ],
-    "direnis_ve_karsi_bellek": "The Turkish Medical Association (TTB), pulmonologists and public-health researchers (Metintaş et al., Hamzaoğlu), and miners' unions producing independent exposure studies, winning Turkey's full asbestos ban (in force from 31 December 2010) and the 2013 regulation on asbestos work, launching the National Mesothelioma Control Plan, and defending scientific freedom.",
-    "bugunku_izi": "The 2013 Occupational Asbestos Safety Regulation and the recognition that unrestricted publication of independent environmental and occupational health findings is essential to the right to health.",
+    "direnis_ve_karsi_bellek": "Village soil sampling and chest X-ray surveys by chest physicians and public-health specialists; the Turkey National Mesothelioma Surveillance and Environmental Asbestos Exposure Control Program (TUNMES), run by the Turkish Mesothelioma Working Group and the Turkish Public Health Institute, and the Turkey Asbestos Control Strategic Plan (2012); the Turkish Medical Association's Dilovası Report (2011) calling for the area to be declared a pilot zone; colleagues' solidarity with Hamzaoğlu and the Turkish Bioethics Association's Research Ethics Award.",
+    "bugunku_izi": "The 2013 Regulation on Health and Safety Measures in Work with Asbestos; TUNMES data recorded 5,617 confirmed mesothelioma cases in 2008–2012, ongoing exposure in 379 villages and 158,068 people living in high-risk areas (Metintaş et al., 2017); asbestos risk in post-earthquake debris removal and urban redevelopment (see the 2010–2013 milestone on the Resistance page); recognition that sharing public-health findings with the public is part of the right to health.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Long-term Black Sea cancer attribution after Chernobyl involves multifactorial epidemiology, whereas delayed and incomplete early radiation disclosure, Soma mine audit violations, asbestos mesothelioma mortality, and Dilovası proceedings are extensively documented.",
+    "belirsizlik_ve_sinir": "The Dilovası heavy-metal findings come from a small preliminary report (Hamzaoğlu et al., 2014) and the cause-of-death study is descriptive (2011); neither establishes causation for individual cancer cases. The dossier documents not the certainty of the findings but the administrative and legal reaction to the physician who disclosed them, and the public's right to know. The link between asbestos or erionite and mesothelioma is well established in international peer-reviewed literature; national incidence estimates vary by method. Litigation over the word \"charlatan\" has produced different outcomes at different stages; the dossier mentions it without stating an outcome.",
     "kaynaklar": [
-      {
-        "tur": "Official Commission Report",
-        "referans": "TBMM Soma Mine Disaster Parliamentary Inquiry Commission Report (submitted January 2015)",
-        "kanit_notu": "Verifies official parliamentary inquiry findings on occupational safety failures and the 301 Soma mine fatalities.",
-        "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=Soma+Maden+Kazas%C4%B1",
-        "url_etiketi": "Search TBMM Archive"
-      },
       {
         "tur": "Legislation / Transcript",
         "referans": "Regulation on Restrictions on the Production, Placing on the Market and Use of Certain Dangerous Substances, Preparations and Articles (Official Gazette 26.12.2008/27092, duplicate issue; amended 29.08.2010/27687: full asbestos ban from 31 December 2010)",
@@ -1941,6 +2504,27 @@
         "url_etiketi": "Official Gazette (2013/28539)"
       },
       {
+        "tur": "Official Commission Report",
+        "referans": "TBMM Parliamentary Inquiry Commission Report on the Environmental and Human Health Effects of Industrial Waste in Dilovası, Gebze, Kocaeli (22nd Term; Refs. 10/254 and 10/258; 2006)",
+        "kanit_notu": "Contains Parliament's official findings and recommendations on the health effects of industrial pollution in Dilovası.",
+        "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=Dilovas%C4%B1+Ara%C5%9Ft%C4%B1rma+Komisyonu",
+        "url_etiketi": "Search TBMM Archive"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Y. I. Barış, A. A. Şahin, M. Özesmi, İ. Kerse, E. Özen, B. Kolaçan, M. Altınörs & A. Göktepeli, 'An outbreak of pleural mesothelioma and chronic fibrosing pleurisy in the village of Karain/Ürgüp in Anatolia', Thorax, 33(2), 1978, 181–192 (PMID: 663877; DOI: 10.1136/thx.33.2.181)",
+        "kanit_notu": "Clinical-epidemiological report of 11 mesothelioma deaths in Karain in 1975–76 and 25 cases in the preceding five years.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/663877/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Selma Metintaş, H. F. Batırel, H. Bayram, Ü. Yılmaz, M. Karadağ, G. Ak & M. Metintaş, 'Turkey National Mesothelioma Surveillance and Environmental Asbestos Exposure Control Program', Int J Environ Res Public Health, 14(11), 2017, 1293 (PMID: 29068368; DOI: 10.3390/ijerph14111293)",
+        "kanit_notu": "Documents the TUNMES programme, the 2008–2012 cases and the villages with ongoing exposure.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29068368/",
+        "url_etiketi": "PubMed"
+      },
+      {
         "tur": "Peer-Reviewed Article",
         "referans": "Selma Metintaş, Güntülü Ak & Muzaffer Metintaş, 'Potential years of life and productivity loss due to malignant mesothelioma in Turkey', Arch Environ Occup Health, 75(8), 2020, 464–470 (PMID: 32282287)",
         "kanit_notu": "Quantifies national mortality and years-of-life lost from environmental and occupational asbestos in Turkey (PMID: 32282287).",
@@ -1948,13 +2532,44 @@
         "url_etiketi": "PubMed"
       },
       {
+        "tur": "Peer-Reviewed Article",
+        "referans": "O. Hamzaoğlu, N. Etiler, C. İ. Yavuz & Ç. Çağlayan, 'The causes of deaths in an industry-dense area: example of Dilovası (Kocaeli)', Turk J Med Sci, 41(3), 2011, 369–375 (DOI: 10.3906/sag-1007-943)",
+        "kanit_notu": "Descriptive analysis of the 2004 causes of death in Dilovası and the share of cancer deaths.",
+        "url": "https://doi.org/10.3906/sag-1007-943",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "O. Hamzaoğlu, M. Yavuz, G. Türker & H. Savlı, 'Air pollution and heavy metal concentration in colostrum and meconium in two different districts of an industrial city: a preliminary report', International Medical Journal, 21(1), 2014, 77–82",
+        "kanit_notu": "Peer-reviewed preliminary report of the heavy-metal findings in colostrum and meconium.",
+        "url": "https://search.worldcat.org/search?q=Hamzaoglu+Air+pollution+heavy+metal+colostrum+meconium",
+        "url_etiketi": "Search WorldCat"
+      },
+      {
         "tur": "Professional Association Report",
-        "referans": "Turkish Medical Association (TTB), Soma Mine Disaster Report (2014) & Dilovası Environmental Health / Academic Freedom Statements",
-        "kanit_notu": "Documents independent physician investigations into Soma safety lapses and public-health defense of the Dilovası studies.",
+        "referans": "Turkish Medical Association (TTB), Dilovası Report (2011)",
+        "kanit_notu": "Documents the public-health effects of industrialisation, migration and urbanisation in Dilovası and the call to declare it a pilot zone.",
         "url": "https://www.ttb.org.tr/",
-        "url_etiketi": "TTB Reports"
+        "url_etiketi": "TTB"
+      },
+      {
+        "tur": "Press Record / Testimony",
+        "referans": "bianet news archive (\"Hamzaoğlu'na Araştırma Etiği Ödülü\"; \"Prof. Hamzaoğlu'nun Davasında Karar Çıkmadı\") and memurlar.net (31.05.2011)",
+        "kanit_notu": "Reports the criminal complaint, the ethics-board warning, the administrative case and the award.",
+        "url": "https://bianet.org/haber/hamzaoglu-na-arastirma-etigi-odulu-141596",
+        "url_etiketi": "bianet"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "hiv-aids-act-up-ve-hasta-devrimi-1987",
@@ -1999,7 +2614,85 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/7861016/",
         "url_etiketi": "PubMed"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
+  },
+  {
+    "id": "alder-hey-organ-saklama-ve-insan-dokusu-yasasi-1988",
+    "baslik": "Alder Hey and Bristol: Organ Retention without Consent and the Human Tissue Act 2004",
+    "donem": "1988–2006",
+    "yil_siralama": 1988,
+    "cografya": "Liverpool and Bristol, England",
+    "kapsam": "Global",
+    "eksenler": [
+      "Public Health Governance and Transparency"
+    ],
+    "ozet": "Evidence given to the Bristol Royal Infirmary inquiry in 1999 revealed that hearts of children who died in NHS hospitals had been retained without asking their families. The Royal Liverpool Children's Inquiry, set up in December 1999, published its report (the Redfern Report) on 30 January 2001, documenting that organs and tissue had been removed, retained and disposed of after post-mortems at Alder Hey Children's Hospital without parental consent. As the Health Secretary told the House of Commons that day, the report recorded over 2,000 children's hearts as well as over 1,500 stillbirths or foetuses. According to the statement in the House of Lords, the number of organs retained rose dramatically after a pathologist was appointed by the hospital and the University of Liverpool in 1988. The scandal led to the Human Tissue Act 2004, in force from 1 September 2006, which made appropriate consent a legal requirement and created the Human Tissue Authority.",
+    "iktidar_faili_ve_mekanizma": "A culture of presumed consent built on the assumption that doctors could decide on families' behalf; grieving families left uninformed; failed oversight by the hospital, the university and the coroner system.",
+    "silinen_isimler": [
+      "Children whose organs were retained without asking their families; the families fought for years for an apology and the return of the organs",
+      "Stillbirths and foetuses recorded in institutional collections only by container number"
+    ],
+    "direnis_ve_karsi_bellek": "Families organising to campaign for a public inquiry, an apology and the return of organs (e.g. PITY II); the Retained Organs Commission overseeing returns; legal reform built on families' demands.",
+    "bugunku_izi": "The Human Tissue Act 2004 made appropriate consent a legal requirement and made regulated activities without consent an offence; the Human Tissue Authority licenses such activities. An international precedent for consent debates on biobanks, post-mortem material and residual tissue. Related dossiers: the Anatomy Act 1832, Henrietta Lacks / HeLa.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "Some of the Redfern Report's findings and their press coverage were later criticised as blurring the distinction between retention without consent and established practices for medical education and research (Dewar and Boddington, 2004). National counts of retained organs are estimates that vary with census methods and definitions. The pathologist and managers named in the report are not named on the site; institutional, mechanism-focused language is used.",
+    "kaynaklar": [
+      {
+        "tur": "Official Commission Report",
+        "referans": "M. Redfern & J. Keeling, The Royal Liverpool Children's Inquiry Report (The Stationery Office, 30 January 2001; gov.uk)",
+        "kanit_notu": "Official inquiry findings on removal, retention and disposal of organs without consent at Alder Hey.",
+        "url": "https://www.gov.uk/government/publications/the-royal-liverpool-childrens-inquiry-report",
+        "url_etiketi": "GOV.UK (Redfern Report)"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "HC Deb 30 January 2001, vol 362, cc175–192 & HL Deb 30 January 2001, vol 621, cc571–587 (Hansard)",
+        "kanit_notu": "Records the report's figures and the government response in Parliament.",
+        "url": "https://hansard.parliament.uk/commons/2001-01-30/debates/b734e5e1-3e38-49f1-825f-51fb9a3a86b3/RoyalLiverpoolChildrensInquiry",
+        "url_etiketi": "UK Parliament (Hansard)"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "Human Tissue Act 2004 (c. 30), Royal Assent 15 November 2004; Commencement No. 5 Order 2006 (SI 2006/1997), in force 1 September 2006 (legislation.gov.uk)",
+        "kanit_notu": "Documents the appropriate-consent requirement, the offence and the commencement date.",
+        "url": "https://www.legislation.gov.uk/ukpga/2004/30",
+        "url_etiketi": "UK Legislation (2004 c. 30)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "S. Dewar & P. Boddington, 'Returning to the Alder Hey report and its reporting: addressing confusions and improving inquiries', Journal of Medical Ethics, 30(5), 2004, 463–469 (PMID: 15467079; DOI: 10.1136/jme.2002.002774)",
+        "kanit_notu": "A critical re-reading of the report and its coverage.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15467079/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "V. English, 'Presumed consent for transplantation: a dead issue after Alder Hey?', Journal of Medical Ethics, 29(3), 2003, 147–152 (PMID: 12796433; DOI: 10.1136/jme.29.3.147)",
+        "kanit_notu": "Examines the scandal's effect on consent policy debates.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12796433/",
+        "url_etiketi": "PubMed"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "havasupai-kabilesi-genetik-onam-davasi-1990",
@@ -2043,7 +2736,93 @@
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5310710/",
         "url_etiketi": "PubMed Central (PMC5310710)"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
+  },
+  {
+    "id": "bekaret-muayeneleri-ve-tck-287-1994",
+    "baslik": "Virginity Examinations, Forensic Medicine and Article 287 of the Turkish Penal Code",
+    "donem": "1994–2004",
+    "yil_siralama": 1994,
+    "cografya": "Turkey",
+    "kapsam": "Turkey / Republic",
+    "eksenler": [
+      "Patriarchy and the Female Body",
+      "Prisoners of War and State Violence"
+    ],
+    "ozet": "In 1990s Turkey, women and girls were sent for virginity examinations both in forensic proceedings linked to sexual assault allegations and for social reasons. A 1994 Human Rights Watch report documented examinations in custody and in state institutions, and state participation in family-initiated examinations. In a 1998 survey of 118 physicians by Physicians for Human Rights and Turkish forensic specialists (JAMA, 1999), respondents reported 5,901 examinations in the previous 12 months, 1,856 of them for social reasons. Although 68% considered examinations inappropriate without an assault allegation, 45% had conducted them for social reasons; 93% considered them psychologically traumatic. The Turkish Medical Association had described such examinations as gender-based violence. Article 287 of the Turkish Penal Code (Law No. 5237, adopted in 2004) made it an offence to send a person for, or to perform, a genital examination without an order from a competent judge or prosecutor.",
+    "iktidar_faili_ve_mekanizma": "Control of female sexuality by families, schools, dormitories and the police; forensic physicians turned into instruments of that control; disregard for the will of the person examined (58% of surveyed physicians reported that at least half of patients were examined against their will).",
+    "silinen_isimler": [
+      "Women and girls sent for examination in custody, dormitories, schools or under family pressure, whose names appear in no record",
+      "Students of vocational health schools faced in 2001 with a rule reinstating virginity examinations"
+    ],
+    "direnis_ve_karsi_bellek": "The Turkish Medical Association defining the examinations as gender-based violence; Turkish forensic specialists' joint research documenting the practice; Human Rights Watch's 2001 letter to the Prime Minister against a rule reinstating virginity examinations for students of vocational health schools.",
+    "bugunku_izi": "Article 287 of the Turkish Penal Code; the 2018 joint statement of WHO, OHCHR and UN Women (no scientific basis, documented in at least 20 countries; a call for elimination). Related dossier: Obstetric Violence and Maternal Mortality Inequity.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "Article 287 does not expressly require the woman's own consent; a judge's or prosecutor's order can stand in for it. The CEDAW Committee recommended in 2010 that consent be a prerequisite and repeated its concern about virginity testing in 2016. No current national data exist on the practice; the JAMA survey reflects 1998 and voluntary respondents.",
+    "kaynaklar": [
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "M. W. Frank, H. M. Bauer, N. Arıcan, Ş. K. Fincancı & V. Iacopino, 'Virginity examinations in Turkey: role of forensic physicians in controlling female sexuality', JAMA, 282(5), 1999, 485–490 (PMID: 10442667; DOI: 10.1001/jama.282.5.485)",
+        "kanit_notu": "Survey findings on forensic physicians' examination numbers, reasons and attitudes.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10442667/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "S. Ş. Pelin, 'The question of virginity testing in Turkey', Bioethics, 13(3–4), 1999, 256–261 (PMID: 11657236; DOI: 10.1111/1467-8519.00154)",
+        "kanit_notu": "A bioethical analysis of the practice.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11657236/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Human Rights Report / Testimony",
+        "referans": "Human Rights Watch, 'A Matter of Power: State Control of Women's Virginity in Turkey' (June 1994, Vol. 6, No. 7) & HRW letter to the Prime Minister (24 July 2001)",
+        "kanit_notu": "Documents examinations in custody and state institutions and the objection to the 2001 rule.",
+        "url": "https://www.hrw.org/reports/1994/turkey/",
+        "url_etiketi": "HRW (1994 Report)"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "Turkish Penal Code (Law No. 5237), Article 287 (Official Gazette 12.10.2004, No. 25611)",
+        "kanit_notu": "Criminalises genital examination without a judge's or prosecutor's order.",
+        "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5237&MevzuatTur=1&MevzuatTertip=5",
+        "url_etiketi": "Official Statute"
+      },
+      {
+        "tur": "Primary Institutional Report",
+        "referans": "CEDAW Committee Concluding Observations, CEDAW/C/TUR/CO/6 (2010) and CEDAW/C/TUR/CO/7 (2016)",
+        "kanit_notu": "Recommendation that consent be a prerequisite; concern about virginity testing.",
+        "url": "https://digitallibrary.un.org/record/840825",
+        "url_etiketi": "UN Digital Library (CEDAW CO/7)"
+      },
+      {
+        "tur": "Primary Institutional Report",
+        "referans": "WHO, OHCHR, UN Women, 'Eliminating virginity testing: an interagency statement', WHO/RHR/18.15, 2018 (CC BY-NC-SA 3.0 IGO)",
+        "kanit_notu": "States that the practice has no scientific basis and must end.",
+        "url": "https://iris.who.int/handle/10665/275442",
+        "url_etiketi": "WHO IRIS (WHO/RHR/18.15)"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "silikozis-ve-kot-taslama-iscileri-2005",
@@ -2096,7 +2875,17 @@
         "url": "https://doi.org/10.3998/mpub.124394",
         "url_etiketi": "DOI"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014",
@@ -2150,7 +2939,17 @@
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776/",
         "url_etiketi": "PubMed Central (PMC3807776)"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "ilac-dozlari-genetik-ve-klinik-formuller",
@@ -2211,7 +3010,17 @@
         "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/diversity-action-plans-improve-enrollment-participants-underrepresented-populations-clinical-studies",
         "url_etiketi": "U.S. FDA Draft Guidance"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "bugunun-karanlik-odalari-veri-onyargisi",
@@ -2271,7 +3080,17 @@
         "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/pulse-oximeters-medical-purposes-non-clinical-and-clinical-performance-testing-labeling-and",
         "url_etiketi": "U.S. FDA Draft Guidance (2025)"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "faz-1-profesyonel-gonulluler-ve-etik-ihraci",
@@ -2333,7 +3152,17 @@
         "url": "https://extranet.who.int/ssa/LeftMenu/Index.aspx",
         "url_etiketi": "WHO SSA"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "10-90-acigi-ve-asi-adaletsizligi",
@@ -2392,7 +3221,17 @@
         "url": "https://dndi.org/about/annual-reports/",
         "url_etiketi": "DNDi Annual Reports"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "nadir-hastaliklar-yetim-ilac-paradoksu",
@@ -2454,6 +3293,16 @@
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2648",
         "url_etiketi": "EUR-Lex (2026/2648)"
       }
-    ]
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
   }
 ]

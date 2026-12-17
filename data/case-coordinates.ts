@@ -539,32 +539,94 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
     },
     regionHighlight: true,
   },
-  "turkiye-maden-asbest-ve-cevre-sagligi-1986": {
-    lat: 39.19,
-    lng: 27.61,
+  "asbest-mezotelyoma-ve-dilovasi-1978": {
+    lat: 38.58,
+    lng: 34.97,
     site: {
-      tr: "Soma Maden Havzası, Manisa",
-      en: "Soma Coal Mining Basin, Manisa",
+      tr: "Karain (Ürgüp) · Kapadokya Erionit/Mezotelyoma Sahası",
+      en: "Karain (Ürgüp) · Cappadocia Erionite/Mesothelioma Field",
     },
     regionHighlight: true,
     secondary: [
       {
-        lat: 41.45,
-        lng: 31.79,
-        site: {
-          tr: "Zonguldak Taşkömürü Havzası & Karadeniz Kıyısı",
-          en: "Zonguldak Coal Basin & Black Sea Coast",
-        },
-      },
-      {
         lat: 40.79,
         lng: 29.53,
         site: {
-          tr: "Dilovası (Kocaeli) & Eskişehir Kırsal Asbest Sahaları",
-          en: "Dilovası (Kocaeli) & Anatolian Asbestos Studies",
+          tr: "Dilovası (Kocaeli) Çevre Sağlığı Araştırma Sahası",
+          en: "Dilovası (Kocaeli) Environmental Health Study Area",
+        },
+      },
+      {
+        lat: 39.77,
+        lng: 30.52,
+        site: {
+          tr: "Eskişehir & Orta Anadolu 'Ak Toprak' Köyleri",
+          en: "Eskişehir & Central Anatolian 'White Soil' Villages",
         },
       },
     ],
+  },
+  "walter-reed-sari-humma-onam-sozlesmeleri-1900": {
+    lat: 23.09,
+    lng: -82.43,
+    site: {
+      tr: "Havana & Marianao (Camp Lazear), Küba",
+      en: "Havana & Marianao (Camp Lazear), Cuba",
+    },
+  },
+  "heybeliada-sanatoryumu-ve-verem-damgasi-1924": {
+    lat: 40.87,
+    lng: 29.09,
+    site: {
+      tr: "Heybeliada Sanatoryumu, İstanbul",
+      en: "Heybeliada Sanatorium, Istanbul",
+    },
+    regionHighlight: true,
+  },
+  "birlesik-krallik-kontamine-kan-skandali-1970": {
+    lat: 51.15,
+    lng: -0.98,
+    site: {
+      tr: "Alton, Hampshire (Treloar's), Birleşik Krallık",
+      en: "Alton, Hampshire (Treloar's), United Kingdom",
+    },
+    secondary: [
+      {
+        lat: 51.5,
+        lng: -0.13,
+        site: {
+          tr: "Londra (Infected Blood Inquiry, HC 569)",
+          en: "London (Infected Blood Inquiry, HC 569)",
+        },
+      },
+    ],
+  },
+  "alder-hey-organ-saklama-ve-insan-dokusu-yasasi-1988": {
+    lat: 53.42,
+    lng: -2.9,
+    site: {
+      tr: "Liverpool (Alder Hey / Redfern Soruşturması), İngiltere",
+      en: "Liverpool (Alder Hey / Redfern Inquiry), England",
+    },
+    secondary: [
+      {
+        lat: 51.46,
+        lng: -2.6,
+        site: {
+          tr: "Bristol Kraliyet Hastanesi Soruşturması",
+          en: "Bristol Royal Infirmary Inquiry",
+        },
+      },
+    ],
+  },
+  "bekaret-muayeneleri-ve-tck-287-1994": {
+    lat: 39.93,
+    lng: 32.85,
+    site: {
+      tr: "Türkiye (Adli Tıp & 5237 sayılı TCK m. 287 Çerçevesi)",
+      en: "Turkey (Forensic Medicine & Penal Code Art. 287)",
+    },
+    regionHighlight: true,
   },
   "hiv-aids-act-up-ve-hasta-devrimi-1987": {
     lat: 40.73,
@@ -779,21 +841,21 @@ export const REGIONAL_HEALTH_LANDMARKS: RegionalHeritageSite[] = [
     linkedCaseId: "nusret-fisek-sagligin-sosyallestirilmesi-1961",
   },
   {
-    id: "landmark-soma",
-    lat: 39.19,
-    lng: 27.61,
+    id: "landmark-karain-dilovasi",
+    lat: 38.58,
+    lng: 34.97,
     name: {
-      tr: "Soma & Zonguldak İşçi Sağlığı Hafızası",
-      en: "Soma & Zonguldak Occupational Health Memory",
+      tr: "Karain (Ürgüp) & Dilovası Çevre Sağlığı Hafızası",
+      en: "Karain (Ürgüp) & Dilovası Environmental Health Memory",
     },
     category: {
-      tr: "İşçi Sağlığı & Güvenlik",
-      en: "Occupational Health & Safety",
+      tr: "Çevresel Karsinojenler & Bilme Hakkı",
+      en: "Environmental Carcinogens & Right to Know",
     },
     note: {
-      tr: "Maden ocaklarındaki taşeronlaşma, pnömokonyoz ve 13 Mayıs 2014 Soma faciası mücadelesi.",
-      en: "Site of coal-mining pneumoconiosis struggles and the May 13, 2014 Soma mine disaster.",
+      tr: "Kapadokya/Orta Anadolu'daki asbest-erionit mezotelyoma taramaları ile Dilovası araştırmalarında bilimsel paylaşım özgürlüğü.",
+      en: "Anatolian asbestos/erionite mesothelioma surveys paired with public disclosure freedom in Dilovası environmental health studies.",
     },
-    linkedCaseId: "turkiye-maden-asbest-ve-cevre-sagligi-1986",
+    linkedCaseId: "asbest-mezotelyoma-ve-dilovasi-1978",
   },
 ];
