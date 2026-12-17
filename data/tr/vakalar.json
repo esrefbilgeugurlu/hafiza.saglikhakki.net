@@ -629,8 +629,8 @@
         "tur": "Birincil Arşiv",
         "referans": "Informed consent agreement between Antonio Benigno and Walter Reed, 26 Kasım 1900. Philip S. Hench Walter Reed Yellow Fever Collection (MS-1), Claude Moore Health Sciences Library, University of Virginia; Kutu 70, Klasör 3, 07003001 (İngilizce çevirisi: 07004001)",
         "kanit_notu": "Sözleşmenin yaş sınırı, sınırlı sorumluluk ve ödeme hükümleri içerdiğini arşiv kaydıyla belgeler.",
-        "url": "https://search.lib.virginia.edu/catalog/uva-lib:2513789",
-        "url_etiketi": "Virginia Üniv. Arşivi"
+        "url": "https://archives.lib.virginia.edu/repositories/uva-hs/archival_objects/informed_consent_agreement_between_antonio_benigno",
+        "url_etiketi": "Virginia Üniv. Arşivi (07003001)"
       },
       {
         "tur": "Birincil Arşiv · Dönem Yayını",
@@ -1364,7 +1364,7 @@
       "Engellilik ve Öjeni",
       "Ataerkillik ve Kadın Bedeni"
     ],
-    "ozet": "İki ayrı kıtada kurumsal rıza ihmallerinin çarpıcı örnekleri kayda geçti. [Lobotomi Dalgaları · 1935–1950'ler]: Portekizli nörolog António Egas Moniz'in 1935'te geliştirdiği prefrontal lökotomiye 1949'da Nobel Tıp Ödülü verilmesi, ağır psikiyatrik müdahaleleri hızlandırdı; ABD'de Walter Freeman ve James Watts'ın uyguladığı lobotomilerin yaklaşık yüzde 60'ı kadınlara (1941'de 23 yaşındayken kendi rızası olmadan babasının izniyle ameliyat edilip ömür boyu konuşma ve hareket yetisini yitiren Rosemary Kennedy dahil) yapıldı. [Vipeholm · 1945–1955]: İsveç'teki Vipeholm Hastanesi'nde ise zihinsel engelli hastalara şeker ile diş çürüğü ilişkisini ölçmek için rızaları olmadan yüksek şekerli yapışkan karameller verilerek ağır diş hasarı oluşturuldu.",
+    "ozet": "İki ayrı kıtada kurumsal bakım altındaki engelli ve akıl sağlığı hastalarının kendi rızaları olmadan ağır tıbbi müdahale ve deney nesnesine dönüştürülmesi, kurumsal rıza ihmallerinin çarpıcı örneklerini oluşturdu. [Lobotomi Dalgaları · 1935–1950'ler]: Portekizli nörolog António Egas Moniz'in 1935'te geliştirdiği prefrontal lökotomiye 1949'da Nobel Tıp Ödülü verilmesi, ağır psikiyatrik müdahaleleri hızlandırdı; ABD'de Walter Freeman ve James Watts'ın uyguladığı lobotomilerin yaklaşık yüzde 60'ı kadınlara (1941'de 23 yaşındayken kendi rızası olmadan babasının izniyle ameliyat edilip ömür boyu konuşma ve hareket yetisini yitiren Rosemary Kennedy dahil) yapıldı. [Vipeholm · 1945–1955]: İsveç'teki Vipeholm Hastanesi'nde ise zihinsel engelli hastalara şeker ile diş çürüğü ilişkisini ölçmek için rızaları olmadan yüksek şekerli yapışkan karameller verilerek ağır diş hasarı oluşturuldu.",
     "iktidar_faili_ve_mekanizma": "Kurumsal psikiyatri otoritesinin toplumsal cinsiyet uyumsuzluğunu ve engelliliği geri dönüşsüz beyin müdahaleleriyle bastırması; kapalı bakım kurumlarındaki hastaların denekleştirilmesi.",
     "silinen_isimler": [
       "Rosemary Kennedy",
@@ -2548,7 +2548,7 @@
         "referans": "Türk Tabipleri Birliği (TTB), Dilovası Raporu (2011)",
         "kanit_notu": "Dilovası'nda sanayileşme, göç ve kentleşmenin halk sağlığı etkilerini ve bölgenin pilot bölge ilan edilmesi önerisini belgeler.",
         "url": "https://www.ttb.org.tr/",
-        "url_etiketi": "TTB"
+        "url_etiketi": "TTB Sitesinde Ara"
       },
       {
         "tur": "Basın Kaydı / Tanıklık",
@@ -2807,8 +2807,8 @@
         "tur": "Birincil Kurum Raporu",
         "referans": "WHO, OHCHR, UN Women, 'Eliminating virginity testing: an interagency statement', WHO/RHR/18.15, 2018 (CC BY-NC-SA 3.0 IGO)",
         "kanit_notu": "Uygulamanın bilimsel dayanağı olmadığını ve sona erdirilmesi gerektiğini belirtir.",
-        "url": "https://iris.who.int/handle/10665/275442",
-        "url_etiketi": "WHO IRIS (WHO/RHR/18.15)"
+        "url": "https://www.who.int/publications/i/item/WHO-RHR-18.15",
+        "url_etiketi": "DSÖ (WHO/RHR/18.15)"
       }
     ],
     "inclusion": {

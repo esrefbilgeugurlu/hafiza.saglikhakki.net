@@ -630,8 +630,8 @@
         "tur": "Primary Archive",
         "referans": "Informed consent agreement between Antonio Benigno and Walter Reed, 26 November 1900. Philip S. Hench Walter Reed Yellow Fever Collection (MS-1), Claude Moore Health Sciences Library, University of Virginia; Box 70, Folder 3, 07003001 (English translation: 07004001)",
         "kanit_notu": "Documents through the archival record that the agreement set an age limit, limited liability and payment terms.",
-        "url": "https://search.lib.virginia.edu/catalog/uva-lib:2513789",
-        "url_etiketi": "UVA Library Archive"
+        "url": "https://archives.lib.virginia.edu/repositories/uva-hs/archival_objects/informed_consent_agreement_between_antonio_benigno",
+        "url_etiketi": "UVA Archive (07003001)"
       },
       {
         "tur": "Primary Archive · Period Report",
@@ -1366,7 +1366,7 @@
       "Disability and Eugenics",
       "Patriarchy and the Female Body"
     ],
-    "ozet": "Two distinct institutional settings across two continents exposed severe consent failures. [Lobotomy Waves · 1935–1950s]: After Portuguese neurologist António Egas Moniz pioneered prefrontal leucotomy in 1935—and received the 1949 Nobel Prize—psychosurgery expanded rapidly; in the U.S., roughly 60% of lobotomy patients under figures such as Walter Freeman were women, including Rosemary Kennedy (incapacitated in 1941 at age 23 under paternal authorization without her own consent). [Vipeholm · 1945–1955, Sweden]: At Vipeholm Hospital, institutionalized patients with intellectual disabilities were fed sticky, sugar-heavy toffees without valid consent to induce and measure severe dental decay.",
+    "ozet": "Across two continents, institutionalized mental-health and disabled patients were subjected to invasive procedures and human experiments without their own consent—exposing a shared mechanism of institutional consent failure. [Lobotomy Waves · 1935–1950s]: After Portuguese neurologist António Egas Moniz pioneered prefrontal leucotomy in 1935—and received the 1949 Nobel Prize—psychosurgery expanded rapidly; in the U.S., roughly 60% of lobotomy patients under figures such as Walter Freeman were women, including Rosemary Kennedy (incapacitated in 1941 at age 23 under paternal authorization without her own consent). [Vipeholm · 1945–1955, Sweden]: At Vipeholm Hospital, institutionalized patients with intellectual disabilities were fed sticky, sugar-heavy toffees without valid consent to induce and measure severe dental decay.",
     "iktidar_faili_ve_mekanizma": "Institutional psychiatric authority using irreversible brain surgery to suppress female nonconformity and disability, alongside closed-ward experimentation on institutionalized patients.",
     "silinen_isimler": [
       "Rosemary Kennedy",
@@ -2550,7 +2550,7 @@
         "referans": "Turkish Medical Association (TTB), Dilovası Report (2011)",
         "kanit_notu": "Documents the public-health effects of industrialisation, migration and urbanisation in Dilovası and the call to declare it a pilot zone.",
         "url": "https://www.ttb.org.tr/",
-        "url_etiketi": "TTB"
+        "url_etiketi": "Search TTB Site"
       },
       {
         "tur": "Press Record / Testimony",
@@ -2809,8 +2809,8 @@
         "tur": "Primary Institutional Report",
         "referans": "WHO, OHCHR, UN Women, 'Eliminating virginity testing: an interagency statement', WHO/RHR/18.15, 2018 (CC BY-NC-SA 3.0 IGO)",
         "kanit_notu": "States that the practice has no scientific basis and must end.",
-        "url": "https://iris.who.int/handle/10665/275442",
-        "url_etiketi": "WHO IRIS (WHO/RHR/18.15)"
+        "url": "https://www.who.int/publications/i/item/WHO-RHR-18.15",
+        "url_etiketi": "WHO (WHO/RHR/18.15)"
       }
     ],
     "inclusion": {

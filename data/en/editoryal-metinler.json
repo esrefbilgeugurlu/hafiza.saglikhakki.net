@@ -113,6 +113,13 @@
   ],
   "guncelleme_gunlugu": [
     {
+      "tarih": "December 18, 2026",
+      "surum": "v2.3.1",
+      "baslik": "Round-5 Live Audit Verification & Archival Link/Media Caption Calibration (G18–G25)",
+      "aciklama": "Synchronized the English Slide 01 subtitle dossier count to 52; calibrated the TCK Art. 287 wording on TR and EN Slide 08 to remove unintended causal phrasing; updated the WHO/OHCHR interagency citation link to the direct WHO-RHR-18.15 item page, the Walter Reed 1900 consent contract link to the UVA ArchivesSpace item URI, and the TTB source label to 'Search TTB Site'; updated the Heybeliada exterior photo credit (May 31, 2008 · Homonihilis · Public Domain) and asbestiform tremolite caption; removed the mismatched 2014 WHO Respectful Maternity Care cross-link from Art. 287 and aligned the Lobotomy/Vipeholm opening summary across both languages.",
+      "bagli_vaka_id": "bekaret-muayeneleri-ve-tck-287-1994"
+    },
+    {
       "tarih": "December 17, 2026",
       "surum": "v2.3.0",
       "baslik": "Scope & Inclusion Rule (C1–C5), Narrowed Asbestos/Dilovası Dossier & 5 New Dossiers (52 Total)",

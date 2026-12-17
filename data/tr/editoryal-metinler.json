@@ -113,6 +113,13 @@
   ],
   "guncelleme_gunlugu": [
     {
+      "tarih": "18 Aralık 2026",
+      "surum": "v2.3.1",
+      "baslik": "5. Tur Canlı Denetim Doğrulamaları, Arşiv Linki/Görsel Künyesi Kalibrasyonu (G18–G25)",
+      "aciklama": "İngilizce Slayt 01 alt başlığındaki vaka sayacı 52 olarak eşitlendi; TR ve EN Slayt 08'deki TCK m. 287 nedensellik anlatımı düzeltildi; bekâret muayeneleri dosyasındaki DSÖ/WHO/OHCHR bağlantısı doğrudan WHO-RHR-18.15 yayın sayfasına, Walter Reed 1900 sözleşme bağlantısı Virginia Üniversitesi ArchivesSpace öğe sayfasına ve TTB kaynak etiketi 'TTB Sitesinde Ara' açıklamasına geçirildi; Heybeliada dış cephe fotoğrafı künyesi (31 Mayıs 2008 · Homonihilis · Kamu Malı) ve asbest tremolit görsel altı doğrulandı; 2014 DSÖ Saygılı Doğum Bildirgesi vaka eşlemesi ve Lobotomi/Vipeholm dosyası açılış cümlesi çift ortak mekanizma yapısıyla hizalandı.",
+      "bagli_vaka_id": "bekaret-muayeneleri-ve-tck-287-1994"
+    },
+    {
       "tarih": "17 Aralık 2026",
       "surum": "v2.3.0",
       "baslik": "Kapsam & Dahil Etme Kuralı (K1–K5), Asbest/Dilovası Daraltması ve 5 Yeni Vaka (52 Dosya)",

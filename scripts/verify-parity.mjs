@@ -374,6 +374,14 @@ function main() {
     "EN Slide 01 must reflect 28 ethics milestones"
   );
   assert.ok(
+    tr.sunum.slaytlar[0].alt_baslik.includes("52") && en.sunum.slaytlar[0].alt_baslik.includes("52"),
+    "TR and EN Slide 01 subtitles must both reflect 52 documented cases"
+  );
+  assert.ok(
+    !en.sunum.slaytlar[0].alt_baslik.includes("47 documented"),
+    "EN Slide 01 subtitle must not contain stale '47 documented'"
+  );
+  assert.ok(
     tr.sunum.slaytlar[19].vurgulu_metrikler.some(
       (m) => m.includes(String(trCitations)) && m.includes(String(expectedMasterBib))
     ),

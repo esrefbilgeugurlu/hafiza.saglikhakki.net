@@ -1,4 +1,4 @@
-# Tıbbın Hafızası / Memory of Medicine (`v2.3.0`)
+# Tıbbın Hafızası / Memory of Medicine (`v2.3.1`)
 
 **Canlı Adresler:** `https://hafiza.saglikhakki.net/tr` · `https://hafiza.saglikhakki.net/en`  
 **Yürütücü:** Sağlık Hakkı Derneği (`https://saglikhakki.net` · `bilgi@saglikhakki.net`)  
