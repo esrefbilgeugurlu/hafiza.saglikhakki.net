@@ -31,14 +31,25 @@ export function CaseCitationAndPrintBar({
   }, [isDrawer]);
 
   const url = `https://hafiza.saglikhakki.net/${locale}/atlas/${vaka.id}`;
-  const authorOrg =
+  const apaAuthor =
     locale === "tr"
-      ? "Sağlık Hakkı Derneği & Hafıza Merkezi"
-      : "Health Right Association & Truth Justice Memory Center";
+      ? "Uğurlu, E. B., & Sağlık Hakkı Derneği"
+      : "Uğurlu, E. B., & Health Right Association";
+  const chicagoAuthor =
+    locale === "tr"
+      ? "Eşref Bilge Uğurlu ve Sağlık Hakkı Derneği"
+      : "Eşref Bilge Uğurlu and Health Right Association";
+  const bibAuthor =
+    locale === "tr"
+      ? "{Uğurlu, Eşref Bilge} and {Sağlık Hakkı Derneği}"
+      : "{Uğurlu, Eşref Bilge} and {Health Right Association}";
   const archiveName =
     locale === "tr"
-      ? "Tıbbın Hafızası: Beden, İktidar ve Onam Arşivi"
-      : "Memory of Medicine: An Archive of Bodies, Power and Consent";
+      ? "Tıbbın Hafızası: Beden, İktidar ve Adil Tıp İçin Dijital Arşiv"
+      : "Memory of Medicine: Digital Archive on Bodies, Power, and Equitable Healthcare";
+  const typeTag = locale === "tr" ? "[Vaka dosyası]" : "[Case dossier]";
+  const doiLabel = locale === "tr" ? "Arşiv DOI" : "Archive DOI";
+  const archiveDoi = "10.5281/zenodo.25111010";
   const displayTitle = vaka.baslik.includes(vaka.donem)
     ? vaka.baslik
     : `${vaka.baslik} (${vaka.donem})`;
@@ -47,16 +58,16 @@ export function CaseCitationAndPrintBar({
       ? "Son güncelleme Aralık 2026"
       : "Last updated December 2026";
 
-  const apa = `${authorOrg}. (2026). ${vaka.baslik.includes(vaka.donem) ? vaka.baslik : `${vaka.baslik} [${vaka.donem}]`}. ${archiveName}. ${url}`;
-  const chicago = `${authorOrg}. "${displayTitle}." ${archiveName}. ${updatedText}. ${url}.`;
+  const apa = `${apaAuthor}. (2026). ${displayTitle} ${typeTag}. ${archiveName}. ${url} (${doiLabel}: ${archiveDoi})`;
+  const chicago = `${chicagoAuthor}. "${displayTitle}." ${archiveName}. ${updatedText}. ${url} (${doiLabel}: ${archiveDoi}).`;
   const bibKey = `hafiza_${vaka.id.replace(/[^a-z0-9]/gi, "_")}`;
   const bibtex = `@misc{${bibKey},
-  author = {{${escapeBib(authorOrg)}}},
+  author = {${bibAuthor}},
   title = {{${escapeBib(displayTitle)}}},
   howpublished = {${escapeBib(archiveName)}},
   year = {2026},
   url = {${url}},
-  note = {CC BY-NC-SA 4.0; ${escapeBib(vaka.kanit_seviyesi)}}
+  note = {Archive DOI: ${archiveDoi}; CC BY-NC-SA 4.0; ${escapeBib(vaka.kanit_seviyesi)}}
 }`;
 
   const copyText = async (fmt: string, value: string) => {

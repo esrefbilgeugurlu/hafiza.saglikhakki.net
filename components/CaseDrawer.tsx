@@ -98,13 +98,14 @@ export function CaseDrawer() {
   const media = getCaseMedia(activeCase.id);
   const openArchives = getOpenArchiveLinks(activeCase, locale);
   const matchedPrimaryDocs = getBirincilBelgelerByVakaId(locale, activeCase.id);
-  const rawPrimarySourceCount = activeCase.kaynaklar.filter(
+  const primarySourceCount = activeCase.kaynaklar.filter(
     (k) => classifySourceTier(k.tur) === "primary"
   ).length;
-  const primarySourceCount =
-    rawPrimarySourceCount > 0 ? rawPrimarySourceCount : matchedPrimaryDocs.length;
   const academicSourceCount = activeCase.kaynaklar.filter(
     (k) => classifySourceTier(k.tur) === "academic"
+  ).length;
+  const otherSourceCount = activeCase.kaynaklar.filter(
+    (k) => classifySourceTier(k.tur) === "other"
   ).length;
   const correctionSubject = encodeURIComponent(
     locale === "tr"
@@ -332,7 +333,7 @@ export function CaseDrawer() {
                 {locale === "tr" ? "Kalıcı Sayfa →" : "Full URL →"}
               </Link>
             </div>
-            <dl className="grid grid-cols-2 gap-2.5 text-xs sm:grid-cols-4">
+            <dl className="grid grid-cols-2 gap-2.5 text-xs sm:grid-cols-5">
               <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-2">
                 <dt className="font-mono-code text-[10px] text-[var(--ink-muted)]">
                   {locale === "tr" ? "Olay Dönemi" : "Event Period"}
@@ -355,6 +356,14 @@ export function CaseDrawer() {
                 </dt>
                 <dd className="mt-0.5 font-mono-code font-semibold text-[var(--archive-blue)]">
                   {academicSourceCount}
+                </dd>
+              </div>
+              <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-2">
+                <dt className="font-mono-code text-[10px] text-[var(--ink-muted)]">
+                  {locale === "tr" ? "Tanıklık / Diğer" : "Witness / Other"}
+                </dt>
+                <dd className="mt-0.5 font-mono-code font-semibold text-[var(--ink)]">
+                  {otherSourceCount}
                 </dd>
               </div>
               <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-2">

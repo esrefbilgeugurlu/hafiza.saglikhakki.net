@@ -114,6 +114,13 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "17 Aralık 2026",
+      "surum": "v2.2.2",
+      "baslik": "3. Tur Doğruluk, Hukuki Hassasiyet, Atıf Modalı & K6/K71 Kalibrasyonu (G10–G17 · H1–H7)",
+      "aciklama": "Erzurum 1915 metinleri ve kaynak dayanak notları (Karatepe 2008 PMID: 18697428 ve Başustaoğlu & Karakuş 2014) birebir düzeltildi; HeLa dosyasına Mart 2026 Viatris uzlaşması eklendi; Peru 1996–2001 verisi Defensoría del Pueblo ~272.000 tüp ligasyonu kaydına kalibre edildi; Bursa A-40/221a kanıt özeti matematiksel olarak eşitlendi (Birincil 0 · Hakemli 4 · Toplam 4); BOA dosyalarındaki ön okuma ve fetva nüansları kalibre edildi; Fişek dosyasına Ayşe Akın (2023, DOI: 10.20515/otd.1382023) eklenerek 188 vaka kaynağı + 28 etik eşik (216 kayıt) senkronlandı; APA/BibTeX modalı Tek Kavram DOI (10.5281/zenodo.25111010) ve yürütücü künyesiyle hizalandı; HeLa 2013 eşiği 'Dergi Yorumu'na, Elixir ölüm notu '100'den fazla'ya, İnterseks dosyası CGF/DSD terminolojisine, Soma görseli yüz içermeyen maden girişi fotoğrafına ve 1922 Darülfünun kuşağı listesi birincil isimlere güncellendi.",
+      "bagli_vaka_id": "erzurum-tifus-etigi-tartismasi-1915"
+    },
+    {
+      "tarih": "17 Aralık 2026",
       "surum": "v2.2.1",
       "baslik": "Osmanlı Arşivi (BOA) Belgeleri, Bağımsız Denetim Düzeltmeleri, 2026 Güncellemeleri & PDF Sıkıştırma",
       "aciklama": "T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı Osmanlı Arşivi'nden (BOA) temin edilen 9 belge kodu ve 4 tıpkıbasım (İ..HUS. 47/26, BEO 790/59230, İ..MSM. 90/2577, İ..MSM. 89/2547, İ..DH. 679/47296 vb.) Piliyoti, Karantina ve Toptaşı dosyalarına işlendi; 1527 Bursa Hicrî/Miladî çevrim farkı, 1966/1967 David Reimer, 1890 Ebb Cade, 15.000 Seydibeşir ve 839 sayılı Kanun düzeltmeleri yapıldı; 1931 Richtlinien için ZÄF s. 300 kamu malı baskısı eklendi; Lacks/Novartis (Şubat 2026), Gluzman (Şubat 2026), AB 2026/2648 ilaç paketi ve 27 Ekim 2026 Elektronik Rıza Yönetmeliği (RG 33413) eklendi; tek kavram DOI (10.5281/zenodo.25111010) standardına geçildi ve sunum PDF'leri <3 MB olacak biçimde yeniden derlendi.",

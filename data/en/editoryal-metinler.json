@@ -114,6 +114,13 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "December 17, 2026",
+      "surum": "v2.2.2",
+      "baslik": "Round-3 Accuracy, Legal/Sensitivity Calibration, Citation Modal & K6/K71 Fixes (G10–G17 · H1–H7)",
+      "aciklama": "Aligned Erzurum 1915 summaries and source notes accurately with Karatepe (2008) and Başustaoğlu & Karakuş (2014); added the March 2026 Viatris confidential settlement to HeLa leaving Ultragenyx active; calibrated Peru 1996–2001 figures to ~272,000 Defensoría del Pueblo tubal ligations; fixed dossier evidence summary math across all 47 cases (0+4+0=4 for Bursa); tightened BOA preliminary-reading disclaimers and removed unverified fatwa/print-run phrasing; added Ayşe Akın (2023, DOI: 10.20515/otd.1382023) to Fişek syncing 188 case sources + 28 milestones (216 total); aligned the APA/Chicago/BibTeX citation modal with Concept DOI 10.5281/zenodo.25111010 without attributing authorship to the supporting center; reclassified HeLa 2013 to Journal Comment, unified Elixir deaths to 'more than 100', added DSD terminology to Intersex, replaced the Soma image with a no-face mine entrance photo, and verified the six-student 1922 Darülfünun women's cohort.",
+      "bagli_vaka_id": "erzurum-tifus-etigi-tartismasi-1915"
+    },
+    {
+      "tarih": "December 17, 2026",
       "surum": "v2.2.1",
       "baslik": "Ottoman Archives (BOA) Facsimiles, Independent Audit Fixes, 2026 Legal Updates & <3 MB PDF Sync",
       "aciklama": "Integrated 9 archival document references and 4 facsimiles from the Presidency of State Archives Ottoman Archives (BOA) into the Women Physicians, Quarantine, and Toptaşı dossiers; resolved audit findings on Piliyoti, 1527 Bursa dating, 1966/1967 David Reimer, 1890 Ebb Cade, 15,000 Seydibeşir, and Law No. 839; replaced the 1931 Richtlinien scan with the public-domain 1931 ZÄF p. 300 print; added 2026 updates (Lacks/Novartis, Gluzman, EU Reg. 2026/2648, and Turkey's Oct 2026 Electronic Consent Regulation); standardized to single Concept DOI 10.5281/zenodo.25111010; and compressed presentation PDFs under 3 MB.",

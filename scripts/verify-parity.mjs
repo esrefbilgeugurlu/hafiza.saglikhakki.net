@@ -56,7 +56,10 @@ function classifySourceTier(tur) {
     normalized.includes("hakemli") ||
     normalized.includes("peer") ||
     normalized.includes("akademik") ||
-    normalized.includes("academic")
+    normalized.includes("academic") ||
+    normalized.includes("dergi yorumu") ||
+    normalized.includes("journal comment") ||
+    normalized.includes("nature comment")
   ) {
     return "academic";
   }
@@ -147,7 +150,7 @@ function main() {
   const enCitations = en.vakalar.reduce((sum, v) => sum + v.kaynaklar.length, 0);
   const expectedMasterBib = trCitations + tr.etik.length;
   assert.equal(trCitations, enCitations, "TR and EN total case citations must match");
-  assert.ok(trCitations >= 187, `Expected >= 187 case citations, got ${trCitations}`);
+  assert.ok(trCitations >= 188, `Expected >= 188 case citations, got ${trCitations}`);
 
   // Verify Y1 badge-vs-source-tier alignment, Y2 honest search labels, Y4 per-citation URL parity, and TR===EN tier counts
   const searchUrlPattern =
@@ -167,6 +170,16 @@ function main() {
       trCounts,
       enCounts,
       `TR/EN source-tier counts mismatch on case #${i + 1} (${trCase.id})`
+    );
+    assert.equal(
+      trCounts.primary + trCounts.academic + trCounts.other,
+      trCase.kaynaklar.length,
+      `G13 source-tier sum mismatch on TR case ${trCase.id}`
+    );
+    assert.equal(
+      enCounts.primary + enCounts.academic + enCounts.other,
+      enCase.kaynaklar.length,
+      `G13 source-tier sum mismatch on EN case ${enCase.id}`
     );
 
     if (trCase.kanit_seviyesi.includes("Birincil Arşiv") || trCase.kanit_seviyesi.includes("Mahkeme / Mevzuat")) {
@@ -283,6 +296,13 @@ function main() {
     "CITATION.cff must contain Concept DOI 10.5281/zenodo.25111010"
   );
 
+  // G16 Citation modal alignment guard
+  const citeBar = fs.readFileSync(path.join(ROOT, "components/CaseCitationAndPrintBar.tsx"), "utf8");
+  for (const forbiddenCite of ["Hafıza Merkezi", "Truth Justice Memory Center", "Beden, İktidar ve Onam Arşivi"]) {
+    assert.ok(!citeBar.includes(forbiddenCite), `G16 forbidden string in CaseCitationAndPrintBar: ${forbiddenCite}`);
+  }
+  assert.ok(citeBar.includes("10.5281/zenodo.25111010"), "G16 Concept DOI missing from CaseCitationAndPrintBar");
+
   assert.equal(tr.sunum.slaytlar.length, 20, "TR deck must contain 20 slides");
   assert.equal(en.sunum.slaytlar.length, 20, "EN deck must contain 20 slides");
   assert.ok(
@@ -321,8 +341,10 @@ function main() {
     "Din, Eğitim ve Sağlık İşleri",
     "Osmanlı Arşivi (BOA) · T.C.",
     "15 büyütülebilir tıpkıbasım ve 4 BOA",
+    "Fatma Rezan",
+    "askerî mahkemeye sevk",
   ]) {
-    assert.ok(!trRawAll.includes(forbidden), `Part F forbidden TR string present: ${forbidden}`);
+    assert.ok(!trRawAll.includes(forbidden), `Part F/G10/K71 forbidden TR string present: ${forbidden}`);
   }
   const enRawAll = [
     fs.readFileSync(path.join(ROOT, "data/en/vakalar.json"), "utf8"),

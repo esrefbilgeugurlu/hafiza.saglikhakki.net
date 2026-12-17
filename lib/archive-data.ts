@@ -714,7 +714,10 @@ export function classifySourceTier(tur: string): SourceTier {
     normalized.includes("hakemli") ||
     normalized.includes("peer") ||
     normalized.includes("akademik") ||
-    normalized.includes("academic")
+    normalized.includes("academic") ||
+    normalized.includes("dergi yorumu") ||
+    normalized.includes("journal comment") ||
+    normalized.includes("nature comment")
   ) {
     return "academic";
   }

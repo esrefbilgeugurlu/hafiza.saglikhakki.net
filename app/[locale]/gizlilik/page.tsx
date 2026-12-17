@@ -314,7 +314,7 @@ export default async function GizlilikPage({
                 ? "Kalıcı Akademik Atıf (DOI)"
                 : "Permanent Academic Citation (DOI)"}
             </dt>
-            <dd className="mt-1">
+            <dd className="mt-1 space-y-1.5">
               <a
                 href="https://doi.org/10.5281/zenodo.25111010"
                 target="_blank"
@@ -324,6 +324,11 @@ export default async function GizlilikPage({
                 <span>10.5281/zenodo.25111010</span>
                 <ExternalLink className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
               </a>
+              <p className="text-xs leading-relaxed text-[var(--ink-muted)]">
+                {locale === "tr"
+                  ? "Uğurlu, E. B., & Sağlık Hakkı Derneği. (2026). Tıbbın Hafızası: Beden, İktidar ve Adil Tıp İçin Dijital Arşiv. Zenodo. https://doi.org/10.5281/zenodo.25111010"
+                  : "Uğurlu, E. B., & Health Right Association. (2026). Memory of Medicine: Digital Archive on Bodies, Power, and Equitable Healthcare. Zenodo. https://doi.org/10.5281/zenodo.25111010"}
+              </p>
             </dd>
           </div>
         </dl>

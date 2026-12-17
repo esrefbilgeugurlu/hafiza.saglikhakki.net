@@ -1,4 +1,4 @@
-# Tıbbın Hafızası / Memory of Medicine (`v2.2.1`)
+# Tıbbın Hafızası / Memory of Medicine (`v2.2.2`)
 
 **Canlı Adresler:** `https://hafiza.saglikhakki.net/tr` · `https://hafiza.saglikhakki.net/en`  
 **Yürütücü:** Sağlık Hakkı Derneği (`https://saglikhakki.net` · `bilgi@saglikhakki.net`)  
@@ -11,8 +11,8 @@
   - `data/site-config.json` — Kurumsal kimlik, `#13294B` SH Mavisi, logolar, SEO, künye, çerezsiz gizlilik ve canlı sürüm/güncelleme bilgisi
   - `data/i18n-ui.json` — Tüm TR & EN arayüz metinleri, sekmeler, filtreler ve İçerik Notu
   - `data/archive-media.json` — 47 vaka, 9 nesne, 17+11 Gölge Arşiv ve etik eşik görselleri (lisans ve telif kredileriyle)
-  - `data/citation-verification.json` — Tüm 215 kaynak kaydı için doğrulanmış provenans bilgisi (`verified_by`, `verified_at`, `method`)
-  - `data/tr/` & `data/en/` — `%100` ID eşli 47 vaka (`187` vaka kaynağı), `9` nesne, `17+11` Gölge Arşiv kaydı, `28` biyoetik dönüm noktası, `16` birincil belge seçkisi (`15` tıpkıbasım + `4` BOA belgesi), `20` slaytlık sunum verisi (`sunum.json`), Adil Tıp rehberi ve editoryal metinler
+  - `data/citation-verification.json` — Tüm 216 kaynak kaydı için doğrulanmış provenans bilgisi (`verified_by`, `verified_at`, `method`)
+  - `data/tr/` & `data/en/` — `%100` ID eşli 47 vaka (`188` vaka kaynağı), `9` nesne, `17+11` Gölge Arşiv kaydı, `28` biyoetik dönüm noktası, `16` birincil belge seçkisi (`15` tıpkıbasım + `4` BOA belgesi), `20` slaytlık sunum verisi (`sunum.json`), Adil Tıp rehberi ve editoryal metinler
 - **Şema & SEO (`types/`, `config/`):**
   - `types/archive.ts`, `config/seo-next-metadata.ts`, `config/sitemap.ts`
 - **Otomasyon & Kalite Denetimi (`scripts/`, `.github/workflows/`):**

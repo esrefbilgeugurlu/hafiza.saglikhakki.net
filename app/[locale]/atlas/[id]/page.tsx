@@ -127,13 +127,14 @@ export default async function CaseDetailPage({
     m.bagli_vaka_idler.includes(vaka.id)
   );
 
-  const rawPrimarySourceCount = vaka.kaynaklar.filter(
+  const primarySourceCount = vaka.kaynaklar.filter(
     (k) => classifySourceTier(k.tur) === "primary"
   ).length;
-  const primarySourceCount =
-    rawPrimarySourceCount > 0 ? rawPrimarySourceCount : matchedPrimaryDocs.length;
   const academicSourceCount = vaka.kaynaklar.filter(
     (k) => classifySourceTier(k.tur) === "academic"
+  ).length;
+  const otherSourceCount = vaka.kaynaklar.filter(
+    (k) => classifySourceTier(k.tur) === "other"
   ).length;
 
   const base = cfg.seo.canonical_base;
@@ -318,7 +319,7 @@ export default async function CaseDetailPage({
           </span>
         </div>
 
-        <dl className="grid grid-cols-2 gap-3 text-xs sm:grid-cols-4">
+        <dl className="grid grid-cols-2 gap-3 text-xs sm:grid-cols-5">
           <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-3">
             <dt className="font-mono-code text-[10px] uppercase text-[var(--ink-muted)]">
               {locale === "tr" ? "Olay Dönemi" : "Event Period"}
@@ -339,6 +340,14 @@ export default async function CaseDetailPage({
             </dt>
             <dd className="mt-1 font-mono-code text-base font-semibold text-[var(--archive-blue)]">
               {academicSourceCount}
+            </dd>
+          </div>
+          <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-3">
+            <dt className="font-mono-code text-[10px] uppercase text-[var(--ink-muted)]">
+              {locale === "tr" ? "Tanıklık / Diğer" : "Witness / Other"}
+            </dt>
+            <dd className="mt-1 font-mono-code text-base font-semibold text-[var(--ink)]">
+              {otherSourceCount}
             </dd>
           </div>
           <div className="rounded border border-[var(--border)] bg-[var(--bg)] p-3">
