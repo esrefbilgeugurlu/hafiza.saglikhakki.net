@@ -6,6 +6,7 @@ import type { Locale } from "@/types/archive";
 import { getMediaFraming } from "@/lib/media-framing";
 import { useCaseDrawer } from "./CaseDrawerContext";
 import { useImageLightbox } from "./ImageLightboxContext";
+import { responsiveImage } from "@/lib/responsive-image";
 
 interface FeaturedClip {
   caseId: string;
@@ -86,7 +87,7 @@ export function HomeHeroMedia({ locale }: { locale: Locale }) {
           className="group relative block aspect-[16/9] w-full cursor-zoom-in overflow-hidden bg-[#F5F2EB] focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[var(--navy)]"
         >
           <img
-            src="/archive-media/hero-editorial-plate.webp"
+            {...responsiveImage("/archive-media/hero-editorial-plate.webp", "(min-width: 1024px) 50vw, 100vw")}
             alt={heroAlt}
             className="h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.02]"
           />
@@ -118,7 +119,7 @@ export function HomeHeroMedia({ locale }: { locale: Locale }) {
             >
               <div className="h-16 w-20 shrink-0 overflow-hidden rounded-sm border border-[var(--border)] bg-[#EFEBE2] dark:bg-[#1E1D1A]">
                 <img
-                  src={clip.src}
+                  {...responsiveImage(clip.src, "80px")}
                   alt={locale === "tr" ? clip.titleTr : clip.titleEn}
                   loading="lazy"
                   decoding="async"

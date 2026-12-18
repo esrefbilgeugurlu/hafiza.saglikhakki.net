@@ -14,6 +14,7 @@ import {
 import type { Locale, SunumVerisi, Vaka } from "@/types/archive";
 import { useCaseDrawer } from "./CaseDrawerContext";
 import { useImageLightbox } from "./ImageLightboxContext";
+import { responsiveImage } from "@/lib/responsive-image";
 
 type ViewMode = "stage" | "grid" | "pdf";
 
@@ -279,7 +280,7 @@ export function PresentationDeckView({
                       className="group relative flex w-full cursor-zoom-in items-center justify-center overflow-hidden rounded bg-[#EFEBE2] p-2 dark:bg-[#1E1D1A] focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[var(--navy)]"
                     >
                       <img
-                        src={current.gorsel.src}
+                        {...responsiveImage(current.gorsel.src, "(min-width: 1024px) 50vw, 100vw")}
                         alt={current.gorsel.alt}
                         className="mx-auto max-h-72 w-full object-contain transition-transform duration-200 group-hover:scale-[1.01]"
                       />

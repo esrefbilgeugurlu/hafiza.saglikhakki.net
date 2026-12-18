@@ -18,10 +18,10 @@
     "period": "MÖ ~1750 – MS 2. Yüzyıl",
     "tier_label": "Birincil Arşiv",
     "referans": "Platon, Yasalar (Nomoi / Laws, Kitap IV, 720c–e)",
-    "url": "",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0166%3Abook%3D4%3Apage%3D720",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "bibliographic_ref"
+    "method": "institutional"
   },
   {
     "key": "case-antik-cag-beden-hiyerarsisi-2",
@@ -30,10 +30,10 @@
     "period": "MÖ ~1750 – MS 2. Yüzyıl",
     "tier_label": "Birincil Arşiv",
     "referans": "Aulus Cornelius Celsus, De Medicina (Prooemium / Önsöz, MS 1. yüzyıl)",
-    "url": "",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Celsus/Prooemium*.html",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "bibliographic_ref"
+    "method": "institutional"
   },
   {
     "key": "case-antik-cag-beden-hiyerarsisi-3",
@@ -41,11 +41,11 @@
     "linked_id": "antik-cag-beden-hiyerarsisi",
     "period": "MÖ ~1750 – MS 2. Yüzyıl",
     "tier_label": "Akademik Kitap",
-    "referans": "Heinrich von Staden, Herophilus: The Art of Medicine in Early Alexandria (Cambridge University Press, 1989)",
-    "url": "https://search.worldcat.org/search?q=Heinrich+von+Staden+Herophilus+Cambridge+1989",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "Heinrich von Staden, Herophilus: The Art of Medicine in Early Alexandria (Cambridge University Press, 1989, ISBN 978-0-521-23646-1)",
+    "url": "https://search.worldcat.org/search?q=bn:9780521236461",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "bibliographic_ref"
   },
   {
     "key": "case-antik-cag-beden-hiyerarsisi-4",
@@ -126,10 +126,10 @@
     "period": "1832",
     "tier_label": "Akademik Kitap",
     "referans": "Ruth Richardson, Death, Dissection and the Destitute (1987; 2. baskı, University of Chicago Press, 2001, ISBN 978-0-226-71240-6)",
-    "url": "https://search.worldcat.org/search?q=Ruth+Richardson+Death+Dissection+and+the+Destitute",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "url": "https://search.worldcat.org/search?q=bn:9780226712406",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "bibliographic_ref"
   },
   {
     "key": "case-ingiltere-anatomi-yasasi-1832-2",
@@ -282,10 +282,10 @@
     "period": "1845–1849",
     "tier_label": "Belgesel",
     "referans": "Remembering Anarcha (Yön. Josh Carples, 2021)",
-    "url": "https://www.imdb.com/find/?q=Remembering+Anarcha",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "url": "https://www.imdb.com/title/tt10873174/",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "institutional"
   },
   {
     "key": "case-itaatsizligin-tibbilesmesi-1851-0",
@@ -725,9 +725,9 @@
     "linked_id": "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926",
     "period": "1925–1946",
     "tier_label": "Mevzuat / Tutanak",
-    "referans": "839 Sayılı Sıtma Mücadelesi Kanunu (Kabul: 13.05.1926, Resmî Cerîde 29.05.1926, Sayı: 384; Md. 3 ücretsiz kinin, Md. 6 15–65 yaş drenaj yükümlülüğü, Md. 13 köy nakli)",
+    "referans": "839 Sayılı Sıtma Mücadelesi Kanunu (Kabul: 13.05.1926, Resmî Cerîde 29.05.1926, Sayı: 384, s. 1471–1473; Md. 3 ücretsiz kinin, Md. 6 (s. 1472) 15–65 yaş drenaj yükümlülüğü, Md. 13 köy nakli)",
     "url": "https://www.resmigazete.gov.tr/arsiv/384.pdf",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
   },
@@ -761,11 +761,11 @@
     "linked_id": "kuresel-ojeni-ve-aktion-t4-1927",
     "period": "1927–1975",
     "tier_label": "Akademik Kitap",
-    "referans": "Henry Friedlander, The Origins of Nazi Genocide: From Euthanasia to the Final Solution (University of North Carolina Press, 1995)",
-    "url": "https://search.worldcat.org/search?q=Henry+Friedlander+Origins+of+Nazi+Genocide",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "Henry Friedlander, The Origins of Nazi Genocide: From Euthanasia to the Final Solution (University of North Carolina Press, 1995, ISBN 978-0-8078-2208-1)",
+    "url": "https://search.worldcat.org/search?q=bn:9780807822081",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "bibliographic_ref"
   },
   {
     "key": "case-kuresel-ojeni-ve-aktion-t4-1927-1",
@@ -858,10 +858,10 @@
     "period": "1930–1938",
     "tier_label": "Mevzuat / Tutanak",
     "referans": "Prusya Din, Eğitim ve Tıp İşleri Bakanlığı Yönergesi (29 Aralık 1900)",
-    "url": "",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "url": "https://scripta.bbf.dipf.de/viewer/image/985843438_0043/189/",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "bibliographic_ref"
+    "method": "digital_library"
   },
   {
     "key": "case-lubeck-bcg-ve-elixir-sulfanilamide-1930-2",
@@ -917,11 +917,11 @@
     "linked_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930",
     "period": "1930–1938",
     "tier_label": "Akademik Kitap",
-    "referans": "Christian Bonah, Étienne Lepicard & Volker Roelcke (eds.), La médecine expérimentale au tribunal: implications éthiques de quelques procès médicaux du XXe siècle européen (Paris: Éditions des archives contemporaines, 2003)",
-    "url": "https://search.worldcat.org/search?q=La+medecine+experimentale+au+tribunal+Bonah+Lepicard+Roelcke",
-    "verified_by": "Editorial Archive Audit (v2.5.3)",
+    "referans": "Christian Bonah, Étienne Lepicard & Volker Roelcke (eds.), La médecine expérimentale au tribunal: implications éthiques de quelques procès médicaux du XXe siècle européen (Paris: Éditions des archives contemporaines, 2003, ISBN 978-2-914610-15-5)",
+    "url": "https://search.worldcat.org/search?q=bn:9782914610155",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "bibliographic_ref"
   },
   {
     "key": "case-lubeck-bcg-ve-elixir-sulfanilamide-1930-7",
@@ -990,10 +990,10 @@
     "period": "1932–1972",
     "tier_label": "Belgesel",
     "referans": "The Deadly Deception (PBS / NOVA, 1993)",
-    "url": "https://www.imdb.com/find/?q=The+Deadly+Deception+NOVA+1993",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "url": "https://search.worldcat.org/title/55004681",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "digital_library"
   },
   {
     "key": "case-universite-reformu-tip-bilimi-1933-0",
@@ -1013,11 +1013,11 @@
     "linked_id": "universite-reformu-tip-bilimi-1933",
     "period": "1933–1946",
     "tier_label": "Akademik Kitap",
-    "referans": "Arnold Reisman, Turkey's Modernization: Refugees from Nazism and Atatürk's Vision (New Academia Publishing, 2006, ISBN 0-9777908-8-6)",
-    "url": "https://search.worldcat.org/search?q=Arnold+Reisman+Turkey+Modernization+Refugees+from+Nazism",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "Arnold Reisman, Turkey's Modernization: Refugees from Nazism and Atatürk's Vision (New Academia Publishing, 2006, ISBN 978-0-9777908-8-3)",
+    "url": "https://search.worldcat.org/search?q=bn:9780977790883",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "bibliographic_ref"
   },
   {
     "key": "case-universite-reformu-tip-bilimi-1933-2",
@@ -1097,11 +1097,11 @@
     "linked_id": "ravensbruck-ve-birim-731",
     "period": "1935–1947",
     "tier_label": "Akademik Kitap",
-    "referans": "Paul Weindling, Victims and Survivors of Nazi Human Experiments (Bloomsbury, 2014)",
-    "url": "https://search.worldcat.org/search?q=Paul+Weindling+Victims+and+Survivors+of+Nazi+Human+Experiments",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "Paul Weindling, Victims and Survivors of Nazi Human Experiments (Bloomsbury, 2014, ISBN 978-1-4411-7990-6)",
+    "url": "https://search.worldcat.org/search?q=bn:9781441179906",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "bibliographic_ref"
   },
   {
     "key": "case-ravensbruck-ve-birim-731-2",
@@ -1266,10 +1266,10 @@
     "period": "1951–2026",
     "tier_label": "Belgesel",
     "referans": "The Way of All Flesh (BBC, Yön. Adam Curtis, 1997)",
-    "url": "https://www.imdb.com/find/?q=The+Way+of+All+Flesh+1997+Adam+Curtis",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "url": "https://www.themoviedb.org/movie/321825",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "institutional"
   },
   {
     "key": "case-henrietta-lacks-hela-1951-4",
@@ -1397,11 +1397,11 @@
     "linked_id": "porto-riko-enovid-denemeleri-1956",
     "period": "1956–1970",
     "tier_label": "Mevzuat / Tutanak",
-    "referans": "U.S. Senate Subcommittee on Monopoly, Competitive Problems in the Drug Industry: Oral Contraceptives (Nelson Pill Hearings, 1970)",
-    "url": "https://search.worldcat.org/search?q=Competitive+Problems+in+the+Drug+Industry+Oral+Contraceptives+1970",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "U.S. Senate Subcommittee on Monopoly, Competitive Problems in the Drug Industry: Oral Contraceptives (Nelson Pill Hearings, 1970; pt. 15, SuDoc Y 4.Sm 1/2:D 84/pt 15)",
+    "url": "https://mocat.library.unt.edu/catalog/907-11148",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "institutional"
   },
   {
     "key": "case-porto-riko-enovid-denemeleri-1956-2",
@@ -1434,10 +1434,10 @@
     "period": "1956–1970",
     "tier_label": "Mahkeme Kararı / Tutanak",
     "referans": "New York State Association for Retarded Children v. Carey (Willowbrook Uzlaşma Kararı), 393 F. Supp. 715 (E.D.N.Y. 1975)",
-    "url": "",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "url": "https://law.justia.com/cases/federal/district-courts/FSupp/393/715/1452641/",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "bibliographic_ref"
+    "method": "institutional"
   },
   {
     "key": "case-willowbrook-ve-beecher-ifsasi-1956-1",
@@ -1482,10 +1482,10 @@
     "period": "1957–1962",
     "tier_label": "Birincil Arşiv",
     "referans": "U.S. FDA History Archives – Frances Oldham Kelsey and the Kefauver-Harris Drug Amendments of 1962",
-    "url": "https://catalog.archives.gov/search?q=Frances+Oldham+Kelsey+thalidomide",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "url": "https://www.fda.gov/about-fda/fda-history-exhibits/frances-oldham-kelsey-medical-reviewer-famous-averting-public-health-tragedy",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "primary_archive"
   },
   {
     "key": "case-talidomid-ve-frances-kelsey-1957-1",
@@ -1841,9 +1841,9 @@
     "linked_id": "yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973",
     "period": "1973–2000",
     "tier_label": "Akademik Kitap",
-    "referans": "Elena R. Gutiérrez, Fertile Matters: The Politics of Mexican-Origin Women's Reproduction (Austin: University of Texas Press, 2008)",
-    "url": "",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "Elena R. Gutiérrez, Fertile Matters: The Politics of Mexican-Origin Women's Reproduction (Austin: University of Texas Press, 2008, ISBN 978-0-292-71682-7)",
+    "url": "https://search.worldcat.org/search?q=bn:9780292716827",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
     "method": "bibliographic_ref"
   },
@@ -1986,10 +1986,10 @@
     "period": "1978–2014",
     "tier_label": "Hakemli Makale",
     "referans": "O. Hamzaoğlu, M. Yavuz, G. Türker & H. Savlı, 'Air pollution and heavy metal concentration in colostrum and meconium in two different districts of an industrial city: a preliminary report', International Medical Journal, 21(1), 2014, 77–82",
-    "url": "https://search.worldcat.org/search?q=Hamzaoglu+Air+pollution+heavy+metal+colostrum+meconium",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "url": "https://avesis.kocaeli.edu.tr/yayin/65564dc6-b29b-4f44-8836-c830199a6743/air-pollution-and-heavy-metal-concentration-in-colostrum-and-meconium-in-two-different-districts-of-an-industrial-city-a-preliminary-report",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "institutional"
   },
   {
     "key": "case-asbest-mezotelyoma-ve-dilovasi-1978-8",
@@ -2537,11 +2537,11 @@
     "linked_id": "bugunun-karanlik-odalari-veri-onyargisi",
     "period": "1993–Günümüz",
     "tier_label": "Popüler Bilim / Araştırmacı Gazetecilik",
-    "referans": "Caroline Criado Perez, Invisible Women (2019; Türkçe: Görünmez Kadınlar)",
-    "url": "https://search.worldcat.org/search?q=Caroline+Criado+Perez+Invisible+Women",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "Caroline Criado Perez, Invisible Women (Chatto & Windus, 2019, ISBN 978-1-78474-172-3; Türkçe: Görünmez Kadınlar)",
+    "url": "https://search.worldcat.org/search?q=bn:9781784741723",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "bibliographic_ref"
   },
   {
     "key": "case-bugunun-karanlik-odalari-veri-onyargisi-4",

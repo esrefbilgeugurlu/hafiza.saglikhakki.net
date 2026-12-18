@@ -6,6 +6,7 @@ import Link from "next/link";
 import type { GelecekRehberVerisi, Locale } from "@/types/archive";
 import type { UiStrings } from "@/lib/archive-data";
 import { useImageLightbox } from "./ImageLightboxContext";
+import { responsiveImage } from "@/lib/responsive-image";
 
 export function FutureGuideView({
   data,
@@ -75,7 +76,7 @@ export function FutureGuideView({
             className="group relative block aspect-[16/9] w-full cursor-zoom-in overflow-hidden focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[var(--navy)]"
           >
             <img
-              src="/archive-media/plate-main-message-bridge.webp"
+              {...responsiveImage("/archive-media/plate-main-message-bridge.webp", "(min-width: 1024px) 50vw, 100vw")}
               loading="lazy"
               decoding="async"
               alt={

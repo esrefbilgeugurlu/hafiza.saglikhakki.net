@@ -114,6 +114,13 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "18 Aralık 2026",
+      "surum": "v2.5.4",
+      "baslik": "Duyarlı WebP Görselleri (G60), 13 Kaynağın Kalıcı Kayda Yükseltilmesi, 839 Sayılı Kanun Sayfa Künyesi, 404 Başlıkları ve Bakım Belgesi Senkronu",
+      "aciklama": "Kartlar, önizlemeler ve satır içi figürler artık 320/640/960 piksellik ve tam boyutlu WebP kopyaları srcset ile yüklüyor; büyütme ekranları orijinal dosyaları göstermeye devam ediyor (Atlas sayfasında görsel yükü yaklaşık yarıya indi). Görsel varyantları için npm run images komutu ve G60 CI kilidi eklendi. 13 arama bağlantısı doğrulanmış ISBN'li WorldCat kayıtlarına, IMDb/TMDB/WorldCat (OCLC) belgesel kayıtlarına, FDA tarih sergisine, UNT Monthly Catalog kaydına ve Kocaeli Üniversitesi AVESİS kaydına yükseltildi; arama bağlantısı sayısı 18'den 5'e indi. #17 için 839 sayılı Kanun'un Resmî Cerîde (Sayı 384) sayfa künyesi tıpkıbasımdan doğrulandı: s. 1471–1473, Md. 6 s. 1472. 404 sayfalarına dile göre sekme başlıkları eklendi; MAINTAINING.md sayıları güncellenerek G56 kilidine bağlandı. Bağlantısı olmayan 5 kaynağa doğrulanmış kalıcı adres eklendi (Platon, Yasalar 720 · Perseus; Celsus, Prooemium · LacusCurtius; 1900 Prusya Yönergesi · DIPF taraması; Willowbrook, 393 F. Supp. 715 · Justia; Gutiérrez 2008 · ISBN). İngilizce metinlerde yazım birliği (ABD İngilizcesi) sağlandı.",
+      "bagli_vaka_id": "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926"
+    },
+    {
+      "tarih": "18 Aralık 2026",
       "surum": "v2.5.3",
       "baslik": "G46–G58 TR/EN Paritesi, Bonah 2003 & Roelcke 2017 PDF/THDBD DOI & 12 ISBN Yükseltmesi, Docs Senkronu, Tipografik Çerçeve, Çift Dilli 404 & Güvenlik Başlıkları",
       "aciklama": "TR/EN parite eksikleri (#01 gladyatörler, #15 Piliyoti, #17 belirsizlik birleşimi, #25 altı okul/1.000 çocuk, Slayt 05/11/16, birincil belge alt yazıları, #29 2023 depremleri, #5 5.000–10.000 nüfus, #49 1847 Viyana, medya alt yazıları) eşitlendi. #20 Lübeck Bonah vd. (2003) ve Roelcke (2017) tam metin PDF bağlantısı ile #09 Yıldırım (2023) THDBD DOI (10.5505/TurkHijyen.2023.60420) güncellendi; 12 doğrulanmış Open Library ISBN'si kalıcı WorldCat ISBN bağlantılarına (bibliographic_ref) geçirildi. docs/ ve README.md güncel v2.5.3 sayılarına çekilerek CI kilidine bağlandı; #23 için etiketli tipografik çerçeve, çift dilli 404 sayfaları ve next.config.ts güvenlik başlıkları eklendi.",

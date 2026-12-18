@@ -22,7 +22,7 @@ Bu rehber **Tıbbın Hafızası / Memory of Medicine** (`https://hafiza.saglikha
 ## 2. İçerik Güncelleme & Her Değişiklikte Otomatik CI Kontrolü
 
 - `.github/workflows/ci-parity.yml`, `main` dalına yapılan her `push` ve `pull_request` işleminde otomatik çalışır:
-  1. `node scripts/verify-parity.mjs` — TR & EN vaka (`47`), nesne (`9`), Gölge Arşiv (`17+11`), etik eşik (`26`), toplam kaynak sayısı eşitliği, Atlas kanıt katmanı sınırı (`5` standart etiket), tıpkıbasım dosyalarının varlığı ve `CITATION.cff` DOI kontrolü.
+  1. `node scripts/verify-parity.mjs` — TR & EN vaka (`54`), nesne (`14`), Gölge Arşiv (`22+19`), etik eşik (`35`), toplam kaynak sayısı eşitliği, Atlas kanıt katmanı sınırı (`5` standart etiket), tıpkıbasım dosyalarının varlığı ve `CITATION.cff` DOI kontrolü.
   2. `npx tsc --noEmit && npm run build` — Tip güvenliği ve statik sayfa üretimi.
   3. `node scripts/verify-parity.mjs --check-sitemap` — `sitemap.xml` üretim bütünlüğü.
 - Yerel bir içerik veya PDF değişikliği yaptığınızda commit öncesi sırayla çalıştırın:
@@ -31,6 +31,18 @@ Bu rehber **Tıbbın Hafızası / Memory of Medicine** (`https://hafiza.saglikha
   node scripts/generate-facilitator-guide-pdfs.mjs
   node scripts/verify-parity.mjs && npx tsc --noEmit && npm run build
   ```
+
+---
+
+## 2a. Arşiv Görseli Ekleme / Değiştirme (Duyarlı Görsel Varyantları · G60)
+
+- Kartlar, küçük önizlemeler ve satır içi figürler `data/image-variants.json` içindeki WebP varyantlarını (`public/archive-media/w/`) `srcset` ile kullanır; büyütme/lightbox ekranları her zaman orijinal dosyayı gösterir.
+- `public/archive-media/` altına yeni bir görsel eklediğinizde veya bir görseli değiştirdiğinizde commit öncesi çalıştırın:
+  ```bash
+  npm run images
+  ```
+  Bu komut 320/640/960 piksellik ve tam boyutlu WebP kopyalarını üretir ve manifesti günceller. Varyantı eksik görsel olduğunda `verify-parity.mjs` (G60) CI'da hata verir.
+- Komut `sharp` kütüphanesini kullanır (`next` paketinin isteğe bağlı bağımlılığı olarak `npm ci` ile kurulur).
 
 ---
 

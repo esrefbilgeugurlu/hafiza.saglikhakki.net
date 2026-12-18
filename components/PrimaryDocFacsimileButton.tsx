@@ -5,6 +5,7 @@ import { ZoomIn } from "lucide-react";
 import type { BirincilBelgeKaydi, Locale } from "@/types/archive";
 import { formatMediaLicense } from "@/lib/archive-data";
 import { useImageLightbox } from "./ImageLightboxContext";
+import { responsiveImage } from "@/lib/responsive-image";
 
 /**
  * Clickable parchment-framed primary document facsimile thumbnail that opens the zoomable lightbox.
@@ -43,7 +44,7 @@ export function PrimaryDocFacsimileButton({
         className="group relative flex w-full cursor-zoom-in items-center justify-center overflow-hidden rounded bg-[#EFEBE2] p-1.5 dark:bg-[#1E1D1A] focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[var(--navy)]"
       >
         <img
-          src={src}
+          {...responsiveImage(src, "(min-width: 768px) 50vw, 100vw")}
           alt={alt}
           loading="lazy"
           className={`mx-auto w-full object-contain transition-transform duration-200 group-hover:scale-[1.01] ${

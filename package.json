@@ -8,7 +8,8 @@
     "prebuild": "node scripts/generate-sitemap-lastmod.mjs && node scripts/build-client-data.mjs && node scripts/generate-citation-verification.mjs && node scripts/generate-open-data.mjs",
     "build": "next build",
     "start": "next start",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "images": "node scripts/generate-image-variants.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.511.0",

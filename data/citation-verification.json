@@ -6,22 +6,22 @@
     "ref_hash": "39de723b0406"
   },
   "case-antik-cag-beden-hiyerarsisi-1": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "bibliographic_ref",
-    "ref_hash": "53b5599bfdc8"
+    "method": "institutional",
+    "ref_hash": "ed7271cb20ed"
   },
   "case-antik-cag-beden-hiyerarsisi-2": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "bibliographic_ref",
-    "ref_hash": "593325b7a743"
+    "method": "institutional",
+    "ref_hash": "c04a2d9489cf"
   },
   "case-antik-cag-beden-hiyerarsisi-3": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "12bf3bc004f4"
+    "method": "bibliographic_ref",
+    "ref_hash": "0d77b3a20861"
   },
   "case-antik-cag-beden-hiyerarsisi-4": {
     "verified_by": "Editorial Archive Audit (v2.5.3)",
@@ -60,10 +60,10 @@
     "ref_hash": "d6e48ac6e5df"
   },
   "case-ingiltere-anatomi-yasasi-1832-1": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "4234347e2bc8"
+    "method": "bibliographic_ref",
+    "ref_hash": "c0b847292c00"
   },
   "case-ingiltere-anatomi-yasasi-1832-2": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -138,10 +138,10 @@
     "ref_hash": "0933666aacdf"
   },
   "case-anarcha-betsey-lucy-1845-5": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "261becb33ae0"
+    "method": "institutional",
+    "ref_hash": "0793cc047a8e"
   },
   "case-itaatsizligin-tibbilesmesi-1851-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -360,10 +360,10 @@
     "ref_hash": "c5810949e593"
   },
   "case-erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926-0": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
     "method": "primary_archive",
-    "ref_hash": "f57ad7350f91"
+    "ref_hash": "6f9fefd11d69"
   },
   "case-erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926-1": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -378,10 +378,10 @@
     "ref_hash": "8c05b3e5a05d"
   },
   "case-kuresel-ojeni-ve-aktion-t4-1927-0": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "a5d272165d4d"
+    "method": "bibliographic_ref",
+    "ref_hash": "d1d5ad5679bf"
   },
   "case-kuresel-ojeni-ve-aktion-t4-1927-1": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -426,10 +426,10 @@
     "ref_hash": "33059d688877"
   },
   "case-lubeck-bcg-ve-elixir-sulfanilamide-1930-1": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "bibliographic_ref",
-    "ref_hash": "93b6cce7efa7"
+    "method": "digital_library",
+    "ref_hash": "822dfd29e628"
   },
   "case-lubeck-bcg-ve-elixir-sulfanilamide-1930-2": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -456,10 +456,10 @@
     "ref_hash": "995d808cdf1d"
   },
   "case-lubeck-bcg-ve-elixir-sulfanilamide-1930-6": {
-    "verified_by": "Editorial Archive Audit (v2.5.3)",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "f9ff257cf86b"
+    "method": "bibliographic_ref",
+    "ref_hash": "4f8fe1c791d4"
   },
   "case-lubeck-bcg-ve-elixir-sulfanilamide-1930-7": {
     "verified_by": "Editorial Archive Audit (v2.5.3)",
@@ -492,10 +492,10 @@
     "ref_hash": "8fc163f75956"
   },
   "case-tuskegee-frengi-deneyi-1932-2": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "0bec24932dd0"
+    "method": "digital_library",
+    "ref_hash": "da4417b27ceb"
   },
   "case-universite-reformu-tip-bilimi-1933-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -504,10 +504,10 @@
     "ref_hash": "48b493c72df9"
   },
   "case-universite-reformu-tip-bilimi-1933-1": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "922f3b49e23d"
+    "method": "bibliographic_ref",
+    "ref_hash": "47cc65d9be96"
   },
   "case-universite-reformu-tip-bilimi-1933-2": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -546,10 +546,10 @@
     "ref_hash": "4acee0c8d4a3"
   },
   "case-ravensbruck-ve-birim-731-1": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "333fbd55b999"
+    "method": "bibliographic_ref",
+    "ref_hash": "1081f9963629"
   },
   "case-ravensbruck-ve-birim-731-2": {
     "verified_by": "Editorial Archive Audit (v2.5.1)",
@@ -630,10 +630,10 @@
     "ref_hash": "64ffa834521d"
   },
   "case-henrietta-lacks-hela-1951-3": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "bd890dfd283c"
+    "method": "institutional",
+    "ref_hash": "16b6f373d786"
   },
   "case-henrietta-lacks-hela-1951-4": {
     "verified_by": "Editorial Archive Audit (v2.5.1)",
@@ -696,10 +696,10 @@
     "ref_hash": "54c3e0035ac3"
   },
   "case-porto-riko-enovid-denemeleri-1956-1": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "ca6922a06cf7"
+    "method": "institutional",
+    "ref_hash": "4b32c131c2a4"
   },
   "case-porto-riko-enovid-denemeleri-1956-2": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -714,10 +714,10 @@
     "ref_hash": "9a4a0cab4b49"
   },
   "case-willowbrook-ve-beecher-ifsasi-1956-0": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "bibliographic_ref",
-    "ref_hash": "bda57e4d0b3a"
+    "method": "institutional",
+    "ref_hash": "4046ff6e2daf"
   },
   "case-willowbrook-ve-beecher-ifsasi-1956-1": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -738,10 +738,10 @@
     "ref_hash": "a309dba43ea2"
   },
   "case-talidomid-ve-frances-kelsey-1957-0": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "b538d241b58f"
+    "method": "primary_archive",
+    "ref_hash": "f4a4664a77dc"
   },
   "case-talidomid-ve-frances-kelsey-1957-1": {
     "verified_by": "Editorial Archive Audit (v2.5.3)",
@@ -918,10 +918,10 @@
     "ref_hash": "5c4165763cfa"
   },
   "case-yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973-3": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
     "method": "bibliographic_ref",
-    "ref_hash": "fc8632c52a90"
+    "ref_hash": "6d3dedaab6ec"
   },
   "case-cuzzam-damgalamasi-ve-turkan-saylan-1976-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -990,10 +990,10 @@
     "ref_hash": "01f15bb943c7"
   },
   "case-asbest-mezotelyoma-ve-dilovasi-1978-7": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "f080772741fe"
+    "method": "institutional",
+    "ref_hash": "35b486bc3ec2"
   },
   "case-asbest-mezotelyoma-ve-dilovasi-1978-8": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -1266,10 +1266,10 @@
     "ref_hash": "db4cb0da28c0"
   },
   "case-bugunun-karanlik-odalari-veri-onyargisi-3": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "2399618a760b"
+    "method": "bibliographic_ref",
+    "ref_hash": "165153625466"
   },
   "case-bugunun-karanlik-odalari-veri-onyargisi-4": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",

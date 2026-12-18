@@ -29,6 +29,9 @@ export default function RootNotFoundPage() {
       lang="tr"
       className={`${newsreader.variable} ${inter.variable} ${jetbrainsMono.variable}`}
     >
+      <head>
+        <title>Sayfa Bulunamadı / Page Not Found · Tıbbın Hafızası / Memory of Medicine</title>
+      </head>
       <body className="flex min-h-screen items-center justify-center bg-[var(--bg)] px-4 py-12 text-[var(--ink)] antialiased">
         <main className="w-full max-w-xl space-y-6 rounded-md border border-[var(--border)] bg-[var(--surface)] p-8 text-center">
           <div className="font-mono-code text-xs font-semibold uppercase tracking-widest text-[var(--burgundy)]">

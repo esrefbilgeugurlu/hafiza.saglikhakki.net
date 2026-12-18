@@ -10,6 +10,7 @@ import {
   type UiStrings,
 } from "@/lib/archive-data";
 import { getMediaFraming } from "@/lib/media-framing";
+import { responsiveImage } from "@/lib/responsive-image";
 
 type EraKey = "ALL" | "ERA_1" | "ERA_2" | "ERA_3" | "ERA_4";
 
@@ -258,7 +259,7 @@ export function ChronologicalTimeline({
                     return (
                       <div className="aspect-[16/10] w-full shrink-0 overflow-hidden rounded border border-[var(--border)] bg-[#EFEBE2] dark:bg-[#1E1D1A] sm:aspect-auto sm:h-28 sm:w-44">
                         <img
-                          src={media.src}
+                          {...responsiveImage(media.src, "(min-width: 640px) 176px, 100vw")}
                           alt={media.caption[locale]}
                           loading="lazy"
                           decoding="async"

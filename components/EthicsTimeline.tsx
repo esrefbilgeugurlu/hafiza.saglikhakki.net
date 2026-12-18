@@ -13,6 +13,7 @@ import {
 } from "@/lib/archive-data";
 import { getMediaFraming } from "@/lib/media-framing";
 import { useImageLightbox } from "./ImageLightboxContext";
+import { responsiveImage } from "@/lib/responsive-image";
 
 export function EthicsTimeline({
   milestones,
@@ -132,7 +133,7 @@ export function EthicsTimeline({
                           className="group relative block aspect-[16/10] w-full cursor-zoom-in overflow-hidden bg-[#EFEBE2] dark:bg-[#1E1D1A] focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[var(--navy)]"
                         >
                           <img
-                            src={media.src}
+                            {...responsiveImage(media.src, "(min-width: 640px) 240px, 100vw")}
                             alt={media.caption[locale]}
                             loading="lazy"
                             decoding="async"

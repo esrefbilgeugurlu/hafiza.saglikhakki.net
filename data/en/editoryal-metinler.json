@@ -114,6 +114,13 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "December 18, 2026",
+      "surum": "v2.5.4",
+      "baslik": "Responsive WebP Images (G60), 13 Sources Upgraded to Stable Records, Law No. 839 Page Citation, 404 Titles & Maintenance Guide Sync",
+      "aciklama": "Cards, thumbnails and inline figures now load 320/640/960 px and full-size WebP copies via srcset, while zoom views keep the original files (image weight on the Atlas page roughly halved). Added the npm run images command and a G60 CI guard for image variants. Upgraded 13 search links to verified ISBN-based WorldCat records, IMDb/TMDB/WorldCat (OCLC) documentary records, the FDA history exhibit, a UNT Monthly Catalog record and a Kocaeli University AVESIS record, reducing search links from 18 to 5. For #17, verified the Resmî Cerîde (No. 384) page citation of Law No. 839 from the facsimile: pp. 1471–1473, Art. 6 on p. 1472. Added language-specific titles to the 404 pages and synced MAINTAINING.md counts under the G56 guard. Added verified stable links to 5 previously unlinked sources (Plato, Laws 720 via Perseus; Celsus, Prooemium via LacusCurtius; the 1900 Prussian Directive via the DIPF scan; Willowbrook, 393 F. Supp. 715 via Justia; Gutiérrez 2008 via ISBN) and aligned English spelling to US usage.",
+      "bagli_vaka_id": "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926"
+    },
+    {
+      "tarih": "December 18, 2026",
       "surum": "v2.5.3",
       "baslik": "G46–G58 TR/EN Parity, Bonah 2003 & Roelcke 2017 PDF/THDBD DOI & 12 ISBN Upgrades, Docs Sync, Typographic Frame, Bilingual 404 & Security Headers",
       "aciklama": "Aligned TR/EN parity gaps (#01 gladiators, #15 Piliyoti, #17 merged Law No. 839 limits, #25 six schools/1,000 children, Slides 05/11/16, facsimile credits, #29 Feb 2023 earthquakes, #5 health-centre ratio, #49 1847 Vienna mothers, media captions). Corrected #20 Bonah et al. (2003) and Roelcke (2017) JLU Gießen PDF, added #09 Yıldırım (2023) THDBD DOI (10.5505/TurkHijyen.2023.60420), and upgraded 12 Open Library-verified ISBNs to permanent WorldCat ISBN references. Synced docs/ and README.md with a new G56 CI check, added an explicit typographic archival frame for #23, bilingual 404 pages, and next.config.ts security headers.",

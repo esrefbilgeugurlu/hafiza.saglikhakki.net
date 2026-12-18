@@ -5,6 +5,7 @@ import { ZoomIn } from "lucide-react";
 import { useImageLightbox } from "./ImageLightboxContext";
 import { formatMediaDateLabel, formatMediaLicense } from "@/lib/archive-data";
 import type { Locale } from "@/types/archive";
+import { responsiveImage } from "@/lib/responsive-image";
 
 export function ZoomableArchiveFigure({
   src,
@@ -47,7 +48,7 @@ export function ZoomableArchiveFigure({
         className="group relative flex w-full cursor-zoom-in items-center justify-center bg-[#EFEBE2] p-3 sm:p-5 dark:bg-[#1E1D1A] focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[var(--navy)]"
       >
         <img
-          src={src}
+          {...responsiveImage(src, "(min-width: 1024px) 768px, 100vw", { minOriginalWidth: 768 })}
           alt={alt}
           className="max-h-[420px] w-auto max-w-full rounded-sm object-contain transition-transform duration-200 group-hover:scale-[1.01]"
         />

@@ -6,6 +6,7 @@ import { ArrowUpRight, FileText, Frame, UserCheck, ZoomIn } from "lucide-react";
 import type { GolgeArsivVerisi, Locale } from "@/types/archive";
 import { formatMediaDateLabel, formatMediaLicense, getShadowMedia, type UiStrings } from "@/lib/archive-data";
 import { useImageLightbox } from "./ImageLightboxContext";
+import { responsiveImage } from "@/lib/responsive-image";
 
 type ShadowTab = "reclaimed" | "silence";
 
@@ -115,7 +116,7 @@ export function ShadowArchiveView({
                         className="group relative flex w-full cursor-zoom-in items-center justify-center bg-[#EFEBE2] p-2.5 dark:bg-[#1E1D1A] focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[var(--navy)]"
                       >
                         <img
-                          src={media.src}
+                          {...responsiveImage(media.src, "(min-width: 1280px) 600px, (min-width: 768px) 50vw, 100vw", { minOriginalWidth: 640 })}
                           alt={media.caption[locale]}
                           loading="lazy"
                           decoding="async"

@@ -488,18 +488,56 @@ function main() {
     }
   }
 
+  // G60 Responsive Image Variant Guard: every raster under public/archive-media
+  // must be listed in data/image-variants.json and every listed file must exist
+  // (regenerate with `npm run images`).
+  {
+    const variantManifest = JSON.parse(
+      fs.readFileSync(path.join(ROOT, "data", "image-variants.json"), "utf8")
+    );
+    const mediaRoot = path.join(ROOT, "public", "archive-media");
+    const walkMedia = (dir) =>
+      fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
+        const full = path.join(dir, entry.name);
+        if (entry.isDirectory()) return full === path.join(mediaRoot, "w") ? [] : walkMedia(full);
+        return /\.(jpe?g|png|webp)$/i.test(entry.name) ? [full] : [];
+      });
+    for (const file of walkMedia(mediaRoot)) {
+      const src = "/archive-media/" + path.relative(mediaRoot, file).split(path.sep).join("/");
+      assert.ok(
+        Array.isArray(variantManifest[src]) && variantManifest[src].length > 0,
+        `G60 image ${src} missing from data/image-variants.json (run npm run images)`
+      );
+    }
+    for (const [src, candidates] of Object.entries(variantManifest)) {
+      for (const candidate of candidates) {
+        assert.ok(
+          fs.existsSync(path.join(ROOT, "public", candidate.src)),
+          `G60 variant file missing: ${candidate.src} (for ${src})`
+        );
+      }
+      const largest = candidates[candidates.length - 1].src;
+      assert.ok(
+        largest === src || largest.endsWith("-full.webp"),
+        `G60 largest srcset candidate for ${src} must be the original or its full-size WebP copy`
+      );
+    }
+  }
+
   // G56 Public Docs & README Stale Counter Guard
   const DOCS_STALE_PATTERNS = [
     "34 vaka", "34 cases", "9 nesne", "9 gündelik nesne", "9 everyday medical",
     "14 portre", "11 çerçeve", "11 boş tipografik", "11 typographic",
     "16 slayt", "16-slide", "20 dönüm", "20 etik/hukuki", "20 bioethical",
     "15 tıpkıbasım + 4 boa", "54 vaka, 14 nesne",
+    "vaka (`47`)", "(`17+11`)", "etik eşik (`26`)", "nesne (`9`)",
   ];
   for (const docRel of [
     "README.md",
     "docs/PROJE-BASVURU-METNI.md",
     "docs/PROJECT-BRIEF-EN.md",
     "docs/GENCLIK-ATOLYESI-REHBERI.md",
+    "MAINTAINING.md",
   ]) {
     const rawDocLower = fs.readFileSync(path.join(ROOT, docRel), "utf8").toLocaleLowerCase("tr-TR");
     for (const stale of DOCS_STALE_PATTERNS) {

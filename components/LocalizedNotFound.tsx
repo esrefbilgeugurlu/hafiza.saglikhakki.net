@@ -14,6 +14,12 @@ export function LocalizedNotFound({
   const isEn = pathname.startsWith("/en") || (!pathname.startsWith("/tr") && defaultLocale === "en");
 
   return (
+    <>
+    <title>
+      {isEn
+        ? "Page Not Found | Memory of Medicine"
+        : "Sayfa Bulunamadı | Tıbbın Hafızası"}
+    </title>
     <section
       aria-labelledby="not-found-heading"
       className="mx-auto my-8 max-w-2xl space-y-6 rounded-md border border-[var(--border)] bg-[var(--surface)] p-6 text-center sm:p-10"
@@ -80,5 +86,6 @@ export function LocalizedNotFound({
         </Link>
       </div>
     </section>
+    </>
   );
 }

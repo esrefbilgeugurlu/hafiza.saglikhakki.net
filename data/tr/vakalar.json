@@ -33,19 +33,23 @@
       {
         "tur": "Birincil Arşiv",
         "referans": "Platon, Yasalar (Nomoi / Laws, Kitap IV, 720c–e)",
-        "kanit_notu": "Özgür yurttaş hekiminin hastayı ikna ederek tedavi etmesi ile köle hekiminin rıza aramadan emrederek reçete yazması arasındaki ayrımı betimler."
+        "kanit_notu": "Özgür yurttaş hekiminin hastayı ikna ederek tedavi etmesi ile köle hekiminin rıza aramadan emrederek reçete yazması arasındaki ayrımı betimler.",
+        "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0166%3Abook%3D4%3Apage%3D720",
+        "url_etiketi": "Perseus Dijital Kütüphanesi (Bury çev.)"
       },
       {
         "tur": "Birincil Arşiv",
         "referans": "Aulus Cornelius Celsus, De Medicina (Prooemium / Önsöz, MS 1. yüzyıl)",
-        "kanit_notu": "İskenderiye'de Herophilos ve Erasistratos'un hükümdarlardan teslim alınan idam mahkûmları üzerindeki canlı otopsi tartışmasını aktaran başlıca klasik metindir."
+        "kanit_notu": "İskenderiye'de Herophilos ve Erasistratos'un hükümdarlardan teslim alınan idam mahkûmları üzerindeki canlı otopsi tartışmasını aktaran başlıca klasik metindir.",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Celsus/Prooemium*.html",
+        "url_etiketi": "LacusCurtius (Loeb 1935, kamu malı)"
       },
       {
         "tur": "Akademik Kitap",
-        "referans": "Heinrich von Staden, Herophilus: The Art of Medicine in Early Alexandria (Cambridge University Press, 1989)",
+        "referans": "Heinrich von Staden, Herophilus: The Art of Medicine in Early Alexandria (Cambridge University Press, 1989, ISBN 978-0-521-23646-1)",
         "kanit_notu": "İskenderiye dönemi insan diseksiyonu ve mahkûmlar üzerindeki erken müdahalelere dair günümüze ulaşan ikincil antik aktarımları inceler.",
-        "url": "https://search.worldcat.org/search?q=Heinrich+von+Staden+Herophilus+Cambridge+1989",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://search.worldcat.org/search?q=bn:9780521236461",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Akademik Kitap",
@@ -161,8 +165,8 @@
         "tur": "Akademik Kitap",
         "referans": "Ruth Richardson, Death, Dissection and the Destitute (1987; 2. baskı, University of Chicago Press, 2001, ISBN 978-0-226-71240-6)",
         "kanit_notu": "1832 Yasası'nın toplumsal sınıf etkilerini, mezar soygunculuğu krizini ve yoksulluk korkusunu arşiv kayıtlarıyla çözümler (2. baskı, 2001: Part II: The Act [Ch. 4–8, s. 75–218] ve Part III: The Aftermath [Ch. 9–11, s. 219–284]).",
-        "url": "https://search.worldcat.org/search?q=Ruth+Richardson+Death+Dissection+and+the+Destitute",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://search.worldcat.org/search?q=bn:9780226712406",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Hakemli Makale",
@@ -360,8 +364,8 @@
         "tur": "Belgesel",
         "referans": "Remembering Anarcha (Yön. Josh Carples, 2021)",
         "kanit_notu": "Montgomery'deki Anarcha, Betsey ve Lucy anma girişimini ve toplumsal karşı-hafıza mücadelesini görsel tanıklıkla aktarır.",
-        "url": "https://www.imdb.com/find/?q=Remembering+Anarcha",
-        "url_etiketi": "IMDb'de Ara"
+        "url": "https://www.imdb.com/title/tt10873174/",
+        "url_etiketi": "IMDb Kaydı"
       }
     ],
     "inclusion": {
@@ -990,7 +994,7 @@
     "kaynaklar": [
       {
         "tur": "Mevzuat / Tutanak",
-        "referans": "839 Sayılı Sıtma Mücadelesi Kanunu (Kabul: 13.05.1926, Resmî Cerîde 29.05.1926, Sayı: 384; Md. 3 ücretsiz kinin, Md. 6 15–65 yaş drenaj yükümlülüğü, Md. 13 köy nakli)",
+        "referans": "839 Sayılı Sıtma Mücadelesi Kanunu (Kabul: 13.05.1926, Resmî Cerîde 29.05.1926, Sayı: 384, s. 1471–1473; Md. 3 ücretsiz kinin, Md. 6 (s. 1472) 15–65 yaş drenaj yükümlülüğü, Md. 13 köy nakli)",
         "kanit_notu": "Ücretsiz kinin dağıtımı, 15–65 yaş arası drenaj yükümlülüğü ve sıtma mücadele bölgelerindeki yasal yetkilerin özgün kanun metnini doğrular.",
         "url": "https://www.resmigazete.gov.tr/arsiv/384.pdf",
         "url_etiketi": "Resmî Cerîde (Sayı: 384)"
@@ -1047,10 +1051,10 @@
     "kaynaklar": [
       {
         "tur": "Akademik Kitap",
-        "referans": "Henry Friedlander, The Origins of Nazi Genocide: From Euthanasia to the Final Solution (University of North Carolina Press, 1995)",
+        "referans": "Henry Friedlander, The Origins of Nazi Genocide: From Euthanasia to the Final Solution (University of North Carolina Press, 1995, ISBN 978-0-8078-2208-1)",
         "kanit_notu": "Aktion T4 kapsamında engelli çocuklar ve yetişkinlere yönelik sistematik gazlama ve tıbbi öldürme merkezlerinin işleyişini belgeler.",
-        "url": "https://search.worldcat.org/search?q=Henry+Friedlander+Origins+of+Nazi+Genocide",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://search.worldcat.org/search?q=bn:9780807822081",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Mevzuat / Tutanak",
@@ -1170,7 +1174,9 @@
       {
         "tur": "Mevzuat / Tutanak",
         "referans": "Prusya Din, Eğitim ve Tıp İşleri Bakanlığı Yönergesi (29 Aralık 1900)",
-        "kanit_notu": "Teşhis, tedavi ve bağışıklama dışındaki araştırmalarda bilgilendirilmiş açık rızayı (Einwilligung) şart koşan ilk resmî bakanlık yönergesi."
+        "kanit_notu": "Teşhis, tedavi ve bağışıklama dışındaki araştırmalarda bilgilendirilmiş açık rızayı (Einwilligung) şart koşan ilk resmî bakanlık yönergesi.",
+        "url": "https://scripta.bbf.dipf.de/viewer/image/985843438_0043/189/",
+        "url_etiketi": "BBF / DIPF Tarama (Centralblatt 1901, s. 188–189)"
       },
       {
         "tur": "Mevzuat / Tutanak",
@@ -1202,10 +1208,10 @@
       },
       {
         "tur": "Akademik Kitap",
-        "referans": "Christian Bonah, Étienne Lepicard & Volker Roelcke (eds.), La médecine expérimentale au tribunal: implications éthiques de quelques procès médicaux du XXe siècle européen (Paris: Éditions des archives contemporaines, 2003)",
+        "referans": "Christian Bonah, Étienne Lepicard & Volker Roelcke (eds.), La médecine expérimentale au tribunal: implications éthiques de quelques procès médicaux du XXe siècle européen (Paris: Éditions des archives contemporaines, 2003, ISBN 978-2-914610-15-5)",
         "kanit_notu": "Lübeck BCG aşısı davası ve kurumsal hesap verebilirlik üzerine kapsamlı tarihî ve etik derleme.",
-        "url": "https://search.worldcat.org/search?q=La+medecine+experimentale+au+tribunal+Bonah+Lepicard+Roelcke",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://search.worldcat.org/search?q=bn:9782914610155",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Akademik Kitap",
@@ -1281,8 +1287,8 @@
         "tur": "Belgesel",
         "referans": "The Deadly Deception (PBS / NOVA, 1993)",
         "kanit_notu": "Hayatta kalan deneklerin ve hemşire Eunice Rivers etrafındaki kurumsal yapının birincil görsel/sözlü tanıklıklarını içerir.",
-        "url": "https://www.imdb.com/find/?q=The+Deadly+Deception+NOVA+1993",
-        "url_etiketi": "IMDb'de Ara"
+        "url": "https://search.worldcat.org/title/55004681",
+        "url_etiketi": "WorldCat Kaydı (OCLC 55004681)"
       }
     ],
     "inclusion": {
@@ -1326,10 +1332,10 @@
       },
       {
         "tur": "Akademik Kitap",
-        "referans": "Arnold Reisman, Turkey's Modernization: Refugees from Nazism and Atatürk's Vision (New Academia Publishing, 2006, ISBN 0-9777908-8-6)",
+        "referans": "Arnold Reisman, Turkey's Modernization: Refugees from Nazism and Atatürk's Vision (New Academia Publishing, 2006, ISBN 978-0-9777908-8-3)",
         "kanit_notu": "1933 sonrası Türkiye tıp fakültelerine ve Hıfzıssıhha kurumlarına katılan göçmen bilim insanlarının katkılarını ve kadro belgelerini inceler (ilgili bölümler: Atatürk's 'Üniversite Reformu', The Émigrés, The Healers).",
-        "url": "https://search.worldcat.org/search?q=Arnold+Reisman+Turkey+Modernization+Refugees+from+Nazism",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://search.worldcat.org/search?q=bn:9780977790883",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Hakemli Makale",
@@ -1447,10 +1453,10 @@
       },
       {
         "tur": "Akademik Kitap",
-        "referans": "Paul Weindling, Victims and Survivors of Nazi Human Experiments (Bloomsbury, 2014)",
+        "referans": "Paul Weindling, Victims and Survivors of Nazi Human Experiments (Bloomsbury, 2014, ISBN 978-1-4411-7990-6)",
         "kanit_notu": "Nazi toplama kampı kurbanlarının biyografilerini, sağ kalan sayılarını ve savaş sonrası tazminat arşivlerini doğrular.",
-        "url": "https://search.worldcat.org/search?q=Paul+Weindling+Victims+and+Survivors+of+Nazi+Human+Experiments",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://search.worldcat.org/search?q=bn:9781441179906",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Akademik Kitap",
@@ -1687,8 +1693,8 @@
         "tur": "Belgesel",
         "referans": "The Way of All Flesh (BBC, Yön. Adam Curtis, 1997)",
         "kanit_notu": "Lacks ailesinin tanıklıklarına ve HeLa mirasının görsel arşivine yer verir.",
-        "url": "https://www.imdb.com/find/?q=The+Way+of+All+Flesh+1997+Adam+Curtis",
-        "url_etiketi": "IMDb'de Ara"
+        "url": "https://www.themoviedb.org/movie/321825",
+        "url_etiketi": "TMDB Kaydı"
       },
       {
         "tur": "Gazetecilik / Güncel Kayıt",
@@ -1866,10 +1872,10 @@
       },
       {
         "tur": "Mevzuat / Tutanak",
-        "referans": "U.S. Senate Subcommittee on Monopoly, Competitive Problems in the Drug Industry: Oral Contraceptives (Nelson Pill Hearings, 1970)",
+        "referans": "U.S. Senate Subcommittee on Monopoly, Competitive Problems in the Drug Industry: Oral Contraceptives (Nelson Pill Hearings, 1970; pt. 15, SuDoc Y 4.Sm 1/2:D 84/pt 15)",
         "kanit_notu": "1970 Senato oturumlarında yüksek doz oral kontraseptiflerin yan etki ve bilgilendirme eksikliği tanıklıklarını kayıt altına alır.",
-        "url": "https://search.worldcat.org/search?q=Competitive+Problems+in+the+Drug+Industry+Oral+Contraceptives+1970",
-        "url_etiketi": "WorldCat'te Ara (1970 Oturumları)"
+        "url": "https://mocat.library.unt.edu/catalog/907-11148",
+        "url_etiketi": "Monthly Catalog Kaydı (UNT)"
       },
       {
         "tur": "Akademik Kitap",
@@ -1921,7 +1927,9 @@
       {
         "tur": "Mahkeme Kararı / Tutanak",
         "referans": "New York State Association for Retarded Children v. Carey (Willowbrook Uzlaşma Kararı), 393 F. Supp. 715 (E.D.N.Y. 1975)",
-        "kanit_notu": "Willowbrook kurumundaki koşullara son veren ve kurum içi zorunlu deney/ihmal sistemini hukuken sona erdiren federal mahkeme uzlaşma kararı."
+        "kanit_notu": "Willowbrook kurumundaki koşullara son veren ve kurum içi zorunlu deney/ihmal sistemini hukuken sona erdiren federal mahkeme uzlaşma kararı.",
+        "url": "https://law.justia.com/cases/federal/district-courts/FSupp/393/715/1452641/",
+        "url_etiketi": "Justia Karar Metni"
       },
       {
         "tur": "Hakemli Makale",
@@ -1981,8 +1989,8 @@
         "tur": "Birincil Arşiv",
         "referans": "U.S. FDA History Archives – Frances Oldham Kelsey and the Kefauver-Harris Drug Amendments of 1962",
         "kanit_notu": "FDA inceleme görevlisi Dr. Frances Kelsey'nin 1960–1962 yazışmalarını ve 1962 Kefauver-Harris ilaç etkinlik/onam değişikliğini belgeler.",
-        "url": "https://catalog.archives.gov/search?q=Frances+Oldham+Kelsey+thalidomide",
-        "url_etiketi": "NARA'da Ara"
+        "url": "https://www.fda.gov/about-fda/fda-history-exhibits/frances-oldham-kelsey-medical-reviewer-famous-averting-public-health-tragedy",
+        "url_etiketi": "FDA Tarih Sergisi"
       },
       {
         "tur": "Akademik Kitap",
@@ -2392,8 +2400,10 @@
       },
       {
         "tur": "Akademik Kitap",
-        "referans": "Elena R. Gutiérrez, Fertile Matters: The Politics of Mexican-Origin Women's Reproduction (Austin: University of Texas Press, 2008)",
-        "kanit_notu": "Los Angeles County–USC hastanesinde Meksika kökenli göçmen kadınlara yönelik rızasız tüp ligasyonu uygulamalarını ve Madrigal v. Quilligan davasını belgeler."
+        "referans": "Elena R. Gutiérrez, Fertile Matters: The Politics of Mexican-Origin Women's Reproduction (Austin: University of Texas Press, 2008, ISBN 978-0-292-71682-7)",
+        "kanit_notu": "Los Angeles County–USC hastanesinde Meksika kökenli göçmen kadınlara yönelik rızasız tüp ligasyonu uygulamalarını ve Madrigal v. Quilligan davasını belgeler.",
+        "url": "https://search.worldcat.org/search?q=bn:9780292716827",
+        "url_etiketi": "WorldCat (ISBN)"
       }
     ],
     "inclusion": {
@@ -2544,8 +2554,8 @@
         "tur": "Hakemli Makale",
         "referans": "O. Hamzaoğlu, M. Yavuz, G. Türker & H. Savlı, 'Air pollution and heavy metal concentration in colostrum and meconium in two different districts of an industrial city: a preliminary report', International Medical Journal, 21(1), 2014, 77–82",
         "kanit_notu": "Kolostrum ve mekonyumdaki ağır metal bulgularının hakemli yayımlanmış ön raporu.",
-        "url": "https://search.worldcat.org/search?q=Hamzaoglu+Air+pollution+heavy+metal+colostrum+meconium",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://avesis.kocaeli.edu.tr/yayin/65564dc6-b29b-4f44-8836-c830199a6743/air-pollution-and-heavy-metal-concentration-in-colostrum-and-meconium-in-two-different-districts-of-an-industrial-city-a-preliminary-report",
+        "url_etiketi": "Kocaeli Üniversitesi AVESİS Kaydı"
       },
       {
         "tur": "Meslek Örgütü Raporu",
@@ -3208,10 +3218,10 @@
       },
       {
         "tur": "Popüler Bilim / Araştırmacı Gazetecilik",
-        "referans": "Caroline Criado Perez, Invisible Women (2019; Türkçe: Görünmez Kadınlar)",
+        "referans": "Caroline Criado Perez, Invisible Women (Chatto & Windus, 2019, ISBN 978-1-78474-172-3; Türkçe: Görünmez Kadınlar)",
         "kanit_notu": "Varsayılan erkek veri boşluğunun günlük tıp ve koruyucu donanım tasarımlarındaki etkilerini derler.",
-        "url": "https://search.worldcat.org/search?q=Caroline+Criado+Perez+Invisible+Women",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://search.worldcat.org/search?q=bn:9781784741723",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Uluslararası Kurum Belgesi",

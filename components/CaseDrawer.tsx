@@ -39,6 +39,7 @@ import {
   resolveCitationLink,
 } from "@/lib/archive-data";
 import { ObjectIllustration } from "./ObjectIllustration";
+import { responsiveImage } from "@/lib/responsive-image";
 
 type TabKey = "iktidar" | "isimler" | "direnis" | "bugun_kaynak";
 
@@ -281,7 +282,7 @@ export function CaseDrawer() {
                 className="group relative flex w-full cursor-zoom-in items-center justify-center bg-[#EFEBE2] p-2.5 sm:p-4 dark:bg-[#1E1D1A] focus:outline-none focus:ring-2 focus:ring-inset focus:ring-[var(--navy)]"
               >
                 <img
-                  src={media.src}
+                  {...responsiveImage(media.src, "(min-width: 768px) 640px, 100vw", { minOriginalWidth: 640 })}
                   alt={media.caption[locale]}
                   className="max-h-72 w-auto max-w-full rounded-sm object-contain transition-transform duration-200 group-hover:scale-[1.01] sm:max-h-80"
                 />

@@ -33,19 +33,23 @@
       {
         "tur": "Primary Archive",
         "referans": "Plato, Laws (Nomoi, Book IV, 720c–e)",
-        "kanit_notu": "Contrasts the free physician who informs and persuades free patients with the assistant physician who orders enslaved patients without explanation."
+        "kanit_notu": "Contrasts the free physician who informs and persuades free patients with the assistant physician who orders enslaved patients without explanation.",
+        "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0166%3Abook%3D4%3Apage%3D720",
+        "url_etiketi": "Perseus Digital Library (Bury trans.)"
       },
       {
         "tur": "Primary Archive",
         "referans": "Aulus Cornelius Celsus, De Medicina (Prooemium, 1st century CE)",
-        "kanit_notu": "Primary extant classical transmission documenting Herophilus and Erasistratus's alleged vivisection of condemned prisoners under Ptolemaic kings."
+        "kanit_notu": "Primary extant classical transmission documenting Herophilus and Erasistratus's alleged vivisection of condemned prisoners under Ptolemaic kings.",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Celsus/Prooemium*.html",
+        "url_etiketi": "LacusCurtius (Loeb 1935, public domain)"
       },
       {
         "tur": "Academic Book",
-        "referans": "Heinrich von Staden, Herophilus: The Art of Medicine in Early Alexandria (Cambridge University Press, 1989)",
+        "referans": "Heinrich von Staden, Herophilus: The Art of Medicine in Early Alexandria (Cambridge University Press, 1989, ISBN 978-0-521-23646-1)",
         "kanit_notu": "Analyzes surviving secondary classical testimonies regarding Alexandrian human dissection and prisoner experimentation.",
-        "url": "https://search.worldcat.org/search?q=Heinrich+von+Staden+Herophilus+Cambridge+1989",
-        "url_etiketi": "Search WorldCat"
+        "url": "https://search.worldcat.org/search?q=bn:9780521236461",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Academic Book",
@@ -161,8 +165,8 @@
         "tur": "Academic Book",
         "referans": "Ruth Richardson, Death, Dissection and the Destitute (1987; 2nd ed., University of Chicago Press, 2001, ISBN 978-0-226-71240-6)",
         "kanit_notu": "Analyzes the class politics of the 1832 Anatomy Act, grave-robbing panic, and working-class resistance (2nd ed., 2001: Part II: The Act [Ch. 4–8, pp. 75–218] and Part III: The Aftermath [Ch. 9–11, pp. 219–284]).",
-        "url": "https://search.worldcat.org/search?q=Ruth+Richardson+Death+Dissection+and+the+Destitute",
-        "url_etiketi": "Search WorldCat"
+        "url": "https://search.worldcat.org/search?q=bn:9780226712406",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Peer-Reviewed Article",
@@ -360,8 +364,8 @@
         "tur": "Documentary",
         "referans": "Remembering Anarcha (Dir. Josh Carples, 2021)",
         "kanit_notu": "Documents community-led memorialization reclaiming the names of Anarcha, Betsey, and Lucy in Montgomery.",
-        "url": "https://www.imdb.com/find/?q=Remembering+Anarcha",
-        "url_etiketi": "Search IMDb"
+        "url": "https://www.imdb.com/title/tt10873174/",
+        "url_etiketi": "IMDb Record"
       }
     ],
     "inclusion": {
@@ -618,7 +622,7 @@
     "ozet": "In 1900 the US Army Yellow Fever Commission (Walter Reed, James Carroll, Aristides Agramonte and Jesse W. Lazear) tested, on human volunteers in US-occupied Cuba, the hypothesis that yellow fever is transmitted by mosquitoes. The Commission drafted contracts remembered as the first written consent documents used systematically in research: the Spanish-language agreement with Antonio Benigno, dated 26 November 1900, set a minimum age, disclosed the risk of contracting the disease and fixed the payment to the volunteer. Commission member Jesse Lazear died of yellow fever in September 1900. The experiments proved the route of transmission, but exposing people to a deadly disease for payment, and the voluntariness of immigrants under military occupation, remain ethically contested. In 1901, nurse Clara Maass died in the immunisation experiments that continued in Havana.",
     "iktidar_faili_ve_mekanizma": "US military rule in Cuba after 1898; soldier volunteers within the army hierarchy; civilian immigrants in need of cash payment; risk transferred to the volunteer by contract while the Commission's liability was limited.",
     "silinen_isimler": [
-      "Antonio Benigno and the other civilian volunteers who signed contracts; while the story centred on the Commission members, their names survived only in archival files",
+      "Antonio Benigno and the other civilian volunteers who signed contracts; while the story centered on the Commission members, their names survived only in archival files",
       "Clara Maass (1876–1901), the nurse who died in the 1901 immunisation experiments"
     ],
     "direnis_ve_karsi_bellek": "The consent contract was itself the product of a social process involving the American Public Health Association, the US and Spanish governments, the press, and civilian and military volunteers (Güereña-Burgueño, 2002). The contracts preserved in the archive make the volunteers' names visible beyond the heroic narrative.",
@@ -915,7 +919,7 @@
       "Public Health Governance and Transparency",
       "Class Divide and Poverty"
     ],
-    "ozet": "Heybeliada Sanatorium, the first state sanatorium of the Republic of Turkey, opened on 15 August 1924 with 16 beds and a limited budget. Under the long tenures of chief physicians Dr. Tevfik İsmail Gökçe and Dr. Zülfü Sami Özgen it became the centre of a tuberculosis model based on open-air cure, nutrition and rest. The sanatorium set up a rehabilitation centre teaching patients able to work trades such as watch repair, photography, hosiery, saddlery and typing. It was also a site of clinical research in the early antibiotic era: in 1952 Gökçe published clinical experiments with isoniazid conducted at the sanatorium. Antibiotics ended the sanatorium era; the institution closed in the mid-2000s and its buildings are now the subject of conservation debates.",
+    "ozet": "Heybeliada Sanatorium, the first state sanatorium of the Republic of Turkey, opened on 15 August 1924 with 16 beds and a limited budget. Under the long tenures of chief physicians Dr. Tevfik İsmail Gökçe and Dr. Zülfü Sami Özgen it became the center of a tuberculosis model based on open-air cure, nutrition and rest. The sanatorium set up a rehabilitation center teaching patients able to work trades such as watch repair, photography, hosiery, saddlery and typing. It was also a site of clinical research in the early antibiotic era: in 1952 Gökçe published clinical experiments with isoniazid conducted at the sanatorium. Antibiotics ended the sanatorium era; the institution closed in the mid-2000s and its buildings are now the subject of conservation debates.",
     "iktidar_faili_ve_mekanizma": "Separation of tuberculosis patients from society and internal discipline; the sanatorium as both a health and a supervisory institution (Yılmaz, 2014); the relationship between poor patients' access and state patronage.",
     "silinen_isimler": [
       "Tuberculosis patients, many of them young and poor, recorded only by patient number",
@@ -990,7 +994,7 @@
     "kaynaklar": [
       {
         "tur": "Legislation / Transcript",
-        "referans": "Law No. 839 on Malaria Control (Enacted May 13, 1926; Resmî Cerîde May 29, 1926, No. 384; Art. 3 free quinine, Art. 6 drainage obligation ages 15–65, Art. 13 village relocation)",
+        "referans": "Law No. 839 on Malaria Control (Enacted May 13, 1926; Resmî Cerîde May 29, 1926, No. 384, pp. 1471–1473; Art. 3 free quinine, Art. 6 (p. 1472) drainage obligation ages 15–65, Art. 13 village relocation)",
         "kanit_notu": "Provides the primary official gazette text specifying free quinine distribution, compulsory rural drainage labor (ages 15–65), and administrative penalties.",
         "url": "https://www.resmigazete.gov.tr/arsiv/384.pdf",
         "url_etiketi": "Official Gazette (No. 384)"
@@ -1047,10 +1051,10 @@
     "kaynaklar": [
       {
         "tur": "Academic Book",
-        "referans": "Henry Friedlander, The Origins of Nazi Genocide: From Euthanasia to the Final Solution (University of North Carolina Press, 1995)",
+        "referans": "Henry Friedlander, The Origins of Nazi Genocide: From Euthanasia to the Final Solution (University of North Carolina Press, 1995, ISBN 978-0-8078-2208-1)",
         "kanit_notu": "Documents the bureaucratic machinery, psychiatric institutions, and systematic killings of Aktion T4.",
-        "url": "https://search.worldcat.org/search?q=Henry+Friedlander+Origins+of+Nazi+Genocide",
-        "url_etiketi": "Search WorldCat"
+        "url": "https://search.worldcat.org/search?q=bn:9780807822081",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Legislation / Transcript",
@@ -1170,7 +1174,9 @@
       {
         "tur": "Legislation / Transcript",
         "referans": "Prussian Minister of Religious, Educational and Medical Affairs Directive (December 29, 1900)",
-        "kanit_notu": "Earliest ministerial directive requiring explicit informed consent (Einwilligung) for non-therapeutic medical interventions."
+        "kanit_notu": "Earliest ministerial directive requiring explicit informed consent (Einwilligung) for non-therapeutic medical interventions.",
+        "url": "https://scripta.bbf.dipf.de/viewer/image/985843438_0043/189/",
+        "url_etiketi": "BBF / DIPF Scan (Centralblatt 1901, pp. 188–189)"
       },
       {
         "tur": "Legislation / Transcript",
@@ -1202,10 +1208,10 @@
       },
       {
         "tur": "Academic Book",
-        "referans": "Christian Bonah, Étienne Lepicard & Volker Roelcke (eds.), La médecine expérimentale au tribunal: implications éthiques de quelques procès médicaux du XXe siècle européen (Paris: Éditions des archives contemporaines, 2003)",
+        "referans": "Christian Bonah, Étienne Lepicard & Volker Roelcke (eds.), La médecine expérimentale au tribunal: implications éthiques de quelques procès médicaux du XXe siècle européen (Paris: Éditions des archives contemporaines, 2003, ISBN 978-2-914610-15-5)",
         "kanit_notu": "Historical and ethical volume analyzing the 1930 Lübeck BCG trial and institutional accountability.",
-        "url": "https://search.worldcat.org/search?q=La+medecine+experimentale+au+tribunal+Bonah+Lepicard+Roelcke",
-        "url_etiketi": "Search WorldCat"
+        "url": "https://search.worldcat.org/search?q=bn:9782914610155",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Academic Book",
@@ -1281,8 +1287,8 @@
         "tur": "Documentary",
         "referans": "The Deadly Deception (PBS / NOVA, 1993)",
         "kanit_notu": "Provides survivor testimony and archival television documentation from the Macon County study.",
-        "url": "https://www.imdb.com/find/?q=The+Deadly+Deception+NOVA+1993",
-        "url_etiketi": "Search IMDb"
+        "url": "https://search.worldcat.org/title/55004681",
+        "url_etiketi": "WorldCat Record (OCLC 55004681)"
       }
     ],
     "inclusion": {
@@ -1326,10 +1332,10 @@
       },
       {
         "tur": "Academic Book",
-        "referans": "Arnold Reisman, Turkey's Modernization: Refugees from Nazism and Atatürk's Vision (New Academia Publishing, 2006, ISBN 0-9777908-8-6)",
+        "referans": "Arnold Reisman, Turkey's Modernization: Refugees from Nazism and Atatürk's Vision (New Academia Publishing, 2006, ISBN 978-0-9777908-8-3)",
         "kanit_notu": "Chronicles how émigré physicians fleeing Nazi Germany reshaped Turkish medical curricula, clinics, and public-health institutes after 1933 (relevant chapters: Atatürk's 'Üniversite Reformu', The Émigrés, The Healers).",
-        "url": "https://search.worldcat.org/search?q=Arnold+Reisman+Turkey+Modernization+Refugees+from+Nazism",
-        "url_etiketi": "Search WorldCat"
+        "url": "https://search.worldcat.org/search?q=bn:9780977790883",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Peer-Reviewed Article",
@@ -1447,10 +1453,10 @@
       },
       {
         "tur": "Academic Book",
-        "referans": "Paul Weindling, Victims and Survivors of Nazi Human Experiments (Bloomsbury, 2014)",
+        "referans": "Paul Weindling, Victims and Survivors of Nazi Human Experiments (Bloomsbury, 2014, ISBN 978-1-4411-7990-6)",
         "kanit_notu": "Substantiates survivor rosters, victim biographies, and postwar documentation across Nazi medical experiments.",
-        "url": "https://search.worldcat.org/search?q=Paul+Weindling+Victims+and+Survivors+of+Nazi+Human+Experiments",
-        "url_etiketi": "Search WorldCat"
+        "url": "https://search.worldcat.org/search?q=bn:9781441179906",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Academic Book",
@@ -1687,8 +1693,8 @@
         "tur": "Documentary",
         "referans": "The Way of All Flesh (BBC, Dir. Adam Curtis, 1997)",
         "kanit_notu": "Presents Lacks family testimony and archival footage on biological specimen ownership.",
-        "url": "https://www.imdb.com/find/?q=The+Way+of+All+Flesh+1997+Adam+Curtis",
-        "url_etiketi": "Search IMDb"
+        "url": "https://www.themoviedb.org/movie/321825",
+        "url_etiketi": "TMDB Record"
       },
       {
         "tur": "Journalism / Current Legal Record",
@@ -1777,7 +1783,7 @@
       "R&D, Intellectual Property and Global Access"
     ],
     "ozet": "Two distinct reproductive health products illustrate a shared mechanism in which clinical efficacy, regulatory oversight, and risk disclosure to women failed. [DES · 1953–1971]: Synthetic estrogen DES (diethylstilbestrol) continued to be prescribed to millions of pregnant women for 18 years even after Dieckmann et al. (1953) showed it failed to prevent miscarriages; in 1971, Herbst et al. linked prenatal DES exposure to rare clear-cell vaginal adenocarcinoma in 'DES daughters.' [Dalkon Shield · 1970–1976]: Over the same era, Tatum et al. (1975) demonstrated in JAMA how the Dalkon Shield IUD's sheathed multifilament tail could wick vaginal bacteria upward via capillary action, while the CDC's 1983 epidemiological assessment documented an approximately fivefold higher risk of pelvic inflammatory disease compared with other IUDs.",
-    "iktidar_faili_ve_mekanizma": "Absence of premarket safety regulation for medical devices, aggressive marketing overriding null clinical trial evidence, and lax oversight of women's reproductive products.",
+    "iktidar_faili_ve_mekanizma": "Absence of premarket safety regulation for medical devices, aggressive marketing overriding unfavorable clinical trial evidence, and lax oversight of women's reproductive products.",
     "silinen_isimler": [
       "Mothers and 'DES daughters' facing intergenerational cancer and reproductive risks",
       "Thousands of women harmed or sterilized by Dalkon Shield pelvic sepsis"
@@ -1866,10 +1872,10 @@
       },
       {
         "tur": "Legislation / Transcript",
-        "referans": "U.S. Senate Subcommittee on Monopoly, Competitive Problems in the Drug Industry: Oral Contraceptives (Nelson Pill Hearings, 1970)",
+        "referans": "U.S. Senate Subcommittee on Monopoly, Competitive Problems in the Drug Industry: Oral Contraceptives (Nelson Pill Hearings, 1970; pt. 15, SuDoc Y 4.Sm 1/2:D 84/pt 15)",
         "kanit_notu": "Preserves the 1970 Senate testimony scrutinizing high-dose pill side effects and patient consent shortcomings.",
-        "url": "https://search.worldcat.org/search?q=Competitive+Problems+in+the+Drug+Industry+Oral+Contraceptives+1970",
-        "url_etiketi": "Search WorldCat (1970 Hearings)"
+        "url": "https://mocat.library.unt.edu/catalog/907-11148",
+        "url_etiketi": "Monthly Catalog Record (UNT)"
       },
       {
         "tur": "Academic Book",
@@ -1921,7 +1927,9 @@
       {
         "tur": "Court Ruling / Transcript",
         "referans": "New York State Association for Retarded Children v. Carey (Willowbrook Consent Judgment), 393 F. Supp. 715 (E.D.N.Y. 1975)",
-        "kanit_notu": "Federal consent decree ending institutional abuses and experimental exploitation at Willowbrook State School."
+        "kanit_notu": "Federal consent decree ending institutional abuses and experimental exploitation at Willowbrook State School.",
+        "url": "https://law.justia.com/cases/federal/district-courts/FSupp/393/715/1452641/",
+        "url_etiketi": "Justia Opinion Text"
       },
       {
         "tur": "Peer-Reviewed Article",
@@ -1981,8 +1989,8 @@
         "tur": "Primary Archive",
         "referans": "U.S. FDA History Archives – Frances Oldham Kelsey and the Kefauver-Harris Drug Amendments of 1962",
         "kanit_notu": "Establishes Frances Kelsey's FDA review files blocking thalidomide and the resulting 1962 Kefauver-Harris Amendments.",
-        "url": "https://catalog.archives.gov/search?q=Frances+Oldham+Kelsey+thalidomide",
-        "url_etiketi": "Search NARA"
+        "url": "https://www.fda.gov/about-fda/fda-history-exhibits/frances-oldham-kelsey-medical-reviewer-famous-averting-public-health-tragedy",
+        "url_etiketi": "FDA History Exhibit"
       },
       {
         "tur": "Academic Book",
@@ -2392,8 +2400,10 @@
       },
       {
         "tur": "Academic Book",
-        "referans": "Elena R. Gutiérrez, Fertile Matters: The Politics of Mexican-Origin Women's Reproduction (Austin: University of Texas Press, 2008)",
-        "kanit_notu": "Documents non-consensual tubal ligations of Mexican-origin women at Los Angeles County–USC Medical Center and Madrigal v. Quilligan."
+        "referans": "Elena R. Gutiérrez, Fertile Matters: The Politics of Mexican-Origin Women's Reproduction (Austin: University of Texas Press, 2008, ISBN 978-0-292-71682-7)",
+        "kanit_notu": "Documents non-consensual tubal ligations of Mexican-origin women at Los Angeles County–USC Medical Center and Madrigal v. Quilligan.",
+        "url": "https://search.worldcat.org/search?q=bn:9780292716827",
+        "url_etiketi": "WorldCat (ISBN)"
       }
     ],
     "inclusion": {
@@ -2544,8 +2554,8 @@
         "tur": "Peer-Reviewed Article",
         "referans": "O. Hamzaoğlu, M. Yavuz, G. Türker & H. Savlı, 'Air pollution and heavy metal concentration in colostrum and meconium in two different districts of an industrial city: a preliminary report', International Medical Journal, 21(1), 2014, 77–82",
         "kanit_notu": "Peer-reviewed preliminary report of the heavy-metal findings in colostrum and meconium.",
-        "url": "https://search.worldcat.org/search?q=Hamzaoglu+Air+pollution+heavy+metal+colostrum+meconium",
-        "url_etiketi": "Search WorldCat"
+        "url": "https://avesis.kocaeli.edu.tr/yayin/65564dc6-b29b-4f44-8836-c830199a6743/air-pollution-and-heavy-metal-concentration-in-colostrum-and-meconium-in-two-different-districts-of-an-industrial-city-a-preliminary-report",
+        "url_etiketi": "Kocaeli University AVESIS Record"
       },
       {
         "tur": "Professional Association Report",
@@ -3208,10 +3218,10 @@
       },
       {
         "tur": "Nonfiction / Investigative Journalism",
-        "referans": "Caroline Criado Perez, Invisible Women (2019)",
+        "referans": "Caroline Criado Perez, Invisible Women (Chatto & Windus, 2019, ISBN 978-1-78474-172-3)",
         "kanit_notu": "Synthesizes cross-sector evidence of clinical and ergonomic harm caused by gender data gaps.",
-        "url": "https://search.worldcat.org/search?q=Caroline+Criado+Perez+Invisible+Women",
-        "url_etiketi": "Search WorldCat"
+        "url": "https://search.worldcat.org/search?q=bn:9781784741723",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "International Agency Document",
