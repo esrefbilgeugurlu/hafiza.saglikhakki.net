@@ -2064,6 +2064,54 @@
     "method": "pubmed_doi"
   },
   {
+    "key": "case-gillick-karari-ergen-onami-1985-0",
+    "kind": "case",
+    "linked_id": "gillick-karari-ergen-onami-1985",
+    "period": "1985",
+    "tier_label": "Mahkeme Kararı",
+    "referans": "House of Lords, Gillick v West Norfolk and Wisbech Area Health Authority [1985] UKHL 7, [1986] AC 112 (17 October 1985).",
+    "url": "https://www.bailii.org/uk/cases/UKHL/1985/7.html",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "institutional"
+  },
+  {
+    "key": "case-gillick-karari-ergen-onami-1985-1",
+    "kind": "case",
+    "linked_id": "gillick-karari-ergen-onami-1985",
+    "period": "1985",
+    "tier_label": "Hakemli Makale",
+    "referans": "Robert Wheeler, 'Gillick or Fraser? A plea for consistency over competence in children', BMJ, 2006, 332(7545): 807 (PMID: 16601020, DOI: 10.1136/bmj.332.7545.807, PMC1432156).",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1432156/",
+    "verified_by": "Editorial Archive Audit (v2.5.5)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-gillick-karari-ergen-onami-1985-2",
+    "kind": "case",
+    "linked_id": "gillick-karari-ergen-onami-1985",
+    "period": "1985",
+    "tier_label": "Hakemli Makale",
+    "referans": "Anna Bart, Georgina A. Hall & Lynn Gillam, 'Gillick competence: an inadequate guide to the ethics of involving adolescents in decision-making', Journal of Medical Ethics, 2024, 50(3): 157–162 (PMID: 37169548, DOI: 10.1136/jme-2023-108930).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37169548/",
+    "verified_by": "Editorial Archive Audit (v2.5.5)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-gillick-karari-ergen-onami-1985-3",
+    "kind": "case",
+    "linked_id": "gillick-karari-ergen-onami-1985",
+    "period": "1985",
+    "tier_label": "Hakemli Makale",
+    "referans": "Maria Loades et al., 'Consenting for themselves: a qualitative study exploring a Gillick Competence assessment to enable adolescents to self-consent to low-risk online research', BMJ Open, 2025, 15(3): e090747 (PMID: 40037678, DOI: 10.1136/bmjopen-2024-090747, PMC11883880).",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11883880/",
+    "verified_by": "Editorial Archive Audit (v2.5.5)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi"
+  },
+  {
     "key": "case-hiv-aids-act-up-ve-hasta-devrimi-1987-0",
     "kind": "case",
     "linked_id": "hiv-aids-act-up-ve-hasta-devrimi-1987",

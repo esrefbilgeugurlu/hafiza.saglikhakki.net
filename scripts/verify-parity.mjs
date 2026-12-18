@@ -84,20 +84,26 @@ function main() {
     sunum: readJson("data/en/sunum.json"),
   };
 
-  assert.equal(tr.vakalar.length, 54, "TR cases count must be 54");
-  assert.equal(en.vakalar.length, 54, "EN cases count must be 54");
+  assert.equal(tr.vakalar.length, 55, "TR cases count must be 55");
+  assert.equal(en.vakalar.length, 55, "EN cases count must be 55");
   assert.deepEqual(
     tr.vakalar.map((v) => v.id),
     en.vakalar.map((v) => v.id),
     "TR and EN case IDs and ordering must match"
   );
 
+  // Enforce exact 8-axis filter taxonomy parity (TR & EN)
+  const trAxes = new Set(tr.vakalar.flatMap((v) => v.eksenler));
+  const enAxes = new Set(en.vakalar.flatMap((v) => v.eksenler));
+  assert.equal(trAxes.size, 8, `TR unique axes must be 8, got ${trAxes.size}: ${[...trAxes].join(", ")}`);
+  assert.equal(enAxes.size, 8, `EN unique axes must be 8, got ${enAxes.size}: ${[...enAxes].join(", ")}`);
+
   const sortedTr = [...tr.vakalar].sort((a, b) => a.yil_siralama - b.yil_siralama);
   const sortedEn = [...en.vakalar].sort((a, b) => a.yil_siralama - b.yil_siralama);
   assert.deepEqual(
     sortedTr.map((v) => v.id),
     sortedEn.map((v) => v.id),
-    "Sorted TR and EN case numbering sequence (#01/54..#54/54) must match identically"
+    "Sorted TR and EN case numbering sequence (#01/55..#55/55) must match identically"
   );
 
   // Permanent internal cross-link CI guard (zero broken bagli_vaka_id / bagli_vaka_idler 404s)
@@ -223,7 +229,7 @@ function main() {
   const enCitations = en.vakalar.reduce((sum, v) => sum + v.kaynaklar.length, 0);
   const expectedMasterBib = trCitations + tr.etik.length;
   assert.equal(trCitations, enCitations, "TR and EN total case citations must match");
-  assert.ok(trCitations >= 228, `Expected >= 228 case citations, got ${trCitations}`);
+  assert.ok(trCitations >= 232, `Expected >= 232 case citations, got ${trCitations}`);
 
   // Verify Y1 badge-vs-source-tier alignment, Y2 honest search labels, Y4 per-citation URL parity, and TR===EN tier counts
   const searchUrlPattern =
@@ -412,8 +418,8 @@ function main() {
     "EN Slide 01 must reflect 35 ethics milestones"
   );
   assert.ok(
-    tr.sunum.slaytlar[0].alt_baslik.includes("54") && en.sunum.slaytlar[0].alt_baslik.includes("54"),
-    "TR and EN Slide 01 subtitles must both reflect 54 documented cases"
+    tr.sunum.slaytlar[0].alt_baslik.includes("55") && en.sunum.slaytlar[0].alt_baslik.includes("55"),
+    "TR and EN Slide 01 subtitles must both reflect 55 documented cases"
   );
   assert.ok(
     !en.sunum.slaytlar[0].alt_baslik.includes("47 documented"),
@@ -477,6 +483,7 @@ function main() {
       "28 etik", "28 ethics", "(28)", "28 dönüm", "28 milestones",
       "34 etik", "34 ethics", "(34)", "34 dönüm", "34 milestones",
       "52 belgeli", "52 case", "52 vaka", "52 dossiers",
+      "54 belgeli", "54 case", "54 vaka", "54 dossiers",
       "17+11", "18+12", "20+13", "33 gölge", "33 shadow",
       "20 isim + 13", "20 named figures + 13", "20 reclaimed names + 13",
       "11 nesne", "11 tıbbi", "11 medical", "11 material objects",
@@ -529,7 +536,7 @@ function main() {
     "34 vaka", "34 cases", "9 nesne", "9 gündelik nesne", "9 everyday medical",
     "14 portre", "11 çerçeve", "11 boş tipografik", "11 typographic",
     "16 slayt", "16-slide", "20 dönüm", "20 etik/hukuki", "20 bioethical",
-    "15 tıpkıbasım + 4 boa", "54 vaka, 14 nesne",
+    "15 tıpkıbasım + 4 boa", "54 vaka", "54 cases", "54 belgeli", "54 vakalık",
     "vaka (`47`)", "(`17+11`)", "etik eşik (`26`)", "nesne (`9`)",
   ];
   for (const docRel of [
@@ -591,54 +598,19 @@ function main() {
     }
   }
 
-  // G27 Facilitator Guide #NN dossier-number parity check against sorted vakalar.json
-  const guideRaw = fs.readFileSync(path.join(ROOT, "scripts/generate-facilitator-guide-pdfs.mjs"), "utf8");
-  const trGuideSection = guideRaw.slice(guideRaw.indexOf("  tr: {"), guideRaw.indexOf("  en: {"));
-  const enGuideSection = guideRaw.slice(guideRaw.indexOf("  en: {"), guideRaw.indexOf("function buildGuideHtml"));
-  const STOP_WORDS = new Set([
-    "the", "and", "for", "bir", "veya", "ile", "icin", "olan", "gibi", "yasa", "yasasi", "kanun",
-    "kanunu", "kodu", "vaka", "case", "with", "from", "that", "this", "laws", "acts", "code",
-    "human", "rights", "medical",
-  ]);
-  const normToks = (s) =>
-    s
-      .toLocaleLowerCase("tr-TR")
-      .replace(/['’".,:;()&/%–—-]/g, " ")
-      .replace(/ç/g, "c")
-      .replace(/ğ/g, "g")
-      .replace(/ı/g, "i")
-      .replace(/ö/g, "o")
-      .replace(/ş/g, "s")
-      .replace(/ü/g, "u")
-      .replace(/â|î|û/g, (ch) => ({ "â": "a", "î": "i", "û": "u" }[ch]))
-      .split(/\s+/)
-      .filter((w) => (w.length >= 3 || /^\d{2,}$/.test(w)) && !STOP_WORDS.has(w));
-  const TOKEN_ALIASES = {
-    "normu": ["doz", "formuller", "norm", "baseline", "dosing"],
-    "algoritma": ["onyargisi", "karanlik", "bias", "dark"],
-    "ekolojisi": ["gonulluler", "faz", "ecology", "volunteers", "trials"],
-    "dina": ["silikozis"],
-    "hekim": ["oncu", "kadin"],
-  };
-  for (const [locLabel, sectionText, sortedArr] of [
-    ["TR", trGuideSection, sortedTr],
-    ["EN", enGuideSection, sortedEn],
-  ]) {
-    for (const m of sectionText.matchAll(/#(\d{2})\s+([^,#.;()"\n]+(?:\([^)]*\))?)/g)) {
-      const idx = Number(m[1]) - 1;
-      assert.ok(idx >= 0 && idx < sortedArr.length, `G27 out-of-range #${m[1]} in ${locLabel} facilitator guide`);
-      const target = sortedArr[idx];
-      const hay = normToks(`${target.baslik} ${target.kisa_baslik} ${target.id}`).join(" ");
-      const refToks = normToks(m[2]);
-      const matched = refToks.some((tok) => {
-        if (hay.includes(tok) || hay.includes(tok.slice(0, Math.max(4, tok.length - 1)))) return true;
-        const aliases = TOKEN_ALIASES[tok];
-        return aliases ? aliases.some((a) => hay.includes(a)) : false;
-      });
-      assert.ok(
-        matched,
-        `G27 #${m[1]} mismatch in ${locLabel} guide: '${m[0].trim()}' does not match sorted case #${m[1]} (${target.id}: ${target.baslik})`
-      );
+  // G27 Validate single-source workshop modules (atolye_modulleri in sunum.json)
+  for (const [locLabel, sunumData] of [["TR", tr.sunum], ["EN", en.sunum]]) {
+    assert.ok(
+      Array.isArray(sunumData.atolye_modulleri) && sunumData.atolye_modulleri.length === 4,
+      `G27 ${locLabel} sunum.json must contain 4 atolye_modulleri`
+    );
+    for (const mod of sunumData.atolye_modulleri) {
+      for (const cid of mod.vaka_idler || []) {
+        assert.ok(
+          validCaseIds.has(cid),
+          `G27 broken workshop module link in ${locLabel} Module ${mod.kod}: ${cid}`
+        );
+      }
     }
   }
 
@@ -657,7 +629,7 @@ function main() {
   if (CHECK_SITEMAP) {
     const sitemapLastmod = readJson("data/sitemap-lastmod.json");
     assert.equal(Object.keys(sitemapLastmod.routes).length, 9, "sitemap-lastmod routes count must be 9");
-    assert.equal(Object.keys(sitemapLastmod.cases).length, 54, "sitemap-lastmod cases count must be 54");
+    assert.equal(Object.keys(sitemapLastmod.cases).length, 55, "sitemap-lastmod cases count must be 55");
     const expectedRouteAndCaseDates = new Set(
       [...Object.values(sitemapLastmod.routes), ...Object.values(sitemapLastmod.cases)].map((d) =>
         new Date(d).toISOString()
@@ -673,10 +645,10 @@ function main() {
       const xml = fs.readFileSync(bodyPath, "utf8");
       const trLocs = (xml.match(/\/tr\/atlas\//g) || []).length;
       const enLocs = (xml.match(/\/en\/atlas\//g) || []).length;
-      assert.ok(trLocs >= 54, `Expected >= 54 TR case URLs in sitemap, got ${trLocs}`);
-      assert.ok(enLocs >= 54, `Expected >= 54 EN case URLs in sitemap, got ${enLocs}`);
+      assert.ok(trLocs >= 55, `Expected >= 55 TR case URLs in sitemap, got ${trLocs}`);
+      assert.ok(enLocs >= 55, `Expected >= 55 EN case URLs in sitemap, got ${enLocs}`);
       const lastmods = Array.from(xml.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)).map((m) => m[1]);
-      assert.ok(lastmods.length >= 126, `Expected >= 126 <lastmod> entries in sitemap, got ${lastmods.length}`);
+      assert.ok(lastmods.length >= 128, `Expected >= 128 <lastmod> entries in sitemap, got ${lastmods.length}`);
       for (const lm of lastmods) {
         assert.ok(!Number.isNaN(Date.parse(lm)), `Invalid ISO <lastmod> timestamp: ${lm}`);
       }
@@ -719,7 +691,7 @@ function main() {
         const htmlPath = path.join(ROOT, ".next/server/app", loc, "atlas", `${vaka.id}.html`);
         if (fs.existsSync(htmlPath)) {
           const html = fs.readFileSync(htmlPath, "utf8");
-          const expectedTag = loc === "tr" ? `DOSYA #${num} / 54` : `DOSSIER #${num} / 54`;
+          const expectedTag = loc === "tr" ? `DOSYA #${num} / 55` : `DOSSIER #${num} / 55`;
           assert.ok(
             html.includes(expectedTag),
             `Expected '${expectedTag}' in ${loc}/atlas/${vaka.id}.html`
@@ -743,8 +715,45 @@ function main() {
     }
   }
 
+  // Non-failing editorial quality reports (§4.2b readability, §4.3 time-sensitive phrases, §4.6 US spelling)
+  for (const [locLabel, arr] of [["TR", tr.vakalar], ["EN", en.vakalar]]) {
+    let longCount = 0;
+    for (const v of arr) {
+      const cleaned = v.ozet.replace(/\b(Dr|Prof|Md|Art|Arts|No|St|Rev|vs|et al|U\.S|S\.E|İ\.Ü|D\. Md)\./g, "$1§");
+      for (const s of cleaned.split(/(?:[.!?]+|\n+)\s*/).filter(Boolean)) {
+        if (s.trim().split(/\s+/).filter(Boolean).length > 40) longCount++;
+      }
+    }
+    if (longCount > 0) {
+      console.warn(`[INFO] Readability: ${locLabel} has ${longCount} ozet sentence(s) > 40 words.`);
+    }
+  }
+  const timeHits = [];
+  for (const rel of ["data/tr/vakalar.json", "data/en/vakalar.json", "data/tr/etik-cizelge.json", "data/en/etik-cizelge.json", "data/tr/sunum.json", "data/en/sunum.json"]) {
+    const raw = fs.readFileSync(path.join(ROOT, rel), "utf8");
+    for (const m of raw.matchAll(/(?:[A-ZÇĞİÖŞÜa-zçğıöşü]+\s+20\d\d\s+itibarıyla|as of\s+[A-Za-z]+\s+20\d\d)/gi)) {
+      timeHits.push(`${rel}: "${m[0]}"`);
+    }
+  }
+  if (timeHits.length > 0) {
+    console.log(`[INFO] Time-sensitive phrases (${timeHits.length}) for 6-month currency check: ${timeHits.join(" | ")}`);
+  }
+  const britHits = [];
+  const enAllow = /Harmonisation|Haemophilia|Open Government Licence|Immunisierungsversuche|National Centre for Truth/i;
+  for (const rel of ["data/en/vakalar.json", "data/en/golge-arsiv.json", "data/en/sunum.json", "data/en/editoryal-metinler.json"]) {
+    const lines = fs.readFileSync(path.join(ROOT, rel), "utf8").split("\n");
+    lines.forEach((ln, idx) => {
+      if (enAllow.test(ln) || /"referans"/.test(ln)) return;
+      const m = ln.match(/\b(haem\w+|foet\w+|\w+isation|immunised|sterilised|apologised|organised|criticised|criminalised|industrialised|urbanised|utilised|recognised|prioritised|centralised|marginalised|institutionalised|stigmatised|criminalises)\b/i);
+      if (m) britHits.push(`${rel}:${idx + 1} (${m[0]})`);
+    });
+  }
+  if (britHits.length > 0) {
+    console.warn(`[INFO] Potential UK spellings (${britHits.length}): ${britHits.join(", ")}`);
+  }
+
   console.log(
-    `Parity OK: ${tr.vakalar.length} cases, ${trCitations} citations (TR/EN), ${trTiers.size} evidence tiers, ${tr.nesneler.length} objects, ${tr.golge.ismi_geri_verilenler.length}+${tr.golge.arsivsel_sessizlik.length} shadows, ${tr.etik.length} milestones.`
+    `Parity OK: ${tr.vakalar.length} cases, ${trCitations} citations (TR/EN), ${trTiers.size} evidence tiers, ${trAxes.size} axes, ${tr.nesneler.length} objects, ${tr.golge.ismi_geri_verilenler.length}+${tr.golge.arsivsel_sessizlik.length} shadows, ${tr.etik.length} milestones.`
   );
 }
 

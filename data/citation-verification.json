@@ -1031,6 +1031,30 @@
     "method": "pubmed_doi",
     "ref_hash": "d12cdb5423b6"
   },
+  "case-gillick-karari-ergen-onami-1985-0": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "institutional",
+    "ref_hash": "cbce39236393"
+  },
+  "case-gillick-karari-ergen-onami-1985-1": {
+    "verified_by": "Editorial Archive Audit (v2.5.5)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "646a913b4835"
+  },
+  "case-gillick-karari-ergen-onami-1985-2": {
+    "verified_by": "Editorial Archive Audit (v2.5.5)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "f7644bfe02e5"
+  },
+  "case-gillick-karari-ergen-onami-1985-3": {
+    "verified_by": "Editorial Archive Audit (v2.5.5)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "eeddf670e3b1"
+  },
   "case-hiv-aids-act-up-ve-hasta-devrimi-1987-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",

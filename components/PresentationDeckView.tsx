@@ -11,18 +11,24 @@ import {
   Presentation,
   ZoomIn,
 } from "lucide-react";
-import type { Locale, SunumVerisi, Vaka } from "@/types/archive";
+import type { Locale, SunumVerisi } from "@/types/archive";
 import { useCaseDrawer } from "./CaseDrawerContext";
 import { useImageLightbox } from "./ImageLightboxContext";
 import { responsiveImage } from "@/lib/responsive-image";
 
 type ViewMode = "stage" | "grid" | "pdf";
 
+export interface PresentationCaseRef {
+  id: string;
+  baslik: string;
+  donem: string;
+}
+
 interface PresentationDeckViewProps {
   sunum: SunumVerisi;
   altPdfUrl: string;
   locale: Locale;
-  vakalar: Vaka[];
+  vakalar: PresentationCaseRef[];
 }
 
 export function PresentationDeckView({
@@ -41,7 +47,7 @@ export function PresentationDeckView({
   const current = slaytlar[activeIndex] ?? slaytlar[0];
 
   const vakaMap = useMemo(() => {
-    const map = new Map<string, Vaka>();
+    const map = new Map<string, PresentationCaseRef>();
     for (const vaka of vakalar) {
       map.set(vaka.id, vaka);
     }

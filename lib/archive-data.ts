@@ -685,7 +685,7 @@ export function getOpenArchiveLinks(
   return portals;
 }
 
-export function isSpecialTransparencyCase(vaka: Vaka): boolean {
+export function isSpecialTransparencyCase(vaka: Pick<Vaka, "kanit_seviyesi">): boolean {
   const lvl = vaka.kanit_seviyesi;
   return (
     lvl.includes("Söylenti") ||

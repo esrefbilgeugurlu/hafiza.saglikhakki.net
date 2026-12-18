@@ -53,7 +53,22 @@ export default async function AtlasPage({
         </p>
       </header>
 
-      <AtlasArchive vakalar={vakalar} locale={locale} ui={ui} />
+      <AtlasArchive
+        vakalar={vakalar.map((v) => ({
+          id: v.id,
+          baslik: v.baslik,
+          donem: v.donem,
+          yil_siralama: v.yil_siralama,
+          cografya: v.cografya,
+          kapsam: v.kapsam,
+          eksenler: v.eksenler,
+          ozet: v.ozet,
+          kanit_seviyesi: v.kanit_seviyesi,
+          extraSearchText: v.silinen_isimler.join(" "),
+        }))}
+        locale={locale}
+        ui={ui}
+      />
     </div>
   );
 }

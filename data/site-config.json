@@ -19,8 +19,8 @@
       ]
     },
     "alt_baslik": {
-      "tr": "Tıp Tarihinde Bilimsel İlerlemeler, Etik İhlaller, Unutulan Yaşamlar ve İnsan Hakları Mücadelesi",
-      "en": "A Digital Archive of Medical Progress, Ethical Violations, Forgotten Lives, and Human Rights Struggles"
+      "tr": "Beden, İktidar ve Adil Tıp İçin Dijital Arşiv",
+      "en": "Digital Archive on Bodies, Power, and Equitable Healthcare"
     },
     "alan_adi": "https://hafiza.saglikhakki.net",
     "varsayilan_dil": "tr",
@@ -29,7 +29,7 @@
       "en"
     ],
     "program_baglantisi": "https://hafizavegenclik.org/projeler",
-    "surum": "v2.5.4",
+    "surum": "v2.5.5",
     "son_guncelleme": {
       "tr": "18 Aralık 2026",
       "en": "18 December 2026"

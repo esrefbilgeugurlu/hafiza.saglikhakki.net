@@ -168,7 +168,7 @@ function buildHtml(locale) {
 <html lang="${locale}">
 <head>
 <meta charset="utf-8" />
-<title>${escapeHtml(sunum.baslik)}</title>
+<title>${escapeHtml(locale === "tr" ? "Tıbbın Hafızası — Beden, İktidar ve Adil Tıp İçin Dijital Arşiv" : "Memory of Medicine — Digital Archive on Bodies, Power, and Equitable Healthcare")}</title>
 <style>
   @page {
     size: 1280px 720px;

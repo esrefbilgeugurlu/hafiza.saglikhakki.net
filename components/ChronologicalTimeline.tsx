@@ -14,12 +14,24 @@ import { responsiveImage } from "@/lib/responsive-image";
 
 type EraKey = "ALL" | "ERA_1" | "ERA_2" | "ERA_3" | "ERA_4";
 
+export type TimelineCaseSummary = Pick<
+  Vaka,
+  | "id"
+  | "baslik"
+  | "donem"
+  | "yil_siralama"
+  | "cografya"
+  | "kapsam"
+  | "ozet"
+  | "kanit_seviyesi"
+>;
+
 export function ChronologicalTimeline({
   vakalar,
   locale,
   ui,
 }: {
-  vakalar: Vaka[];
+  vakalar: TimelineCaseSummary[];
   locale: Locale;
   ui: UiStrings;
 }) {
@@ -40,7 +52,7 @@ export function ChronologicalTimeline({
     () => [
       {
         value: "REGION_ALL",
-        label: locale === "tr" ? "Osmanlı & Türkiye" : "Ottoman & Turkey",
+        label: locale === "tr" ? "Osmanlı & Türkiye" : "Ottoman & Türkiye",
       },
       {
         value: locale === "tr" ? "Küresel" : "Global",

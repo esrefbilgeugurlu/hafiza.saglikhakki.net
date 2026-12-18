@@ -77,6 +77,14 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
       en: "London Workhouses & Parliament (United Kingdom)",
     },
   },
+  "gillick-karari-ergen-onami-1985": {
+    lat: 51.4995,
+    lng: -0.1248,
+    site: {
+      tr: "Westminster / Londra, Birleşik Krallık (Lordlar Kamarası)",
+      en: "Westminster / London, United Kingdom (House of Lords)",
+    },
+  },
   "osmanli-karantina-ve-tahaffuzhaneler-1838": {
     lat: 38.36,
     lng: 26.79,
@@ -624,7 +632,7 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
     lng: 32.85,
     site: {
       tr: "Türkiye (Adli Tıp & 5237 sayılı TCK m. 287 Çerçevesi)",
-      en: "Turkey (Forensic Medicine & Penal Code Art. 287)",
+      en: "Türkiye (Forensic Medicine & Penal Code Art. 287)",
     },
     regionHighlight: true,
   },
@@ -708,7 +716,7 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
     lng: 4.35,
     site: {
       tr: "Brüksel (AB 141/2000), ABD & Türkiye Nadir Hastalık Erişimi",
-      en: "Brussels (EC 141/2000), U.S. & Turkey Rare Disease Access",
+      en: "Brussels (EC 141/2000), U.S. & Türkiye Rare Disease Access",
     },
   },
   "nufus-planlamasi-kanunu-ve-es-rizasi-1983": {
@@ -846,7 +854,7 @@ export const REGIONAL_HEALTH_LANDMARKS: RegionalHeritageSite[] = [
     },
     note: {
       tr: "839 Sayılı Sıtma Mücadelesi Kanunu sonrası Çukurova saha teşkilatı ve ücretsiz kinin dağıtım merkezi.",
-      en: "Regional anti-malaria headquarters operating under Turkey's 1926 Law No. 839.",
+      en: "Regional anti-malaria headquarters operating under Türkiye's 1926 Law No. 839.",
     },
     linkedCaseId: "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926",
   },
@@ -864,7 +872,7 @@ export const REGIONAL_HEALTH_LANDMARKS: RegionalHeritageSite[] = [
     },
     note: {
       tr: "224 Sayılı Kanun'un kırsal sağlık ocağı sisteminin ilk uygulamaya alındığı pilot il.",
-      en: "First province implementing Turkey's Law No. 224 rural health-clinic socialization model.",
+      en: "First province implementing Türkiye's Law No. 224 rural health-clinic socialization model.",
     },
     linkedCaseId: "nusret-fisek-sagligin-sosyallestirilmesi-1961",
   },

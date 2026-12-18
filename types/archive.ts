@@ -65,6 +65,10 @@ export interface Vaka {
   kanit_seviyesi: string;
   kanit_alt_notu?: string;
   belirsizlik_ve_sinir: string;
+  duzeltmeler?: {
+    tarih: string;
+    ozet: string;
+  }[];
   inclusion?: {
     k1: boolean;
     k2: boolean;
@@ -192,9 +196,17 @@ export interface SunumSlayti {
   bagli_vaka_idler: string[];
 }
 
+export interface AtolyeModulu {
+  kod: "A" | "B" | "C" | "D";
+  baslik: string;
+  vaka_idler: string[];
+  sorular: string;
+}
+
 export interface SunumVerisi {
   baslik: string;
   alt_baslik: string;
   pdf_url: string;
   slaytlar: SunumSlayti[];
+  atolye_modulleri?: AtolyeModulu[];
 }

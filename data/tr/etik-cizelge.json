@@ -402,7 +402,7 @@
     "kategori": "Ulusal Mevzuat / Beden Özerkliği",
     "tetikleyen_tarihsel_baglam": "1990'lı yıllardan itibaren kadın hakları örgütlerinin, Türk Tabipleri Birliğinin (TTB) ve Adli Tıp Uzmanlarının rızasız ve tıbbi endikasyon dışı bekâret muayenelerine karşı yürüttüğü etik ve hukuki mücadele.",
     "temel_kazanim": "Yetkili hâkim ve savcı kararı olmaksızın kişiyi genital muayeneye gönderen veya bu muayeneyi yapan fail hakkında hapis cezası öngörerek idari/okul/aile kaynaklı keyfî genital muayene pratiklerini ceza hukuku kapsamına aldı.",
-    "sinirlilik_ve_guncel_gerilim": "Bulaşıcı hastalıklarla mücadele amacıyla kanun/tüzük hükümleri çerçevesinde yapılan muayeneler istisna tutulmuştur; ayrıca düzenleme, yetkili savcı veya hâkim kararı bulunduğunda bireyin kendi aydınlatılmış rızasını açık bir ön şart olarak aramamıştır.",
+    "sinirlilik_ve_guncel_gerilim": "Bulaşıcı hastalıklarla mücadele amacıyla kanun/tüzük hükümleri çerçevesinde yapılan muayeneler istisna tutulmuştur; ayrıca düzenleme, yetkili savcı veya hâkim kararı bulunduğunda bireyin kendi aydınlatılmış onamını açık bir ön şart olarak aramamıştır.",
     "bagli_vaka_idler": [
       "bekaret-muayeneleri-ve-tck-287-1994"
     ],
@@ -522,7 +522,7 @@
     "kurum_veya_kaynak": "Dünya Sağlık Örgütü (WHO)",
     "kategori": "Küresel Araştırma Etiği",
     "tetikleyen_tarihsel_baglam": "Sağlık tesislerindeki doğumlar sırasında özellikle yoksul, etnik azınlık ve genç kadınların maruz kaldığı sözlü/fiziksel kötü muamele, rızasız müdahaleler ve doğum sonrası uyarı işaretlerinin görmezden gelinmesi.",
-    "temel_kazanim": "Saygılı doğum bakımını temel bir insan hakkı olarak tanımladı; her kadının şiddetten uzak, aydınlatılmış rızaya dayalı, mahremiyetine ve acı bildirimine saygı gösterilen bakım alma hakkını küresel klinik standart haline getirdi.",
+    "temel_kazanim": "Saygılı doğum bakımını temel bir insan hakkı olarak tanımladı; her kadının şiddetten uzak, aydınlatılmış onama dayalı, mahremiyetine ve acı bildirimine saygı gösterilen bakım alma hakkını küresel klinik standart haline getirdi.",
     "sinirlilik_ve_guncel_gerilim": "Klinik personel yetersizliği ve kurumsal önyargılar nedeniyle yüksek gelirli ülkelerde dahi siyah ve yerli kadınların anne ölümü oranları ortalamanın katbekat üzerinde seyretmektedir.",
     "bagli_vaka_idler": [
       "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014",
@@ -610,7 +610,7 @@
     "belge_adi": "Bilgilendirilmiş Rızanın Elektronik Ortamda Alınması Hakkında Yönetmelik (RG 27 Ekim 2026, Sayı 33413)",
     "kurum_veya_kaynak": "T.C. Sağlık Bakanlığı",
     "kategori": "Ulusal Mevzuat / Hasta Hakları",
-    "tetikleyen_tarihsel_baglam": "Sağlık hizmetlerinde tıbbi müdahaleler öncesi aydınlatılmış rıza formlarının kâğıt ortamı yanında kimlik doğrulamalı ve izlenebilir dijital kanallarla güvenli biçimde sunulması ve kayıt altına alınması ihtiyacı.",
+    "tetikleyen_tarihsel_baglam": "Sağlık hizmetlerinde tıbbi müdahaleler öncesi bilgilendirilmiş rıza formlarının kâğıt ortamı yanında kimlik doğrulamalı ve izlenebilir dijital kanallarla güvenli biçimde sunulması ve kayıt altına alınması ihtiyacı.",
     "temel_kazanim": "Birinci, ikinci ve üçüncü basamak tüm sağlık tesislerinde tıbbi müdahale öncesi bilgilendirilmiş rızanın e-Nabız veya tesis cihazları üzerinden güvenli, erişilebilir şekilde ulaştırılmasını; zaman damgası ve veri bütünlüğü doğrulamasıyla kayıt altına alınmasını düzenledi.",
     "sinirlilik_ve_guncel_gerilim": "Dijital okuryazarlık engeli yaşayanlar, erişilebilirlik gereksinimi olanlar ve kanuni temsilci cep telefonu doğrulaması sağlanamayan küçük/kısıtlı hastalar için kâğıt/sözlü anlaşılır bilgilendirme ve fiilî gönüllülük güvencesinin korunması temel etik eşiktir.",
     "bagli_vaka_idler": [

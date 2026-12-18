@@ -59,7 +59,7 @@ export default async function DirenisPage({
 
       <EthicsTimeline
         milestones={milestones}
-        vakalar={vakalar}
+        caseTitles={Object.fromEntries(vakalar.map((v) => [v.id, v.baslik]))}
         locale={locale}
         ui={ui}
       />

@@ -5,10 +5,29 @@ import { execFileSync } from "node:child_process";
 
 const ROOT = process.cwd();
 const CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
-const SITE_CONFIG = JSON.parse(
-  fs.readFileSync(path.join(ROOT, "data/site-config.json"), "utf8")
-);
-const VERSION = SITE_CONFIG.proje.surum;
+
+function loadModulesForLocale(locale) {
+  const sunum = JSON.parse(
+    fs.readFileSync(path.join(ROOT, `data/${locale}/sunum.json`), "utf8")
+  );
+  const vakalar = JSON.parse(
+    fs.readFileSync(path.join(ROOT, `data/${locale}/vakalar.json`), "utf8")
+  );
+  const sorted = [...vakalar].sort((a, b) => a.yil_siralama - b.yil_siralama);
+  const byId = new Map(
+    sorted.map((v, i) => [v.id, { num: `#${String(i + 1).padStart(2, "0")}`, v }])
+  );
+  return (sunum.atolye_modulleri || []).map((mod) => ({
+    title: mod.baslik,
+    cases: mod.vaka_idler
+      .map((id) => {
+        const entry = byId.get(id);
+        return entry ? `${entry.num} ${entry.v.baslik} (${entry.v.donem})` : id;
+      })
+      .join(", "),
+    prompts: mod.sorular,
+  }));
+}
 
 function imgDataUri(relPath) {
   const abs = path.join(ROOT, "public", relPath.replace(/^\//, ""));
@@ -34,15 +53,15 @@ function escapeHtml(s) {
 
 const CONTENT = {
   tr: {
-    docTitle: `Tıbbın Hafızası — Eğitmen ve Atölye Kolaylaştırıcı Kılavuzu (${VERSION})`,
+    docTitle: "Tıbbın Hafızası — Eğitmen ve Atölye Kolaylaştırıcı Kılavuzu",
     topLabel: "SAĞLIK HAKKI DERNEĞİ · HAFIZA MERKEZİ – HAFIZA VE GENÇLİK PROGRAMI",
     title: "Tıbbın Hafızası — Eğitmen ve Atölye Kolaylaştırıcı Kılavuzu",
     subtitle:
       "Tıp ve Sağlık Bilimleri Dersleri, Gençlik Atölyeleri ve Sivil Toplum Buluşmaları İçin Uygulamalı Kullanım Rehberi",
     summaryStrip:
-      "54 Belgeli Vaka · 14 Tıbbi Nesne · 41 Gölge Arşiv Kaydı (22+19) · 35 Etik Dönüm Noktası · 20 Slaytlık Sunum · CC BY-NC-SA 4.0 · hafiza.saglikhakki.net",
-    footerLeft: `Tıbbın Hafızası · Eğitmen & Atölye Kılavuzu (${VERSION} · CC BY-NC-SA 4.0)`,
-    footerRight: "hafiza.saglikhakki.net · bilgi@saglikhakki.net",
+      "55 Belgeli Vaka · 14 Tıbbi Nesne · 41 Gölge Arşiv Kaydı (22+19) · 35 Etik Dönüm Noktası · 20 Slaytlık Sunum · CC BY-NC-SA 4.0 · hafiza.saglikhakki.net",
+    footerLeft: "Tıbbın Hafızası · Eğitmen & Atölye Kılavuzu (CC BY-NC-SA 4.0)",
+    footerRight: "Güncel sürüm: hafiza.saglikhakki.net/tr/sunum · bilgi@saglikhakki.net",
     sec1Title: "1. Amaç, Bilim Yanlısı Çerçeve ve Kolaylaştırıcı İlkeleri",
     whoLabel: "Bu Kılavuz Kimin İçin?",
     whoText:
@@ -108,36 +127,6 @@ const CONTENT = {
     sec3Title: "3. Dört Tematik Vaka Tartışma Modülü (Hazır Grup Kartları)",
     casesLabel: "Vakalar:",
     promptsLabel: "Tartışma Soruları:",
-    modules: [
-      {
-        title: "Modül A — Rıza Bir İmza Kâğıdı Değildir (Araştırma Etiği & Beden)",
-        cases:
-          "#02 Osmanlı Şer'iyye Sicilleri Cerrahi Rıza Senetleri (1527–1677), #11 Walter Reed Sarı Humma Sözleşmeleri (1900), #21 Tuskegee (1932–1972) & 1979 Belmont Raporu, #28 Henrietta Lacks (1951–2026), #38 Birleşik Krallık Kontamine Kan Soruşturması (1970–2024), #44 Alder Hey & 2004 İnsan Dokusu Yasası (1988–2006), #45 Havasupai (1990–2010).",
-        prompts:
-          '1527 kadı sicili ibra belgesi ile 1900 Walter Reed sözleşmesi ve modern aydınlatılmış onam arasındaki temel fark nedir? Alder Hey (2004) ve Kontamine Kan (2024) soruşturmaları kurumsal güvensizlik ve "uygun onam" ilkesi hakkında ne öğretir?',
-      },
-      {
-        title: "Modül B — Söylenti vs. Arşiv ve Bilimsel Dürüstlük",
-        cases:
-          "#13 Seydibeşir Belge Sınavı (1914–1921, 1921 TBMM Zabıt Ceridesi s. 328–329 tıpkıbasımı), #10 Britanya Hindistanı & Mulkowal Olayı (1896–1907, Haffkine'in aklanması), #20 Lübeck BCG (1930) & Elixir Sulfanilamide (1937).",
-        prompts:
-          "Popüler söylentiyi birincil arşivle test etmek sağlık okuryazarlığını nasıl güçlendirir? Üretim/sterilite kazalarını tartışırken aşı ve bilim karşıtlığına düşmeden kalite kontrolü (GMP) ve şeffaf soruşturmanın önemi nasıl anlatılır?",
-      },
-      {
-        title: "Modül C — İçeriden Etik İtiraz, Damga & Beden Özerkliği",
-        cases:
-          "#15 Öncü Kadın Hekimler (İrini Ana Piliyoti, Dr. Zaruhi Kavalcıyan & Dr. Safiye Ali), #16 Heybeliada Sanatoryumu ve Verem Damgası (1924–2005), #33 Talidomid (Dr. Frances Kelsey), #32 Willowbrook & Dr. Henry Beecher (1966), #34 Sovyet Cezalandırıcı Psikiyatrisi (Dr. Semyon Gluzman), #40 Prof. Dr. Türkan Saylan (Cüzzam), #41 Asbest/Dilovası & Bilim Özgürlüğü, #42 Nüfus Planlaması Kanunu ve Eş Rızası (1983), #46 Bekâret Muayeneleri & TCK 287 (1994–2004), #47 İstanbul Protokolü (1999–2022), #48 Kot Taşlama İşçileri ve Hekim Dayanışması.",
-        prompts:
-          'Hangi koşullarda hekimler ve sağlık emekçileri kendi kurumsal/hukuki sistemlerinin içinden etik itiraz üretebilmiştir? Sanatoryum tecridi, 2827 s. Kanun md. 6 eş rızası hükmü, TCK m. 287, İstanbul Protokolü ve Dilovası bulguları üzerinden "beden özerkliği, hekim bağımsızlığı ve kamunun bilme hakkı" gerilimi nasıl tartışılır?',
-      },
-      {
-        title: "Modül D — 21. Yüzyılda Veri, Algoritma ve Çok Paydaşlı Adil Erişim",
-        cases:
-          "#50 Varsayılan İnsan Normu (%78 GWAS — Sirugo et al. 2019, eGFR/spirometri reformları), #51 Nabız Oksimetresi & Algoritma Önyargısı (2019–2020), #52 Güncel Klinik Araştırma Ekolojisi (ICH-GCP, TRUST Kodu), #53 10/90 Açığı, #54 Nadir Hastalıklar ve Pazar Münhasırlığı.",
-        prompts:
-          "Kötü niyet olmaksızın da klinik cihazlar ve yapay zekâ neden eşitsizlik üretebilir? Kamu, akademi, ilaç/sağlık teknolojisi ekosistemi ve hasta örgütleri (FDORA 2022 — Haziran 2024 taslağı Şubat 2025'te mahkeme kararıyla geri yüklendi, Aralık 2026 itibarıyla nihai kılavuz yok; hasta danışma kurulları, MPP, DNDi) bu açığı kapatmak için hangi somut rolleri üstlenebilir?",
-      },
-    ],
     sec4Title: "4. Uygulamalı Egzersizler ve Zor Sorular Rehberi",
     exercises: [
       {
@@ -179,16 +168,16 @@ const CONTENT = {
       "Yeni birincil belge, düzeltme önerisi veya atölye geri bildirimleri için: bilgi@saglikhakki.net · hafiza.saglikhakki.net",
   },
   en: {
-    docTitle: `Memory of Medicine — Educator & Workshop Facilitator Guide (${VERSION})`,
+    docTitle: "Memory of Medicine — Educator & Workshop Facilitator Guide",
     topLabel:
       "HEALTH RIGHT ASSOCIATION · TRUTH JUSTICE MEMORY CENTER – MEMORY AND YOUTH PROGRAM",
     title: "Memory of Medicine — Educator & Workshop Facilitator Guide",
     subtitle:
       "Practical Teaching & Discussion Handbook for Medical Humanities Seminars, Health-Science Classrooms, and Civil-Society Workshops",
     summaryStrip:
-      "54 Documented Dossiers · 14 Medical Objects · 41 Shadow Archive Records (22+19) · 35 Ethics Milestones · 20-Slide Deck · CC BY-NC-SA 4.0 · hafiza.saglikhakki.net",
-    footerLeft: `Memory of Medicine · Educator & Workshop Guide (${VERSION} · CC BY-NC-SA 4.0)`,
-    footerRight: "hafiza.saglikhakki.net · bilgi@saglikhakki.net",
+      "55 Documented Dossiers · 14 Medical Objects · 41 Shadow Archive Records (22+19) · 35 Ethics Milestones · 20-Slide Deck · CC BY-NC-SA 4.0 · hafiza.saglikhakki.net",
+    footerLeft: "Memory of Medicine · Educator & Workshop Guide (CC BY-NC-SA 4.0)",
+    footerRight: "Latest version: hafiza.saglikhakki.net/en/sunum · bilgi@saglikhakki.net",
     sec1Title: "1. Purpose, Pro-Science Framework & Facilitation Principles",
     whoLabel: "Who Is This Guide For?",
     whoText:
@@ -254,36 +243,6 @@ const CONTENT = {
     sec3Title: "3. Four Thematic Case Discussion Modules (Group Cards)",
     casesLabel: "Dossiers:",
     promptsLabel: "Discussion Prompts:",
-    modules: [
-      {
-        title: "Module A — Consent Is an Active Process, Not a Signature",
-        cases:
-          "#02 Ottoman Sharia Court Surgical Consent Deeds (1527–1677), #11 Walter Reed Yellow Fever Contracts (1900), #21 Tuskegee (1932–1972) & 1979 Belmont Report, #28 Henrietta Lacks (1951–2026), #38 UK Infected Blood Inquiry (1970–2024), #44 Alder Hey & Human Tissue Act 2004 (1988–2006), #45 Havasupai (1990–2010).",
-        prompts:
-          'How do a 1527 Ottoman liability waiver (rıza-nâme) and a 1900 Walter Reed volunteer contract differ from modern informed consent? What do Alder Hey (2004) and the UK Infected Blood Inquiry (2024) teach about institutional accountability and "appropriate consent"?',
-      },
-      {
-        title: "Module B — Myth vs. Archive & Scientific Rigor",
-        cases:
-          "#13 Ottoman WWI POWs & Seydibeşir (1914–1921, featuring the May 28, 1921 TBMM Proceedings pp. 328–329 facsimile), #10 British India & the Mulkowal Incident (1896–1907, Haffkine's 1907 exoneration), #20 Lübeck BCG (1930) & Elixir Sulfanilamide (1937).",
-        prompts:
-          "How does checking popular rumors against primary parliamentary or scientific records strengthen public health literacy? How can we examine historical contamination or safety tragedies transparently to reinforce GMP and regulatory oversight without feeding anti-vaccine misinformation?",
-      },
-      {
-        title: "Module C — Internal Dissent, Stigma & Bodily Autonomy",
-        cases:
-          "#15 Pioneer Women Physicians (İrini Ana Piliyoti, Dr. Zaruhi Kavalcıyan & Dr. Safiye Ali), #16 Heybeliada Sanatorium & Tuberculosis Stigma (1924–2005), #33 Thalidomide (Dr. Frances Kelsey), #32 Willowbrook & Dr. Henry Beecher (1966), #34 Soviet Punitive Psychiatry (Dr. Semyon Gluzman), #40 Prof. Dr. Türkan Saylan (Leprosy), #41 Asbestos, Mesothelioma & Dilovası Right-to-Know (1978–2014), #42 Population Planning Law & Spousal Consent (1983), #46 Virginity Examinations & Penal Code Art. 287 (1994–2004), #47 Istanbul Protocol (1999–2022), #48 Denim Sandblasters & Physician Solidarity.",
-        prompts:
-          "What enabled clinicians and health workers to challenge unethical practices from within their own institutions? Using Heybeliada, Law No. 2827 Art. 6, Art. 287, the Istanbul Protocol, and Dilovası, how should classes discuss the tension between bodily autonomy, clinician independence, and the public's right to know?",
-      },
-      {
-        title: "Module D — 21st-Century Data, Algorithms & Multi-Stakeholder Access",
-        cases:
-          "#50 Default Human Norm (~78% European GWAS — Sirugo et al., Cell 2019; eGFR & spirometry reforms), #51 Pulse Oximetry & Algorithmic Bias (2019–2020), #52 Contemporary Clinical Trial Ecology (ICH-GCP, TRUST Code), #53 The 10/90 Gap, #54 Rare Diseases & Market Exclusivity.",
-        prompts:
-          "How can clinical hardware and AI reproduce exclusion even without malicious intent? How can regulators, academia, health-tech/pharma ecosystems, and patient coalitions collaborate through concrete benchmarks (FDORA 2022 June 2024 draft restored by court order in Feb 2025 with no final guidance as of Dec 2026, patient advisory boards, MPP, DNDi) to narrow access and representation gaps?",
-      },
-    ],
     sec4Title: "4. Hands-On Exercises & Handling Tough Questions",
     exercises: [
       {
@@ -357,7 +316,7 @@ function buildGuideHtml(locale) {
     )
     .join("");
 
-  const modulesHtml = c.modules
+  const modulesHtml = loadModulesForLocale(locale)
     .map(
       (m) => `
       <article class="module-card">
@@ -738,7 +697,7 @@ function buildGuideHtml(locale) {
       </div>
       <div class="doc-badge">
         <img src="${projectEmblem}" alt="" />
-        <span>${locale === "tr" ? `${VERSION} · A4 EĞİTMEN KILAVUZU` : `${VERSION} · A4 FACILITATOR GUIDE`}</span>
+        <span>${locale === "tr" ? "A4 EĞİTMEN KILAVUZU · GÜNCEL SÜRÜM: HAFIZA.SAGLIKHAKKI.NET/TR/SUNUM" : "A4 FACILITATOR GUIDE · LATEST: HAFIZA.SAGLIKHAKKI.NET/EN/SUNUM"}</span>
       </div>
     </div>
     <div class="top-kicker">${escapeHtml(c.topLabel)}</div>

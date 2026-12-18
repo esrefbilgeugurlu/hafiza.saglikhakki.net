@@ -32,6 +32,7 @@ import {
   getOpenArchiveLinks,
   getSiteConfig,
   getSourceTierBadgeLabel,
+  getSunum,
   getUiStrings,
   getVakaById,
   getVakalar,
@@ -125,6 +126,9 @@ export default async function CaseDetailPage({
   );
   const matchedMilestones = etikCizelge.filter((m) =>
     m.bagli_vaka_idler.includes(vaka.id)
+  );
+  const matchedWorkshopModules = (getSunum(locale).atolye_modulleri ?? []).filter(
+    (mod) => mod.vaka_idler.includes(vaka.id)
   );
 
   const primarySourceCount = vaka.kaynaklar.filter(
@@ -286,6 +290,17 @@ export default async function CaseDetailPage({
               {eksen}
             </span>
           ))}
+          {matchedWorkshopModules.map((mod) => (
+            <Link
+              key={mod.kod}
+              href={`/${locale}/sunum#atolye-yolu`}
+              className="rounded-full border border-[var(--green)]/40 bg-[var(--green)]/10 px-2.5 py-0.5 font-mono-code text-[11px] font-medium text-[var(--green)] transition-colors hover:bg-[var(--green)]/20"
+            >
+              {locale === "tr"
+                ? `Atölye Modülü ${mod.kod}'de kullanılır`
+                : `Used in Workshop Module ${mod.kod}`}
+            </Link>
+          ))}
         </div>
 
         <p className="pt-2 text-base leading-relaxed text-[var(--ink)]/95">
@@ -408,6 +423,21 @@ export default async function CaseDetailPage({
         <p className="text-sm leading-relaxed text-[var(--ink)]/95">
           {vaka.belirsizlik_ve_sinir}
         </p>
+        {vaka.duzeltmeler && vaka.duzeltmeler.length > 0 && (
+          <div className="mt-3 rounded border border-[var(--border)] bg-[var(--surface)] p-3 text-xs leading-relaxed">
+            <div className="font-mono-code text-[10px] font-semibold uppercase tracking-wider text-[var(--navy)]">
+              {locale === "tr" ? "Düzeltme Geçmişi" : "Correction History"}
+            </div>
+            <ul className="mt-1.5 space-y-1 text-[var(--ink-muted)]">
+              {vaka.duzeltmeler.map((item, idx) => (
+                <li key={idx}>
+                  <strong className="font-mono-code text-[var(--ink)]">{item.tarih}:</strong>{" "}
+                  <span>{item.ozet}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </section>
 
       {/* 4 Structured Analytical Pillars */}

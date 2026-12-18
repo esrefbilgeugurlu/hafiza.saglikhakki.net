@@ -334,7 +334,22 @@ export default async function HomePage({
       />
 
       {/* Section 5: At-a-Glance Interactive Chronological Timeline */}
-      <ChronologicalTimeline vakalar={vakalar} locale={locale} ui={ui} />
+      <ChronologicalTimeline
+        vakalar={vakalar.map(
+          ({ id, baslik, donem, yil_siralama, cografya, kapsam, ozet, kanit_seviyesi }) => ({
+            id,
+            baslik,
+            donem,
+            yil_siralama,
+            cografya,
+            kapsam,
+            ozet,
+            kanit_seviyesi,
+          })
+        )}
+        locale={locale}
+        ui={ui}
+      />
     </div>
   );
 }

@@ -443,6 +443,24 @@
       "src": "/archive-media/w/frances-kelsey-fda-1962-full.webp"
     }
   ],
+  "/archive-media/gillick-westminster-1985.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/gillick-westminster-1985-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/gillick-westminster-1985-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/gillick-westminster-1985-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/gillick-westminster-1985-full.webp"
+    }
+  ],
   "/archive-media/guatemala-ethically-impossible-2011.jpg": [
     {
       "w": 320,

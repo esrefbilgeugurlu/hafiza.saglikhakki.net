@@ -3,7 +3,7 @@
 import React, { useMemo, useState } from "react";
 import Link from "next/link";
 import { ArrowUpRight, BookMarked, ExternalLink, ZoomIn } from "lucide-react";
-import type { EtikBelge, Locale, Vaka } from "@/types/archive";
+import type { EtikBelge, Locale } from "@/types/archive";
 import {
   formatMediaDateLabel,
   formatMediaLicense,
@@ -17,12 +17,12 @@ import { responsiveImage } from "@/lib/responsive-image";
 
 export function EthicsTimeline({
   milestones,
-  vakalar,
+  caseTitles,
   locale,
   ui,
 }: {
   milestones: EtikBelge[];
-  vakalar: Vaka[];
+  caseTitles: Record<string, string>;
   locale: Locale;
   ui: UiStrings;
 }) {
@@ -42,10 +42,7 @@ export function EthicsTimeline({
     [milestones, category]
   );
 
-  const titleById = useMemo(
-    () => Object.fromEntries(vakalar.map((v) => [v.id, v.baslik])),
-    [vakalar]
-  );
+  const titleById = caseTitles;
 
   return (
     <div className="space-y-8">

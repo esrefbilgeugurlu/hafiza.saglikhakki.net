@@ -30,12 +30,27 @@ import { AtlasGeoMap } from "./AtlasGeoMap";
 import { useImageLightbox } from "./ImageLightboxContext";
 import { responsiveImage } from "@/lib/responsive-image";
 
+export type AtlasCaseSummary = Pick<
+  Vaka,
+  | "id"
+  | "baslik"
+  | "donem"
+  | "yil_siralama"
+  | "cografya"
+  | "kapsam"
+  | "eksenler"
+  | "ozet"
+  | "kanit_seviyesi"
+> & {
+  extraSearchText?: string;
+};
+
 export function AtlasArchive({
   vakalar,
   locale,
   ui,
 }: {
-  vakalar: Vaka[];
+  vakalar: AtlasCaseSummary[];
   locale: Locale;
   ui: UiStrings;
 }) {
@@ -161,10 +176,8 @@ export function AtlasArchive({
         v.donem,
         v.cografya,
         v.ozet,
-        v.iktidar_faili_ve_mekanizma,
-        ...v.silinen_isimler,
         ...v.eksenler,
-        ...v.kaynaklar.map((k) => k.referans),
+        v.extraSearchText ?? "",
       ]
         .join(" ")
         .toLocaleLowerCase(locale === "tr" ? "tr-TR" : "en-US");
@@ -225,7 +238,7 @@ export function AtlasArchive({
               <option value="REGION_ALL">
                 {locale === "tr"
                   ? "Osmanlı & Türkiye (Tümü)"
-                  : "Ottoman & Turkey (All Eras)"}
+                  : "Ottoman & Türkiye (All Eras)"}
               </option>
               {scopes.map((s) => (
                 <option key={s} value={s}>

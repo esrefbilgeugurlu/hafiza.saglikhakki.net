@@ -10,7 +10,7 @@
       "sahne": 2,
       "etiket": "COLONIZING THE BODY",
       "baslik": "Free citizen and slave. Male baseline and female body. Captive and state power.",
-      "metin": "From Hammurabi's stone tablets to 19th-century Alabama, from colonial African sleeping-sickness camps to Ottoman birthing rooms, and from World War II prison camps to informal (unregistered) textile workshops, medicine never stood outside power. The politics of each era decided whose pain counted, whose body defined the 'standard human,' and who became an object of inquiry."
+      "metin": "From Hammurabi's stone stele to 19th-century Alabama, from colonial African sleeping-sickness camps to Ottoman birthing rooms, and from World War II prison camps to informal (unregistered) textile workshops, medicine never stood outside power. The politics of each era decided whose pain counted, whose body defined the 'standard human,' and who became an object of inquiry."
     },
     {
       "sahne": 3,
@@ -53,7 +53,7 @@
     {
       "terim": "Informed Consent vs. Ottoman Rıza Senedi (Sharia Consent Deed)",
       "donem_veya_baglam": "16th-Century Ottoman Law → 1947 Nuremberg / 1998 Regulations",
-      "aciklama": "Ottoman sharia court deeds (hüccet-i şer'iyye) recorded patient agreement and surgical fees before high-risk procedures, yet functioned primarily to release surgeons from blood-money (diyet) liability. Modern informed consent centers patient autonomy, plain-language risk/alternative disclosure, and the unqualified right to withdraw.",
+      "aciklama": "Ottoman sharia court deeds (hüccet-i şer'iyye) recorded patient agreement and surgical fees before high-risk procedures, yet functioned primarily to release surgeons from blood-money (diyet) liability. Modern informed consent centers patient autonomy, plain-language risk/alternative disclosure, and the unqualified right to withdraw. Turkish legislation also refers to the same concept as 'bilgilendirilmiş rıza' or simply 'rıza'.",
       "bagli_vaka_id": "osmanli-cerrahi-riza-senetleri-1524"
     },
     {
@@ -71,7 +71,7 @@
     {
       "terim": "Eugenics vs. Pronatalist Public Health",
       "donem_veya_baglam": "1920s–1940s",
-      "aciklama": "Coercive (negative) eugenics forced sterilization upon marginalized or disabled citizens. While 1930s Turkish medical elites debated eugenics and Law No. 1593 (1930) regulated premarital exams, Turkey never passed forced sterilization laws and its 1936 Penal Code (Law No. 3038) criminalized non-medical sterilization under pronatalist policy.",
+      "aciklama": "Coercive (negative) eugenics forced sterilization upon marginalized or disabled citizens. While 1930s Turkish medical elites debated eugenics and Law No. 1593 (1930) regulated premarital exams, Türkiye never passed forced sterilization laws and its 1936 Penal Code (Law No. 3038) criminalized non-medical sterilization under pronatalist policy.",
       "bagli_vaka_id": "erken-cumhuriyet-ojeni-tartismasi-1930"
     },
     {
@@ -114,136 +114,45 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "December 18, 2026",
+      "surum": "v2.5.5",
+      "baslik": "The Gillick Ruling (1985), Readability, Terminology Unity & Public Release Notes",
+      "aciklama": "Added the 1985 UK House of Lords Gillick ruling on adolescent consent and confidentiality as dossier #43 (55 total). Added concise COVID-19 vaccine access, 2022 WTO TRIPS decision, and 2025 WHO Pandemic Agreement context to the 10/90 Gap dossier. Standardized person-first language, US English spelling, Türkiye editorial naming, and an 8-axis filter taxonomy; split 40+ word summary sentences without sacrificing precision. Published the 4 workshop modules in HTML and slimmed RSC data payloads on Home, Atlas, and Ethics Timeline.",
+      "bagli_vaka_id": "gillick-karari-ergen-onami-1985"
+    },
+    {
+      "tarih": "December 18, 2026",
       "surum": "v2.5.4",
-      "baslik": "Responsive WebP Images (G60), 13 Sources Upgraded to Stable Records, Law No. 839 Page Citation, 404 Titles & Maintenance Guide Sync",
-      "aciklama": "Cards, thumbnails and inline figures now load 320/640/960 px and full-size WebP copies via srcset, while zoom views keep the original files (image weight on the Atlas page roughly halved). Added the npm run images command and a G60 CI guard for image variants. Upgraded 13 search links to verified ISBN-based WorldCat records, IMDb/TMDB/WorldCat (OCLC) documentary records, the FDA history exhibit, a UNT Monthly Catalog record and a Kocaeli University AVESIS record, reducing search links from 18 to 5. For #17, verified the Resmî Cerîde (No. 384) page citation of Law No. 839 from the facsimile: pp. 1471–1473, Art. 6 on p. 1472. Added language-specific titles to the 404 pages and synced MAINTAINING.md counts under the G56 guard. Added verified stable links to 5 previously unlinked sources (Plato, Laws 720 via Perseus; Celsus, Prooemium via LacusCurtius; the 1900 Prussian Directive via the DIPF scan; Willowbrook, 393 F. Supp. 715 via Justia; Gutiérrez 2008 via ISBN) and aligned English spelling to US usage.",
+      "baslik": "Responsive Image Variants and Law No. 839 Gazette Pagination",
+      "aciklama": "Introduced responsive WebP srcset variants for archive media, upgraded 13 search pointers to persistent catalog/DOI/archival records, and verified Official Gazette (No. 384) pagination for Law No. 839 directly from the scanned facsimile (pp. 1471–1473; Art. 6: p. 1472).",
       "bagli_vaka_id": "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926"
     },
     {
       "tarih": "December 18, 2026",
       "surum": "v2.5.3",
-      "baslik": "G46–G58 TR/EN Parity, Bonah 2003 & Roelcke 2017 PDF/THDBD DOI & 12 ISBN Upgrades, Docs Sync, Typographic Frame, Bilingual 404 & Security Headers",
-      "aciklama": "Aligned TR/EN parity gaps (#01 gladiators, #15 Piliyoti, #17 merged Law No. 839 limits, #25 six schools/1,000 children, Slides 05/11/16, facsimile credits, #29 Feb 2023 earthquakes, #5 health-centre ratio, #49 1847 Vienna mothers, media captions). Corrected #20 Bonah et al. (2003) and Roelcke (2017) JLU Gießen PDF, added #09 Yıldırım (2023) THDBD DOI (10.5505/TurkHijyen.2023.60420), and upgraded 12 Open Library-verified ISBNs to permanent WorldCat ISBN references. Synced docs/ and README.md with a new G56 CI check, added an explicit typographic archival frame for #23, bilingual 404 pages, and next.config.ts security headers.",
-      "bagli_vaka_id": "lobotomi-ve-vipeholm-engellilik-1935"
-    },
-    {
-      "tarih": "December 18, 2026",
-      "surum": "v2.5.2",
-      "baslik": "G40–G45 Shadow Archive Citation Alignment, Slide 01 Counter Sync & CI Identifier Verification Guard",
-      "aciklama": "Applied post-v2.5.1 live audit fixes (G40–G45): aligned the Lübeck archival silence frame to verified dossier source Donald, Kaufmann et al. (2022, PMID: 35768133), the Toptaşı frame to verified BOA records A.}MKT.MHM. 467/95 and İ..DH. 679/47296, and the Heybeliada frame to #16 sources (Yılmaz 2014 YÖK Thesis 363042; Gökçe 1952 PMID: 13023340). Synced Slide 01 (TR/EN web & 2 presentation PDFs) to 14 material objects and 41 shadow archive records (22+19), refined TR #22 wording for the 1933 civil-service purges, and added a permanent G45 CI guard verifying every PMID, DOI, and BOA code across Shadow Archive, Objects, Ethics Milestones, and Presentation decks against registered case/document bibliographies.",
-      "bagli_vaka_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930"
-    },
-    {
-      "tarih": "December 18, 2026",
-      "surum": "v2.5.1",
-      "baslik": "G26–G39 Evidentiary Calibration, Shadow Archive (22+19) & Objects (14) Expansion, G27 & G37 Guards",
-      "aciklama": "Applied Section 4 audit refinements (G26–G39): corrected Prof. Dr. Y. İzzettin Barış's dates (1931–2013) and erionite caption; updated FDORA's Feb 2025 court restoration, Law No. 2827 Art. 6 sterilisation scope & CEDAW paragraphs, UN GA Res. 55/89 non-binding wording, Lacks v. Ultragenyx dismissal denial, Regulation (EU) 2026/2648 repeal date, Dilovası report date removal, Rothman 2017 reprint note, and Harris Routledge DOI. Elevated #14 Erzurum 1915 to 'high' sensitivity and strengthened #22 University Reform opening K2 framing. Expanded Shadow Archive to 22+19=41 (adding David Reimer, María Mamérita Mestanza Chávez, and 6 archival silence frames) and Objects to 14 (Thalidomide, Lübeck BCG, 1926 Quinine); enforced diff-preserving verified_at tracking (G37) and a Facilitator Guide #NN CI parity guard (G27).",
-      "bagli_vaka_id": "nufus-planlamasi-kanunu-ve-es-rizasi-1983"
+      "baslik": "Persistent Source Upgrades & Bilingual 404 Pages",
+      "aciklama": "Strengthened ISBN and publisher catalog citations across the archive, aligned TR/EN editorial parity, added HTTP security headers, and launched localized 404 pages.",
+      "bagli_vaka_id": "anarcha-betsey-lucy-1845"
     },
     {
       "tarih": "December 18, 2026",
       "surum": "v2.5.0",
-      "baslik": "Full Tone & Legal Audit, Cross-Link CI Guard, Dec 2026 Updates, V2 & V8 Publication (54 Cases) & Gallery Expansions",
-      "aciklama": "Audited all dossiers, ethics milestones, objects, and presentation slides for multi-stakeholder balance, legal precision, and TR-EN parity (fixing Belmont/Madrid 'binding' phrasing, #01 TR parity, #24 Harvard NMT 1 link, #42/#50/#52 balance, and Treloar's broken internal cross-link, locked by a new verify-parity.mjs cross-link CI guard). Added December 2026 updates for Lacks v. Ultragenyx (1:23-cv-02171, D. Md.), FDA FDORA guidance status, and Regulation (EU) 2026/2648 (applying 24 Dec 2028). Published V2 (1983 Population Planning Law No. 2827) and V8 (Istanbul Protocol 1999–2022) following Editorial Board review—expanding the archive to 54 dossiers, 11 objects (adding the 1900 Yellow Fever Contract & Factor VIII Vial), 20+13=33 Shadow Archive records (Carrie Buck, Prof. Dr. Y. İzzettin Barış & Alder Hey children), 35 ethics milestones (UN GA Res. 55/89), and 228+35=263 total bibliography entries.",
+      "baslik": "Shadow Archive & Medical Objects Expansion",
+      "aciklama": "Expanded the Shadow Archive to 41 entries (22 reclaimed names + 19 archival silence frames), Medical Objects to 14 artifacts, and the Ethics Timeline to 35 milestones; published three high-sensitivity dossiers following internal review.",
       "bagli_vaka_id": "istanbul-protokolu-1999"
     },
     {
-      "tarih": "December 18, 2026",
+      "tarih": "December 17, 2026",
       "surum": "v2.4.0",
-      "baslik": "Shadow Archive (18+12) & Ethics Milestones (34) Expansion, Y4 Split, Open Data CSV/JSON, Living Persons Policy & Permanent DOI Upgrades",
-      "aciklama": "Added nurse Clara Maass (named entry with public-domain portrait) and Lord Mayor Treloar College haemophilia pupils (archival silence frame) to the Shadow Archive (18+12=30 records). Expanded the Resistance & Ethics timeline from 28 to 34 milestones by splitting four multi-instrument cards (1974/1979, 1983/2000, 2009/2011, 2021/2023) and adding Turkish Penal Code Art. 287 (2004) and the UK Human Tissue Act 2004—bringing the Master Bibliography to 218+34=252 verified entries. Added a standalone Living Persons & Personality Rights Policy box and downloadable TR/EN CC BY-NC-SA 4.0 CSV/JSON Open Data files to Methodology, upgraded 8 scholarly monographs from search links to permanent Crossref DOIs, and verified exact print citations for Law No. 2252 (RG 2420, pp. 2635–2636) and the 2006 Dilovası Parliamentary Commission Report (Print No. 1273).",
-      "bagli_vaka_id": "walter-reed-sari-humma-onam-sozlesmeleri-1900"
-    },
-    {
-      "tarih": "December 18, 2026",
-      "surum": "v2.3.1",
-      "baslik": "Round-5 Live Audit Verification & Archival Link/Media Caption Calibration (G18–G25)",
-      "aciklama": "Synchronized the English Slide 01 subtitle dossier count to 52; calibrated the TCK Art. 287 wording on TR and EN Slide 08 to remove unintended causal phrasing; updated the WHO/OHCHR interagency citation link to the direct WHO-RHR-18.15 item page, the Walter Reed 1900 consent contract link to the UVA ArchivesSpace item URI, and the TTB source label to 'Search TTB Site'; updated the Heybeliada exterior photo credit (May 31, 2008 · Homonihilis · Public Domain) and asbestiform tremolite caption; removed the mismatched 2014 WHO Respectful Maternity Care cross-link from Art. 287 and aligned the Lobotomy/Vipeholm opening summary across both languages.",
-      "bagli_vaka_id": "bekaret-muayeneleri-ve-tck-287-1994"
-    },
-    {
-      "tarih": "December 17, 2026",
-      "surum": "v2.3.0",
-      "baslik": "Scope & Inclusion Rule (C1–C5), Narrowed Asbestos/Dilovası Dossier & 5 New Dossiers (52 Total)",
-      "aciklama": "Added the formal Scope and Inclusion Rule (C1–C5 and R-a..R-c) to Methodology and encoded structured inclusion, sensitivity, and pairMechanism fields in the schema and CI gate. Re-scoped the environmental health dossier cleanly to Cappadocia mesothelioma and Dilovası right-to-know under asbest-mezotelyoma-ve-dilovasi-1978 with 10 verified sources and a 301 redirect from the legacy URL. Added 5 Low/Medium-sensitivity verified dossiers: Walter Reed Yellow Fever Consent Contracts (1900), Heybeliada Sanatorium (1924), UK Infected Blood Inquiry (1970–2024), Alder Hey & Human Tissue Act 2004 (1988–2006), and Virginity Examinations & Penal Code Art. 287 (1994–2004)—expanding the archive to 52 dossiers, 218 dossier sources, and 28 ethics milestones (246 entries total), while holding High-sensitivity candidates (V2, V8) pending Advisory Board review under R-b.",
-      "bagli_vaka_id": "asbest-mezotelyoma-ve-dilovasi-1978"
-    },
-    {
-      "tarih": "December 17, 2026",
-      "surum": "v2.2.2",
-      "baslik": "Round-3 Accuracy, Legal/Sensitivity Calibration, Citation Modal & K6/K71 Fixes (G10–G17 · H1–H7)",
-      "aciklama": "Aligned Erzurum 1915 summaries and source notes accurately with Karatepe (2008) and Başustaoğlu & Karakuş (2014); added the March 2026 Viatris confidential settlement to HeLa leaving Ultragenyx active; calibrated Peru 1996–2001 figures to ~272,000 Defensoría del Pueblo tubal ligations; fixed dossier evidence summary math across all 47 cases (0+4+0=4 for Bursa); tightened BOA preliminary-reading disclaimers and removed unverified fatwa/print-run phrasing; added Ayşe Akın (2023, DOI: 10.20515/otd.1382023) to Fişek syncing 188 case sources + 28 milestones (216 total); aligned the APA/Chicago/BibTeX citation modal with Concept DOI 10.5281/zenodo.25111010 without attributing authorship to the supporting center; reclassified HeLa 2013 to Journal Comment, unified Elixir deaths to 'more than 100', added DSD terminology to Intersex, updated the environmental asbestos visual to a public-domain EPA tremolite image, and verified the six-student 1922 Darülfünun women's cohort.",
-      "bagli_vaka_id": "erzurum-tifus-etigi-tartismasi-1915"
-    },
-    {
-      "tarih": "December 17, 2026",
-      "surum": "v2.2.1",
-      "baslik": "Ottoman Archives (BOA) Facsimiles, Independent Audit Fixes, 2026 Legal Updates & <3 MB PDF Sync",
-      "aciklama": "Integrated 9 archival document references and 4 facsimiles from the Presidency of State Archives Ottoman Archives (BOA) into the Women Physicians, Quarantine, and Toptaşı dossiers; resolved audit findings on Piliyoti, 1527 Bursa dating, 1966/1967 David Reimer, 1890 Ebb Cade, 15,000 Seydibeşir, and Law No. 839; replaced the 1931 Richtlinien scan with the public-domain 1931 ZÄF p. 300 print; added 2026 updates (Lacks/Novartis, Gluzman, EU Reg. 2026/2648, and Turkey's Oct 2026 Electronic Consent Regulation); standardized to single Concept DOI 10.5281/zenodo.25111010; and compressed presentation PDFs under 3 MB.",
-      "bagli_vaka_id": "dr-safiye-ali-direnis-1923"
-    },
-    {
-      "tarih": "December 14, 2026",
-      "surum": "v2.2.0",
-      "baslik": "Comprehensive Archival, Evidentiary, Media/License, Per-Locale HTML, KVKK & Performance Overhaul",
-      "aciklama": "Revised all 47 dossiers and primary documents against a 90-finding audit: recalibrated Seydibeşir (May 1921 TBMM minutes), Erzurum 1915, Leprosy/Saylan (removed mislinked Bankura record and added Lepr Rev PMIDs), Intersex/Reimer, 1936 Penal Code Art. 471, and FDORA draft guidance framing; balanced 151 verified dossier sources + 26 ethics milestones (177 total records). Removed 3 copyrighted/sensitive images, converted 20 archive-media PNGs to WebP (91% reduction), and shipped per-locale <html lang>, compact KVKK Art. 10 notice, root LICENSE, crawlable case <Link> targets, and diacritic-tolerant search.",
-      "bagli_vaka_id": "osmanli-savas-esirleri-seydibesir-1914"
+      "baslik": "Ottoman State Archive (BOA) Facsimiles & Open Data Packages",
+      "aciklama": "Added zoomable Ottoman State Archive (BOA) facsimiles covering quarantine regulations, the Toptaşı asylum transfer, and early licensing records, alongside downloadable CC BY-NC-SA 4.0 CSV/JSON open data packages.",
+      "bagli_vaka_id": "osmanli-karantina-ve-tahaffuzhaneler-1838"
     },
     {
       "tarih": "December 12, 2026",
-      "surum": "v1.8",
-      "baslik": "Primary Document Facsimiles (8/12), 100% Open-Archive Query Verification, 8 Micro-Fixes & 20-Slide SSR",
-      "aciklama": "Integrated zoomable archival page facsimiles into the Methodology Showcase and linked case dossiers for 8 verified primary records (Hammurabi Louvre Sb 8, UK Anatomy Act 1832, Düstur 1894 Smallpox Regulation, May 28, 1921 TBMM Proceedings p. 329, 1947 Nuremberg Code p. 181, 1961 Official Gazette No. 10705 Law No. 224, 1979 Belmont Report 44 FR 23192, and 2014 WHO/RHR/14.23 Statement) while refining TBMM citation pagination to pp. 328–331 / p. 329. Replaced 5 broken or zero-hit external citation links (Cartwright 1851 NOMSJ, 1898 Indian Plague Commission, Koch 1907 BMJ PMC2356542, Nusret Fişek 1983 full text, Havasupai PMC5310710) and verified all PubMed, Internet Archive, Wellcome, and DergiPark pre-filled queries return live results. Resolved all 8 micro-editorial/date issues, standardized /en/gizlilik to 'Health Right Activist' while embedding 'right to health' across English SEO metadata/JSON-LD, calibrated the 20-slide TR/EN presentation tone, and added a complete static SSR transcript to /sunum.",
-      "bagli_vaka_id": "osmanli-savas-esirleri-seydibesir-1914"
-    },
-    {
-      "tarih": "December 12, 2026",
-      "surum": "v1.7",
-      "baslik": "Cross-Gallery Ecosystem Sync, Verified PMID/Media Fixes, Tone Calibration & 20-Slide Deck Upgrade",
-      "aciklama": "Integrated the 5 new dossiers into the Shadow Archive (#17: Dr. Semyon Gluzman) and Resistance & Ethics Timeline (#25–26: 1977 WPA Hawaii / 1996 Madrid Declarations and 2013 Asbestos Regulation); attached verified public-domain/CC photography to all 17/17 named Shadow Archive figures and replaced the 1963 Brooklyn JCDH image with a 1954 aerial photo of the actual hospital complex. Fixed PMIDs/PMCIDs for Donald (2022) and Vollmann & Winau (1996) plus direct WPA/Malta/Asbestos links; resolved double-date <title> metadata, empty Atlas SSR fallback, mixed-language Chicago citation, and 16/18/20 slide counts; calibrated power-axis labels and editorial phrasing; expanded the TR/EN presentation decks to 20 slides adding Multi-Stakeholder Collaboration and a formal Thank You closing slide.",
-      "bagli_vaka_id": "sovyet-cezalandirici-psikiyatrisi-1960"
-    },
-    {
-      "tarih": "December 12, 2026",
-      "surum": "v1.6",
-      "baslik": "5 New Dossiers (40 → 45 Cases), 100% Direct Citation URLs, 14 Authentic Photographs & Multi-Pin / Citation Tools",
-      "aciklama": "Expanded the archive to 45 dossiers covering Ottoman Quarantine Lazarettos (1838), British India's 1897 Plague Camps & 1902 Mulkowal Tragedy, Early Republican Malaria/Trachoma Campaigns & 1933 University Reform (1926), Soviet Punitive Psychiatry (1960–1989), and Asbestos, Mesothelioma & Dilovası Environmental Health in Turkey (1978–2014). Attached verified PMID/DOI/archival URLs to 100% of 125 case citations and 24 ethics milestones; integrated 14 public-domain/CC archival photographs (bringing authentic photographic coverage to 40/45 dossiers). Upgraded the Atlas with secondary multi-site pins, zoom/pan, regional presets, URL-synced shareable filters, and per-dossier APA/Chicago/BibTeX copy and A4 PDF/print formatting.",
-      "bagli_vaka_id": "sovyet-cezalandirici-psikiyatrisi-1960"
-    },
-    {
-      "tarih": "December 11, 2026",
-      "surum": "v1.5",
-      "baslik": "40-Dossier Citation Audit, Primary Document Showcase, Pre-Filled Archive Search & Geographic Map",
-      "aciklama": "Audited source-tier consistency across all 40 dossiers and added claim-to-source attribution notes to every citation; expanded Dalkon Shield with Tatum et al. (1975) and CDC (1983) while refining its relation to the 1976 Medical Device Amendments; added BOA archival records, Şeref Etker's scholarship, and an accurate clinic caption to Pioneer Women Physicians; added 1891 and 1894 Prussian precursors ahead of the 1900 directive; standardized Ottoman vs. Republican Turkish scope tags; launched a 12-record Primary Document Showcase, case-specific pre-populated archive search links, and an interactive geographic map in the Atlas.",
-      "bagli_vaka_id": "des-ve-dalkon-shield-kadin-sagligi-1953"
-    },
-    {
-      "tarih": "December 11, 2026",
-      "surum": "v1.4",
-      "baslik": "1885 Ottoman Vaccination Rules, 1900 Prussian Directive & 2022 Lübeck Review",
-      "aciklama": "Clarified the scope distinction between the 9-article May 1885 and 25-article July 1894 Ottoman vaccination regulations; added the Dec 29, 1900 Prussian Directive (Vollmann & Winau, BMJ 1996) to the Ethics Timeline; distinguished historically cited 72 Lübeck infant deaths from 67 confirmed tuberculosis deaths in the 2022 ERR review.",
-      "bagli_vaka_id": "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892"
-    },
-    {
-      "tarih": "December 11, 2026",
-      "surum": "v1.3",
-      "baslik": "Object Date Separation, Semmelweis Rates & Havasupai Primary Records",
-      "aciklama": "Separated object metadata for HeLa (1951 · Baltimore) and the Enovid pill trial (1956 · Río Piedras); refined Dalkon Shield dating (1970–1976) and multi-factor accountability; added Semmelweis's 1847 maternal mortality rates (98.4 vs. 36.2 per 1,000 births); added the 2003 Hart & Sobraske report and 2010 settlement to Havasupai citations.",
-      "bagli_vaka_id": "havasupai-kabilesi-genetik-onam-davasi-1990"
-    },
-    {
-      "tarih": "December 11, 2026",
-      "surum": "v1.2",
-      "baslik": "Six New Historical Dossiers & Evidentiary Refinements (34 → 40 Cases)",
-      "aciklama": "Added 1524–1677 Ottoman surgical consent deeds, Ottoman-Republican vaccine memory, Lübeck/Elixir safety milestones, Law No. 224 & Nusret Fişek, 1963 Brooklyn JCDH, and Havasupai; separated Erzurum 1915 evidentiary tiers, added the 1936 Penal Code (Law No. 3038) limit, and incorporated İrini Ana Piliyoti and Zaruhi Kavalcıyan.",
-      "bagli_vaka_id": "erzurum-tifus-etigi-tartismasi-1915"
-    },
-    {
-      "tarih": "December 10, 2026",
-      "surum": "v1.0",
-      "baslik": "Initial Bilingual Archive Launch & Three-Tier Verification Model",
-      "aciklama": "Published initial 34-case bilingual archive featuring Shadow Archive memorial frames, uncertainty notices, and everyday medical objects.",
-      "bagli_vaka_id": "osmanli-savas-esirleri-seydibesir-1914"
+      "surum": "v2.1.0",
+      "baslik": "Permanent Academic DOI & Facilitator Guides",
+      "aciklama": "Registered the project under the fixed Zenodo Concept DOI (10.5281/zenodo.25111010) and released printable A4 Educator & Workshop Facilitator Guides in TR and EN alongside the 20-slide presentation decks.",
+      "bagli_vaka_id": "tuskegee-frengi-deneyi-1932"
     }
   ]
 }

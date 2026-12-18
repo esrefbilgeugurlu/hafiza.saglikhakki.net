@@ -24,9 +24,14 @@ import { useCaseDrawer } from "./CaseDrawerContext";
 
 type MapProjection = "world" | "region";
 
+export type AtlasMapCaseSummary = Pick<
+  Vaka,
+  "id" | "baslik" | "donem" | "cografya" | "kapsam" | "ozet"
+>;
+
 interface PlacedMarker {
   id: string;
-  vaka: Vaka;
+  vaka: AtlasMapCaseSummary;
   x: number;
   y: number;
   site: string;
@@ -112,8 +117,8 @@ export function AtlasGeoMap({
   initialMapMode = "world",
   onMapModeChange,
 }: {
-  filteredCases: Vaka[];
-  allCases: Vaka[];
+  filteredCases: AtlasMapCaseSummary[];
+  allCases: AtlasMapCaseSummary[];
   locale: Locale;
   ui: UiStrings;
   initialMapMode?: MapProjection;
@@ -196,7 +201,7 @@ export function AtlasGeoMap({
 
     const pushPin = (
       id: string,
-      vaka: Vaka,
+      vaka: AtlasMapCaseSummary,
       lat: number,
       lng: number,
       site: string,
@@ -265,7 +270,7 @@ export function AtlasGeoMap({
 
   const uniqueVisibleCases = useMemo(() => {
     const seen = new Set<string>();
-    const list: Vaka[] = [];
+    const list: AtlasMapCaseSummary[] = [];
     for (const marker of visibleMarkers) {
       if (!seen.has(marker.vaka.id)) {
         seen.add(marker.vaka.id);
@@ -406,7 +411,7 @@ export function AtlasGeoMap({
               <span>
                 {locale === "tr"
                   ? "Osmanlı & Türkiye Odak Haritası"
-                  : "Ottoman & Turkey Focus"}
+                  : "Ottoman & Türkiye Focus"}
               </span>
             </button>
 
@@ -507,8 +512,8 @@ export function AtlasGeoMap({
                   ? "Osmanlı ve Türkiye odaklı görünüm — haritayı sürükleyerek kaydırabilirsiniz."
                   : "Osmanlı, Kızıldeniz/El-Tor ve Cumhuriyet Türkiye'si vaka ve kurum mirası konumları."
                 : zoom > 1
-                  ? "Ottoman & Turkey focus view — drag map to pan."
-                  : "Ottoman, Red Sea/El-Tor, and Republican Turkey archival sites and heritage landmarks."}
+                  ? "Ottoman & Türkiye focus view — drag map to pan."
+                  : "Ottoman, Red Sea/El-Tor, and Republican Türkiye archival sites and heritage landmarks."}
             </div>
           )}
 
@@ -522,7 +527,7 @@ export function AtlasGeoMap({
               <span>
                 {locale === "tr"
                   ? "Osmanlı / Türkiye"
-                  : "Ottoman / Turkey"}
+                  : "Ottoman / Türkiye"}
               </span>
             </span>
             <span className="inline-flex items-center gap-1.5">

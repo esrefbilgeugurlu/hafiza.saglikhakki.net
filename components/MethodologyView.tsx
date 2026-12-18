@@ -17,6 +17,7 @@ import type {
   BirincilBelgeKaydi,
   GlossaryTerm,
   Locale,
+  RevisionLogEntry,
   Vaka,
 } from "@/types/archive";
 import {
@@ -33,6 +34,7 @@ import { PrimaryDocFacsimileButton } from "./PrimaryDocFacsimileButton";
 export function MethodologyView({
   principles,
   glossary,
+  releaseNotes = [],
   primaryDocs,
   specialCases,
   caseCount,
@@ -42,6 +44,7 @@ export function MethodologyView({
 }: {
   principles: MethodologyPrinciple[];
   glossary: GlossaryTerm[];
+  releaseNotes?: RevisionLogEntry[];
   primaryDocs: BirincilBelgeKaydi[];
   specialCases: Vaka[];
   caseCount: number;
@@ -647,6 +650,66 @@ export function MethodologyView({
           })}
         </ul>
       </section>
+
+      {/* Public Plain-Language Release Notes & Corrections */}
+      {releaseNotes.length > 0 && (
+        <section
+          id="surum-notlari"
+          aria-labelledby="release-notes-heading"
+          className="space-y-4 border-t border-[var(--border)] pt-10"
+        >
+          <div className="space-y-1.5">
+            <span className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--navy)]">
+              {locale === "tr" ? "ŞEFFAFLIK & DÜZELTME KAYDI" : "TRANSPARENCY & REVISION LOG"}
+            </span>
+            <h2
+              id="release-notes-heading"
+              className="font-serif-display text-2xl font-semibold text-[var(--ink)]"
+            >
+              {locale === "tr"
+                ? "Düzeltmeler ve Sürüm Notları"
+                : "Corrections & Release Notes"}
+            </h2>
+            <p className="text-sm text-[var(--ink-muted)]">
+              {locale === "tr"
+                ? "Arşivde yapılan esaslı düzeltmeler, yeni dosyalar ve kaynak güncellemeleri aşağıda sade dille özetlenir."
+                : "Substantive corrections, newly added dossiers, and citation updates are logged here in plain language."}
+            </p>
+          </div>
+          <ol className="space-y-3">
+            {releaseNotes.map((entry, idx) => (
+              <li
+                key={`${entry.surum}-${idx}`}
+                className="rounded-md border border-[var(--border)] bg-[var(--surface)] p-4 space-y-1.5"
+              >
+                <div className="flex flex-wrap items-center gap-2 font-mono-code text-[11px]">
+                  <span className="rounded bg-[var(--navy-solid)] px-2 py-0.5 font-semibold text-[#F5F2EB]">
+                    {entry.surum}
+                  </span>
+                  <span className="text-[var(--ink-muted)]">{entry.tarih}</span>
+                </div>
+                <h3 className="font-serif-display text-lg font-semibold text-[var(--ink)]">
+                  {entry.baslik}
+                </h3>
+                <p className="text-xs leading-relaxed text-[var(--ink)]/90 sm:text-sm">
+                  {entry.aciklama}
+                </p>
+                {entry.bagli_vaka_id && (
+                  <Link
+                    href={`/${locale}/atlas/${entry.bagli_vaka_id}`}
+                    className="inline-flex items-center gap-1 pt-1 font-mono-code text-[11px] font-medium text-[var(--navy)] hover:underline"
+                  >
+                    <span>
+                      {locale === "tr" ? "İlgili dosyayı incele" : "View related dossier"}
+                    </span>
+                    <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+                  </Link>
+                )}
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
     </div>
   );
 }

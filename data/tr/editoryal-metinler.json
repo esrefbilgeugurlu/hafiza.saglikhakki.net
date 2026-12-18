@@ -10,7 +10,7 @@
       "sahne": 2,
       "etiket": "BEDENİN SÖMÜRGELEŞTİRİLMESİ",
       "baslik": "Özgür yurttaş ile köle. Erkek normu ile kadın bedeni. Savaş esiri ile devlet aklı.",
-      "metin": "Hammurabi'nin taş tabletlerinden 19. yüzyıl Alabama'sına, sömürge Afrikası'ndaki uyku hastalığı kamplarından Osmanlı'nın doğum odalarına, 2. Dünya Savaşı esir kamplarından kayıt dışı tekstil atölyelerine kadar tıp, içinde doğduğu iktidar ilişkilerinden hiç bağımsız olmadı. Kimin acısının gerçek sayılacağına, kimin bedeninin 'standart insan' kabul edileceğine ve kimin yalnızca bir inceleme nesnesi olacağına çağın siyasi gücü karar verdi."
+      "metin": "Hammurabi'nin taş stelinden 19. yüzyıl Alabama'sına, sömürge Afrikası'ndaki uyku hastalığı kamplarından Osmanlı'nın doğum odalarına, 2. Dünya Savaşı esir kamplarından kayıt dışı tekstil atölyelerine kadar tıp, içinde doğduğu iktidar ilişkilerinden hiç bağımsız olmadı. Kimin acısının gerçek sayılacağına, kimin bedeninin 'standart insan' kabul edileceğine ve kimin yalnızca bir inceleme nesnesi olacağına çağın siyasi gücü karar verdi."
     },
     {
       "sahne": 3,
@@ -53,7 +53,7 @@
     {
       "terim": "Aydınlatılmış Onam vs. Cerrahi Rıza Senedi (Hüccet-i Şer'iyye)",
       "donem_veya_baglam": "16. yy Osmanlı Hukuku → 1947 Nürnberg / 1998 Mevzuatı",
-      "aciklama": "Osmanlı şer'iyye sicillerindeki rıza senetleri hastanın ameliyata onayını ve ücreti kayıt altına alsa da öncelikle cerrahı diyet (kan parası) davalarından koruyan bir ibra sözleşmesiydi. Modern aydınlatılmış onam ise bireyin kendi bedeni üzerindeki özerkliğini, risk ve alternatifleri anlayarak özgürce karar verme ve dilediği an vazgeçme hakkını esas alır.",
+      "aciklama": "Osmanlı şer'iyye sicillerindeki rıza senetleri hastanın ameliyata onayını ve ücreti kayıt altına alsa da öncelikle cerrahı diyet (kan parası) davalarından koruyan bir ibra sözleşmesiydi. Modern aydınlatılmış onam ise bireyin kendi bedeni üzerindeki özerkliğini, risk ve alternatifleri anlayarak özgürce karar verme ve dilediği an vazgeçme hakkını esas alır. Türk mevzuatında aynı kavram 'bilgilendirilmiş rıza' ya da 'rıza' olarak da geçer; bu arşivin editoryal metninde 'aydınlatılmış onam' kullanılır.",
       "bagli_vaka_id": "osmanli-cerrahi-riza-senetleri-1524"
     },
     {
@@ -114,136 +114,45 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "18 Aralık 2026",
+      "surum": "v2.5.5",
+      "baslik": "Gillick Kararı (1985), Okunabilirlik, Dil Birliği ve Şeffaf Sürüm Notları",
+      "aciklama": "Ergenlerin kendi onamı ve gizli sağlık danışmanlığı hakkına dair 1985 tarihli Gillick kararı 55. dosya olarak arşive eklendi. 10/90 açığı dosyasına COVID-19 aşı erişimi, 2022 DTÖ TRIPS kararı ve 2025 DSÖ Pandemi Anlaşması bağlamı işlendi. Kişi-önce dil, aydınlatılmış onam terim birliği ve 8 ana eksen düzenlemesi tamamlandı; uzun özet cümleleri bilimsel içeriği koruyarak bölündü. Atölye modülleri HTML olarak sunum sayfasına taşındı; ana sayfa, atlas ve direniş sayfalarının veri yükü hafifletildi.",
+      "bagli_vaka_id": "gillick-karari-ergen-onami-1985"
+    },
+    {
+      "tarih": "18 Aralık 2026",
       "surum": "v2.5.4",
-      "baslik": "Duyarlı WebP Görselleri (G60), 13 Kaynağın Kalıcı Kayda Yükseltilmesi, 839 Sayılı Kanun Sayfa Künyesi, 404 Başlıkları ve Bakım Belgesi Senkronu",
-      "aciklama": "Kartlar, önizlemeler ve satır içi figürler artık 320/640/960 piksellik ve tam boyutlu WebP kopyaları srcset ile yüklüyor; büyütme ekranları orijinal dosyaları göstermeye devam ediyor (Atlas sayfasında görsel yükü yaklaşık yarıya indi). Görsel varyantları için npm run images komutu ve G60 CI kilidi eklendi. 13 arama bağlantısı doğrulanmış ISBN'li WorldCat kayıtlarına, IMDb/TMDB/WorldCat (OCLC) belgesel kayıtlarına, FDA tarih sergisine, UNT Monthly Catalog kaydına ve Kocaeli Üniversitesi AVESİS kaydına yükseltildi; arama bağlantısı sayısı 18'den 5'e indi. #17 için 839 sayılı Kanun'un Resmî Cerîde (Sayı 384) sayfa künyesi tıpkıbasımdan doğrulandı: s. 1471–1473, Md. 6 s. 1472. 404 sayfalarına dile göre sekme başlıkları eklendi; MAINTAINING.md sayıları güncellenerek G56 kilidine bağlandı. Bağlantısı olmayan 5 kaynağa doğrulanmış kalıcı adres eklendi (Platon, Yasalar 720 · Perseus; Celsus, Prooemium · LacusCurtius; 1900 Prusya Yönergesi · DIPF taraması; Willowbrook, 393 F. Supp. 715 · Justia; Gutiérrez 2008 · ISBN). İngilizce metinlerde yazım birliği (ABD İngilizcesi) sağlandı.",
+      "baslik": "Duyarlı Görsel Varyantları ve 839 Sayılı Kanun Sayfa Künyesi",
+      "aciklama": "Arşiv görselleri için WebP varyantları devreye alındı, 13 arama bağlantısı kalıcı dijital arşiv ve kitap kayıtlarına yükseltildi ve 839 sayılı Sıtma Mücadelesi Kanunu'nun Resmî Cerîde (Sayı 384) sayfa aralığı s. 1471–1473 (Md. 6: s. 1472) olarak tıpkıbasımdan doğrulandı.",
       "bagli_vaka_id": "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926"
     },
     {
       "tarih": "18 Aralık 2026",
       "surum": "v2.5.3",
-      "baslik": "G46–G58 TR/EN Paritesi, Bonah 2003 & Roelcke 2017 PDF/THDBD DOI & 12 ISBN Yükseltmesi, Docs Senkronu, Tipografik Çerçeve, Çift Dilli 404 & Güvenlik Başlıkları",
-      "aciklama": "TR/EN parite eksikleri (#01 gladyatörler, #15 Piliyoti, #17 belirsizlik birleşimi, #25 altı okul/1.000 çocuk, Slayt 05/11/16, birincil belge alt yazıları, #29 2023 depremleri, #5 5.000–10.000 nüfus, #49 1847 Viyana, medya alt yazıları) eşitlendi. #20 Lübeck Bonah vd. (2003) ve Roelcke (2017) tam metin PDF bağlantısı ile #09 Yıldırım (2023) THDBD DOI (10.5505/TurkHijyen.2023.60420) güncellendi; 12 doğrulanmış Open Library ISBN'si kalıcı WorldCat ISBN bağlantılarına (bibliographic_ref) geçirildi. docs/ ve README.md güncel v2.5.3 sayılarına çekilerek CI kilidine bağlandı; #23 için etiketli tipografik çerçeve, çift dilli 404 sayfaları ve next.config.ts güvenlik başlıkları eklendi.",
-      "bagli_vaka_id": "lobotomi-ve-vipeholm-engellilik-1935"
-    },
-    {
-      "tarih": "18 Aralık 2026",
-      "surum": "v2.5.2",
-      "baslik": "G40–G45 Gölge Arşiv Kaynak Künyesi Kalibrasyonu, Slayt 01 Sayaç Eşitlemesi & CI Kimlik Kilidi",
-      "aciklama": "v2.5.1 canlı denetimi doğrultusunda Gölge Arşiv'deki Lübeck yenidoğanları boş çerçevesi dosyanın doğrulanmış kaynağına (Donald, Kaufmann vd., 2022, PMID: 35768133), Toptaşı boş çerçevesi #08 dosyasındaki BOA A.}MKT.MHM. 467/95 ve İ..DH. 679/47296 kodlarına, Heybeliada boş çerçevesi #16 kaynaklarına (Yılmaz 2014 YÖK Tez No: 363042; Gökçe 1952 PMID: 13023340) çekildi. Slayt 01 (TR/EN ve iki sunum PDF'i) 14 nesne ve 41 Gölge Arşiv (22+19) sayaçlarıyla eşitlendi; #22 TR özetinde '1933 tasfiyeleri (Mesleki Memurluğun Yeniden Düzenlenmesi Yasası)' terimi kullanıldı ve verify-parity.mjs içine Gölge Arşiv, Nesneler, Etik Çizelge ve Sunum metinlerindeki her PMID/DOI/BOA kodunu birincil kaynakçaya bağlayan kalıcı G45 CI kilidi eklendi.",
-      "bagli_vaka_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930"
-    },
-    {
-      "tarih": "18 Aralık 2026",
-      "surum": "v2.5.1",
-      "baslik": "G26–G39 Doğruluk Kalibrasyonu, Gölge Arşiv (22+19) & Nesneler (14) Genişletmesi, G27 & G37 Kilitleri",
-      "aciklama": "Bölüm 4 denetim bulguları (G26–G39) uygulandı: Prof. Dr. Y. İzzettin Barış tarihleri (1931–2013) ve erionit alt yazısı düzeltildi; FDORA Şubat 2025 mahkeme iadesi, 2827 s. Kanun md. 6 sterilizasyon/eş rızası ve CEDAW paragraf künyeleri, BM GK 55/89 bağlayıcılık ayrımı, Lacks v. Ultragenyx ret kararı, AB 2026/2648 yürürlükten kaldırma kaydı, Dilovası raporu, Rothman yeniden basımı ve Harris DOI künyesi işlendi. #14 Erzurum 1915 'high' hassasiyet sınıfına alındı; #22 Üniversite Reformu açılış cümlesi güçlendirildi. Gölge Arşiv 22+19=41'e (David Reimer, María Mamérita Mestanza Chávez ve 6 yeni boş çerçeve), Nesneler 14'e (Talidomid, Lübeck BCG, 1926 Kinin) çıkarıldı; citation-verification.json için fark temelli verified_at disiplini (G37) ve Eğitmen Kılavuzu #NN CI kilidi (G27) eklendi.",
-      "bagli_vaka_id": "nufus-planlamasi-kanunu-ve-es-rizasi-1983"
+      "baslik": "Kaynak Bağlantısı Güçlendirme ve Çift Dilli 404 Sayfaları",
+      "aciklama": "Arşiv genelinde ISBN ve kalıcı yayınevi kayıtları güçlendirildi, İngilizce/Türkçe metin paritesi yenilendi, güvenlik başlıkları eklendi ve dile duyarlı 404 sayfaları hazırlandı.",
+      "bagli_vaka_id": "anarcha-betsey-lucy-1845"
     },
     {
       "tarih": "18 Aralık 2026",
       "surum": "v2.5.0",
-      "baslik": "Kapsamlı Ton/Hukuk Denetimi, Çapraz Link CI Kilidi, 2026 Güncellemeleri, V2 & V8 (54 Vaka) ve Modül Genişletmesi",
-      "aciklama": "Tüm 52 vaka, etik çizelge ve sunum metinleri ton, çok paydaşlı kurumsal denge ve hukuki kesinlik açısından denetlendi (WPA Madrid & Belmont 'bağlayıcı' ifadeleri, #01 TR-EN denkliği, #24 Harvard NMT 1 linki ve #42/#50/#52 paydaş dili düzeltildi; Gölge Arşiv'deki Treloar's kırık iç linki onarılıp verify-parity.mjs içine kalıcı çapraz-bağlantı CI kilidi eklendi). Lacks v. Ultragenyx (1:23-cv-02171, D. Md.), FDA FDORA taslak kaldırma/aralık 2026 durumu ve AB 2026/2648 (24.12.2028 uygulama) ayrıntıları işlendi. Editoryal Kurul incelemesiyle V2 (1983 Nüfus Planlaması Kanunu ve Eş Rızası) ve V8 (İstanbul Protokolü 1999–2022) yayımlanarak arşiv 54 vakaya ulaştı; Nesneler 11'e (1900 Sarı Humma Sözleşmesi & Faktör VIII Şişesi), Gölge Arşiv 20+13=33'e (Carrie Buck, Prof. Dr. Y. İzzettin Barış & Alder Hey çocukları), Etik Çizelge 35'e (BM GK 55/89) ve toplu kaynakça 228+35=263 kayda yükseldi.",
+      "baslik": "Gölge Arşiv ve Tıbbi Nesneler Genişlemesi",
+      "aciklama": "Gölge Arşiv 41 kayda (22 isim + 19 arşivsel sessizlik çerçevesi), Tıbbi Nesneler salonu 14 nesneye ve biyoetik dönüm noktaları çizelgesi 35 eşiğe ulaştı; üç yüksek hassasiyetli dosya iç incelemeyle yayımlandı.",
       "bagli_vaka_id": "istanbul-protokolu-1999"
     },
     {
-      "tarih": "18 Aralık 2026",
+      "tarih": "17 Aralık 2026",
       "surum": "v2.4.0",
-      "baslik": "Gölge Arşiv (18+12) & Etik Çizelge (34) Genişletmesi, Y4 Kart Ayrımı, Açık Veri CSV/JSON, Yaşayan Kişiler Politikası & Kalıcı DOI Yükseltmeleri",
-      "aciklama": "Gölge Arşiv'e hemşire Clara Maass (kamu malı portresiyle adlı kayıt) ve Lord Mayor Treloar College hemofili öğrencileri (boş çerçeve) eklendi (18+12=30 kayıt). Direniş & Etik çizelgesi 28'den 34 dönüm noktasına çıkarıldı: birleşik 4 kart (1974/1979, 1983/2000, 2009/2011, 2021/2023) tek belge bazında ayrıştırıldı ve 2004 TCK m. 287 ile 2004 Birleşik Krallık Human Tissue Act eklendi; böylece toplu kaynakça 218+34=252 kayda ulaştı. Metodoloji sayfasına bağımsız Yaşayan Kişiler ve Kişilik Hakları Politikası kutusu ile CC BY-NC-SA 4.0 TR/EN CSV & JSON Açık Veri Paketi indirme alanı eklendi; ayrıca 8 akademik kitap kaynağı kalıcı Crossref DOI bağlantılarına yükseltildi ve 2252 s. Kanun (RG 2420, s. 2635–2636) ile Dilovası 2006 TBMM Raporu (Sıra Sayısı: 1273) künyeleri kesinleştirildi.",
-      "bagli_vaka_id": "walter-reed-sari-humma-onam-sozlesmeleri-1900"
-    },
-    {
-      "tarih": "18 Aralık 2026",
-      "surum": "v2.3.1",
-      "baslik": "5. Tur Canlı Denetim Doğrulamaları, Arşiv Linki/Görsel Künyesi Kalibrasyonu (G18–G25)",
-      "aciklama": "İngilizce Slayt 01 alt başlığındaki vaka sayacı 52 olarak eşitlendi; TR ve EN Slayt 08'deki TCK m. 287 nedensellik anlatımı düzeltildi; bekâret muayeneleri dosyasındaki DSÖ/WHO/OHCHR bağlantısı doğrudan WHO-RHR-18.15 yayın sayfasına, Walter Reed 1900 sözleşme bağlantısı Virginia Üniversitesi ArchivesSpace öğe sayfasına ve TTB kaynak etiketi 'TTB Sitesinde Ara' açıklamasına geçirildi; Heybeliada dış cephe fotoğrafı künyesi (31 Mayıs 2008 · Homonihilis · Kamu Malı) ve asbest tremolit görsel altı doğrulandı; 2014 DSÖ Saygılı Doğum Bildirgesi vaka eşlemesi ve Lobotomi/Vipeholm dosyası açılış cümlesi çift ortak mekanizma yapısıyla hizalandı.",
-      "bagli_vaka_id": "bekaret-muayeneleri-ve-tck-287-1994"
-    },
-    {
-      "tarih": "17 Aralık 2026",
-      "surum": "v2.3.0",
-      "baslik": "Kapsam & Dahil Etme Kuralı (K1–K5), Asbest/Dilovası Daraltması ve 5 Yeni Vaka (52 Dosya)",
-      "aciklama": "Metodoloji sayfasına beş zorunlu koşuldan (K1–K5) ve ek ilkelerden (E-a..E-c) oluşan Kapsam ve Dahil Etme Kuralı eklendi; tüm dosyalar inclusion/sensitivity/pairMechanism şemasıyla CI kilidine alındı. K1 ve E-a uyumlaştırması kapsamında 1978–2014 çevre sağlığı dosyası Karain/Ürgüp erionit-mezotelyoma ve Dilovası ağır metal bildirimi ekseninde daraltılarak 10 doğrulanmış kaynakla yenilendi (eski URL'den 301 kalıcı yönlendirme eklendi). Düşük/Orta hassasiyetli 5 yeni vaka arşive eklendi: Walter Reed Sarı Humma Sözleşmeleri (1900), Heybeliada Sanatoryumu (1924), Birleşik Krallık Kontamine Kan Soruşturması (1970–2024), Alder Hey & İnsan Dokusu Yasası (1988–2006) ve Bekâret Muayeneleri & TCK 287 (1994–2004). Böylece arşiv 52 vaka, 218 vaka kaynağı ve 28 etik eşiğe (toplam 246 kayıt) ulaştı; Yüksek hassasiyetli adaylar (V2, V8) ise E-b gereği Danışma Kurulu onayı için bekletildi.",
-      "bagli_vaka_id": "asbest-mezotelyoma-ve-dilovasi-1978"
-    },
-    {
-      "tarih": "17 Aralık 2026",
-      "surum": "v2.2.2",
-      "baslik": "3. Tur Doğruluk, Hukuki Hassasiyet, Atıf Modalı & K6/K71 Kalibrasyonu (G10–G17 · H1–H7)",
-      "aciklama": "Erzurum 1915 metinleri ve kaynak dayanak notları (Karatepe 2008 PMID: 18697428 ve Başustaoğlu & Karakuş 2014) birebir düzeltildi; HeLa dosyasına Mart 2026 Viatris uzlaşması eklendi; Peru 1996–2001 verisi Defensoría del Pueblo ~272.000 tüp ligasyonu kaydına kalibre edildi; Bursa A-40/221a kanıt özeti matematiksel olarak eşitlendi (Birincil 0 · Hakemli 4 · Toplam 4); BOA dosyalarındaki ön okuma ve fetva nüansları kalibre edildi; Fişek dosyasına Ayşe Akın (2023, DOI: 10.20515/otd.1382023) eklenerek 188 vaka kaynağı + 28 etik eşik (216 kayıt) senkronlandı; APA/BibTeX modalı Tek Kavram DOI (10.5281/zenodo.25111010) ve yürütücü künyesiyle hizalandı; HeLa 2013 eşiği 'Dergi Yorumu'na, Elixir ölüm notu '100'den fazla'ya, İnterseks dosyası CGF/DSD terminolojisine, çevre sağlığı görseli kamu malı tremolit fotoğrafına ve 1922 Darülfünun kuşağı listesi birincil isimlere güncellendi.",
-      "bagli_vaka_id": "erzurum-tifus-etigi-tartismasi-1915"
-    },
-    {
-      "tarih": "17 Aralık 2026",
-      "surum": "v2.2.1",
-      "baslik": "Osmanlı Arşivi (BOA) Belgeleri, Bağımsız Denetim Düzeltmeleri, 2026 Güncellemeleri & PDF Sıkıştırma",
-      "aciklama": "T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı Osmanlı Arşivi'nden (BOA) temin edilen 9 belge kodu ve 4 tıpkıbasım (İ..HUS. 47/26, BEO 790/59230, İ..MSM. 90/2577, İ..MSM. 89/2547, İ..DH. 679/47296 vb.) Piliyoti, Karantina ve Toptaşı dosyalarına işlendi; 1527 Bursa Hicrî/Miladî çevrim farkı, 1966/1967 David Reimer, 1890 Ebb Cade, 15.000 Seydibeşir ve 839 sayılı Kanun düzeltmeleri yapıldı; 1931 Richtlinien için ZÄF s. 300 kamu malı baskısı eklendi; Lacks/Novartis (Şubat 2026), Gluzman (Şubat 2026), AB 2026/2648 ilaç paketi ve 27 Ekim 2026 Elektronik Rıza Yönetmeliği (RG 33413) eklendi; tek kavram DOI (10.5281/zenodo.25111010) standardına geçildi ve sunum PDF'leri <3 MB olacak biçimde yeniden derlendi.",
-      "bagli_vaka_id": "dr-safiye-ali-direnis-1923"
-    },
-    {
-      "tarih": "14 Aralık 2026",
-      "surum": "v2.2.0",
-      "baslik": "Kapsamlı Arşiv, Kanıt Katmanı, Medya/Telif, Çok Dilli HTML, KVKK & Performans Yenilemesi",
-      "aciklama": "47 vaka dosyası ve ekli birincil belgeler eleştirel denetim doğrultusunda revize edildi: Seydibeşir (TBMM 1921 tutanak okuması), Erzurum 1915, Cüzzam/Saylan (Bankura bağlantısı kaldırılıp İstanbul Lepra & Lepr Rev PMID'leri eklendi), İnterseks/Reimer, 1936 TCK m.471 ve FDORA (taslak kılavuz) metinleri kanıt sınırlarına göre yeniden kalibre edildi; 151 doğrulanmış vaka kaynağı + 26 etik eşik (177 kayıt) eşitlendi. Telif/hassasiyet notu taşıyan 3 görsel kaldırıldı, 20 PNG görseli WebP'ye dönüştürüldü (%91 küçülme), çok dilli <html lang>, KVKK Aydınlatma özeti, kök LICENSE, taranabilir vaka <Link> bağlantıları ve Türkçe karakter duyarsız arama eklendi.",
-      "bagli_vaka_id": "osmanli-savas-esirleri-seydibesir-1914"
+      "baslik": "Osmanlı Arşivi (BOA) Tıpkıbasımları ve Açık Veri Paketleri",
+      "aciklama": "Karantina nizamnamesi, Toptaşı nakli ve hekimlik iznine dair Osmanlı Arşivi (BOA) belgeleri büyütülebilir tıpkıbasım olarak eklendi; tüm vaka ve kaynak kayıtları CC BY-NC-SA 4.0 açık CSV/JSON paketleriyle yayımlandı.",
+      "bagli_vaka_id": "osmanli-karantina-ve-tahaffuzhaneler-1838"
     },
     {
       "tarih": "12 Aralık 2026",
-      "surum": "v1.8",
-      "baslik": "Birincil Belge Tıpkıbasımları (8/12), %100 Açık Arşiv Sorgu Doğrulaması, 8 Mikro Düzeltme & 20 Slayt SSR",
-      "aciklama": "Birincil Belge Seçkisi'ndeki 8 özgün kayıt için (Hammurabi Louvre Sb 8, 1832 İngiltere Anatomi Yasası, Düstur 1894 Aşı Nizamnamesi, 28 Mayıs 1921 TBMM Zabıt Ceridesi s. 329, 1947 Nürnberg Kodu s. 181, 1961 Resmî Gazete No. 10705 Kanun No. 224, 1979 Belmont Raporu 44 FR 23192 ve 2014 DSÖ WHO/RHR/14.23 Bildirgesi) büyütülebilir orijinal arşiv sayfa tıpkıbasımları (faksimile) Metodoloji ve ilgili vaka sayfalarına entegre edildi; TBMM Zabıt künyesi s. 328–331 / s. 329 olarak netleştirildi. Kırık veya boş sonuç döndüren 5 dış kaynak bağlantısı (Cartwright 1851, Hindistan Veba Komisyonu 1898, Koch 1907 BMJ PMC2356542, Nusret Fişek 1983 tam metni, Havasupai PMC5310710) ve açık arşiv kapılarındaki sıfır sonuçlu PubMed/Internet Archive/Wellcome/DergiPark sorguları doğrulanıp güncellendi. Canlı denetimde yakalanan 8 mikro dil/etiket hatası giderildi; /en/gizlilik künyesi 'Health Right Activist' ile eşitlenirken İngilizce SEO ve JSON-LD verilerine 'right to health' eklendi; 20 slaytlık TR/EN sunumların tonu kalibre edilip tam metni /sunum sayfasında statik HTML erişilebilirliğine açıldı.",
-      "bagli_vaka_id": "osmanli-savas-esirleri-seydibesir-1914"
-    },
-    {
-      "tarih": "12 Aralık 2026",
-      "surum": "v1.7",
-      "baslik": "Çapraz Arşiv Senkronizasyonu, PMID/Görsel Doğrulaması, Ton Kalibrasyonu & 20 Slaytlık Sunum Paketi",
-      "aciklama": "Yeni 5 vaka Gölge Arşiv (17. isim: Dr. Semyon Gluzman) ve Direniş & Biyoetik Çizelgesi'ne (25–26. maddeler: 1977 WPA Hawaii/1996 Madrid Bildirgeleri ve 2013 Asbest Yönetmeliği) bağlandı; Gölge Arşiv'deki 17/17 isme telif-güvenli gerçek arşiv fotoğrafları eklendi ve 1963 JCDH dosyasına doğru East Flatbush (Kingsbrook) yerleşke fotoğrafı kondu. Donald (2022) ve Vollmann & Winau (1996) PMID/PMCID kayıtları ile WPA/Malta/Resmî Gazete 28539 bağlantıları düzeltildi; çift tarihli <title>, Atlas SSR ön-render, Chicago atıf dili ve 20 slayt duyurusu hataları giderildi; eksen adlandırmaları ve editoryal ton çok paydaşlı sağlık eşitliği çerçevesine kalibre edildi; TR/EN eğitim sunumlarına çok paydaşlı iş birliği slaytı ile 'Teşekkürler' kapanış slaytı eklenerek paket 20 slayta genişletildi.",
-      "bagli_vaka_id": "sovyet-cezalandirici-psikiyatrisi-1960"
-    },
-    {
-      "tarih": "12 Aralık 2026",
-      "surum": "v1.6",
-      "baslik": "5 Yeni Tarihsel Dosya (40 → 45 Vaka), %100 Doğrulanmış Kaynak URL'leri, 14 Gerçek Arşiv Fotoğrafı & Çoklu Pin / Yazdırma Araçları",
-      "aciklama": "Arşive Osmanlı Tahaffuzhaneleri (1838), Britanya Hindistanı Veba Kampları ve Mulkowal (1897–1902), Erken Cumhuriyet Sıtma/Trahom Mücadelesi ve 1933 Reformu (1926), Sovyet Cezalandırıcı Psikiyatrisi (1960–1989) ve Türkiye Çevresel Asbest ve Dilovası Çevre Sağlığı (1978–2014) dosyaları eklendi. 45 vaka dosyasındaki 125 kaynağın ve 24 etik dönüm noktasının %100'üne doğrulanmış PMID/DOI/resmî arşiv bağlantısı eklendi; 14 gerçek kamu malı/Commons arşiv fotoğrafı entegre edilerek vaka görsellerinin 40/45'i otantik fotoğraflara geçirildi. Haritaya 21 çoklu saha dosyası için ikincil pinler, zoom/pan ve URL ile paylaşılan filtre durumu eklendi; her vaka sayfasına APA/Chicago/BibTeX kaynak kopyalama ve A4 PDF/Yazdır aracı eklendi.",
-      "bagli_vaka_id": "sovyet-cezalandirici-psikiyatrisi-1960"
-    },
-    {
-      "tarih": "11 Aralık 2026",
-      "surum": "v1.5",
-      "baslik": "40 Dosya Kaynakça Denetimi, Birincil Belge Seçkisi, Otomatik Arşiv Sorguları ve Coğrafi Sağlık Haritası",
-      "aciklama": "Tüm 40 vaka dosyasındaki kaynakça sınıflandırmaları denetlendi ve her kaynağa desteklediği iddiayı gösteren dayanak notu (kanit_notu) eklendi; Dalkon Shield dosyasına Tatum (1975) ile CDC (1983) çalışmaları eklenip 1976 yasası bağlamı dengelendi; Öncü Kadın Hekimler dosyasına BOA İ.SH. (1896) ve Şeref Etker (2012/2021) makaleleri ile Safiye Ali fotoğraf alt yazısı revizyonu işlendi; 1900 Prusya Yönergesi'ne 1891 ve 1894 öncülleri eklendi; Osmanlı ve Türkiye Cumhuriyeti kapsam etiketleri ayrıştırıldı; 12 özgün yasa/sicil belgesinden oluşan Birincil Belge Seçkisi, vaka bazlı otomatik arşiv arama bağlantıları ve Zaman & Mekân Atlası içine interaktif coğrafi harita eklendi.",
-      "bagli_vaka_id": "des-ve-dalkon-shield-kadin-sagligi-1953"
-    },
-    {
-      "tarih": "11 Aralık 2026",
-      "surum": "v1.4",
-      "baslik": "1885 Osmanlı Aşı Düzenlemesi, 1900 Prusya Yönergesi ve 2022 Lübeck Revizyonu",
-      "aciklama": "Aşı Hafızası dosyasına 30 Mayıs 1885 tarihli 9 maddelik düzenleme ile 21 Temmuz 1894 tarihli 25 maddelik nizamname arasındaki kapsam farkı işlendi; Etik Çizelgesi'ne 29 Aralık 1900 Prusya Yönergesi (Vollmann & Winau, BMJ 1996) eklendi; 1930 Lübeck BCG faciasında tarihsel 72 ölüm aktarımı ile 2022 ERR değerlendirmesindeki 67 tüberküloz ölümü ayrıştırıldı.",
-      "bagli_vaka_id": "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892"
-    },
-    {
-      "tarih": "11 Aralık 2026",
-      "surum": "v1.3",
-      "baslik": "Nesne Tarihleri, Semmelweis Verileri ve Kurumsal İsim Standardizasyonu",
-      "aciklama": "Tıbbi Nesneler bölümünde HeLa (1951 · Baltimore) ve oral kontraseptif (1956 · Río Piedras) tarih-mekân etiketleri ayrıldı; Dalkon Shield zaman aralığı (1970–1976) ve çok etkenli mekanizması netleştirildi; Semmelweis 1847 klinik ölüm oranları (98,4 vs. 36,2) eklendi; Havasupai kaynakçasına 2003 Hart & Sobraske raporu ve 2010 uzlaşma metni eklendi.",
-      "bagli_vaka_id": "havasupai-kabilesi-genetik-onam-davasi-1990"
-    },
-    {
-      "tarih": "11 Aralık 2026",
-      "surum": "v1.2",
-      "baslik": "Altı Yeni Vaka Dosyası ve Tarihsel Ayrıştırmalar (34 → 40 Vaka)",
-      "aciklama": "1524–1677 Osmanlı cerrahi rıza senetleri, Osmanlı-Cumhuriyet aşı hafızası, Lübeck/Elixir güvenliği, 224 sayılı Kanun ve Nusret Fişek, 1963 Brooklyn JCDH ve Havasupai dosyaları eklendi; Erzurum 1915 üç kanıt katmanına ayrıldı, Erken Cumhuriyet öjeni sınırına 1936 TCK 3038 sayılı Kanun eklendi ve İrini Ana Piliyoti ile Zaruhi Kavalcıyan kadın hekim tarihine işlendi.",
-      "bagli_vaka_id": "erzurum-tifus-etigi-tartismasi-1915"
-    },
-    {
-      "tarih": "10 Aralık 2026",
-      "surum": "v1.0",
-      "baslik": "İlk Arşiv Yayını ve Temel Metodoloji Standardı",
-      "aciklama": "Üç katmanlı kanıt standardı, Gölge Arşiv ve Belirsizlik/Sınır kutuları ile 34 vakalık ilk iki dilli sürüm yayımlandı.",
-      "bagli_vaka_id": "osmanli-savas-esirleri-seydibesir-1914"
+      "surum": "v2.1.0",
+      "baslik": "Kalıcı Akademik Atıf (DOI) ve Eğitmen Kılavuzları",
+      "aciklama": "Proje Zenodo üzerinde kalıcı Kavram DOI (10.5281/zenodo.25111010) ile arşivlendi; 20 slaytlık TR/EN sunumlara ek olarak yazdırılabilir A4 Eğitmen & Atölye Kılavuzları eklendi.",
+      "bagli_vaka_id": "tuskegee-frengi-deneyi-1932"
     }
   ]
 }

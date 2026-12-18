@@ -183,9 +183,23 @@ export default async function GizlilikPage({
             {locale === "tr" ? "Hata Bildirimi ve Revizyon Süreci" : "Corrections & Archival Review"}
           </h2>
           <p className="text-xs leading-relaxed text-[var(--ink)]/90">
-            {locale === "tr"
-              ? "Her dosya birincil arşiv, mevzuat, hakemli literatür veya doğrulanmış kurumsal raporlarla doğrulanır. Eksik künye, tarihleme uyarısı veya birincil belge önerisi bilgi@saglikhakki.net adresine iletildiğinde doğrulanmış kaynaklarla karşılaştırılarak dosya açık biçimde güncellenir."
-              : "Every dossier rests on primary records, statutes, peer-reviewed scholarship, or verified institutional reports. Corrections or primary citation updates sent to bilgi@saglikhakki.net are reviewed against primary evidence and openly updated in the archive."}
+            {locale === "tr" ? (
+              <>
+                Her dosya birincil arşiv, mevzuat, hakemli literatür veya doğrulanmış kurumsal raporlarla doğrulanır. Eksik künye, tarihleme uyarısı veya birincil belge önerisi bilgi@saglikhakki.net adresine iletildiğinde 30 gün içinde değerlendirilir; kabul edilen düzeltmeler Metodoloji sayfasındaki{" "}
+                <Link href="/tr/metodoloji#surum-notlari" className="text-[var(--navy)] underline underline-offset-2">
+                  Sürüm Notları
+                </Link>{" "}
+                bölümünde açıkça listelenir.
+              </>
+            ) : (
+              <>
+                Every dossier rests on primary records, statutes, peer-reviewed scholarship, or verified institutional reports. Corrections or primary citation updates sent to bilgi@saglikhakki.net are reviewed within 30 days, and accepted changes are openly logged in the{" "}
+                <Link href="/en/metodoloji#surum-notlari" className="text-[var(--navy)] underline underline-offset-2">
+                  Release Notes
+                </Link>{" "}
+                on our Methodology page.
+              </>
+            )}
           </p>
         </article>
 
@@ -212,8 +226,8 @@ export default async function GizlilikPage({
           </h2>
           <p className="text-xs leading-relaxed text-[var(--ink)]/90">
             {locale === "tr"
-              ? "Arayüz klavye gezintisi, yüksek kontrastlı Açık/Koyu Arşiv temaları, ekran okuyucu ARIA etiketleri ve görsel alt metinleriyle WCAG 2.2 AA standartlarına uyum hedeflenerek geliştirilmektedir. Erişim engeli bildirimlerini bize iletebilirsiniz."
-              : "Built toward WCAG 2.2 AA conformance with full keyboard navigation, high-contrast Light/Dark Archive themes, ARIA dialog roles, and descriptive image alt text. Please report any accessibility barriers to our team."}
+              ? "Arayüz klavye gezintisi, yüksek kontrastlı Açık/Koyu Arşiv temaları, ekran okuyucu ARIA etiketleri ve görsel alt metinleriyle WCAG 2.2 AA standartlarına uyum hedeflenerek geliştirilmektedir. Son değerlendirme: 18 Aralık 2026. Bilinen sınırlar: henüz tam metin çevirisi bulunmayan tarihî el yazması tıpkıbasımlar ve etkileşimli haritanın klavye sınırlılıkları. Erişim engeli bildirimleri bilgi@saglikhakki.net üzerinden 30 gün içinde yanıtlanır."
+              : "Built toward WCAG 2.2 AA conformance with keyboard navigation, high-contrast Light/Dark Archive themes, ARIA dialog roles, and descriptive image alt text. Last evaluated: December 18, 2026. Known limitations: untranscribed archival facsimile scans and keyboard constraints on the interactive map. Barrier reports sent to bilgi@saglikhakki.net are reviewed within 30 days."}
           </p>
         </article>
       </section>

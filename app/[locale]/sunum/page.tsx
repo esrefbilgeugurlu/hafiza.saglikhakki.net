@@ -1,7 +1,8 @@
 import React from "react";
+import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Download, FileText, Mail } from "lucide-react";
+import { ArrowUpRight, Download, FileText, Mail } from "lucide-react";
 import { buildLocaleMetadata } from "@/config/seo-next-metadata";
 import { getSunum, getVakalar, isValidLocale } from "@/lib/archive-data";
 import { CopyEmailButton } from "@/components/CopyEmailButton";
@@ -36,6 +37,15 @@ export default async function SunumPage({
   const altLocale = locale === "tr" ? "en" : "tr";
   const altSunum = getSunum(altLocale);
   const vakalar = getVakalar(locale);
+  const sortedCases = [...vakalar].sort((a, b) => a.yil_siralama - b.yil_siralama);
+  const caseMetaById = new Map(
+    sortedCases.map((v, idx) => [
+      v.id,
+      { id: v.id, baslik: v.baslik, donem: v.donem, num: String(idx + 1).padStart(2, "0") },
+    ])
+  );
+  const lightVakalar = vakalar.map(({ id, baslik, donem }) => ({ id, baslik, donem }));
+  const workshopModules = sunum.atolye_modulleri ?? [];
   const slideCount = sunum.slaytlar.length;
 
   return (
@@ -58,8 +68,76 @@ export default async function SunumPage({
         sunum={sunum}
         altPdfUrl={altSunum.pdf_url}
         locale={locale}
-        vakalar={vakalar}
+        vakalar={lightVakalar}
       />
+
+      {/* HTML Workshop Pathway (single source of truth shared with Facilitator PDFs) */}
+      {workshopModules.length > 0 && (
+        <section
+          id="atolye-yolu"
+          aria-labelledby="workshop-pathway-heading"
+          className="rounded-lg border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-6 space-y-4"
+        >
+          <div className="space-y-1.5">
+            <span className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--green)]">
+              {locale === "tr"
+                ? "ATÖLYE YOLU · 4 TEMATİK MODÜL"
+                : "WORKSHOP PATHWAY · 4 THEMATIC MODULES"}
+            </span>
+            <h2
+              id="workshop-pathway-heading"
+              className="font-serif-display text-2xl font-semibold text-[var(--ink)]"
+            >
+              {locale === "tr"
+                ? "Dersler ve Gençlik Atölyeleri İçin 4 Tematik Vaka Modülü"
+                : "Four Thematic Case Modules for Seminars & Youth Workshops"}
+            </h2>
+            <p className="text-xs leading-relaxed text-[var(--ink-muted)] sm:text-sm">
+              {locale === "tr"
+                ? "Aşağıdaki modüller, Eğitmen & Atölye Kılavuzu PDF'si ile aynı tek veri kaynağından üretilir; her vaka bağlantısı doğrudan ilgili arşiv dosyasına açılır."
+                : "These four modules are generated from the exact same data source as the printable Facilitator Guide PDFs; every badge links directly to its archival dossier."}
+            </p>
+          </div>
+
+          <div className="grid gap-4 md:grid-cols-2">
+            {workshopModules.map((mod) => (
+              <article
+                key={mod.kod}
+                className="flex flex-col justify-between rounded-md border border-[var(--border)] bg-[var(--bg)] p-4 space-y-3"
+              >
+                <div className="space-y-2.5">
+                  <h3 className="font-serif-display text-lg font-semibold leading-snug text-[var(--ink)]">
+                    {mod.baslik}
+                  </h3>
+                  <div className="flex flex-wrap gap-1.5">
+                    {mod.vaka_idler.map((cid) => {
+                      const info = caseMetaById.get(cid);
+                      if (!info) return null;
+                      return (
+                        <Link
+                          key={cid}
+                          href={`/${locale}/atlas/${cid}`}
+                          className="inline-flex items-center gap-1 rounded border border-[var(--border)] bg-[var(--surface)] px-2 py-1 font-mono-code text-[10px] text-[var(--ink)] transition-colors hover:border-[var(--navy)] hover:text-[var(--navy)]"
+                        >
+                          <span className="font-semibold text-[var(--burgundy)]">#{info.num}</span>
+                          <span className="max-w-[190px] truncate">{info.baslik}</span>
+                          <ArrowUpRight className="h-3 w-3 shrink-0 opacity-60" aria-hidden="true" />
+                        </Link>
+                      );
+                    })}
+                  </div>
+                </div>
+                <p className="border-t border-[var(--border)] pt-2.5 text-xs leading-relaxed text-[var(--ink-muted)]">
+                  <strong className="text-[var(--ink)]">
+                    {locale === "tr" ? "Tartışma Soruları: " : "Discussion Prompts: "}
+                  </strong>
+                  {mod.sorular}
+                </p>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Facilitator & Workshop Guide (A4 PDF · TR & EN) + Contact */}
       <section
