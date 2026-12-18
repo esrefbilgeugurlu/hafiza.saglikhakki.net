@@ -84,8 +84,8 @@ function main() {
     sunum: readJson("data/en/sunum.json"),
   };
 
-  assert.equal(tr.vakalar.length, 55, "TR cases count must be 55");
-  assert.equal(en.vakalar.length, 55, "EN cases count must be 55");
+  assert.equal(tr.vakalar.length, 63, "TR cases count must be 63");
+  assert.equal(en.vakalar.length, 63, "EN cases count must be 63");
   assert.deepEqual(
     tr.vakalar.map((v) => v.id),
     en.vakalar.map((v) => v.id),
@@ -103,7 +103,7 @@ function main() {
   assert.deepEqual(
     sortedTr.map((v) => v.id),
     sortedEn.map((v) => v.id),
-    "Sorted TR and EN case numbering sequence (#01/55..#55/55) must match identically"
+    "Sorted TR and EN case numbering sequence (#01/63..#63/63) must match identically"
   );
 
   // Permanent internal cross-link CI guard (zero broken bagli_vaka_id / bagli_vaka_idler 404s)
@@ -130,12 +130,16 @@ function main() {
 
   // 4.2 Scope & Inclusion Rule + Sensitivity + Comparative-Pair Mechanism CI Gate
   const COMPARATIVE_PAIR_IDS = new Set([
+    "jacoba-felicie-ve-ebe-cadi-efsanesi-1322",
+    "cicek-asisinin-bedenleri-1721",
+    "gluck-forssmann-yenilik-ve-hiyerarsi-1890",
     "somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906",
     "kuresel-ojeni-ve-aktion-t4-1927",
     "lubeck-bcg-ve-elixir-sulfanilamide-1930",
     "lobotomi-ve-vipeholm-engellilik-1935",
     "ravensbruck-ve-birim-731",
     "des-ve-dalkon-shield-kadin-sagligi-1953",
+    "minamata-ve-kursun-susturulan-bulgu-1956",
     "yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973",
   ]);
   for (const [locLabel, arr] of [["TR", tr.vakalar], ["EN", en.vakalar]]) {
@@ -200,10 +204,10 @@ function main() {
   assert.equal(tr.nesneler.length, 14, "TR objects count must be 14");
   assert.equal(en.nesneler.length, 14, "EN objects count must be 14");
 
-  assert.equal(tr.golge.ismi_geri_verilenler.length, 22, "TR reclaimed names must be 22");
-  assert.equal(en.golge.ismi_geri_verilenler.length, 22, "EN reclaimed names must be 22");
-  assert.equal(tr.golge.arsivsel_sessizlik.length, 19, "TR archival silence frames must be 19");
-  assert.equal(en.golge.arsivsel_sessizlik.length, 19, "EN archival silence frames must be 19");
+  assert.equal(tr.golge.ismi_geri_verilenler.length, 23, "TR reclaimed names must be 23");
+  assert.equal(en.golge.ismi_geri_verilenler.length, 23, "EN reclaimed names must be 23");
+  assert.equal(tr.golge.arsivsel_sessizlik.length, 20, "TR archival silence frames must be 20");
+  assert.equal(en.golge.arsivsel_sessizlik.length, 20, "EN archival silence frames must be 20");
 
   assert.equal(tr.etik.length, 35, "TR ethics milestones must be 35");
   assert.equal(en.etik.length, 35, "EN ethics milestones must be 35");
@@ -229,7 +233,7 @@ function main() {
   const enCitations = en.vakalar.reduce((sum, v) => sum + v.kaynaklar.length, 0);
   const expectedMasterBib = trCitations + tr.etik.length;
   assert.equal(trCitations, enCitations, "TR and EN total case citations must match");
-  assert.ok(trCitations >= 232, `Expected >= 232 case citations, got ${trCitations}`);
+  assert.ok(trCitations >= 276, `Expected >= 276 case citations, got ${trCitations}`);
 
   // Verify Y1 badge-vs-source-tier alignment, Y2 honest search labels, Y4 per-citation URL parity, and TR===EN tier counts
   const searchUrlPattern =
@@ -384,7 +388,7 @@ function main() {
   assert.ok(citeBar.includes('lang="en"'), 'G16 lang="en" missing on citation format label (CHİCAGO fix)');
 
   // 4.5 Zero-hit scope check across data files, coordinates & facilitator scripts
-  const FORBIDDEN_45 = /\b(soma|çernobil|cernobil|chernobyl|zonguldak|pnömokonyoz|pneumoconiosis|minamata)\b|soma-mine-2014|turkiye-maden-asbest-ve-cevre-sagligi-1986/i;
+  const FORBIDDEN_45 = /\b(soma|çernobil|cernobil|chernobyl|zonguldak|pnömokonyoz|pneumoconiosis)\b|soma-mine-2014|turkiye-maden-asbest-ve-cevre-sagligi-1986/i;
   for (const relCheck of [
     "data/tr/vakalar.json",
     "data/en/vakalar.json",
@@ -418,8 +422,8 @@ function main() {
     "EN Slide 01 must reflect 35 ethics milestones"
   );
   assert.ok(
-    tr.sunum.slaytlar[0].alt_baslik.includes("55") && en.sunum.slaytlar[0].alt_baslik.includes("55"),
-    "TR and EN Slide 01 subtitles must both reflect 55 documented cases"
+    tr.sunum.slaytlar[0].alt_baslik.includes("63") && en.sunum.slaytlar[0].alt_baslik.includes("63"),
+    "TR and EN Slide 01 subtitles must both reflect 63 documented cases"
   );
   assert.ok(
     !en.sunum.slaytlar[0].alt_baslik.includes("47 documented"),
@@ -484,6 +488,7 @@ function main() {
       "34 etik", "34 ethics", "(34)", "34 dönüm", "34 milestones",
       "52 belgeli", "52 case", "52 vaka", "52 dossiers",
       "54 belgeli", "54 case", "54 vaka", "54 dossiers",
+      "55 belgeli", "55 case", "55 vaka", "55 dossiers",
       "17+11", "18+12", "20+13", "33 gölge", "33 shadow",
       "20 isim + 13", "20 named figures + 13", "20 reclaimed names + 13",
       "11 nesne", "11 tıbbi", "11 medical", "11 material objects",
@@ -537,6 +542,7 @@ function main() {
     "14 portre", "11 çerçeve", "11 boş tipografik", "11 typographic",
     "16 slayt", "16-slide", "20 dönüm", "20 etik/hukuki", "20 bioethical",
     "15 tıpkıbasım + 4 boa", "54 vaka", "54 cases", "54 belgeli", "54 vakalık",
+    "55 vaka", "55 cases", "55 belgeli", "55 vakalık",
     "vaka (`47`)", "(`17+11`)", "etik eşik (`26`)", "nesne (`9`)",
   ];
   for (const docRel of [
@@ -629,7 +635,7 @@ function main() {
   if (CHECK_SITEMAP) {
     const sitemapLastmod = readJson("data/sitemap-lastmod.json");
     assert.equal(Object.keys(sitemapLastmod.routes).length, 9, "sitemap-lastmod routes count must be 9");
-    assert.equal(Object.keys(sitemapLastmod.cases).length, 55, "sitemap-lastmod cases count must be 55");
+    assert.equal(Object.keys(sitemapLastmod.cases).length, 63, "sitemap-lastmod cases count must be 63");
     const expectedRouteAndCaseDates = new Set(
       [...Object.values(sitemapLastmod.routes), ...Object.values(sitemapLastmod.cases)].map((d) =>
         new Date(d).toISOString()
@@ -645,10 +651,10 @@ function main() {
       const xml = fs.readFileSync(bodyPath, "utf8");
       const trLocs = (xml.match(/\/tr\/atlas\//g) || []).length;
       const enLocs = (xml.match(/\/en\/atlas\//g) || []).length;
-      assert.ok(trLocs >= 55, `Expected >= 55 TR case URLs in sitemap, got ${trLocs}`);
-      assert.ok(enLocs >= 55, `Expected >= 55 EN case URLs in sitemap, got ${enLocs}`);
+      assert.ok(trLocs >= 63, `Expected >= 63 TR case URLs in sitemap, got ${trLocs}`);
+      assert.ok(enLocs >= 63, `Expected >= 63 EN case URLs in sitemap, got ${enLocs}`);
       const lastmods = Array.from(xml.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)).map((m) => m[1]);
-      assert.ok(lastmods.length >= 128, `Expected >= 128 <lastmod> entries in sitemap, got ${lastmods.length}`);
+      assert.ok(lastmods.length >= 144, `Expected >= 144 <lastmod> entries in sitemap, got ${lastmods.length}`);
       for (const lm of lastmods) {
         assert.ok(!Number.isNaN(Date.parse(lm)), `Invalid ISO <lastmod> timestamp: ${lm}`);
       }
@@ -691,7 +697,7 @@ function main() {
         const htmlPath = path.join(ROOT, ".next/server/app", loc, "atlas", `${vaka.id}.html`);
         if (fs.existsSync(htmlPath)) {
           const html = fs.readFileSync(htmlPath, "utf8");
-          const expectedTag = loc === "tr" ? `DOSYA #${num} / 55` : `DOSSIER #${num} / 55`;
+          const expectedTag = loc === "tr" ? `DOSYA #${num} / 63` : `DOSSIER #${num} / 63`;
           assert.ok(
             html.includes(expectedTag),
             `Expected '${expectedTag}' in ${loc}/atlas/${vaka.id}.html`

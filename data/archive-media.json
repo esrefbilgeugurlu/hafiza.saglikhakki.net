@@ -863,6 +863,70 @@
         "tr": "Westminster Sarayı ve Parlamento Binası (tarihsel görünüm, y. 1850–1880) — 17 Ekim 1985 tarihli Gillick kararını veren Birleşik Krallık Lordlar Kamarasının bulunduğu yapı.",
         "en": "Palace of Westminster (historic view, c. 1850–1880) — Seat of the UK House of Lords, which issued the landmark Gillick ruling on October 17, 1985."
       }
+    },
+    "cicek-asisinin-bedenleri-1721": {
+      "src": "/archive-media/jenner-wellcome-1796.jpg",
+      "year": {
+        "tr": "19. yy tablo",
+        "en": "19th c. painting"
+      },
+      "source": {
+        "tr": "Eugène Ernest Hillemacher · Wellcome Collection (L0029093) / Wikimedia Commons",
+        "en": "Eugène Ernest Hillemacher · Wellcome Collection (L0029093) / Wikimedia Commons"
+      },
+      "license": "CC BY 4.0",
+      "caption": {
+        "tr": "Edward Jenner'ın bir çocuğu aşıladığını betimleyen 19. yüzyıl yağlıboya tablosu (Wellcome L0029093) — 1721 Newgate mahkûmlarından 1796 James Phipps'e aşılama denemelerinin hafızası.",
+        "en": "19th-century oil painting depicting Edward Jenner vaccinating a boy (Wellcome L0029093) — Representing the history from 1721 Newgate prisoners to James Phipps in 1796."
+      }
+    },
+    "minamata-ve-kursun-susturulan-bulgu-1956": {
+      "src": "/archive-media/minamata-bay-1974.jpg",
+      "year": {
+        "tr": "1974",
+        "en": "1974"
+      },
+      "source": {
+        "tr": "Japonya Ulaştırma Bakanlığı hava fotoğrafı / Wikimedia Commons",
+        "en": "Ministry of Transport of Japan aerial photograph / Wikimedia Commons"
+      },
+      "license": "Attribution",
+      "caption": {
+        "tr": "Minamata Körfezi (1974 hava görünümü) — Chisso fabrikasının atık sularıyla kirlenen ve balıkçı aileleri ile doğmamış çocukların metil cıvadan etkilendiği körfez.",
+        "en": "Minamata Bay (1974 aerial photograph) — The bay contaminated by Chisso factory wastewater affecting fishing families and children before birth."
+      }
+    },
+    "steve-biko-ve-biko-doktorlari-1977": {
+      "src": "/archive-media/biko-memorial-flyer.jpg",
+      "year": {
+        "tr": "1978",
+        "en": "1978"
+      },
+      "source": {
+        "tr": "The Committee Against Mercenary Recruitment anma afişi (1978) / Wikimedia Commons",
+        "en": "The Committee Against Mercenary Recruitment memorial flyer (1978) / Wikimedia Commons"
+      },
+      "license": "Public Domain",
+      "caption": {
+        "tr": "Steve Biko anma etkinliği afişi (1978) — Gözaltındaki ölüme ilişkin hekim sorumluluğu ve çifte sadakat mücadelesinin uluslararası dayanışma kaydı.",
+        "en": "Steve Biko memorial flyer (1978) — International solidarity record linked to the struggle over physician accountability and dual loyalty in detention."
+      }
+    },
+    "gizli-dogumhaneler-ve-abuelas-1977": {
+      "src": "/archive-media/abuelas-panuelo.jpg",
+      "year": {
+        "tr": "2024",
+        "en": "2024"
+      },
+      "source": {
+        "tr": "Fotoğraf: Joseolgon / Wikimedia Commons",
+        "en": "Photo: Joseolgon / Wikimedia Commons"
+      },
+      "license": "CC BY 4.0",
+      "caption": {
+        "tr": "Plaza de Mayo Büyükanneleri (Abuelas de Plaza de Mayo) anma ve dayanışma kaydı — Adli genetiğin çalınan çocukların kimliğini geri kazandırmadaki rolünün hafızası.",
+        "en": "Commemoration honoring the Grandmothers of Plaza de Mayo (Abuelas de Plaza de Mayo) — Remembering forensic genetics used to restore the identities of stolen children."
+      }
     }
   },
   "shadows": {

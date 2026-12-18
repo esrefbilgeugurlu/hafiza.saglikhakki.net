@@ -85,6 +85,118 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
       en: "Westminster / London, United Kingdom (House of Lords)",
     },
   },
+  "jacoba-felicie-ve-ebe-cadi-efsanesi-1322": {
+    lat: 48.8566,
+    lng: 2.3522,
+    site: {
+      tr: "Paris Üniversitesi Tıp Fakültesi, Fransa",
+      en: "University of Paris Faculty of Medicine, France",
+    },
+  },
+  "cicek-asisinin-bedenleri-1721": {
+    lat: 51.5155,
+    lng: -0.1018,
+    site: {
+      tr: "Newgate Cezaevi, Londra, Birleşik Krallık",
+      en: "Newgate Prison, London, United Kingdom",
+    },
+    secondary: [
+      {
+        lat: 42.3601,
+        lng: -71.0589,
+        site: {
+          tr: "Boston, Massachusetts (Onesimus & Boylston, 1721)",
+          en: "Boston, Massachusetts (Onesimus & Boylston, 1721)",
+        },
+      },
+      {
+        lat: 51.6908,
+        lng: -2.4567,
+        site: {
+          tr: "Berkeley, Gloucestershire (Jenner & James Phipps, 1796)",
+          en: "Berkeley, Gloucestershire (Jenner & James Phipps, 1796)",
+        },
+      },
+    ],
+  },
+  "gluck-forssmann-yenilik-ve-hiyerarsi-1890": {
+    lat: 52.525,
+    lng: 13.377,
+    site: {
+      tr: "Berlin, Almanya (Gluck, 1890)",
+      en: "Berlin, Germany (Gluck, 1890)",
+    },
+    secondary: [
+      {
+        lat: 52.8322,
+        lng: 13.8229,
+        site: {
+          tr: "Eberswalde, Almanya (Forssmann, 1929)",
+          en: "Eberswalde, Germany (Forssmann, 1929)",
+        },
+      },
+    ],
+  },
+  "goldberger-pelagra-ve-mahkum-bedenleri-1915": {
+    lat: 32.2732,
+    lng: -90.0884,
+    site: {
+      tr: "Rankin Cezaevi Çiftliği, Mississippi, ABD",
+      en: "Rankin Prison Farm, Mississippi, USA",
+    },
+  },
+  "alice-stewart-gebelikte-rontgen-1956": {
+    lat: 51.752,
+    lng: -1.2577,
+    site: {
+      tr: "Oxford, Birleşik Krallık",
+      en: "Oxford, United Kingdom",
+    },
+  },
+  "minamata-ve-kursun-susturulan-bulgu-1956": {
+    lat: 32.2122,
+    lng: 130.4058,
+    site: {
+      tr: "Minamata Körfezi, Kumamoto, Japonya",
+      en: "Minamata Bay, Kumamoto, Japan",
+    },
+    secondary: [
+      {
+        lat: 42.3601,
+        lng: -71.0589,
+        site: {
+          tr: "Boston, ABD (Needleman 1979)",
+          en: "Boston, USA (Needleman 1979)",
+        },
+      },
+    ],
+  },
+  "steve-biko-ve-biko-doktorlari-1977": {
+    lat: -33.9608,
+    lng: 25.6022,
+    site: {
+      tr: "Port Elizabeth, Güney Afrika",
+      en: "Port Elizabeth, South Africa",
+    },
+    secondary: [
+      {
+        lat: -25.7479,
+        lng: 28.2293,
+        site: {
+          tr: "Pretoria, Güney Afrika (1985 Yüksek Mahkeme)",
+          en: "Pretoria, South Africa (1985 Supreme Court)",
+        },
+      },
+    ],
+  },
+  "gizli-dogumhaneler-ve-abuelas-1977": {
+    lat: -34.535,
+    lng: -58.65,
+    site: {
+      tr: "Campo de Mayo & Buenos Aires, Arjantin",
+      en: "Campo de Mayo & Buenos Aires, Argentina",
+    },
+  },
   "osmanli-karantina-ve-tahaffuzhaneler-1838": {
     lat: 38.36,
     lng: 26.79,

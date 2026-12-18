@@ -7,10 +7,10 @@
       "sira": 1,
       "bolum_etiketi": "PART I · INTRODUCTION & FRAMEWORK",
       "baslik": "Memory of Medicine: Digital Archive on Bodies, Power, and Equitable Healthcare",
-      "alt_baslik": "55 documented case dossiers, 14 material objects, 41 shadow archive records (22 named figures + 19 silence frames), and 35 ethics milestones spanning Antiquity to 21st-century algorithms.",
+      "alt_baslik": "63 documented case dossiers, 14 material objects, 43 shadow archive records (23 named figures + 20 silence frames), and 35 ethics milestones spanning Antiquity to 21st-century algorithms.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "55 Case Dossiers (Antiquity–Present)",
+        "63 Case Dossiers (Antiquity–Present)",
         "35 Ethics Milestones (1900–2026)",
         "Bilingual TR & EN Open Archive"
       ],
@@ -60,7 +60,7 @@
         },
         {
           "baslik": "Six Integrated Galleries",
-          "aciklama": "Ledger of Objects (14), Shadow Archive (22+19), Atlas of Time & Space (55), Resistance & Ethics (35), Equitable Medicine Guide, and Methodology share one verifiable timeline."
+          "aciklama": "Ledger of Objects (14), Shadow Archive (23+20), Atlas of Time & Space (63), Resistance & Ethics (35), Equitable Medicine Guide, and Methodology share one verifiable timeline."
         }
       ],
       "alt_not": "Each case dossier pairs historical context and those directly harmed with the legal and bioethical protections their struggle produced.",
@@ -549,7 +549,7 @@
     {
       "sira": 16,
       "bolum_etiketi": "PART III · CONCLUSION & EQUITABLE MEDICINE AGENDA",
-      "baslik": "Synthesis: 4 Core Lessons Across 55 Dossiers",
+      "baslik": "Synthesis: 4 Core Lessons Across 63 Dossiers",
       "alt_baslik": "Across centuries and continents, four structural patterns consistently separate coercive clinical power from trustworthy, equitable medicine.",
       "tema": "acik",
       "vurgulu_metrikler": [
@@ -672,7 +672,7 @@
         },
         {
           "baslik": "Explore the Full Digital Exhibition",
-          "aciklama": "Browse all 55 dossiers, the Atlas of Time & Space, the Shadow Archive, and the Equitable Medicine guide at hafiza.saglikhakki.net."
+          "aciklama": "Browse all 63 dossiers, the Atlas of Time & Space, the Shadow Archive, and the Equitable Medicine guide at hafiza.saglikhakki.net."
         }
       ],
       "alt_not": "Health Right Association · Truth Justice Memory Center – Memory and Youth Program · bilgi@saglikhakki.net · hafiza.saglikhakki.net",
@@ -689,7 +689,7 @@
       "alt_baslik": "With gratitude to witnesses reclaimed from archival silence, clinicians who defended research ethics from within, scholars, and patient-rights advocates.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "55 Dossiers · 232 Dossier Sources + 35 Milestones (267 Entries)",
+        "63 Dossiers · 276 Dossier Sources + 35 Milestones (311 Entries)",
         "CC BY-NC-SA 4.0 Open License",
         "Bilingual TR & EN Exhibition"
       ],
@@ -704,7 +704,7 @@
         },
         {
           "baslik": "Permanent Open Archive",
-          "aciklama": "Explore all 55 dossiers, one-click APA/BibTeX citations, 16 primary document records (15 zoomable facsimiles including 4 BOA records), the multi-pin map, and open-archive portals at hafiza.saglikhakki.net."
+          "aciklama": "Explore all 63 dossiers, one-click APA/BibTeX citations, 16 primary document records (15 zoomable facsimiles including 4 BOA records), the multi-pin map, and open-archive portals at hafiza.saglikhakki.net."
         }
       ],
       "alt_not": "Health Right Association · Truth Justice Memory Center – Memory and Youth Program · bilgi@saglikhakki.net · hafiza.saglikhakki.net · DOI: 10.5281/zenodo.25111010",
@@ -727,7 +727,9 @@
         "birlesik-krallik-kontamine-kan-skandali-1970",
         "gillick-karari-ergen-onami-1985",
         "alder-hey-organ-saklama-ve-insan-dokusu-yasasi-1988",
-        "havasupai-kabilesi-genetik-onam-davasi-1990"
+        "havasupai-kabilesi-genetik-onam-davasi-1990",
+        "cicek-asisinin-bedenleri-1721",
+        "goldberger-pelagra-ve-mahkum-bedenleri-1915"
       ],
       "sorular": "How do a 1527 Ottoman liability waiver (rıza-nâme) and a 1900 Walter Reed volunteer contract differ from modern informed consent? What balance does the 1985 Gillick ruling strike between adolescent autonomy, confidentiality, and parental authority? What do Alder Hey (2004) and the UK Infected Blood Inquiry (2024) teach about institutional accountability and appropriate consent?"
     },
@@ -737,7 +739,10 @@
       "vaka_idler": [
         "osmanli-savas-esirleri-seydibesir-1914",
         "britanya-hindistani-veba-kamplari-1897",
-        "lubeck-bcg-ve-elixir-sulfanilamide-1930"
+        "lubeck-bcg-ve-elixir-sulfanilamide-1930",
+        "jacoba-felicie-ve-ebe-cadi-efsanesi-1322",
+        "gluck-forssmann-yenilik-ve-hiyerarsi-1890",
+        "minamata-ve-kursun-susturulan-bulgu-1956"
       ],
       "sorular": "How does checking popular rumors against primary parliamentary or scientific records strengthen public health literacy? How can we examine historical contamination or safety tragedies transparently to reinforce GMP and regulatory oversight without feeding anti-vaccine misinformation?"
     },
@@ -755,7 +760,10 @@
         "nufus-planlamasi-kanunu-ve-es-rizasi-1983",
         "bekaret-muayeneleri-ve-tck-287-1994",
         "istanbul-protokolu-1999",
-        "silikozis-ve-kot-taslama-iscileri-2005"
+        "silikozis-ve-kot-taslama-iscileri-2005",
+        "alice-stewart-gebelikte-rontgen-1956",
+        "steve-biko-ve-biko-doktorlari-1977",
+        "gizli-dogumhaneler-ve-abuelas-1977"
       ],
       "sorular": "What enabled clinicians and health workers to challenge unethical practices from within their own institutions? Using Heybeliada, Law No. 2827 Art. 6, Art. 287, the Istanbul Protocol, and Dilovası, how should classes discuss the tension between bodily autonomy, clinician independence, and the public's right to know?"
     },

@@ -219,6 +219,16 @@
       "resmi_tarihin_golgesi": "Peru'nun 1996–2001 arasındaki kota baskılı cerrahi kontrasepsiyon programı kapsamında yerel sağlık çalışanlarının baskısı ve ceza tehdidi altında ameliyata yönlendirilen binlerce kırsal ve yerli kadından biri olarak yerel kayıtlarda göz ardı edildi.",
       "geri_kazanilan_hafiza": "Amerikalılar Arası İnsan Hakları Komisyonu'nun 22 Ekim 2003 tarihli 71/03 sayılı dostane çözüm raporunda (Dilekçe 12.191, OEA/Ser.L/V/II.118 Doc. 70 rev. 2, s. 668) rızasız tüp ligasyonu ve ameliyat sonrası ihmal nedeniyle ölümü resmen kayda geçirildi; adı zorla kısırlaştırmaya karşı Latin Amerika hafıza mücadelesinin simgelerinden biri oldu.",
       "bagli_vaka_id": "yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973"
+    },
+    {
+      "id": "vivien-thomas",
+      "isim": "Vivien T. Thomas",
+      "rol_etiketi": "Silinen Emek / Cerrahi Araştırmacı",
+      "donem": "1910–1985",
+      "cografya": "Nashville ve Baltimore, ABD",
+      "resmi_tarihin_golgesi": "'Mavi bebek' ameliyatı onlarca yıl yalnızca cerrah Alfred Blalock ve kardiyolog Helen Taussig'in adıyla anıldı; tekniği hayvan deneylerinde geliştiren Siyah laboratuvar teknisyeninin adı yönteme girmedi.",
+      "geri_kazanilan_hafiza": "Üniversite diploması yoktu ve kurumsal ırkçılık nedeniyle hademe olarak sınıflandırılıp ödendi; buna rağmen Blalock'un laboratuvarında cerrahi teknikleri geliştirdi ve Kasım 1944'teki ilk ameliyatta cerrahın arkasında durarak ona yol gösterdi. Eski öğrencileri 1971'de portresini Johns Hopkins'e astırdı; üniversite 1976'da kendisine onursal doktora verdi ve onu cerrahi eğitmeni olarak atadı.",
+      "bagli_vaka_id": "gluck-forssmann-yenilik-ve-hiyerarsi-1890"
     }
   ],
   "arsivsel_sessizlik": [
@@ -392,6 +402,15 @@
       "adini_neden_bilmiyoruz": "LAC-USC Tıp Merkezi'nde aktif doğum sancısı altında İngilizce onam formları imzalatılarak kısırlaştırılan kadınların önemli bir bölümü dava belgeleri ve mahremiyet sınırları nedeniyle bireysel kamusal profillerin dışında kaldı (Metodoloji'deki yaşayan kişiler ilkesi [K5] gereği anonim çerçeveyle anılır).",
       "kayit_turu": "Madrigal v. Quilligan (1978) Dava Kayıtları & Elena R. Gutiérrez (2008)",
       "bagli_vaka_id": "yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973"
+    },
+    {
+      "id": "sessizlik-neisser-breslau",
+      "cerceve_etiketi": "[ KLİNİK KAYDI — BRESLAU DERMATOLOJİ KLİNİĞİ ]",
+      "donem_ve_yer": "Breslau (bugün Wrocław), 1892",
+      "baslik": "Neisser'in Serum Denemelerine Rızasız Katılan Kadın Hastalar",
+      "adini_neden_bilmiyoruz": "1892'de Breslau'da dermatoloji profesörü Albert Neisser, frengiye karşı koruma umuduyla hastanede başka nedenlerle yatan kadın hastalara, aralarında reşit olmayanlar ve seks işçileri de bulunan kişilere, haberleri ve rızaları olmadan frengili hastaların serumunu enjekte etti. Neisser sonraki yıllarda frengiye yakalananların hastalığı mesleklerinden kaptığını savundu. Bu kadınlar yayınlarda yalnızca vaka numaralarıyla yer aldı; tartışma 1900'de Prusya'nın insan üzerinde araştırmada onamı zorunlu kılan yönergesine yol açtı.",
+      "kayit_turu": "Klinik Yayın, Disiplin Mahkemesi Kararı ve Hakemli Tarih Literatürü",
+      "bagli_vaka_id": "walter-reed-sari-humma-onam-sozlesmeleri-1900"
     }
   ]
 }

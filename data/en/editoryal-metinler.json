@@ -113,6 +113,13 @@
   ],
   "guncelleme_gunlugu": [
     {
+      "tarih": "December 19, 2026",
+      "surum": "v2.6.0",
+      "baslik": "Eight New Universal Dossiers, Vivien Thomas & Neisser Silence Frame",
+      "aciklama": "Added 8 new dossiers to strengthen mechanism and era balance (63 total): Jacoba Felicie and the midwife-witch myth (1322), the bodies of smallpox inoculation (1721–1798), Gluck and Forssmann (1890–1956), Goldberger and pellagra (1915), Alice Stewart (1956), Minamata and lead in children (1956–1993), Steve Biko and the Biko doctors inquiry (1977–1985), and the Grandmothers of Plaza de Mayo (1976–2014). Expanded the Shadow Archive with Vivien T. Thomas (23rd named figure) and the unnamed women patients in Albert Neisser's 1892 serum trials (20th silence frame); enriched #18 with Japan's 2024 Supreme Court ruling and #39 with Central European Roma women's sterilization and ECtHR V.C. v. Slovakia (2011).",
+      "bagli_vaka_id": "gluck-forssmann-yenilik-ve-hiyerarsi-1890"
+    },
+    {
       "tarih": "December 18, 2026",
       "surum": "v2.5.5",
       "baslik": "The Gillick Ruling (1985), Readability, Terminology Unity & Public Release Notes",

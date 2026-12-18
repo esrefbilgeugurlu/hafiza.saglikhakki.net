@@ -113,6 +113,13 @@
   ],
   "guncelleme_gunlugu": [
     {
+      "tarih": "19 Aralık 2026",
+      "surum": "v2.6.0",
+      "baslik": "8 Yeni Evrensel Dosya, Vivien Thomas ve Neisser Sessizlik Çerçevesi",
+      "aciklama": "Mekanizma ve dönem dengesini güçlendirmek amacıyla 8 yeni dosya arşive eklendi (toplam 63 vaka): Jacoba Felicie ve ebe-cadı efsanesi (1322), çiçek aşısının bedenleri (1721–1798), Gluck ve Forssmann (1890–1956), Goldberger ve pelagra (1915), Alice Stewart (1956), Minamata ve çocuklarda kurşun (1956–1993), Steve Biko ve Biko doktorları soruşturması (1977–1985) ile Plaza de Mayo Büyükanneleri (1976–2014). Gölge Arşiv'e Vivien T. Thomas (23. isim) ve Albert Neisser'in 1892 serum denemelerindeki adsız kadın hastalar (20. sessizlik çerçevesi) eklendi; ayrıca #18 Küresel Öjeni dosyasına Japonya Yüksek Mahkemesi'nin 2024 kararı, #39 dosyasına Orta Avrupa'da Roman kadınların zorla kısırlaştırılması ve AİHM V.C. – Slovakya (2011) kararı işlendi.",
+      "bagli_vaka_id": "gluck-forssmann-yenilik-ve-hiyerarsi-1890"
+    },
+    {
       "tarih": "18 Aralık 2026",
       "surum": "v2.5.5",
       "baslik": "Gillick Kararı (1985), Okunabilirlik, Dil Birliği ve Şeffaf Sürüm Notları",

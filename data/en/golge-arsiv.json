@@ -219,6 +219,16 @@
       "resmi_tarihin_golgesi": "Pressured under threats and quotas in Peru's 1996–2001 surgical contraception campaign, her death after forced tubal ligation and postoperative neglect initially received no effective domestic accountability.",
       "geri_kazanilan_hafiza": "Recognized in the Inter-American Commission on Human Rights Friendly Settlement Report No. 71/03 (Petition 12.191, 22 October 2003, OEA/Ser.L/V/II.118 Doc. 70 rev. 2, p. 668), her name became an enduring legal and public symbol against coerced sterilization.",
       "bagli_vaka_id": "yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973"
+    },
+    {
+      "id": "vivien-thomas",
+      "isim": "Vivien T. Thomas",
+      "rol_etiketi": "Erased Labor / Surgical Researcher",
+      "donem": "1910–1985",
+      "cografya": "Nashville and Baltimore, USA",
+      "resmi_tarihin_golgesi": "For decades the 'blue baby' operation bore only the names of surgeon Alfred Blalock and cardiologist Helen Taussig; the Black laboratory technician who developed the technique in animal experiments was left out.",
+      "geri_kazanilan_hafiza": "Without a college degree, and classified and paid as a janitor because of institutional racism, he developed surgical techniques in Blalock's laboratory and stood behind the surgeon to guide him during the first operation in November 1944. His former trainees had his portrait hung at Johns Hopkins in 1971; in 1976 the university awarded him an honorary doctorate and appointed him instructor of surgery.",
+      "bagli_vaka_id": "gluck-forssmann-yenilik-ve-hiyerarsi-1890"
     }
   ],
   "arsivsel_sessizlik": [
@@ -392,6 +402,15 @@
       "adini_neden_bilmiyoruz": "Handed English consent forms during active labor at LAC-USC Medical Center, many women sterilized without informed consent remain unnamed in public court summaries—preserved here anonymously in compliance with our living-persons principle (see Methodology, C5 · Living persons).",
       "kayit_turu": "Madrigal v. Quilligan (1978) Case Records & Elena R. Gutiérrez (2008)",
       "bagli_vaka_id": "yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973"
+    },
+    {
+      "id": "sessizlik-neisser-breslau",
+      "cerceve_etiketi": "[ CLINICAL RECORD — BRESLAU DERMATOLOGY CLINIC ]",
+      "donem_ve_yer": "Breslau (now Wrocław), 1892",
+      "baslik": "The Women Patients Enrolled Without Consent in Neisser's Serum Trials",
+      "adini_neden_bilmiyoruz": "In 1892 in Breslau, dermatology professor Albert Neisser, hoping to protect against syphilis, injected serum from syphilis patients into women hospitalized for other conditions, among them minors and sex workers, without their knowledge or consent. When some later contracted syphilis, Neisser argued they had caught it through their work. These women appeared in publications only as case numbers; the controversy led to Prussia's 1900 directive requiring consent for research on humans.",
+      "kayit_turu": "Clinical Publication, Disciplinary Court Ruling and Peer-Reviewed Historical Literature",
+      "bagli_vaka_id": "walter-reed-sari-humma-onam-sozlesmeleri-1900"
     }
   ]
 }

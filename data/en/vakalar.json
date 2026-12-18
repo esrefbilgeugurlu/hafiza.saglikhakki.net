@@ -71,6 +71,66 @@
     "pairMechanism": null
   },
   {
+    "id": "jacoba-felicie-ve-ebe-cadi-efsanesi-1322",
+    "baslik": "Unlicensed Healing and the Midwife-Witch Myth: The Trial of Jacoba Felicie (1322) and Midwives in Early Modern Europe",
+    "donem": "1322–17th century",
+    "yil_siralama": 1322,
+    "cografya": "Paris and Early Modern Europe",
+    "kapsam": "Global",
+    "eksenler": [
+      "Patriarchy and the Female Body",
+      "Public Health Governance and Transparency"
+    ],
+    "ozet": "In August 1322, the Faculty of Medicine of the University of Paris prosecuted unlicensed practitioners, including a woman named Jacoba Felicie. Her patients testified that she had cured them when physicians had given up. Their testimony did not change the outcome: in November 1322 Jacoba was excommunicated, fined 60 Paris livres, and barred from practice. This dossier sets that documented exclusion beside the popular story that midwives were burned en masse in witch hunts. Historians have largely failed to find that second narrative in the archives.",
+    "iktidar_faili_ve_mekanizma": "From 1271 the Paris Faculty of Medicine sought to reserve medical practice in the city for those it licensed, while women were barred from the university and therefore from licensure. In 1322 the faculty prosecuted unlicensed men and women together. Against the defense's argument that women patients could more comfortably show their bodies to a woman healer, the prosecution held that women, already barred from law and from bearing witness, should likewise be barred from medicine. The institution that closed the path to training thus used the lack of training as grounds for prohibition.",
+    "silinen_isimler": [
+      "The five other practitioners excommunicated along with Jacoba Felicie in 1322, named in the trial record but rarely mentioned in historical writing",
+      "The patients who testified at Jacoba's trial and had chosen to consult a woman healer",
+      "Midwives and folk healers left outside the licensing system in medieval and early modern Europe"
+    ],
+    "arastirma_notu_adsizlik": "Everything known about Jacoba comes from the trial record in the Chartularium, the collection of University of Paris documents; no other record of her life survives. The midwife-witch narrative rests largely on demonological texts; midwives rarely appear as defendants in trial records.",
+    "direnis_ve_karsi_bellek": "Jacoba's defense argued that the testimony of cured patients mattered more than a license and that women patients could speak more freely with a woman healer, an early claim that patient experience could stand as evidence against medical authority. In the twentieth century historians reread the trial as a record of women's exclusion from medicine. From 1990, studies testing the midwife-witch narrative against archives found little support for it, bringing the licensing and training monopoly to the fore as the documentable form of exclusion.",
+    "bugunku_izi": "Inequality in women's access to medical training and the profession persisted into the twentieth century; the story of the first women physicians in Türkiye is part of that long exclusion (see the Pioneering Women Physicians dossier). The midwife-witch narrative is still widely repeated in popular culture and some feminist health writing (e.g., Ehrenreich and English's 1973 pamphlet Witches, Midwives, and Nurses). The dossier can be used in the Myth vs. Archive workshop to show that even justified anger must pass source testing.",
+    "kanit_seviyesi": "Myth vs. Archive Investigation",
+    "belirsizlik_ve_sinir": "(1) Jacoba's prosecution and sentence are documented in the primary trial record. (2) The faculty prosecuted unlicensed men as well as women; gender was not the only ground, but it was explicitly invoked. (3) Some midwives are known to have been defendants in early modern witch trials, but the claim that midwives were targeted as a group is, according to Harley (1990), unsupported by archives and largely derived from demonological texts such as the Malleus Maleficarum (1486). (4) Because witch-trial evidence varies by region, this dossier avoids uniform generalizations across Europe.",
+    "pairMechanism": "Testing side by side the documented institutional form of women's exclusion from medical practice (the licensing monopoly) and its popular narrative unsupported by archives (the midwife-witch).",
+    "kaynaklar": [
+      {
+        "tur": "Institutional Record",
+        "referans": "H. Denifle & É. Chatelain (eds.), Chartularium Universitatis Parisiensis, Tomus II (Paris: Delalain, 1891), pp. 255–267 (1322 Jacoba Felicie trial record).",
+        "kanit_notu": "Contemporary institutional record of the 1322 prosecution brought by the Paris Faculty of Medicine against Jacoba Felicie and other unlicensed practitioners."
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Montserrat Cabré & Fernando Salmón, 'Poder académico versus autoridad femenina: la Facultad de Medicina de París contra Jacoba Félicié (1322)', Dynamis, 19, 1999, 55–78.",
+        "kanit_notu": "Analyzes the clash between academic licensing monopoly, female authority, and patient testimony in the 1322 trial.",
+        "url": "https://raco.cat/index.php/Dynamis/article/view/106142",
+        "url_etiketi": "Dynamis Open Access"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Pearl Kibre, 'The Faculty of Medicine at Paris, Charlatanism and Unlicensed Medical Practice in the Later Middle Ages', Bulletin of the History of Medicine, 27, 1953, 1–20.",
+        "kanit_notu": "Provides the institutional context of Paris Faculty prosecutions against unlicensed male and female practitioners in the 13th and 14th centuries."
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "David Harley, 'Historians as Demonologists: The Myth of the Midwife-witch', Social History of Medicine, 3(1), 1990, 1–26 (DOI: 10.1093/shm/3.1.1).",
+        "kanit_notu": "Tests the midwife-witch claim against archival records and traces the historiography of the myth.",
+        "url": "https://doi.org/10.1093/shm/3.1.1",
+        "url_etiketi": "DOI Record"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null
+  },
+  {
     "id": "osmanli-cerrahi-riza-senetleri-1524",
     "baslik": "Ottoman Sharia Court Surgical Consent Deeds (1527–1677)",
     "donem": "1527–1677",
@@ -132,6 +192,74 @@
     "sensitivity": "low",
     "boardApproval": null,
     "pairMechanism": null
+  },
+  {
+    "id": "cicek-asisinin-bedenleri-1721",
+    "baslik": "The Bodies of Smallpox Inoculation: Newgate Prisoners, Orphans, Onesimus and James Phipps (1721–1798)",
+    "donem": "1721–1798",
+    "yil_siralama": 1721,
+    "cografya": "London, Boston and Berkeley (Gloucestershire)",
+    "kapsam": "Global",
+    "eksenler": [
+      "Class Divide and Poverty",
+      "Racism and Colonialism"
+    ],
+    "ozet": "When the smallpox inoculation method observed in Istanbul reached England in 1721, its safety was still unknown. On August 9, 1721, six condemned Newgate prisoners were inoculated under royal license for a promised pardon. In 1722 the trial was repeated on orphans and charity children before royal children were inoculated. In Boston, the method drew on what Onesimus, an enslaved West African man, had described; enslaved people were among the first inoculated. In 1796 Edward Jenner tested cowpox vaccination on James Phipps, his gardener's eight-year-old son.",
+    "iktidar_faili_ve_mekanizma": "Before applying the method to their own children, the royal family and the Royal Society circle had it tested on bodies with no bargaining power because of death sentences or destitution. For the prisoners, 'volunteering' was a choice between pardon and execution; no record exists of consent from the children or the enslaved people. In Boston, although the knowledge came from Onesimus, the method became associated with Cotton Mather and the physician Zabdiel Boylston.",
+    "silinen_isimler": [
+      "The three women and three men condemned at Newgate, inoculated in exchange for pardon and rarely named in historical accounts",
+      "The orphans and charity children inoculated in the 1722 trials",
+      "Onesimus, who provided the knowledge of the method in Boston, and the two enslaved people among Boylston's first inoculations",
+      "The unnamed women inoculators in Istanbul whose practice was the source of its transfer to Europe (see the Vaccine Memory dossier)"
+    ],
+    "arastirma_notu_adsizlik": "The Newgate prisoners usually appear in accounts simply as 'six prisoners.' What Onesimus described is known only through the writings of Cotton Mather, who enslaved him.",
+    "direnis_ve_karsi_bellek": "Inoculation met fierce opposition in Boston; in November 1721 a bomb was thrown into Mather's house. Mortality among those Boylston inoculated was about one in forty, against about one in seven among those who caught smallpox naturally during the epidemic, an early example of numerical evidence in medicine. Historians have recently reread the Newgate experiment through the prisoners' bargaining power and legal status, making the subjects' agency visible.",
+    "bugunku_izi": "Prisoners, children and people in dependent positions are now defined as groups requiring additional protection in research ethics; in the United States, special rules for prisoners followed cases such as Holmesburg (see the related dossier and 45 CFR 46 Subpart C). Recognizing the Ottoman and African knowledge at the origin of inoculation is part of the debate over who is credited for scientific contributions.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "(1) The date, number of participants and pardon in the Newgate experiment are documented in contemporary reports and the historical literature. (2) The number Boylston inoculated varies by source between 242 and 282; the mortality comparison points the same way with either figure. (3) What Onesimus described is known only through Mather's account. (4) No record survives of how the child or his family were informed in Jenner's 1796 trial; the dossier marks this as an open question, not an accusation.",
+    "pairMechanism": "Testing inoculation knowledge of Ottoman and African origin, while its safety was still uncertain, on prisoners promised a pardon, destitute children, enslaved people and a servant's child, and erasing the source of that knowledge.",
+    "kaynaklar": [
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Spencer J. Weinreich, 'Unaccountable Subjects: Contracting Legal and Medical Authority in the Newgate Smallpox Experiment (1721)', History Workshop Journal, 89, 2020, 22–44 (DOI: 10.1093/hwj/dbz047).",
+        "kanit_notu": "Examines the legal status, pardon agreements, and medical authority surrounding the six Newgate prisoners in 1721.",
+        "url": "https://doi.org/10.1093/hwj/dbz047",
+        "url_etiketi": "DOI Record"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Edward Huth, 'Quantitative Evidence for Judgments on the Efficacy of Inoculation for the Prevention of Smallpox', Journal of the Royal Society of Medicine, 99(5), 2006, 262–266 (DOI: 10.1258/jrsm.99.5.262).",
+        "kanit_notu": "Analyzes the quantitative mortality comparisons from the 1721 Boston and London smallpox inoculation trials.",
+        "url": "https://doi.org/10.1258/jrsm.99.5.262",
+        "url_etiketi": "DOI Record"
+      },
+      {
+        "tur": "Primary Source",
+        "referans": "Zabdiel Boylston, An Historical Account of the Small-Pox Inoculated in New England (London, 1726).",
+        "kanit_notu": "Contemporary primary account published by the physician who carried out the 1721–1722 Boston inoculations."
+      },
+      {
+        "tur": "Institutional Source",
+        "referans": "Peter X. Accardo, Harvard Houghton Library, 'Three Bostonians and the Smallpox Epidemic of 1721' (2020).",
+        "kanit_notu": "Summarizes the archival roles of Cotton Mather, Zabdiel Boylston, and Onesimus during the 1721 Boston epidemic.",
+        "url": "https://sites.harvard.edu/houghton-library/2020/06/04/three-bostonians-and-the-smallpox-epidemic-of-1721",
+        "url_etiketi": "Harvard Houghton Library"
+      },
+      {
+        "tur": "Primary Source",
+        "referans": "Edward Jenner, An Inquiry into the Causes and Effects of the Variolae Vaccinae (London, 1798).",
+        "kanit_notu": "Primary publication describing the 1796 cowpox vaccination trial on eight-year-old James Phipps."
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null
   },
   {
     "id": "ingiltere-anatomi-yasasi-1832",
@@ -491,6 +619,91 @@
     "pairMechanism": null
   },
   {
+    "id": "gluck-forssmann-yenilik-ve-hiyerarsi-1890",
+    "baslik": "Innovation, Hierarchy and Whose Body? Gluck's Ivory Joints (1890) and Forssmann's Heart Catheter (1929)",
+    "donem": "1890–1956",
+    "yil_siralama": 1890,
+    "cografya": "Berlin and Eberswalde, Germany",
+    "kapsam": "Global",
+    "eksenler": [
+      "Public Health Governance and Transparency"
+    ],
+    "ozet": "In Berlin, surgeon Themistocles Gluck implanted a hinged ivory knee prosthesis on May 20, 1890 in a 17-year-old woman whose knee had been destroyed by tuberculosis; three weeks later he replaced a wrist. The implants worked in the short term but failed over time because of infection. In 1929 in Eberswalde, the young physician Werner Forssmann, refused permission to try the method on patients, advanced a catheter from a vein in his own arm into his right heart and documented it by X-ray. Both innovations met sharp resistance from the surgical authorities of their day. Cardiac catheterization entered clinical practice only after others' systematic work from 1941; Forssmann shared the 1956 Nobel Prize. This dossier reads these stories not as tales of rejected genius but through the question of who took the risk and who decided.",
+    "iktidar_faili_ve_mekanizma": "In German academic surgery of the time, chair holders largely decided on their own which innovations could be tried and whose careers would advance. Gluck's long conflict with Ernst von Bergmann, Berlin's most powerful surgeon, seriously damaged his reputation. Forssmann's chief, Richard Schneider, refused to allow trials on patients, and Forssmann soon had to leave his post at the Charité. The same hierarchy offered no independent ethical oversight: Gluck's young tuberculosis patients bore the risk of experimental implants, while an operating-room nurse and then a terminally ill woman given drugs by catheter became part of Forssmann's unsupervised procedure.",
+    "silinen_isimler": [
+      "The 17-year-old woman with a tuberculous knee who received Gluck's ivory knee prosthesis in 1890",
+      "The 19-year-old man who received a wrist prosthesis three weeks later, and the other tuberculosis patients whose implants were later removed",
+      "Gerda Ditzen, the operating-room nurse who, by Forssmann's later account, agreed to be the subject before he performed the procedure on himself instead",
+      "The terminally ill woman in Eberswalde who was given drugs through a heart catheter"
+    ],
+    "arastirma_notu_adsizlik": "Gluck's publications identify patients only by age, sex and diagnosis; their names are not recorded. Gerda Ditzen's role is known only from Forssmann's 1972 memoir; the 1929 paper presents the experiment as performed alone.",
+    "direnis_ve_karsi_bellek": "Gluck later regained his reputation largely through head and neck surgery and laryngectomy, while joint replacement became established in the 1960s with infection control and new materials. Forssmann's method entered clinical practice through the systematic work of André Cournand and Dickinson Richards from 1941; the three shared the 1956 Nobel Prize in Physiology or Medicine. Source criticism by historians since the 2000s has shown that some scenes of the 'genius ahead of his time' story are late and single-sourced.",
+    "bugunku_izi": "Article 5 of the Nuremberg Code bars experiments where death or disabling injury is expected, but leaves an exception for cases in which the experimenting physicians also serve as subjects. That exception remains contested, and whether self-experimentation requires ethics-committee review is still debated. Staged evaluation recommendations for surgical innovation seek to bring first-in-human procedures under oversight. The question of who is credited for surgical innovation also persists (see Shadow Archive: Vivien Thomas).",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "Weight of evidence: (1) Forssmann's self-catheterization is documented by his 1929 paper and X-ray. (2) The scene in which nurse Gerda Ditzen was deceived, and the 'circus' remark attributed to Ferdinand Sauerbruch, rest on Forssmann's 1972 memoir; the first paper presents the experiment as performed alone. (3) Forssmann joined the NSDAP in 1932; this dossier does not present him solely as a victim. (4) Criticism of Gluck was partly personal and hierarchical, and partly a legitimate response to implants failing through infection. (5) No record is known of how the patients were informed; the dossier flags this as an open archival question, not an accusation.",
+    "pairMechanism": "Within an institutional hierarchy lacking independent ethical oversight, the same authority both suppresses innovation and decides on whose body unsupervised risk is tested.",
+    "kaynaklar": [
+      {
+        "tur": "Primary Article",
+        "referans": "Werner Forssmann, 'Die Sondierung des Rechten Herzens', Klinische Wochenschrift, 8(45), 1929, 2085–2087 (DOI: 10.1007/BF01875120).",
+        "kanit_notu": "Contemporary primary publication and radiograph documenting the 1929 Eberswalde right-heart self-catheterization.",
+        "url": "https://doi.org/10.1007/BF01875120",
+        "url_etiketi": "DOI Record"
+      },
+      {
+        "tur": "Institutional Historical Analysis",
+        "referans": "Ralf Bröer, 'Werner Forßmann und der Herzkatheter-Selbstversuch: Dichtung und Wahrheit', Deutsche Gesellschaft für Kardiologie, Historisches Archiv (cf. Dtsch Med Wochenschr, 127, 2002, 2151–2154).",
+        "kanit_notu": "Compares Forssmann's 1929 paper with his 1972 memoir through source criticism of frequently repeated anecdotes.",
+        "url": "https://historischesarchiv.dgk.org/files/2023/06/werner-forssmann-und-der-herzkatheter-selbstversuch-dichtung-und-wahrheit-1.pdf",
+        "url_etiketi": "DGK Archive PDF"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Nils Hansson, Lisa-Marie Packy, Thorsten Halling, Dominik Groß & Heiner Fangerau, 'Vom Nobody zum Nobelpreisträger? Der Fall Werner Forßmann', Der Urologe, 54(3), 2015, 412–420 (DOI: 10.1007/s00120-015-3780-9).",
+        "kanit_notu": "Critically examines Forssmann's career trajectory, NSDAP membership, and the Nobel narrative.",
+        "url": "https://doi.org/10.1007/s00120-015-3780-9",
+        "url_etiketi": "DOI Record"
+      },
+      {
+        "tur": "Primary Article",
+        "referans": "André Cournand & H. A. Ranges, 'Catheterization of the Right Auricle in Man', Proceedings of the Society for Experimental Biology and Medicine, 46(3), 1941, 462–466 (DOI: 10.3181/00379727-46-12029).",
+        "kanit_notu": "Foundational 1941 paper initiating systematic clinical use of cardiac catheterization.",
+        "url": "https://doi.org/10.3181/00379727-46-12029",
+        "url_etiketi": "DOI Record"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "N. J. Eynon-Lewis, D. Ferry & M. F. Pearse, 'Themistocles Gluck: an unrecognised genius', BMJ, 305(6868), 1992, 1534–1536 (PMID: 1286374, PMC1884727, DOI: 10.1136/bmj.305.6868.1534).",
+        "kanit_notu": "Reviews Gluck's 1890 ivory joint arthroplasties, conflict with Ernst von Bergmann, and laryngectomy contributions.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1884727/",
+        "url_etiketi": "PMC Open Access"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "D. Wessinghage, 'Themistocles Gluck. 100 Jahre künstlicher Gelenkersatz', Zeitschrift für Orthopädie und ihre Grenzgebiete, 129(5), 1991, 383–388 (PMID: 1836692, DOI: 10.1055/s-2008-1040261).",
+        "kanit_notu": "Evaluates Gluck's place in the history of joint replacement and early infection failures.",
+        "url": "https://doi.org/10.1055/s-2008-1040261",
+        "url_etiketi": "DOI Record"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "George J. Annas, 'Self experimentation and the Nuremberg Code', BMJ, 341, 2010, c7103 (DOI: 10.1136/bmj.c7103).",
+        "kanit_notu": "Analyzes the self-experimentation exception in Article 5 of the Nuremberg Code and modern IRB oversight.",
+        "url": "https://doi.org/10.1136/bmj.c7103",
+        "url_etiketi": "DOI Record"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null
+  },
+  {
     "id": "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892",
     "baslik": "Ottoman to Republican Vaccine Memory: Women Variolators, Telkihhâne-i Şâhâne & Hıfzıssıhha",
     "donem": "1717–1928",
@@ -657,6 +870,20 @@
         "kanit_notu": "Discusses Clara Maass's death in the 1901 experiments and the ethics of human experimentation.",
         "url": "https://doi.org/10.7205/MILMED-D-12-00430",
         "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Thomas G. Benedek, 'Case Neisser: Experimental Design, the Beginnings of Immunology, and Informed Consent', Perspectives in Biology and Medicine, 57(2), 2014, 249–267 (DOI: 10.1353/pbm.2014.0018).",
+        "kanit_notu": "Examines the experimental design of the 1892 Breslau serum trials, the disciplinary inquiry, and the origins of the 1900 Prussian consent directive.",
+        "url": "https://doi.org/10.1353/pbm.2014.0018",
+        "url_etiketi": "DOI Record"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Jochen Vollmann & Rolf Winau, 'The Prussian regulation of 1900: early ethical standards for human experimentation in Germany', IRB, 18(4), 1996, 9–11 (PMID: 11654878).",
+        "kanit_notu": "Documents the ethical standards introduced in the December 29, 1900 Prussian regulation following the Neisser controversy.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11654878/",
+        "url_etiketi": "PubMed Record"
       }
     ],
     "inclusion": {
@@ -775,7 +1002,7 @@
     "duzeltmeler": [
       {
         "tarih": "December 18, 2026",
-        "ozet": "Clarified that the 1921 TBMM Zabıt Ceridesi transcript (pp. 328–330) does not mention trachoma, but rather records the allegation concerning 15,000 POWs; aligned the dossier under Myth vs. Archive Investigation."
+        "ozet": "Clarified that the 1921 TBMM Zabıt Ceridesi transcript (pp. 328–329) does not mention trachoma, but rather serves as the contemporary record bringing the allegation concerning 15,000 POWs to Parliament; aligned the evidence label under Myth vs. Archive Investigation."
       }
     ]
   },
@@ -845,6 +1072,73 @@
     "sensitivity": "high",
     "boardApproval": "2026-12-18 (Editor & Association Internal Review)",
     "pairMechanism": null
+  },
+  {
+    "id": "goldberger-pelagra-ve-mahkum-bedenleri-1915",
+    "baslik": "Pellagra, Poverty and Prisoners' Bodies: Goldberger's Rankin Prison Farm Experiment (1915) and Self-Experiments (1916)",
+    "donem": "1914–1929",
+    "yil_siralama": 1915,
+    "cografya": "Mississippi and the U.S. South",
+    "kapsam": "Global",
+    "eksenler": [
+      "Class Divide and Poverty",
+      "Public Health Governance and Transparency"
+    ],
+    "ozet": "In the early twentieth century pellagra, which killed thousands in the U.S. South, was thought to be infectious. U.S. Public Health Service physician Joseph Goldberger argued that it arose from the monotonous diet of poverty. In 1915, with the Mississippi governor's promise of pardon, 11 prisoners at the Rankin Prison Farm were placed on a corn-heavy diet, and six developed pellagra. In 1916 Goldberger, his wife and colleagues tested material from patients on their own bodies to show the disease was not infectious. Southern physicians and politicians long resisted a finding that tied the disease to poverty.",
+    "iktidar_faili_ve_mekanizma": "The subjects were prisoners persuaded to accept a risky diet in exchange for a pardon; the governor made this 'voluntarism' possible by promising release at the end. Because linking the disease to poverty offended the cotton economy and regional pride, resistance to Goldberger's findings went beyond scientific doubts about method.",
+    "silinen_isimler": [
+      "The 11 prisoners at the Rankin Prison Farm placed on a pellagra-inducing diet in exchange for pardon",
+      "Poor cotton-mill workers, sharecroppers, and residents of asylums and orphanages recorded in death registers simply as 'pellagra'"
+    ],
+    "arastirma_notu_adsizlik": "Records of the public controversy the experiment provoked are held in the Mississippi state archives; in histories of medicine the prisoners usually appear only as a number.",
+    "direnis_ve_karsi_bellek": "Through field studies in cotton-mill villages, Goldberger and his team systematically showed the link between pellagra, income and diet; this work is counted among the early examples of social epidemiology. Pellagra was identified as niacin deficiency in 1937, and flour enrichment largely eliminated it in the United States.",
+    "bugunku_izi": "Enrolling prisoners in research in exchange for pardon or reduced sentences is now considered coercive, and prisoners receive special protection in research ethics (see the Holmesburg dossier). The pellagra story is an early example of science that locates a disease's cause in social conditions meeting political resistance. Pellagra was also widespread in Ottoman POW camps (see the Sidi Bishr dossier).",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "(1) The date, number of participants and promise of pardon are documented in Goldberger and Wheeler's 1915 report and Harkness's 1996 study. (2) Some secondary sources report that prisoners wished to withdraw but were not allowed to; this detail is omitted because it has not been verified in a primary source. (3) Criticism of Goldberger was not only political; there were also scientific doubts about method. (4) Goldberger's wife and Public Health Service colleagues also took part in the 1916 self-experiments.",
+    "kaynaklar": [
+      {
+        "tur": "Primary Report",
+        "referans": "Joseph Goldberger & G. A. Wheeler, 'Experimental Pellagra in the Human Subject Brought About by a Restricted Diet', Public Health Reports, 30(46), 1915, 3336–3339 (DOI: 10.2307/4572984).",
+        "kanit_notu": "Contemporary official report of the 1915 Rankin Prison Farm restricted-diet experiment.",
+        "url": "https://doi.org/10.2307/4572984",
+        "url_etiketi": "DOI Record"
+      },
+      {
+        "tur": "Primary Report",
+        "referans": "Joseph Goldberger, 'The Transmissibility of Pellagra: Experimental Attempts at Transmission to the Human Subject', Public Health Reports, 31(46), 1916, 3159–3173 (DOI: 10.2307/4574262).",
+        "kanit_notu": "Primary report of the 1916 self-experiments conducted by Goldberger, his wife, and colleagues.",
+        "url": "https://doi.org/10.2307/4574262",
+        "url_etiketi": "DOI Record"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Jon M. Harkness, 'Prisoners and Pellagra', Public Health Reports, 111(5), 1996, 463–467 (PMID: 8837636, PMC1381793).",
+        "kanit_notu": "Evaluates the Rankin Prison experiment in relation to pardon offers, prisoner voluntarism, and research ethics history.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1381793/",
+        "url_etiketi": "PMC Open Access"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Harry M. Marks, 'Epidemiologists Explain Pellagra: Gender, Race, and Political Economy in the Work of Edgar Sydenstricker', Journal of the History of Medicine and Allied Sciences, 58(1), 2003, 34–55 (DOI: 10.1093/jhmas/58.1.34).",
+        "kanit_notu": "Analyzes pellagra field studies through gender, race, and political economy.",
+        "url": "https://doi.org/10.1093/jhmas/58.1.34",
+        "url_etiketi": "DOI Record"
+      },
+      {
+        "tur": "Academic Monograph",
+        "referans": "Alan M. Kraut, Goldberger's War: The Life and Work of a Public Health Crusader (Hill and Wang, 2003, ISBN 978-0-374-13537-9).",
+        "kanit_notu": "Monograph detailing Goldberger's pellagra investigations, conflict with Southern politics, and place in public health history."
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null
   },
   {
     "id": "dr-safiye-ali-direnis-1923",
@@ -1057,7 +1351,7 @@
       "Tens of thousands of impoverished women and Roma sterilized in the U.S. and Sweden"
     ],
     "direnis_ve_karsi_bellek": "Public and family protests against Aktion T4; the Swedish government's official inquiry (1997–2000) and state compensation program (1999) for survivors; and the 2006 UN Convention on the Rights of Persons with Disabilities affirming bodily autonomy.",
-    "bugunku_izi": "Disability-rights bioethics guarding against the return of 'unworthy life' frameworks in genetic screening and modern biotechnology.",
+    "bugunku_izi": "Disability-rights bioethics guarding against the return of 'unworthy life' frameworks in genetic screening and modern biotechnology. Under Japan's Eugenic Protection Law, in force from 1948 to 1996, thousands of disabled people were forcibly sterilized; on July 3, 2024 the Supreme Court of Japan ruled the law unconstitutional and held that the 20-year limitation period could not extinguish survivors' right to compensation.",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "belirsizlik_ve_sinir": "Following the official halt of Aktion T4 in 1941, decentralized 'wild euthanasia' (starvation and overdoses) brought total disabled victims under Nazi rule above 200,000. Swedish inquiry reports carefully distinguish explicit legal compulsion from coerced consent tied to welfare or institutional release.",
     "kaynaklar": [
@@ -1081,6 +1375,18 @@
         "kanit_notu": "Traces institutional continuity between German racial hygiene debates and Nazi biomedical policy.",
         "url": "https://search.worldcat.org/search?q=bn:9780521363815",
         "url_etiketi": "WorldCat (ISBN)"
+      },
+      {
+        "tur": "Court Judgment",
+        "referans": "Supreme Court of Japan (Grand Bench), Case No. 2023 (Ju) 1319, Judgment of July 3, 2024 (former Eugenic Protection Act).",
+        "kanit_notu": "Grand Bench judgment holding the former Eugenic Protection Act's forced sterilization provisions unconstitutional under Articles 13 and 14(1) and barring the 20-year exclusion period defense."
+      },
+      {
+        "tur": "Institutional Report",
+        "referans": "Japan Federation of Bar Associations (JFBA), 'Statement on the Supreme Court Grand Bench Judgment on the Former Eugenic Protection Act' (July 3, 2024).",
+        "kanit_notu": "Official JFBA statement summarizing the constitutional holdings and redress implications of the July 3, 2024 Supreme Court judgment.",
+        "url": "https://www.nichibenren.or.jp/en/document/statements/240703.html",
+        "url_etiketi": "JFBA Statement"
       }
     ],
     "inclusion": {
@@ -1977,6 +2283,138 @@
     "pairMechanism": null
   },
   {
+    "id": "alice-stewart-gebelikte-rontgen-1956",
+    "baslik": "Prenatal X-rays and Childhood Cancer: Alice Stewart's Sidelined Evidence (1956–1970s)",
+    "donem": "1956–1970s",
+    "yil_siralama": 1956,
+    "cografya": "Oxford and the United Kingdom",
+    "kapsam": "Global",
+    "eksenler": [
+      "Patriarchy and the Female Body",
+      "Public Health Governance and Transparency"
+    ],
+    "ozet": "In the 1950s pelvic X-rays in pregnancy were routine prenatal care, and low-dose radiation was assumed harmless. In Oxford, epidemiologist Alice Stewart compared mothers of children who had died of cancer with healthy controls. She showed a markedly higher cancer risk among children X-rayed in utero (Lancet 1956, BMJ 1958). The findings first met skepticism, and Stewart later struggled to obtain major funding in Britain. Recommendations against X-raying pregnant women became widespread only in the 1970s.",
+    "iktidar_faili_ve_mekanizma": "The obstetric and radiological specialties met a finding that questioned a routine practice with skepticism. The Medical Research Council decided to test the findings in separate studies; some prospective studies did not show the same association, prolonging the debate. In the same years, the safety of low-dose radiation was also a critical assumption for nuclear energy and weapons programs. In this climate a finding built on what mothers reported did not change practice for about twenty years.",
+    "silinen_isimler": [
+      "The children in the Oxford Survey who developed cancer and died after prenatal X-ray exposure",
+      "The mothers whose answers made the finding possible but whose testimony was questioned on grounds of recall bias",
+      "The nuclear plant workers whose exposure to low-dose radiation Stewart later examined in the Hanford study"
+    ],
+    "arastirma_notu_adsizlik": "The Oxford Survey of Childhood Cancers collected data on 8,513 children who died in Britain between 1953 and 1967 and an equal number of matched controls; the children and their families appear in publications only as case-control pairs.",
+    "direnis_ve_karsi_bellek": "Stewart answered her critics by continuing her analyses with statistician George Kneale and in 1975 published a review covering 8,513 cases. At retirement age she joined a study of health data from workers at the Hanford nuclear site in the United States; its findings suggested low-dose radiation risk could be higher than officially accepted. By the time she died in 2002, aged 95, routine X-rays in pregnancy had long been abandoned.",
+    "bugunku_izi": "Avoiding ionizing radiation in pregnancy and the 'as low as reasonably achievable' principle are now basic rules of radiology. Stewart's story also shows that patients' and families' accounts, despite the risk of recall bias, can be the first sign of harm; it recalls Kelsey's skepticism in the thalidomide case (see the related dossier).",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "(1) The finding is documented in the 1956 Lancet and 1958 BMJ papers and the 1975 review. (2) Early criticism was not only institutional resistance; the case-control method's vulnerability to recall bias was a legitimate scientific question, which Stewart addressed in later work. (3) The failure of some prospective studies to show the association prolonged the debate. (4) Estimates of the size of the risk vary between studies.",
+    "kaynaklar": [
+      {
+        "tur": "Primary Article",
+        "referans": "Alice Stewart, Josefine Webb, Dawn Giles & David Hewitt, 'Malignant Disease in Childhood and Diagnostic Irradiation in Utero', The Lancet, 268(6940), 1956, 447 (DOI: 10.1016/S0140-6736(56)91923-7).",
+        "kanit_notu": "Preliminary report first linking diagnostic prenatal X-rays to childhood malignancy.",
+        "url": "https://doi.org/10.1016/S0140-6736(56)91923-7",
+        "url_etiketi": "DOI Record"
+      },
+      {
+        "tur": "Primary Article",
+        "referans": "A. Stewart, J. Webb & D. Hewitt, 'A Survey of Childhood Malignancies', BMJ, 1(5086), 1958, 1495–1508 (DOI: 10.1136/bmj.1.5086.1495).",
+        "kanit_notu": "Full foundational case-control report from the Oxford Survey of Childhood Cancers.",
+        "url": "https://doi.org/10.1136/bmj.1.5086.1495",
+        "url_etiketi": "DOI Record"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "J. F. Bithell & A. M. Stewart, 'Pre-natal irradiation and childhood malignancy: a review of British data from the Oxford Survey', British Journal of Cancer, 31(3), 1975, 271–287 (DOI: 10.1038/bjc.1975.62).",
+        "kanit_notu": "Comprehensive 1975 review of 8,513 Oxford Survey cases addressing methodological critiques.",
+        "url": "https://doi.org/10.1038/bjc.1975.62",
+        "url_etiketi": "DOI Record"
+      },
+      {
+        "tur": "Obituary",
+        "referans": "Caroline Richmond, 'Alice Mary Stewart', BMJ, 325(7355), 2002, 106 (PMC1123602).",
+        "kanit_notu": "BMJ obituary summarizing Stewart's epidemiology career and low-dose radiation debates.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1123602/",
+        "url_etiketi": "PMC Open Access"
+      },
+      {
+        "tur": "Academic Monograph",
+        "referans": "Gayle Greene, The Woman Who Knew Too Much: Alice Stewart and the Secrets of Radiation (University of Michigan Press, 1999).",
+        "kanit_notu": "Biography examining Stewart's Oxford and Hanford studies and institutional resistance."
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null
+  },
+  {
+    "id": "minamata-ve-kursun-susturulan-bulgu-1956",
+    "baslik": "Industry and Silenced Findings: Minamata (1956–1968) and Lead in Children (1979–1993)",
+    "donem": "1956–1993",
+    "yil_siralama": 1956,
+    "cografya": "Minamata (Japan) and Boston and Pittsburgh (USA)",
+    "kapsam": "Global",
+    "eksenler": [
+      "Class Divide and Poverty",
+      "Public Health Governance and Transparency"
+    ],
+    "ozet": "On May 1, 1956, Hajime Hosokawa, director of Chisso's Minamata factory hospital, reported an unknown central nervous system epidemic. Cats fed factory wastewater showed the same symptoms in 1959; the company stopped the experiments and concealed results. The government acknowledged methylmercury as the cause only in 1968. In 1979 U.S. pediatrician Herbert Needleman showed symptom-free lead levels harmed children's intelligence and school performance. In 1991 industry-linked researchers triggered a misconduct probe; he was cleared in 1993.",
+    "iktidar_faili_ve_mekanizma": "In Minamata, Chisso was the city's main employer, and the company hospital's findings were subject to management's decisions; the factory kept discharging wastewater even after it knew this was the cause. In Needleman's case the lead industry sought to discredit a study showing harm to children through allegations of scientific misconduct. In both cases, independent oversight capable of resolving the conflict between scientific evidence and corporate interest did not intervene in time.",
+    "silinen_isimler": [
+      "Fishing families in Minamata affected by methylmercury and children poisoned before birth",
+      "Thousands of people not recognized as 'Minamata patients' under official diagnostic criteria and left out of compensation",
+      "Children most heavily exposed to lead paint and leaded gasoline, most of them living in poor neighborhoods"
+    ],
+    "arastirma_notu_adsizlik": "Some Minamata patients entered history by testifying under their own names; those denied official diagnosis often remained invisible in the records. The children in Needleman's study appear in publications only through the lead levels in their baby teeth.",
+    "direnis_ve_karsi_bellek": "In Minamata, patients and their families forced the company and the state to accept responsibility through decades of lawsuits and protests; shortly before his death, Hosokawa testified from his hospital bed that the cat experiment had been concealed. Needleman's findings were repeatedly confirmed by independent research in later years and helped remove lead from gasoline.",
+    "bugunku_izi": "The Minamata Convention on Mercury, signed in 2013, carried the disaster's name into international law. It is now widely accepted that no blood lead level in children has been proven safe; the Flint water crisis (2014) showed that acting on this knowledge remains difficult. In Türkiye, the Dilovası case shows that the tension between physicians' findings and industrial interests is still current (see the Asbestos and Dilovası dossier).",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "(1) Hosokawa's cat experiment and its concealment rest on company and court records and later historical studies. (2) The gap between officially recognized Minamata patients and people with symptoms is the subject of a debate over diagnostic criteria; the dossier gives no definitive number. (3) The misconduct charge against Needleman was rejected in 1993, and his results were confirmed by later independent studies. (4) The dossier treats the two events as instances of the same mechanism at different scales; their magnitudes are not compared.",
+    "pairMechanism": "Physicians' and researchers' findings of industrial harm being concealed by corporate decision or targeted for discrediting through industry-linked allegations, with children and poor communities bearing most of the cost.",
+    "kaynaklar": [
+      {
+        "tur": "Institutional Report",
+        "referans": "European Environment Agency, Late Lessons from Early Warnings: Science, Precaution, Innovation (2013), Ch. 5: 'Minamata disease: a challenge for democracy and justice'.",
+        "kanit_notu": "Examines the concealment of Minamata factory hospital findings, delayed official recognition, and the international convention.",
+        "url": "https://www.eea.europa.eu/en/analysis/publications/late-lessons-2",
+        "url_etiketi": "EEA Publication Page"
+      },
+      {
+        "tur": "Institutional Report",
+        "referans": "Herbert Needleman & David Gee, 'Lead in petrol makes the mind give way', European Environment Agency, Late Lessons from Early Warnings II (2013), Ch. 3.",
+        "kanit_notu": "Summarizes industry-linked challenges to research on low-level childhood lead exposure.",
+        "url": "https://www.eea.europa.eu/en/analysis/publications/late-lessons-2",
+        "url_etiketi": "EEA Publication Page"
+      },
+      {
+        "tur": "Primary Article",
+        "referans": "H. L. Needleman, C. Gunnoe, A. Leviton et al., 'Deficits in Psychologic and Classroom Performance of Children with Elevated Dentine Lead Levels', NEJM, 300(13), 1979, 689–695 (DOI: 10.1056/NEJM197903293001301).",
+        "kanit_notu": "Landmark study linking elevated dentine lead levels to deficits in children's cognitive and classroom performance.",
+        "url": "https://doi.org/10.1056/NEJM197903293001301",
+        "url_etiketi": "DOI Record"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "H. L. Needleman, 'Salem Comes to the National Institutes of Health: Notes From Inside the Crucible of Scientific Integrity', Pediatrics, 90(6), 1992, 977–981 (PMID: 1331947).",
+        "kanit_notu": "Documents the scientific misconduct inquiry directed at Needleman's research and integrity review process.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1331947/",
+        "url_etiketi": "PubMed Record"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null
+  },
+  {
     "id": "talidomid-ve-frances-kelsey-1957",
     "baslik": "The Thalidomide Tragedy and Dr. Frances Kelsey's Scientific Stand",
     "donem": "1957–1962",
@@ -2367,7 +2805,7 @@
   },
   {
     "id": "yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973",
-    "baslik": "Coerced Sterilization of Indigenous and Migrant Women: From the U.S. to Peru",
+    "baslik": "Coerced Sterilization of Indigenous, Migrant and Roma Women: From the U.S. and Peru to Central Europe",
     "donem": "1973–2000",
     "yil_siralama": 1973,
     "cografya": "United States (IHS & Los Angeles) and Peru (Andean Region)",
@@ -2385,7 +2823,7 @@
       "Thousands of Native American and Andean Indigenous women sterilized without valid consent"
     ],
     "direnis_ve_karsi_bellek": "Madrigal v. Quilligan catalyzing bilingual consent forms and mandatory 72-hour waiting periods in California; Peru's Ombudsman (Defensoría del Pueblo) investigations and Inter-American Commission on Human Rights (IACHR) accountability proceedings.",
-    "bugunku_izi": "Prohibitions against obtaining irreversible sterilization consent during active labor and mandatory native-language informed consent safeguards.",
+    "bugunku_izi": "Prohibitions against obtaining irreversible sterilization consent during active labor and mandatory native-language informed consent safeguards. A similar practice occurred in Central Europe: between 1966 and 2012 thousands of women in Czechoslovakia and its successor states, most of them Roma, were sterilized without informed consent, often through forms signed during labor or after a cesarean section. In 2011 the European Court of Human Rights found a violation of the Convention in V.C. v. Slovakia; in 2021 the Czech Republic passed a law compensating survivors.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "Because the 1976 GAO audit examined only 4 of 12 IHS service areas, scholars note the national scale may have been wider; however, because GAO did not interview patients, the report does not by itself establish that all 3,406 procedures lacked valid consent. Peruvian figures combine health ministry registries and human-rights ombudsman audits.",
     "kaynaklar": [
@@ -2416,6 +2854,20 @@
         "kanit_notu": "Documents non-consensual tubal ligations of Mexican-origin women at Los Angeles County–USC Medical Center and Madrigal v. Quilligan.",
         "url": "https://search.worldcat.org/search?q=bn:9780292716827",
         "url_etiketi": "WorldCat (ISBN)"
+      },
+      {
+        "tur": "Court Judgment",
+        "referans": "European Court of Human Rights, V.C. v. Slovakia, Application No. 18968/07, Judgment of 8 November 2011.",
+        "kanit_notu": "Held Slovakia in violation of ECHR Articles 3 and 8 for sterilizing a Romani woman during delivery without informed consent.",
+        "url": "https://hudoc.echr.coe.int/eng?i=001-107364",
+        "url_etiketi": "HUDOC Judgment"
+      },
+      {
+        "tur": "Legislation",
+        "referans": "Czech Republic, Act No. 297/2021 Coll. (Zákon č. 297/2021 Sb.), on the provision of a one-off monetary amount to persons sterilized in violation of the law (2021).",
+        "kanit_notu": "Establishes an administrative compensation mechanism for survivors unlawfully sterilized in Czechoslovakia and the Czech Republic between 1966 and 2012.",
+        "url": "https://www.zakonyprolidi.cz/cs/2021-297",
+        "url_etiketi": "Official Statute Text"
       }
     ],
     "inclusion": {
@@ -2496,6 +2948,128 @@
         "ozet": "Removed an unrelated external archive link, added peer-reviewed Türkiye-specific clinical/epidemiological sources, and standardized person-first language ('people affected by leprosy')."
       }
     ]
+  },
+  {
+    "id": "steve-biko-ve-biko-doktorlari-1977",
+    "baslik": "Physicians, Detention and Silence: The Death of Steve Biko and the 'Biko Doctors' Inquiry (1977–1985)",
+    "donem": "1977–1985",
+    "yil_siralama": 1977,
+    "cografya": "Port Elizabeth and Pretoria, South Africa",
+    "kapsam": "Global",
+    "eksenler": [
+      "Racism and Colonialism",
+      "Prisoners of War and State Violence"
+    ],
+    "ozet": "Steve Biko, a Black Consciousness founder and former medical student, was detained in Port Elizabeth on August 18, 1977, and died of brain injuries on September 12. Two state doctors recorded injury signs but started no treatment and deferred to police refusal of hospital transfer. The South African Medical and Dental Council declined disciplinary action. After six physicians sued, the Pretoria Supreme Court ordered an inquiry on January 30, 1985. The Council found one doctor guilty of 'disgraceful' and the other of 'improper' conduct.",
+    "iktidar_faili_ve_mekanizma": "Under apartheid, the district surgeons who examined detainees answered both to the state and to the patient; in this 'dual loyalty' the doctors put the security police's wishes before the patient's health. Recording findings yet starting no treatment, and allowing Biko to be transported to Pretoria in critical condition, followed from that choice. For years the professional body protected its doctors.",
+    "silinen_isimler": [
+      "Other detainees who died in custody under apartheid and whose medical records fail to explain their deaths",
+      "Black patients treated and Black medical students trained within apartheid's segregated health system"
+    ],
+    "arastirma_notu_adsizlik": "Biko's name is known worldwide, while the medical records of many others who died in detention in the same period are incomplete or unreliable. The dossier refers to the responsible doctors by role rather than by name.",
+    "direnis_ve_karsi_bellek": "Neurologist Frances Ames, anatomist Phillip Tobias and four colleagues waged an eight-year legal battle at the risk of their careers and safety. After apartheid, the Truth and Reconciliation Commission examined the health sector's role in human rights violations.",
+    "bugunku_izi": "The Biko case is an emblematic case in the 'dual loyalty' debate, which holds that a physician's duty to a detainee comes before any duty to the state. The Istanbul Protocol, the standard for documenting torture and ill-treatment, grew from the same principle (see the related dossier).",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "belirsizlik_ve_sinir": "(1) The dates of detention and death, the doctors' findings and the 1985 court ruling are documented in official records and the medical ethics literature. (2) Sources differ on the exact extent of the disciplinary penalties; this dossier notes the findings without extending unverified sanction details. (3) The dossier refers to the doctors by role, not by name; its aim is to show the institutional mechanism, not to assign individual blame. (4) Sources list the six petitioning physicians with minor differences.",
+    "kaynaklar": [
+      {
+        "tur": "Court Judgment",
+        "referans": "Supreme Court of South Africa (Transvaal Provincial Division), Veriava and Others v President, South African Medical and Dental Council, 1985 (2) SA 293 (T) (January 30, 1985).",
+        "kanit_notu": "The 1985 judgment compelling the South African Medical and Dental Council to open disciplinary proceedings in the Biko case."
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Keymanthri Moodley & Sharon Kling, 'Dual loyalties, human rights violations, and physician complicity in apartheid South Africa', AMA Journal of Ethics, 17(10), 2015, 966–972 (PMID: 26496061, DOI: 10.1001/journalofethics.2015.17.10.mhst1-1510).",
+        "kanit_notu": "Examines dual loyalty conflicts and physician complicity under apartheid through the Steve Biko case.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26496061/",
+        "url_etiketi": "PubMed Record"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Jérold Taitz, 'Medical mores, judicial review and the last days of Steve Biko', The Modern Law Review, 49(3), 1986, 374–381 (PMID: 11650868).",
+        "kanit_notu": "Legal analysis of the 1985 Veriava judicial review judgment and professional disciplinary duties.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11650868/",
+        "url_etiketi": "PubMed Record"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Raymond Hoffenberg, 'The Steve Biko case: politics and medical ethics', BMJ, 281(6247), 1980, 1068 (DOI: 10.1136/bmj.281.6247.1068).",
+        "kanit_notu": "Contemporary international medical-ethics critique of the Council's initial refusal to hold disciplinary hearings.",
+        "url": "https://doi.org/10.1136/bmj.281.6247.1068",
+        "url_etiketi": "DOI Record"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "high",
+    "boardApproval": "2026-12-19 (Editor & Association Internal Review)"
+  },
+  {
+    "id": "gizli-dogumhaneler-ve-abuelas-1977",
+    "baslik": "Clandestine Maternity Wards, Stolen Babies and the Reparative Power of Genetics: The Grandmothers of Plaza de Mayo (1976–2014)",
+    "donem": "1976–2014",
+    "yil_siralama": 1977,
+    "cografya": "Buenos Aires and Campo de Mayo, Argentina",
+    "kapsam": "Global",
+    "eksenler": [
+      "Patriarchy and the Female Body",
+      "Prisoners of War and State Violence"
+    ],
+    "ozet": "During Argentina's military dictatorship (1976–1983), pregnant detainees were forced to give birth in clandestine centers. Their babies were handed to other families under false identities; testimony indicates Campo de Mayo Military Hospital ran a secret maternity ward. Founded in 1977, the Grandmothers of Plaza de Mayo turned to scientists for help. The resulting kinship index restored a child's identity in 1984. In 2014 a military doctor and a midwife involved in births there were convicted.",
+    "iktidar_faili_ve_mekanizma": "Military health personnel who carried out the births became a working part of the state's policy of enforced disappearance: the women were disappeared after giving birth, and the babies were given to military personnel or regime sympathizers. Medical knowledge and hospital infrastructure turned childbirth into a tool for erasing identity. In 2012 Argentine courts described the practice as a systematic plan designed at the highest level of the military government.",
+    "silinen_isimler": [
+      "Women made to give birth in clandestine maternity wards and then disappeared",
+      "Hundreds of children raised under false identities without knowing who they were; by 2014 only 115 of an estimated 500 had been identified"
+    ],
+    "arastirma_notu_adsizlik": "Some of the identified grandchildren have shared their stories publicly; to protect the privacy of living people, the dossier does not name individuals.",
+    "direnis_ve_karsi_bellek": "In 1982 the Grandmothers reached U.S. geneticist Mary-Claire King through the exiled Argentine geneticist Víctor Penchaszadeh; King and her team developed a method for establishing kinship from grandparents' genetic data in the absence of parents. In 1987 Law 23.511 created the National Genetic Data Bank. The Grandmothers also worked to have the right to identity written explicitly into the UN Convention on the Rights of the Child.",
+    "bugunku_izi": "Argentina's National Genetic Data Bank is among the first institutions created to establish identity in crimes against humanity and became a model for forensic genetics in human rights work. The dossier shows that the same science can serve both to erase identity and to restore it; the child's right to preserve identity is now guaranteed by Article 8 of the UN Convention on the Rights of the Child.",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "belirsizlik_ve_sinir": "(1) Information on the clandestine maternity wards rests on court rulings, human rights reports and testimony. (2) The number of stolen children is an estimate (about 500); the number of identified grandchildren rises over time, and the figure in this dossier refers to 2014. (3) In the 2014 trial a military doctor and a midwife were convicted; this dossier reports individual responsibility within the limits of court rulings and does not name individuals.",
+    "kaynaklar": [
+      {
+        "tur": "Legislation",
+        "referans": "República Argentina, Ley 23.511 (1987), Creación del Banco Nacional de Datos Genéticos (BNDG).",
+        "kanit_notu": "Statute establishing Argentina's National Genetic Data Bank to identify children of disappeared families.",
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/20000-24999/21781/norma.htm",
+        "url_etiketi": "InfoLEG Official Text"
+      },
+      {
+        "tur": "Institutional Report",
+        "referans": "Human Rights Watch, Reluctant Partner: The Argentine Government's Failure to Back Trials of Human Rights Violators (December 2001).",
+        "kanit_notu": "Human rights report documenting dictatorship-era child appropriation and judicial accountability efforts.",
+        "url": "https://www.hrw.org/reports/2001/argentina/",
+        "url_etiketi": "HRW Report"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Ana Maria Di Lonardo, Pierre Darlu, Max Baur, Cristian Orrego & Mary-Claire King, 'Human genetics and human rights: identifying the families of kidnapped children', American Journal of Forensic Medicine and Pathology, 5(4), 1984, 339–347 (DOI: 10.1097/00000433-198412000-00011).",
+        "kanit_notu": "First peer-reviewed publication of the grandparentage kinship index establishing identity in the absence of parents.",
+        "url": "https://doi.org/10.1097/00000433-198412000-00011",
+        "url_etiketi": "DOI Record"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Víctor B. Penchaszadeh, 'Ethical, legal and social issues in restoring genetic identity after forced disappearance and suppression of identity in Argentina', Journal of Community Genetics, 6(3), 2015, 207–213 (PMID: 25691122, PMC4524830, DOI: 10.1007/s12687-015-0219-3).",
+        "kanit_notu": "Reviews the ethical, legal, and social dimensions of genetic identity restoration in Argentina and the 115 identifications through 2014.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4524830/",
+        "url_etiketi": "PMC Open Access"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "high",
+    "boardApproval": "2026-12-19 (Editor & Association Internal Review)"
   },
   {
     "id": "asbest-mezotelyoma-ve-dilovasi-1978",

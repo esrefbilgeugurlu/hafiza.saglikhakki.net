@@ -1,4 +1,22 @@
 {
+  "/archive-media/abuelas-panuelo.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/abuelas-panuelo-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/abuelas-panuelo-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/abuelas-panuelo-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/abuelas-panuelo-full.webp"
+    }
+  ],
   "/archive-media/act-up-fda-1988.jpg": [
     {
       "w": 320,
@@ -61,6 +79,24 @@
     {
       "w": 960,
       "src": "/archive-media/w/atik-valide-toptasi-full.webp"
+    }
+  ],
+  "/archive-media/biko-memorial-flyer.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/biko-memorial-flyer-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/biko-memorial-flyer-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/biko-memorial-flyer-960.webp"
+    },
+    {
+      "w": 983,
+      "src": "/archive-media/w/biko-memorial-flyer-full.webp"
     }
   ],
   "/archive-media/bombay-plague-hospital-1897.jpg": [
@@ -599,6 +635,24 @@
       "src": "/archive-media/w/jcdh-kingsbrook-1954-full.webp"
     }
   ],
+  "/archive-media/jenner-wellcome-1796.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/jenner-wellcome-1796-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/jenner-wellcome-1796-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/jenner-wellcome-1796-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/jenner-wellcome-1796-full.webp"
+    }
+  ],
   "/archive-media/london-workhouse-wellcome.jpg": [
     {
       "w": 320,
@@ -643,6 +697,24 @@
     {
       "w": 1280,
       "src": "/archive-media/w/mgh-ether-dome-full.webp"
+    }
+  ],
+  "/archive-media/minamata-bay-1974.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/minamata-bay-1974-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/minamata-bay-1974-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/minamata-bay-1974-960.webp"
+    },
+    {
+      "w": 1452,
+      "src": "/archive-media/w/minamata-bay-1974-full.webp"
     }
   ],
   "/archive-media/nuremberg-doctors-trial-judges.jpg": [

@@ -290,17 +290,23 @@ export default async function CaseDetailPage({
               {eksen}
             </span>
           ))}
-          {matchedWorkshopModules.map((mod) => (
-            <Link
-              key={mod.kod}
-              href={`/${locale}/sunum#atolye-yolu`}
-              className="rounded-full border border-[var(--green)]/40 bg-[var(--green)]/10 px-2.5 py-0.5 font-mono-code text-[11px] font-medium text-[var(--green)] transition-colors hover:bg-[var(--green)]/20"
-            >
-              {locale === "tr"
-                ? `Atölye Modülü ${mod.kod}'de kullanılır`
-                : `Used in Workshop Module ${mod.kod}`}
-            </Link>
-          ))}
+          {matchedWorkshopModules.map((mod) => {
+            const ek =
+              ({ A: "'da", B: "'de", C: "'de", D: "'de" } as Record<string, string>)[
+                mod.kod
+              ] ?? "'de";
+            return (
+              <Link
+                key={mod.kod}
+                href={`/${locale}/sunum#atolye-yolu`}
+                className="rounded-full border border-[var(--green)]/40 bg-[var(--green)]/10 px-2.5 py-0.5 font-mono-code text-[11px] font-medium text-[var(--green)] transition-colors hover:bg-[var(--green)]/20"
+              >
+                {locale === "tr"
+                  ? `Atölye Modülü ${mod.kod}${ek} kullanılır`
+                  : `Used in Workshop Module ${mod.kod}`}
+              </Link>
+            );
+          })}
         </div>
 
         <p className="pt-2 text-base leading-relaxed text-[var(--ink)]/95">

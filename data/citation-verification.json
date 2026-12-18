@@ -29,6 +29,30 @@
     "method": "bibliographic_ref",
     "ref_hash": "8a1d0f9e8721"
   },
+  "case-jacoba-felicie-ve-ebe-cadi-efsanesi-1322-0": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "bibliographic_ref",
+    "ref_hash": "60610b12806f"
+  },
+  "case-jacoba-felicie-ve-ebe-cadi-efsanesi-1322-1": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "institutional",
+    "ref_hash": "6652dcf9f888"
+  },
+  "case-jacoba-felicie-ve-ebe-cadi-efsanesi-1322-2": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "bibliographic_ref",
+    "ref_hash": "e97e06fac490"
+  },
+  "case-jacoba-felicie-ve-ebe-cadi-efsanesi-1322-3": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "4fffa97c3fa9"
+  },
   "case-osmanli-cerrahi-riza-senetleri-1524-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
@@ -52,6 +76,36 @@
     "verified_at": "2026-12-18",
     "method": "pubmed_doi",
     "ref_hash": "3cd678cbd020"
+  },
+  "case-cicek-asisinin-bedenleri-1721-0": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "ed74b689b359"
+  },
+  "case-cicek-asisinin-bedenleri-1721-1": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "088becdd6629"
+  },
+  "case-cicek-asisinin-bedenleri-1721-2": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "bibliographic_ref",
+    "ref_hash": "b0f3586b7a6b"
+  },
+  "case-cicek-asisinin-bedenleri-1721-3": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "institutional",
+    "ref_hash": "80706dd4eda6"
+  },
+  "case-cicek-asisinin-bedenleri-1721-4": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "bibliographic_ref",
+    "ref_hash": "3f71ddf150bb"
   },
   "case-ingiltere-anatomi-yasasi-1832-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -179,6 +233,48 @@
     "method": "pubmed_doi",
     "ref_hash": "c7cfce9aabdf"
   },
+  "case-gluck-forssmann-yenilik-ve-hiyerarsi-1890-0": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "ed9a08c06001"
+  },
+  "case-gluck-forssmann-yenilik-ve-hiyerarsi-1890-1": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "institutional",
+    "ref_hash": "7243a8cb19a0"
+  },
+  "case-gluck-forssmann-yenilik-ve-hiyerarsi-1890-2": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "85592181fdfd"
+  },
+  "case-gluck-forssmann-yenilik-ve-hiyerarsi-1890-3": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "418a83084a7f"
+  },
+  "case-gluck-forssmann-yenilik-ve-hiyerarsi-1890-4": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "e6687e6381c2"
+  },
+  "case-gluck-forssmann-yenilik-ve-hiyerarsi-1890-5": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "8e3d61b24ded"
+  },
+  "case-gluck-forssmann-yenilik-ve-hiyerarsi-1890-6": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "706dba8c6b69"
+  },
   "case-osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892-0": {
     "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
@@ -245,6 +341,18 @@
     "method": "pubmed_doi",
     "ref_hash": "fa5cdd98c35d"
   },
+  "case-walter-reed-sari-humma-onam-sozlesmeleri-1900-4": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "07a2e2eb53c1"
+  },
+  "case-walter-reed-sari-humma-onam-sozlesmeleri-1900-5": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "52163e7d1cb9"
+  },
   "case-somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
@@ -304,6 +412,36 @@
     "verified_at": "2026-12-18",
     "method": "pubmed_doi",
     "ref_hash": "e91183425e58"
+  },
+  "case-goldberger-pelagra-ve-mahkum-bedenleri-1915-0": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "cb925963c8c0"
+  },
+  "case-goldberger-pelagra-ve-mahkum-bedenleri-1915-1": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "384c6880d38d"
+  },
+  "case-goldberger-pelagra-ve-mahkum-bedenleri-1915-2": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "c5b75055e1ee"
+  },
+  "case-goldberger-pelagra-ve-mahkum-bedenleri-1915-3": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "9d1371fb21dd"
+  },
+  "case-goldberger-pelagra-ve-mahkum-bedenleri-1915-4": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "bibliographic_ref",
+    "ref_hash": "4ac629695526"
   },
   "case-dr-safiye-ali-direnis-1923-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -394,6 +532,18 @@
     "verified_at": "2026-12-18",
     "method": "bibliographic_ref",
     "ref_hash": "c1eebd1d6140"
+  },
+  "case-kuresel-ojeni-ve-aktion-t4-1927-3": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "bibliographic_ref",
+    "ref_hash": "283a9c0b6e2e"
+  },
+  "case-kuresel-ojeni-ve-aktion-t4-1927-4": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "institutional",
+    "ref_hash": "9d344bdee173"
   },
   "case-erken-cumhuriyet-ojeni-tartismasi-1930-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -737,6 +887,60 @@
     "method": "pubmed_doi",
     "ref_hash": "a309dba43ea2"
   },
+  "case-alice-stewart-gebelikte-rontgen-1956-0": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "7f18df345e9c"
+  },
+  "case-alice-stewart-gebelikte-rontgen-1956-1": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "dc9c72af2d87"
+  },
+  "case-alice-stewart-gebelikte-rontgen-1956-2": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "214360b2a051"
+  },
+  "case-alice-stewart-gebelikte-rontgen-1956-3": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "2c462b3ca8e2"
+  },
+  "case-alice-stewart-gebelikte-rontgen-1956-4": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "bibliographic_ref",
+    "ref_hash": "b558bbcaef0b"
+  },
+  "case-minamata-ve-kursun-susturulan-bulgu-1956-0": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "institutional",
+    "ref_hash": "3c2dde04a9b1"
+  },
+  "case-minamata-ve-kursun-susturulan-bulgu-1956-1": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "institutional",
+    "ref_hash": "eac365f73794"
+  },
+  "case-minamata-ve-kursun-susturulan-bulgu-1956-2": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "0c60c81db465"
+  },
+  "case-minamata-ve-kursun-susturulan-bulgu-1956-3": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "15380bd42e11"
+  },
   "case-talidomid-ve-frances-kelsey-1957-0": {
     "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
@@ -923,6 +1127,18 @@
     "method": "bibliographic_ref",
     "ref_hash": "6d3dedaab6ec"
   },
+  "case-yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973-4": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "institutional",
+    "ref_hash": "d966c8929c21"
+  },
+  "case-yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973-5": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "institutional",
+    "ref_hash": "0c5622f33fa9"
+  },
   "case-cuzzam-damgalamasi-ve-turkan-saylan-1976-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
@@ -946,6 +1162,54 @@
     "verified_at": "2026-12-18",
     "method": "pubmed_doi",
     "ref_hash": "7ee52d51fd20"
+  },
+  "case-steve-biko-ve-biko-doktorlari-1977-0": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "bibliographic_ref",
+    "ref_hash": "ee879ed04e94"
+  },
+  "case-steve-biko-ve-biko-doktorlari-1977-1": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "4c2a60266670"
+  },
+  "case-steve-biko-ve-biko-doktorlari-1977-2": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "1733d1922cb8"
+  },
+  "case-steve-biko-ve-biko-doktorlari-1977-3": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "b4d777a65781"
+  },
+  "case-gizli-dogumhaneler-ve-abuelas-1977-0": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "institutional",
+    "ref_hash": "f0b649ec8aed"
+  },
+  "case-gizli-dogumhaneler-ve-abuelas-1977-1": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "institutional",
+    "ref_hash": "decd0956536d"
+  },
+  "case-gizli-dogumhaneler-ve-abuelas-1977-2": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "8adbe0a059af"
+  },
+  "case-gizli-dogumhaneler-ve-abuelas-1977-3": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "pubmed_doi",
+    "ref_hash": "3275ef451bb2"
   },
   "case-asbest-mezotelyoma-ve-dilovasi-1978-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
