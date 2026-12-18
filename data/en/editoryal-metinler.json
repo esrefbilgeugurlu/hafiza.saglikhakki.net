@@ -114,6 +114,13 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "December 18, 2026",
+      "surum": "v2.5.3",
+      "baslik": "G46–G58 TR/EN Parity, Bonah 2003 & Roelcke 2017 PDF/THDBD DOI & 12 ISBN Upgrades, Docs Sync, Typographic Frame, Bilingual 404 & Security Headers",
+      "aciklama": "Aligned TR/EN parity gaps (#01 gladiators, #15 Piliyoti, #17 merged Law No. 839 limits, #25 six schools/1,000 children, Slides 05/11/16, facsimile credits, #29 Feb 2023 earthquakes, #5 health-centre ratio, #49 1847 Vienna mothers, media captions). Corrected #20 Bonah et al. (2003) and Roelcke (2017) JLU Gießen PDF, added #09 Yıldırım (2023) THDBD DOI (10.5505/TurkHijyen.2023.60420), and upgraded 12 Open Library-verified ISBNs to permanent WorldCat ISBN references. Synced docs/ and README.md with a new G56 CI check, added an explicit typographic archival frame for #23, bilingual 404 pages, and next.config.ts security headers.",
+      "bagli_vaka_id": "lobotomi-ve-vipeholm-engellilik-1935"
+    },
+    {
+      "tarih": "December 18, 2026",
       "surum": "v2.5.2",
       "baslik": "G40–G45 Shadow Archive Citation Alignment, Slide 01 Counter Sync & CI Identifier Verification Guard",
       "aciklama": "Applied post-v2.5.1 live audit fixes (G40–G45): aligned the Lübeck archival silence frame to verified dossier source Donald, Kaufmann et al. (2022, PMID: 35768133), the Toptaşı frame to verified BOA records A.}MKT.MHM. 467/95 and İ..DH. 679/47296, and the Heybeliada frame to #16 sources (Yılmaz 2014 YÖK Thesis 363042; Gökçe 1952 PMID: 13023340). Synced Slide 01 (TR/EN web & 2 presentation PDFs) to 14 material objects and 41 shadow archive records (22+19), refined TR #22 wording for the 1933 civil-service purges, and added a permanent G45 CI guard verifying every PMID, DOI, and BOA code across Shadow Archive, Objects, Ethics Milestones, and Presentation decks against registered case/document bibliographies.",

@@ -295,8 +295,8 @@ export default async function CaseDetailPage({
         <CaseCitationAndPrintBar vaka={vaka} locale={locale} />
       </header>
 
-      {/* Archival Plate */}
-      {media && (
+      {/* Archival Plate or Labeled Typographic Frame (G57) */}
+      {media ? (
         <ZoomableArchiveFigure
           src={media.src}
           alt={media.caption[locale]}
@@ -306,6 +306,19 @@ export default async function CaseDetailPage({
           license={media.license}
           locale={locale}
         />
+      ) : (
+        <figure className="space-y-2 rounded-md border border-dashed border-[var(--border)] bg-[var(--surface-muted)]/60 p-6 text-center">
+          <div className="font-mono-code text-[11px] font-semibold uppercase tracking-widest text-[var(--ink-muted)]">
+            {locale === "tr"
+              ? "[ ARŞİV GÖRSELİ SEÇİLMEDİ · TİPOGRAFİK ÇERÇEVE ]"
+              : "[ NO ARCHIVAL IMAGE · TYPOGRAPHIC FRAME ]"}
+          </div>
+          <figcaption className="mx-auto max-w-2xl text-xs leading-relaxed text-[var(--ink-muted)]">
+            {locale === "tr"
+              ? "Travma-duyarlı görsel etik ve doğrulanabilir telif disiplini gereği, kurumsal kapatılma hastalarını nesneleştirecek hasta/klinik fotoğrafları yerine bu dosya açık etiketli tipografik çerçeveyle sunulmaktadır."
+              : "In accordance with trauma-informed visual ethics and verified copyright standards, no clinical or patient photographs are reproduced here; this dossier is presented with an explicitly labeled typographic archival frame."}
+          </figcaption>
+        </figure>
       )}
 
       {/* Evidence & Verification Audit Summary */}

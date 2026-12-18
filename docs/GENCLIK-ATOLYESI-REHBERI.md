@@ -1,13 +1,13 @@
 # Tıbbın Hafızası — 90 Dakikalık Gençlik Hafıza Atölyesi Kolaylaştırıcı Rehberi
 
 **Hedef Grup:** Üniversite öğrencileri, genç sağlık çalışanları, insan hakları savunucuları ve gençlik programı katılımcıları (15–25 kişi).
-**Dijital Referans & Sunum Desteği:** `https://hafiza.saglikhakki.net` · İndirilebilir 16 Slaytlık TR/EN Sunum (`/tr/sunum`, `/en/sunum` veya `public/sunum/*.pdf`)
+**Dijital Referans & Sunum Desteği:** `https://hafiza.saglikhakki.net` · İndirilebilir 20 Slaytlık TR/EN Sunum (`/tr/sunum`, `/en/sunum` veya `public/sunum/*.pdf`)
 
 ## Akış Planı (90 Dakika)
 
 | Süre | Oturum | Yöntem ve Uygulama | Site Modülü |
 | :--- | :--- | :--- | :--- |
-| **00–15 dk** | **1. Açılış: Masum Nesnelerin Faturası** | 9 gündelik nesne kartı (spekulum, hücre kabı, doğum kontrol hapı, Dalkon Shield RİA, antibiyotik, toz maskesi, oksimetre, onam formu, yetim ilaç flakonu) dağıtılır. İlk çağrışımlar yazılır, ardından tarihsel faturası okunur. | `/nesneler` |
+| **00–15 dk** | **1. Açılış: Masum Nesnelerin Faturası** | 14 gündelik nesne kartı (vajinal spekulum, hücre kabı, doğum kontrol hapı, sülfonamid şişesi, nabız oksimetresi, onam formu, yetim ilaç flakonu, Dalkon Shield RİA, toz maskesi, 1900 sarı humma sözleşmesi, Faktör VIII plazma şişesi, talidomid tableti, Lübeck ağızdan BCG aşısı, 1926 kinin tableti) arasından seçilen 3–4 kart dağıtılır. İlk çağrışımlar yazılır, ardından tarihsel faturası okunur. | `/nesneler` |
 | **15–40 dk** | **2. Küçük Grup Arşiv Masaları** | 4 masa kurulur: (1) Antik Çağ, Sınıf & İşçi Sağlığı (Silikozis), (2) Sömürgecilik, Irkçılık & Kadın Bedeni, (3) Savaş Esirleri, Öjeni & Engellilik, (4) Osmanlı/Türkiye Yerel Hafıza (Safiye Ali & Türkan Saylan dahil). Her grup seçtiği vakayı 4 soruyla inceler: İktidar kimde? Kimin adı silindi? Nasıl direnildi? Arşivin sınırı ne? | `/atlas` & `/golge-arsiv` |
 | **40–55 dk** | **3. "Söylenti mi, Belge mi?" Sınavı** | Seydibeşir Esir Kampı ve güncel Faz I deney coğrafyası vakaları üzerinden popüler söylentiler ile arşiv/bilimsel gerçeklik arasındaki fark tartışılır. | `/metodoloji` |
 | **55–75 dk** | **4. Bugünün Aynası ve 5 Onam Sorusu** | Güncel veriler (Zolpidem dozu, GWAS %78, oksimetre, anne ölümü eşitsizliği, nadir hastalık finansmanı) paylaşılır; "Sömürü mü, Dışlanma mı?" ayrımı konuşulur ve Gençler İçin 5 Onam Sorusu incelenir. | `/gelecek` & `/direnis` |

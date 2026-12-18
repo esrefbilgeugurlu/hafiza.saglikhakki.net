@@ -114,6 +114,13 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "18 Aralık 2026",
+      "surum": "v2.5.3",
+      "baslik": "G46–G58 TR/EN Paritesi, Bonah 2003 & Roelcke 2017 PDF/THDBD DOI & 12 ISBN Yükseltmesi, Docs Senkronu, Tipografik Çerçeve, Çift Dilli 404 & Güvenlik Başlıkları",
+      "aciklama": "TR/EN parite eksikleri (#01 gladyatörler, #15 Piliyoti, #17 belirsizlik birleşimi, #25 altı okul/1.000 çocuk, Slayt 05/11/16, birincil belge alt yazıları, #29 2023 depremleri, #5 5.000–10.000 nüfus, #49 1847 Viyana, medya alt yazıları) eşitlendi. #20 Lübeck Bonah vd. (2003) ve Roelcke (2017) tam metin PDF bağlantısı ile #09 Yıldırım (2023) THDBD DOI (10.5505/TurkHijyen.2023.60420) güncellendi; 12 doğrulanmış Open Library ISBN'si kalıcı WorldCat ISBN bağlantılarına (bibliographic_ref) geçirildi. docs/ ve README.md güncel v2.5.3 sayılarına çekilerek CI kilidine bağlandı; #23 için etiketli tipografik çerçeve, çift dilli 404 sayfaları ve next.config.ts güvenlik başlıkları eklendi.",
+      "bagli_vaka_id": "lobotomi-ve-vipeholm-engellilik-1935"
+    },
+    {
+      "tarih": "18 Aralık 2026",
       "surum": "v2.5.2",
       "baslik": "G40–G45 Gölge Arşiv Kaynak Künyesi Kalibrasyonu, Slayt 01 Sayaç Eşitlemesi & CI Kimlik Kilidi",
       "aciklama": "v2.5.1 canlı denetimi doğrultusunda Gölge Arşiv'deki Lübeck yenidoğanları boş çerçevesi dosyanın doğrulanmış kaynağına (Donald, Kaufmann vd., 2022, PMID: 35768133), Toptaşı boş çerçevesi #08 dosyasındaki BOA A.}MKT.MHM. 467/95 ve İ..DH. 679/47296 kodlarına, Heybeliada boş çerçevesi #16 kaynaklarına (Yılmaz 2014 YÖK Tez No: 363042; Gökçe 1952 PMID: 13023340) çekildi. Slayt 01 (TR/EN ve iki sunum PDF'i) 14 nesne ve 41 Gölge Arşiv (22+19) sayaçlarıyla eşitlendi; #22 TR özetinde '1933 tasfiyeleri (Mesleki Memurluğun Yeniden Düzenlenmesi Yasası)' terimi kullanıldı ve verify-parity.mjs içine Gölge Arşiv, Nesneler, Etik Çizelge ve Sunum metinlerindeki her PMID/DOI/BOA kodunu birincil kaynakçaya bağlayan kalıcı G45 CI kilidi eklendi.",

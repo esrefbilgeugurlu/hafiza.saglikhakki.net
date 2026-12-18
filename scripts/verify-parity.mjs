@@ -227,7 +227,7 @@ function main() {
 
   // Verify Y1 badge-vs-source-tier alignment, Y2 honest search labels, Y4 per-citation URL parity, and TR===EN tier counts
   const searchUrlPattern =
-    /search\.worldcat\.org\/search\?|imdb\.com\/find\/\?|acikerisim\.tbmm\.gov\.tr\/simple-search\?|catalog\.archives\.gov\/search\?|wellcomecollection\.org\/search\/works\?/i;
+    /search\.worldcat\.org\/search\?(?!q=bn:)|imdb\.com\/find\/\?|acikerisim\.tbmm\.gov\.tr\/simple-search\?|catalog\.archives\.gov\/search\?|wellcomecollection\.org\/search\/works\?/i;
   for (let i = 0; i < tr.vakalar.length; i++) {
     const trCase = tr.vakalar[i];
     const enCase = en.vakalar[i];
@@ -487,6 +487,30 @@ function main() {
       assert.ok(!rawDocLower.includes(stale), `Stale counter '${stale}' found in ${label} (${relPath})`);
     }
   }
+
+  // G56 Public Docs & README Stale Counter Guard
+  const DOCS_STALE_PATTERNS = [
+    "34 vaka", "34 cases", "9 nesne", "9 gündelik nesne", "9 everyday medical",
+    "14 portre", "11 çerçeve", "11 boş tipografik", "11 typographic",
+    "16 slayt", "16-slide", "20 dönüm", "20 etik/hukuki", "20 bioethical",
+    "15 tıpkıbasım + 4 boa", "54 vaka, 14 nesne",
+  ];
+  for (const docRel of [
+    "README.md",
+    "docs/PROJE-BASVURU-METNI.md",
+    "docs/PROJECT-BRIEF-EN.md",
+    "docs/GENCLIK-ATOLYESI-REHBERI.md",
+  ]) {
+    const rawDocLower = fs.readFileSync(path.join(ROOT, docRel), "utf8").toLocaleLowerCase("tr-TR");
+    for (const stale of DOCS_STALE_PATTERNS) {
+      assert.ok(!rawDocLower.includes(stale), `G56 stale counter '${stale}' found in ${docRel}`);
+    }
+  }
+  const sysPromptRaw = fs.readFileSync(path.join(ROOT, "docs/ANTIGRAVITY-SYSTEM-PROMPT.md"), "utf8");
+  assert.ok(
+    sysPromptRaw.includes("Tarihsel v1 kurulum istemidir"),
+    "G56 missing historical v1 notice in docs/ANTIGRAVITY-SYSTEM-PROMPT.md"
+  );
 
   // G45 Identifier CI Guard: every PMID, DOI, and BOA code in Shadow Archive, Objects, Milestones (non-ref fields), and Presentation must exist in verified bibliographies
   const SITE_CONCEPT_DOI = "10.5281/zenodo.25111010";

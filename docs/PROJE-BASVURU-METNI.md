@@ -14,16 +14,16 @@ Platformun hem uluslararası tıp tarihi ve biyoetik literatürünü Türkçeye 
 
 ## 3. Dört Temel Sütun ve Yapıcı Yaklaşım
 * **İktidar İlişkileri:** Kölelik hukukundan sömürge kamp defterlerine, savaş esaretinden pre-1976 cihaz denetimsizliğine, erken dönem öjeni tartışmalarından günümüz veri/fiyatlama ve kayıt dışı emek asimetrilerine kadar bedeni nesneleştiren mekanizmaları belgeler.
-* **Gölge Arşiv (Silinen İsimler & Arşivsel Sessizlik):** Adı araştırmalarla geri kazanılan **14 portre/kolektif** ile kayıtlara hiç geçmeyen adsızlar için **11 boş tipografik çerçeve** sunar.
+* **Gölge Arşiv (Silinen İsimler & Arşivsel Sessizlik):** Adı araştırmalarla geri kazanılan **22 portre/kolektif** ile kayıtlara hiç geçmeyen adsızlar için **19 boş tipografik çerçeve** sunar.
 * **Direniş ve Karşı-Bellek:** Ravensbrück tanığı Jadwiga Dzido, Dr. Safiye Ali, Prof. Dr. Türkan Saylan, Dr. Frances Kelsey, Dr. Henry Beecher, ACT UP/TAC aktivistleri, Kot Taşlama İşçileri Dayanışma Komitesi ve göğüs hastalıkları hekimleri gibi hem dışarıdan hem tıp içinden yükselen etik direniş mirasını görünür kılar.
 * **Çok Paydaşlı Adil Tıp Gündemi:** Bilime, aşıya veya klinik araştırmalara karşı olmayan; "Sömürü mü, Dışlanma mı?" ikili asimetrisini çözerek kamu, akademi, sağlık teknolojisi ekosistemi ve gençlik/sivil toplumun ortak sorumluluğuyla daha kapsayıcı ve erişilebilir bir tıp kültürünü savunan kapanış modülü ve 5 soruluk Aydınlatılmış Onam Rehberi sunar.
 
 ## 4. Metodoloji, Doğrulama ve Görsel Etik
-* **Üç Katmanlı Kanıt Standardı:** **34 vaka**, **9 gündelik tıbbi nesne** ve **20 etik/hukuki dönüm noktasının** tamamı birincil arşiv, mevzuat veya hakemli akademik literatüre dayanır.
+* **Üç Katmanlı Kanıt Standardı:** **54 vaka**, **14 gündelik tıbbi nesne** ve **35 etik/hukuki dönüm noktasının** tamamı birincil arşiv, mevzuat veya hakemli akademik literatüre dayanır.
 * **Arşiv vs. Söylenti Şeffaflığı:** Kayıp kayıtlar (Antik İskenderiye) ve arşivle çelişen popüler anlatılar (Seydibeşir esir kampı iddiaları, aktif savaş bölgelerinde gizli ticari Faz I deneyleri söylentisi) açık şeffaflık kutularıyla ele alınır.
-* **Travma Pornosuna Hayır (%100 Görsel Kapsama) & Çerezsiz Erişim:** Grafik şiddet veya işkence fotoğrafı kullanılmaz; 34 vakanın tamamı kamu malı tarihî belge/kurum görselleri veya özel müze gravürleriyle sunulur. Site izleyici/reklam çerezi olmadan `CC BY-NC-SA 4.0` lisansıyla yayınlanır.
+* **Travma Pornosuna Hayır (53 Vaka Görseli + 1 Tipografik Çerçeve) & Çerezsiz Erişim:** Grafik şiddet veya işkence fotoğrafı kullanılmaz; 53 vaka kamu malı tarihî belge/kurum görselleri veya özel editoryal plakalarla, 1 vaka (`#23` Lobotomi ve Vipeholm) ise açık etiketli tipografik çerçeveyle sunulur. Site izleyici/reklam çerezi olmadan `CC BY-NC-SA 4.0` lisansıyla yayınlanır.
 
 ## 5. Çıktılar
 1. `hafiza.saglikhakki.net` üzerinde 9 rotalı (`/sunum` dahil), iki dilli (TR/EN), WCAG AAA kontrastlı ve mobil uyumlu dijital hafıza mekânı.
-2. `CC BY-NC-SA 4.0` lisanslı, TR ve EN dillerinde birebir eşlenmiş 34 vakalık açık JSON ve biyoetik veri seti.
-3. 90 dakikalık Gençlik Hafıza Atölyesi kolaylaştırıcı rehberi, yazdırılabilir 5 soruluk Aydınlatılmış Onam kartı ve doğrudan indirilebilir **16 slaytlık TR/EN PDF sunum paketi** (`public/sunum/tibbin-hafizasi-sunum-tr.pdf` · `public/sunum/memory-of-medicine-deck-en.pdf`).
+2. `CC BY-NC-SA 4.0` lisanslı, TR ve EN dillerinde birebir eşlenmiş 54 vakalık açık JSON/CSV ve biyoetik veri seti (`public/open-data/`).
+3. 90 dakikalık Gençlik Hafıza Atölyesi ve 4 sayfalık Eğitmen Kılavuzu, yazdırılabilir 5 soruluk Aydınlatılmış Onam kartı ve doğrudan indirilebilir **20 slaytlık TR/EN PDF sunum paketi** (`public/sunum/tibbin-hafizasi-sunum-tr.pdf` · `public/sunum/memory-of-medicine-deck-en.pdf`).

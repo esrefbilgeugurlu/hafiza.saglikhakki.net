@@ -1,3 +1,5 @@
+> **Not:** Tarihsel v1 kurulum istemidir; güncel sayılar ve kurallar için [README.md](../README.md) ve Bakım Rehberi geçerlidir.
+
 # Google Antigravity Final Sistem İstemi — İki Dilli Sürüm (TR / EN)
 
 Bu paketteki `data/`, `types/`, `config/` ve `public/` klasörleriyle birlikte Google Antigravity'ye aşağıdaki istemi verin:

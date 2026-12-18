@@ -4,25 +4,11 @@ import { createHash } from "node:crypto";
 
 const ROOT = process.cwd();
 const OUT_PATH = path.join(ROOT, "data", "citation-verification.json");
-const CURRENT_VERIFIED_BY = "Editorial Archive Audit (v2.5.1)";
+const CURRENT_VERIFIED_BY = "Editorial Archive Audit (v2.5.3)";
 const CURRENT_VERIFIED_AT = "2026-12-18";
 
-// Citations directly verified, updated, or amended during the v2.5.1 pass (G37 discipline).
-const REVERIFIED_V251 = new Set([
-  "case-lobotomi-ve-vipeholm-engellilik-1935-0",
-  "case-ravensbruck-ve-birim-731-2",
-  "case-henrietta-lacks-hela-1951-4",
-  "case-willowbrook-ve-beecher-ifsasi-1956-3",
-  "case-yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973-1",
-  "case-asbest-mezotelyoma-ve-dilovasi-1978-2",
-  "case-nufus-planlamasi-kanunu-ve-es-rizasi-1983-1",
-  "case-ilac-dozlari-genetik-ve-klinik-formuller-4",
-  "case-nadir-hastaliklar-yetim-ilac-paradoksu-4",
-  "milestone-abd-fdc-ilac-guvenligi-yasasi-1938",
-  "milestone-wpa-hawaii-1977",
-  "milestone-ab-yetim-ilac-tuzugu-2000",
-  "milestone-bm-gk-55-89-istanbul-protokolu-2000",
-]);
+// Optionally add citation IDs manually re-verified in the current release when referans/url did not change.
+const REVERIFIED_CURRENT = new Set([]);
 
 function hashCitation(referans = "", url = "") {
   return createHash("sha256").update(`${referans}|${url || ""}`).digest("hex").slice(0, 12);
@@ -31,6 +17,10 @@ function hashCitation(referans = "", url = "") {
 function classifyMethod(referans = "", url = "") {
   const ref = referans;
   const u = url || "";
+
+  if (/search\.worldcat\.org\/search\?q=bn:/i.test(u)) {
+    return "bibliographic_ref";
+  }
 
   if (
     /search\.worldcat\.org\/search\?/i.test(u) ||
@@ -104,7 +94,7 @@ function buildRecord(id, referans, url) {
   const prev = existing[id];
   const isUnchanged =
     prev &&
-    !REVERIFIED_V251.has(id) &&
+    !REVERIFIED_CURRENT.has(id) &&
     prev.method === method &&
     (!prev.ref_hash || prev.ref_hash === ref_hash);
 

@@ -24,10 +24,10 @@
     "ref_hash": "12bf3bc004f4"
   },
   "case-antik-cag-beden-hiyerarsisi-4": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "158f593bd339"
+    "method": "bibliographic_ref",
+    "ref_hash": "8a1d0f9e8721"
   },
   "case-osmanli-cerrahi-riza-senetleri-1524-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -84,10 +84,10 @@
     "ref_hash": "c959b3321986"
   },
   "case-osmanli-karantina-ve-tahaffuzhaneler-1838-2": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "c11fbb420ee7"
+    "method": "bibliographic_ref",
+    "ref_hash": "7de1fa989c9f"
   },
   "case-osmanli-ebelik-ve-frengi-denetimi-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -126,10 +126,10 @@
     "ref_hash": "d7ce5ef6a1df"
   },
   "case-anarcha-betsey-lucy-1845-3": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "2b4710f7813e"
+    "method": "bibliographic_ref",
+    "ref_hash": "1fbe79bae27d"
   },
   "case-anarcha-betsey-lucy-1845-4": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -150,10 +150,10 @@
     "ref_hash": "550206e096cb"
   },
   "case-itaatsizligin-tibbilesmesi-1851-1": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "53d0ed63245c"
+    "method": "bibliographic_ref",
+    "ref_hash": "1fbe79bae27d"
   },
   "case-itaatsizligin-tibbilesmesi-1851-2": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -162,10 +162,10 @@
     "ref_hash": "a891418f8285"
   },
   "case-toptasi-bimarhanesi-1873-0": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "6d399bccea90"
+    "method": "bibliographic_ref",
+    "ref_hash": "45f9b5b35e2f"
   },
   "case-toptasi-bimarhanesi-1873-1": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -180,10 +180,10 @@
     "ref_hash": "c7cfce9aabdf"
   },
   "case-osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892-0": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "62c64d03bf31"
+    "method": "pubmed_doi",
+    "ref_hash": "63aba54f62b1"
   },
   "case-osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892-1": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -318,10 +318,10 @@
     "ref_hash": "3e5b9560d086"
   },
   "case-dr-safiye-ali-direnis-1923-2": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "65ab5c3de8be"
+    "method": "bibliographic_ref",
+    "ref_hash": "31787a6d7683"
   },
   "case-dr-safiye-ali-direnis-1923-3": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -390,10 +390,10 @@
     "ref_hash": "9e6939d179f7"
   },
   "case-kuresel-ojeni-ve-aktion-t4-1927-2": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "f4a2994bb7aa"
+    "method": "bibliographic_ref",
+    "ref_hash": "c1eebd1d6140"
   },
   "case-erken-cumhuriyet-ojeni-tartismasi-1930-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -456,16 +456,16 @@
     "ref_hash": "995d808cdf1d"
   },
   "case-lubeck-bcg-ve-elixir-sulfanilamide-1930-6": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
     "method": "search_pointer",
-    "ref_hash": "915984a286a7"
+    "ref_hash": "f9ff257cf86b"
   },
   "case-lubeck-bcg-ve-elixir-sulfanilamide-1930-7": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
     "method": "bibliographic_ref",
-    "ref_hash": "ea2b7b728228"
+    "ref_hash": "25af6e9c82ca"
   },
   "case-lubeck-bcg-ve-elixir-sulfanilamide-1930-8": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -474,16 +474,16 @@
     "ref_hash": "0dd333c81df3"
   },
   "case-lubeck-bcg-ve-elixir-sulfanilamide-1930-9": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "2d9f509d6636"
+    "method": "institutional",
+    "ref_hash": "10f3625f5a5a"
   },
   "case-tuskegee-frengi-deneyi-1932-0": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "ef97abf12bc7"
+    "method": "bibliographic_ref",
+    "ref_hash": "ce6e639a5ea9"
   },
   "case-tuskegee-frengi-deneyi-1932-1": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -582,10 +582,10 @@
     "ref_hash": "4d5f3d85c839"
   },
   "case-insan-radyasyon-deneyleri-achre-1945-1": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "40672499733f"
+    "method": "bibliographic_ref",
+    "ref_hash": "67b749654d8b"
   },
   "case-insan-radyasyon-deneyleri-achre-1945-2": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -624,10 +624,10 @@
     "ref_hash": "8e5e6517f68a"
   },
   "case-henrietta-lacks-hela-1951-2": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "2f695350b6f9"
+    "method": "bibliographic_ref",
+    "ref_hash": "64ffa834521d"
   },
   "case-henrietta-lacks-hela-1951-3": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -744,10 +744,10 @@
     "ref_hash": "b538d241b58f"
   },
   "case-talidomid-ve-frances-kelsey-1957-1": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "7972cba7c0fc"
+    "method": "bibliographic_ref",
+    "ref_hash": "f81b1e5e7906"
   },
   "case-talidomid-ve-frances-kelsey-1957-2": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -834,10 +834,10 @@
     "ref_hash": "b66f0b69f2ca"
   },
   "case-jewish-chronic-disease-hospital-kanser-deneyi-1963-2": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "a65ed484a46f"
+    "method": "bibliographic_ref",
+    "ref_hash": "675c7d9df384"
   },
   "case-interseks-cerrahileri-ve-david-reimer-1967-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -1206,10 +1206,10 @@
     "ref_hash": "a5200b691a40"
   },
   "case-obstetrik-siddet-ve-anne-olumu-esitsizligi-2014-2": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer",
-    "ref_hash": "70cceafe48d6"
+    "method": "bibliographic_ref",
+    "ref_hash": "5facfe8c3054"
   },
   "case-obstetrik-siddet-ve-anne-olumu-esitsizligi-2014-3": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",

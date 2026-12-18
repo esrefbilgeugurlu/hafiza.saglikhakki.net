@@ -49,10 +49,10 @@
       },
       {
         "tur": "Academic Book",
-        "referans": "Thomas Laqueur, Making Sex: Body and Gender from the Greeks to Freud (Harvard University Press, 1990)",
+        "referans": "Thomas Laqueur, Making Sex: Body and Gender from the Greeks to Freud (Harvard University Press, 1990, ISBN 978-0-674-54349-2)",
         "kanit_notu": "Documents how classical medicine constructed bodily hierarchy around a male-normative anatomical model.",
-        "url": "https://search.worldcat.org/search?q=Thomas+Laqueur+Making+Sex+Harvard+1990",
-        "url_etiketi": "Search WorldCat"
+        "url": "https://search.worldcat.org/search?q=bn:9780674543492",
+        "url_etiketi": "WorldCat (ISBN)"
       }
     ],
     "inclusion": {
@@ -222,10 +222,10 @@
       },
       {
         "tur": "Academic Book",
-        "referans": "Gülden Sarıyıldız, Hicaz Karantina Teşkilatı, 1865–1914 (TTK, 1996); Nuran Yıldırım, İstanbul'un Sağlık Tarihi (2010, Lazarettos section)",
+        "referans": "Gülden Sarıyıldız, Hicaz Karantina Teşkilatı, 1865–1914 (TTK, 1996, ISBN 978-975-16-0706-5); Nuran Yıldırım, İstanbul'un Sağlık Tarihi (2010, Lazarettos section)",
         "kanit_notu": "Provides archival operating records for Kamaran, El-Tor, Urla Klazomenai, and Istanbul maritime stations.",
-        "url": "https://search.worldcat.org/search?q=Gulden+Sariyildiz+Hicaz+Karantina+Teskilati",
-        "url_etiketi": "Search WorldCat"
+        "url": "https://search.worldcat.org/search?q=bn:9789751607065",
+        "url_etiketi": "WorldCat (ISBN)"
       }
     ],
     "review_note": "REVIEW-AFTER-EXPERT",
@@ -344,10 +344,10 @@
       },
       {
         "tur": "Academic Book",
-        "referans": "Harriet A. Washington, Medical Apartheid (Doubleday, 2006)",
+        "referans": "Harriet A. Washington, Medical Apartheid (Doubleday, 2006, ISBN 978-0-385-50993-0)",
         "kanit_notu": "Contextualizes antebellum medical experimentation on enslaved patients across nineteenth-century U.S. clinics.",
-        "url": "https://search.worldcat.org/search?q=Harriet+Washington+Medical+Apartheid",
-        "url_etiketi": "Search WorldCat"
+        "url": "https://search.worldcat.org/search?q=bn:9780385509930",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Peer-Reviewed Article",
@@ -406,10 +406,10 @@
       },
       {
         "tur": "Nonfiction / Investigative Journalism",
-        "referans": "Harriet A. Washington, Medical Apartheid (2006)",
+        "referans": "Harriet A. Washington, Medical Apartheid (Doubleday, 2006, ISBN 978-0-385-50993-0)",
         "kanit_notu": "Traces how racialized diagnostic categories persisted in medical literature and institutional practice.",
-        "url": "https://search.worldcat.org/search?q=Harriet+Washington+Medical+Apartheid",
-        "url_etiketi": "Search WorldCat"
+        "url": "https://search.worldcat.org/search?q=bn:9780385509930",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Peer-Reviewed Article",
@@ -454,10 +454,10 @@
     "kaynaklar": [
       {
         "tur": "Academic Book",
-        "referans": "Fatih Artvinli, Delilik, Siyaset ve Toplum: Toptaşı Bimarhanesi (1873–1927) (Istanbul: Boğaziçi University Press, 2013)",
+        "referans": "Fatih Artvinli, Delilik, Siyaset ve Toplum: Toptaşı Bimarhanesi (1873–1927) (Istanbul: Boğaziçi University Press, 2013, ISBN 978-605-4787-03-6)",
         "kanit_notu": "Documents asylum conditions, overcrowding, reform decrees, and clinical governance at Toptaşı between 1873 and 1927.",
-        "url": "https://search.worldcat.org/search?q=Fatih+Artvinli+Delilik+Siyaset+ve+Toplum+Toptasi+Bimarhanesi",
-        "url_etiketi": "Search WorldCat"
+        "url": "https://search.worldcat.org/search?q=bn:9786054787036",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Primary Archive",
@@ -511,10 +511,10 @@
     "kaynaklar": [
       {
         "tur": "Academic Book",
-        "referans": "Nuran Yıldırım, İstanbul'un Sağlık Tarihi (2010) & Türkiye'de Çiçek Aşısı Üretimi, 1840–1980",
+        "referans": "Nuran Yıldırım, İstanbul'un Sağlık Tarihi (İstanbul 2010 Avrupa Kültür Başkenti Ajansı / İstanbul Üniversitesi, 2010); N. Yıldırım, 'Türkiye'de çiçek aşısı üretimi, 1840–1980', Türk Hijyen ve Deneysel Biyoloji Dergisi, 80(3), 2023, 387–406 (DOI: 10.5505/TurkHijyen.2023.60420)",
         "kanit_notu": "Substantiates the founding of the 1892 Telkihhâne-i Şâhâne and domestic vaccine production continuity.",
-        "url": "https://search.worldcat.org/search?q=Nuran+Yildirim+Istanbulun+Saglik+Tarihi+Cicek+Asisi",
-        "url_etiketi": "Search WorldCat"
+        "url": "https://doi.org/10.5505/TurkHijyen.2023.60420",
+        "url_etiketi": "DOI (THDBD 2023)"
       },
       {
         "tur": "Legislation / Transcript",
@@ -874,10 +874,10 @@
       },
       {
         "tur": "Academic Book",
-        "referans": "Nuran Yıldırım, Türkiye'nin İlk Kadın Doktoru Safiye Ali (Istanbul: Tarih Vakfı Yurt Yayınları, 2011)",
+        "referans": "Nuran Yıldırım, Türkiye'nin İlk Kadın Doktoru Safiye Ali (Istanbul: Tarih Vakfı Yurt Yayınları, 2011, ISBN 978-975-333-273-6)",
         "kanit_notu": "Documents Safiye Ali's training, Süt Damlası maternal-infant clinic, and pioneering professional struggles.",
-        "url": "https://search.worldcat.org/search?q=Nuran+Yildirim+Turkiyenin+Ilk+Kadin+Doktoru+Safiye+Ali",
-        "url_etiketi": "Search WorldCat"
+        "url": "https://search.worldcat.org/search?q=bn:9789753332736",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Periodical · Professional Association Journal",
@@ -986,7 +986,7 @@
     "direnis_ve_karsi_bellek": "Dr. Refik Saydam and Dr. Nuri Fehmi Ayberk building free quinine networks, mobile dispensaries, and public eye-care clinics while rural complaints over unpaid labor levies gradually pushed public health toward salaried civic clinics.",
     "bugunku_izi": "Historical control of endemic malaria and trachoma in Turkey alongside modern public-health standards prioritizing community-based outreach and rights safeguards over coercive labor mandates.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Early Republican anti-malaria and anti-trachoma campaigns delivered free medicine to millions and dramatically lowered mortality and preventable blindness; historical critique specifically centers on the statutory rural labor obligation (Law No. 839 Art. 6), relocation authority (Art. 13), and uneven regional enforcement in field records.",
+    "belirsizlik_ve_sinir": "Early Republican anti-malaria and anti-trachoma campaigns delivered free medicine to millions and dramatically lowered mortality and preventable blindness; historical critique specifically centers on the statutory rural labor obligation (Law No. 839 Art. 6), relocation authority (Art. 13), and uneven regional enforcement in field records. The text of Law No. 839 as published in the Resmî Cerîde of 29 May 1926 (No. 384) is open to direct verification. In the Latin-script text of the TBMM Kanunlar Dergisi, the Art. 6 age bracket reads 15–65 ('those under fifteen or over sixty-five are exempt from this obligation'), and no sex is specified. The quantitative decline in trachoma and malaria mortality and blindness, by contrast, is reported from secondary medical-history studies.",
     "kaynaklar": [
       {
         "tur": "Legislation / Transcript",
@@ -1061,10 +1061,10 @@
       },
       {
         "tur": "Academic Book",
-        "referans": "Paul Weindling, Health, Race and German Politics between National Unification and Nazism (Cambridge University Press, 1989)",
+        "referans": "Paul Weindling, Health, Race and German Politics between National Unification and Nazism (Cambridge University Press, 1989, ISBN 978-0-521-36381-5)",
         "kanit_notu": "Traces institutional continuity between German racial hygiene debates and Nazi biomedical policy.",
-        "url": "https://search.worldcat.org/search?q=Paul+Weindling+Health+Race+and+German+Politics",
-        "url_etiketi": "Search WorldCat"
+        "url": "https://search.worldcat.org/search?q=bn:9780521363815",
+        "url_etiketi": "WorldCat (ISBN)"
       }
     ],
     "inclusion": {
@@ -1202,15 +1202,17 @@
       },
       {
         "tur": "Academic Book",
-        "referans": "Christian Bonah, Etienne Lepicard & Volker Roelcke (eds.), La tragédie de Lübeck: vaccination, expérimentation humaine et éthique médicale (2007)",
+        "referans": "Christian Bonah, Étienne Lepicard & Volker Roelcke (eds.), La médecine expérimentale au tribunal: implications éthiques de quelques procès médicaux du XXe siècle européen (Paris: Éditions des archives contemporaines, 2003)",
         "kanit_notu": "Historical and ethical volume analyzing the 1930 Lübeck BCG trial and institutional accountability.",
-        "url": "https://search.worldcat.org/search?q=Christian+Bonah+tragedie+de+Lubeck+vaccination",
+        "url": "https://search.worldcat.org/search?q=La+medecine+experimentale+au+tribunal+Bonah+Lepicard+Roelcke",
         "url_etiketi": "Search WorldCat"
       },
       {
         "tur": "Academic Book",
-        "referans": "Paul Weindling, Health, Race and German Politics between National Unification and Nazism, 1870–1945 (Cambridge University Press, 1989)",
-        "kanit_notu": "Contextualizes Weimar and Nazi-era medical politics alongside the 1931 guidelines."
+        "referans": "Paul Weindling, Health, Race and German Politics between National Unification and Nazism, 1870–1945 (Cambridge University Press, 1989, ISBN 978-0-521-36381-5)",
+        "kanit_notu": "Contextualizes Weimar and Nazi-era medical politics alongside the 1931 guidelines.",
+        "url": "https://search.worldcat.org/search?q=bn:9780521363815",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Peer-Reviewed Article",
@@ -1221,10 +1223,10 @@
       },
       {
         "tur": "Peer-Reviewed Article",
-        "referans": "Volker Roelcke, 'Informed Consent and Social Vulnerability in Human Subject Research: The 1931 German Guidelines in Historical Context', World Medical Journal, 63(3), 2017, 27–30",
+        "referans": "Volker Roelcke, 'Informed consent and social vulnerability in human subject research: The German Richtlinien/guidelines for human subject research, ca. 1931–1961/64', World Medical Journal, 63(3), 2017, 27–30",
         "kanit_notu": "Examines how the 1931 Richtlinien sought to prohibit exploitation of vulnerable patients.",
-        "url": "https://search.worldcat.org/search?q=Volker+Roelcke+Informed+Consent+and+Social+Vulnerability+1931+German+Guidelines",
-        "url_etiketi": "Search WorldCat"
+        "url": "https://www.uni-giessen.de/resolveuid/7d0a5498db544b7ab6e4956aabaed13e",
+        "url_etiketi": "JLU Gießen Full-Text PDF"
       }
     ],
     "inclusion": {
@@ -1263,10 +1265,10 @@
     "kaynaklar": [
       {
         "tur": "Academic Book",
-        "referans": "James H. Jones, Bad Blood: The Tuskegee Syphilis Experiment (Free Press, 1981 / 1993)",
+        "referans": "James H. Jones, Bad Blood: The Tuskegee Syphilis Experiment (Free Press, 1981 / 1993 expanded ed., ISBN 978-0-02-916690-1)",
         "kanit_notu": "Documents the 40-year U.S. Public Health Service study withholding effective therapy in Macon County.",
-        "url": "https://search.worldcat.org/search?q=James+Jones+Bad+Blood+Tuskegee+Syphilis",
-        "url_etiketi": "Search WorldCat"
+        "url": "https://search.worldcat.org/search?q=bn:9780029166901",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Legislation / Transcript",
@@ -1558,10 +1560,10 @@
       },
       {
         "tur": "Nonfiction / Investigative Journalism",
-        "referans": "Eileen Welsome, The Plutonium Files: America's Secret Medical Experiments in the Cold War (Dial Press, 1999)",
+        "referans": "Eileen Welsome, The Plutonium Files: America's Secret Medical Experiments in the Cold War (Dial Press, 1999, ISBN 978-0-385-31402-2)",
         "kanit_notu": "Traces classified hospital injection ledgers and identities of Cold War radiation subjects.",
-        "url": "https://search.worldcat.org/search?q=Eileen+Welsome+The+Plutonium+Files",
-        "url_etiketi": "Search WorldCat"
+        "url": "https://search.worldcat.org/search?q=bn:9780385314022",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Peer-Reviewed Article",
@@ -1676,10 +1678,10 @@
       },
       {
         "tur": "Nonfiction / Investigative Journalism",
-        "referans": "Rebecca Skloot, The Immortal Life of Henrietta Lacks (Crown, 2010)",
+        "referans": "Rebecca Skloot, The Immortal Life of Henrietta Lacks (Crown, 2010, ISBN 978-1-4000-5217-2)",
         "kanit_notu": "Documents Henrietta Lacks's non-consensual 1951 Johns Hopkins biopsy and commercial proliferation of HeLa.",
-        "url": "https://search.worldcat.org/search?q=Rebecca+Skloot+Immortal+Life+of+Henrietta+Lacks",
-        "url_etiketi": "Search WorldCat"
+        "url": "https://search.worldcat.org/search?q=bn:9781400052172",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Documentary",
@@ -1984,10 +1986,10 @@
       },
       {
         "tur": "Academic Book",
-        "referans": "Trent Stephens & Rock Brynner, Dark Remedy: The Impact of Thalidomide and Its Revival as a Vital Medicine (Perseus, 2001)",
+        "referans": "Trent Stephens & Rock Brynner, Dark Remedy: The Impact of Thalidomide and Its Revival as a Vital Medicine (Perseus, 2001, ISBN 978-0-7382-0404-8)",
         "kanit_notu": "Documents the global thalidomide birth-defect disaster and suppressed preclinical toxicity warnings.",
-        "url": "https://search.worldcat.org/search?q=Trent+Stephens+Rock+Brynner+Dark+Remedy+Thalidomide",
-        "url_etiketi": "Search WorldCat"
+        "url": "https://search.worldcat.org/search?q=bn:9780738204048",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Legislation / Transcript",
@@ -2189,10 +2191,10 @@
       },
       {
         "tur": "Academic Book",
-        "referans": "Jay Katz, Experimentation with Human Beings (Russell Sage Foundation, 1972)",
+        "referans": "Jay Katz, Experimentation with Human Beings (Russell Sage Foundation, 1972, ISBN 978-0-87154-438-4)",
         "kanit_notu": "Traces how the JCDH scandal triggered the 1966 U.S. Surgeon General IRB and prior-consent policy.",
-        "url": "https://search.worldcat.org/search?q=Jay+Katz+Experimentation+with+Human+Beings+1972",
-        "url_etiketi": "Search WorldCat"
+        "url": "https://search.worldcat.org/search?q=bn:9780871544384",
+        "url_etiketi": "WorldCat (ISBN)"
       }
     ],
     "inclusion": {
@@ -3040,7 +3042,7 @@
     "ozet": "At Vienna General Hospital in 1847, Ignaz Semmelweis observed that maternal mortality from puerperal fever in the physicians' First Clinic (98.4 per 1,000 births across the 1840–1846 period documented in Irvine Loudon's 2013 study) was nearly triple that of the midwives' Second Clinic (36.2 per 1,000 births); following his May 1847 introduction of chlorinated-lime handwashing, deaths fell sharply—providing strong clinical evidence of hand-borne transmission even though he faced institutional ostracism. Nearly 180 years later, dismissing women's symptom reports remains fatal. The WHO's 2014 statement recognized disrespect in childbirth as a human-rights issue, while a 2019 CDC MMWR report documented that Black and Indigenous mothers in the U.S. died from pregnancy-related causes at 3.2 and 2.3 times the rate of white women (symbolized by CDC epidemiologist Dr. Shalon Irving's 2017 death).",
     "iktidar_faili_ve_mekanizma": "Hierarchical clinical authority, non-consensual obstetric interventions, and implicit bias leading clinicians to dismiss pain and postpartum warning signs among Black, Indigenous, and low-income mothers.",
     "silinen_isimler": [
-      "Impoverished women who died from preventable puerperal fever in 19th-century hospital wards",
+      "Impoverished mothers who died of preventable puerperal fever in the First Obstetric Clinic of the Vienna General Hospital, 1847",
       "Dr. Shalon Irving (1980–2017, CDC health-equity epidemiologist)",
       "Women subjected to routine obstetric interventions without clinical justification or consent, disrespect, or delayed postpartum diagnosis"
     ],
@@ -3065,10 +3067,10 @@
       },
       {
         "tur": "Academic Book",
-        "referans": "Ignaz Semmelweis, The Etiology, Concept, and Prophylaxis of Childbed Fever (1861; trans. K. Codell Carter, 1983)",
+        "referans": "Ignaz Semmelweis, The Etiology, Concept, and Prophylaxis of Childbed Fever (1861; trans. K. Codell Carter, 1983, ISBN 978-0-299-09364-8)",
         "kanit_notu": "Primary 1861 clinical treatise analyzing the 1840–1846 maternal mortality gap between Vienna's two maternity clinics.",
-        "url": "https://wellcomecollection.org/search/works?query=Ignaz+Semmelweis+childbed+fever",
-        "url_etiketi": "Search Wellcome"
+        "url": "https://search.worldcat.org/search?q=bn:9780299093648",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Peer-Reviewed Article",

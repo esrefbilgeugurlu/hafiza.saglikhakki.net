@@ -53,11 +53,11 @@
     "linked_id": "antik-cag-beden-hiyerarsisi",
     "period": "MÖ ~1750 – MS 2. Yüzyıl",
     "tier_label": "Akademik Kitap",
-    "referans": "Thomas Laqueur, Making Sex: Body and Gender from the Greeks to Freud (Harvard University Press, 1990)",
-    "url": "https://search.worldcat.org/search?q=Thomas+Laqueur+Making+Sex+Harvard+1990",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "Thomas Laqueur, Making Sex: Body and Gender from the Greeks to Freud (Harvard University Press, 1990, ISBN 978-0-674-54349-2)",
+    "url": "https://search.worldcat.org/search?q=bn:9780674543492",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "bibliographic_ref"
   },
   {
     "key": "case-osmanli-cerrahi-riza-senetleri-1524-0",
@@ -173,11 +173,11 @@
     "linked_id": "osmanli-karantina-ve-tahaffuzhaneler-1838",
     "period": "1838–1914",
     "tier_label": "Akademik Kitap",
-    "referans": "Gülden Sarıyıldız, Hicaz Karantina Teşkilatı, 1865–1914 (Türk Tarih Kurumu Yayınları, 1996); Nuran Yıldırım, İstanbul'un Sağlık Tarihi (2010, Tahaffuzhaneler bölümü)",
-    "url": "https://search.worldcat.org/search?q=Gulden+Sariyildiz+Hicaz+Karantina+Teskilati",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "Gülden Sarıyıldız, Hicaz Karantina Teşkilatı, 1865–1914 (Türk Tarih Kurumu Yayınları, 1996, ISBN 978-975-16-0706-5); Nuran Yıldırım, İstanbul'un Sağlık Tarihi (2010, Tahaffuzhaneler bölümü)",
+    "url": "https://search.worldcat.org/search?q=bn:9789751607065",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "bibliographic_ref"
   },
   {
     "key": "case-osmanli-ebelik-ve-frengi-denetimi-0",
@@ -257,11 +257,11 @@
     "linked_id": "anarcha-betsey-lucy-1845",
     "period": "1845–1849",
     "tier_label": "Akademik Kitap",
-    "referans": "Harriet A. Washington, Medical Apartheid (Doubleday, 2006)",
-    "url": "https://search.worldcat.org/search?q=Harriet+Washington+Medical+Apartheid",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "Harriet A. Washington, Medical Apartheid (Doubleday, 2006, ISBN 978-0-385-50993-0)",
+    "url": "https://search.worldcat.org/search?q=bn:9780385509930",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "bibliographic_ref"
   },
   {
     "key": "case-anarcha-betsey-lucy-1845-4",
@@ -305,11 +305,11 @@
     "linked_id": "itaatsizligin-tibbilesmesi-1851",
     "period": "19. Yüzyıl – 20. Yüzyıl Ortası",
     "tier_label": "Popüler Bilim / Araştırmacı Gazetecilik",
-    "referans": "Harriet A. Washington, Medical Apartheid (2006)",
-    "url": "https://search.worldcat.org/search?q=Harriet+Washington+Medical+Apartheid",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "Harriet A. Washington, Medical Apartheid (Doubleday, 2006, ISBN 978-0-385-50993-0)",
+    "url": "https://search.worldcat.org/search?q=bn:9780385509930",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "bibliographic_ref"
   },
   {
     "key": "case-itaatsizligin-tibbilesmesi-1851-2",
@@ -329,11 +329,11 @@
     "linked_id": "toptasi-bimarhanesi-1873",
     "period": "1873–1927",
     "tier_label": "Akademik Kitap",
-    "referans": "Fatih Artvinli, Delilik, Siyaset ve Toplum: Toptaşı Bimarhanesi (1873-1927) (İstanbul: Boğaziçi Üniversitesi Yayınevi, 2013)",
-    "url": "https://search.worldcat.org/search?q=Fatih+Artvinli+Delilik+Siyaset+ve+Toplum+Toptasi+Bimarhanesi",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "Fatih Artvinli, Delilik, Siyaset ve Toplum: Toptaşı Bimarhanesi (1873-1927) (İstanbul: Boğaziçi Üniversitesi Yayınevi, 2013, ISBN 978-605-4787-03-6)",
+    "url": "https://search.worldcat.org/search?q=bn:9786054787036",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "bibliographic_ref"
   },
   {
     "key": "case-toptasi-bimarhanesi-1873-1",
@@ -365,11 +365,11 @@
     "linked_id": "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892",
     "period": "1717–1928",
     "tier_label": "Akademik Kitap",
-    "referans": "Nuran Yıldırım, İstanbul'un Sağlık Tarihi (İstanbul 2010 AKB Yayını) ve Türkiye'de Çiçek Aşısı Üretimi (1840-1980)",
-    "url": "https://search.worldcat.org/search?q=Nuran+Yildirim+Istanbulun+Saglik+Tarihi+Cicek+Asisi",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "Nuran Yıldırım, İstanbul'un Sağlık Tarihi (İstanbul 2010 Avrupa Kültür Başkenti Ajansı / İstanbul Üniversitesi, 2010); N. Yıldırım, 'Türkiye'de çiçek aşısı üretimi, 1840–1980', Türk Hijyen ve Deneysel Biyoloji Dergisi, 80(3), 2023, 387–406 (DOI: 10.5505/TurkHijyen.2023.60420)",
+    "url": "https://doi.org/10.5505/TurkHijyen.2023.60420",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "pubmed_doi"
   },
   {
     "key": "case-osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892-1",
@@ -641,11 +641,11 @@
     "linked_id": "dr-safiye-ali-direnis-1923",
     "period": "1896–1952",
     "tier_label": "Akademik Kitap",
-    "referans": "Nuran Yıldırım, Türkiye'nin İlk Kadın Doktoru Safiye Ali (İstanbul: Tarih Vakfı Yurt Yayınları, 2011)",
-    "url": "https://search.worldcat.org/search?q=Nuran+Yildirim+Turkiyenin+Ilk+Kadin+Doktoru+Safiye+Ali",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "Nuran Yıldırım, Türkiye'nin İlk Kadın Doktoru Safiye Ali (İstanbul: Tarih Vakfı Yurt Yayınları, 2011, ISBN 978-975-333-273-6)",
+    "url": "https://search.worldcat.org/search?q=bn:9789753332736",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "bibliographic_ref"
   },
   {
     "key": "case-dr-safiye-ali-direnis-1923-3",
@@ -785,11 +785,11 @@
     "linked_id": "kuresel-ojeni-ve-aktion-t4-1927",
     "period": "1927–1975",
     "tier_label": "Akademik Kitap",
-    "referans": "Paul Weindling, Health, Race and German Politics between National Unification and Nazism (Cambridge University Press, 1989)",
-    "url": "https://search.worldcat.org/search?q=Paul+Weindling+Health+Race+and+German+Politics",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "Paul Weindling, Health, Race and German Politics between National Unification and Nazism (Cambridge University Press, 1989, ISBN 978-0-521-36381-5)",
+    "url": "https://search.worldcat.org/search?q=bn:9780521363815",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "bibliographic_ref"
   },
   {
     "key": "case-erken-cumhuriyet-ojeni-tartismasi-1930-0",
@@ -917,9 +917,9 @@
     "linked_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930",
     "period": "1930–1938",
     "tier_label": "Akademik Kitap",
-    "referans": "Christian Bonah, Etienne Lepicard & Volker Roelcke (eds.), La tragédie de Lübeck: vaccination, expérimentation humaine et éthique médicale (2007)",
-    "url": "https://search.worldcat.org/search?q=Christian+Bonah+tragedie+de+Lubeck+vaccination",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "Christian Bonah, Étienne Lepicard & Volker Roelcke (eds.), La médecine expérimentale au tribunal: implications éthiques de quelques procès médicaux du XXe siècle européen (Paris: Éditions des archives contemporaines, 2003)",
+    "url": "https://search.worldcat.org/search?q=La+medecine+experimentale+au+tribunal+Bonah+Lepicard+Roelcke",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
     "method": "search_pointer"
   },
@@ -929,9 +929,9 @@
     "linked_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930",
     "period": "1930–1938",
     "tier_label": "Akademik Kitap",
-    "referans": "Paul Weindling, Health, Race and German Politics between National Unification and Nazism, 1870–1945 (Cambridge University Press, 1989)",
-    "url": "",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "Paul Weindling, Health, Race and German Politics between National Unification and Nazism, 1870–1945 (Cambridge University Press, 1989, ISBN 978-0-521-36381-5)",
+    "url": "https://search.worldcat.org/search?q=bn:9780521363815",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
     "method": "bibliographic_ref"
   },
@@ -953,11 +953,11 @@
     "linked_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930",
     "period": "1930–1938",
     "tier_label": "Hakemli Makale",
-    "referans": "Volker Roelcke, 'Informed Consent and Social Vulnerability in Human Subject Research: The 1931 German Guidelines in Historical Context', World Medical Journal, 63(3), 2017, 27–30",
-    "url": "https://search.worldcat.org/search?q=Volker+Roelcke+Informed+Consent+and+Social+Vulnerability+1931+German+Guidelines",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "Volker Roelcke, 'Informed consent and social vulnerability in human subject research: The German Richtlinien/guidelines for human subject research, ca. 1931–1961/64', World Medical Journal, 63(3), 2017, 27–30",
+    "url": "https://www.uni-giessen.de/resolveuid/7d0a5498db544b7ab6e4956aabaed13e",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "institutional"
   },
   {
     "key": "case-tuskegee-frengi-deneyi-1932-0",
@@ -965,11 +965,11 @@
     "linked_id": "tuskegee-frengi-deneyi-1932",
     "period": "1932–1972",
     "tier_label": "Akademik Kitap",
-    "referans": "James H. Jones, Bad Blood: The Tuskegee Syphilis Experiment (Free Press, 1981 / 1993)",
-    "url": "https://search.worldcat.org/search?q=James+Jones+Bad+Blood+Tuskegee+Syphilis",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "James H. Jones, Bad Blood: The Tuskegee Syphilis Experiment (Free Press, 1981 / 1993 genişletilmiş baskı, ISBN 978-0-02-916690-1)",
+    "url": "https://search.worldcat.org/search?q=bn:9780029166901",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "bibliographic_ref"
   },
   {
     "key": "case-tuskegee-frengi-deneyi-1932-1",
@@ -1169,11 +1169,11 @@
     "linked_id": "insan-radyasyon-deneyleri-achre-1945",
     "period": "1944–1974 (İfşa ve Özür: 1995)",
     "tier_label": "Popüler Bilim / Araştırmacı Gazetecilik",
-    "referans": "Eileen Welsome, The Plutonium Files: America's Secret Medical Experiments in the Cold War (Dial Press, 1999)",
-    "url": "https://search.worldcat.org/search?q=Eileen+Welsome+The+Plutonium+Files",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "Eileen Welsome, The Plutonium Files: America's Secret Medical Experiments in the Cold War (Dial Press, 1999, ISBN 978-0-385-31402-2)",
+    "url": "https://search.worldcat.org/search?q=bn:9780385314022",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "bibliographic_ref"
   },
   {
     "key": "case-insan-radyasyon-deneyleri-achre-1945-2",
@@ -1253,11 +1253,11 @@
     "linked_id": "henrietta-lacks-hela-1951",
     "period": "1951–2026",
     "tier_label": "Popüler Bilim / Araştırmacı Gazetecilik",
-    "referans": "Rebecca Skloot, The Immortal Life of Henrietta Lacks (Crown, 2010; Türkçe: Henrietta Lacks'ın Ölümsüz Hayatı)",
-    "url": "https://search.worldcat.org/search?q=Rebecca+Skloot+Immortal+Life+of+Henrietta+Lacks",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "Rebecca Skloot, The Immortal Life of Henrietta Lacks (Crown, 2010, ISBN 978-1-4000-5217-2; Türkçe: Henrietta Lacks'ın Ölümsüz Hayatı)",
+    "url": "https://search.worldcat.org/search?q=bn:9781400052172",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "bibliographic_ref"
   },
   {
     "key": "case-henrietta-lacks-hela-1951-3",
@@ -1493,11 +1493,11 @@
     "linked_id": "talidomid-ve-frances-kelsey-1957",
     "period": "1957–1962",
     "tier_label": "Akademik Kitap",
-    "referans": "Trent Stephens & Rock Brynner, Dark Remedy: The Impact of Thalidomide and Its Revival as a Vital Medicine (Perseus, 2001)",
-    "url": "https://search.worldcat.org/search?q=Trent+Stephens+Rock+Brynner+Dark+Remedy+Thalidomide",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "Trent Stephens & Rock Brynner, Dark Remedy: The Impact of Thalidomide and Its Revival as a Vital Medicine (Perseus, 2001, ISBN 978-0-7382-0404-8)",
+    "url": "https://search.worldcat.org/search?q=bn:9780738204048",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "bibliographic_ref"
   },
   {
     "key": "case-talidomid-ve-frances-kelsey-1957-2",
@@ -1673,11 +1673,11 @@
     "linked_id": "jewish-chronic-disease-hospital-kanser-deneyi-1963",
     "period": "1963–1966",
     "tier_label": "Akademik Kitap",
-    "referans": "Jay Katz, Experimentation with Human Beings (Russell Sage Foundation, 1972)",
-    "url": "https://search.worldcat.org/search?q=Jay+Katz+Experimentation+with+Human+Beings+1972",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "Jay Katz, Experimentation with Human Beings (Russell Sage Foundation, 1972, ISBN 978-0-87154-438-4)",
+    "url": "https://search.worldcat.org/search?q=bn:9780871544384",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "bibliographic_ref"
   },
   {
     "key": "case-interseks-cerrahileri-ve-david-reimer-1967-0",
@@ -2417,11 +2417,11 @@
     "linked_id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014",
     "period": "1847–Günümüz (Dönüm: 2014–2019)",
     "tier_label": "Akademik Kitap",
-    "referans": "Ignaz Semmelweis, The Etiology, Concept, and Prophylaxis of Childbed Fever (1861; İng. çev. K. Codell Carter, 1983)",
-    "url": "https://wellcomecollection.org/search/works?query=Ignaz+Semmelweis+childbed+fever",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "referans": "Ignaz Semmelweis, The Etiology, Concept, and Prophylaxis of Childbed Fever (1861; İng. çev. K. Codell Carter, 1983, ISBN 978-0-299-09364-8)",
+    "url": "https://search.worldcat.org/search?q=bn:9780299093648",
+    "verified_by": "Editorial Archive Audit (v2.5.3)",
     "verified_at": "2026-12-18",
-    "method": "search_pointer"
+    "method": "bibliographic_ref"
   },
   {
     "key": "case-obstetrik-siddet-ve-anne-olumu-esitsizligi-2014-3",

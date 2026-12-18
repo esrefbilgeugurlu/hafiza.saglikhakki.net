@@ -14,7 +14,8 @@
     "iktidar_faili_ve_mekanizma": "Kölelik hukuku, antik krallıkların hapishane otoritesi ve erkek bedenini norm kabul eden doğa felsefesi.",
     "silinen_isimler": [
       "Hammurabi maddelerindeki adsız köle hastalar",
-      "İskenderiye hapishanelerinden alınan adsız mahkûmlar"
+      "İskenderiye hapishanelerinden alınan adsız mahkûmlar",
+      "Bergama'da tedavi edilen köleleştirilmiş ve esir gladyatörler"
     ],
     "arastirma_notu_adsizlik": "Antik tıp ve hukuk metinleri, mülk veya suçlu statüsündeki kişilerin bireysel adlarını değil yalnızca toplumsal kategorilerini kaydetmiştir.",
     "direnis_ve_karsi_bellek": "Modern antik tıp tarihçiliği ve feminist tarih yazımı, bu metinleri 'evrensel bilim başlangıcı' yerine sınıfsal ve cinsiyetli iktidar belgeleri olarak yeniden okuyarak sessizleştirilen özneleri görünür kılar.",
@@ -48,10 +49,10 @@
       },
       {
         "tur": "Akademik Kitap",
-        "referans": "Thomas Laqueur, Making Sex: Body and Gender from the Greeks to Freud (Harvard University Press, 1990)",
+        "referans": "Thomas Laqueur, Making Sex: Body and Gender from the Greeks to Freud (Harvard University Press, 1990, ISBN 978-0-674-54349-2)",
         "kanit_notu": "Antik tıpta bedenin erkek-normatif 'tek cinsiyet' hiyerarşisi içinde kavramsallaştırılmasını belgeler.",
-        "url": "https://search.worldcat.org/search?q=Thomas+Laqueur+Making+Sex+Harvard+1990",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://search.worldcat.org/search?q=bn:9780674543492",
+        "url_etiketi": "WorldCat (ISBN)"
       }
     ],
     "inclusion": {
@@ -221,10 +222,10 @@
       },
       {
         "tur": "Akademik Kitap",
-        "referans": "Gülden Sarıyıldız, Hicaz Karantina Teşkilatı, 1865–1914 (Türk Tarih Kurumu Yayınları, 1996); Nuran Yıldırım, İstanbul'un Sağlık Tarihi (2010, Tahaffuzhaneler bölümü)",
+        "referans": "Gülden Sarıyıldız, Hicaz Karantina Teşkilatı, 1865–1914 (Türk Tarih Kurumu Yayınları, 1996, ISBN 978-975-16-0706-5); Nuran Yıldırım, İstanbul'un Sağlık Tarihi (2010, Tahaffuzhaneler bölümü)",
         "kanit_notu": "Kamaran, El-Tor, Urla Klazomen ve İstanbul tahaffuzhanelerinin işleyişini ve hacı karantinası kayıtlarını aktarır.",
-        "url": "https://search.worldcat.org/search?q=Gulden+Sariyildiz+Hicaz+Karantina+Teskilati",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://search.worldcat.org/search?q=bn:9789751607065",
+        "url_etiketi": "WorldCat (ISBN)"
       }
     ],
     "review_note": "REVIEW-AFTER-EXPERT",
@@ -343,10 +344,10 @@
       },
       {
         "tur": "Akademik Kitap",
-        "referans": "Harriet A. Washington, Medical Apartheid (Doubleday, 2006)",
+        "referans": "Harriet A. Washington, Medical Apartheid (Doubleday, 2006, ISBN 978-0-385-50993-0)",
         "kanit_notu": "Kölelik dönemindeki tıbbi deney örüntülerini 19. yüzyıl ABD güneyindeki hastane kayıtlarıyla ilişkilendirir.",
-        "url": "https://search.worldcat.org/search?q=Harriet+Washington+Medical+Apartheid",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://search.worldcat.org/search?q=bn:9780385509930",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Hakemli Makale",
@@ -405,10 +406,10 @@
       },
       {
         "tur": "Popüler Bilim / Araştırmacı Gazetecilik",
-        "referans": "Harriet A. Washington, Medical Apartheid (2006)",
+        "referans": "Harriet A. Washington, Medical Apartheid (Doubleday, 2006, ISBN 978-0-385-50993-0)",
         "kanit_notu": "Irksallaştırılmış psikiyatrik teşhislerin 19. yüzyıldan 20. yüzyıla uzanan kurumsal devamlılığını belgeler.",
-        "url": "https://search.worldcat.org/search?q=Harriet+Washington+Medical+Apartheid",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://search.worldcat.org/search?q=bn:9780385509930",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Hakemli Makale",
@@ -453,10 +454,10 @@
     "kaynaklar": [
       {
         "tur": "Akademik Kitap",
-        "referans": "Fatih Artvinli, Delilik, Siyaset ve Toplum: Toptaşı Bimarhanesi (1873-1927) (İstanbul: Boğaziçi Üniversitesi Yayınevi, 2013)",
+        "referans": "Fatih Artvinli, Delilik, Siyaset ve Toplum: Toptaşı Bimarhanesi (1873-1927) (İstanbul: Boğaziçi Üniversitesi Yayınevi, 2013, ISBN 978-605-4787-03-6)",
         "kanit_notu": "1873–1927 döneminde Toptaşı Bimarhanesi'ndeki zincir çözme reformları, aşırı kalabalık, beslenme ve hekim raporlarını belgeler.",
-        "url": "https://search.worldcat.org/search?q=Fatih+Artvinli+Delilik+Siyaset+ve+Toplum+Toptasi+Bimarhanesi",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://search.worldcat.org/search?q=bn:9786054787036",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Birincil Arşiv",
@@ -510,10 +511,10 @@
     "kaynaklar": [
       {
         "tur": "Akademik Kitap",
-        "referans": "Nuran Yıldırım, İstanbul'un Sağlık Tarihi (İstanbul 2010 AKB Yayını) ve Türkiye'de Çiçek Aşısı Üretimi (1840-1980)",
+        "referans": "Nuran Yıldırım, İstanbul'un Sağlık Tarihi (İstanbul 2010 Avrupa Kültür Başkenti Ajansı / İstanbul Üniversitesi, 2010); N. Yıldırım, 'Türkiye'de çiçek aşısı üretimi, 1840–1980', Türk Hijyen ve Deneysel Biyoloji Dergisi, 80(3), 2023, 387–406 (DOI: 10.5505/TurkHijyen.2023.60420)",
         "kanit_notu": "1892 Telkihhâne-i Şâhâne'nin kuruluşu, yerli çiçek aşısı üretimi ve Cumhuriyet'e devredilen kurum tarihini belgeler.",
-        "url": "https://search.worldcat.org/search?q=Nuran+Yildirim+Istanbulun+Saglik+Tarihi+Cicek+Asisi",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://doi.org/10.5505/TurkHijyen.2023.60420",
+        "url_etiketi": "DOI (THDBD 2023)"
       },
       {
         "tur": "Mevzuat / Tutanak",
@@ -849,6 +850,7 @@
     "ozet": "Türkiye'de kadın hekimliğinin tarihi tek bir isme indirgenemeyecek kadar çok katmanlı bir direniş öyküsüdür. Darülfünun Tıp Fakültesi kadın öğrenci kabul etmezken, Paris Tıp Fakültesi diplomalı Osmanlı tebaası Rum hekim İrini Ana Piliyoti, Rum Patrikliği'nin başvurusu üzerine (ön okuma) Mayıs 1896'da padişah iradesiyle Osmanlı ülkesinde hekimlik izni aldı; izin, 1893'te yabancı diplomalı kadın hekimler için konan ve ehliyetin imtihanla gösterilmesini şart koşan kurala göre verildi (ön okuma). Adapazarlı Osmanlı Ermenisi Dr. Zaruhi Kavalcıyan ('Doktor Kaval', 1877–1969) 1903'te Chicago Illinois Üniversitesi Tıp Fakültesi'ni bitirmesine karşın yasal engeller yüzünden kendi adına muayenehane açamayıp babasının yanında çalıştı ve fen hocalığı yaptı. Eylül 1922'de Darülfünun nihayet kadın öğrencileri kabul etti (ilk mezunlar 1927–1928); Almanya Würzburg mezunu Dr. Safiye Ali ise Haziran 1923'te Türkiye Cumhuriyeti'nde serbest çalışma ruhsatı alan ilk Müslüman/Türk kadın hekim oldu ve Süt Damlası Bakımevi'nde yoksul anne ve bebekler için mücadele etti.",
     "iktidar_faili_ve_mekanizma": "Kadınları tıp fakültesinden (1922'ye dek) ve bağımsız hekimlik ruhsatından dışlayan ataerkil ve bürokratik tıp düzeni; kadın hekimlere yönelik muayene ücreti ayrımcılığı.",
     "silinen_isimler": [
+      "İrini Ana Piliyoti (1896'da padişah iradesiyle İstanbul'da hekimlik izni alan, Paris Tıp Fakültesi diplomalı Osmanlı tebaası Rum hekim)",
       "Dr. Zaruhi Kavalcıyan (1903 ABD tıp mezunu olduğu halde yasal engellerle karşılaşan öncü hekim)",
       "Dr. Safiye Ali ve 1922'de Darülfünun Tıp Fakültesi'ne giren ilk kadın tıp öğrencileri (Müfide Kâzım Küley, Suat Rasim Giz, Sabiha Süleyman Sayın, İffet Naim Onur, Fitnat Celal Taygun ve Hamdiye Abdürrahim Maral)",
       "Süt Damlası Bakımevi'nden hizmet alan yoksul İstanbul anneleri"
@@ -872,10 +874,10 @@
       },
       {
         "tur": "Akademik Kitap",
-        "referans": "Nuran Yıldırım, Türkiye'nin İlk Kadın Doktoru Safiye Ali (İstanbul: Tarih Vakfı Yurt Yayınları, 2011)",
+        "referans": "Nuran Yıldırım, Türkiye'nin İlk Kadın Doktoru Safiye Ali (İstanbul: Tarih Vakfı Yurt Yayınları, 2011, ISBN 978-975-333-273-6)",
         "kanit_notu": "Dr. Safiye Ali'nin Würzburg eğitimi, Süt Damlası Bakımevi çalışmaları ve Cumhuriyet dönemi tababet mücadelesini belgeler.",
-        "url": "https://search.worldcat.org/search?q=Nuran+Yildirim+Turkiyenin+Ilk+Kadin+Doktoru+Safiye+Ali",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://search.worldcat.org/search?q=bn:9789753332736",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Süreli Yayın · Meslek Örgütü Dergisi",
@@ -984,7 +986,7 @@
     "direnis_ve_karsi_bellek": "Dr. Refik Saydam ve Dr. Nuri Fehmi Ayberk öncülüğünde ücretsiz kinin, trahom dispanserleri ve gezici sağlık örgütlenmesinin kurulması; taşradaki zorunlu drenaj yükümlülüğüne yönelik yerel itiraz ve şikâyetlerin zamanla kamusal ücretli sağlık altyapısı ve topluluk temelli hekimlik yaklaşımına evrilmesi.",
     "bugunku_izi": "Türkiye'de sıtma ve trahomun tarihsel kontrolü; halk sağlığı seferberliklerinde zorlayıcı çalışma yükümlülükleri yerine topluluk temelli bilgilendirme ve hak güvencesi ilkesinin benimsenmesi.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
-    "belirsizlik_ve_sinir": "839 sayılı Kanun'un 29 Mayıs 1926 tarihli Resmî Cerîde (Sayı: 384) metni doğrudan doğrulamaya açıktır; Md. 6'daki yaş sınırı TBMM Kanunlar Dergisi'ndeki Latin harfli metinde 15–65 olarak okunur (\"On beş yaşından aşağı altmış beş yaşından yukarı olanlar bu mükellefiyetten hariçtir\") ve metinde cinsiyet belirtilmez. Buna karşılık trahom/sıtma ölüm ve körlük oranlarındaki düşüşün nicel dökümü ikincil tıp tarihi çalışmalarından aktarılmaktadır.",
+    "belirsizlik_ve_sinir": "839 sayılı Kanun'un 29 Mayıs 1926 tarihli Resmî Cerîde (Sayı: 384) metni doğrudan doğrulamaya açıktır; Md. 6'daki yaş sınırı TBMM Kanunlar Dergisi'ndeki Latin harfli metinde 15–65 olarak okunur (\"On beş yaşından aşağı altmış beş yaşından yukarı olanlar bu mükellefiyetten hariçtir\") ve metinde cinsiyet belirtilmez. Buna karşılık trahom/sıtma ölüm ve körlük oranlarındaki düşüşün nicel dökümü ikincil tıp tarihi çalışmalarından aktarılmaktadır. Erken Cumhuriyet sıtma ve trahom kampanyaları milyonlarca kişiye ücretsiz ilaç ulaştırarak ölümleri ve önlenebilir körlüğü belirgin biçimde azalttı. Tarihsel eleştiri özellikle 839 sayılı Kanun Md. 6'daki kırsal bedenî çalışma mükellefiyetine, Md. 13'teki yer değiştirme yetkisine ve saha kayıtlarındaki bölgesel uygulama eşitsizliğine yöneliktir.",
     "kaynaklar": [
       {
         "tur": "Mevzuat / Tutanak",
@@ -1059,10 +1061,10 @@
       },
       {
         "tur": "Akademik Kitap",
-        "referans": "Paul Weindling, Health, Race and German Politics between National Unification and Nazism (Cambridge University Press, 1989)",
+        "referans": "Paul Weindling, Health, Race and German Politics between National Unification and Nazism (Cambridge University Press, 1989, ISBN 978-0-521-36381-5)",
         "kanit_notu": "Alman halk sağlığı ve öjeni hareketinin İmparatorluk döneminden Nazi rejimine evrimini arşiv üzerinden izler.",
-        "url": "https://search.worldcat.org/search?q=Paul+Weindling+Health+Race+and+German+Politics",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://search.worldcat.org/search?q=bn:9780521363815",
+        "url_etiketi": "WorldCat (ISBN)"
       }
     ],
     "inclusion": {
@@ -1200,15 +1202,17 @@
       },
       {
         "tur": "Akademik Kitap",
-        "referans": "Christian Bonah, Etienne Lepicard & Volker Roelcke (eds.), La tragédie de Lübeck: vaccination, expérimentation humaine et éthique médicale (2007)",
+        "referans": "Christian Bonah, Étienne Lepicard & Volker Roelcke (eds.), La médecine expérimentale au tribunal: implications éthiques de quelques procès médicaux du XXe siècle européen (Paris: Éditions des archives contemporaines, 2003)",
         "kanit_notu": "Lübeck BCG aşısı davası ve kurumsal hesap verebilirlik üzerine kapsamlı tarihî ve etik derleme.",
-        "url": "https://search.worldcat.org/search?q=Christian+Bonah+tragedie+de+Lubeck+vaccination",
+        "url": "https://search.worldcat.org/search?q=La+medecine+experimentale+au+tribunal+Bonah+Lepicard+Roelcke",
         "url_etiketi": "WorldCat'te Ara"
       },
       {
         "tur": "Akademik Kitap",
-        "referans": "Paul Weindling, Health, Race and German Politics between National Unification and Nazism, 1870–1945 (Cambridge University Press, 1989)",
-        "kanit_notu": "Weimar ve Nazi dönemi Alman tıp politikaları ile 1931 yönergelerinin tarihsel bağlamını çözümler."
+        "referans": "Paul Weindling, Health, Race and German Politics between National Unification and Nazism, 1870–1945 (Cambridge University Press, 1989, ISBN 978-0-521-36381-5)",
+        "kanit_notu": "Weimar ve Nazi dönemi Alman tıp politikaları ile 1931 yönergelerinin tarihsel bağlamını çözümler.",
+        "url": "https://search.worldcat.org/search?q=bn:9780521363815",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Hakemli Makale",
@@ -1219,10 +1223,10 @@
       },
       {
         "tur": "Hakemli Makale",
-        "referans": "Volker Roelcke, 'Informed Consent and Social Vulnerability in Human Subject Research: The 1931 German Guidelines in Historical Context', World Medical Journal, 63(3), 2017, 27–30",
+        "referans": "Volker Roelcke, 'Informed consent and social vulnerability in human subject research: The German Richtlinien/guidelines for human subject research, ca. 1931–1961/64', World Medical Journal, 63(3), 2017, 27–30",
         "kanit_notu": "1931 Richtlinien'in sosyal kırılganlık istismarını yasaklayan hükümlerini tarihsel bağlamda inceler.",
-        "url": "https://search.worldcat.org/search?q=Volker+Roelcke+Informed+Consent+and+Social+Vulnerability+1931+German+Guidelines",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://www.uni-giessen.de/resolveuid/7d0a5498db544b7ab6e4956aabaed13e",
+        "url_etiketi": "JLU Gießen Tam Metin PDF"
       }
     ],
     "inclusion": {
@@ -1261,10 +1265,10 @@
     "kaynaklar": [
       {
         "tur": "Akademik Kitap",
-        "referans": "James H. Jones, Bad Blood: The Tuskegee Syphilis Experiment (Free Press, 1981 / 1993)",
+        "referans": "James H. Jones, Bad Blood: The Tuskegee Syphilis Experiment (Free Press, 1981 / 1993 genişletilmiş baskı, ISBN 978-0-02-916690-1)",
         "kanit_notu": "Macon County'de 600'e yakın Siyah erkeğin (399 frengili, 201 kontrol) 40 yıl boyunca tedavisiz bırakılmasını federal arşivden belgeler.",
-        "url": "https://search.worldcat.org/search?q=James+Jones+Bad+Blood+Tuskegee+Syphilis",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://search.worldcat.org/search?q=bn:9780029166901",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Mevzuat / Tutanak",
@@ -1481,7 +1485,7 @@
     "ozet": "Kanada federal beslenme araştırmacıları 1942–1952 arasında ağır yetersiz beslenme yaşayan Yerli topluluklar ve en az altı Yatılı Okul'daki yaklaşık bin Yerli çocuk üzerinde rıza almadan kontrollü deneyler yürüttü. Çocuklara yeterli süt ve temel gıda takviyesi verilerek durumu düzeltmek yerine, vitamin ve mineral eksikliklerinin etkilerini gözlemlemek amacıyla bazı gruplarda süt payları kasten düşük tutuldu, diş bakımı kısıtlandı ve deneyler 1947 Nürnberg Kodu'nun ardından dahi sürdü.",
     "iktidar_faili_ve_mekanizma": "Sömürgeci devlet bürokrasisi ile beslenme biliminin, zorla ailelerinden koparılmış yatılı okul çocuklarını yetersiz beslenme laboratuvarına çevirmesi.",
     "silinen_isimler": [
-      "Kuzey Manitoba'daki Cree toplulukları ve en az 6 Kanada Yerli Yatılı Okulu'nda rızasız deneye alınan çocuklar"
+      "Kuzey Manitoba'daki Cree topluluk üyeleri ve altı Kanada Yerli Yatılı Okulu'nda rızasız beslenme deneylerine alınan yaklaşık 1.000 Yerli çocuk"
     ],
     "arastirma_notu_adsizlik": "Devlet arşivlerinde çocuklar çoğunlukla okul kodları ve kan değeri tabloları üzerinden kayıt altına alınmıştır.",
     "direnis_ve_karsi_bellek": "Tarihçi Ian Mosby'nin 2013 tarihli arşiv araştırmasının bulguları kamuoyuna taşıması ve Kanada Hakikat ve Uzlaşma Komisyonu'nun (TRC, 2015) yatılı okullardaki tıbbi istismarı resmî raporla belgelemesi.",
@@ -1556,10 +1560,10 @@
       },
       {
         "tur": "Popüler Bilim / Araştırmacı Gazetecilik",
-        "referans": "Eileen Welsome, The Plutonium Files: America's Secret Medical Experiments in the Cold War (Dial Press, 1999)",
+        "referans": "Eileen Welsome, The Plutonium Files: America's Secret Medical Experiments in the Cold War (Dial Press, 1999, ISBN 978-0-385-31402-2)",
         "kanit_notu": "Soğuk Savaş döneminde hasta ve mahkûmlara bilgisi dışında enjekte edilen radyoizotoplara ilişkin kimlik ve hastane kayıtlarını aktarır.",
-        "url": "https://search.worldcat.org/search?q=Eileen+Welsome+The+Plutonium+Files",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://search.worldcat.org/search?q=bn:9780385314022",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Hakemli Makale",
@@ -1674,10 +1678,10 @@
       },
       {
         "tur": "Popüler Bilim / Araştırmacı Gazetecilik",
-        "referans": "Rebecca Skloot, The Immortal Life of Henrietta Lacks (Crown, 2010; Türkçe: Henrietta Lacks'ın Ölümsüz Hayatı)",
+        "referans": "Rebecca Skloot, The Immortal Life of Henrietta Lacks (Crown, 2010, ISBN 978-1-4000-5217-2; Türkçe: Henrietta Lacks'ın Ölümsüz Hayatı)",
         "kanit_notu": "Henrietta Lacks'in 1951 tarihli rızasız biyopsisini ve HeLa hücre hattının ailesinden habersiz küresel ticarileşme sürecini belgeler.",
-        "url": "https://search.worldcat.org/search?q=Rebecca+Skloot+Immortal+Life+of+Henrietta+Lacks",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://search.worldcat.org/search?q=bn:9781400052172",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Belgesel",
@@ -1982,10 +1986,10 @@
       },
       {
         "tur": "Akademik Kitap",
-        "referans": "Trent Stephens & Rock Brynner, Dark Remedy: The Impact of Thalidomide and Its Revival as a Vital Medicine (Perseus, 2001)",
+        "referans": "Trent Stephens & Rock Brynner, Dark Remedy: The Impact of Thalidomide and Its Revival as a Vital Medicine (Perseus, 2001, ISBN 978-0-7382-0404-8)",
         "kanit_notu": "Talidomidin Avrupa ve dünya genelinde yol açtığı fokomeli krizini ve üreticinin güvenlik verilerini gizleyişini belgeler.",
-        "url": "https://search.worldcat.org/search?q=Trent+Stephens+Rock+Brynner+Dark+Remedy+Thalidomide",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://search.worldcat.org/search?q=bn:9780738204048",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Mevzuat / Tutanak",
@@ -2187,10 +2191,10 @@
       },
       {
         "tur": "Akademik Kitap",
-        "referans": "Jay Katz, Experimentation with Human Beings (Russell Sage Foundation, 1972)",
+        "referans": "Jay Katz, Experimentation with Human Beings (Russell Sage Foundation, 1972, ISBN 978-0-87154-438-4)",
         "kanit_notu": "JCDH davasının ABD federal aydınlatılmış onam yönetmeliklerini (1966 USPHS politikası) doğurma sürecini çözümler.",
-        "url": "https://search.worldcat.org/search?q=Jay+Katz+Experimentation+with+Human+Beings+1972",
-        "url_etiketi": "WorldCat'te Ara"
+        "url": "https://search.worldcat.org/search?q=bn:9780871544384",
+        "url_etiketi": "WorldCat (ISBN)"
       }
     ],
     "inclusion": {
@@ -3063,10 +3067,10 @@
       },
       {
         "tur": "Akademik Kitap",
-        "referans": "Ignaz Semmelweis, The Etiology, Concept, and Prophylaxis of Childbed Fever (1861; İng. çev. K. Codell Carter, 1983)",
+        "referans": "Ignaz Semmelweis, The Etiology, Concept, and Prophylaxis of Childbed Fever (1861; İng. çev. K. Codell Carter, 1983, ISBN 978-0-299-09364-8)",
         "kanit_notu": "Viyana'daki iki doğum kliniği arasındaki 1840–1846 dönemi loğusa humması ölüm farkının klasik birincil klinik analizini içerir.",
-        "url": "https://wellcomecollection.org/search/works?query=Ignaz+Semmelweis+childbed+fever",
-        "url_etiketi": "Wellcome'da Ara"
+        "url": "https://search.worldcat.org/search?q=bn:9780299093648",
+        "url_etiketi": "WorldCat (ISBN)"
       },
       {
         "tur": "Hakemli Makale",
