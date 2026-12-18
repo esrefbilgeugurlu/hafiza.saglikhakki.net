@@ -41,14 +41,14 @@
   {
     "id": "cicek-asisinin-bedenleri-1721",
     "yil_siralama": 1721,
-    "donem": "1721–1798",
-    "baslik": "Çiçek Aşısının Bedenleri: Newgate Mahkûmları, Yetimler, Onesimus ve James Phipps (1721–1798)",
+    "donem": "1721–1806",
+    "baslik": "Çiçek Aşısının Bedenleri: Newgate Mahkûmları, Yetimler, Onesimus, James Phipps ve Balmis Çocukları (1721–1806)",
     "cografya": "Londra, Boston ve Berkeley (Gloucestershire)",
     "kapsam": "Küresel",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "sensitivity": "medium",
-    "kaynak_sayisi": 5,
-    "ozet": "İstanbul'da gözlemlenen çiçek aşılama yöntemi 1721'de İngiltere'ye ulaştığında güvenliği henüz bilinmiyordu. 9 Ağustos 1721'de kraliyet izniyle Newgate Cezaevi'ndeki altı idam mahkûmu, af vaadi karşılığında aşılandı. 1722'de deneme yetim çocuklarda tekrarlandı ve ancak ardından kraliyet çocukları aşılandı. Aynı yıl Boston'da yöntem, köleleştirilmiş Batı Afrikalı Onesimus'un anlattıklarına dayanılarak savunuldu; ilk aşılananlar arasında köleleştirilmiş insanlar da vardı. 1796'da Edward Jenner sığır çiçeği aşısını bahçıvanının sekiz yaşındaki oğlu James Phipps üzerinde sınadı.",
+    "kaynak_sayisi": 7,
+    "ozet": "İstanbul'da gözlemlenen çiçek aşılama yöntemi 1721'de İngiltere'ye ulaştığında güvenliği henüz bilinmiyordu. 9 Ağustos 1721'de kraliyet izniyle Newgate Cezaevi'ndeki altı idam mahkûmu, af vaadi karşılığında aşılandı. 1722'de deneme yetim çocuklarda tekrarlandı ve ancak ardından kraliyet çocukları aşılandı. Aynı yıl Boston'da yöntem, köleleştirilmiş Batı Afrikalı Onesimus'un anlattıklarına dayanılarak savunuldu; ilk aşılananlar arasında köleleştirilmiş insanlar da vardı. 1796'da Edward Jenner sığır çiçeği aşısını bahçıvanının sekiz yaşındaki oğlu James Phipps üzerinde sınadı. 1803'te İspanya'dan yola çıkan Balmis Seferi, aşıyı Amerika'ya canlı taşımak için A Coruña yetimhanesinden 3–10 yaşlarındaki 22 erkek çocuğu koldan kola aşı zinciri olarak kullandı.",
     "url": "https://hafiza.saglikhakki.net/tr/atlas/cicek-asisinin-bedenleri-1721"
   },
   {
@@ -544,6 +544,19 @@
     "kaynak_sayisi": 3,
     "ozet": "Temmuz 1963'te Sloan-Kettering Kanser Enstitüsü araştırmacısı Dr. Chester M. Southam, hastanenin başhekimi Dr. Emanuel Mandel'in onayıyla Brooklyn'deki Jewish Chronic Disease Hospital'da yatan 22 ağır ve yaşlı hastaya bağışıklık tepkisini ölçmek için canlı insan kanser hücreleri enjekte etti. Araştırmacılar 'panik yaratmamak' gerekçesiyle hastalara enjeksiyonun kanser hücresi içerdiğini bilerek söylemedi ve yazılı onam almadı. Hastanedeki genç asistan hekimlerin katılmayı reddetmesi ve yönetim kurulu üyesi avukat William A. Hyman'ın açtığı emsal dava (Hyman v. Jewish Chronic Disease Hospital, 1965) uygulamayı kamuoyunun gündemine taşıdı.",
     "url": "https://hafiza.saglikhakki.net/tr/atlas/jewish-chronic-disease-hospital-kanser-deneyi-1963"
+  },
+  {
+    "id": "yeni-zelanda-talihsiz-deney-ve-cartwright-1966",
+    "yil_siralama": 1966,
+    "donem": "1966–1988",
+    "baslik": "'Talihsiz Deney': Ulusal Kadın Hastanesi'nde Tedavisiz İzlenen Kadınlar ve Cartwright Soruşturması (1966–1988)",
+    "cografya": "Auckland, Yeni Zelanda",
+    "kapsam": "Küresel",
+    "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
+    "sensitivity": "medium",
+    "kaynak_sayisi": 6,
+    "ozet": "1960'ların ortasından itibaren Auckland'daki Ulusal Kadın Hastanesi'nde jinekolog Herbert Green, rahim ağzında kanser öncesi ağır lezyon saptanan kadınların bir bölümünü kesin tedavi uygulamadan izledi. Amacı, bu lezyonların kansere ilerlemediği görüşünü sınamaktı. Kadınların bundan haberi yoktu ve aydınlatılmış onamları alınmadı. Sandra Coney ve Phillida Bunkle'ın Haziran 1987'de Metro dergisinde yayımlanan yazısı üzerine Yargıç Silvia Cartwright başkanlığında resmî soruşturma açıldı. 5 Ağustos 1988'de yayımlanan rapor iddiaları büyük ölçüde doğruladı ve ülkede hasta hakları düzenini yeniden kurdu.",
+    "url": "https://hafiza.saglikhakki.net/tr/atlas/yeni-zelanda-talihsiz-deney-ve-cartwright-1966"
   },
   {
     "id": "interseks-cerrahileri-ve-david-reimer-1967",

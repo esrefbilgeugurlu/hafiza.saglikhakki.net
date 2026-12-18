@@ -614,6 +614,14 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
       en: "Brooklyn, New York (USA)",
     },
   },
+  "yeni-zelanda-talihsiz-deney-ve-cartwright-1966": {
+    lat: -36.87,
+    lng: 174.77,
+    site: {
+      tr: "Auckland, Yeni Zelanda (Ulusal Kadın Hastanesi)",
+      en: "Auckland, New Zealand (National Women's Hospital)",
+    },
+  },
   "interseks-cerrahileri-ve-david-reimer-1967": {
     lat: 49.9,
     lng: -97.14,

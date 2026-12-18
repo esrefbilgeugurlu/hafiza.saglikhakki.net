@@ -84,8 +84,8 @@ function main() {
     sunum: readJson("data/en/sunum.json"),
   };
 
-  assert.equal(tr.vakalar.length, 63, "TR cases count must be 63");
-  assert.equal(en.vakalar.length, 63, "EN cases count must be 63");
+  assert.equal(tr.vakalar.length, 64, "TR cases count must be 64");
+  assert.equal(en.vakalar.length, 64, "EN cases count must be 64");
   assert.deepEqual(
     tr.vakalar.map((v) => v.id),
     en.vakalar.map((v) => v.id),
@@ -103,7 +103,7 @@ function main() {
   assert.deepEqual(
     sortedTr.map((v) => v.id),
     sortedEn.map((v) => v.id),
-    "Sorted TR and EN case numbering sequence (#01/63..#63/63) must match identically"
+    "Sorted TR and EN case numbering sequence (#01/64..#64/64) must match identically"
   );
 
   // Permanent internal cross-link CI guard (zero broken bagli_vaka_id / bagli_vaka_idler 404s)
@@ -204,8 +204,8 @@ function main() {
   assert.equal(tr.nesneler.length, 14, "TR objects count must be 14");
   assert.equal(en.nesneler.length, 14, "EN objects count must be 14");
 
-  assert.equal(tr.golge.ismi_geri_verilenler.length, 23, "TR reclaimed names must be 23");
-  assert.equal(en.golge.ismi_geri_verilenler.length, 23, "EN reclaimed names must be 23");
+  assert.equal(tr.golge.ismi_geri_verilenler.length, 24, "TR reclaimed names must be 24");
+  assert.equal(en.golge.ismi_geri_verilenler.length, 24, "EN reclaimed names must be 24");
   assert.equal(tr.golge.arsivsel_sessizlik.length, 20, "TR archival silence frames must be 20");
   assert.equal(en.golge.arsivsel_sessizlik.length, 20, "EN archival silence frames must be 20");
 
@@ -233,7 +233,7 @@ function main() {
   const enCitations = en.vakalar.reduce((sum, v) => sum + v.kaynaklar.length, 0);
   const expectedMasterBib = trCitations + tr.etik.length;
   assert.equal(trCitations, enCitations, "TR and EN total case citations must match");
-  assert.ok(trCitations >= 276, `Expected >= 276 case citations, got ${trCitations}`);
+  assert.ok(trCitations >= 284, `Expected >= 284 case citations, got ${trCitations}`);
 
   // Verify Y1 badge-vs-source-tier alignment, Y2 honest search labels, Y4 per-citation URL parity, and TR===EN tier counts
   const searchUrlPattern =
@@ -422,8 +422,8 @@ function main() {
     "EN Slide 01 must reflect 35 ethics milestones"
   );
   assert.ok(
-    tr.sunum.slaytlar[0].alt_baslik.includes("63") && en.sunum.slaytlar[0].alt_baslik.includes("63"),
-    "TR and EN Slide 01 subtitles must both reflect 63 documented cases"
+    tr.sunum.slaytlar[0].alt_baslik.includes("64") && en.sunum.slaytlar[0].alt_baslik.includes("64"),
+    "TR and EN Slide 01 subtitles must both reflect 64 documented cases"
   );
   assert.ok(
     !en.sunum.slaytlar[0].alt_baslik.includes("47 documented"),
@@ -489,7 +489,8 @@ function main() {
       "52 belgeli", "52 case", "52 vaka", "52 dossiers",
       "54 belgeli", "54 case", "54 vaka", "54 dossiers",
       "55 belgeli", "55 case", "55 vaka", "55 dossiers",
-      "17+11", "18+12", "20+13", "33 gölge", "33 shadow",
+      "63 belgeli", "63 case", "63 vaka", "63 dossiers",
+      "17+11", "18+12", "20+13", "23+20", "33 gölge", "33 shadow", "43 gölge", "43 shadow",
       "20 isim + 13", "20 named figures + 13", "20 reclaimed names + 13",
       "11 nesne", "11 tıbbi", "11 medical", "11 material objects",
       "nesnelerin faturası (11)", "ledger of objects (11)",
@@ -543,6 +544,7 @@ function main() {
     "16 slayt", "16-slide", "20 dönüm", "20 etik/hukuki", "20 bioethical",
     "15 tıpkıbasım + 4 boa", "54 vaka", "54 cases", "54 belgeli", "54 vakalık",
     "55 vaka", "55 cases", "55 belgeli", "55 vakalık",
+    "63 vaka", "63 cases", "63 belgeli", "63 vakalık",
     "vaka (`47`)", "(`17+11`)", "etik eşik (`26`)", "nesne (`9`)",
   ];
   for (const docRel of [
@@ -635,7 +637,7 @@ function main() {
   if (CHECK_SITEMAP) {
     const sitemapLastmod = readJson("data/sitemap-lastmod.json");
     assert.equal(Object.keys(sitemapLastmod.routes).length, 9, "sitemap-lastmod routes count must be 9");
-    assert.equal(Object.keys(sitemapLastmod.cases).length, 63, "sitemap-lastmod cases count must be 63");
+    assert.equal(Object.keys(sitemapLastmod.cases).length, 64, "sitemap-lastmod cases count must be 64");
     const expectedRouteAndCaseDates = new Set(
       [...Object.values(sitemapLastmod.routes), ...Object.values(sitemapLastmod.cases)].map((d) =>
         new Date(d).toISOString()
@@ -651,10 +653,10 @@ function main() {
       const xml = fs.readFileSync(bodyPath, "utf8");
       const trLocs = (xml.match(/\/tr\/atlas\//g) || []).length;
       const enLocs = (xml.match(/\/en\/atlas\//g) || []).length;
-      assert.ok(trLocs >= 63, `Expected >= 63 TR case URLs in sitemap, got ${trLocs}`);
-      assert.ok(enLocs >= 63, `Expected >= 63 EN case URLs in sitemap, got ${enLocs}`);
+      assert.ok(trLocs >= 64, `Expected >= 64 TR case URLs in sitemap, got ${trLocs}`);
+      assert.ok(enLocs >= 64, `Expected >= 64 EN case URLs in sitemap, got ${enLocs}`);
       const lastmods = Array.from(xml.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)).map((m) => m[1]);
-      assert.ok(lastmods.length >= 144, `Expected >= 144 <lastmod> entries in sitemap, got ${lastmods.length}`);
+      assert.ok(lastmods.length >= 146, `Expected >= 146 <lastmod> entries in sitemap, got ${lastmods.length}`);
       for (const lm of lastmods) {
         assert.ok(!Number.isNaN(Date.parse(lm)), `Invalid ISO <lastmod> timestamp: ${lm}`);
       }
@@ -697,7 +699,7 @@ function main() {
         const htmlPath = path.join(ROOT, ".next/server/app", loc, "atlas", `${vaka.id}.html`);
         if (fs.existsSync(htmlPath)) {
           const html = fs.readFileSync(htmlPath, "utf8");
-          const expectedTag = loc === "tr" ? `DOSYA #${num} / 63` : `DOSSIER #${num} / 63`;
+          const expectedTag = loc === "tr" ? `DOSYA #${num} / 64` : `DOSSIER #${num} / 64`;
           assert.ok(
             html.includes(expectedTag),
             `Expected '${expectedTag}' in ${loc}/atlas/${vaka.id}.html`
@@ -745,7 +747,7 @@ function main() {
     console.log(`[INFO] Time-sensitive phrases (${timeHits.length}) for 6-month currency check: ${timeHits.join(" | ")}`);
   }
   const britHits = [];
-  const enAllow = /Harmonisation|Haemophilia|Open Government Licence|Immunisierungsversuche|National Centre for Truth/i;
+  const enAllow = /Harmonisation|Haemophilia|Open Government Licence|Immunisierungsversuche|National Centre for Truth|National Cervical Screening Programme/i;
   for (const rel of ["data/en/vakalar.json", "data/en/golge-arsiv.json", "data/en/sunum.json", "data/en/editoryal-metinler.json"]) {
     const lines = fs.readFileSync(path.join(ROOT, rel), "utf8").split("\n");
     lines.forEach((ln, idx) => {

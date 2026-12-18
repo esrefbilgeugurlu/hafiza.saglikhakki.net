@@ -114,6 +114,13 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "December 19, 2026",
+      "surum": "v2.6.1",
+      "baslik": "New Zealand 'Unfortunate Experiment' Dossier, Balmis Expedition, Isabel Zendal & Archival Audits",
+      "aciklama": "Added the 1966–1988 New Zealand National Women's Hospital 'Unfortunate Experiment' and Cartwright Inquiry dossier as dossier #44 (64 total). Integrated the 1803 Balmis Expedition (22 orphan boys) into #04 The Bodies of Smallpox Inoculation and added expedition nurse Isabel Zendal Gómez to the Shadow Archive (24th named figure). Restored missing research notes (arastirma_notu_adsizlik) across all eight v2.6.0 dossiers; aligned Jenner, Minamata, and Abuelas captions/attributions with Wikimedia Commons records; replaced the Biko memorial flyer with a labeled typographic frame pending portrait clearance; refined the Abuelas uncertainty note and verified Law No. 839 Art. 6 (five-day annual cap) and Bloch & Reddaway ISBN 978-0-575-02318-5.",
+      "bagli_vaka_id": "yeni-zelanda-talihsiz-deney-ve-cartwright-1966"
+    },
+    {
+      "tarih": "December 19, 2026",
       "surum": "v2.6.0",
       "baslik": "Eight New Universal Dossiers, Vivien Thomas & Neisser Silence Frame",
       "aciklama": "Added 8 new dossiers to strengthen mechanism and era balance (63 total): Jacoba Felicie and the midwife-witch myth (1322), the bodies of smallpox inoculation (1721–1798), Gluck and Forssmann (1890–1956), Goldberger and pellagra (1915), Alice Stewart (1956), Minamata and lead in children (1956–1993), Steve Biko and the Biko doctors inquiry (1977–1985), and the Grandmothers of Plaza de Mayo (1976–2014). Expanded the Shadow Archive with Vivien T. Thomas (23rd named figure) and the unnamed women patients in Albert Neisser's 1892 serum trials (20th silence frame); enriched #18 with Japan's 2024 Supreme Court ruling and #39 with Central European Roma women's sterilization and ECtHR V.C. v. Slovakia (2011).",

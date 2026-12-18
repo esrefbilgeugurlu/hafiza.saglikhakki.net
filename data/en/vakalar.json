@@ -195,8 +195,8 @@
   },
   {
     "id": "cicek-asisinin-bedenleri-1721",
-    "baslik": "The Bodies of Smallpox Inoculation: Newgate Prisoners, Orphans, Onesimus and James Phipps (1721–1798)",
-    "donem": "1721–1798",
+    "baslik": "The Bodies of Smallpox Inoculation: Newgate Prisoners, Orphans, Onesimus, James Phipps and the Balmis Children (1721–1806)",
+    "donem": "1721–1806",
     "yil_siralama": 1721,
     "cografya": "London, Boston and Berkeley (Gloucestershire)",
     "kapsam": "Global",
@@ -204,19 +204,20 @@
       "Class Divide and Poverty",
       "Racism and Colonialism"
     ],
-    "ozet": "When the smallpox inoculation method observed in Istanbul reached England in 1721, its safety was still unknown. On August 9, 1721, six condemned Newgate prisoners were inoculated under royal license for a promised pardon. In 1722 the trial was repeated on orphans and charity children before royal children were inoculated. In Boston, the method drew on what Onesimus, an enslaved West African man, had described; enslaved people were among the first inoculated. In 1796 Edward Jenner tested cowpox vaccination on James Phipps, his gardener's eight-year-old son.",
-    "iktidar_faili_ve_mekanizma": "Before applying the method to their own children, the royal family and the Royal Society circle had it tested on bodies with no bargaining power because of death sentences or destitution. For the prisoners, 'volunteering' was a choice between pardon and execution; no record exists of consent from the children or the enslaved people. In Boston, although the knowledge came from Onesimus, the method became associated with Cotton Mather and the physician Zabdiel Boylston.",
+    "ozet": "When the smallpox inoculation method observed in Istanbul reached England in 1721, its safety was still unknown. On August 9, 1721, six condemned Newgate prisoners were inoculated under royal license for a promised pardon. In 1722 the trial was repeated on orphans and charity children before royal children were inoculated. In Boston, the method drew on what Onesimus, an enslaved West African man, had described; enslaved people were among the first inoculated. In 1796 Edward Jenner tested cowpox vaccination on James Phipps, his gardener's eight-year-old son. In 1803 the Balmis Expedition sailed from Spain, using 22 orphan boys aged 3 to 10 from A Coruña as an arm-to-arm chain to carry the vaccine alive to the Americas.",
+    "iktidar_faili_ve_mekanizma": "Before applying the method to their own children, the royal family and the Royal Society circle had it tested on bodies with no bargaining power because of death sentences or destitution. For the prisoners, 'volunteering' was a choice between pardon and execution; no record exists of consent from the children or the enslaved people. In Boston, although the knowledge came from Onesimus, the method became associated with Cotton Mather and the physician Zabdiel Boylston. In the Balmis Expedition, too, keeping the vaccine alive depended on the bodies of orphaned children too young to consent; the expedition was a state campaign launched and directed by the Spanish crown.",
     "silinen_isimler": [
       "The three women and three men condemned at Newgate, inoculated in exchange for pardon and rarely named in historical accounts",
       "The orphans and charity children inoculated in the 1722 trials",
       "Onesimus, who provided the knowledge of the method in Boston, and the two enslaved people among Boylston's first inoculations",
-      "The unnamed women inoculators in Istanbul whose practice was the source of its transfer to Europe (see the Vaccine Memory dossier)"
+      "The unnamed women inoculators in Istanbul whose practice was the source of its transfer to Europe (see the Vaccine Memory dossier)",
+      "The children who carried the vaccine in their arms on the Balmis Expedition, usually remembered only as '22 orphans'"
     ],
     "arastirma_notu_adsizlik": "The Newgate prisoners usually appear in accounts simply as 'six prisoners.' What Onesimus described is known only through the writings of Cotton Mather, who enslaved him.",
     "direnis_ve_karsi_bellek": "Inoculation met fierce opposition in Boston; in November 1721 a bomb was thrown into Mather's house. Mortality among those Boylston inoculated was about one in forty, against about one in seven among those who caught smallpox naturally during the epidemic, an early example of numerical evidence in medicine. Historians have recently reread the Newgate experiment through the prisoners' bargaining power and legal status, making the subjects' agency visible.",
     "bugunku_izi": "Prisoners, children and people in dependent positions are now defined as groups requiring additional protection in research ethics; in the United States, special rules for prisoners followed cases such as Holmesburg (see the related dossier and 45 CFR 46 Subpart C). Recognizing the Ottoman and African knowledge at the origin of inoculation is part of the debate over who is credited for scientific contributions.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "(1) The date, number of participants and pardon in the Newgate experiment are documented in contemporary reports and the historical literature. (2) The number Boylston inoculated varies by source between 242 and 282; the mortality comparison points the same way with either figure. (3) What Onesimus described is known only through Mather's account. (4) No record survives of how the child or his family were informed in Jenner's 1796 trial; the dossier marks this as an open question, not an accusation.",
+    "belirsizlik_ve_sinir": "(1) The date, number of participants and pardon in the Newgate experiment are documented in contemporary reports and the historical literature. (2) The number Boylston inoculated varies by source between 242 and 282; the mortality comparison points the same way with either figure. (3) What Onesimus described is known only through Mather's account. (4) No record survives of how the child or his family were informed in Jenner's 1796 trial; the dossier marks this as an open question, not an accusation. (5) Linking the Balmis Expedition to the slave trade is contested; Tuells and Franco-Paredes (2023) argue that the archives do not support it. This dossier does not claim that the children were enslaved.",
     "pairMechanism": "Testing inoculation knowledge of Ottoman and African origin, while its safety was still uncertain, on prisoners promised a pardon, destitute children, enslaved people and a servant's child, and erasing the source of that knowledge.",
     "kaynaklar": [
       {
@@ -249,6 +250,20 @@
         "tur": "Primary Source",
         "referans": "Edward Jenner, An Inquiry into the Causes and Effects of the Variolae Vaccinae (London, 1798).",
         "kanit_notu": "Primary publication describing the 1796 cowpox vaccination trial on eight-year-old James Phipps."
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Catherine Mark & José G. Rigau-Pérez, 'The World's First Immunization Campaign: The Spanish Smallpox Vaccine Expedition, 1803–1813', Bulletin of the History of Medicine, 83(1), 2009, 63–94 (PMID: 19329842, DOI: 10.1353/bhm.0.0173).",
+        "kanit_notu": "Examines the organization, arm-to-arm vaccine transport by orphans, and archival records of the 1803–1813 Spanish smallpox expedition.",
+        "url": "https://doi.org/10.1353/bhm.0.0173",
+        "url_etiketi": "DOI Record"
+      },
+      {
+        "tur": "Letter to the Editor",
+        "referans": "José Tuells & Carlos Franco-Paredes, 'Deconstructing Balmis: a distorted story of enslaved orphans', Gaceta Sanitaria, 37, 2023, 102258 (PMID: 36283339, DOI: 10.1016/j.gaceta.2022.102258).",
+        "kanit_notu": "Critiques narratives that equate the Balmis Expedition with the slave trade using archival evidence.",
+        "url": "https://doi.org/10.1016/j.gaceta.2022.102258",
+        "url_etiketi": "DOI Record"
       }
     ],
     "inclusion": {
@@ -1090,7 +1105,7 @@
       "The 11 prisoners at the Rankin Prison Farm placed on a pellagra-inducing diet in exchange for pardon",
       "Poor cotton-mill workers, sharecroppers, and residents of asylums and orphanages recorded in death registers simply as 'pellagra'"
     ],
-    "arastirma_notu_adsizlik": "Records of the public controversy the experiment provoked are held in the Mississippi state archives; in histories of medicine the prisoners usually appear only as a number.",
+    "arastirma_notu_adsizlik": "In histories of medicine the Rankin prisoners usually appear only as '11 prisoners'; most of the poor who died of pellagra remain no more than a diagnosis in death registers.",
     "direnis_ve_karsi_bellek": "Through field studies in cotton-mill villages, Goldberger and his team systematically showed the link between pellagra, income and diet; this work is counted among the early examples of social epidemiology. Pellagra was identified as niacin deficiency in 1937, and flour enrichment largely eliminated it in the United States.",
     "bugunku_izi": "Enrolling prisoners in research in exchange for pardon or reduced sentences is now considered coercive, and prisoners receive special protection in research ethics (see the Holmesburg dossier). The pellagra story is an early example of science that locates a disease's cause in social conditions meeting political resistance. Pellagra was also widespread in Ottoman POW camps (see the Sidi Bishr dossier).",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
@@ -2300,7 +2315,7 @@
       "The mothers whose answers made the finding possible but whose testimony was questioned on grounds of recall bias",
       "The nuclear plant workers whose exposure to low-dose radiation Stewart later examined in the Hanford study"
     ],
-    "arastirma_notu_adsizlik": "The Oxford Survey of Childhood Cancers collected data on 8,513 children who died in Britain between 1953 and 1967 and an equal number of matched controls; the children and their families appear in publications only as case-control pairs.",
+    "arastirma_notu_adsizlik": "In the Oxford Survey of Childhood Cancers, which covered 8,513 cases, the children and their families appear in publications only as case-control pairs.",
     "direnis_ve_karsi_bellek": "Stewart answered her critics by continuing her analyses with statistician George Kneale and in 1975 published a review covering 8,513 cases. At retirement age she joined a study of health data from workers at the Hanford nuclear site in the United States; its findings suggested low-dose radiation risk could be higher than officially accepted. By the time she died in 2002, aged 95, routine X-rays in pregnancy had long been abandoned.",
     "bugunku_izi": "Avoiding ionizing radiation in pregnancy and the 'as low as reasonably achievable' principle are now basic rules of radiology. Stewart's story also shows that patients' and families' accounts, despite the risk of recall bias, can be the first sign of harm; it recalls Kelsey's skepticism in the thalidomide case (see the related dossier).",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
@@ -2499,10 +2514,10 @@
       },
       {
         "tur": "Academic Book",
-        "referans": "Sidney Bloch & Peter Reddaway, Russia's Political Hospitals: The Abuse of Psychiatry in the Soviet Union (Victor Gollancz, 1977)",
+        "referans": "Sidney Bloch & Peter Reddaway, Russia's Political Hospitals: The Abuse of Psychiatry in the Soviet Union (London: Victor Gollancz, 1977, ISBN 978-0-575-02318-5)",
         "kanit_notu": "Documents Serbsky forensic records, punitive haloperidol/sulfazine use, and the Bukovsky and Gluzman cases.",
-        "url": "https://search.worldcat.org/search?q=Bloch+Reddaway+Russias+Political+Hospitals",
-        "url_etiketi": "Search WorldCat"
+        "url": "https://openlibrary.org/books/OL4609220M",
+        "url_etiketi": "Open Library (ISBN)"
       },
       {
         "tur": "Primary Archive",
@@ -2665,6 +2680,78 @@
     "sensitivity": "low",
     "boardApproval": null,
     "pairMechanism": null
+  },
+  {
+    "id": "yeni-zelanda-talihsiz-deney-ve-cartwright-1966",
+    "baslik": "The 'Unfortunate Experiment': Women Left Untreated at National Women's Hospital and the Cartwright Inquiry (1966–1988)",
+    "donem": "1966–1988",
+    "yil_siralama": 1966,
+    "cografya": "Auckland, New Zealand",
+    "kapsam": "Global",
+    "eksenler": [
+      "Patriarchy and the Female Body",
+      "Public Health Governance and Transparency"
+    ],
+    "ozet": "From the mid-1960s at National Women's Hospital in Auckland, gynecologist Herbert Green followed some women with severe precancerous cervical lesions without definitive treatment. His aim was to test his view that these lesions did not progress to cancer. The women did not know and gave no informed consent. After Sandra Coney and Phillida Bunkle's article in Metro magazine in June 1987, an official inquiry was opened under Judge Silvia Cartwright. Its report, released on August 5, 1988, largely upheld the allegations and rebuilt the country's patient-rights framework.",
+    "iktidar_faili_ve_mekanizma": "Green obtained permission for the study from the hospital's senior medical staff in 1965, and the study was never formally ended. Although some colleagues raised concerns, the institution did not intervene effectively for years. The absence of independent ethical oversight and the view that medical authority was beyond question deprived the women of information and choice about their own bodies.",
+    "silinen_isimler": [
+      "Women followed without definitive treatment, some of whom developed cervical cancer and some of whom died",
+      "The patient identified in the Metro article by a pseudonym ('Ruth'), whose testimony made the case visible"
+    ],
+    "arastirma_notu_adsizlik": "The report and later studies refer to the women by case number. A 2008 retrospective cohort study re-examined the records of the 1,229 women whose treatment the inquiry had reviewed.",
+    "direnis_ve_karsi_bellek": "The women's health movement was decisive in bringing about the inquiry; Fertility Action (now Women's Health Action) was among those who set it in motion. In 1984 a group of the hospital's own clinicians had published a paper in Obstetrics and Gynecology showing that cancer developed in women followed without treatment.",
+    "bugunku_izi": "The report led to the National Cervical Screening Programme, the office of the Health and Disability Commissioner (first appointed in 1994) and the Code of Health and Disability Services Consumers' Rights (1996), which secures informed consent. Independent ethics committees spread nationwide and medical teaching practices changed. The dossier can be read alongside Tuskegee for its logic of 'observing' untreated disease.",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "belirsizlik_ve_sinir": "(1) Sources date the start of the study to 1965 or 1966. (2) In 2009 historian Linda Bryder published a book disputing the inquiry's conclusions; clinicians and epidemiologists whose work informed the inquiry responded. (3) Cohort studies published in 2008 and 2010 showed a high risk of invasive cancer in women left untreated. (4) The dossier does not name living patients.",
+    "kaynaklar": [
+      {
+        "tur": "Institutional Report",
+        "referans": "The Report of the Committee of Inquiry into Allegations Concerning the Treatment of Cervical Cancer at National Women's Hospital and into Other Related Matters (Cartwright Report), Government Printing Office, Auckland, August 1988.",
+        "kanit_notu": "Final findings and institutional reform recommendations of the official inquiry chaired by Judge Silvia Cartwright, released August 5, 1988."
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "M. R. E. McCredie, K. J. Sharples, C. Paul et al., 'Natural history of cervical neoplasia and risk of invasive cancer in women with cervical intraepithelial neoplasia 3: a retrospective cohort study', The Lancet Oncology, 9(5), 2008, 425–434 (PMID: 18407790, DOI: 10.1016/S1470-2045(08)70103-7).",
+        "kanit_notu": "Examines retrospective cohort records of 1,229 women reviewed by the inquiry and the risk of invasive cancer in untreated CIN3 lesions.",
+        "url": "https://doi.org/10.1016/S1470-2045(08)70103-7",
+        "url_etiketi": "DOI Record"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "M. R. E. McCredie, C. Paul, K. J. Sharples et al., 'Consequences in women of participating in a study of the natural history of cervical intraepithelial neoplasia 3', Australian and New Zealand Journal of Obstetrics and Gynaecology, 50(4), 2010, 363–370 (PMID: 20716265, DOI: 10.1111/j.1479-828X.2010.01170.x).",
+        "kanit_notu": "Evaluates clinical outcomes and long-term consequences for women included in the natural history study.",
+        "url": "https://doi.org/10.1111/j.1479-828X.2010.01170.x",
+        "url_etiketi": "DOI Record"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "W. A. McIndoe, M. R. McLean, R. W. Jones & P. R. Mullins, 'The invasive potential of carcinoma in situ of the cervix', Obstetrics and Gynecology, 64(4), 1984, 451–458 (PMID: 6483293).",
+        "kanit_notu": "1984 paper by clinicians at the same hospital reporting invasive cancer development in women followed without definitive treatment.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6483293/",
+        "url_etiketi": "PubMed Record"
+      },
+      {
+        "tur": "Press Record / Investigation",
+        "referans": "Sandra Coney & Phillida Bunkle, \"An 'Unfortunate Experiment' at National Women's\", Metro, June 1987, pp. 47–65.",
+        "kanit_notu": "Investigative magazine article that revealed the non-treatment practice at National Women's Hospital and prompted the official inquiry."
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "Linda Bryder, A History of the 'Unfortunate Experiment' at National Women's Hospital (Auckland University Press, 2009, ISBN 978-1-86940-435-2).",
+        "kanit_notu": "Counter-argument historical monograph disputing conclusions of the Cartwright Inquiry and sparking scholarly debate.",
+        "url": "https://aucklanduniversitypress.co.nz/a-history-of-the-unfortunate-experiment-at-national-womens-hospital/",
+        "url_etiketi": "Auckland Univ. Press"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null
   },
   {
     "id": "interseks-cerrahileri-ve-david-reimer-1967",
@@ -3030,7 +3117,7 @@
     "direnis_ve_karsi_bellek": "In 1982 the Grandmothers reached U.S. geneticist Mary-Claire King through the exiled Argentine geneticist Víctor Penchaszadeh; King and her team developed a method for establishing kinship from grandparents' genetic data in the absence of parents. In 1987 Law 23.511 created the National Genetic Data Bank. The Grandmothers also worked to have the right to identity written explicitly into the UN Convention on the Rights of the Child.",
     "bugunku_izi": "Argentina's National Genetic Data Bank is among the first institutions created to establish identity in crimes against humanity and became a model for forensic genetics in human rights work. The dossier shows that the same science can serve both to erase identity and to restore it; the child's right to preserve identity is now guaranteed by Article 8 of the UN Convention on the Rights of the Child.",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
-    "belirsizlik_ve_sinir": "(1) Information on the clandestine maternity wards rests on court rulings, human rights reports and testimony. (2) The number of stolen children is an estimate (about 500); the number of identified grandchildren rises over time, and the figure in this dossier refers to 2014. (3) In the 2014 trial a military doctor and a midwife were convicted; this dossier reports individual responsibility within the limits of court rulings and does not name individuals.",
+    "belirsizlik_ve_sinir": "(1) Information on the clandestine maternity wards rests on court rulings, human rights reports and testimony. (2) The number of stolen children is an estimate (about 500); the number of identified grandchildren rises over time, and the figure in this dossier refers to 2014. (3) In the 2014 trial a military doctor and a midwife were convicted; this dossier reports individual responsibility within the limits of court rulings and does not name living individuals.",
     "kaynaklar": [
       {
         "tur": "Legislation",

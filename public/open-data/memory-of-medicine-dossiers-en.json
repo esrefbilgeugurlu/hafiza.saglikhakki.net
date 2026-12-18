@@ -41,14 +41,14 @@
   {
     "id": "cicek-asisinin-bedenleri-1721",
     "yil_siralama": 1721,
-    "donem": "1721–1798",
-    "baslik": "The Bodies of Smallpox Inoculation: Newgate Prisoners, Orphans, Onesimus and James Phipps (1721–1798)",
+    "donem": "1721–1806",
+    "baslik": "The Bodies of Smallpox Inoculation: Newgate Prisoners, Orphans, Onesimus, James Phipps and the Balmis Children (1721–1806)",
     "cografya": "London, Boston and Berkeley (Gloucestershire)",
     "kapsam": "Global",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "medium",
-    "kaynak_sayisi": 5,
-    "ozet": "When the smallpox inoculation method observed in Istanbul reached England in 1721, its safety was still unknown. On August 9, 1721, six condemned Newgate prisoners were inoculated under royal license for a promised pardon. In 1722 the trial was repeated on orphans and charity children before royal children were inoculated. In Boston, the method drew on what Onesimus, an enslaved West African man, had described; enslaved people were among the first inoculated. In 1796 Edward Jenner tested cowpox vaccination on James Phipps, his gardener's eight-year-old son.",
+    "kaynak_sayisi": 7,
+    "ozet": "When the smallpox inoculation method observed in Istanbul reached England in 1721, its safety was still unknown. On August 9, 1721, six condemned Newgate prisoners were inoculated under royal license for a promised pardon. In 1722 the trial was repeated on orphans and charity children before royal children were inoculated. In Boston, the method drew on what Onesimus, an enslaved West African man, had described; enslaved people were among the first inoculated. In 1796 Edward Jenner tested cowpox vaccination on James Phipps, his gardener's eight-year-old son. In 1803 the Balmis Expedition sailed from Spain, using 22 orphan boys aged 3 to 10 from A Coruña as an arm-to-arm chain to carry the vaccine alive to the Americas.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/cicek-asisinin-bedenleri-1721"
   },
   {
@@ -544,6 +544,19 @@
     "kaynak_sayisi": 3,
     "ozet": "In July 1963, Sloan-Kettering Institute researcher Dr. Chester M. Southam—with hospital director Dr. Emanuel Mandel's backing—arranged for live human cancer cells to be injected into 22 debilitated, elderly patients at Brooklyn's Jewish Chronic Disease Hospital to test immune rejection. Investigators deliberately omitted the word 'cancer' and withheld written consent on the paternalistic grounds of avoiding patient anxiety. Three resident physicians refused to participate and resigned, and board member William A. Hyman won a landmark Court of Appeals ruling (Hyman v. Jewish Chronic Disease Hospital, 1965) forcing disclosure of hospital charts.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/jewish-chronic-disease-hospital-kanser-deneyi-1963"
+  },
+  {
+    "id": "yeni-zelanda-talihsiz-deney-ve-cartwright-1966",
+    "yil_siralama": 1966,
+    "donem": "1966–1988",
+    "baslik": "The 'Unfortunate Experiment': Women Left Untreated at National Women's Hospital and the Cartwright Inquiry (1966–1988)",
+    "cografya": "Auckland, New Zealand",
+    "kapsam": "Global",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "sensitivity": "medium",
+    "kaynak_sayisi": 6,
+    "ozet": "From the mid-1960s at National Women's Hospital in Auckland, gynecologist Herbert Green followed some women with severe precancerous cervical lesions without definitive treatment. His aim was to test his view that these lesions did not progress to cancer. The women did not know and gave no informed consent. After Sandra Coney and Phillida Bunkle's article in Metro magazine in June 1987, an official inquiry was opened under Judge Silvia Cartwright. Its report, released on August 5, 1988, largely upheld the allegations and rebuilt the country's patient-rights framework.",
+    "url": "https://hafiza.saglikhakki.net/en/atlas/yeni-zelanda-talihsiz-deney-ve-cartwright-1966"
   },
   {
     "id": "interseks-cerrahileri-ve-david-reimer-1967",
