@@ -516,13 +516,19 @@
     "ref_hash": "6f9fefd11d69"
   },
   "case-erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926-1": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
+    "verified_at": "2026-12-18",
+    "method": "primary_archive",
+    "ref_hash": "1836cb07d82b"
+  },
+  "case-erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926-2": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
     "method": "primary_archive",
     "ref_hash": "7748361c3aa4"
   },
-  "case-erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926-2": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
+  "case-erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926-3": {
+    "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
     "method": "pubmed_doi",
     "ref_hash": "8c05b3e5a05d"

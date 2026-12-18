@@ -1305,7 +1305,7 @@
     "direnis_ve_karsi_bellek": "Dr. Refik Saydam and Dr. Nuri Fehmi Ayberk building free quinine networks, mobile dispensaries, and public eye-care clinics while rural complaints over unpaid labor levies gradually pushed public health toward salaried civic clinics.",
     "bugunku_izi": "Historical control of endemic malaria and trachoma in Türkiye alongside modern public-health standards prioritizing community-based outreach and rights safeguards over coercive labor mandates.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Early Republican anti-malaria and anti-trachoma campaigns delivered free medicine to millions and dramatically lowered mortality and preventable blindness; historical critique specifically centers on the statutory rural labor obligation (Law No. 839 Art. 6), relocation authority (Art. 13), and uneven regional enforcement in field records. The text of Law No. 839 as published in the Resmî Cerîde of 29 May 1926 (No. 384) is open to direct verification. In the Latin-script text of the TBMM Kanunlar Dergisi, the Art. 6 age bracket reads 15–65 ('those under fifteen or over sixty-five are exempt from this obligation'), and no sex is specified. The quantitative decline in trachoma and malaria mortality and blindness, by contrast, is reported from secondary medical-history studies.",
+    "belirsizlik_ve_sinir": "Early Republican anti-malaria and anti-trachoma campaigns delivered free medicine to millions and dramatically lowered mortality and preventable blindness; historical critique specifically centers on the statutory rural labor obligation (Law No. 839 Art. 6), relocation authority (Art. 13), and uneven regional enforcement in field records. The text of Law No. 839 as published in the Resmî Cerîde of 29 May 1926 (No. 384) is open to direct verification. In the Latin-script text of the TBMM Kanunlar Dergisi, the Art. 6 age bracket reads 15–65 ('those under fifteen or over sixty-five are exempt from this obligation'), and no sex is specified. The same article allows the obligation to be met in cash or in labor and limits it to work requiring at most five days a year. The quantitative decline in trachoma and malaria mortality and blindness, by contrast, is reported from secondary medical-history studies.",
     "kaynaklar": [
       {
         "tur": "Legislation / Transcript",
@@ -1313,6 +1313,13 @@
         "kanit_notu": "Provides the primary official gazette text specifying free quinine distribution, compulsory rural drainage labor (ages 15–65), and administrative penalties.",
         "url": "https://www.resmigazete.gov.tr/arsiv/384.pdf",
         "url_etiketi": "Official Gazette (No. 384)"
+      },
+      {
+        "tur": "Legislation / Transcript",
+        "referans": "Grand National Assembly of Türkiye (TBMM) Kanunlar Dergisi, Vol. 4, Law No. 839 on Malaria Control (Enacted May 13, 1926, pp. 700–702; Art. 6: p. 700, cash or labor option and five-day annual cap)",
+        "kanit_notu": "Provides the official Latin-script parliamentary statute text verifying the 15–65 age range, cash-or-labor compliance, and five-day annual labor cap in Art. 6.",
+        "url": "https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc004/kanuntbmmc004/kanuntbmmc00400839.pdf",
+        "url_etiketi": "TBMM Statutory Compendium (Vol. 4, pp. 700–702)"
       },
       {
         "tur": "Legislation / Transcript",
