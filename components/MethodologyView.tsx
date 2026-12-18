@@ -7,6 +7,8 @@ import {
   ArrowUpRight,
   BookMarked,
   BookOpen,
+  ChevronDown,
+  ChevronUp,
   Download,
   ExternalLink,
   FileText,
@@ -54,6 +56,13 @@ export function MethodologyView({
 }) {
   const [query, setQuery] = useState("");
   const [typeFilter, setTypeFilter] = useState("ALL");
+  const [showAllReleases, setShowAllReleases] = useState(false);
+
+  const visibleReleaseNotes = useMemo(
+    () => (showAllReleases ? releaseNotes : releaseNotes.slice(0, 3)),
+    [releaseNotes, showAllReleases]
+  );
+  const hiddenReleaseCount = Math.max(0, releaseNotes.length - 3);
 
   const caseCitationCount = useMemo(
     () => citations.filter((c) => c.sourceKind === "case").length,
@@ -676,8 +685,8 @@ export function MethodologyView({
                 : "Substantive corrections, newly added dossiers, and citation updates are logged here in plain language."}
             </p>
           </div>
-          <ol className="space-y-3">
-            {releaseNotes.map((entry, idx) => (
+          <ol id="release-notes-list" className="space-y-3">
+            {visibleReleaseNotes.map((entry, idx) => (
               <li
                 key={`${entry.surum}-${idx}`}
                 className="rounded-md border border-[var(--border)] bg-[var(--surface)] p-4 space-y-1.5"
@@ -708,6 +717,30 @@ export function MethodologyView({
               </li>
             ))}
           </ol>
+          {hiddenReleaseCount > 0 && (
+            <button
+              type="button"
+              aria-expanded={showAllReleases}
+              aria-controls="release-notes-list"
+              onClick={() => setShowAllReleases((prev) => !prev)}
+              className="inline-flex items-center gap-1.5 rounded border border-[var(--border)] bg-[var(--surface)] px-3.5 py-2 font-mono-code text-xs font-medium text-[var(--navy)] transition-colors hover:border-[var(--navy)] hover:bg-[var(--navy-solid)] hover:text-[#F5F2EB]"
+            >
+              <span>
+                {showAllReleases
+                  ? locale === "tr"
+                    ? "Daha az göster"
+                    : "Show less"
+                  : locale === "tr"
+                    ? `Tüm sürüm geçmişini göster (${hiddenReleaseCount} sürüm daha)`
+                    : `Show full version history (${hiddenReleaseCount} more releases)`}
+              </span>
+              {showAllReleases ? (
+                <ChevronUp className="h-3.5 w-3.5" aria-hidden="true" />
+              ) : (
+                <ChevronDown className="h-3.5 w-3.5" aria-hidden="true" />
+              )}
+            </button>
+          )}
         </section>
       )}
     </div>
