@@ -465,15 +465,67 @@ function main() {
     "Sims 1852 article must be present in both TR and EN Anarcha dossiers"
   );
 
-  // Guard presentation decks and facilitator guide against stale counters & shifted #NN dossier numbers (G27/G35)
+  // Guard presentation decks and facilitator guide against stale counters & shifted #NN dossier numbers (G27/G35/G42)
   for (const [label, relPath] of [
     ["TR sunum", "data/tr/sunum.json"],
     ["EN sunum", "data/en/sunum.json"],
     ["Facilitator guide script", "scripts/generate-facilitator-guide-pdfs.mjs"],
   ]) {
-    const rawDoc = fs.readFileSync(path.join(ROOT, relPath), "utf8");
-    for (const stale of ["26 etik", "26 ethics", "(26)", "26 Dönüm", "26 Milestones", "28 Etik", "28 Ethics", "28 etik", "28 ethics", "(28)", "28 Dönüm", "28 Milestones", "34 Etik", "34 Ethics", "34 etik", "34 ethics", "(34)", "34 Dönüm", "34 Milestones", "52 Belgeli", "52 Case", "52 Vaka", "52 Dossiers", "17+11", "18+12", "20+13", "33 Gölge", "33 Shadow", "20 İsim + 13", "20 Reclaimed Names + 13", "11 Tıbbi", "11 Medical", "Nesnelerin Faturası (11)", "Ledger of Objects (11)", "246 Kayıt", "246 Entries", "252 Kayıt", "252 Entries", "1900–2023", "12/12"]) {
-      assert.ok(!rawDoc.includes(stale), `Stale counter '${stale}' found in ${label} (${relPath})`);
+    const rawDocLower = fs.readFileSync(path.join(ROOT, relPath), "utf8").toLocaleLowerCase("tr-TR");
+    for (const stale of [
+      "26 etik", "26 ethics", "(26)", "26 dönüm", "26 milestones",
+      "28 etik", "28 ethics", "(28)", "28 dönüm", "28 milestones",
+      "34 etik", "34 ethics", "(34)", "34 dönüm", "34 milestones",
+      "52 belgeli", "52 case", "52 vaka", "52 dossiers",
+      "17+11", "18+12", "20+13", "33 gölge", "33 shadow",
+      "20 isim + 13", "20 named figures + 13", "20 reclaimed names + 13",
+      "11 nesne", "11 tıbbi", "11 medical", "11 material objects",
+      "nesnelerin faturası (11)", "ledger of objects (11)",
+      "246 kayıt", "246 entries", "252 kayıt", "252 entries",
+      "1900–2023", "12/12",
+    ]) {
+      assert.ok(!rawDocLower.includes(stale), `Stale counter '${stale}' found in ${label} (${relPath})`);
+    }
+  }
+
+  // G45 Identifier CI Guard: every PMID, DOI, and BOA code in Shadow Archive, Objects, Milestones (non-ref fields), and Presentation must exist in verified bibliographies
+  const SITE_CONCEPT_DOI = "10.5281/zenodo.25111010";
+  const rxPmid = /PMID:\s*(\d+)/gi;
+  const rxDoi = /DOI:\s*(10\.\d{4,9}\/[^\s,;)"']+)/gi;
+  const rxBoa = /(?<![A-Za-z0-9ÇĞİÖŞÜçğıöşü.])((?:A\.\}MKT\.MHM\.|İ\.\.DH\.|İ\.\.HUS\.|İ\.\.MSM\.|İ\.\.MMS\.|BEO|HAT|C\.\.SH\.|DH\.MKT\.|DH\.UMVM\.|DH\.HMS\.|MF\.MKT\.)\s*\d+\s*\/\s*\d+)/g;
+
+  for (const [locLabel, dataset] of [["TR", tr], ["EN", en]]) {
+    const corpus = [
+      ...dataset.vakalar.flatMap((v) => v.kaynaklar.map((k) => `${k.referans} ${k.url || ""}`)),
+      ...dataset.belgeler.map(
+        (b) =>
+          `${b.belge_adi} ${b.arsiv_kodu || ""} ${b.referans || ""} ${b.kaynak_notu || ""} ${b.url || ""} ${JSON.stringify(b.faksimile || "")}`
+      ),
+      ...dataset.etik.map((e) => `${e.referans} ${e.url || ""}`),
+    ]
+      .join("\n")
+      .replace(/\s+/g, " ");
+    const compactCorpus = corpus.replace(/\s+/g, "");
+
+    const auditSections = [
+      ["golge-arsiv", dataset.golge],
+      ["nesneler", dataset.nesneler],
+      ["etik-cizelge (text fields)", dataset.etik.map(({ referans, url, ...rest }) => rest)],
+      ["sunum", dataset.sunum],
+    ];
+    for (const [secName, obj] of auditSections) {
+      const rawSec = JSON.stringify(obj);
+      for (const [kind, rx] of [["PMID", rxPmid], ["DOI", rxDoi], ["BOA", rxBoa]]) {
+        for (const m of rawSec.matchAll(rx)) {
+          const val = m[1].replace(/[.,;)]+$/, "").replace(/\s+/g, " ").trim();
+          if (kind === "DOI" && val.toLowerCase() === SITE_CONCEPT_DOI) continue;
+          const exists = corpus.includes(val) || compactCorpus.includes(val.replace(/\s+/g, ""));
+          assert.ok(
+            exists,
+            `G45 unregistered ${kind} identifier '${val}' in ${locLabel} ${secName} (must be registered in vakalar.json, birincil-belgeler.json, or etik-cizelge referans)`
+          );
+        }
+      }
     }
   }
 

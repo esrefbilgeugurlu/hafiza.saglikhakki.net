@@ -114,6 +114,13 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "18 Aralık 2026",
+      "surum": "v2.5.2",
+      "baslik": "G40–G45 Gölge Arşiv Kaynak Künyesi Kalibrasyonu, Slayt 01 Sayaç Eşitlemesi & CI Kimlik Kilidi",
+      "aciklama": "v2.5.1 canlı denetimi doğrultusunda Gölge Arşiv'deki Lübeck yenidoğanları boş çerçevesi dosyanın doğrulanmış kaynağına (Donald, Kaufmann vd., 2022, PMID: 35768133), Toptaşı boş çerçevesi #08 dosyasındaki BOA A.}MKT.MHM. 467/95 ve İ..DH. 679/47296 kodlarına, Heybeliada boş çerçevesi #16 kaynaklarına (Yılmaz 2014 YÖK Tez No: 363042; Gökçe 1952 PMID: 13023340) çekildi. Slayt 01 (TR/EN ve iki sunum PDF'i) 14 nesne ve 41 Gölge Arşiv (22+19) sayaçlarıyla eşitlendi; #22 TR özetinde '1933 tasfiyeleri (Mesleki Memurluğun Yeniden Düzenlenmesi Yasası)' terimi kullanıldı ve verify-parity.mjs içine Gölge Arşiv, Nesneler, Etik Çizelge ve Sunum metinlerindeki her PMID/DOI/BOA kodunu birincil kaynakçaya bağlayan kalıcı G45 CI kilidi eklendi.",
+      "bagli_vaka_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930"
+    },
+    {
+      "tarih": "18 Aralık 2026",
       "surum": "v2.5.1",
       "baslik": "G26–G39 Doğruluk Kalibrasyonu, Gölge Arşiv (22+19) & Nesneler (14) Genişletmesi, G27 & G37 Kilitleri",
       "aciklama": "Bölüm 4 denetim bulguları (G26–G39) uygulandı: Prof. Dr. Y. İzzettin Barış tarihleri (1931–2013) ve erionit alt yazısı düzeltildi; FDORA Şubat 2025 mahkeme iadesi, 2827 s. Kanun md. 6 sterilizasyon/eş rızası ve CEDAW paragraf künyeleri, BM GK 55/89 bağlayıcılık ayrımı, Lacks v. Ultragenyx ret kararı, AB 2026/2648 yürürlükten kaldırma kaydı, Dilovası raporu, Rothman yeniden basımı ve Harris DOI künyesi işlendi. #14 Erzurum 1915 'high' hassasiyet sınıfına alındı; #22 Üniversite Reformu açılış cümlesi güçlendirildi. Gölge Arşiv 22+19=41'e (David Reimer, María Mamérita Mestanza Chávez ve 6 yeni boş çerçeve), Nesneler 14'e (Talidomid, Lübeck BCG, 1926 Kinin) çıkarıldı; citation-verification.json için fark temelli verified_at disiplini (G37) ve Eğitmen Kılavuzu #NN CI kilidi (G27) eklendi.",

@@ -1,4 +1,4 @@
-# Tıbbın Hafızası / Memory of Medicine (`v2.5.1`)
+# Tıbbın Hafızası / Memory of Medicine (`v2.5.2`)
 
 **Canlı Adresler:** `https://hafiza.saglikhakki.net/tr` · `https://hafiza.saglikhakki.net/en`  
 **Yürütücü:** Sağlık Hakkı Derneği (`https://saglikhakki.net` · `bilgi@saglikhakki.net`)  
@@ -17,7 +17,7 @@
 - **Şema & SEO (`types/`, `config/`):**
   - `types/archive.ts`, `config/seo-next-metadata.ts`, `config/sitemap.ts`
 - **Otomasyon & Kalite Denetimi (`scripts/`, `.github/workflows/`):**
-  - `scripts/verify-parity.mjs` — 54 vaka, K1–K5/E-a..E-c kapsam kilidi, çapraz iç-bağlantı CI kilidi, per-case TR/EN kaynak katmanı eşitliği, `Y1/Y2/Y4/Y5/Y8`, etik eşik paritesi, HTML/PDF sızıntı ve Concept DOI koruması
+  - `scripts/verify-parity.mjs` — 54 vaka, K1–K5/E-a..E-c kapsam kilidi, çapraz iç-bağlantı CI kilidi, per-case TR/EN kaynak katmanı eşitliği, `Y1/Y2/Y4/Y5/Y8`, etik eşik paritesi, G45 kimlik doğrulama (PMID/DOI/BOA), HTML/PDF sızıntı ve Concept DOI koruması
   - `scripts/build-client-data.mjs` — Çekmece ve arama için tembel yüklenen (`/data/drawer-{tr,en}.json`) temizlenmiş paketler
   - `scripts/generate-presentation-pdfs.mjs` & `scripts/generate-facilitator-guide-pdfs.mjs` — `< 3 MB` TR/EN sunum ve 4 sayfalık Eğitmen Kılavuzu PDF üreteçleri
 
