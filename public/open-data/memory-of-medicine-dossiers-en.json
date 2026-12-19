@@ -503,7 +503,7 @@
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "sensitivity": "low",
     "kaynak_sayisi": 3,
-    "ozet": "Marketed across more than 40 countries in the late 1950s as a 'completely safe' sedative and morning-sickness remedy without adequate fetal safety testing, thalidomide caused severe limb malformations in roughly 10,000 newborns worldwide and thousands of pregnancy losses. In the United States, FDA reviewer Dr. Frances Oldham Kelsey withstood intense commercial pressure, repeatedly blocking approval for lack of rigorous safety data and averting a nationwide disaster.",
+    "ozet": "Marketed across more than 40 countries in the late 1950s as a 'completely safe' sedative and morning-sickness remedy without adequate fetal safety testing, thalidomide caused severe limb malformations in roughly 10,000 newborns worldwide and thousands of pregnancy losses. In the United States, FDA reviewer Dr. Frances Oldham Kelsey withstood intense commercial pressure, repeatedly withholding approval pending rigorous safety data, so that thalidomide was not licensed in the United States in the 1960s.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/talidomid-ve-frances-kelsey-1957"
   },
   {
@@ -685,7 +685,7 @@
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "low",
     "kaynak_sayisi": 3,
-    "ozet": "During the early HIV/AIDS crisis, state neglect, stigma, and rigid placebo trials left dying patients barred from experimental therapies while women and marginalized patients were systematically excluded. Founded in 1987, ACT UP mastered clinical trial science and staged direct actions at the FDA, winning the 'Parallel Track' access pathway and patient seats in trial design. In 2001, following intense domestic and international pressure backed by South Africa's Treatment Action Campaign (TAC) and global allies, 39 multinational drugmakers withdrew their lawsuit blocking generic antiretrovirals. This outcome helped pave the way for the WTO Doha Declaration on TRIPS and Public Health.",
+    "ozet": "During the early HIV/AIDS crisis, a delayed and inadequate public response, stigma, and rigid placebo trials left dying patients barred from experimental therapies while women and marginalized patients were systematically excluded. Founded in 1987, ACT UP mastered clinical trial science and staged direct actions at the FDA, winning the 'Parallel Track' access pathway and patient seats in trial design. In 2001, following intense domestic and international pressure backed by South Africa's Treatment Action Campaign (TAC) and global allies, 39 multinational drugmakers withdrew their lawsuit blocking generic antiretrovirals. This outcome helped pave the way for the WTO Doha Declaration on TRIPS and Public Health.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/hiv-aids-act-up-ve-hasta-devrimi-1987"
   },
   {
@@ -828,7 +828,7 @@
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
     "sensitivity": "low",
     "kaynak_sayisi": 5,
-    "ozet": "More than 90% of the 6,000–7,000 known rare diseases still lack an approved treatment reflecting small patient populations, high clinical development risks, and limited market scale. Even within rare-disease research, funding reflects racial and economic disparities: a 2020 JAMA Network Open study showed that Sickle Cell Disease (affecting predominantly Black patients in the U.S.) receives far less per-patient federal and foundation funding than Cystic Fibrosis (predominantly white patients), despite being three times as prevalent. While Orphan Drug legislation (1983 U.S. / 2000 EU) unlocked hundreds of new therapies, it also exposed a structural paradox. Foundational discoveries for many advanced gene therapies (including SMA) rely heavily on public grants and patient-foundation funding. Yet late-stage licensing and acquisitions produce private market exclusivities and 'value-based' multi-million-dollar prices detached from manufacturing cost.",
+    "ozet": "More than 90% of the 6,000–7,000 known rare diseases still lack an approved treatment reflecting small patient populations, high clinical development risks, and limited market scale. Even within rare-disease research, funding reflects racial and economic disparities: a 2020 JAMA Network Open study showed that Sickle Cell Disease (affecting predominantly Black patients in the U.S.) receives far less per-patient federal and foundation funding than Cystic Fibrosis (predominantly white patients), despite being three times as prevalent. While Orphan Drug legislation (1983 U.S. / 2000 EU) unlocked hundreds of new therapies, it also exposed a structural paradox. Foundational discoveries for many advanced gene therapies (including SMA) rely heavily on public grants and patient-foundation funding. Yet late-stage licensing and acquisitions produce private market exclusivities and 'value-based' multi-million-dollar prices whose relationship to manufacturing cost is contested.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/nadir-hastaliklar-yetim-ilac-paradoksu"
   }
 ]

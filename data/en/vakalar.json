@@ -2255,7 +2255,7 @@
     "silinen_isimler": [
       "Children with intellectual disabilities institutionalized at Willowbrook State School"
     ],
-    "direnis_ve_karsi_bellek": "Dr. Henry K. Beecher's courageous internal whistleblowing in 1966, alongside disability-rights advocates who exposed Willowbrook's inhumane conditions and secured strict protections for pediatric research.",
+    "direnis_ve_karsi_bellek": "Dr. Henry K. Beecher's 1966 internal critique, published in the New England Journal of Medicine, alongside disability-rights advocates who exposed Willowbrook's inhumane conditions and secured strict protections for pediatric research.",
     "bugunku_izi": "Modern rules restricting research involving children or individuals with limited decision-making capacity to direct benefit or minimal risk under independent ethics review.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "Investigators argued at the time that hepatitis was already endemic inside the overcrowded facility; modern bioethics firmly rejected that rationale as incapable of justifying deliberate infection or conditional admission.",
@@ -2443,7 +2443,7 @@
       "Patriarchy and the Female Body",
       "R&D, Intellectual Property and Global Access"
     ],
-    "ozet": "Marketed across more than 40 countries in the late 1950s as a 'completely safe' sedative and morning-sickness remedy without adequate fetal safety testing, thalidomide caused severe limb malformations in roughly 10,000 newborns worldwide and thousands of pregnancy losses. In the United States, FDA reviewer Dr. Frances Oldham Kelsey withstood intense commercial pressure, repeatedly blocking approval for lack of rigorous safety data and averting a nationwide disaster.",
+    "ozet": "Marketed across more than 40 countries in the late 1950s as a 'completely safe' sedative and morning-sickness remedy without adequate fetal safety testing, thalidomide caused severe limb malformations in roughly 10,000 newborns worldwide and thousands of pregnancy losses. In the United States, FDA reviewer Dr. Frances Oldham Kelsey withstood intense commercial pressure, repeatedly withholding approval pending rigorous safety data, so that thalidomide was not licensed in the United States in the 1960s.",
     "iktidar_faili_ve_mekanizma": "Weak pre-market drug regulation, insufficient research on pregnancy physiology, and aggressive commercial timelines.",
     "silinen_isimler": [
       "Approximately 10,000 infants affected globally by thalidomide and women who experienced pregnancy loss"
@@ -2772,7 +2772,7 @@
       "Intersex infants and children subjected to non-emergency normalizing surgery prior to personal consent capacity",
       "David Reimer (1965–2004), a non-intersex child wrongly held up as proof of the post-1955 gender-assignment protocol"
     ],
-    "direnis_ve_karsi_bellek": "Intersex human-rights movements breaking clinical secrecy to demand bodily integrity, culminating in Malta's 2015 GIGESC Act—the first national law banning non-consensual deferrable sex-assignment surgeries on minors.",
+    "direnis_ve_karsi_bellek": "Intersex human-rights movements breaking clinical secrecy to demand bodily integrity, culminating in Malta's 2015 GIGESC Act—widely cited as the first national law banning non-consensual deferrable sex-assignment surgeries on minors.",
     "bugunku_izi": "International bioethical and human-rights standards urging deferral of non-urgent intersex surgeries until the individual can give informed consent.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "Chronological and clinical clarity: The optimal-gender surgical protocol was published in 1955 based on intersex patients (PMID: 13260819, 13260820)—twelve years before David Reimer's 1967 surgery. Reimer himself was not intersex; his 1972/1997 follow-up exposed the flaws in treating socialized sex assignment as infinitely malleable, while clinical consensus statements (Lee et al., 2006, PMID: 16882788) distinguish genuine medical emergencies (e.g., urinary obstruction or salt-wasting CAH) from cosmetic normalizing interventions.",
@@ -3402,12 +3402,12 @@
       "Class Divide and Poverty",
       "Racism and Colonialism"
     ],
-    "ozet": "During the early HIV/AIDS crisis, state neglect, stigma, and rigid placebo trials left dying patients barred from experimental therapies while women and marginalized patients were systematically excluded. Founded in 1987, ACT UP mastered clinical trial science and staged direct actions at the FDA, winning the 'Parallel Track' access pathway and patient seats in trial design. In 2001, following intense domestic and international pressure backed by South Africa's Treatment Action Campaign (TAC) and global allies, 39 multinational drugmakers withdrew their lawsuit blocking generic antiretrovirals. This outcome helped pave the way for the WTO Doha Declaration on TRIPS and Public Health.",
+    "ozet": "During the early HIV/AIDS crisis, a delayed and inadequate public response, stigma, and rigid placebo trials left dying patients barred from experimental therapies while women and marginalized patients were systematically excluded. Founded in 1987, ACT UP mastered clinical trial science and staged direct actions at the FDA, winning the 'Parallel Track' access pathway and patient seats in trial design. In 2001, following intense domestic and international pressure backed by South Africa's Treatment Action Campaign (TAC) and global allies, 39 multinational drugmakers withdrew their lawsuit blocking generic antiretrovirals. This outcome helped pave the way for the WTO Doha Declaration on TRIPS and Public Health.",
     "iktidar_faili_ve_mekanizma": "Early epidemic neglect, top-down trial bureaucracy excluding affected patients, and strict intellectual property barriers pricing life-saving treatments out of reach in the Global South.",
     "silinen_isimler": [
       "Millions of people living with HIV who died excluded from early trials or priced out of antiretroviral therapy"
     ],
-    "direnis_ve_karsi_bellek": "ACT UP democratizing clinical trial design and FDA review, followed by Zackie Achmat, TAC, and MSF securing generic antiretroviral access and the November 2001 WTO Doha Declaration.",
+    "direnis_ve_karsi_bellek": "ACT UP democratizing clinical trial design and FDA review, followed by Zackie Achmat, TAC, and MSF campaigning for generic antiretroviral access, alongside the WTO Doha Declaration adopted by member states in November 2001.",
     "bugunku_izi": "Affirming that patient coalitions are legitimate co-designers of clinical trials and co-architects of equitable global medicine-access policies.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "While ACT UP and TAC reshaped clinical participation and generic HIV access worldwide, patent and affordability tensions persist for newer biologics and emerging therapies.",
@@ -3936,7 +3936,7 @@
       "Darker-skinned patients experiencing delayed dermatological diagnosis or missed hypoxemia"
     ],
     "direnis_ve_karsi_bellek": "Medical student Malone Mukwende's creation of the open-access 'Mind the Gap' (2020) handbook of clinical signs on darker skin tones, alongside regulatory initiatives auditing AI and pulse oximeter equity.",
-    "bugunku_izi": "Recognizing that health technologies are never 'neutral code or hardware,' and enforcing representative validation before clinical deployment.",
+    "bugunku_izi": "Recognizing that health technologies are not 'neutral code or hardware,' and enforcing representative validation before clinical deployment.",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
     "belirsizlik_ve_sinir": "Reported rates reflect the specific peer-reviewed cohorts cited; bias magnitudes vary across device manufacturers, clinical settings, and geographic populations.",
     "kaynaklar": [
@@ -4141,7 +4141,7 @@
       "Racism and Colonialism",
       "Disability and Eugenics"
     ],
-    "ozet": "More than 90% of the 6,000–7,000 known rare diseases still lack an approved treatment reflecting small patient populations, high clinical development risks, and limited market scale. Even within rare-disease research, funding reflects racial and economic disparities: a 2020 JAMA Network Open study showed that Sickle Cell Disease (affecting predominantly Black patients in the U.S.) receives far less per-patient federal and foundation funding than Cystic Fibrosis (predominantly white patients), despite being three times as prevalent. While Orphan Drug legislation (1983 U.S. / 2000 EU) unlocked hundreds of new therapies, it also exposed a structural paradox. Foundational discoveries for many advanced gene therapies (including SMA) rely heavily on public grants and patient-foundation funding. Yet late-stage licensing and acquisitions produce private market exclusivities and 'value-based' multi-million-dollar prices detached from manufacturing cost.",
+    "ozet": "More than 90% of the 6,000–7,000 known rare diseases still lack an approved treatment reflecting small patient populations, high clinical development risks, and limited market scale. Even within rare-disease research, funding reflects racial and economic disparities: a 2020 JAMA Network Open study showed that Sickle Cell Disease (affecting predominantly Black patients in the U.S.) receives far less per-patient federal and foundation funding than Cystic Fibrosis (predominantly white patients), despite being three times as prevalent. While Orphan Drug legislation (1983 U.S. / 2000 EU) unlocked hundreds of new therapies, it also exposed a structural paradox. Foundational discoveries for many advanced gene therapies (including SMA) rely heavily on public grants and patient-foundation funding. Yet late-stage licensing and acquisitions produce private market exclusivities and 'value-based' multi-million-dollar prices whose relationship to manufacturing cost is contested.",
     "iktidar_faili_ve_mekanizma": "An intellectual property pipeline where public and charitable actors absorb early scientific risk while private exclusivity sets opaque prices, creating severe bargaining asymmetry and fiscal pressure on middle-income public reimbursement budgets via confidential managed-entry agreements and public pressure.",
     "silinen_isimler": [
       "Ultra-rare disease patients with no active clinical trials due to insufficient commercial market size",
