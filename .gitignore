@@ -27,3 +27,7 @@ firebase-debug.*.log
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# State Archives e-sales contracts (contain personal data)
+*sozlesme*.pdf
+*e-satis*.pdf

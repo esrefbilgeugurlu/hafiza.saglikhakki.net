@@ -11,6 +11,8 @@ Original editorial texts, bilingual (Turkish / English) case summaries, analytic
 
 Third-party archival photographs, illustrations, museum artifacts, and statutory or academic document facsimiles included in `/public/archive-media` and `/public/facsimiles` are **NOT** covered by CC BY-NC-SA 4.0. Each visual item remains subject to its own stated copyright, Creative Commons, or Public Domain status documented in `data/archive-media.json` and `data/*/birincil-belgeler.json` (including Wikimedia Commons `CC BY-SA` / `CC BY 2.0`, `PMC` Open Access `CC BY 4.0` / `CC BY-NC-ND 4.0` without modification, Turkish Official Gazette / TBMM statutory public records, and Library of Congress / Wellcome / NLM Public Domain holdings).
 
+Facsimiles from the Presidency of State Archives of the Republic of Türkiye (Ottoman Archives, BOA) are published in reduced web size for scholarly, non-commercial purposes with full attribution, under the archive's e-sales terms. They are not licensed for reuse; apply to the Presidency.
+
 ## 3. Software Code (MIT License)
 
 Unless otherwise noted, the Next.js application source code, UI components, and verification scripts in this repository are licensed under the MIT License:
