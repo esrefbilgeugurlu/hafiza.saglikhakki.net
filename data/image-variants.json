@@ -31,6 +31,24 @@
       "src": "/archive-media/w/act-up-fda-1988-full.webp"
     }
   ],
+  "/archive-media/alice-stewart-wellcome-1990.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/alice-stewart-wellcome-1990-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/alice-stewart-wellcome-1990-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/alice-stewart-wellcome-1990-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/alice-stewart-wellcome-1990-full.webp"
+    }
+  ],
   "/archive-media/amos-residential-school-canada.webp": [
     {
       "w": 320,
@@ -635,6 +653,24 @@
       "src": "/archive-media/w/jenner-wellcome-1796-full.webp"
     }
   ],
+  "/archive-media/joseph-goldberger-1914.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/joseph-goldberger-1914-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/joseph-goldberger-1914-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/joseph-goldberger-1914-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/joseph-goldberger-1914-full.webp"
+    }
+  ],
   "/archive-media/london-workhouse-wellcome.jpg": [
     {
       "w": 320,
@@ -647,6 +683,24 @@
     {
       "w": 960,
       "src": "/archive-media/w/london-workhouse-wellcome-full.webp"
+    }
+  ],
+  "/archive-media/medieval-female-healer-wellcome.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/medieval-female-healer-wellcome-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/medieval-female-healer-wellcome-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/medieval-female-healer-wellcome-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/medieval-female-healer-wellcome-full.webp"
     }
   ],
   "/archive-media/mektebi-tibbiye-haydarpasa.jpg": [
@@ -697,6 +751,24 @@
     {
       "w": 1452,
       "src": "/archive-media/w/minamata-bay-1974-full.webp"
+    }
+  ],
+  "/archive-media/national-womens-hospital-auckland.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/national-womens-hospital-auckland-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/national-womens-hospital-auckland-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/national-womens-hospital-auckland-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/national-womens-hospital-auckland-full.webp"
     }
   ],
   "/archive-media/nuremberg-doctors-trial-judges.jpg": [
@@ -1295,6 +1367,24 @@
       "src": "/archive-media/w/st-georges-hospital-tooting-full.webp"
     }
   ],
+  "/archive-media/steve-biko-plaque-london.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/steve-biko-plaque-london-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/steve-biko-plaque-london-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/steve-biko-plaque-london-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/steve-biko-plaque-london-full.webp"
+    }
+  ],
   "/archive-media/tremolite-asbestos-epa.jpg": [
     {
       "w": 320,
@@ -1367,6 +1457,24 @@
       "src": "/archive-media/w/tuskegee-nara-blood-draw-full.webp"
     }
   ],
+  "/archive-media/vipeholm-lund-building.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/vipeholm-lund-building-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/vipeholm-lund-building-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/vipeholm-lund-building-960.webp"
+    },
+    {
+      "w": 1447,
+      "src": "/archive-media/w/vipeholm-lund-building-full.webp"
+    }
+  ],
   "/archive-media/walter-reed-nmhm.jpg": [
     {
       "w": 320,
@@ -1379,6 +1487,24 @@
     {
       "w": 744,
       "src": "/archive-media/w/walter-reed-nmhm-full.webp"
+    }
+  ],
+  "/archive-media/werner-forssmann-wellcome.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/werner-forssmann-wellcome-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/werner-forssmann-wellcome-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/werner-forssmann-wellcome-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/werner-forssmann-wellcome-full.webp"
     }
   ],
   "/archive-media/willowbrook-nypl.jpg": [
