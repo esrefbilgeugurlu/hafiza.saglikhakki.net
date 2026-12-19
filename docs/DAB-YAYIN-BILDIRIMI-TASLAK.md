@@ -22,7 +22,7 @@ Sağlık Hakkı Derneği tarafından, Hafıza Merkezi'nin Hafıza ve Gençlik Pr
 4. **`BOA, İ..DH. 679/47296`** *(17 Zilhicce 1290 / 5 Şubat 1874)* — Toptaşı'na nakledilen hastaların giderleri  
    Yayın adresi: `https://hafiza.saglikhakki.net/tr/atlas/toptasi-bimarhanesi-1873`
 
-Yayımlanan tüm görsellerin altında **"T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı, Osmanlı Arşivi (BOA)"** kurum adı ve ilgili fon/dosya/gömlek numarası açıkça belirtilmiş olup yüksek çözünürlüklü dosya indirme veya toplu dağıtım özelliği sunulmamaktadır. Osmanlıca metinlerin uzman paleografi okuması sürmekte olup okuma tamamlandığında künye/özet metinleri güncellenecektir.
+Yayımlanan tüm görsellerin altında **"T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı, Osmanlı Arşivi (BOA)"** kurum adı ve ilgili fon/dosya/gömlek numarası açıkça belirtilmiş olup yüksek çözünürlüklü dosya indirme veya toplu dağıtım özelliği sunulmamaktadır. Belgelerin künye ve özet metinleri Devlet Arşivleri katalog kayıtları ile belge görüntülerinin editoryal okumasına dayanmakta olup tam transkripsiyon iddiası taşımamaktadır.
 
 E-satış sözleşmesi md. 4.11 gereği bilgilerinize saygıyla arz ederim.
 
