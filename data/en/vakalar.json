@@ -919,7 +919,7 @@
     "eksenler": [
       "Racism and Colonialism"
     ],
-    "ozet": "Colonial medicine repeatedly subjected African communities to aggressive or experimental mass drug campaigns without consent protections. [Atoxyl · 1906–1907]: During Robert Koch's East African expeditions (including the Sese Islands of Lake Victoria in British-administered Uganda), high-dose Atoxyl regimens against sleeping sickness were followed by widespread optic nerve damage and blindness.\n\n[Lomidine · 1948–1954] Across French Equatorial Africa and French-administered Cameroon, compulsory mobile 'lomidinization' sweeps administered millions of prophylactic injections. In November 1954 at Gribi (Yokadouma, Cameroon), ~300 injections led to ~30–32 gas-gangrene deaths.",
+    "ozet": "Colonial medicine repeatedly subjected African communities to aggressive or experimental mass drug campaigns without consent protections. [Atoxyl · 1906–1907]: Robert Koch's East African expeditions (including the Sese Islands of Lake Victoria in British-administered Uganda) administered high-dose Atoxyl regimens against sleeping sickness. These regimens were followed by widespread optic nerve damage and blindness.\n\n[Lomidine · 1948–1954] Across French Equatorial Africa and French-administered Cameroon, compulsory mobile 'lomidinization' sweeps administered millions of prophylactic injections. In November 1954 at Gribi (Yokadouma, Cameroon), ~300 injections led to ~30–32 gas-gangrene deaths.",
     "iktidar_faili_ve_mekanizma": "German and French colonial military-medical mobilization teams using compulsory quarantine camps and non-consensual mass injection sweeps over colonized subjects.",
     "silinen_isimler": [
       "East African sleeping-sickness camp patients blinded by high-dose Atoxyl regimens on the Ssese Islands",
@@ -1767,7 +1767,7 @@
       "Prisoners of War and State Violence",
       "Patriarchy and the Female Body"
     ],
-    "ozet": "During World War II, wartime regimes turned clinical medicine into an instrument of military violence. [Ravensbrück · 1942–1943, Germany]: At the Ravensbrück women's concentration camp, Nazi physicians deliberately inflicted deep leg wounds packed with bacteria, glass, and wood splinters on 74 Polish women prisoners to test sulfonamide antibiotics.\n\n[Unit 731 · 1935–1945, Pingfang/Manchuria] Imperial Japan's Unit 731 referred to Chinese, Korean, and Russian captives as 'logs' (maruta), subjecting them to live vivisections, frostbite experiments, and biological weapons testing. While Nazi doctors stood trial at Nuremberg (1946–1947), Unit 731's leaders received U.S. prosecutorial immunity in exchange for biological warfare data.",
+    "ozet": "During World War II, wartime regimes turned clinical medicine into an instrument of military violence. [Ravensbrück · 1942–1943, Germany]: At the Ravensbrück women's concentration camp, Nazi physicians deliberately inflicted deep leg wounds on 74 Polish women prisoners. They packed the wounds with bacteria, glass, and wood splinters to test sulfonamide antibiotics.\n\n[Unit 731 · 1935–1945, Pingfang/Manchuria] Imperial Japan's Unit 731 referred to Chinese, Korean, and Russian captives as 'logs' (maruta), subjecting them to live vivisections, frostbite experiments, and biological weapons testing. While Nazi doctors stood trial at Nuremberg (1946–1947), Unit 731's leaders received U.S. prosecutorial immunity in exchange for biological warfare data.",
     "iktidar_faili_ve_mekanizma": "Totalitarian wartime camp systems followed by early Cold War international impunity traded for scientific data.",
     "silinen_isimler": [
       "Jadwiga Dzido",
@@ -3241,7 +3241,7 @@
       },
       {
         "tur": "Professional Association Report",
-        "referans": "Turkish Medical Association (TTB), Dilovası Report (2011)",
+        "referans": "Turkish Medical Association (TTB), Dilovası Report (2011, ISBN 978-605-5867-53-9)",
         "kanit_notu": "Documents the public-health effects of industrialization, migration and urbanization in Dilovası and the call to declare it a pilot zone.",
         "url": "https://static.bianet.org/files/doc_files/000/000/352/original/ttb_dilovas%C4%B1_raporu.pdf",
         "url_etiketi": "Full text (bianet archive copy)"

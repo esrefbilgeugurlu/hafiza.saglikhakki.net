@@ -191,7 +191,7 @@
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "low",
     "kaynak_sayisi": 3,
-    "ozet": "Colonial medicine repeatedly subjected African communities to aggressive or experimental mass drug campaigns without consent protections. [Atoxyl · 1906–1907]: During Robert Koch's East African expeditions (including the Sese Islands of Lake Victoria in British-administered Uganda), high-dose Atoxyl regimens against sleeping sickness were followed by widespread optic nerve damage and blindness.\n\n[Lomidine · 1948–1954] Across French Equatorial Africa and French-administered Cameroon, compulsory mobile 'lomidinization' sweeps administered millions of prophylactic injections. In November 1954 at Gribi (Yokadouma, Cameroon), ~300 injections led to ~30–32 gas-gangrene deaths.",
+    "ozet": "Colonial medicine repeatedly subjected African communities to aggressive or experimental mass drug campaigns without consent protections. [Atoxyl · 1906–1907]: Robert Koch's East African expeditions (including the Sese Islands of Lake Victoria in British-administered Uganda) administered high-dose Atoxyl regimens against sleeping sickness. These regimens were followed by widespread optic nerve damage and blindness.\n\n[Lomidine · 1948–1954] Across French Equatorial Africa and French-administered Cameroon, compulsory mobile 'lomidinization' sweeps administered millions of prophylactic injections. In November 1954 at Gribi (Yokadouma, Cameroon), ~300 injections led to ~30–32 gas-gangrene deaths.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906"
   },
   {
@@ -360,7 +360,7 @@
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "sensitivity": "medium",
     "kaynak_sayisi": 3,
-    "ozet": "During World War II, wartime regimes turned clinical medicine into an instrument of military violence. [Ravensbrück · 1942–1943, Germany]: At the Ravensbrück women's concentration camp, Nazi physicians deliberately inflicted deep leg wounds packed with bacteria, glass, and wood splinters on 74 Polish women prisoners to test sulfonamide antibiotics.\n\n[Unit 731 · 1935–1945, Pingfang/Manchuria] Imperial Japan's Unit 731 referred to Chinese, Korean, and Russian captives as 'logs' (maruta), subjecting them to live vivisections, frostbite experiments, and biological weapons testing. While Nazi doctors stood trial at Nuremberg (1946–1947), Unit 731's leaders received U.S. prosecutorial immunity in exchange for biological warfare data.",
+    "ozet": "During World War II, wartime regimes turned clinical medicine into an instrument of military violence. [Ravensbrück · 1942–1943, Germany]: At the Ravensbrück women's concentration camp, Nazi physicians deliberately inflicted deep leg wounds on 74 Polish women prisoners. They packed the wounds with bacteria, glass, and wood splinters to test sulfonamide antibiotics.\n\n[Unit 731 · 1935–1945, Pingfang/Manchuria] Imperial Japan's Unit 731 referred to Chinese, Korean, and Russian captives as 'logs' (maruta), subjecting them to live vivisections, frostbite experiments, and biological weapons testing. While Nazi doctors stood trial at Nuremberg (1946–1947), Unit 731's leaders received U.S. prosecutorial immunity in exchange for biological warfare data.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/ravensbruck-ve-birim-731"
   },
   {
