@@ -164,7 +164,7 @@ export function MethodologyView({
             : [
                 {
                   code: "C1 · Medicine as actor",
-                  body: "Medical practice, medical research, a health institution, a public-health authority or the production of medical knowledge is an active agent at the centre of the event (carrying it out, deciding, documenting or resisting). Accidents, disasters and wartime events in which medicine only intervenes afterwards do not meet this condition on their own.",
+                  body: "Medical practice, medical research, a health institution, a public-health authority or the production of medical knowledge is an active agent at the center of the event (carrying it out, deciding, documenting or resisting). Accidents, disasters and wartime events in which medicine only intervenes afterwards do not meet this condition on their own.",
                 },
                 {
                   code: "C2 · Body, consent and power",
