@@ -51,8 +51,8 @@
     "toptasi-bimarhanesi-1873": {
       "src": "/archive-media/atik-valide-toptasi.jpg",
       "year": {
-        "tr": "21. yy (Külliyenin Görünümü)",
-        "en": "21st c. (Historic Complex)"
+        "tr": "21. yy",
+        "en": "21st c."
       },
       "source": {
         "tr": "Üsküdar Atik Valide Külliyesi · Fotoğraf: Hugh Laurence / Wikimedia Commons",
@@ -131,8 +131,8 @@
     "insan-radyasyon-deneyleri-achre-1945": {
       "src": "/archive-media/fernald-state-school.jpg",
       "year": {
-        "tr": "21. yy (Yerleşke Görünümü)",
-        "en": "21st c. (Campus View)"
+        "tr": "21. yy",
+        "en": "21st c."
       },
       "source": {
         "tr": "Güncel Fotoğraf · Walter E. Fernald Yerleşkesi / Wikimedia Commons",
@@ -147,8 +147,8 @@
     "henrietta-lacks-hela-1951": {
       "src": "/archive-media/hela-cells-fluorescence.jpg",
       "year": {
-        "tr": "21. yy (Floresan Mikrografi)",
-        "en": "21st c. (Fluorescence Micrograph)"
+        "tr": "21. yy",
+        "en": "21st c."
       },
       "source": {
         "tr": "Mikrografi: 8x57is / Wikimedia Commons",
@@ -307,8 +307,8 @@
     "somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906": {
       "src": "/archive-media/trypanosoma-brucei-sem.jpg",
       "year": {
-        "tr": "21. yy (Elektron Mikrografi)",
-        "en": "21st c. (Electron Micrograph)"
+        "tr": "21. yy",
+        "en": "21st c."
       },
       "source": {
         "tr": "Sue Vaughan / Wellcome Collection (t5y24wrt)",
@@ -451,8 +451,8 @@
     "silikozis-ve-kot-taslama-iscileri-2005": {
       "src": "/archive-media/silicosis-ilo-radiograph.jpg",
       "year": {
-        "tr": "ILO Standardı",
-        "en": "ILO Standard"
+        "tr": "Tarihsiz",
+        "en": "Undated"
       },
       "source": {
         "tr": "ILO International Classification of Radiographs / Wikimedia Commons",
@@ -723,8 +723,8 @@
     "asbest-mezotelyoma-ve-dilovasi-1978": {
       "src": "/archive-media/tremolite-asbestos-epa.jpg",
       "year": {
-        "tr": "Tarihsiz (EPA Referans Örneği)",
-        "en": "Undated (EPA Reference Sample)"
+        "tr": "Tarihsiz",
+        "en": "Undated"
       },
       "source": {
         "tr": "U.S. EPA / Wikimedia Commons (File:Tremolite Asbestos 250.jpg · Kamu Malı)",
@@ -1077,8 +1077,8 @@
     "henry-k-beecher": {
       "src": "/archive-media/mgh-ether-dome.jpg",
       "year": {
-        "tr": "21. yy (Ether Dome)",
-        "en": "21st c. (Ether Dome)"
+        "tr": "21. yy",
+        "en": "21st c."
       },
       "source": {
         "tr": "Kenneth C. Zirkel / Wikimedia Commons",
@@ -1125,8 +1125,8 @@
     "henrietta-lacks": {
       "src": "/archive-media/hela-cells-fluorescence.jpg",
       "year": {
-        "tr": "21. yy (Mikrografi)",
-        "en": "21st c. (Micrograph)"
+        "tr": "21. yy",
+        "en": "21st c."
       },
       "source": {
         "tr": "Mikrografi: 8x57is / Wikimedia Commons",
@@ -1157,8 +1157,8 @@
     "kot-iscileri-ve-hekim-dayanismasi": {
       "src": "/archive-media/silicosis-ilo-radiograph.jpg",
       "year": {
-        "tr": "ILO Radyografi Standardı",
-        "en": "ILO Radiograph Standard"
+        "tr": "Tarihsiz",
+        "en": "Undated"
       },
       "source": {
         "tr": "ILO Radyografi Sınıflaması / Wikimedia Commons",
@@ -1205,8 +1205,8 @@
     "prof-dr-izzettin-baris": {
       "src": "/archive-media/tremolite-asbestos-epa.jpg",
       "year": {
-        "tr": "EPA Referans Görseli",
-        "en": "EPA Reference Image"
+        "tr": "Tarihsiz",
+        "en": "Undated"
       },
       "source": {
         "tr": "U.S. EPA / Wikimedia Commons (Kamu Malı)",
@@ -1335,8 +1335,8 @@
     "turkiye-kot-kumlama-yasagi-2009": {
       "src": "/archive-media/silicosis-ilo-radiograph.jpg",
       "year": {
-        "tr": "27 Mart 2009 (ILO Standart Radyografisi)",
-        "en": "March 27, 2009 (ILO Standard Radiograph)"
+        "tr": "Tarihsiz",
+        "en": "Undated"
       },
       "source": {
         "tr": "ILO Silicosis Standard / Wikimedia Commons",

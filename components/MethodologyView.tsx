@@ -732,7 +732,7 @@ export function MethodologyView({
                     : "Show less"
                   : locale === "tr"
                     ? `Tüm sürüm geçmişini göster (${hiddenReleaseCount} sürüm daha)`
-                    : `Show full version history (${hiddenReleaseCount} more releases)`}
+                    : `Show full version history (${hiddenReleaseCount} more ${hiddenReleaseCount === 1 ? "release" : "releases"})`}
               </span>
               {showAllReleases ? (
                 <ChevronUp className="h-3.5 w-3.5" aria-hidden="true" />

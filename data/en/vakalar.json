@@ -3243,8 +3243,8 @@
         "tur": "Professional Association Report",
         "referans": "Turkish Medical Association (TTB), Dilovası Report (2011)",
         "kanit_notu": "Documents the public-health effects of industrialization, migration and urbanization in Dilovası and the call to declare it a pilot zone.",
-        "url": "https://www.ttb.org.tr/",
-        "url_etiketi": "Search TTB Site"
+        "url": "https://static.bianet.org/files/doc_files/000/000/352/original/ttb_dilovas%C4%B1_raporu.pdf",
+        "url_etiketi": "Full text (bianet archive copy)"
       },
       {
         "tur": "Press Record / Testimony",
@@ -3347,7 +3347,7 @@
     "arastirma_notu_adsizlik": "This dossier examines a landmark appellate ruling rather than an individual patient record; in clinical practice, minors seeking confidential care are protected through anonymization.",
     "direnis_ve_karsi_bellek": "The judgment centered on clinicians' duty to act in good faith to protect young people's physical and mental health. Lord Scarman articulated the general capacity test (Gillick competence), while Lord Fraser outlined five clinical criteria specifically for confidential contraceptive advice and treatment (Fraser guidelines): understanding the advice, inability to persuade the young person to inform parents, likelihood of sexual activity continuing, risk of harm without care, and the minor's best interests.",
     "bugunku_izi": "Gillick competence is widely cited across common law jurisdictions in debates over vaccination, mental health support, and adolescent self-consent in low-risk research. Contemporary bioethics scholarship cautions against treating competence as an all-or-nothing gatekeeper, urging clinicians to engage adolescents in shared decision-making across developmental stages even when full legal authority is not yet established.",
-    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "belirsizlik_ve_sinir": "Gillick is a domestic ruling in England and Wales rather than a binding international treaty; statutory age thresholds and confidentiality rules for minors vary substantially across jurisdictions. Bioethical literature also notes frequent conflation between the general capacity standard (Gillick competence) and the five contraception-specific criteria (Fraser guidelines). Because assessments rely on individual clinical judgment, debates persist over consistency, subjectivity, and balancing autonomy with safeguarding.",
     "kaynaklar": [
       {
@@ -4077,7 +4077,7 @@
       "Frontline healthcare workers and civilians in low-income countries who faced prolonged delays in pandemic vaccine access"
     ],
     "direnis_ve_karsi_bellek": "Multi-stakeholder public-private-civil initiatives such as the Drugs for Neglected Diseases initiative (DNDi) and the UN-backed Medicines Patent Pool (MPP), expanding non-profit R&D and voluntary licensing.",
-    "bugunku_izi": "Designing a sustainable global health architecture that funds breakthrough innovation while embedding regional manufacturing, technology transfer, and tiered pricing for equitable access. This structural tension resurfaced globally during the COVID-19 pandemic: the WTO 12th Ministerial Conference (MC12) TRIPS decision of June 17, 2022 applied strictly to vaccines and did not mandate automatic transfer of manufacturing know-how. Subsequently, the WHO Pandemic Agreement adopted on May 20, 2025 at WHA78 (Resolution WHA78.1) awaits completion of its Pathogen Access and Benefit-Sharing (PABS) Annex by the Intergovernmental Working Group (IGWG) and 60 national ratifications before entering into force.",
+    "bugunku_izi": "Designing a sustainable global health architecture that funds breakthrough innovation while embedding regional manufacturing, technology transfer, and tiered pricing for equitable access. This structural tension resurfaced globally during the COVID-19 pandemic: the WTO 12th Ministerial Conference (MC12) TRIPS decision of June 17, 2022 applied strictly to vaccines and did not mandate automatic transfer of manufacturing know-how. Subsequently, the WHO Pandemic Agreement adopted on May 20, 2025 at WHA78 (Resolution WHA78.1) awaits completion of its Pathogen Access and Benefit-Sharing (PABS) Annex by the Intergovernmental Working Group (IGWG) and 60 national ratifications before entering into force. In May 2026, WHA79 extended the IGWG's mandate so that the annex can be submitted to WHA80 (May 2027) or to an earlier special session.",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
     "belirsizlik_ve_sinir": "The 10/90 ratio serves as a historical benchmark; although public-private partnerships and voluntary licensing have expanded funding for neglected diseases over the past two decades, structural R&D disparities remain significant.",
     "kaynaklar": [

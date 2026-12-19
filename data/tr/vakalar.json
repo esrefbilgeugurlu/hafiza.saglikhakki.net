@@ -3243,8 +3243,8 @@
         "tur": "Meslek Örgütü Raporu",
         "referans": "Türk Tabipleri Birliği (TTB), Dilovası Raporu (2011)",
         "kanit_notu": "Dilovası'nda sanayileşme, göç ve kentleşmenin halk sağlığı etkilerini ve bölgenin pilot bölge ilan edilmesi önerisini belgeler.",
-        "url": "https://www.ttb.org.tr/",
-        "url_etiketi": "TTB Sitesinde Ara"
+        "url": "https://static.bianet.org/files/doc_files/000/000/352/original/ttb_dilovas%C4%B1_raporu.pdf",
+        "url_etiketi": "Rapor tam metni (bianet arşiv kopyası)"
       },
       {
         "tur": "Basın Kaydı / Tanıklık",
@@ -3347,7 +3347,7 @@
     "arastirma_notu_adsizlik": "Bu dosya belirli bir hastanın kişisel deneyimini değil, genel bir yüksek mahkeme içtihadını inceler; klinik uygulamada ebeveyne başvurma riski nedeniyle gizlilik talep eden ergenler mahremiyet gereği kayıtlarda adsız kalır.",
     "direnis_ve_karsi_bellek": "Hekimlerin iyi niyetle ve mesleki özenle hareket ederek gençlerin fiziksel ve ruhsal sağlığını koruma sorumluluğu, kararın merkezinde yer aldı. Lord Scarman genel kapasite ölçütünü (Gillick yeterliliği) tanımlarken, Lord Fraser doğum kontrol danışmanlığı ve tedavisi için beş aşamalı klinik değerlendirme çerçevesini (Fraser ölçütleri) oluşturdu: öneriyi anlama, ebeveyni bilgilendirmeye ikna edilememe, cinsel aktivitenin sürme olasılığı, danışmanlık verilmemesi hâlinde sağlık riski ve çocuğun üstün yararı.",
     "bugunku_izi": "Gillick yeterliliği bugün yalnızca Birleşik Krallık'ta değil, pek çok ortak hukuk ülkesinde aşılama, ruh sağlığı ve düşük riskli araştırmalara katılım tartışmalarında başvuru noktasıdır. Güncel biyoetik literatürü ise bu ölçütün \"ya hep ya hiç\" eşiği yaratma riskine dikkat çekerek, tam yasal özerklik eşiğini karşılamayan ergenlerin de gelişim düzeylerine uygun ortak karar alma süreçlerine dahil edilmesi gerektiğini vurgular.",
-    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
     "belirsizlik_ve_sinir": "Gillick kararı doğrudan Birleşik Krallık (İngiltere ve Galler) iç hukukuna aittir; evrensel bir uluslararası sözleşme değildir ve farklı ülkelerde küçüklerin onam yaşı ile gizlilik sınırları ulusal mevzuata göre değişir. Ayrıca literatürde genel kapasite testi (Gillick yeterliliği) ile yalnızca cinsel sağlık danışmanlığına özgü beş ölçüt (Fraser ölçütleri) zaman zaman birbiriyle karıştırılmaktadır. Güncel değerlendirmeler, klinik uygulamanın bireysel hekim yargısına dayanması nedeniyle standartlaştırma ve savunmasızlık dengesi konusunda tartışmaların sürdüğünü gösterir.",
     "kaynaklar": [
       {
@@ -4077,7 +4077,7 @@
       "Pandemi döneminde temel aşılara geç erişen düşük gelirli ülke sağlık çalışanları ve sivilleri"
     ],
     "direnis_ve_karsi_bellek": "Kamu, akademi, sivil toplum ve endüstri iş birliğiyle kurulan İhmal Edilmiş Hastalıklar İçin İlaç Girişimi (DNDi) ve Birleşmiş Milletler destekli İlaç Patent Havuzu (Medicines Patent Pool) gibi gönüllü lisanslama ve kâr amacı gütmeyen Ar-Ge modellerinin yeni tedavileri erişilebilir kılması.",
-    "bugunku_izi": "Bilimsel inovasyonu sürdürülebilir kılarken, acil salgınlarda bölgesel üretim, teknoloji transferi ve kademeli fiyatlandırma mekanizmalarını kalıcı hale getiren küresel sağlık mimarisi arayışı. Bu yapısal gerilim COVID-19 pandemisinde de küresel ölçekte görünür oldu: Dünya Ticaret Örgütünün (DTÖ) 17 Haziran 2022 tarihli 12. Bakanlar Konferansı (MC12) TRIPS kararı yalnızca aşılarla sınırlı kaldı ve teknik üretim bilgisinin (know-how) otomatik transferini sağlamadı. Ardından 20 Mayıs 2025'te 78. Dünya Sağlık Asamblesi'nde (WHA78.1) kabul edilen DSÖ Pandemi Anlaşması, Patojen Erişimi ve Fayda Paylaşımı (PABS) ekinin Hükûmetlerarası Çalışma Grubu tarafından tamamlanmasını ve 60 ülkenin onayını beklemektedir.",
+    "bugunku_izi": "Bilimsel inovasyonu sürdürülebilir kılarken, acil salgınlarda bölgesel üretim, teknoloji transferi ve kademeli fiyatlandırma mekanizmalarını kalıcı hale getiren küresel sağlık mimarisi arayışı. Bu yapısal gerilim COVID-19 pandemisinde de küresel ölçekte görünür oldu: Dünya Ticaret Örgütünün (DTÖ) 17 Haziran 2022 tarihli 12. Bakanlar Konferansı (MC12) TRIPS kararı yalnızca aşılarla sınırlı kaldı ve teknik üretim bilgisinin (know-how) otomatik transferini sağlamadı. Ardından 20 Mayıs 2025'te 78. Dünya Sağlık Asamblesi'nde (WHA78.1) kabul edilen DSÖ Pandemi Anlaşması, Patojen Erişimi ve Fayda Paylaşımı (PABS) ekinin Hükûmetlerarası Çalışma Grubu tarafından tamamlanmasını ve 60 ülkenin onayını beklemektedir. Mayıs 2026'daki WHA79, Hükûmetlerarası Çalışma Grubu'nun görevini uzatarak ekin WHA80'e (Mayıs 2027) ya da daha önce toplanacak özel bir oturuma sunulmasını kararlaştırdı.",
     "kanit_seviyesi": "Hakemli Güncel Bilimsel Makale",
     "belirsizlik_ve_sinir": "10/90 açığı tarihsel bir başlangıç ölçütüdür; son yirmi yılda kamu-özel ortaklıkları, gönüllü lisanslama ve kâr amacı gütmeyen girişimlerle ihmal edilmiş hastalıklara ayrılan fonlar artmış olsa da küresel hastalık yükü ile yatırım arasındaki yapısal dengesizlik sürmektedir.",
     "kaynaklar": [
