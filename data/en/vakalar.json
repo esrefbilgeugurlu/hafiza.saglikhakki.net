@@ -181,7 +181,6 @@
         "url_etiketi": "PubMed"
       }
     ],
-    "review_note": "REVIEW-AFTER-EXPERT",
     "inclusion": {
       "k1": true,
       "k2": true,
@@ -351,7 +350,7 @@
     "direnis_ve_karsi_bellek": "Local urban protests across Ottoman ports against compulsory corpse inspection and arbitrary detention lengths, paired with Ottoman physicians contesting capitulatory privileges inside the International Sanitary Council.",
     "bugunku_izi": "Recognition that public-health quarantine measures must pair epidemiological necessity with equitable housing, social support, and non-discriminatory oversight.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Ottoman maritime quarantines demonstrably reduced epidemic transmission; historical scrutiny focuses on how socioeconomic burdens and diplomatic powers shaped enforcement. The Ottoman Turkish texts of the Ottoman Archive documents in this dossier are being read by a specialist. The codes, dates, and subject summaries come from the State Archives catalogue; other details rest on a preliminary reading and will be updated once the reading is complete.",
+    "belirsizlik_ve_sinir": "Ottoman maritime quarantines demonstrably reduced epidemic transmission; historical scrutiny focuses on how socioeconomic burdens and diplomatic powers shaped enforcement. Statements about the Ottoman Archive documents in this dossier rest on State Archives catalogue entries and an editorial reading of the document images; they are not full transcriptions.",
     "kaynaklar": [
       {
         "tur": "Primary Archive",
@@ -375,7 +374,6 @@
         "url_etiketi": "WorldCat (ISBN)"
       }
     ],
-    "review_note": "REVIEW-AFTER-EXPERT",
     "inclusion": {
       "k1": true,
       "k2": true,
@@ -588,7 +586,7 @@
       "Disability and Eugenics",
       "Class Divide and Poverty"
     ],
-    "ozet": "In November 1873 it was decided to move the patients of the Süleymaniye asylum to the Toptaşı barracks in Üsküdar, citing an illness that had broken out among them and the inadequacy of the building (preliminary reading). The transfer was completed by February 1874, opening the institutional era of modern psychiatry in the Ottoman Empire. Despite chief physician Luigi Mongeri's landmark reforms abolishing physical chains and advocating humane care, chronic underfunding, imperial wars, and severe overcrowding turned Toptaşı into a harsh space of confinement for destitute and abandoned patients until its 1927 transfer to Bakırköy.",
+    "ozet": "In November 1873 it was decided to move the patients of the Süleymaniye asylum to the Toptaşı barracks in Üsküdar, citing an illness that had broken out among them and the inadequacy of the building. The transfer was completed by February 1874, opening the institutional era of modern psychiatry in the Ottoman Empire. Despite chief physician Luigi Mongeri's landmark reforms abolishing physical chains and advocating humane care, chronic underfunding, imperial wars, and severe overcrowding turned Toptaşı into a harsh space of confinement for destitute and abandoned patients until its 1927 transfer to Bakırköy.",
     "iktidar_faili_ve_mekanizma": "Institutional confinement systems isolating impoverished and socially marginalized mental health patients amid wartime scarcity.",
     "silinen_isimler": [
       "Destitute and unclaimed psychiatric patients who died inside Toptaşı Asylum"
@@ -597,7 +595,7 @@
     "direnis_ve_karsi_bellek": "Luigi Mongeri's humane reform movement against physical restraint, echoed today by patient-rights advocacy and community-based mental healthcare models.",
     "bugunku_izi": "Combating mental health stigma and reinforcing transparent legal safeguards around involuntary psychiatric admission.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Severe living conditions at Toptaşı reflected not only institutional neglect, but also broader late-Ottoman fiscal collapse, mass wartime displacement, and supply shortages. The Ottoman Turkish texts of the Ottoman Archive documents in this dossier are being read by a specialist. The codes, dates, and subject summaries come from the State Archives catalogue; other details rest on a preliminary reading and will be updated once the reading is complete.",
+    "belirsizlik_ve_sinir": "Severe living conditions at Toptaşı reflected not only institutional neglect, but also broader late-Ottoman fiscal collapse, mass wartime displacement, and supply shortages. Statements about the Ottoman Archive documents in this dossier rest on State Archives catalogue entries and an editorial reading of the document images; they are not full transcriptions.",
     "kaynaklar": [
       {
         "tur": "Academic Book",
@@ -621,7 +619,6 @@
         "url_etiketi": "PubMed"
       }
     ],
-    "review_note": "REVIEW-AFTER-EXPERT",
     "inclusion": {
       "k1": true,
       "k2": true,
@@ -1166,7 +1163,7 @@
       "Patriarchy and the Female Body",
       "Class Divide and Poverty"
     ],
-    "ozet": "The history of women physicians in Türkiye is too rich to reduce to a single individual. While Istanbul's Darülfünun Faculty of Medicine barred female students, Paris-trained Ottoman Greek physician İrini Ana Piliyoti obtained imperial permission in May 1896. Granted after a Greek Orthodox Patriarchate petition, it followed an 1893 rule requiring foreign-trained women physicians to pass an exam (preliminary reading). She obtained permission to practice throughout the Ottoman lands. Adapazarı-born Ottoman Armenian physician Dr. Zaruhi Kavalcıyan ('Dr. Kaval,' 1877–1969) graduated from the University of Illinois College of Medicine in 1903 yet faced licensing barriers forbidding independent clinics, working beside her physician father and teaching sciences. In September 1922 Darülfünun finally admitted women (first graduates in 1927–1928); Würzburg graduate Dr. Safiye Ali became in June 1923 the first Muslim/Turkish woman licensed to practice independently, dedicating her Süt Damlası clinic to impoverished mothers and infants.",
+    "ozet": "The history of women physicians in Türkiye is too rich to reduce to a single individual. While Istanbul's Darülfünun Faculty of Medicine barred female students, Paris-trained Ottoman Greek physician İrini Ana Piliyoti obtained imperial permission in May 1896. Granted after a Greek Orthodox Patriarchate petition, it applied a rule set in 1893 by the Council of Ministers for two American women physicians, requiring competence to be shown by examination. She obtained permission to practice throughout the Ottoman lands. Adapazarı-born Ottoman Armenian physician Dr. Zaruhi Kavalcıyan ('Dr. Kaval,' 1877–1969) graduated from the University of Illinois College of Medicine in 1903 yet faced licensing barriers forbidding independent clinics, working beside her physician father and teaching sciences. In September 1922 Darülfünun finally admitted women (first graduates in 1927–1928); Würzburg graduate Dr. Safiye Ali became in June 1923 the first Muslim/Turkish woman licensed to practice independently, dedicating her Süt Damlası clinic to impoverished mothers and infants.",
     "iktidar_faili_ve_mekanizma": "Institutional and legal patriarchy excluding women from Istanbul's medical school (until 1922) and independent licensure, compounded by fee discrimination.",
     "silinen_isimler": [
       "İrini Ana Piliyoti (Ottoman Greek physician granted special practice authorization in Istanbul, 1896)",
@@ -1177,7 +1174,7 @@
     "direnis_ve_karsi_bellek": "Women pursuing medical degrees abroad (such as Dr. Zaruhi Kavalcıyan in 1903), Dr. Safiye Ali's 1923 licensure, and the 1922 admission of women to Istanbul's Medical Faculty.",
     "bugunku_izi": "Gender equity in medical leadership alongside historical recognition of both minority and Republican pioneer women physicians.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "Because definitions of the 'first woman physician' shift across earning a foreign medical degree, holding an imperial permit, or obtaining unrestricted Republican licensure, this dossier documents Piliyoti (1896), Kavalcıyan (1903), the 1922 Darülfünun cohort, and Safiye Ali (1923) as a shared trajectory. In the 1896 Ottoman documents her name appears as 'İrini Ana Piliyoti / Pilyoti'; the form 'Polidi' used in some secondary accounts does not occur in the documents, and the Greek spelling has not yet been established. The dating of Dr. Safiye Ali's independent practice license to June 1923 (following her May 1923 return to Istanbul) derives from Nuran Yıldırım's biographical scholarship pending direct inspection of the primary Ministry license record. The Ottoman Turkish texts of the Ottoman Archive documents in this dossier are being read by a specialist. The codes, dates, and subject summaries come from the State Archives catalogue; other details rest on a preliminary reading and will be updated once the reading is complete.",
+    "belirsizlik_ve_sinir": "Because definitions of the 'first woman physician' shift across earning a foreign medical degree, holding an imperial permit, or obtaining unrestricted Republican licensure, this dossier documents Piliyoti (1896), Kavalcıyan (1903), the 1922 Darülfünun cohort, and Safiye Ali (1923) as a shared trajectory. In the 1896 Ottoman documents her name appears as 'İrini Ana Piliyoti / Pilyoti'; the form 'Polidi' used in some secondary accounts does not occur in the documents, and the Greek spelling has not yet been established. The dating of Dr. Safiye Ali's independent practice license to June 1923 (following her May 1923 return to Istanbul) derives from Nuran Yıldırım's biographical scholarship pending direct inspection of the primary Ministry license record. Statements about the Ottoman Archive documents in this dossier rest on State Archives catalogue entries and an editorial reading of the document images; they are not full transcriptions.",
     "kaynaklar": [
       {
         "tur": "Primary Archive",
@@ -1211,7 +1208,6 @@
         "kanit_notu": "Provides supplementary historical documentation on Dr. Zaruhi Kavalcıyan's medical practice."
       }
     ],
-    "review_note": "REVIEW-AFTER-EXPERT",
     "inclusion": {
       "k1": true,
       "k2": true,

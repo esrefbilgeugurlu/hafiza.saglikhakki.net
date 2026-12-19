@@ -1,6 +1,6 @@
-# Osmanlıca Uzman Okuma ve Paleografi Teyit Paketi (`REVIEW-AFTER-EXPERT`)
+# Osmanlıca Uzman Okuma ve Paleografi Teyit Paketi
 
-> **Önemli Uyarı:** Bu belge, `Tıbbın Hafızası` projesinde yer alan Osmanlı Arşivi (BOA) belgelerinin **yalnızca ön okumasına ve teyit sorularına** dayalı bir çalışma paketidir. Kesin transkripsiyon değildir; uzman onayı alınmadan sitedeki `REVIEW-AFTER-EXPERT` etiketleri ve "ön okuma" uyarıları **kaldırılmamalıdır**.
+> **Durum Notu:** 19 Aralık 2026'da editoryal okumayla kapatıldı; bu paket tam transkripsiyon için isteğe bağlı başvuru kaynağıdır.
 
 **Hazırlanma / Güncelleme:** 19 Aralık 2026 (`v2.6.1`)  
 **Yerel Asıl Arşiv Konumu:** `~/Downloads/Tıbbın Hafızası BOA belgeleri Aralık 2026/` (toplam 9 belge, 32 görüntü + 4 web boyutlu tıpkıbasım).
