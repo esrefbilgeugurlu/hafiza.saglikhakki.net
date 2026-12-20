@@ -33,9 +33,9 @@
 2. **`K6 / E7` (`dr-safiye-ali-direnis-1923`):** Eylül 1922 Darülfünun Meclis-i Müderrisîn kararı ve Haziran 1923 Dr. Safiye Ali tababet icazetnamesi/ruhsatının birincil bakanlık/üniversite arşiv kodunun tespiti.
 3. **`K9` (`toptasi-bimarhanesi-1873`):** 1927 Bakırköy nakline ilişkin Cumhuriyet Arşivi (BCA) fon/kutu numarasının tespiti.
 4. **Bu turda (`v2.6.1`) dijital kayıttan kapatılan ilgili kalemler:**
-   - **`E14` (839 sayılı Kanun Md. 6):** TBMM Kanunlar Dergisi aslından (`kanuntbmmc00400839.pdf`) *"Küçük saî, mükellefiyetin azamî bir senede beş günlük mesaiyi istilzam eden iştir"* ve *"nakden veya bedenen"* hükmü birebir doğrulandı ve `#21` dosyasına işlendi.
+   - **`E14` (839 sayılı Kanun Md. 6):** TBMM Kanunlar Dergisi aslından (`kanuntbmmc00400839.pdf`) *"Küçük saî, mükellefiyetin azamî bir senede beş günlük mesaiyi istilzam eden iştir"* ve *"nakden veya bedenen"* hükmü birebir doğrulandı ve `erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926` dosyasına işlendi.
    - **`E12` (Lederer 2008):** *The Oxford Textbook of Clinical Research Ethics* (2008) içindeki *"Walter Reed and the Yellow Fever Experiments"* bölümü Crossref API üzerinden **`s. 9–17`** (`DOI: 10.1093/oso/9780195168655.003.0002`) olarak doğrulandı.
-   - **`Y2` (Bloch & Reddaway 1977):** *Russia's Political Hospitals* ISBN'si (`978-0-575-02318-5`) ve Open Library kalıcı kaydı (`https://openlibrary.org/books/OL4609220M`) doğrulanıp `#41` Sovyet psikiyatrisi dosyasına işlendi.
+   - **`Y2` (Bloch & Reddaway 1977):** *Russia's Political Hospitals* ISBN'si (`978-0-575-02318-5`) ve Open Library kalıcı kaydı (`https://openlibrary.org/books/OL4609220M`) doğrulanıp `sovyet-cezalandirici-psikiyatrisi-1960` dosyasına işlendi.
 
 ---
 

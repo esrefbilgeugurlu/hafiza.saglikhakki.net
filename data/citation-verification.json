@@ -186,10 +186,10 @@
     "ref_hash": "f60c78a071ad"
   },
   "case-osmanli-ebelik-ve-frengi-denetimi-5": {
-    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_by": "Editorial Archive Audit (v2.8.0)",
     "verified_at": "2026-12-20",
-    "method": "pubmed_doi",
-    "ref_hash": "af78b399ff16"
+    "method": "institutional",
+    "ref_hash": "8fc9f99ef53c"
   },
   "case-anarcha-betsey-lucy-1845-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
