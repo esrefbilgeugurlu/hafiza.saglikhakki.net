@@ -5,7 +5,7 @@ export interface MediaFraming {
 
 const MEDIA_FRAMING_MAP: Record<string, MediaFraming> = {
   // Contain on warm archival mat so captions, covers, bottles, and devices are never sliced
-  "/archive-media/safiye-ali-sut-damlasi.png": {
+  "/archive-media/safiye-ali-sut-damlasi.webp": {
     focalPoint: "50% 50%",
     cardFit: "contain",
   },
@@ -21,7 +21,7 @@ const MEDIA_FRAMING_MAP: Record<string, MediaFraming> = {
     focalPoint: "50% 50%",
     cardFit: "contain",
   },
-  "/archive-media/pulse-oximeter-clinical.png": {
+  "/archive-media/pulse-oximeter-clinical.webp": {
     focalPoint: "50% 50%",
     cardFit: "contain",
   },
@@ -63,18 +63,6 @@ const MEDIA_FRAMING_MAP: Record<string, MediaFraming> = {
   },
   "/archive-media/serbsky-institute-moscow.jpg": {
     focalPoint: "50% 42%",
-    cardFit: "cover",
-  },
-  "/archive-media/soma-mine-2014.jpg": {
-    focalPoint: "45% 58%",
-    cardFit: "cover",
-  },
-  "/archive-media/havasupai-supai-village-1938-nps.jpg": {
-    focalPoint: "40% 62%",
-    cardFit: "cover",
-  },
-  "/archive-media/who-covax-ghana-2021.jpg": {
-    focalPoint: "52% 45%",
     cardFit: "cover",
   },
   "/archive-media/sickle-cell-smear-micrograph.jpg": {
@@ -127,10 +115,6 @@ const MEDIA_FRAMING_MAP: Record<string, MediaFraming> = {
     focalPoint: "50% 26%",
     cardFit: "cover",
   },
-  "/archive-media/rosemary-kennedy-portrait.png": {
-    focalPoint: "50% 25%",
-    cardFit: "cover",
-  },
   "/archive-media/hammurabi-louvre.jpg": {
     focalPoint: "50% 30%",
     cardFit: "cover",
@@ -167,10 +151,6 @@ const MEDIA_FRAMING_MAP: Record<string, MediaFraming> = {
     focalPoint: "50% 38%",
     cardFit: "cover",
   },
-  "/archive-media/dalkon-shield-1971.jpg": {
-    focalPoint: "48% 52%",
-    cardFit: "cover",
-  },
   "/archive-media/atik-valide-toptasi.jpg": {
     focalPoint: "50% 48%",
     cardFit: "cover",
@@ -187,7 +167,7 @@ const MEDIA_FRAMING_MAP: Record<string, MediaFraming> = {
     focalPoint: "50% 48%",
     cardFit: "cover",
   },
-  "/archive-media/amos-residential-school-canada.png": {
+  "/archive-media/amos-residential-school-canada.webp": {
     focalPoint: "50% 45%",
     cardFit: "cover",
   },
@@ -238,6 +218,58 @@ const MEDIA_FRAMING_MAP: Record<string, MediaFraming> = {
   "/archive-media/pittsburgh-cathedral-of-learning-2020.jpg": {
     focalPoint: "50% 50%",
     cardFit: "contain",
+  },
+  "/archive-media/aleksandr-bogdanov-1904.jpg": {
+    focalPoint: "50% 20%",
+    cardFit: "contain",
+  },
+  "/archive-media/alice-stewart-wellcome-1990.jpg": {
+    focalPoint: "50% 20%",
+    cardFit: "contain",
+  },
+  "/archive-media/walter-reed-nmhm.jpg": {
+    focalPoint: "50% 20%",
+    cardFit: "contain",
+  },
+  "/archive-media/werner-forssmann-wellcome.jpg": {
+    focalPoint: "50% 20%",
+    cardFit: "contain",
+  },
+  "/archive-media/clara-maass.webp": {
+    focalPoint: "50% 20%",
+    cardFit: "contain",
+  },
+  "/archive-media/medieval-female-healer-wellcome.jpg": {
+    focalPoint: "50% 30%",
+    cardFit: "contain",
+  },
+  "/archive-media/li-wenliang-kinama-belgesi-2020.jpg": {
+    focalPoint: "50% 50%",
+    cardFit: "contain",
+  },
+  "/archive-media/facsimiles/belmont-report-1979-fr23192.jpg": {
+    focalPoint: "50% 50%",
+    cardFit: "contain",
+  },
+  "/archive-media/facsimiles/kanun-224-rg-10705.jpg": {
+    focalPoint: "50% 50%",
+    cardFit: "contain",
+  },
+  "/archive-media/facsimiles/prusya-yonergesi-1900-p188-189.jpg": {
+    focalPoint: "50% 50%",
+    cardFit: "contain",
+  },
+  "/archive-media/facsimiles/reich-richtlinien-1931-zaf-p300.jpg": {
+    focalPoint: "50% 50%",
+    cardFit: "contain",
+  },
+  "/archive-media/joseph-goldberger-1914.jpg": {
+    focalPoint: "50% 22%",
+    cardFit: "cover",
+  },
+  "/archive-media/jenner-wellcome-1796.jpg": {
+    focalPoint: "50% 28%",
+    cardFit: "cover",
   },
 };
 
