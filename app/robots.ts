@@ -6,6 +6,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
+        disallow: ["/tr/danisma", "/en/danisma"],
       },
     ],
     sitemap: "https://hafiza.saglikhakki.net/sitemap.xml",
