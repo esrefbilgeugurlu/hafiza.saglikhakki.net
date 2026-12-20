@@ -156,6 +156,13 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "20 Aralık 2026",
+      "surum": "v2.12.1",
+      "baslik": "Tam Arşiv Denetimi Düzeltmeleri",
+      "aciklama": "Değişmez kurallara göre yapılan tam arşiv denetiminin doğrulanan bulguları uygulandı. Gölge Arşiv'deki Isabel Zendal Gómez, Çiçek Aşısının Bedenleri dosyasının metnine ve kaynaklarına bağlandı (Galiçya arşiv belgelerine dayanan yayın eklendi); Balmis çocuklarının kökeni kaynağa göre düzeltildi. HIV/AIDS dosyasında Doha Bildirgesi kaynağının 'Mahkeme Kararı' etiketi düzeltildi ve 2001 Pretoria davasının geri çekilmesi için ayrı bir kaynak eklendi. Aşı Hafızası (Telkihhâne) ve Heybeliada Sanatoryumu dosyalarının özetleri dosyanın ortak mekanizmasına göre daraltıldı; Nusret Fişek dosyasına modelin ülke çapında eşit uygulanamadığı eklendi. Çok olaylı dört dosyaya ortak mekanizma kaydı eklendi. 'Aydınlatılmış onam' terimi, kişi-önce dil, İngilizce tarih biçimi, TR–EN eşitliği, dönem makalesi ve BOA katalog etiketleri ile görsel yıl alanları düzeltildi; bu kuralların dördü artık otomatik denetleniyor. Toplam: 421 vaka kaynağı + 49 etik eşik = 470 kayıt.",
+      "bagli_vaka_id": "cicek-asisinin-bedenleri-1721"
+    },
+    {
+      "tarih": "20 Aralık 2026",
       "surum": "v2.12.0",
       "baslik": "İlaç Sanayisi ve Kamp Deneyleri; Talidomidin Üreticisi",
       "aciklama": "'Ravensbrück Kadın Kampı ve Birim 731' dosyasına ilaç sanayisinin kamp deneylerindeki payını anlatan karşılaştırma paragrafı eklendi: IG Farben/Bayer adına Dachau, Auschwitz ve Gusen'de mahkûmlar üzerinde yürütülen sülfonamid denemeleri, deneyleri yürüten SS hekiminin cezalandırılması ve 1948 Nürnberg IG Farben davasında ilaç tedarikiyle suçlanan yöneticilerin bu suçlamadan mahkûm edilmemesi. Fabrikalarda zorla çalıştırmanın ayrı bir suç tarihi olduğu ve dosyanın yalnız tıbbi deney boyutunu ele aldığı belirtildi. Talidomid dosyasına üretici Grünenthal'in araştırma başkanı Heinrich Mückter'in savaş dönemi geçmişi (2026 tarihli hakemli çalışmaya dayanarak), 1968–1970 Contergan ceza davasının hükümsüz düşürülmesi, 1970 uzlaşması, 1972'de kurulan vakıf ve şirketin 2012'deki ilk özrü eklendi; talidomidin Nazi döneminde geliştirildiği iddialarının kaynakla desteklenmediği not edildi. Dosyanın hassasiyet düzeyi Orta'ya yükseltildi. Toplam: 419 vaka kaynağı + 49 etik eşik = 468 kayıt.",

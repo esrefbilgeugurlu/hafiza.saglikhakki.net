@@ -131,6 +131,12 @@
     "method": "pubmed_doi",
     "ref_hash": "4e8447e84ee2"
   },
+  "case-cicek-asisinin-bedenleri-1721-7": {
+    "verified_by": "Editorial Archive Audit (v2.12.1)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "7423609b091a"
+  },
   "case-ingiltere-anatomi-yasasi-1832-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
@@ -198,10 +204,10 @@
     "ref_hash": "7f79f0e8cc9b"
   },
   "case-osmanli-karantina-ve-tahaffuzhaneler-1838-0": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
-    "verified_at": "2026-12-18",
+    "verified_by": "Editorial Archive Audit (v2.12.1)",
+    "verified_at": "2026-12-20",
     "method": "primary_archive",
-    "ref_hash": "4a9c758e302c"
+    "ref_hash": "50ed02f68e88"
   },
   "case-osmanli-karantina-ve-tahaffuzhaneler-1838-1": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -396,10 +402,10 @@
     "ref_hash": "45f9b5b35e2f"
   },
   "case-toptasi-bimarhanesi-1873-1": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
-    "verified_at": "2026-12-18",
+    "verified_by": "Editorial Archive Audit (v2.12.1)",
+    "verified_at": "2026-12-20",
     "method": "primary_archive",
-    "ref_hash": "4f98b1296484"
+    "ref_hash": "0dd91d22f2d6"
   },
   "case-toptasi-bimarhanesi-1873-2": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -672,10 +678,10 @@
     "ref_hash": "4ca67f53a65f"
   },
   "case-dr-safiye-ali-direnis-1923-0": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
-    "verified_at": "2026-12-18",
+    "verified_by": "Editorial Archive Audit (v2.12.1)",
+    "verified_at": "2026-12-20",
     "method": "primary_archive",
-    "ref_hash": "50f774c5bea8"
+    "ref_hash": "938da58d5901"
   },
   "case-dr-safiye-ali-direnis-1923-1": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -1968,14 +1974,20 @@
     "ref_hash": "ee8d0f02f6b3"
   },
   "case-hiv-aids-act-up-ve-hasta-devrimi-1987-1": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
-    "verified_at": "2026-12-18",
+    "verified_by": "Editorial Archive Audit (v2.12.1)",
+    "verified_at": "2026-12-20",
     "method": "primary_archive",
-    "ref_hash": "3e42eb5efed8"
+    "ref_hash": "6c609e3ba986"
   },
   "case-hiv-aids-act-up-ve-hasta-devrimi-1987-2": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
-    "verified_at": "2026-12-18",
+    "verified_by": "Editorial Archive Audit (v2.12.1)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "54ca6a24b0b3"
+  },
+  "case-hiv-aids-act-up-ve-hasta-devrimi-1987-3": {
+    "verified_by": "Editorial Archive Audit (v2.12.1)",
+    "verified_at": "2026-12-20",
     "method": "pubmed_doi",
     "ref_hash": "b464dd29829a"
   },

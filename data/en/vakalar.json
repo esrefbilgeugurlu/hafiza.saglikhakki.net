@@ -217,8 +217,8 @@
       "Class Divide and Poverty",
       "Racism and Colonialism"
     ],
-    "ozet": "When the smallpox inoculation method observed in Istanbul reached England in 1721, its safety was still unknown. On August 9, 1721, six condemned Newgate prisoners were inoculated under royal license for a promised pardon. In 1722 the trial was repeated on orphans and charity children before royal children were inoculated. In Boston, the method drew on what Onesimus, an enslaved West African man, had described; enslaved people were among the first inoculated. In 1796 Edward Jenner tested cowpox vaccination on James Phipps, his gardener's eight-year-old son. In 1803 the Balmis Expedition sailed from Spain, using 22 orphan boys aged 3 to 10 from A Coruña as an arm-to-arm chain to carry the vaccine alive to the Americas.",
-    "iktidar_faili_ve_mekanizma": "Before applying the method to their own children, the royal family and the Royal Society circle had it tested on bodies with no bargaining power because of death sentences or destitution. For the prisoners, 'volunteering' was a choice between pardon and execution; no record exists of consent from the children or the enslaved people. In Boston, although the knowledge came from Onesimus, the method became associated with Cotton Mather and the physician Zabdiel Boylston. In the Balmis Expedition, too, keeping the vaccine alive depended on the bodies of orphaned children too young to consent; the expedition was a state campaign launched and directed by the Spanish crown.",
+    "ozet": "When the smallpox inoculation method observed in Istanbul reached England in 1721, its safety was still unknown. On August 9, 1721, six condemned Newgate prisoners were inoculated under royal license for a promised pardon. In 1722 the trial was repeated on orphans and charity children before royal children were inoculated. In Boston, the method drew on what Onesimus, an enslaved West African man, had described; enslaved people were among the first inoculated. In 1796 Edward Jenner tested cowpox vaccination on James Phipps, his gardener's eight-year-old son. In 1803 the Balmis Expedition sailed from A Coruña, using 22 orphan boys, among them children from the A Coruña foundling home, as an arm-to-arm chain to carry the vaccine alive to the Americas.",
+    "iktidar_faili_ve_mekanizma": "Before applying the method to their own children, the royal family and the Royal Society circle had it tested on bodies with no bargaining power because of death sentences or destitution. For the prisoners, 'volunteering' was a choice between pardon and execution; no record exists of consent from the children or the enslaved people. In Boston, although the knowledge came from Onesimus, the method became associated with Cotton Mather and the physician Zabdiel Boylston. In the Balmis Expedition, too, keeping the vaccine alive depended on the bodies of orphaned children too young to consent; the expedition was a state campaign launched and directed by the Spanish crown. Throughout the voyage the children were cared for by Isabel Zendal Gómez, rector of the A Coruña foundling home, whose own son Benito was among the vaccine carriers.",
     "silinen_isimler": [
       "The three women and three men condemned at Newgate, inoculated in exchange for pardon and rarely named in historical accounts",
       "The orphans and charity children inoculated in the 1722 trials",
@@ -277,6 +277,13 @@
         "kanit_notu": "Critiques narratives that equate the Balmis Expedition with the slave trade using archival evidence.",
         "url": "https://doi.org/10.1016/j.gaceta.2022.102258",
         "url_etiketi": "DOI Record"
+      },
+      {
+        "tur": "Institutional Publication (Parliament of Galicia)",
+        "referans": "Antonio López Mariño, Isabel Zendal Gómez, in the Galician National Archives (Santiago de Compostela: Parlamento de Galicia, 2018; ISBN 978-84-7836-120-5)",
+        "kanit_notu": "Drawing on Galician archival records, documents that Isabel Zendal Gómez served as rector of the A Coruña foundling home from March 1800, that she joined the expedition with her son Benito, that her name was recorded in many spellings, that the A Coruña city council decided on December 5, 2017, to correct the street name to her true surnames, and that she was in Puebla in 1808; notes that children brought from Madrid also took part in the expedition.",
+        "url": "https://www.parlamentodegalicia.es/sitios/web/Publicacions/Libro_Ingles_Isabel_Zendal.pdf",
+        "url_etiketi": "Parliament of Galicia (PDF, English edition)"
       }
     ],
     "inclusion": {
@@ -342,7 +349,7 @@
       {
         "tur": "Institutional Source (University of Edinburgh Anatomical Museum)",
         "referans": "University of Edinburgh, Anatomical Museum, 'William Burke' collection record",
-        "kanit_notu": "States that Burke was found guilty on 25 December 1828 and hanged on 28 January 1829, that the sentence included public dissection, and that his skeleton is held in the museum.",
+        "kanit_notu": "States that Burke was found guilty on December 25, 1828, and hanged on January 28, 1829, that the sentence included public dissection, and that his skeleton is held in the museum.",
         "url": "https://biomedical-sciences.ed.ac.uk/anatomy/anatomical-museum/collection/people/burke",
         "url_etiketi": "University of Edinburgh"
       },
@@ -356,7 +363,7 @@
       {
         "tur": "Historical Compilation (with the Text of the Knox Inquiry Report)",
         "referans": "George MacGregor, The History of Burke and Hare and of the Resurrectionist Times (Glasgow: Thomas D. Morison, 1884), Chapter XXXVIII: 'Inquiry into Dr. Knox's Relations with Burke and Hare — Report of Committee'",
-        "kanit_notu": "Reproduces the report of the committee chaired by John Robison, published on 21 March 1829: no evidence that Knox knew of the murders, but the practice of not questioning those who brought bodies was 'very improper'.",
+        "kanit_notu": "Reproduces the report of the committee chaired by John Robison, published on March 21, 1829: no evidence that Knox knew of the murders, but the practice of not questioning those who brought bodies was 'very improper'.",
         "url": "https://www.gutenberg.org/ebooks/41380",
         "url_etiketi": "Project Gutenberg (full text)"
       },
@@ -427,8 +434,8 @@
         "tur": "Primary Archive",
         "referans": "Presidency of State Archives of the Republic of Türkiye, Ottoman Archives (BOA): C..SH. 7/347 (Rebiülevvel 1254 / May–June 1838); HAT 523/25555 (4 Cemaziyelahir 1254 / 25 August 1838); HAT 523/25563-A (1254 / 1838); İ..MSM. 89/2547 (1255 / 1839–40); İ..MSM. 90/2577 (21 Rebiülahir 1256 / 22 June 1840)",
         "kanit_notu": "Documents the 1838 adoption of quarantine procedure and the formation of the quarantine council, the drafting of the regulation in 1839–40, and its adoption in June 1840 together with the decision to print it in Turkish and French.",
-        "url": "https://www.devletarsivleri.gov.tr/",
-        "url_etiketi": "State Archives (BOA)"
+        "url": "https://katalog.devletarsivleri.gov.tr/",
+        "url_etiketi": "State Archives Catalog (BOA)"
       },
       {
         "tur": "Academic Book",
@@ -531,7 +538,7 @@
     },
     "sensitivity": "low",
     "boardApproval": null,
-    "pairMechanism": null
+    "pairMechanism": "The state's assumption of medical control over women's bodies: in childbirth, licensed midwifery and physicians' authority stigmatized traditional midwives, while in the fight against syphilis the burden of compulsory examination and isolation fell on sex workers and poor women rather than on male clients."
   },
   {
     "id": "anarcha-betsey-lucy-1845",
@@ -566,7 +573,7 @@
         "url_etiketi": "Internet Archive (1884)"
       },
       {
-        "tur": "Primary Archive",
+        "tur": "Primary Article",
         "referans": "J. Marion Sims, 'On the treatment of vesico-vaginal fistula', American Journal of the Medical Sciences, 23, 1852, 59–82",
         "kanit_notu": "Documents Sims's 1852 clinical report detailing the surgical technique developed in Montgomery.",
         "url": "https://doi.org/10.1097/00000441-185201000-00004",
@@ -705,7 +712,7 @@
     "belirsizlik_ve_sinir": "Drapetomania was published in pro-slavery Southern medical journals and drew sharp criticism from Northern physicians even in 1851; it was never a consensus diagnosis across all of Western medicine.",
     "kaynaklar": [
       {
-        "tur": "Primary Archive",
+        "tur": "Primary Article",
         "referans": "Samuel A. Cartwright, 'Report on the Diseases and Physical Peculiarities of the Negro Race', New Orleans Medical and Surgical Journal (1851)",
         "kanit_notu": "Provides the primary 1851 medical report pathologizing resistance to enslavement as 'drapetomania.'",
         "url": "https://archive.org/details/neworleansmedica7185unse",
@@ -868,8 +875,8 @@
         "tur": "Primary Archive",
         "referans": "Presidency of State Archives of the Republic of Türkiye, Ottoman Archives (BOA): A.}MKT.MHM. 467/95 (12 Ramazan 1290 / 3 November 1873); İ..DH. 679/47296 (17 Zilhicce 1290 / 5 February 1874); İ..MMS. 51/2218 (3 Muharrem 1292 / 9 February 1875); DH.MKT. 1504/29 (14 Şaban 1305 / 26 April 1888); DH.MKT. 2279/8 (29 Receb 1317 / 3 December 1899); DH.UMVM. 95/9",
         "kanit_notu": "Documents the 1873 transfer decision and its grounds, the clothing and supply costs of the patients moved in 1874, and later correspondence on the asylum's administration. The 1927 move to Bakırköy is held in the Republican Archives; its reference has not yet been identified.",
-        "url": "https://www.devletarsivleri.gov.tr/",
-        "url_etiketi": "State Archives (BOA)"
+        "url": "https://katalog.devletarsivleri.gov.tr/",
+        "url_etiketi": "State Archives Catalog (BOA)"
       },
       {
         "tur": "Peer-Reviewed Article",
@@ -1028,7 +1035,7 @@
       "Patriarchy and the Female Body",
       "Class Divide and Poverty"
     ],
-    "ozet": "Memory of Medicine documents vital public-health milestones alongside the uncredited practitioners who sustained them. Variolation practiced by women inoculators in Edirne and Istanbul entered European medicine through Emanuel Timoni (1714) and Giacomo Pylarini's (1716) Royal Society reports and Lady Mary Wortley Montagu's 1717–1721 letters, though the individual names of those local women went unrecorded. By the late 19th century, the Ottoman Empire launched domestic vaccine production with the 1887 Rabies Institute, the 1892 Imperial Vaccination House (Telkihhâne-i Şâhâne), and the 1893 Bacteriology Institute. These institutions were consolidated in 1928 (Law No. 1267) as the Central Institute of Hygiene (subsequently named after Dr. Refik Saydam under Law No. 4288).",
+    "ozet": "This dossier traces the path of smallpox inoculation from a folk practice of unnamed women to state-mandated public vaccination. Variolation practiced by women inoculators in Edirne and Istanbul entered European medicine through Emanuel Timoni's (1714) and Giacomo Pylarini's (1716) Royal Society reports and Lady Mary Wortley Montagu's 1717–1721 letters. The names of those women practitioners went unrecorded. The 1885 vaccination regulation required vaccination certificates for school, public service and military service; the 1894 regulation added vaccination of newborns within their first six months, backed by fines. The Ottoman state began domestic vaccine production with the Imperial Vaccination House (Telkihhâne-i Şâhâne) in 1892 and the Bacteriology Institute in 1893; this work was consolidated in 1928 under Law No. 1267 as the Central Institute of Hygiene.",
     "iktidar_faili_ve_mekanizma": "Medical historiography erasing the names of local women practitioners who preserved variolation knowledge, alongside institutional efforts to replace foreign vaccine dependence with free public immunization.",
     "silinen_isimler": [
       "Unnamed local Greek and Turkish women variolators in 18th-century Edirne and Istanbul",
@@ -1036,7 +1043,7 @@
     ],
     "arastirma_notu_adsizlik": "While elite observers Timoni, Pylarini, and Montagu were recorded by name in European academies, the elderly women actually performing inoculations in Edirne remained anonymous.",
     "direnis_ve_karsi_bellek": "The nine-article Ottoman Vaccination Regulation of May 30, 1885 mandated free smallpox vaccination and certificates (aşı şehadetnamesi) for schoolchildren, civil servants, soldiers, and police; after Dr. Hüseyin Remzi Bey established domestic vaccine manufacturing at Telkihhâne-i Şâhâne in 1892, the twenty-five-article Regulation of July 21, 1894 extended mandatory immunization to newborns within six months with monetary fines, followed by 1904/1915 expansions and free Republican campaigns curbing smallpox outbreaks.",
-    "bugunku_izi": "Underscores the public-health value of transparent domestic vaccine production and free, community-grounded immunization programs.",
+    "bugunku_izi": "The value of free public vaccination in controlling epidemics, and its balance with mandates, sanctions and recognition of community knowledge, remain live questions in today's vaccine policy debates.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "The May 1885 regulation required vaccination and certification for targeted groups—notably schoolchildren, recruits, and state employees—rather than imposing universal population-wide compulsion, which was expanded under the 25-article Regulation of 1894. Popular claims calling the 1885 Ottoman code 'the world's first mandatory vaccination law' should not be stated as settled legal priority without comparative international statutes (such as Britain's 1853 Vaccination Act).",
     "kaynaklar": [
@@ -1071,7 +1078,7 @@
     },
     "sensitivity": "low",
     "boardApproval": null,
-    "pairMechanism": null
+    "pairMechanism": "The transformation of inoculation knowledge from a folk practice of unnamed women into compulsory, sanctioned state vaccination: as the knowledge entered official medicine its bearers became nameless, and vaccination became an obligation the state imposed on bodies."
   },
   {
     "id": "britanya-hindistani-veba-kamplari-1897",
@@ -1494,7 +1501,7 @@
       "Dr. Safiye Ali and the 1922 Darülfünun women medical students cohort (Müfide Kâzım Küley, Suat Rasim Giz, Sabiha Süleyman Sayın, İffet Naim Onur, Fitnat Celal Taygun, and Hamdiye Abdürrahim Maral)",
       "Working-class Istanbul mothers cared for at the Süt Damlası clinic"
     ],
-    "direnis_ve_karsi_bellek": "Women pursuing medical degrees abroad (such as Dr. Zaruhi Kavalcıyan in 1903), Dr. Safiye Ali's 1923 licensure, and the 1922 admission of women to Istanbul's Medical Faculty.",
+    "direnis_ve_karsi_bellek": "Women pursuing medical degrees abroad, in Germany and Switzerland (such as Dr. Zaruhi Kavalcıyan, who graduated in 1903), Dr. Safiye Ali's 1923 struggle for licensure, and the 1922 admission of women to Istanbul's Medical Faculty.",
     "bugunku_izi": "Gender equity in medical leadership alongside historical recognition of both minority and Republican pioneer women physicians.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "Because definitions of the 'first woman physician' shift across earning a foreign medical degree, holding an imperial permit, or obtaining unrestricted Republican licensure, this dossier documents Piliyoti (1896), Kavalcıyan (1903), the 1922 Darülfünun cohort, and Safiye Ali (1923) as a shared trajectory. In the 1896 Ottoman documents her name appears as 'İrini Ana Piliyoti / Pilyoti'; the form 'Polidi' used in some secondary accounts does not occur in the documents, and the Greek spelling has not yet been established. The dating of Dr. Safiye Ali's independent practice license to June 1923 (following her May 1923 return to Istanbul) derives from Nuran Yıldırım's biographical scholarship pending direct inspection of the primary Ministry license record. Statements about the Ottoman Archive documents in this dossier rest on State Archives catalogue entries and an editorial reading of the document images; they are not full transcriptions.",
@@ -1503,8 +1510,8 @@
         "tur": "Primary Archive",
         "referans": "Presidency of State Archives of the Republic of Türkiye, Ottoman Archives (BOA), İ..HUS. 47/26 (15 Zilhicce 1313 / 28 May 1896) and BEO 790/59230 (24 Zilhicce 1313 / 6 June 1896) – permission for İrini Ana Piliyoti to practice medicine in the Ottoman lands",
         "kanit_notu": "Documents the 1896 imperial order issued at the request of the Greek Orthodox Patriarchate and its basis in a rule set for two American women physicians by the Council of Ministers decision of 25 Rebiülevvel 1311 (October 6, 1893).",
-        "url": "https://www.devletarsivleri.gov.tr/",
-        "url_etiketi": "State Archives (BOA)"
+        "url": "https://katalog.devletarsivleri.gov.tr/",
+        "url_etiketi": "State Archives Catalog (BOA)"
       },
       {
         "tur": "Archival Pointer (Code Pending)",
@@ -1553,14 +1560,14 @@
       "Public Health Governance and Transparency",
       "Class Divide and Poverty"
     ],
-    "ozet": "Heybeliada Sanatorium, the first state sanatorium of the Republic of Türkiye, opened on August 15, 1924 with 16 beds and a limited budget. Under the long tenures of chief physicians Dr. Tevfik İsmail Gökçe and Dr. Zülfü Sami Özgen it became the center of a tuberculosis model based on open-air cure, nutrition and rest. The sanatorium set up a rehabilitation center teaching patients able to work trades such as watch repair, photography, hosiery, saddlery and typing. It was also a site of clinical research in the early antibiotic era: in 1952 Gökçe published clinical experiments with isoniazid conducted at the sanatorium. Antibiotics ended the sanatorium era; the institution closed in the mid-2000s and its buildings are now the subject of conservation debates.",
+    "ozet": "Heybeliada Sanatorium, the first state sanatorium of the Republic of Türkiye, opened on August 15, 1924, with 16 beds and a limited budget and became the center of a tuberculosis model based on open-air cure, nutrition and rest. As Yılmaz (2014) shows, the sanatorium, which separated tuberculosis patients from society, was at once an institution of treatment and of control; patients' daily lives were bound by institutional discipline. A rehabilitation center taught patients able to work trades such as watch repair, photography, hosiery, saddlery and typing. The institution was also a site of clinical research in the early antibiotic era: in 1952 chief physician Dr. Tevfik İsmail Gökçe published clinical experiments with isoniazid conducted at the sanatorium. How the patients were informed about these experiments is not known. Antibiotics ended the sanatorium era, and the institution closed in the mid-2000s.",
     "iktidar_faili_ve_mekanizma": "Separation of tuberculosis patients from society and internal discipline; the sanatorium as both a health and a supervisory institution (Yılmaz, 2014); the relationship between poor patients' access and state patronage.",
     "silinen_isimler": [
       "Tuberculosis patients, many of them young and poor, recorded only by patient number",
       "The nurses, support staff and workshop instructors who kept the institution running"
     ],
     "direnis_ve_karsi_bellek": "Patients learning trades in rehabilitation workshops and returning to society; civil initiatives such as the Istanbul Tuberculosis Association (1927); writers treated there (e.g. Rıfat Ilgaz) bringing the experience of tuberculosis into literature.",
-    "bugunku_izi": "Tuberculosis persists in Türkiye and worldwide; debates on isolation, compulsory treatment and stigma remain current. Museum and conservation proposals for the closed buildings (Avcı-Hoşanlı and Değirmencioğlu, 2024; Kaynak Altıngüzgün and Atik, 2024).",
+    "bugunku_izi": "Tuberculosis persists in Türkiye and worldwide; debates on isolation, compulsory treatment and stigma remain current. There are also proposals to conserve the closed buildings as a museum (Avcı-Hoşanlı and Değirmencioğlu, 2024; Kaynak Altıngüzgün and Atik, 2024).",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "Sources give the closing year as either 2004 or 2005. How patients were informed and how their consent was obtained in the 1952 isoniazid experiments is unknown; the dossier flags this as an open archival question, not an accusation. Sources differ on when the chief physicians' tenures began.",
     "kaynaklar": [
@@ -1664,7 +1671,7 @@
     },
     "sensitivity": "low",
     "boardApproval": null,
-    "pairMechanism": null,
+    "pairMechanism": "The combination, within a single public health apparatus of the early Republic's rural campaigns, of free treatment with compulsory examination, screening and labor obligations, with both the services and the obligations directed at the rural poor.",
     "duzeltmeler": [
       {
         "tarih": "December 18, 2026",
@@ -1767,7 +1774,7 @@
       "Class Divide and Poverty",
       "Prisoners of War and State Violence"
     ],
-    "ozet": "Twentieth-century eugenics was not confined to totalitarian regimes; it commanded mainstream medical and legal backing in democratic states. Following the U.S. Supreme Court's 1927 Buck v. Bell ruling, more than 60,000 Americans—disproportionately poor women, disabled people, and minorities—were forcibly sterilized. In Sweden, legislation in force from 1934 to 1975 resulted in tens of thousands of sterilizations, many carried out under institutional or welfare coercion. Nazi Germany carried eugenic logic to systematic murder: under the physician-run Aktion T4 program (1939–1941), approximately 70,000 disabled adults and children were murdered.",
+    "ozet": "Twentieth-century eugenics was not confined to totalitarian regimes; it commanded mainstream medical and legal backing in democratic states. Following the U.S. Supreme Court's 1927 Buck v. Bell ruling, more than 60,000 Americans—disproportionately poor women, people with disabilities, and minorities—were forcibly sterilized. In Sweden, legislation in force from 1934 to 1975 resulted in tens of thousands of sterilizations, many carried out under institutional or welfare coercion. Nazi Germany carried eugenic logic to systematic murder: under the physician-run Aktion T4 program (1939–1941), approximately 70,000 disabled adults and children were murdered.",
     "iktidar_faili_ve_mekanizma": "States, courts, and medical boards stripping disabled and impoverished individuals of reproductive autonomy and the right to life in the name of 'biological improvement.'",
     "silinen_isimler": [
       "Carrie Buck (subject of Buck v. Bell)",
@@ -1775,7 +1782,7 @@
       "Tens of thousands of impoverished women and Roma sterilized in the U.S. and Sweden"
     ],
     "direnis_ve_karsi_bellek": "Public and family protests against Aktion T4; the Swedish government's official inquiry (1997–2000) and state compensation program (1999) for survivors; and the 2006 UN Convention on the Rights of Persons with Disabilities affirming bodily autonomy.",
-    "bugunku_izi": "Disability-rights bioethics guarding against the return of 'unworthy life' frameworks in genetic screening and modern biotechnology. Under Japan's Eugenic Protection Law, in force from 1948 to 1996, thousands of disabled people were forcibly sterilized; on July 3, 2024 the Supreme Court of Japan ruled the law unconstitutional and held that the 20-year limitation period could not extinguish survivors' right to compensation. The importance of independent judicial review in sterilization decisions was tested again in Seattle in 2004: a six-year-old girl with a profound developmental disability, known by the pseudonym 'Ashley', received growth-attenuating hormone treatment, and her uterus and breast buds were removed, at her parents' request and with the support of the hospital ethics committee. A May 2007 investigative report by the Washington Protection and Advocacy System found that state law required a court order for the sterilization of a child with a developmental disability and that performing the hysterectomy without one violated the law. The hospital expressed regret that no court order was obtained and that no independent third party was sought to represent the child, and agreed to corrective measures; the family's lawyer argued that the law did not apply in this case.",
+    "bugunku_izi": "Disability-rights bioethics guarding against the return of 'unworthy life' frameworks in genetic screening and modern biotechnology. Under Japan's Eugenic Protection Law, in force from 1948 to 1996, thousands of people with disabilities were forcibly sterilized; on July 3, 2024 the Supreme Court of Japan ruled the law unconstitutional and held that the 20-year limitation period could not extinguish survivors' right to compensation. The importance of independent judicial review in sterilization decisions was tested again in Seattle in 2004: a six-year-old girl with a profound developmental disability, known by the pseudonym 'Ashley', received growth-attenuating hormone treatment, and her uterus and breast buds were removed, at her parents' request and with the support of the hospital ethics committee. A May 2007 investigative report by the Washington Protection and Advocacy System found that state law required a court order for the sterilization of a child with a developmental disability and that performing the hysterectomy without one violated the law. The hospital expressed regret that no court order was obtained and that no independent third party was sought to represent the child, and agreed to corrective measures; the family's lawyer argued that the law did not apply in this case.",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "belirsizlik_ve_sinir": "Following the official halt of Aktion T4 in 1941, decentralized 'wild euthanasia' (starvation and overdoses) brought total disabled victims under Nazi rule above 200,000. Swedish inquiry reports carefully distinguish explicit legal compulsion from coerced consent tied to welfare or institutional release.",
     "kaynaklar": [
@@ -2151,7 +2158,7 @@
       "Disability and Eugenics",
       "Patriarchy and the Female Body"
     ],
-    "ozet": "Across two continents, institutionalized mental-health and disabled patients were subjected to invasive procedures and human experiments without their own consent—exposing a shared mechanism of institutional consent failure. [Lobotomy Waves · 1935–1950s]: After Portuguese neurologist António Egas Moniz pioneered prefrontal leucotomy in 1935—and received the 1949 Nobel Prize—psychosurgery expanded rapidly. In the U.S., roughly 60% of lobotomy patients under figures such as Walter Freeman were women. Rosemary Kennedy was incapacitated in 1941 at age 23 under paternal authorization without her own consent.\n\n[Vipeholm · 1945–1955, Sweden] At Vipeholm Hospital, institutionalized patients with intellectual disabilities were fed sticky, sugar-heavy toffees without valid consent to induce and measure severe dental decay.",
+    "ozet": "Across two continents, institutionalized patients with mental illness or disabilities were subjected to invasive procedures and human experiments without their own consent—exposing a shared mechanism of institutional consent failure. [Lobotomy Waves · 1935–1950s]: After Portuguese neurologist António Egas Moniz pioneered prefrontal leucotomy in 1935—and received the 1949 Nobel Prize—psychosurgery expanded rapidly. In the U.S., roughly 60% of lobotomy patients under figures such as Walter Freeman were women. Rosemary Kennedy was incapacitated in 1941 at age 23 under paternal authorization without her own consent.\n\n[Vipeholm · 1945–1955, Sweden] At Vipeholm Hospital, institutionalized patients with intellectual disabilities were fed sticky, sugar-heavy toffees without valid consent to induce and measure severe dental decay.",
     "iktidar_faili_ve_mekanizma": "Institutional psychiatric authority using irreversible brain surgery to suppress female nonconformity and disability, alongside closed-ward experimentation on institutionalized patients.",
     "silinen_isimler": [
       "Rosemary Kennedy",
@@ -2412,7 +2419,7 @@
       "Disability and Eugenics",
       "Patriarchy and the Female Body"
     ],
-    "ozet": "During the Manhattan Project and Cold War, U.S. agencies sponsored hundreds of non-consensual radiation studies. In 1945, Ebb Cade ('HP-12'), a Black construction worker hospitalized after an auto crash at Oak Ridge, became the first human injected with plutonium without his knowledge, with fracture care delayed to collect tissue samples. At Vanderbilt University, 829 low-income pregnant women were given radioactive iron (Fe-59) disguised as a prenatal vitamin drink; at Massachusetts' Fernald State School, disabled boys in a 'Science Club' were fed radioisotope-laced breakfast cereal.",
+    "ozet": "During the Manhattan Project and Cold War, U.S. agencies sponsored hundreds of non-consensual radiation studies. In 1945, Ebb Cade ('HP-12'), a Black construction worker hospitalized after an auto crash at Oak Ridge, became the first human injected with plutonium without his knowledge, with fracture care delayed to collect tissue samples. At Vanderbilt University, 829 low-income pregnant women were given radioactive iron (Fe-59) disguised as a prenatal vitamin drink; at Massachusetts' Fernald State School, boys with intellectual disabilities in a 'Science Club' were fed radioisotope-laced breakfast cereal.",
     "iktidar_faili_ve_mekanizma": "National security secrecy enabling hospitals, universities, and federal agencies to withhold disclosure and consent from Black, poor, pregnant, and disabled subjects.",
     "silinen_isimler": [
       "Ebb Cade (classified under code HP-12)",
@@ -2899,7 +2906,7 @@
     "belirsizlik_ve_sinir": "Because no autopsies were performed on the three women who died during the Río Piedras study, a causal link to the drug can neither be proven nor ruled out; accordingly, these deaths must not be presented as established pharmacological fatalities. The documented ethical breach lies in incomplete disclosure of experimental risks and dismissing those deaths as unrelated without autopsy or independent investigation.",
     "kaynaklar": [
       {
-        "tur": "Primary Archive",
+        "tur": "Primary Article",
         "referans": "Gregory Pincus, John Rock, Celso-Ramón García et al., 'Fertility control with oral medication', American Journal of Obstetrics and Gynecology, 75(6), June 1958, 1333–1346 (PMID: 13545267)",
         "kanit_notu": "Primary clinical publication of the early Puerto Rico Enovid field trials and how adverse effects were evaluated (PMID: 13545267).",
         "url": "https://pubmed.ncbi.nlm.nih.gov/13545267/",
@@ -3348,7 +3355,7 @@
     "eksenler": [
       "Class Divide and Poverty"
     ],
-    "ozet": "Enacted on January 5, 1961 (Official Gazette Jan 12, 1961, No. 10705) and architected by Prof. Dr. Nusret Fişek, Law No. 224 on the Socialization of Health Services challenged urban-centered curative fragmentation with preventive medicine and population-based primary care. Piloted in Muş in 1963, the system planned community health centers (sağlık ocakları) and rural clinics (sağlık evleri) per 5,000–10,000 residents staffed by midwives, nurses, and physicians—implementing universal primary care principles 17 years before the 1978 WHO Alma-Ata Declaration.",
+    "ozet": "Enacted on January 5, 1961 (Official Gazette Jan 12, 1961, No. 10705) and architected by Prof. Dr. Nusret Fişek, Law No. 224 on the Socialization of Health Services challenged urban-centered curative fragmentation with preventive medicine and population-based primary care. Piloted in Muş in 1963, the system planned community health centers (sağlık ocakları) and rural clinics (sağlık evleri) per 5,000–10,000 residents staffed by midwives, nurses, and physicians—implementing universal primary care principles 17 years before the 1978 WHO Alma-Ata Declaration. In later decades, funding shortfalls and an uneven distribution of physicians meant that the model was never implemented evenly across the country.",
     "iktidar_faili_ve_mekanizma": "Urban-concentrated curative healthcare distribution leaving rural poor populations without basic preventive services, later compounded by budgetary and staffing underinvestment.",
     "silinen_isimler": [
       "Rural Anatolian families who suffered preventable maternal and infant deaths due to lack of local clinicians",
@@ -4193,7 +4200,7 @@
     },
     "sensitivity": "medium",
     "boardApproval": null,
-    "pairMechanism": null
+    "pairMechanism": "Physicians' warnings documenting environmental carcinogen exposure, and the struggle for that knowledge to reach the public and exposed communities: erionite in Cappadocia, asbestos in rural Anatolian home building and industrial pollution in Dilovası carry the same right-to-know tension."
   },
   {
     "id": "nufus-planlamasi-kanunu-ve-es-rizasi-1983",
@@ -4350,11 +4357,18 @@
         "url_etiketi": "DOI"
       },
       {
-        "tur": "International Declaration / Court Judgment",
-        "referans": "WTO, Declaration on the TRIPS Agreement and Public Health (Doha Declaration, WT/MIN(01)/DEC/2, 2001); Treatment Action Campaign (TAC) & FDA Parallel Track Archives",
-        "kanit_notu": "Establishes the 2001 WTO Doha Declaration on TRIPS and public health alongside TAC litigation.",
+        "tur": "International Declaration",
+        "referans": "WTO, Declaration on the TRIPS Agreement and Public Health (Doha Declaration), WT/MIN(01)/DEC/2, November 14, 2001",
+        "kanit_notu": "Text of the declaration adopted by WTO members in November 2001 affirming that the TRIPS Agreement does not and should not prevent members from taking measures to protect public health, and that each member has the right to grant compulsory licenses.",
         "url": "https://www.wto.org/english/thewto_e/minist_e/min01_e/mindecl_trips_e.htm",
         "url_etiketi": "WTO Doha Text"
+      },
+      {
+        "tur": "Institutional Press Release",
+        "referans": "Médecins Sans Frontières Access Campaign, 'Drug Companies in South Africa Capitulate Under Barrage of Public Pressure', Pretoria, April 19, 2001",
+        "kanit_notu": "Announces that 39 drug companies unconditionally dropped their case against the South African government on April 19, 2001, and quotes Zackie Achmat, head of the Treatment Action Campaign (TAC); a statement by one of the campaigning parties.",
+        "url": "https://msfaccess.org/drug-companies-south-africa-capitulate-under-barrage-public-pressure",
+        "url_etiketi": "MSF Access Campaign"
       },
       {
         "tur": "Peer-Reviewed Article",
@@ -5539,7 +5553,7 @@
     ],
     "arastirma_notu_adsizlik": "Incomplete national rare-disease registries across many low- and middle-income countries leave undiagnosed patients uncounted in health statistics.",
     "direnis_ve_karsi_bellek": "Rare-disease patient coalitions advocating for universal newborn screening, affordability clauses attached to publicly funded discoveries, pricing transparency, and cross-country joint procurement.",
-    "bugunku_izi": "Forging transparent public-interest pricing and access frameworks that sustain high-risk biomedical innovation without overwhelming public healthcare budgets in middle-income countries.",
+    "bugunku_izi": "Forging transparent public-interest pricing and access frameworks that sustain high-risk biomedical innovation without overwhelming public healthcare budgets in middle-income countries (including Türkiye).",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
     "belirsizlik_ve_sinir": "High clinical failure rates and late-stage development costs in rare diseases are genuine; the policy critique targets not innovation itself, but the conversion of publicly and philanthropically seeded discoveries into opaque high exclusive pricing that strains public access. The pharmaceutical package that repeals the EU orphan medicines regulation (EC) No 141/2000 (Regulation (EU) 2026/2648 and Directive (EU) 2026/2649) was published in the Official Journal of the EU on December 3, 2026; its entry-into-force date is December 23, 2026, and the new regime applies largely from December 24, 2028.",
     "kaynaklar": [

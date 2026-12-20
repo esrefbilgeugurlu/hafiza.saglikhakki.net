@@ -35,8 +35,8 @@
     "osmanli-ebelik-ve-frengi-denetimi": {
       "src": "/archive-media/mektebi-tibbiye-haydarpasa.jpg",
       "year": {
-        "tr": "1903 sonrası",
-        "en": "Post-1903"
+        "tr": "20. yy",
+        "en": "20th c."
       },
       "source": {
         "tr": "Haydarpaşa Mekteb-i Tıbbiye-i Şâhâne / Wikimedia Commons",
@@ -67,8 +67,8 @@
     "osmanli-savas-esirleri-seydibesir-1914": {
       "src": "/archive-media/sidi-bishr-archive.jpg",
       "year": {
-        "tr": "1930'lar (Kartpostal)",
-        "en": "1930s (Postcard)"
+        "tr": "1930'lar",
+        "en": "1930s"
       },
       "source": {
         "tr": "Bibliothèque nationale de France (BnF) / Wikimedia Commons",
@@ -180,7 +180,7 @@
       "src": "/archive-media/holmesburg-prison.jpg",
       "year": {
         "tr": "2007",
-        "en": "2007 (Aerial View)"
+        "en": "2007"
       },
       "source": {
         "tr": "Wikimedia Commons (Marduk, 2007)",
@@ -355,12 +355,12 @@
     "tuskegee-frengi-deneyi-1932": {
       "src": "/archive-media/tuskegee-nara-blood-draw.jpg",
       "year": {
-        "tr": "Tarihsiz (NARA 956091)",
-        "en": "Undated (NARA 956091)"
+        "tr": "Tarihsiz",
+        "en": "Undated"
       },
       "source": {
-        "tr": "Arşiv Fotoğrafı / U.S. National Archives (NARA)",
-        "en": "Archival Photograph / U.S. National Archives (NARA)"
+        "tr": "Arşiv Fotoğrafı / U.S. National Archives (NARA) · NARA 956091",
+        "en": "Archival Photograph / U.S. National Archives (NARA) · NARA 956091"
       },
       "license": "Public Domain",
       "caption": {
@@ -371,8 +371,8 @@
     "kanada-yerli-yatili-okul-beslenme-deneyleri-1942": {
       "src": "/archive-media/amos-residential-school-canada.webp",
       "year": {
-        "tr": "yak. 1955 (Sistem Örneği)",
-        "en": "c. 1955 (System Context)"
+        "tr": "yak. 1955",
+        "en": "c. 1955"
       },
       "source": {
         "tr": "National Centre for Truth and Reconciliation (NCTR) Archives / Wikimedia Commons",
@@ -435,8 +435,8 @@
     "cuzzam-damgalamasi-ve-turkan-saylan-1976": {
       "src": "/archive-media/turkan-saylan-portrait.jpg",
       "year": {
-        "tr": "2018 (Anıt Heykel)",
-        "en": "2018 (Memorial Statue)"
+        "tr": "2018",
+        "en": "2018"
       },
       "source": {
         "tr": "Fotoğraf: Nedim Ardoğa / Wikimedia Commons",
@@ -531,8 +531,8 @@
     "osmanli-cerrahi-riza-senetleri-1524": {
       "src": "/archive-media/sabuncuoglu-cerrahiyyet-1465.jpg",
       "year": {
-        "tr": "1465 (Nüsha)",
-        "en": "1465 Manuscript"
+        "tr": "1465",
+        "en": "1465"
       },
       "source": {
         "tr": "Tarihî Tıp Yazması / Wikimedia Commons",
@@ -579,8 +579,8 @@
     "nusret-fisek-sagligin-sosyallestirilmesi-1961": {
       "src": "/archive-media/nusret-fisek-archive.jpg",
       "year": {
-        "tr": "1933 (Edirne)",
-        "en": "1933 (Edirne)"
+        "tr": "1933",
+        "en": "1933"
       },
       "source": {
         "tr": "Aile Arşiv Fotoğrafı / Wikimedia Commons (CC BY-SA 3.0)",
@@ -739,8 +739,8 @@
     "heybeliada-sanatoryumu-ve-verem-damgasi-1924": {
       "src": "/archive-media/heybeliada-sanatoryumu.jpg",
       "year": {
-        "tr": "31 Mayıs 2008 (Dış Cephe)",
-        "en": "May 31, 2008 (Exterior)"
+        "tr": "2008",
+        "en": "2008"
       },
       "source": {
         "tr": "Homonihilis / Wikimedia Commons (File:Heybeli sanatoryum.JPG · Kamu Malı)",
@@ -803,8 +803,8 @@
     "nufus-planlamasi-kanunu-ve-es-rizasi-1983": {
       "src": "/archive-media/plate-kanun-2827-onam.webp",
       "year": {
-        "tr": "1983 (Editoryal Plaka)",
-        "en": "1983 (Editorial Plate)"
+        "tr": "1983",
+        "en": "1983"
       },
       "source": {
         "tr": "Editoryal Arşiv İllüstrasyonu · Sağlık Hakkı Derneği (Tıbbın Hafızası)",
@@ -819,8 +819,8 @@
     "istanbul-protokolu-1999": {
       "src": "/archive-media/plate-istanbul-protokolu-1999.webp",
       "year": {
-        "tr": "1999–2022 (Editoryal Plaka)",
-        "en": "1999–2022 (Editorial Plate)"
+        "tr": "1999–2022",
+        "en": "1999–2022"
       },
       "source": {
         "tr": "Editoryal Arşiv İllüstrasyonu · Sağlık Hakkı Derneği (Tıbbın Hafızası)",
@@ -851,8 +851,8 @@
     "cicek-asisinin-bedenleri-1721": {
       "src": "/archive-media/jenner-wellcome-1796.jpg",
       "year": {
-        "tr": "1884 tablosu",
-        "en": "1884 painting"
+        "tr": "1884",
+        "en": "1884"
       },
       "source": {
         "tr": "Eugène-Ernest Hillemacher (1884) · Wellcome Collection (L0029093 / ICV No 51428) / Wikimedia Commons",
@@ -1285,12 +1285,12 @@
     "herman-shaw-ve-peter-buxtun": {
       "src": "/archive-media/tuskegee-nara-blood-draw.jpg",
       "year": {
-        "tr": "Tarihsiz (NARA 956091)",
-        "en": "Undated (NARA 956091)"
+        "tr": "Tarihsiz",
+        "en": "Undated"
       },
       "source": {
-        "tr": "U.S. National Archives (NARA)",
-        "en": "U.S. National Archives (NARA)"
+        "tr": "U.S. National Archives (NARA) · NARA 956091",
+        "en": "U.S. National Archives (NARA) · NARA 956091"
       },
       "license": "Public Domain",
       "caption": {
@@ -1317,8 +1317,8 @@
     "prof-dr-nusret-fisek": {
       "src": "/archive-media/nusret-fisek-archive.jpg",
       "year": {
-        "tr": "1933 (Edirne)",
-        "en": "1933 (Edirne)"
+        "tr": "1933",
+        "en": "1933"
       },
       "source": {
         "tr": "Aile Arşiv Fotoğrafı / Wikimedia Commons",
@@ -1607,8 +1607,8 @@
     "doha-bildirgesi-2001": {
       "src": "/archive-media/act-up-fda-1988.jpg",
       "year": {
-        "tr": "11 Ekim 1988 (ACT UP)",
-        "en": "Oct 11, 1988 (ACT UP)"
+        "tr": "11 Ekim 1988",
+        "en": "October 11, 1988"
       },
       "source": {
         "tr": "U.S. FDA History Archives",
@@ -1671,8 +1671,8 @@
     "reich-insan-deneyleri-yonergesi-1931": {
       "src": "/archive-media/facsimiles/reich-richtlinien-1931-zaf-p300.jpg",
       "year": {
-        "tr": "1 Mayıs 1931 (Resmî Baskı)",
-        "en": "May 1, 1931 (Official Print)"
+        "tr": "1 Mayıs 1931",
+        "en": "May 1, 1931"
       },
       "source": {
         "tr": "Zeitschrift für ärztliche Fortbildung, 1 Mayıs 1931, s. 300 · Kujawsko-Pomorska Biblioteka Cyfrowa · resmî metin (kamu malı)",
@@ -1735,8 +1735,8 @@
     "prusya-insan-deneyleri-yonergesi-1900": {
       "src": "/archive-media/facsimiles/prusya-yonergesi-1900-p188-189.jpg",
       "year": {
-        "tr": "1901 (Resmî Baskı)",
-        "en": "1901 (Official Print)"
+        "tr": "1901",
+        "en": "1901"
       },
       "source": {
         "tr": "Centralblatt der gesamten Unterrichts-Verwaltung",

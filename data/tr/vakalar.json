@@ -217,8 +217,8 @@
       "Sınıf Ayrımı ve Yoksulluk",
       "Irkçılık ve Sömürgecilik"
     ],
-    "ozet": "İstanbul'da gözlemlenen çiçek aşılama yöntemi 1721'de İngiltere'ye ulaştığında güvenliği henüz bilinmiyordu. 9 Ağustos 1721'de kraliyet izniyle Newgate Cezaevi'ndeki altı idam mahkûmu, af vaadi karşılığında aşılandı. 1722'de deneme yetim çocuklarda tekrarlandı ve ancak ardından kraliyet çocukları aşılandı. Aynı yıl Boston'da yöntem, köleleştirilmiş Batı Afrikalı Onesimus'un anlattıklarına dayanılarak savunuldu; ilk aşılananlar arasında köleleştirilmiş insanlar da vardı. 1796'da Edward Jenner sığır çiçeği aşısını bahçıvanının sekiz yaşındaki oğlu James Phipps üzerinde sınadı. 1803'te İspanya'dan yola çıkan Balmis Seferi, aşıyı Amerika'ya canlı taşımak için A Coruña yetimhanesinden 3–10 yaşlarındaki 22 erkek çocuğu koldan kola aşı zinciri olarak kullandı.",
-    "iktidar_faili_ve_mekanizma": "Kraliyet ailesi ve Royal Society çevresi yöntemi kendi çocuklarına uygulamadan önce, ölüm cezası ya da kimsesizlik nedeniyle pazarlık gücü olmayan bedenlerde sınattı. Mahkûmlar için 'gönüllülük' af ile idam arasında bir seçimdi; çocukların ve köleleştirilmiş insanların rızasına dair ise kayıt yoktur. Boston'da bilgi Onesimus'tan gelse de yöntem Cotton Mather ve hekim Zabdiel Boylston'ın adıyla anıldı. Balmis Seferi'nde de aşının canlı taşınması, rıza verebilecek yaşta olmayan kimsesiz çocukların bedenleri üzerinden örgütlendi; sefer, İspanyol tacının başlattığı ve yönettiği bir devlet kampanyasıydı.",
+    "ozet": "İstanbul'da gözlemlenen çiçek aşılama yöntemi 1721'de İngiltere'ye ulaştığında güvenliği henüz bilinmiyordu. 9 Ağustos 1721'de kraliyet izniyle Newgate Cezaevi'ndeki altı idam mahkûmu, af vaadi karşılığında aşılandı. 1722'de deneme yetim çocuklarda tekrarlandı ve ancak ardından kraliyet çocukları aşılandı. Aynı yıl Boston'da yöntem, köleleştirilmiş Batı Afrikalı Onesimus'un anlattıklarına dayanılarak savunuldu; ilk aşılananlar arasında köleleştirilmiş insanlar da vardı. 1796'da Edward Jenner sığır çiçeği aşısını bahçıvanının sekiz yaşındaki oğlu James Phipps üzerinde sınadı. 1803'te A Coruña'dan yola çıkan Balmis Seferi, aşıyı Amerika'ya canlı taşımak için aralarında A Coruña yetimhanesinin çocuklarının da bulunduğu 22 kimsesiz erkek çocuğu koldan kola aşı zinciri olarak kullandı.",
+    "iktidar_faili_ve_mekanizma": "Kraliyet ailesi ve Royal Society çevresi yöntemi kendi çocuklarına uygulamadan önce, ölüm cezası ya da kimsesizlik nedeniyle pazarlık gücü olmayan bedenlerde sınattı. Mahkûmlar için 'gönüllülük' af ile idam arasında bir seçimdi; çocukların ve köleleştirilmiş insanların rızasına dair ise kayıt yoktur. Boston'da bilgi Onesimus'tan gelse de yöntem Cotton Mather ve hekim Zabdiel Boylston'ın adıyla anıldı. Balmis Seferi'nde de aşının canlı taşınması, rıza verebilecek yaşta olmayan kimsesiz çocukların bedenleri üzerinden örgütlendi; sefer, İspanyol tacının başlattığı ve yönettiği bir devlet kampanyasıydı. Çocuklara yolculuk boyunca A Coruña yetimhanesinin müdiresi Isabel Zendal Gómez baktı; kendi oğlu Benito da aşıyı taşıyan çocuklar arasındaydı.",
     "silinen_isimler": [
       "Newgate'te af karşılığında aşılanan, adları tarih anlatılarında nadiren anılan üç kadın ve üç erkek idam mahkûmu",
       "1722 denemelerinde aşılanan yetim ve kimsesiz çocuklar",
@@ -277,6 +277,13 @@
         "kanit_notu": "Balmis Seferi'ni köle ticaretiyle özdeşleştiren anlatıyı arşiv belgeleriyle eleştirir.",
         "url": "https://doi.org/10.1016/j.gaceta.2022.102258",
         "url_etiketi": "DOI Kaydı"
+      },
+      {
+        "tur": "Kurumsal Yayın (Galiçya Parlamentosu)",
+        "referans": "Antonio López Mariño, Isabel Zendal Gómez, in the Galician National Archives (Santiago de Compostela: Parlamento de Galicia, 2018; ISBN 978-84-7836-120-5)",
+        "kanit_notu": "Galiçya arşiv belgelerine dayanarak Isabel Zendal Gómez'in Mart 1800'den itibaren A Coruña yetimhanesinin müdiresi olduğunu, oğlu Benito ile seferde yer aldığını, adının çok sayıda farklı yazımla kaydedildiğini, A Coruña Belediyesi'nin 5 Aralık 2017'de sokak adını gerçek soyadlarıyla düzeltmeye karar verdiğini ve 1808'de Puebla'da bulunduğunu belgeler; seferde Madrid'den getirilen çocukların da yer aldığını kaydeder.",
+        "url": "https://www.parlamentodegalicia.es/sitios/web/Publicacions/Libro_Ingles_Isabel_Zendal.pdf",
+        "url_etiketi": "Galiçya Parlamentosu (PDF, İngilizce baskı)"
       }
     ],
     "inclusion": {
@@ -427,8 +434,8 @@
         "tur": "Birincil Arşiv",
         "referans": "T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı Osmanlı Arşivi (BOA): C..SH. 7/347 (Rebiülevvel 1254 / Mayıs–Haziran 1838); HAT 523/25555 (4 Cemaziyelahir 1254 / 25 Ağustos 1838); HAT 523/25563-A (1254 / 1838); İ..MSM. 89/2547 (1255 / 1839–40); İ..MSM. 90/2577 (21 Rebiülahir 1256 / 22 Haziran 1840)",
         "kanit_notu": "1838'de karantina usulünün kabulünü ve karantina meclisinin teşkilini, 1839–40'ta nizamnamenin hazırlanmasını ve Haziran 1840'ta nizamnamenin kabulü ile Türkçe ve Fransızca basılmasına karar verilmesini belgeler.",
-        "url": "https://www.devletarsivleri.gov.tr/",
-        "url_etiketi": "Devlet Arşivleri (BOA)"
+        "url": "https://katalog.devletarsivleri.gov.tr/",
+        "url_etiketi": "Devlet Arşivleri Kataloğu (BOA)"
       },
       {
         "tur": "Akademik Kitap",
@@ -531,7 +538,7 @@
     },
     "sensitivity": "low",
     "boardApproval": null,
-    "pairMechanism": null
+    "pairMechanism": "Kadın bedeni üzerindeki tıbbi denetimin devletleşmesi: doğumda diplomalı ebelik ve hekim otoritesi geleneksel ebeyi damgalarken, frengi mücadelesinde zorunlu muayene ve tecrit yükü erkek müşterilere değil seks işçisi ve yoksul kadınlara yüklendi."
   },
   {
     "id": "anarcha-betsey-lucy-1845",
@@ -566,7 +573,7 @@
         "url_etiketi": "Internet Archive (1884)"
       },
       {
-        "tur": "Birincil Arşiv",
+        "tur": "Birincil Makale",
         "referans": "J. Marion Sims, 'On the treatment of vesico-vaginal fistula', American Journal of the Medical Sciences, 23, 1852, 59–82",
         "kanit_notu": "J. Marion Sims'in 1852 tarihli ilk klinik olgu raporunu ve geliştirilen cerrahi tekniği belgeler.",
         "url": "https://doi.org/10.1097/00000441-185201000-00004",
@@ -705,7 +712,7 @@
     "belirsizlik_ve_sinir": "Drapetomani tanısı Güney eyaletlerindeki kölelik savunucusu tıp dergilerinde yayımlanmış, Kuzey'de ise daha o dönemde eleştirilmiştir; dolayısıyla tüm tıp dünyasında oybirliğiyle kabul görmüş bir tanı değildir.",
     "kaynaklar": [
       {
-        "tur": "Birincil Arşiv",
+        "tur": "Birincil Makale",
         "referans": "Samuel A. Cartwright, 'Report on the Diseases and Physical Peculiarities of the Negro Race', New Orleans Medical and Surgical Journal (1851)",
         "kanit_notu": "Kölelerin kaçış arzusunu 'drapetomani' ve çalışma reddini 'dysaesthesia aethiopica' olarak sınıflandıran 1851 tarihli birincil metni sunar.",
         "url": "https://archive.org/details/neworleansmedica7185unse",
@@ -837,7 +844,7 @@
   },
   {
     "id": "toptasi-bimarhanesi-1873",
-    "baslik": "Toptaşı Bimarhanesi: Osmanlı'da Akıl Hastaları, Yoksulluk ve Kapatılma",
+    "baslik": "Toptaşı Bimarhanesi: Osmanlı'da Ruhsal Hastalık, Yoksulluk ve Kapatılma",
     "donem": "1873–1927",
     "yil_siralama": 1873,
     "cografya": "İstanbul, Osmanlı İmparatorluğu / Türkiye",
@@ -868,8 +875,8 @@
         "tur": "Birincil Arşiv",
         "referans": "T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı Osmanlı Arşivi (BOA): A.}MKT.MHM. 467/95 (12 Ramazan 1290 / 3 Kasım 1873); İ..DH. 679/47296 (17 Zilhicce 1290 / 5 Şubat 1874); İ..MMS. 51/2218 (3 Muharrem 1292 / 9 Şubat 1875); DH.MKT. 1504/29 (14 Şaban 1305 / 26 Nisan 1888); DH.MKT. 2279/8 (29 Receb 1317 / 3 Aralık 1899); DH.UMVM. 95/9",
         "kanit_notu": "1873'teki nakil kararını ve gerekçesini, 1874'te nakledilen hastaların giyim ve eşya giderlerini ve sonraki yıllarda bimarhanenin yönetimine dair yazışmaları belgeler. 1927 Bakırköy nakli Cumhuriyet Arşivi'ndedir; künyesi henüz tespit edilmedi.",
-        "url": "https://www.devletarsivleri.gov.tr/",
-        "url_etiketi": "Devlet Arşivleri (BOA)"
+        "url": "https://katalog.devletarsivleri.gov.tr/",
+        "url_etiketi": "Devlet Arşivleri Kataloğu (BOA)"
       },
       {
         "tur": "Hakemli Makale",
@@ -1028,7 +1035,7 @@
       "Ataerkillik ve Kadın Bedeni",
       "Sınıf Ayrımı ve Yoksulluk"
     ],
-    "ozet": "Tıbbın Hafızası yalnızca ihlalleri değil, bilimsel halk sağlığı kazanımlarını ve bu emeğin görünmeyen taşıyıcılarını da belgeler. Edirne ve İstanbul'daki yerel kadın aşıcıların uyguladığı çiçek inokülasyonu (variolasyon) pratiği, Timoni (1714) ve Pylarini'nin (1716) Royal Society bildirileri ile 1717–1721 yıllarında Leydi Mary Wortley Montagu'nun mektupları aracılığıyla Avrupa tıbbına aktarıldı. Ancak yereldeki bu kadın uygulayıcıların bireysel adları kayıtlara geçmedi. 19. yüzyıl sonunda Osmanlı, 1887 Daülkelb Tedavihanesi, 1892'de Telkihhâne-i Şâhâne ve 1893'te Bakteriyolojihâne-i Şâhâne ile yerli aşı üretimine geçti. Bu birikim 1928'de 1267 sayılı Kanunla Merkez Hıfzıssıhha Müessesesi'ne evrildi. Kurum sonradan 4288 sayılı Kanunla Refik Saydam adını aldı.",
+    "ozet": "Bu dosya, çiçek aşısı bilgisinin adsız kadınların halk pratiğinden devletin zorunlu kıldığı kamusal aşılamaya uzanan yolunu izler. Edirne ve İstanbul'daki yerel kadın aşıcıların uyguladığı çiçek inokülasyonu (variolasyon), Timoni (1714) ve Pylarini'nin (1716) Royal Society bildirileri ile Leydi Mary Wortley Montagu'nun 1717–1721 mektupları aracılığıyla Avrupa tıbbına aktarıldı. Bu kadın uygulayıcıların adları kayıtlara geçmedi. 1885 Aşı Nizamnamesi okul, memuriyet ve askerlik için aşı belgesi şartı getirdi; 1894 Nizamnamesi yenidoğanların ilk altı ayda aşılanmasını ve para cezası yaptırımını ekledi. Osmanlı 1892'de Telkihhâne-i Şâhâne ve 1893'te Bakteriyolojihâne-i Şâhâne ile yerli aşı üretimine geçti; bu birikim 1928'de 1267 sayılı Kanunla Merkez Hıfzıssıhha Müessesesi'ne evrildi.",
     "iktidar_faili_ve_mekanizma": "Yüzyıllar süren halk bilgisi ve kadın emeğinin resmî tıp tarihi yazımında anonimleştirilmesi; buna karşılık salgın hastalıklar karşısında kamusal ve ücretsiz aşı egemenliğini kurma çabaları.",
     "silinen_isimler": [
       "18. yüzyıl Edirne ve İstanbul'unda çiçek inokülasyonu bilgisini kuşaklar boyu yaşatan adsız yerel kadın aşıcılar",
@@ -1036,7 +1043,7 @@
     ],
     "arastirma_notu_adsizlik": "Avrupa'ya aktarılan metinlerde Timoni, Pylarini ve Montagu'nun adları özenle kaydedilirken, Edirne'de tekniği bizzat uygulayan yaşlı Rum ve Türk kadınların kendi isimleri arşivlere yazılmamıştır.",
     "direnis_ve_karsi_bellek": "30 Mayıs 1885'te kabul edilen dokuz maddelik ilk Osmanlı Aşı Nizamnamesi devlet/özel okullar, memuriyet ve askerlik için aşı şehadetnamesi zorunluluğu getirdi; Dr. Hüseyin Remzi Bey'in 1892'de Telkihhâne-i Şâhâne'yi kurmasının ardından 21 Temmuz 1894'teki 25 maddelik Nizamname yeni doğan bebeklere ilk 6 ay aşısını ve para cezası yaptırımlarını ekledi. Bu hat, 1904/1915 nizamnameleri ve Cumhuriyet dönemi ücretsiz kamu aşılamasıyla ölümcül çiçek salgınlarını kontrol altına aldı.",
-    "bugunku_izi": "Yerli, şeffaf aşı üretiminin ve yerel halk bilgisine saygı duyan ücretsiz kamusal aşılama programlarının salgın kontrolündeki yaşamsal değerini görünür kılar.",
+    "bugunku_izi": "Ücretsiz kamusal aşılamanın salgın kontrolündeki değeri ile aşı zorunluluğu, yaptırım ve halk bilgisinin tanınması arasındaki denge bugünkü aşı politikası tartışmalarında da sürer.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "1885 düzenlemesi başta okula gidecek çocuklar, memur adayları ve askerî personel olmak üzere belirli gruplar için aşılama ve belgelendirme şartı getirmiş, ancak tüm nüfusu kapsayan evrensel bir zorunluluk oluşturmamıştır; bu kapsamı 1894 tarihli 25 maddelik Aşı Nizamnamesi genişletmiştir. Ayrıca 1885 düzenlemesinin 'dünyadaki ilk zorunlu aşılama yasası' olduğu yönündeki popüler iddialar, uluslararası mevzuat karşılaştırması (örneğin 1853 İngiltere Aşı Yasası) yapılmadan kesin tarihsel öncelik olarak sunulmamalıdır.",
     "kaynaklar": [
@@ -1071,7 +1078,7 @@
     },
     "sensitivity": "low",
     "boardApproval": null,
-    "pairMechanism": null
+    "pairMechanism": "Aşı bilgisinin adsız kadın uygulayıcıların halk pratiğinden devletin zorunlu ve yaptırımlı kamusal aşılamasına dönüşmesi: bilgi resmî tıbba aktarılırken taşıyıcıları adsızlaştı, aşı ise devletin bedene uyguladığı bir yükümlülüğe dönüştü."
   },
   {
     "id": "britanya-hindistani-veba-kamplari-1897",
@@ -1503,8 +1510,8 @@
         "tur": "Birincil Arşiv",
         "referans": "T.C. Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı Osmanlı Arşivi (BOA), İ..HUS. 47/26 (15 Zilhicce 1313 / 28 Mayıs 1896) ve BEO 790/59230 (24 Zilhicce 1313 / 6 Haziran 1896) – İrini Ana Piliyoti'ye Osmanlı ülkesinde tabâbet icrası izni",
         "kanit_notu": "Rum Patrikliği'nin başvurusu üzerine verilen 1896 iradesini ve iznin, iki Amerikalı kadın hekim için 25 Rebiülevvel 1311 (6 Ekim 1893) tarihli Meclis-i Mahsûs-ı Vükelâ kararıyla konan kurala dayandığını belgeler.",
-        "url": "https://www.devletarsivleri.gov.tr/",
-        "url_etiketi": "Devlet Arşivleri (BOA)"
+        "url": "https://katalog.devletarsivleri.gov.tr/",
+        "url_etiketi": "Devlet Arşivleri Kataloğu (BOA)"
       },
       {
         "tur": "Arşiv Yönlendirmesi (Kod Bekleniyor)",
@@ -1553,14 +1560,14 @@
       "Kamu Sağlığı Yönetişimi ve Şeffaflık",
       "Sınıf Ayrımı ve Yoksulluk"
     ],
-    "ozet": "Türkiye Cumhuriyeti'nin ilk devlet sanatoryumu olan Heybeliada Sanatoryumu, 15 Ağustos 1924'te kısıtlı bir bütçeyle 16 yatakla çalışmaya başladı. Dr. Tevfik İsmail Gökçe ve Dr. Zülfü Sami Özgen'in uzun başhekimlikleri döneminde açık hava kürü, beslenme ve dinlenmeye dayalı veremle mücadele modelinin merkezi oldu. Sanatoryum, çalışabilecek durumdaki hastalara saat tamirciliği, fotoğrafçılık, çorapçılık, saraçlık ve daktilografi gibi meslekler öğreten bir rehabilitasyon merkezi kurdu. Kurum aynı zamanda erken antibiyotik çağının klinik araştırma yeriydi: Gökçe, 1952'de sanatoryumda izoniazid ile yapılan klinik deneyleri yayımladı. Antibiyotiklerle sanatoryum dönemi sona erdi; kurum 2000'lerin ortasında kapandı ve yapılar bugün koruma tartışmalarının konusu.",
+    "ozet": "Türkiye Cumhuriyeti'nin ilk devlet sanatoryumu olan Heybeliada Sanatoryumu, 15 Ağustos 1924'te kısıtlı bir bütçeyle 16 yatakla çalışmaya başladı ve açık hava kürü, beslenme ve dinlenmeye dayalı veremle mücadele modelinin merkezi oldu. Yılmaz'ın (2014) gösterdiği gibi, verem hastalarını toplumdan ayıran sanatoryum aynı anda bir tedavi ve denetim kurumuydu; hastaların gündelik yaşamı kurum disiplinine bağlıydı. Çalışabilecek durumdaki hastalara saat tamirciliği, fotoğrafçılık, çorapçılık, saraçlık ve daktilografi öğreten bir rehabilitasyon merkezi kuruldu. Kurum erken antibiyotik çağında klinik araştırma yeriydi: Başhekim Dr. Tevfik İsmail Gökçe 1952'de sanatoryumda izoniazid ile yapılan klinik deneyleri yayımladı. Hastaların bu deneyler hakkında nasıl bilgilendirildiği bilinmiyor. Antibiyotiklerle sanatoryum dönemi sona erdi ve kurum 2000'lerin ortasında kapandı.",
     "iktidar_faili_ve_mekanizma": "Verem hastasının toplumdan ayrılması ve kurum içi disiplin; sanatoryumun aynı anda sağlık ve denetim kurumu olması (Yılmaz, 2014); yoksul hastaların erişimi ile devlet himayesi arasındaki ilişki.",
     "silinen_isimler": [
       "Sanatoryum kayıtlarında yalnızca hasta numarasıyla geçen, çoğu genç ve yoksul verem hastaları",
       "Kurumu ayakta tutan hemşireler, yardımcı personel ve atölye ustaları"
     ],
     "direnis_ve_karsi_bellek": "Rehabilitasyon atölyeleriyle hastaların meslek edinip topluma dönmesi; İstanbul Verem Savaş Derneği (1927) gibi sivil örgütlenmeler; sanatoryumda tedavi gören yazarların (ör. Rıfat Ilgaz) verem deneyimini edebiyata taşıması.",
-    "bugunku_izi": "Tüberküloz Türkiye'de ve dünyada sürüyor; izolasyon, zorunlu tedavi ve damga etiği tartışmaları güncel. Kapalı yapıların müze ve koruma önerileri (Avcı-Hoşanlı ve Değirmencioğlu, 2024; Kaynak Altıngüzgün ve Atik, 2024).",
+    "bugunku_izi": "Tüberküloz Türkiye'de ve dünyada sürüyor; izolasyon, zorunlu tedavi ve damga etiği tartışmaları güncel. Kapalı yapıların müze olarak korunmasına yönelik öneriler de vardır (Avcı-Hoşanlı ve Değirmencioğlu, 2024; Kaynak Altıngüzgün ve Atik, 2024).",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "Kapanış yılı kaynaklarda 2004 ve 2005 olarak farklı verilir. 1952 izoniazid deneylerinde hastaların nasıl bilgilendirildiği ve onamlarının nasıl alındığı bilinmiyor; dosya bunu bir suçlama olarak değil, arşivde açık bir soru olarak işaretler. Başhekimlik dönemlerinin başlangıç tarihleri kaynaklarda farklıdır.",
     "kaynaklar": [
@@ -1664,7 +1671,7 @@
     },
     "sensitivity": "low",
     "boardApproval": null,
-    "pairMechanism": null,
+    "pairMechanism": "Erken Cumhuriyet'in kırsal salgın seferberliğinde ücretsiz tedavi ile zorunlu muayene, tarama ve bedenî çalışma yükümlülüğünün aynı kamu sağlığı aygıtında birleşmesi; hem hizmetin hem yükümlülüğün kırsal yoksul nüfusa yönelmesi.",
     "duzeltmeler": [
       {
         "tarih": "18 Aralık 2026",
@@ -1767,7 +1774,7 @@
       "Sınıf Ayrımı ve Yoksulluk",
       "Savaş Esirleri ve Devlet Şiddeti"
     ],
-    "ozet": "20. yüzyılda öjeni yalnızca totaliter rejimlere özgü değildi; demokratik ülkelerde de ana akım tıp ve hukuk desteği gördü. ABD Yüksek Mahkemesi'nin 1927 tarihli 'Buck v. Bell' kararının ardından ülke genelinde 60.000'den fazla kişi (çoğunluğu yoksul kadınlar, engelliler ve azınlıklar) zorla kısırlaştırıldı. İsveç'te 1934–1975 arasında çıkarılan yasalarla on binlerce yurttaş (önemli bir kısmı kurumsal baskı ve sosyal yardım şartıyla) kısırlaştırıldı. Nazi Almanyası ise bu mantığı uç noktaya taşıyarak 1939–1941 arasında doktorlar eliyle yürüttüğü 'Aktion T4' programında yaklaşık 70.000 engelli ve psikiyatri hastasını sistematik olarak öldürdü.",
+    "ozet": "20. yüzyılda öjeni yalnızca totaliter rejimlere özgü değildi; demokratik ülkelerde de ana akım tıp ve hukuk desteği gördü. ABD Yüksek Mahkemesi'nin 1927 tarihli 'Buck v. Bell' kararının ardından ülke genelinde 60.000'den fazla kişi (çoğunluğu yoksul kadınlar, engelli kişiler ve azınlıklar) zorla kısırlaştırıldı. İsveç'te 1934–1975 arasında çıkarılan yasalarla on binlerce yurttaş (önemli bir kısmı kurumsal baskı ve sosyal yardım şartıyla) kısırlaştırıldı. Nazi Almanyası ise bu mantığı uç noktaya taşıyarak 1939–1941 arasında doktorlar eliyle yürüttüğü 'Aktion T4' programında yaklaşık 70.000 engelli ve psikiyatri hastasını sistematik olarak öldürdü.",
     "iktidar_faili_ve_mekanizma": "'Biyolojik ıslah' iddiasıyla devletlerin, mahkemelerin ve tıp kurumlarının engelli ve yoksul bireylerin üreme ve yaşam hakkını gasp etmesi.",
     "silinen_isimler": [
       "Carrie Buck (Buck v. Bell davasının öznesi)",
@@ -2151,7 +2158,7 @@
       "Engellilik ve Öjeni",
       "Ataerkillik ve Kadın Bedeni"
     ],
-    "ozet": "İki ayrı kıtada kurumsal bakım altındaki engelli ve akıl sağlığı hastalarının kendi rızaları olmadan ağır tıbbi müdahale ve deney nesnesine dönüştürülmesi, kurumsal rıza ihmallerinin çarpıcı örneklerini oluşturdu. [Lobotomi Dalgaları · 1935–1950'ler]: Portekizli nörolog António Egas Moniz'in 1935'te geliştirdiği prefrontal lökotomiye 1949'da Nobel Tıp Ödülü verilmesi, ağır psikiyatrik müdahaleleri hızlandırdı. ABD'de Walter Freeman ve James Watts'ın uyguladığı lobotomilerin yaklaşık yüzde 60'ı kadınlara yapıldı. 1941'de 23 yaşındayken rızası olmadan babasının izniyle ameliyat edilip konuşma ve hareket yetisini yitiren Rosemary Kennedy bunlardan biridir.\n\n[Vipeholm · 1945–1955] İsveç'teki Vipeholm Hastanesi'nde ise zihinsel engelli hastalara şeker ile diş çürüğü ilişkisini ölçmek için rızaları olmadan yüksek şekerli yapışkan karameller verilerek ağır diş hasarı oluşturuldu.",
+    "ozet": "İki ayrı kıtada kurumsal bakım altındaki engelli ve akıl sağlığı hastalarının kendi rızaları olmadan ağır tıbbi müdahale ve deney nesnesine dönüştürülmesi, kurumsal rıza ihmallerinin çarpıcı örneklerini oluşturdu. [Lobotomi Dalgaları · 1935–1950'ler]: Portekizli nörolog António Egas Moniz'in 1935'te geliştirdiği prefrontal lökotomiye 1949'da Nobel Tıp Ödülü verilmesi, ağır psikiyatrik müdahaleleri hızlandırdı. ABD'de Walter Freeman ve James Watts'ın uyguladığı lobotomilerin yaklaşık yüzde 60'ı kadınlara yapıldı. 1941'de 23 yaşındayken rızası olmadan babasının izniyle ameliyat edilip konuşma ve hareket yetisini yitiren Rosemary Kennedy bunlardan biridir.\n\n[Vipeholm · 1945–1955] İsveç'teki Vipeholm Hastanesi'nde ise zihinsel engeli olan hastalara şeker ile diş çürüğü ilişkisini ölçmek için rızaları olmadan yüksek şekerli yapışkan karameller verilerek ağır diş hasarı oluşturuldu.",
     "iktidar_faili_ve_mekanizma": "Kurumsal psikiyatri otoritesinin toplumsal cinsiyet uyumsuzluğunu ve engelliliği geri dönüşsüz beyin müdahaleleriyle bastırması; kapalı bakım kurumlarındaki hastaların denekleştirilmesi.",
     "silinen_isimler": [
       "Rosemary Kennedy",
@@ -2412,7 +2419,7 @@
       "Engellilik ve Öjeni",
       "Ataerkillik ve Kadın Bedeni"
     ],
-    "ozet": "Soğuk Savaş ve nükleer program döneminde ABD kurumları rızasız yüzlerce radyasyon deneyi yürüttü. 1945'te trafik kazasıyla askeri hastaneye getirilen siyah inşaat işçisi Ebb Cade ('HP-12'), haberi olmadan plütonyum enjekte edilen ilk insan oldu ve kemik/diş örnekleri için tedavisi geciktirildi. Vanderbilt Üniversitesi'nde 829 yoksul hamile kadına 'vitamin içeceği' diye radyoaktif demir (Fe-59) verildi; Massachusetts'teki Fernald Okulu'nda ise zihinsel engelli erkek çocuklara 'bilim kulübü' adı altında radyoaktif kalsiyum ve demir katkılı kahvaltılık gevrek yedirildi.",
+    "ozet": "Soğuk Savaş ve nükleer program döneminde ABD kurumları rızasız yüzlerce radyasyon deneyi yürüttü. 1945'te trafik kazasıyla askeri hastaneye getirilen siyah inşaat işçisi Ebb Cade ('HP-12'), haberi olmadan plütonyum enjekte edilen ilk insan oldu ve kemik/diş örnekleri için tedavisi geciktirildi. Vanderbilt Üniversitesi'nde 829 yoksul hamile kadına 'vitamin içeceği' diye radyoaktif demir (Fe-59) verildi; Massachusetts'teki Fernald Okulu'nda ise zihinsel engeli olan erkek çocuklara 'bilim kulübü' adı altında radyoaktif kalsiyum ve demir katkılı kahvaltılık gevrek yedirildi.",
     "iktidar_faili_ve_mekanizma": "Ulusal güvenlik gizliliği bahanesiyle hastane, üniversite ve devlet kurumlarının yoksul, siyah, hamile ve engelli bireylerden bilgi ve rıza esirgemesi.",
     "silinen_isimler": [
       "Ebb Cade (HP-12 koduyla gizlenen ilk plütonyum enjeksiyonu hastası)",
@@ -2733,14 +2740,14 @@
       "Engellilik ve Öjeni"
     ],
     "ozet": "6 Mayıs 1953'te Birleşik Krallık'ın Porton Down kimyasal savaş araştırma tesisinde, testlere 'gönüllü' olarak katılan 20 yaşındaki hava kuvvetleri teknisyeni Ronald Maddison'ın koluna sıvı sarin uygulandı ve Maddison aynı gün öldü. 1953'te gizli yapılan ölüm soruşturması 'talihsiz kaza' kararı verdi; 2004'te yeniden açılan soruşturmada jüri 'hukuka aykırı öldürme' kararına vardı. Aynı yıllarda Montreal'deki Allan Memorial Enstitüsü'nde psikiyatrist D. Ewen Cameron, depresyon ve başka şikâyetlerle başvuran hastalara yoğun elektroşok, haftalarca ilaçla uyutma ve banttan tekrar tekrar dinletilen mesajlarla düşünce örüntülerini silmeyi amaçlayan 'depatterning' uygulamaları yaptı. Bu çalışmalar kısmen ABD Merkezi İstihbarat Teşkilatı (CIA) bağlantılı gizli fonlarla, kısmen Kanada hükümetinin araştırma hibeleriyle desteklendi.",
-    "iktidar_faili_ve_mekanizma": "Soğuk Savaş'ın güvenlik kaygısıyla askerî ve istihbarat kurumlarının insan üzerinde deneyleri finanse etmesi ya da yürütmesi. Porton Down'da askerler hiyerarşi içinde 'gönüllü' olarak katıldı ve verilen onamın içeriği sonradan tartışma konusu oldu; Montreal'de tedavi arayan hastalar ve aileleri uygulamanın deneysel niteliği ve fon kaynağı konusunda bilgilendirilmedi. İki örnekte de bilgilendirilmiş onam, gizlilik ve güvenlik gerekçelerinin gerisinde kaldı.",
+    "iktidar_faili_ve_mekanizma": "Soğuk Savaş'ın güvenlik kaygısıyla askerî ve istihbarat kurumlarının insan üzerinde deneyleri finanse etmesi ya da yürütmesi. Porton Down'da askerler hiyerarşi içinde 'gönüllü' olarak katıldı ve verilen onamın içeriği sonradan tartışma konusu oldu; Montreal'de tedavi arayan hastalar ve aileleri uygulamanın deneysel niteliği ve fon kaynağı konusunda bilgilendirilmedi. İki örnekte de aydınlatılmış onam, gizlilik ve güvenlik gerekçelerinin gerisinde kaldı.",
     "silinen_isimler": [
       "Porton Down'da testlere 'gönüllü' olarak katılan ve 2008 uzlaşmasındaki toplu talepte yer alan 360 eski asker",
       "Allan Memorial'da 'depatterning' uygulanan, bellek kaybı ve kalıcı zarar bildiren hastalar ve bunun yükünü on yıllarca taşıyan aileleri"
     ],
     "arastirma_notu_adsizlik": "Maddison'ın adı ailesinin yarım asırlık mücadelesiyle kayda geçti. Montreal hastalarının çoğu ise yalnızca tazminat başvurularında ve dava dosyalarında, çoğu zaman yakınlarının anlatımıyla görünür.",
     "direnis_ve_karsi_bellek": "Maddison'ın ailesi ve Porton Down veteranları yıllarca süren kampanyalarla 2004 soruşturmasını ve 2008 uzlaşmasını sağladı; Savunma Bakanlığı 2006'da 'hukuka aykırı öldürme' kararını bozdurma talebinden vazgeçti ve 31 Ocak 2008'de 360 veteranla 3 milyon sterlinlik uzlaşmaya varıp Parlamento'da yazılı özür açıkladı. Montreal'de hastalar ve aileleri 1980'lerden beri tazminat için mücadele etti; Kanada Adalet Bakanlığı'nın Mayıs 1986 tarihli Cooper raporu uygulamaları beyne yönelik savunulamaz saldırılar olarak nitelendirdi ve 1992'de bir kararname, 'depatterning' uygulanan hastalara sorumluluk kabul edilmeksizin 100.000 dolarlık ex gratia ödeme öngördü. Hastaların yakınlarının açtığı toplu davaya Quebec Yüksek Mahkemesi Temmuz 2025'te izin verdi. ABD'de ise aralarında Velma Orlikow'un da bulunduğu eski hastalar, Cameron'un araştırmasının CIA fonlarıyla yürütüldüğü gerekçesiyle Federal Haksız Fiil Sorumluluğu Yasası kapsamında ABD hükümetine dava açtı (Orlikow v. United States, 682 F. Supp. 77, 1988).",
-    "bugunku_izi": "Porton Down davası, askerî araştırmalarda gönüllülüğün hiyerarşi içinde nasıl sınırlandığını gösteren bir emsal olarak anılır. Montreal'deki toplu dava, hastaların yanı sıra yakın aile üyelerini ve terekeleri de kapsar; böylece zararın kuşaklar boyunca sürdüğü yargı önünde tartışmaya açılmış oldu. İki örnek, güvenlik gerekçesiyle yürütülen araştırmalarda da bağımsız etik denetimin ve bilgilendirilmiş onamın gizlilikten önce gelmesi gerektiğini hatırlatır.",
+    "bugunku_izi": "Porton Down davası, askerî araştırmalarda gönüllülüğün hiyerarşi içinde nasıl sınırlandığını gösteren bir emsal olarak anılır. Montreal'deki toplu dava, hastaların yanı sıra yakın aile üyelerini ve terekeleri de kapsar; böylece zararın kuşaklar boyunca sürdüğü yargı önünde tartışmaya açılmış oldu. İki örnek, güvenlik gerekçesiyle yürütülen araştırmalarda da bağımsız etik denetimin ve aydınlatılmış onamın gizlilikten önce gelmesi gerektiğini hatırlatır.",
     "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
     "belirsizlik_ve_sinir": "(1) Maddison için verilen 'hukuka aykırı öldürme' kararının dayanağı jüri tarafından belirtilmedi; mahkeme kararı onam eksikliğini ve ağır ihmali olası dayanaklar arasında sayar. (2) 2008 uzlaşması sorumluluk kabulü olmaksızın, tam ve nihai çözüm olarak yapıldı. (3) Cooper raporu hükümetin hukuki ya da ahlaki sorumluluğunu kabul etmedi. Torbay'a (2023) göre Cameron fonun CIA'dan geldiğini büyük olasılıkla bilmiyordu; dosya bu konuda hüküm kurmaz. (4) Montreal toplu davası sürmektedir; izin kararı davacıların haklı bulunduğu anlamına gelmez. Davalı kurumlar hakkında sonuç çıkarılmaz, kurum ve mekanizma dili kullanılır.",
     "kaynaklar": [
@@ -2754,7 +2761,7 @@
       {
         "tur": "Hakemli Makale",
         "referans": "U. Schmidt, 'Cold War at Porton Down: Informed Consent in Britain's Biological and Chemical Warfare Experiments', Cambridge Quarterly of Healthcare Ethics, 15(4), 2006 (PMID: 17066763)",
-        "kanit_notu": "Maddison soruşturmasında tarihsel bilirkişi olarak görev yapan yazarın, Porton Down deneylerinde bilgilendirilmiş onamın tarihine ilişkin incelemesidir.",
+        "kanit_notu": "Maddison soruşturmasında tarihsel bilirkişi olarak görev yapan yazarın, Porton Down deneylerinde aydınlatılmış onamın tarihine ilişkin incelemesidir.",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1832084/",
         "url_etiketi": "PubMed Central"
       },
@@ -2810,7 +2817,7 @@
     },
     "sensitivity": "medium",
     "boardApproval": null,
-    "pairMechanism": "Devletin güvenlik gerekçesiyle, askerî ya da istihbarat bağlantılı fonlarla yürütülen deneylerde 'gönüllülük' ve 'tedavi' çerçevesinin bilgilendirilmiş onamın yerine geçmesi; zararın on yıllar sonra soruşturma, uzlaşma ve dava yoluyla tanınması."
+    "pairMechanism": "Devletin güvenlik gerekçesiyle, askerî ya da istihbarat bağlantılı fonlarla yürütülen deneylerde 'gönüllülük' ve 'tedavi' çerçevesinin aydınlatılmış onamın yerine geçmesi; zararın on yıllar sonra soruşturma, uzlaşma ve dava yoluyla tanınması."
   },
   {
     "id": "misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955",
@@ -2899,7 +2906,7 @@
     "belirsizlik_ve_sinir": "Río Piedras denemesi sırasında hayatını kaybeden üç kadın için otopsi yapılmadığından, bu ölümlerin ilaçla nedensellik ilişkisi tarihsel olarak ne kesinleştirilebilmiş ne de dışlanabilmiştir. Dolayısıyla bu ölümler doğrudan ilacın sonucuymuş gibi sunulmamalıdır; temel etik ihlal, kadınların deneysel riskler konusunda tam bilgilendirilmemesi ve yaşanan üç ölümün otopsi ile bağımsız klinik inceleme yapılmadan çalışmayla 'ilgisiz' sayılarak kapatılmasıdır.",
     "kaynaklar": [
       {
-        "tur": "Birincil Arşiv",
+        "tur": "Birincil Makale",
         "referans": "Gregory Pincus, John Rock, Celso-Ramón García et al., 'Fertility control with oral medication', American Journal of Obstetrics and Gynecology, 75(6), Haziran 1958, 1333–1346 (PMID: 13545267)",
         "kanit_notu": "Río Piedras ve saha denemelerinin ilk klinik raporunu, yan etki bildirimlerinin değerlendirilme biçimini birincil yayın üzerinden belgeler.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/13545267/",
@@ -2949,12 +2956,12 @@
       "Engellilik ve Öjeni",
       "Sınıf Ayrımı ve Yoksulluk"
     ],
-    "ozet": "New York'taki Willowbrook Devlet Okulu'nda kalan zihinsel engelli çocuklara, hepatit aşısı geliştirmek amacıyla kasıtlı olarak hepatit virüsü bulaştırıldı. Kuruma yer bulmakta çaresiz kalan ailelere, çocuklarının kabulü için bu araştırmaya onay vermeleri yönünde örtülü baskı uygulandı. 1966'da Harvardlı anestezist Dr. Henry K. Beecher, New England Journal of Medicine dergisinde Willowbrook dahil 22 etik dışı klinik çalışmayı ifşa ederek modern tıp etiğinin içeriden dönüşümünü başlattı.",
+    "ozet": "New York'taki Willowbrook Devlet Okulu'nda kalan zihinsel engeli olan çocuklara, hepatit aşısı geliştirmek amacıyla kasıtlı olarak hepatit virüsü bulaştırıldı. Kuruma yer bulmakta çaresiz kalan ailelere, çocuklarının kabulü için bu araştırmaya onay vermeleri yönünde örtülü baskı uygulandı. 1966'da Harvardlı anestezist Dr. Henry K. Beecher, New England Journal of Medicine dergisinde Willowbrook dahil 22 etik dışı klinik çalışmayı ifşa ederek modern tıp etiğinin içeriden dönüşümünü başlattı.",
     "iktidar_faili_ve_mekanizma": "Kurumsal bakım bağımlılığı ve yetersiz kamu hizmetlerinin yarattığı çaresizliğin ebeveyn onamını zorlayıcı biçimde kullanması.",
     "silinen_isimler": [
       "Willowbrook Devlet Okulu'ndaki zihinsel engelli çocuklar"
     ],
-    "direnis_ve_karsi_bellek": "Dr. Henry K. Beecher'ın kendi meslektaşlarının etik ihlallerini 1966'da New England Journal of Medicine'de yayımlayarak kurumsal öz-eleştiri başlatması; engelli hakları savunucularının mücadelesiyle kurumun ağır koşullarının ifşa edilmesi ve çocuk araştırmalarında özel koruma kurallarının getirilmesi. Britanya'da hekim Maurice Pappworth, 1962'de Twentieth Century dergisinde yayımladığı uyarıyı 1967'de Human Guinea Pigs kitabında, aralarında çocuklar, zihinsel engelliler ve mahkûmlar üzerindeki deneylerin de bulunduğu kaynaklı örneklerle genişletti. Kitap Kraliyet Hekimler Koleji'nin reformlarını ve Britanya'da insan üzerinde araştırma etiği düzenlemelerini hızlandırdı; Pappworth ise meslektaşlarından yoğun eleştiri gördü ve Koleje üyelik (FRCP) ancak 1993'te verildi.",
+    "direnis_ve_karsi_bellek": "Dr. Henry K. Beecher'ın kendi meslektaşlarının etik ihlallerini 1966'da New England Journal of Medicine'de yayımlayarak kurumsal öz-eleştiri başlatması; engelli hakları savunucularının mücadelesiyle kurumun ağır koşullarının ifşa edilmesi ve çocuk araştırmalarında özel koruma kurallarının getirilmesi. Britanya'da hekim Maurice Pappworth, 1962'de Twentieth Century dergisinde yayımladığı uyarıyı 1967'de Human Guinea Pigs kitabında, aralarında çocuklar, zihinsel engeli olan kişiler ve mahkûmlar üzerindeki deneylerin de bulunduğu kaynaklı örneklerle genişletti. Kitap Kraliyet Hekimler Koleji'nin reformlarını ve Britanya'da insan üzerinde araştırma etiği düzenlemelerini hızlandırdı; Pappworth ise meslektaşlarından yoğun eleştiri gördü ve Koleje üyelik (FRCP) ancak 1993'te verildi.",
     "bugunku_izi": "Çocuklar ve karar verme yeterliliği sınırlı bireylerde araştırma yapılmasının ancak doğrudan yarar veya minimal risk şartıyla ve bağımsız etik kurul denetimiyle mümkün olması. İrlanda'da Anne-Bebek Evleri Soruşturma Komisyonu'nun Nihai Raporu (12 Ocak 2021), 1922–1998 döneminde çocuklar üzerinde 13 aşı denemesi saptadı; bunların 7'si komisyonun incelediği kurumlarda, 1934–1973 arasında, Wellcome Vakfı ve Glaxo Laboratuvarları'nın ürünleriyle yapılmıştı. Rapor denemelerin dönemin ilgili düzenlemelerine uygun yürütülmediğini belirtti; komisyonun çocuklarda aşıya bağlı zarar kanıtı bulunmadığı yönündeki bulgusu ise hayatta kalanlarca eleştirildi.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "Araştırmacılar o dönem kurumda hepatitin zaten neredeyse tüm çocuklara bulaştığını savunmuş; ancak modern biyoetik bu savunmanın kasıtlı enfeksiyonu ve zorlayıcı kayıt koşulunu meşrulaştırmadığında hemfikir olmuştur.",
@@ -3348,7 +3355,7 @@
     "eksenler": [
       "Sınıf Ayrımı ve Yoksulluk"
     ],
-    "ozet": "5 Ocak 1961'de kabul edilen 224 sayılı Sağlık Hizmetlerinin Sosyalleştirilmesi Hakkında Kanun (RG 12.01.1961, Sayı 10705) ve mimarı Prof. Dr. Nusret Fişek, sağlığı büyük kent hastanelerinde tedaviye indirgeyen parçalı düzene karşı koruyucu hekimliği ve nüfus temelli birinci basamağı kurdu. 1963'te Muş'ta başlatılan modelde her 5.000–10.000 kişiye bir 'sağlık ocağı' ve kırsal köylere 'sağlık evi' planlanarak ebe, hemşire ve hekimin ekip halinde ücretsiz hizmet vermesi hedeflendi. Bu yaklaşım, 1978 DSÖ Alma-Ata Temel Sağlık Hizmetleri Bildirgesi'nden 17 yıl önce sosyal devlet anlayışını somutlaştırdı.",
+    "ozet": "5 Ocak 1961'de kabul edilen 224 sayılı Sağlık Hizmetlerinin Sosyalleştirilmesi Hakkında Kanun (RG 12.01.1961, Sayı 10705) ve mimarı Prof. Dr. Nusret Fişek, sağlığı büyük kent hastanelerinde tedaviye indirgeyen parçalı düzene karşı koruyucu hekimliği ve nüfus temelli birinci basamağı kurdu. 1963'te Muş'ta başlatılan modelde her 5.000–10.000 kişiye bir 'sağlık ocağı' ve kırsal köylere 'sağlık evi' planlanarak ebe, hemşire ve hekimin ekip halinde ücretsiz hizmet vermesi hedeflendi. Bu yaklaşım, 1978 DSÖ Alma-Ata Temel Sağlık Hizmetleri Bildirgesi'nden 17 yıl önce sosyal devlet anlayışını somutlaştırdı. Model sonraki on yıllarda mali kaynak yetersizlikleri ve hekim dağılımındaki dengesizlikler nedeniyle ülke çapında eşit biçimde uygulanamadı.",
     "iktidar_faili_ve_mekanizma": "Yoksul kırsal bölgeleri temel sağlık hizmetinin dışında bırakan kent-merkezli tedavi politikaları; sonraki on yıllarda sosyalleştirme bütçesinin ve personel yatırımlarının daraltılması.",
     "silinen_isimler": [
       "Kırsal Anadolu'da hekime ulaşamadan önlenebilir bebek ve anne ölümleriyle karşılaşan aileler",
@@ -4193,7 +4200,7 @@
     },
     "sensitivity": "medium",
     "boardApproval": null,
-    "pairMechanism": null
+    "pairMechanism": "Çevresel kanserojen maruziyetini belgeleyen hekimlerin uyarıları ile bu bilginin kamuya ve maruz kalan topluluklara ulaşma mücadelesi: Kapadokya'da erionit, kırsal Anadolu'da ev yapımında asbest ve Dilovası'nda sanayi kirliliği aynı 'bilme hakkı' gerilimini taşır."
   },
   {
     "id": "nufus-planlamasi-kanunu-ve-es-rizasi-1983",
@@ -4350,11 +4357,18 @@
         "url_etiketi": "DOI"
       },
       {
-        "tur": "Uluslararası Bildirge / Mahkeme Kararı",
-        "referans": "WTO, Declaration on the TRIPS Agreement and Public Health (Doha Declaration, WT/MIN(01)/DEC/2, 2001); Treatment Action Campaign (TAC) & FDA Parallel Track Archives",
-        "kanit_notu": "2001 DTÖ Doha Bildirgesi'ni ve Güney Afrika TAC'nin uygun fiyatlı antiretrovirallere erişim zaferini birincil belgelerle belgeler.",
+        "tur": "Uluslararası Bildirge",
+        "referans": "WTO, Declaration on the TRIPS Agreement and Public Health (Doha Declaration), WT/MIN(01)/DEC/2, 14 Kasım 2001",
+        "kanit_notu": "DTÖ üyelerinin Kasım 2001'de kabul ettiği, TRIPS Anlaşması'nın üyelerin halk sağlığını koruma önlemlerini engellemediğini ve engellememesi gerektiğini, her üyenin zorunlu lisans verme hakkı olduğunu teyit eden bildirgenin metni.",
         "url": "https://www.wto.org/english/thewto_e/minist_e/min01_e/mindecl_trips_e.htm",
         "url_etiketi": "DTÖ Doha Metni"
+      },
+      {
+        "tur": "Kurumsal Basın Açıklaması",
+        "referans": "Médecins Sans Frontières (Sınır Tanımayan Doktorlar) Access Campaign, 'Drug Companies in South Africa Capitulate Under Barrage of Public Pressure', Pretoria, 19 Nisan 2001",
+        "kanit_notu": "39 ilaç şirketinin 19 Nisan 2001'de Güney Afrika hükümetine karşı açtıkları davayı koşulsuz geri çektiğini duyurur ve Treatment Action Campaign'in (TAC) başı Zackie Achmat'ın açıklamasını aktarır; kampanyanın taraflarından birinin açıklamasıdır.",
+        "url": "https://msfaccess.org/drug-companies-south-africa-capitulate-under-barrage-public-pressure",
+        "url_etiketi": "MSF Access Campaign"
       },
       {
         "tur": "Hakemli Makale",
@@ -5110,7 +5124,7 @@
       "Doğum sırasında tıbbi gereklilik açıklaması ve onamı olmaksızın uygulanan rutin müdahalelere, saygısızlığa veya geç tanıya maruz kalan kadınlar"
     ],
     "direnis_ve_karsi_bellek": "Latin Amerika'da 'obstetrik şiddet' kavramının yasalara girmesi; Wanda Irving'in kurduğu 'Dr. Shalon's Maternal Action Project' ve DSÖ'nün 2014 'Saygılı Anne Bakımı' bildirgesi.",
-    "bugunku_izi": "Modern obstetrik ve jinekolojide klinik güvenliği saygılı dinleme, aydınlatılmış onam, doğum sonrası uyarı işaretlerinin ciddiyetle izlenmesi (CDC 'Hear Her' kampanyası) ve ırksal/sınıfsal eşitlikle birleştirme gerekliliği. İrlanda'da doğumda leğen kemiğinin ana eklemlerinden birinin kesildiği simfizyotomi ameliyatı, BM İnsan Hakları Komitesi'nin 2014 tespitine göre 1944–1987 arasında yaklaşık 1.500 kız çocuğu ve kadına özgür ve bilgilendirilmiş onamları olmadan uygulandı; Komite hızlı, bağımsız ve kapsamlı bir soruşturma başlatılmasını istedi.",
+    "bugunku_izi": "Modern obstetrik ve jinekolojide klinik güvenliği saygılı dinleme, aydınlatılmış onam, doğum sonrası uyarı işaretlerinin ciddiyetle izlenmesi (CDC 'Hear Her' kampanyası) ve ırksal/sınıfsal eşitlikle birleştirme gerekliliği. İrlanda'da doğumda leğen kemiğinin ana eklemlerinden birinin kesildiği simfizyotomi ameliyatı, BM İnsan Hakları Komitesi'nin 2014 tespitine göre 1944–1987 arasında yaklaşık 1.500 kız çocuğu ve kadına özgür ve aydınlatılmış onamları olmadan uygulandı; Komite hızlı, bağımsız ve kapsamlı bir soruşturma başlatılmasını istedi.",
     "kanit_seviyesi": "Hakemli Güncel Bilimsel Makale",
     "belirsizlik_ve_sinir": "Hastane temelli doğum bakımı anne ve bebek ölümlerini tarih boyunca büyük ölçüde azaltmıştır; dosya hastanede doğumu değil, bakımın saygı, onam ve eşitlik boyutundaki açıkları ele alır. 2019 CDC verileri teknik kapasitenin tek başına yetmediğini, kadınların bildirimlerinin dinlenmesinin ve eşit bakım kalitesinin ayrılmaz olduğunu gösterir. Hastanede doğumun erken döneminde muayene eden ellerle taşınan lohusa humması ve dışlanan bulgu için bkz. Semmelweis dosyası.",
     "kaynaklar": [

@@ -162,6 +162,10 @@ function main() {
     "yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973",
     "porton-down-ve-montreal-guvenlik-deneyleri-1953",
     "hwang-ve-he-embriyo-arastirmasi-2004",
+    "osmanli-ebelik-ve-frengi-denetimi",
+    "osmanli-cumhuriyet-asi-hafizasi-telkihhane-1892",
+    "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926",
+    "asbest-mezotelyoma-ve-dilovasi-1978",
   ]);
   for (const [locLabel, arr] of [["TR", tr.vakalar], ["EN", en.vakalar]]) {
     for (const c of arr) {
@@ -254,7 +258,7 @@ function main() {
   const enCitations = en.vakalar.reduce((sum, v) => sum + v.kaynaklar.length, 0);
   const expectedMasterBib = trCitations + tr.etik.length;
   assert.equal(trCitations, enCitations, "TR and EN total case citations must match");
-  assert.ok(trCitations >= 419, `Expected >= 419 case citations, got ${trCitations}`);
+  assert.ok(trCitations >= 421, `Expected >= 421 case citations, got ${trCitations}`);
 
   // Verify Y1 badge-vs-source-tier alignment, Y2 honest search labels, Y4 per-citation URL parity, and TR===EN tier counts
   const searchUrlPattern =
@@ -540,6 +544,7 @@ function main() {
       "442 kayıt", "442 entries", "31+29", "60 gölge", "60 shadow",
       "410 vaka kaynağı", "410 dossier sources", "459 kayıt", "459 entries",
       "411 vaka kaynağı", "411 dossier sources", "460 kayıt", "460 entries",
+      "419 vaka kaynağı", "419 dossier sources", "468 kayıt", "468 entries",
     ]) {
       assert.ok(!rawDocLower.includes(stale), `Stale counter '${stale}' found in ${label} (${relPath})`);
     }
@@ -594,7 +599,7 @@ function main() {
     "vaka (`47`)", "(`17+11`)", "etik eşik (`26`)", "nesne (`9`)",
     "43 etik/hukuki", "43 bioethical", "14 gündelik", "14 everyday", "(`24+20`)", "etik eşik (`43`)", "nesne (`14`)",
     "75 vaka", "75 cases", "75 belgeli", "75 vakalık", "(`75`)", "(`27+27`)", "`385` vaka", ">= 385", "434 kaynak", "75/75",
-    "76 vaka", "76 cases", "76 belgeli", "76 vakalık", "(`76`)", "(`31+29`)", "`393` vaka", ">= 393", "442 kaynak", "`410` vaka", ">= 410", "459 kaynak", "`411` vaka", ">= 411", "460 kaynak",
+    "76 vaka", "76 cases", "76 belgeli", "76 vakalık", "(`76`)", "(`31+29`)", "`393` vaka", ">= 393", "442 kaynak", "`410` vaka", ">= 410", "459 kaynak", "`411` vaka", ">= 411", "460 kaynak", "`419` vaka", ">= 419", "468 kaynak",
   ];
   for (const docRel of [
     "README.md",
@@ -807,6 +812,57 @@ function main() {
   }
   if (britHits.length > 0) {
     console.warn(`[INFO] Potential UK spellings (${britHits.length}): ${britHits.join(", ")}`);
+  }
+
+  // G70 Editorial term guard (§2.1-C): Turkish editorial text uses 'aydınlatılmış onam'.
+  for (const rel of ["data/tr/vakalar.json", "data/tr/golge-arsiv.json", "data/tr/nesneler.json", "data/tr/gelecek-rehber.json", "data/tr/etik-cizelge.json", "data/tr/birincil-belgeler.json", "data/tr/editoryal-metinler.json", "data/tr/sunum.json"]) {
+    const raw = fs.readFileSync(path.join(ROOT, rel), "utf8");
+    assert.ok(!/bilgilendirilmiş onam/i.test(raw), `G70: use 'aydınlatılmış onam' instead of 'bilgilendirilmiş onam' in ${rel}`);
+  }
+
+  // G71 Image year guard (§2.1-E): the year field holds a year, range, century or 'Tarihsiz'; context goes to the caption.
+  {
+    const media = readJson("data/archive-media.json");
+    for (const [sec, entries] of Object.entries(media)) {
+      for (const [key, e] of Object.entries(entries)) {
+        if (!e || typeof e.year !== "object") continue;
+        for (const [lang, y] of Object.entries(e.year)) {
+          assert.ok(!/[()]/.test(String(y)), `G71: archive-media ${sec}.${key}.year.${lang} has a parenthetical suffix ('${y}'); move it to the caption`);
+        }
+      }
+    }
+  }
+
+  // G72 Shadow Archive provenance (§2.1-A): each reclaimed name appears in the text of its linked dossier.
+  {
+    const GENERIC = new Set(["Aktivistleri", "Activists", "Kabilesi", "Üyeleri", "Members", "Tribe", "Komitesi", "Committee", "İşçileri", "Workers", "İşçi", "Taşlama", "Sandblasters", "Physician", "Solidarity", "Hekim", "Dayanışması", "Denim", "Prof"]);
+    for (const [locLabel, ds] of [["TR", tr], ["EN", en]]) {
+      const byId = new Map(ds.vakalar.map((c) => [c.id, c]));
+      for (const g of ds.golge.ismi_geri_verilenler) {
+        const c = byId.get(g.bagli_vaka_id);
+        const { kaynaklar, ...rest } = c;
+        const body = JSON.stringify(rest);
+        const tokens = (g.isim.match(/[\p{L}][\p{L}'’-]*/gu) || [])
+          .filter((t) => t[0] === t[0].toUpperCase() && t[0] !== t[0].toLowerCase() && t.length >= 4 && !GENERIC.has(t))
+          .map((t) => t.replace(/['’].*$/, ""));
+        const missing = tokens.filter((t) => !body.includes(t));
+        assert.equal(missing.length, 0, `G72: ${locLabel} Shadow Archive name '${g.isim}' not found in linked dossier ${g.bagli_vaka_id} (missing: ${missing.join(", ")})`);
+      }
+    }
+  }
+
+  // G73 US date format (§2.1-C) in English editorial text; bibliographic titles and calendar conversions are exempt.
+  {
+    const UK_DATE = /(?<![\d–-])\b\d{1,2} (January|February|March|April|May|June|July|August|September|October|November|December) \d{4}\b/;
+    const ukHits = [];
+    for (const rel of ["data/en/vakalar.json", "data/en/golge-arsiv.json", "data/en/etik-cizelge.json", "data/en/nesneler.json", "data/en/gelecek-rehber.json", "data/en/editoryal-metinler.json", "data/en/sunum.json", "data/site-config.json"]) {
+      fs.readFileSync(path.join(ROOT, rel), "utf8").split("\n").forEach((ln, idx) => {
+        if (/"referans"|"arsiv_kunyesi"|Dhu al-|Rumi|Hijri/.test(ln)) return;
+        const m = ln.match(UK_DATE);
+        if (m) ukHits.push(`${rel}:${idx + 1} (${m[0]})`);
+      });
+    }
+    assert.equal(ukHits.length, 0, `G73: UK-format dates in English editorial text: ${ukHits.join(", ")}`);
   }
 
   console.log(

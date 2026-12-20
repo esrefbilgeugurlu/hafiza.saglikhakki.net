@@ -264,6 +264,18 @@
     "method": "pubmed_doi"
   },
   {
+    "key": "case-cicek-asisinin-bedenleri-1721-7",
+    "kind": "case",
+    "linked_id": "cicek-asisinin-bedenleri-1721",
+    "period": "1721–1806",
+    "tier_label": "Institutional Publication (Parliament of Galicia)",
+    "referans": "Antonio López Mariño, Isabel Zendal Gómez, in the Galician National Archives (Santiago de Compostela: Parlamento de Galicia, 2018; ISBN 978-84-7836-120-5)",
+    "url": "https://www.parlamentodegalicia.es/sitios/web/Publicacions/Libro_Ingles_Isabel_Zendal.pdf",
+    "verified_by": "Editorial Archive Audit (v2.12.1)",
+    "verified_at": "2026-12-20",
+    "method": "institutional"
+  },
+  {
     "key": "case-ingiltere-anatomi-yasasi-1832-0",
     "kind": "case",
     "linked_id": "ingiltere-anatomi-yasasi-1832",
@@ -402,9 +414,9 @@
     "period": "1838–1914",
     "tier_label": "Primary Archive",
     "referans": "Presidency of State Archives of the Republic of Türkiye, Ottoman Archives (BOA): C..SH. 7/347 (Rebiülevvel 1254 / May–June 1838); HAT 523/25555 (4 Cemaziyelahir 1254 / 25 August 1838); HAT 523/25563-A (1254 / 1838); İ..MSM. 89/2547 (1255 / 1839–40); İ..MSM. 90/2577 (21 Rebiülahir 1256 / 22 June 1840)",
-    "url": "https://www.devletarsivleri.gov.tr/",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
-    "verified_at": "2026-12-18",
+    "url": "https://katalog.devletarsivleri.gov.tr/",
+    "verified_by": "Editorial Archive Audit (v2.12.1)",
+    "verified_at": "2026-12-20",
     "method": "primary_archive"
   },
   {
@@ -520,7 +532,7 @@
     "kind": "case",
     "linked_id": "anarcha-betsey-lucy-1845",
     "period": "1845–1849",
-    "tier_label": "Primary Archive",
+    "tier_label": "Primary Article",
     "referans": "J. Marion Sims, 'On the treatment of vesico-vaginal fistula', American Journal of the Medical Sciences, 23, 1852, 59–82",
     "url": "https://doi.org/10.1097/00000441-185201000-00004",
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -640,7 +652,7 @@
     "kind": "case",
     "linked_id": "itaatsizligin-tibbilesmesi-1851",
     "period": "19th Century – Mid-20th Century",
-    "tier_label": "Primary Archive",
+    "tier_label": "Primary Article",
     "referans": "Samuel A. Cartwright, 'Report on the Diseases and Physical Peculiarities of the Negro Race', New Orleans Medical and Surgical Journal (1851)",
     "url": "https://archive.org/details/neworleansmedica7185unse",
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -798,9 +810,9 @@
     "period": "1873–1927",
     "tier_label": "Primary Archive",
     "referans": "Presidency of State Archives of the Republic of Türkiye, Ottoman Archives (BOA): A.}MKT.MHM. 467/95 (12 Ramazan 1290 / 3 November 1873); İ..DH. 679/47296 (17 Zilhicce 1290 / 5 February 1874); İ..MMS. 51/2218 (3 Muharrem 1292 / 9 February 1875); DH.MKT. 1504/29 (14 Şaban 1305 / 26 April 1888); DH.MKT. 2279/8 (29 Receb 1317 / 3 December 1899); DH.UMVM. 95/9",
-    "url": "https://www.devletarsivleri.gov.tr/",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
-    "verified_at": "2026-12-18",
+    "url": "https://katalog.devletarsivleri.gov.tr/",
+    "verified_by": "Editorial Archive Audit (v2.12.1)",
+    "verified_at": "2026-12-20",
     "method": "primary_archive"
   },
   {
@@ -1350,9 +1362,9 @@
     "period": "1896–1952",
     "tier_label": "Primary Archive",
     "referans": "Presidency of State Archives of the Republic of Türkiye, Ottoman Archives (BOA), İ..HUS. 47/26 (15 Zilhicce 1313 / 28 May 1896) and BEO 790/59230 (24 Zilhicce 1313 / 6 June 1896) – permission for İrini Ana Piliyoti to practice medicine in the Ottoman lands",
-    "url": "https://www.devletarsivleri.gov.tr/",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
-    "verified_at": "2026-12-18",
+    "url": "https://katalog.devletarsivleri.gov.tr/",
+    "verified_by": "Editorial Archive Audit (v2.12.1)",
+    "verified_at": "2026-12-20",
     "method": "primary_archive"
   },
   {
@@ -2560,7 +2572,7 @@
     "kind": "case",
     "linked_id": "porto-riko-enovid-denemeleri-1956",
     "period": "1956–1970",
-    "tier_label": "Primary Archive",
+    "tier_label": "Primary Article",
     "referans": "Gregory Pincus, John Rock, Celso-Ramón García et al., 'Fertility control with oral medication', American Journal of Obstetrics and Gynecology, 75(6), June 1958, 1333–1346 (PMID: 13545267)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/13545267/",
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -3940,11 +3952,11 @@
     "kind": "case",
     "linked_id": "hiv-aids-act-up-ve-hasta-devrimi-1987",
     "period": "1981–2001",
-    "tier_label": "International Declaration / Court Judgment",
-    "referans": "WTO, Declaration on the TRIPS Agreement and Public Health (Doha Declaration, WT/MIN(01)/DEC/2, 2001); Treatment Action Campaign (TAC) & FDA Parallel Track Archives",
+    "tier_label": "International Declaration",
+    "referans": "WTO, Declaration on the TRIPS Agreement and Public Health (Doha Declaration), WT/MIN(01)/DEC/2, November 14, 2001",
     "url": "https://www.wto.org/english/thewto_e/minist_e/min01_e/mindecl_trips_e.htm",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
-    "verified_at": "2026-12-18",
+    "verified_by": "Editorial Archive Audit (v2.12.1)",
+    "verified_at": "2026-12-20",
     "method": "primary_archive"
   },
   {
@@ -3952,11 +3964,23 @@
     "kind": "case",
     "linked_id": "hiv-aids-act-up-ve-hasta-devrimi-1987",
     "period": "1981–2001",
+    "tier_label": "Institutional Press Release",
+    "referans": "Médecins Sans Frontières Access Campaign, 'Drug Companies in South Africa Capitulate Under Barrage of Public Pressure', Pretoria, April 19, 2001",
+    "url": "https://msfaccess.org/drug-companies-south-africa-capitulate-under-barrage-public-pressure",
+    "verified_by": "Editorial Archive Audit (v2.12.1)",
+    "verified_at": "2026-12-20",
+    "method": "institutional"
+  },
+  {
+    "key": "case-hiv-aids-act-up-ve-hasta-devrimi-1987-3",
+    "kind": "case",
+    "linked_id": "hiv-aids-act-up-ve-hasta-devrimi-1987",
+    "period": "1981–2001",
     "tier_label": "Peer-Reviewed Article",
     "referans": "R. E. Anderson, L. M. Dunkle, L. Smaldone et al., 'Design and implementation of the stavudine parallel-track program', The Journal of Infectious Diseases, 171(Suppl 2), 1995, S118–S122 (DOI: 10.1093/infdis/171.supplement_2.s118; PMID: 7861016)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/7861016/",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
-    "verified_at": "2026-12-18",
+    "verified_by": "Editorial Archive Audit (v2.12.1)",
+    "verified_at": "2026-12-20",
     "method": "pubmed_doi"
   },
   {
