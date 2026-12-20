@@ -156,6 +156,13 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "20 Aralık 2026",
+      "surum": "v2.11.1",
+      "baslik": "Güncellik Kontrolü ve İki Yeni Görsel",
+      "aciklama": "Takip edilen açık süreçler Aralık 2026 itibarıyla yeniden kontrol edildi: DSÖ Pandemi Anlaşması'nın PABS eki için hedefin Mayıs 2027'deki Dünya Sağlık Asamblesi olduğu (Kasım 2026 açıklaması), Project Coast'un proje sorumlusu hakkındaki meslek örgütü disiplin sürecinin mahkemenin 2026'daki kararlarından sonra sürdüğü işlendi; AB ilaç paketine ilişkin metinler yayım (3 Aralık 2026), yürürlük (23 Aralık 2026) ve uygulama (24 Aralık 2028) tarihleriyle zamandan bağımsız hâle getirildi. 'Doğum Odalarında Dinlenmeyen Sesler' dosyasına anne ölüm oranının dünya haritası (Our World in Data, CC BY), 'Ölümden Sonra Irkçılık' dosyasına Virginia Tıp Koleji'nin Egyptian Building fotoğrafı (Library of Congress HABS, kamu malı) eklendi; böylece 77 dosyanın tamamı görselli oldu. Toplam: 411 vaka kaynağı + 49 etik eşik = 460 kayıt.",
+      "bagli_vaka_id": "olumden-sonra-irkcilik-ve-anatomi-1852"
+    },
+    {
+      "tarih": "20 Aralık 2026",
       "surum": "v2.11.0",
       "baslik": "Anatomi Piyasası: Burke ve Hare, Ölümden Sonra Irkçılık Dosyası ve Gölge Arşiv'e 4 Kayıt",
       "aciklama": "1832 Anatomi Yasası dosyası, yasayı doğuran krizi de kapsayacak biçimde genişletildi: 1827–1828'de Edinburgh'da William Burke ve William Hare'in en az 16 kişiyi öldürerek bedenlerini anatomist Robert Knox'un okuluna satması, 1829 dava kaydı ve itiraflar, Knox hakkındaki soruşturma komitesinin bulguları ve 2004 İnsan Dokusu Yasası'yla gelen rıza ilkesi eklendi. Anatomi için beden temininin ırksal boyutunu ele alan yeni 'Ölümden Sonra Irkçılık' dosyası, Georgia Tıp Koleji'nin satın aldığı Grandison Harris'e Siyah mezarlığından beden çıkartmasını, kolej bodrumunda 1989'da bulunan kemikleri ve Richmond'daki Doğu Marshall Caddesi Kuyusu'nu, Sarah Baartman'ın kalıntılarının 2002'deki iadesiyle karşılaştırarak anlatır. Gölge Arşiv'e Charles Byrne ve Sarah Baartman ile Burke ve Hare'in adı kaydedilmeyen kurbanları ve Doğu Marshall Caddesi Kuyusu'ndaki insanlar için iki sessizlik çerçevesi, sözlüğe iki kavram eklendi. Toplam: 77 dosya, 410 vaka kaynağı + 49 etik eşik = 459 kayıt.",

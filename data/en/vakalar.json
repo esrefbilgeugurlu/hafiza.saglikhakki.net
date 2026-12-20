@@ -3911,7 +3911,7 @@
     ],
     "arastirma_notu_adsizlik": "Biko's name is known worldwide, while the medical records of many others who died in detention in the same period are incomplete or unreliable. The dossier refers to the responsible doctors by role rather than by name.",
     "direnis_ve_karsi_bellek": "Neurologist Frances Ames, anatomist Phillip Tobias and four colleagues waged an eight-year legal battle at the risk of their careers and safety. After apartheid, the Truth and Reconciliation Commission examined the health sector's role in human rights violations.",
-    "bugunku_izi": "The Biko case is an emblematic case in the 'dual loyalty' debate, which holds that a physician's duty to a detainee comes before any duty to the state. The Istanbul Protocol, the standard for documenting torture and ill-treatment, grew from the same principle (see the related dossier). Beyond neglect in detention, the apartheid military's covert chemical and biological weapons program, Project Coast (1981–1993), was examined by the Truth and Reconciliation Commission in a special investigation in 1998; that its project officer was a physician shows how, along the same dual-loyalty spectrum, medical expertise could be drawn into programs of state violence. As of 2026, the professional regulator's disciplinary process concerning that physician has not been concluded.",
+    "bugunku_izi": "The Biko case is an emblematic case in the 'dual loyalty' debate, which holds that a physician's duty to a detainee comes before any duty to the state. The Istanbul Protocol, the standard for documenting torture and ill-treatment, grew from the same principle (see the related dossier). Beyond neglect in detention, the apartheid military's covert chemical and biological weapons program, Project Coast (1981–1993), was examined by the Truth and Reconciliation Commission in a special investigation in 1998; that its project officer was a physician shows how, along the same dual-loyalty spectrum, medical expertise could be drawn into programs of state violence. As of December 2026, the professional regulator's disciplinary process concerning that physician continues, after a court in 2026 refused to stay it permanently and refused leave to appeal that ruling.",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "belirsizlik_ve_sinir": "(1) The dates of detention and death, the doctors' findings and the 1985 court ruling are documented in official records and the medical ethics literature. (2) Sources differ on the exact extent of the disciplinary penalties; this dossier notes the findings without extending unverified sanction details. (3) The dossier refers to the doctors by role, not by name; its aim is to show the institutional mechanism, not to assign individual blame. (4) Sources list the six petitioning physicians with minor differences.",
     "kaynaklar": [
@@ -5053,10 +5053,10 @@
       "Dr. Shalon Irving (1980–2017, CDC health-equity epidemiologist)",
       "Women subjected to routine obstetric interventions without clinical justification or consent, disrespect, or delayed postpartum diagnosis"
     ],
-    "direnis_ve_karsi_bellek": "Legal recognition of 'obstetric violence' across Latin America; Wanda Irving's Dr. Shalon's Maternal Action Project; and WHO's 2014 Respectful Maternity Care framework.",
+    "direnis_ve_karsi_bellek": "Legal recognition of 'obstetric violence' across Latin America; Dr. Shalon's Maternal Action Project, founded by Wanda Irving; and WHO's 2014 Respectful Maternity Care framework.",
     "bugunku_izi": "Pairing lifesaving clinical obstetrics with respectful listening, explicit consent, the CDC 'Hear Her' warning-sign standard, and systemic reform to close preventable racial and class gaps in maternal survival. In Ireland, symphysiotomy, a childbirth operation that severs one of the main pelvic joints, was performed on about 1,500 girls and women between 1944 and 1987 without their free and informed consent, according to a 2014 finding of the UN Human Rights Committee, which called for a prompt, independent and thorough investigation.",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
-    "belirsizlik_ve_sinir": "Hospital-based maternity care has greatly reduced maternal and infant deaths over time; this dossier addresses not hospital birth itself but gaps in respect, consent and equity of care. The 2019 CDC data show that technical capacity alone is not enough and that listening to women's reports and equal quality of care are inseparable. For infection carried through women's bodies and a finding pushed aside in the early era of hospital birth, see the Semmelweis dossier.",
+    "belirsizlik_ve_sinir": "Hospital-based maternity care has greatly reduced maternal and infant deaths over time; this dossier addresses not hospital birth itself but gaps in respect, consent and equity of care. The 2019 CDC data show that technical capacity alone is not enough and that listening to women's reports and equal quality of care are inseparable. For childbed fever carried by examiners' hands and a finding pushed aside in the early era of hospital birth, see the Semmelweis dossier.",
     "kaynaklar": [
       {
         "tur": "International Agency Document",
@@ -5404,7 +5404,7 @@
       "Frontline healthcare workers and civilians in low-income countries who faced prolonged delays in pandemic vaccine access"
     ],
     "direnis_ve_karsi_bellek": "Multi-stakeholder public-private-civil initiatives such as the Drugs for Neglected Diseases initiative (DNDi) and the UN-backed Medicines Patent Pool (MPP), whose voluntary licensing and non-profit R&D models have made new treatments more accessible.",
-    "bugunku_izi": "Designing a sustainable global health architecture that funds breakthrough innovation while embedding regional manufacturing, technology transfer, and tiered pricing for equitable access. This structural tension resurfaced globally during the COVID-19 pandemic: the WTO 12th Ministerial Conference (MC12) TRIPS decision of June 17, 2022 applied strictly to vaccines and did not mandate automatic transfer of manufacturing know-how. Subsequently, the WHO Pandemic Agreement adopted on May 20, 2025 at WHA78 (Resolution WHA78.1) awaits completion of its Pathogen Access and Benefit-Sharing (PABS) Annex by the Intergovernmental Working Group (IGWG) and 60 national ratifications before entering into force. In May 2026, WHA79 extended the IGWG's mandate so that the annex can be submitted to WHA80 (May 2027) or to an earlier special session.",
+    "bugunku_izi": "Designing a sustainable global health architecture that funds breakthrough innovation while embedding regional manufacturing, technology transfer, and tiered pricing for equitable access. This structural tension resurfaced globally during the COVID-19 pandemic: the WTO 12th Ministerial Conference (MC12) TRIPS decision of June 17, 2022 applied strictly to vaccines and did not mandate automatic transfer of manufacturing know-how. Subsequently, the WHO Pandemic Agreement adopted on May 20, 2025 at WHA78 (Resolution WHA78.1) awaits completion of its Pathogen Access and Benefit-Sharing (PABS) Annex by the Intergovernmental Working Group (IGWG) and 60 national ratifications before entering into force. In May 2026, WHA79 extended the IGWG's mandate; in November 2026 Member States reiterated their commitment to finalize the annex for consideration at WHA80 in May 2027.",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
     "belirsizlik_ve_sinir": "The 10/90 ratio serves as a historical benchmark; although public-private partnerships and voluntary licensing have expanded funding for neglected diseases over the past two decades, structural R&D disparities remain significant.",
     "kaynaklar": [
@@ -5442,6 +5442,13 @@
         "kanit_notu": "Documents non-profit collaborative R&D deliveries for neglected tropical diseases.",
         "url": "https://dndi.org/about/annual-reports/",
         "url_etiketi": "DNDi Annual Reports"
+      },
+      {
+        "tur": "International Agency Document",
+        "referans": "World Health Organization, 'Member States reiterate commitment to finalize Pandemic Agreement PABS Annex by May 2027' (November 13, 2026)",
+        "kanit_notu": "Reports that negotiations on the PABS annex continue and that Member States reiterated their commitment to finalize it for consideration by the World Health Assembly in May 2027.",
+        "url": "https://www.who.int/news/item/13-11-2026-member-states-reiterate-commitment-to-finalize-pandemic-agreement-pabs-annex-by-may-2027",
+        "url_etiketi": "who.int"
       }
     ],
     "inclusion": {
@@ -5478,7 +5485,7 @@
     "direnis_ve_karsi_bellek": "Rare-disease patient coalitions advocating for universal newborn screening, affordability clauses attached to publicly funded discoveries, pricing transparency, and cross-country joint procurement.",
     "bugunku_izi": "Forging transparent public-interest pricing and access frameworks that sustain high-risk biomedical innovation without overwhelming public healthcare budgets in middle-income countries.",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
-    "belirsizlik_ve_sinir": "High clinical failure rates and late-stage development costs in rare diseases are genuine; the policy critique targets not innovation itself, but the conversion of publicly and philanthropically seeded discoveries into opaque high exclusive pricing that strains public access. The EU orphan medicines regulation (EC) No 141/2000 is being repealed by the pharmaceutical package published in the Official Journal of the EU on December 3, 2026 and entering into force on December 23, 2026 (Regulation (EU) 2026/2648 and Directive (EU) 2026/2649); Repealed by Regulation (EU) 2026/2648; the new EU regime applies largely from December 24, 2028.",
+    "belirsizlik_ve_sinir": "High clinical failure rates and late-stage development costs in rare diseases are genuine; the policy critique targets not innovation itself, but the conversion of publicly and philanthropically seeded discoveries into opaque high exclusive pricing that strains public access. The pharmaceutical package that repeals the EU orphan medicines regulation (EC) No 141/2000 (Regulation (EU) 2026/2648 and Directive (EU) 2026/2649) was published in the Official Journal of the EU on December 3, 2026; its entry-into-force date is December 23, 2026, and the new regime applies largely from December 24, 2028.",
     "kaynaklar": [
       {
         "tur": "Peer-Reviewed Article",
@@ -5503,7 +5510,7 @@
       },
       {
         "tur": "Legislation / Transcript",
-        "referans": "European Parliament & Council Regulation (EC) No 141/2000 on orphan medicinal products (EUR-Lex) (being repealed by Regulation (EU) 2026/2648)",
+        "referans": "European Parliament & Council Regulation (EC) No 141/2000 on orphan medicinal products (EUR-Lex) (repealed by Regulation (EU) 2026/2648; the new regime applies from December 24, 2028)",
         "kanit_notu": "Provides the foundational EU orphan-drug 10-year market exclusivity framework.",
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32000R0141",
         "url_etiketi": "EUR-Lex (141/2000)"
@@ -5511,7 +5518,7 @@
       {
         "tur": "Legislation / Transcript",
         "referans": "Regulation (EU) 2026/2648 & Directive (EU) 2026/2649 (EU Pharma Package, adopted 25 Nov 2026, OJ 3 Dec 2026, entry into force 23 Dec 2026; applying from 24 Dec 2028)",
-        "kanit_notu": "Reforms EU orphan medicinal governance and repeals Regulation (EC) No 141/2000 after a two-year transition (as of December 2026).",
+        "kanit_notu": "Reforms EU orphan medicinal governance and repeals Regulation (EC) No 141/2000 after a two-year transition.",
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2648",
         "url_etiketi": "EUR-Lex (2026/2648)"
       }

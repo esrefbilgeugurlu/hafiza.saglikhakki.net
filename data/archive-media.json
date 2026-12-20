@@ -1199,6 +1199,38 @@
         "tr": "Ignaz Semmelweis (1860, Jenő Doby gravürü) — Viyana Genel Hastanesi Birinci Kliniği'nde lohusa hummasından ölen annelerin yüksek ölüm oranını öğrencilerin ellerine bağlayan ve el temizliğini zorunlu kılan doğum hekimi.",
         "en": "Ignaz Semmelweis (1860, engraving by Jenő Doby) — the obstetrician who linked the high death rate of mothers from puerperal fever in the First Clinic of the Vienna General Hospital to students' hands and made handwashing compulsory."
       }
+    },
+    "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014": {
+      "src": "/archive-media/maternal-mortality-ratio-2020-owid.jpg",
+      "year": {
+        "tr": "2020",
+        "en": "2020"
+      },
+      "source": {
+        "tr": "Our World in Data · UN MMEIG (2023) verisi",
+        "en": "Our World in Data · UN MMEIG (2023) data"
+      },
+      "license": "CC BY 4.0",
+      "caption": {
+        "tr": "Dünyada anne ölüm oranı, 2020 (100.000 canlı doğumda; Our World in Data, UN MMEIG 2023 verisi) — Anne ölümünün ülkeler arasında ne kadar eşitsiz dağıldığını gösteren harita.",
+        "en": "Maternal mortality ratio worldwide, 2020 (per 100,000 live births; Our World in Data, UN MMEIG 2023 data) — A map of how unevenly maternal deaths are distributed between countries."
+      }
+    },
+    "olumden-sonra-irkcilik-ve-anatomi-1852": {
+      "src": "/archive-media/mcv-egyptian-building-habs.jpg",
+      "year": {
+        "tr": "Tarihsiz",
+        "en": "Undated"
+      },
+      "source": {
+        "tr": "Library of Congress, HABS VA-1421 · Fotoğraf: Jack E. Boucher",
+        "en": "Library of Congress, HABS VA-1421 · Photo: Jack E. Boucher"
+      },
+      "license": "Public Domain",
+      "caption": {
+        "tr": "Virginia Tıp Koleji'nin 1840'larda inşa edilen Egyptian Building'i (HABS VA-1421) — Doğu Marshall Caddesi Kuyusu 1994'te komşu Kontos binasının inşaatı sırasında bulundu; VCU'nun anıt ve defin alanı iki bina arasındaki meydanda planlanıyor.",
+        "en": "The Medical College of Virginia's Egyptian Building, built in the 1840s (HABS VA-1421) — the East Marshall Street Well was found in 1994 during construction of the neighboring Kontos building; VCU's memorial and interment site is planned for the plaza between the two buildings."
+      }
     }
   },
   "shadows": {

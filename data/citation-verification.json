@@ -2429,6 +2429,12 @@
     "method": "institutional",
     "ref_hash": "9e5457557f5c"
   },
+  "case-10-90-acigi-ve-asi-adaletsizligi-5": {
+    "verified_by": "Editorial Archive Audit (v2.11.1)",
+    "verified_at": "2026-12-20",
+    "method": "primary_archive",
+    "ref_hash": "e44f74f42bc2"
+  },
   "case-nadir-hastaliklar-yetim-ilac-paradoksu-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
@@ -2448,10 +2454,10 @@
     "ref_hash": "dbbc19ac2475"
   },
   "case-nadir-hastaliklar-yetim-ilac-paradoksu-3": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
-    "verified_at": "2026-12-18",
+    "verified_by": "Editorial Archive Audit (v2.11.1)",
+    "verified_at": "2026-12-20",
     "method": "primary_archive",
-    "ref_hash": "c844f06f3a8b"
+    "ref_hash": "93a2d08e35d1"
   },
   "case-nadir-hastaliklar-yetim-ilac-paradoksu-4": {
     "verified_by": "Editorial Archive Audit (v2.5.1)",

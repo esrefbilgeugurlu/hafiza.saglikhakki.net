@@ -847,6 +847,42 @@
       "src": "/archive-media/w/london-workhouse-wellcome-full.webp"
     }
   ],
+  "/archive-media/maternal-mortality-ratio-2020-owid.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/maternal-mortality-ratio-2020-owid-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/maternal-mortality-ratio-2020-owid-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/maternal-mortality-ratio-2020-owid-960.webp"
+    },
+    {
+      "w": 1700,
+      "src": "/archive-media/w/maternal-mortality-ratio-2020-owid-full.webp"
+    }
+  ],
+  "/archive-media/mcv-egyptian-building-habs.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/mcv-egyptian-building-habs-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/mcv-egyptian-building-habs-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/mcv-egyptian-building-habs-960.webp"
+    },
+    {
+      "w": 1800,
+      "src": "/archive-media/w/mcv-egyptian-building-habs-full.webp"
+    }
+  ],
   "/archive-media/medieval-female-healer-wellcome.jpg": [
     {
       "w": 320,

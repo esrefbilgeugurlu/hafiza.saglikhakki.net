@@ -4860,6 +4860,18 @@
     "method": "institutional"
   },
   {
+    "key": "case-10-90-acigi-ve-asi-adaletsizligi-5",
+    "kind": "case",
+    "linked_id": "10-90-acigi-ve-asi-adaletsizligi",
+    "period": "1999–Present",
+    "tier_label": "International Agency Document",
+    "referans": "World Health Organization, 'Member States reiterate commitment to finalize Pandemic Agreement PABS Annex by May 2027' (November 13, 2026)",
+    "url": "https://www.who.int/news/item/13-11-2026-member-states-reiterate-commitment-to-finalize-pandemic-agreement-pabs-annex-by-may-2027",
+    "verified_by": "Editorial Archive Audit (v2.11.1)",
+    "verified_at": "2026-12-20",
+    "method": "primary_archive"
+  },
+  {
     "key": "case-nadir-hastaliklar-yetim-ilac-paradoksu-0",
     "kind": "case",
     "linked_id": "nadir-hastaliklar-yetim-ilac-paradoksu",
@@ -4901,10 +4913,10 @@
     "linked_id": "nadir-hastaliklar-yetim-ilac-paradoksu",
     "period": "1983–Present",
     "tier_label": "Legislation / Transcript",
-    "referans": "European Parliament & Council Regulation (EC) No 141/2000 on orphan medicinal products (EUR-Lex) (being repealed by Regulation (EU) 2026/2648)",
+    "referans": "European Parliament & Council Regulation (EC) No 141/2000 on orphan medicinal products (EUR-Lex) (repealed by Regulation (EU) 2026/2648; the new regime applies from December 24, 2028)",
     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32000R0141",
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
-    "verified_at": "2026-12-18",
+    "verified_by": "Editorial Archive Audit (v2.11.1)",
+    "verified_at": "2026-12-20",
     "method": "primary_archive"
   },
   {

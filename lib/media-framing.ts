@@ -17,6 +17,10 @@ const MEDIA_FRAMING_MAP: Record<string, MediaFraming> = {
     focalPoint: "50% 50%",
     cardFit: "contain",
   },
+  "/archive-media/maternal-mortality-ratio-2020-owid.jpg": {
+    focalPoint: "50% 50%",
+    cardFit: "contain",
+  },
   "/archive-media/pulse-oximeter-clinical.png": {
     focalPoint: "50% 50%",
     cardFit: "contain",
