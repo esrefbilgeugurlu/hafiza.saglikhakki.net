@@ -404,7 +404,7 @@
     ],
     "arastirma_notu_adsizlik": "State archives typically classified these women not by personal biography, but under administrative risk categories such as 'engaged in prostitution' or 'unlicensed midwife.'",
     "direnis_ve_karsi_bellek": "Both licensed and traditional female midwives sustained community-based care networks across neighborhoods, while late-Ottoman women's periodicals voiced growing demands for women's medical education and bodily dignity.",
-    "bugunku_izi": "Contemporary debates on obstetric disrespect and critiques of disproportionate surveillance over women's bodies in sexual health policies. In the same century, Britain's Contagious Diseases Acts of 1864, 1866 and 1869 empowered police in certain ports and garrison towns to send women they suspected of prostitution for compulsory examination; women found to be infected were detained in hospital, and those who refused could be imprisoned. A campaign by the women's movement led by Josephine Butler secured the repeal of the Acts in 1886.",
+    "bugunku_izi": "Contemporary debates on obstetric disrespect and critiques of disproportionate surveillance over women's bodies in sexual health policies. In the same century, Britain's Contagious Diseases Acts of 1864, 1866 and 1869 empowered police in certain ports and garrison towns to send women they suspected of prostitution for compulsory examination; women found to be infected were detained in hospital, and those who refused could be imprisoned. A campaign by the women's movement led by Josephine Butler secured the repeal of the Acts in 1886. In Australia as well, between 1908 and 1919 Western Australian authorities forcibly removed Aboriginal people—predominantly women—and confined them in 'lock hospitals' on Bernier and Dorre Islands under venereal-disease control policies, illustrating the transcontinental reach of colonial medical policing along gender and racial lines.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "To avoid sweeping generalizations, this dossier distinguishes four historical layers: (1) The 1842–1843 Imperial Midwifery Class simultaneously created a formal educational and diploma pathway for licensed women midwives under state oversight. (2) Traditional midwives were frequently belittled in medical journals yet remained influential and unextinguished in everyday practice. (3) The shift toward male obstetric authority began primarily in major urban hospitals, complicated deliveries, and upper/middle-class households, while home births attended by female midwives remained predominant across Anatolia and poorer urban districts. (4) Municipal policing under the 1915 venereal regulation constitutes a distinct layer of gender asymmetry by concentrating mandatory clinic detention upon registered sex workers and indigent women.",
     "kaynaklar": [
@@ -442,6 +442,13 @@
         "kanit_notu": "Period text by the leader of the repeal campaign arguing that the Acts violated the civil rights of accused women.",
         "url": "https://www.cambridge.org/core/books/constitution-violated/D0F057ADADA6172130A326E820C28D75",
         "url_etiketi": "Cambridge Core"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "C. A. K. Santos et al., 'Implementing healthcare decolonisation for Indigenous people: a systematic review', International Journal for Equity in Health, 25(1), 2025, 7 (PMID: 41351047; PMC12798118; DOI: 10.1186/s12939-025-02705-x)",
+        "kanit_notu": "Synthesizes Indigenous healthcare histories including Stingemore's (2010) and Jebb's (1984) scholarship on the Bernier and Dorre Islands lock hospitals.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798118/",
+        "url_etiketi": "PubMed Central"
       }
     ],
     "inclusion": {
@@ -1139,7 +1146,7 @@
     ],
     "arastirma_notu_adsizlik": "In histories of medicine the Rankin prisoners usually appear only as '11 prisoners'; most of the poor who died of pellagra remain no more than a diagnosis in death registers.",
     "direnis_ve_karsi_bellek": "Through field studies in cotton-mill villages, Goldberger and his team systematically showed the link between pellagra, income and diet; this work is counted among the early examples of social epidemiology. Pellagra was identified as niacin deficiency in 1937, and flour enrichment largely eliminated it in the United States.",
-    "bugunku_izi": "Enrolling prisoners in research in exchange for pardon or reduced sentences is now considered coercive, and prisoners receive special protection in research ethics (see the Holmesburg dossier). The pellagra story is an early example of science that locates a disease's cause in social conditions meeting political resistance. Pellagra was also widespread in Ottoman POW camps (see the Sidi Bishr dossier).",
+    "bugunku_izi": "Enrolling prisoners in research in exchange for pardon or reduced sentences is now considered coercive, and prisoners receive special protection in research ethics (see the Holmesburg dossier). The pellagra story is an early example of science that locates a disease's cause in social conditions meeting political resistance. Pellagra was also widespread in Ottoman POW camps (see the Sidi Bishr dossier). Nine years before Goldberger's 1915 study, at Bilibid Prison in Manila under U.S. administration in November 1906, a cholera vaccine inoculated into 24 inmates by Richard P. Strong became contaminated with plague (Yersinia pestis) through laboratory negligence, killing 13 prisoners (Chernin, 1989)—illustrating how colonial and carceral power converged early in human experimentation.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "(1) The date, number of participants and promise of pardon are documented in Goldberger and Wheeler's 1915 report and Harkness's 1996 study. (2) Some secondary sources report that prisoners wished to withdraw but were not allowed to; this detail is omitted because it has not been verified in a primary source. (3) Criticism of Goldberger was not only political; there were also scientific doubts about method. (4) Goldberger's wife and Public Health Service colleagues also took part in the 1916 self-experiments.",
     "kaynaklar": [
@@ -1175,6 +1182,13 @@
         "tur": "Academic Monograph",
         "referans": "Alan M. Kraut, Goldberger's War: The Life and Work of a Public Health Crusader (Hill and Wang, 2003, ISBN 978-0-374-13537-9).",
         "kanit_notu": "Monograph detailing Goldberger's pellagra investigations, conflict with Southern politics, and place in public health history."
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "E. Chernin, 'Richard Pearson Strong and the iatrogenic plague disaster in Bilibid Prison, Manila, 1906', Reviews of Infectious Diseases, 11(6), 1989, 996–1004 (PMID: 2690293)",
+        "kanit_notu": "Peer-reviewed study documenting the November 1906 contaminated cholera-vaccine inoculation of 24 inmates and 13 deaths at Bilibid Prison, Manila.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2690293/",
+        "url_etiketi": "PubMed"
       }
     ],
     "inclusion": {
@@ -1402,7 +1416,7 @@
     ],
     "arastirma_notu_adsizlik": "The name of the student in the final exchange appears only in secondary press accounts; because it cannot be verified against a primary record, the dossier does not use it.",
     "direnis_ve_karsi_bellek": "The institute outlived Bogdanov; his successors worked on blood preservation and a centralized national blood service, and it operates today as the National Medical Research Center for Hematology. Historians of science have reread the episode not as one physician's tragedy but within the 1920s search for rejuvenation, the idea of 'proletarian science' and the history of institution-building (Krementsov, 2011).",
-    "bugunku_izi": "The idea that blood taken from the young can reverse aging reappears today in commercial 'young plasma' offerings. In February 2019 the U.S. Food and Drug Administration (FDA) warned consumers that plasma from young donors has no proven benefit against conditions such as aging or memory loss, and it repeated the warning on December 6, 2024. Bogdanov's story recalls the cost of turning a hopeful idea into an institutional or commercial promise before evidence exists; independent evidence and open consent are the shared safeguards of the search for healthy aging.",
+    "bugunku_izi": "The idea that blood taken from the young can reverse aging reappears today in commercial 'young plasma' offerings. In February 2019 the U.S. Food and Drug Administration (FDA) warned consumers that plasma from young donors has no proven benefit against conditions such as aging or memory loss, and it repeated the warning on December 6, 2024. Bogdanov's story recalls the cost of turning a hopeful idea into an institutional or commercial promise before evidence exists; independent evidence and open consent are the shared safeguards of the search for healthy aging. A contemporary parallel of unproven promises bypassing oversight under institutional patronage is the Paolo Macchiarini synthetic-trachea affair at Sweden's Karolinska Institutet (2011–2016): implants performed outside formal clinical-trial approval under 'vital indication' claims marginalized internal whistleblowers, prompted dismissal of the Karolinska board in 2016 and Lancet retractions, and ended in June 2023 with Sweden's Svea Court of Appeal imposing a 30-month prison sentence for gross assault.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "(1) Accounts of the cause of death differ: the institution's own history states that the results of the official inquiry were not reported and that the cause of the reaction remains unclear; the history-of-medicine literature emphasizes a hemolytic transfusion reaction; some popular accounts claim the donor had malaria and tuberculosis. The dossier states no definitive cause. (2) The 'rejuvenating' effects Bogdanov believed he observed rest on his own records and were never confirmed in a controlled study. (3) Steinach's and Voronoff's attempts are cited as context; it should also be recorded that this research was conceived within the accepted scientific doctrine of the time (Sengoopta, 1993).",
     "kaynaklar": [
@@ -1440,6 +1454,20 @@
         "kanit_notu": "States that 'young plasma' is not approved for such uses and that the agency is not aware of evidence demonstrating its effectiveness.",
         "url": "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/update-important-information-about-young-donor-plasma-infusions-offered-profit",
         "url_etiketi": "FDA"
+      },
+      {
+        "tur": "Medical Journal News Record",
+        "referans": "N. Hawkes, 'Swedish government sacks entire Karolinska Institute board over Macchiarini', BMJ, 354, 2016, i4894 (PMID: 27608647; DOI: 10.1136/bmj.i4894)",
+        "kanit_notu": "Documents the Swedish government's dismissal of the Karolinska Institutet board over the Macchiarini affair.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27608647/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Medical Journal News Record",
+        "referans": "M. Paterlini, 'Paolo Macchiarini: Disgraced surgeon is sentenced to 30 months in prison', BMJ, 381, 2023, 1442 (PMID: 37348897; DOI: 10.1136/bmj.p1442)",
+        "kanit_notu": "Records the June 2023 Svea Court of Appeal ruling imposing a 30-month prison sentence.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37348897/",
+        "url_etiketi": "PubMed"
       }
     ],
     "inclusion": {
@@ -2462,6 +2490,69 @@
     "pairMechanism": "In experiments conducted by the state in the name of security and funded through military or intelligence channels, the framing of 'volunteering' or 'treatment' took the place of informed consent; the harm was recognized only decades later through inquests, settlements and litigation."
   },
   {
+    "id": "misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955",
+    "baslik": "Mass Injections, Iatrogenic Epidemic and Public Repair: Egypt's Schistosomiasis Campaigns and Hepatitis C (1950s–2023)",
+    "donem": "1950s–2023",
+    "yil_siralama": 1955,
+    "cografya": "Nile Delta and Cairo, Egypt",
+    "kapsam": "Global",
+    "eksenler": [
+      "Class Divide and Poverty",
+      "Public Health Governance and Transparency"
+    ],
+    "ozet": "From the 1950s through the 1980s, Egypt ran mass parenteral tartar emetic injection campaigns against schistosomiasis in rural areas. Reusing inadequately sterilized glass syringes transmitted Hepatitis C virus (HCV) to millions of people. Medical literature records this as one of the largest iatrogenic blood-borne transmissions in modern history. Oral praziquantel replaced injections in the 1980s. After a nationwide screening and treatment campaign launched in 2018, the WHO validated Egypt on October 9, 2023, as the first country to reach 'Gold Tier' status toward HCV elimination.",
+    "iktidar_faili_ve_mekanizma": "In a vertical mass public-health campaign aimed at rapidly controlling a disease of poverty, injection safety and sterilization infrastructure failed to reach rural clinics for decades. Time pressure and syringe reuse turned a well-intentioned treatment program into a nationwide iatrogenic epidemic; because HCV was not identified until 1989, the scale of transmission became visible only decades later through epidemiology.",
+    "silinen_isimler": [
+      "Rural patients across the Nile Delta and Upper Egypt treated in mass injection campaigns between the 1950s and 1980s without individual medical records",
+      "Citizens who developed chronic liver disease, cirrhosis or liver cancer decades later without recorded transmission pathways"
+    ],
+    "arastirma_notu_adsizlik": "Because the campaigns treated millions of rural villagers, individual injection logs and transmission chains do not exist. This dossier draws on epidemiological cohort studies and official WHO validation records.",
+    "direnis_ve_karsi_bellek": "From the late 1990s onward, Egyptian and international epidemiologists traced Egypt's high HCV prevalence not to individual behavior but to historical mass-injection campaigns. Public-health advocacy and domestic production of generic direct-acting antivirals (DAAs) enabled the nationwide '100 Million Seha' campaign, screening more than 60 million people.",
+    "bugunku_izi": "On October 9, 2023, the WHO validated Egypt as the first country to achieve 'Gold Tier' status on the path to eliminating Hepatitis C. The dossier shows how essential sterilization safety, recordkeeping and independent monitoring are even in well-intentioned mass interventions—and how iatrogenic harm can be addressed through public policy, affordable treatment and transparency.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "(1) Because HCV was identified only in 1989, exact transmission counts from the 1950s–1980s were not measured directly and rely on retrospective epidemiological estimates. (2) While mass antischistosomal injections were the primary driver, literature notes that unsafe injections in other formal and informal health settings also contributed. (3) Historically, clinicians administering the campaigns did not know of the virus.",
+    "kaynaklar": [
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "C. Frank, M. K. Mohamed, G. T. Strickland et al., 'The role of parenteral antischistosomal therapy in the spread of hepatitis C virus in Egypt', The Lancet, 355(9207), 2000, 887–891 (PMID: 10752705; DOI: 10.1016/s0140-6736(99)06527-7)",
+        "kanit_notu": "Foundational epidemiological study linking Egypt's elevated Hepatitis C prevalence to mass parenteral antischistosomal injection campaigns.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10752705/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "G. T. Strickland, 'Liver disease in Egypt: hepatitis C superseded schistosomiasis as a result of iatrogenic and biological factors', Hepatology, 43(5), 2006, 915–922 (PMID: 16628669; DOI: 10.1002/hep.21173)",
+        "kanit_notu": "Reviews how iatrogenic transmission shifted Egypt's major liver-disease burden from schistosomiasis to Hepatitis C.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16628669/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "International Agency Document",
+        "referans": "World Health Organization (EMRO), 'Egypt becomes the first country to achieve WHO validation on the path to elimination of hepatitis C' (October 9, 2023)",
+        "kanit_notu": "Documents the WHO's first 'Gold Tier' validation awarded to Egypt toward Hepatitis C elimination and its screening/treatment metrics.",
+        "url": "https://www.emro.who.int/media/news/egypt-becomes-the-first-country-to-achieve-who-validation-on-the-path-to-elimination-of-hepatitis-c.html",
+        "url_etiketi": "WHO (EMRO)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "A. Gomaa, M. Gomaa, G. Allam et al., 'Hepatitis C Elimination in Egypt: Story of Success', Pathogens, 13(8), 2024, 681 (PMID: 39204281; PMC11357586; DOI: 10.3390/pathogens13080681)",
+        "kanit_notu": "Open-access analysis of the nationwide screening campaign, local antiviral manufacturing and elimination indicators.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11357586/",
+        "url_etiketi": "PubMed Central"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
+  },
+  {
     "id": "porto-riko-enovid-denemeleri-1956",
     "baslik": "The Puerto Rico Birth Control Pill (Enovid) Trials: Research Ethics and Women's Rights",
     "donem": "1956–1970",
@@ -3416,6 +3507,76 @@
     ]
   },
   {
+    "id": "quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976",
+    "baslik": "The Right to Refuse Treatment and the Birth of Hospital Ethics Committees: Karen Ann Quinlan (1976) and Nancy Cruzan (1990)",
+    "donem": "1976–1990",
+    "yil_siralama": 1976,
+    "cografya": "New Jersey, Missouri and Washington, D.C., United States",
+    "kapsam": "Global",
+    "eksenler": [
+      "Public Health Governance and Transparency",
+      "Disability and Eugenics"
+    ],
+    "ozet": "Karen Ann Quinlan entered a persistent vegetative state in 1975; physicians refused her family's request to disconnect the ventilator. In In re Quinlan (March 31, 1976), the New Jersey Supreme Court recognized a privacy right to refuse life-sustaining treatment. The ruling accelerated the spread of hospital ethics committees. In Nancy Cruzan's case, the U.S. Supreme Court (June 25, 1990) recognized a constitutional liberty interest to refuse medical treatment. However, it held that states may require 'clear and convincing evidence' of a patient's prior wishes. The 1990 Patient Self-Determination Act placed advance directives into federal healthcare law.",
+    "iktidar_faili_ve_mekanizma": "As intensive care and life-support technologies expanded rapidly, decisions to continue or withdraw treatment rested with institutional medical authority and fears of criminal liability rather than patients and families. Judicial review intervened against clinical paternalism, while creating a lasting tension between protecting the lives of severely disabled patients and safeguarding patient autonomy in surrogate decision-making.",
+    "silinen_isimler": [
+      "Unconscious and severely disabled patients unable to leave advance directives whose voices went unheard in clinical decisions",
+      "Families and caregivers who carried decision-making burdens amid institutional uncertainty"
+    ],
+    "arastirma_notu_adsizlik": "Quinlan and Cruzan became public subjects of landmark court rulings; countless comparable intensive-care decisions that never reached court were not captured in official records.",
+    "direnis_ve_karsi_bellek": "Family litigation moved end-of-life decisions out of closed hospital corridors into transparent ethics committees and patient-rights law. The 1990 Patient Self-Determination Act (PSDA) required federally funded healthcare institutions to inform adult patients in writing of their rights to refuse treatment and execute advance directives.",
+    "bugunku_izi": "In re Quinlan and Cruzan laid the modern foundation for clinical bioethics and hospital ethics committees. At the same time, disability-rights advocates and bioethicists (e.g., Wolf et al., 1991) continue to emphasize that advance-directive forms alone cannot guarantee genuine autonomy without plain-language counseling, accessibility and independent safeguards.",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "belirsizlik_ve_sinir": "(1) Quinlan continued breathing on her own after ventilator removal and lived until 1985; in Cruzan, a Missouri court authorized withdrawal of artificial nutrition after additional testimony followed the Supreme Court ruling. (2) Both rulings belong to U.S. federal and state constitutional law; legal frameworks for refusing treatment vary globally. (3) This dossier addresses refusal of life-sustaining treatment and surrogate decision-making, not euthanasia or physician-assisted dying.",
+    "kaynaklar": [
+      {
+        "tur": "Court Judgment",
+        "referans": "Supreme Court of New Jersey, In re Quinlan, 70 N.J. 10, 355 A.2d 647 (March 31, 1976)",
+        "kanit_notu": "Landmark state supreme court judgment recognizing withdrawal of life-sustaining treatment under the right to privacy and catalyzing hospital ethics committees.",
+        "url": "https://www.courtlistener.com/opinion/1537678/in-re-quinlan/",
+        "url_etiketi": "CourtListener"
+      },
+      {
+        "tur": "Court Judgment",
+        "referans": "Supreme Court of the United States, Cruzan v. Director, Missouri Department of Health, 497 U.S. 261 (June 25, 1990)",
+        "kanit_notu": "U.S. Supreme Court ruling recognizing a liberty interest to refuse unwanted medical treatment and permitting states to require 'clear and convincing evidence'.",
+        "url": "https://www.law.cornell.edu/supremecourt/text/497/261",
+        "url_etiketi": "Cornell LII"
+      },
+      {
+        "tur": "Legislation",
+        "referans": "United States Congress, Patient Self-Determination Act (Omnibus Budget Reconciliation Act of 1990, Public Law 101-508, §§ 4206, 4751, 104 Stat. 1388; November 5, 1990)",
+        "kanit_notu": "Federal statute requiring Medicare/Medicaid-funded providers to inform patients of their rights regarding advance directives and treatment refusal.",
+        "url": "https://www.govinfo.gov/app/details/STATUTE-104/STATUTE-104-Pg1388",
+        "url_etiketi": "GovInfo"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "L. O. Gostin, 'Deciding life and death in the courtroom: from Quinlan to Cruzan, Glucksberg, and Vacco', JAMA, 278(18), 1997, 1523–1528 (PMID: 9363974; DOI: 10.1001/jama.278.18.1523)",
+        "kanit_notu": "Analyzes the constitutional evolution of the right to refuse treatment from Quinlan through Cruzan.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9363974/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "S. M. Wolf, P. Boyle, D. Callahan et al., 'Sources of concern about the Patient Self-Determination Act', New England Journal of Medicine, 325(23), 1991, 1666–1671 (PMID: 1944466; DOI: 10.1056/nejm199112053252334)",
+        "kanit_notu": "Examines implementation limits of the PSDA and the tension between formal directive forms and substantive patient autonomy.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1944466/",
+        "url_etiketi": "PubMed"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": "Quinlan (1976, surrogate refusal and the rise of hospital ethics committees) and Cruzan (1990, federal constitutional liberty interest, the 'clear and convincing evidence' threshold and the Patient Self-Determination Act) form a single legal-ethical turning point establishing patient autonomy against clinical paternalism."
+  },
+  {
     "id": "steve-biko-ve-biko-doktorlari-1977",
     "baslik": "Physicians, Detention and Silence: The Death of Steve Biko and the 'Biko Doctors' Inquiry (1977–1985)",
     "donem": "1977–1985",
@@ -4041,6 +4202,69 @@
     "pairMechanism": null
   },
   {
+    "id": "izlanda-saglik-veritabani-ve-genetik-mahremiyet-1998",
+    "baslik": "Opt-Out National Health Data and Familial Genetic Privacy: Iceland's Health Sector Database Act and Guðmundsdóttir v. Iceland (1998–2003)",
+    "donem": "1998–2003",
+    "yil_siralama": 1998,
+    "cografya": "Reykjavík, Iceland",
+    "kapsam": "Global",
+    "eksenler": [
+      "Contemporary Technology and Data Bias",
+      "Public Health Governance and Transparency"
+    ],
+    "ozet": "In 1998 Iceland's Parliament enacted the Health Sector Database Act (Act No. 139/1998). It authorized transferring the entire nation's medical records to a private company (deCODE genetics) on a presumed-consent (opt-out) basis. Living citizens could opt out, yet the law lacked an explicit mechanism for excluding a deceased relative's records. Ragnhildur Guðmundsdóttir sued to block the transfer of her deceased father's data. On November 27, 2003 (Case No. 151/2003), Iceland's Supreme Court held that hereditary inferences affected the living daughter, establishing a constitutional privacy violation.",
+    "iktidar_faili_ve_mekanizma": "A state initiative granting a 12-year exclusive commercial license to centralize national health records relied on presumed consent (opt-out) rather than explicit informed consent. Because genetic information inherently connects biological relatives rather than stopping at one individual, conventional individual data-protection boundaries broke down.",
+    "silinen_isimler": [
+      "Icelandic citizens unaware of opt-out procedures or lacking statutory standing to exclude deceased relatives' medical records",
+      "Patients who entrusted personal clinical records to their physicians in public confidence"
+    ],
+    "arastirma_notu_adsizlik": "The case became visible through a landmark constitutional challenge; the number of citizens who did not know about or could not exercise opt-out rights for deceased relatives was never systematically recorded.",
+    "direnis_ve_karsi_bellek": "Mannvernd (the Association of Icelanders for Ethics in Science and Medicine), physicians and scholars mounted sustained ethical and public opposition to presumed consent. The Guðmundsdóttir judgment became an international precedent in biobank and population-health data governance.",
+    "bugunku_izi": "As secondary uses of electronic health records, biobanks and AI training datasets expand globally, the Guðmundsdóttir ruling remains a core reference recognizing that genetic privacy extends beyond a single individual to connected family members.",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "belirsizlik_ve_sinir": "(1) The Supreme Court did not reject genomic research or encryption safeguards outright; it found the statute's data-transfer rules too vague and held that transferring a deceased father's records violated his living daughter's constitutional privacy (Article 71). (2) deCODE genetics subsequently continued research using separate explicit opt-in biobank consent. (3) The dossier emphasizes explicit consent and statutory clarity, not a ban on commercial or public data research.",
+    "kaynaklar": [
+      {
+        "tur": "Court Judgment",
+        "referans": "Supreme Court of Iceland (Hæstiréttur Íslands), Ragnhildur Guðmundsdóttir v. The State of Iceland, Case No. 151/2003 (November 27, 2003); Rev Derecho Genoma Hum, 21, 2004, 127–138 (PMID: 15832805)",
+        "kanit_notu": "Bibliographic record of the Supreme Court judgment holding that transferring a deceased father's health records infringed his living daughter's constitutional privacy.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15832805/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "R. Gertz, 'An Analysis of the Icelandic Supreme Court Judgement on the Health Sector Database Act', SCRIPT-ed, 1(2), 2004, 241–258 (DOI: 10.2966/scrip.010204.241)",
+        "kanit_notu": "Open-access legal analysis of Case No. 151/2003, legal standing and familial genetic privacy reasoning.",
+        "url": "https://journals.ed.ac.uk/script-ed/article/view/11039",
+        "url_etiketi": "SCRIPT-ed"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "V. Árnason, 'Coding and consent: moral challenges of the database project in Iceland', Bioethics, 18(1), 2004, 27–49 (PMID: 15168697; DOI: 10.1111/j.1467-8519.2004.00377.x)",
+        "kanit_notu": "Evaluates presumed consent, coding safeguards and public trust in bioethical perspective.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15168697/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "H. Jónatansson, 'Iceland's Health Sector Database: a significant head start in the search for the biological grail or an irreversible error?', American Journal of Law & Medicine, 26(1), 2000, 31–67 (PMID: 10791116)",
+        "kanit_notu": "Documents the architecture, exclusive licensing terms and legal critiques of Act No. 139/1998 prior to the ruling.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10791116/",
+        "url_etiketi": "PubMed"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
+  },
+  {
     "id": "istanbul-protokolu-1999",
     "baslik": "The Istanbul Protocol (1999–2022): Global Medical Standards Against Torture",
     "donem": "1996–2022",
@@ -4059,7 +4283,7 @@
     ],
     "arastirma_notu_adsizlik": "The drafting history and international adoption are thoroughly documented in public medical and UN records from the 1999 Lancet report and UN GA Resolution 55/89 through the 2022 OHCHR Rev.2 update.",
     "direnis_ve_karsi_bellek": "Collaborative clinical methodology authored by more than 75 medical, legal, and human-rights specialists from Türkiye and worldwide, reinforced by the 2022 OHCHR Rev.2 edition.",
-    "bugunku_izi": "Serves globally as the authoritative medical-legal reference for forensic physicians, primary-care doctors, mental-health clinicians, and courts evaluating ill-treatment, serving as a core international reference for clinicians' independent, uncoerced examinations.",
+    "bugunku_izi": "Serves globally as the authoritative medical-legal reference for forensic physicians, primary-care doctors, mental-health clinicians, and courts evaluating ill-treatment, serving as a core international reference for clinicians' independent, uncoerced examinations. A parallel tension between professional ethics and national security emerged in mental health: the 2015 independent Hoffman Review, commissioned by the American Psychological Association (APA) Board of Directors, found that association officials had coordinated ethics guidelines with U.S. Department of Defense national-security interrogation practices, prompting the APA in August 2015 to prohibit psychologists from participating in national-security interrogations.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "While the Istanbul Protocol is recognized internationally as a benchmark standard, its practical protection depends on judicial independence and institutional conditions allowing physicians to conduct confidential, uncoerced clinical examinations (Uçpınar & Baykal, 2006).",
     "kaynaklar": [
@@ -4104,6 +4328,20 @@
         "kanit_notu": "Summarizes the expanded clinical, psychological, and pediatric documentation guidance introduced in the 2022 Rev.2 edition.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/35779555/",
         "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Professional Association Report",
+        "referans": "American Psychological Association, Independent Review Relating to APA Ethics Guidelines, National Security Interrogations, and Torture (Sidley Austin LLP / Hoffman Report, July 2015)",
+        "kanit_notu": "Independent review commissioned by the APA Board examining coordination between association ethics policies and U.S. Department of Defense interrogation practices.",
+        "url": "https://www.apa.org/independent-review",
+        "url_etiketi": "APA"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "D. F. Marks, 'American psychologists, the Central Intelligence Agency, and enhanced interrogation', Health Psychology Open, 5(2), 2018, 2055102918796610 (PMID: 30181893; PMC6111398; DOI: 10.1177/2055102918796610)",
+        "kanit_notu": "Open-access evaluation of the Hoffman Review findings and the profession's institutional response.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6111398/",
+        "url_etiketi": "PubMed Central"
       }
     ],
     "inclusion": {
@@ -4115,6 +4353,147 @@
     },
     "sensitivity": "high",
     "boardApproval": "2026-12-18 (Editor & Association Internal Review)"
+  },
+  {
+    "id": "jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999",
+    "baslik": "Financial Conflict of Interest in Research and Gene-Therapy Oversight: The Jesse Gelsinger Case (1999–2005)",
+    "donem": "1999–2005",
+    "yil_siralama": 1999,
+    "cografya": "Philadelphia, Pennsylvania, United States",
+    "kapsam": "Global",
+    "eksenler": [
+      "Contemporary Technology and Data Bias",
+      "R&D, Intellectual Property and Global Access"
+    ],
+    "ozet": "Jesse Gelsinger, an 18-year-old with mild ornithine transcarbamylase (OTC) deficiency managed by diet and medication, joined a Phase I adenoviral gene-therapy trial at the University of Pennsylvania in 1999. He died on September 17, 1999, from a severe systemic inflammatory response to the vector. Subsequent reviews found that serious adverse events from earlier animal and human studies had not been adequately disclosed in consent forms. Both the lead investigator and the university also held equity stakes in the trial's sponsor company. In 2005, institutions reached civil settlements with the U.S. Department of Justice.",
+    "iktidar_faili_ve_mekanizma": "In a high-expectation frontier research program with major commercial promise, financial conflicts of interest created by investigator and institutional equity in the sponsor biotechnology company coincided with incomplete disclosure of earlier toxicities and protocol deviations that evaded oversight.",
+    "silinen_isimler": [
+      "Volunteer participants in comparable early-phase gene-therapy protocols whose adverse events never entered public view",
+      "Earlier cohort patients in the same OTC trial who experienced adverse reactions prior to Gelsinger"
+    ],
+    "arastirma_notu_adsizlik": "Identities of earlier cohort participants remain confidential under medical privacy rules; adverse events appear anonymously in regulatory records and peer-reviewed literature.",
+    "direnis_ve_karsi_bellek": "Paul Gelsinger's advocacy for transparency and accountability accelerated FDA and NIH restructuring of human gene-therapy oversight. Academic medical centers strengthened financial conflict-of-interest disclosure, independent data and safety monitoring boards (DSMBs) and separation of ethics review from commercial stakes.",
+    "bugunku_izi": "The Gelsinger case remains a defining lesson for managing the balance between scientific promise and institutional or financial interests in advanced therapies (gene therapy, cell therapy, mRNA platforms). Following the February 2005 settlements, universities standardized disclosing investigators' financial ties during informed consent.",
+    "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
+    "belirsizlik_ve_sinir": "(1) The February 2005 U.S. Department of Justice civil settlements (University of Pennsylvania and Children's National Medical Center) involved no admission of liability and included multi-year research restrictions (Couzin, Science 2005). (2) Published analyses of the biological reaction by Raper et al. (2003) and Wilson (2009) informed later safety improvements in adenoviral and AAV vector research. (3) Living investigators are referenced strictly through official regulatory or legal records and peer-reviewed publications.",
+    "kaynaklar": [
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "S. E. Raper, N. Chirmule, F. S. Lee et al., 'Fatal systemic inflammatory response syndrome in a ornithine transcarbamylase deficient patient following adenoviral gene transfer', Molecular Genetics and Metabolism, 80(1–2), 2003, 148–158 (PMID: 14567964; DOI: 10.1016/j.ymgme.2003.08.016)",
+        "kanit_notu": "Primary clinical and immunological case report documenting the fatal systemic inflammatory response syndrome in Jesse Gelsinger.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14567964/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "J. M. Wilson, 'Lessons learned from the gene therapy trial for ornithine transcarbamylase deficiency', Molecular Genetics and Metabolism, 96(4), 2009, 151–157 (PMID: 19211285; DOI: 10.1016/j.ymgme.2008.12.016)",
+        "kanit_notu": "Ten-year retrospective assessment by the principal investigator addressing protocol, vector safety and conflict-of-interest issues.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19211285/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "J. Savulescu, 'Harm, ethics committees and the gene therapy death', Journal of Medical Ethics, 27(3), 2001, 148–150 (PMID: 11417019; PMC1733412; DOI: 10.1136/jme.27.3.148)",
+        "kanit_notu": "Analyzes ethics-committee risk review and the ethical limits of enrolling volunteers with mild, manageable disease in Phase I trials.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1733412/",
+        "url_etiketi": "PubMed Central"
+      },
+      {
+        "tur": "Medical Journal News Record",
+        "referans": "J. Couzin, 'Gene therapy: As Gelsinger case ends, gene therapy suffers another blow', Science, 307(5712), 2005, 1028 (PMID: 15718439; DOI: 10.1126/science.307.5712.1028b)",
+        "kanit_notu": "Contemporary Science report documenting the February 2005 federal civil settlements and oversight restrictions.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15718439/",
+        "url_etiketi": "PubMed"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": null
+  },
+  {
+    "id": "calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001",
+    "baslik": "Selective Reporting, Ghostwriting and Clinical Trial Registries: Study 329 and Vioxx/VIGOR (2000–2015)",
+    "donem": "2000–2015",
+    "yil_siralama": 2001,
+    "cografya": "United States and International Peer-Reviewed Literature",
+    "kapsam": "Global",
+    "eksenler": [
+      "R&D, Intellectual Property and Global Access",
+      "Public Health Governance and Transparency",
+      "Contemporary Technology and Data Bias"
+    ],
+    "ozet": "The 2001 publication of Study 329 presented paroxetine as effective and safe for adolescent depression. Yet a 2015 independent RIAT reanalysis of raw patient data found no efficacy over placebo and increased serious harms. In the 2000 Vioxx/VIGOR trial, a 2005 NEJM Expression of Concern disclosed three omitted myocardial infarctions. A 2008 JAMA study of litigation documents further documented guest authorship and ghostwriting in rofecoxib articles. Together, these cases drove mandatory prospective trial registration under ICMJE (2004–2005) and results reporting under the U.S. FDAAA (2007).",
+    "iktidar_faili_ve_mekanizma": "Raw clinical-trial data remained closed behind commercial and institutional boundaries; unpublished negative findings, selective reporting and ghostwriting steered peer-reviewed literature and prescribing decisions. The underlying flaw lies not in a single molecule, but in opaque evidence-production pipelines.",
+    "silinen_isimler": [
+      "Patients—especially adolescents and adults with cardiovascular risk—prescribed medications based on unpublished or selectively reported trial data",
+      "Clinicians and readers kept unaware of ghostwriting and actual authorship contributions"
+    ],
+    "arastirma_notu_adsizlik": "Affected patients appear outside individual lawsuits only in aggregate adverse-event reports. This dossier traces institutional mechanisms through peer-reviewed reanalyses and official settlement records.",
+    "direnis_ve_karsi_bellek": "In 2004–2005, the International Committee of Medical Journal Editors (ICMJE) made prospective public trial registration a prerequisite for publication. In 2007, Congress enacted FDAAA Section 801 mandating results reporting on ClinicalTrials.gov. In 2015, independent investigators under the RIAT (Restoring Invisible and Abandoned Trials) initiative reanalyzed and republished Study 329 from raw data.",
+    "bugunku_izi": "GlaxoSmithKline's July 2012 $3 billion U.S. Department of Justice settlement (covering unlawful promotion and failure to report safety data) and post-rofecoxib reforms reshaped clinical-evidence transparency. Yet Zarin et al. (NEJM, 2019) show that compliance gaps persist on ClinicalTrials.gov and that independent scrutiny remains indispensable.",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "belirsizlik_ve_sinir": "(1) The 2012 GSK and 2011 Merck/Vioxx U.S. DOJ settlements encompassed multiple promotion, pricing and reporting claims and cannot be reduced to a single journal article. (2) This dossier examines the mechanism of selective reporting and ghostwriting plus transparency reforms, not the pharmaceutical sector as a whole. (3) Retrospective verification became possible only when raw data were made accessible.",
+    "kaynaklar": [
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "J. Le Noury, J. M. Nardo, D. Healy et al., 'Restoring Study 329: efficacy and harms of paroxetine and imipramine in treatment of major depression in adolescence', BMJ, 351, 2015, h4320 (PMID: 26376805; PMC4572084; DOI: 10.1136/bmj.h4320)",
+        "kanit_notu": "Open-access RIAT reanalysis of raw Study 329 data overturning the efficacy and safety conclusions of the 2001 publication.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4572084/",
+        "url_etiketi": "PubMed Central"
+      },
+      {
+        "tur": "Peer-Reviewed Journal Editorial",
+        "referans": "G. D. Curfman, S. Morrissey & J. M. Drazen, 'Expression of concern: Bombardier et al., Comparison of upper gastrointestinal toxicity of rofecoxib and naproxen in patients with rheumatoid arthritis', New England Journal of Medicine, 353(26), 2005, 2813–2814 (PMID: 16339408; DOI: 10.1056/NEJMe058314)",
+        "kanit_notu": "NEJM editorial Expression of Concern disclosing three omitted myocardial infarctions in the VIGOR/Vioxx report.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16339408/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "J. S. Ross, K. P. Hill, D. S. Egilman & H. M. Krumholz, 'Guest authorship and ghostwriting in publications related to rofecoxib: a case study of industry documents from rofecoxib litigation', JAMA, 299(15), 2008, 1800–1812 (PMID: 18413874; DOI: 10.1001/jama.299.15.1800)",
+        "kanit_notu": "Peer-reviewed study of litigation-released documents documenting guest authorship and ghostwriting in rofecoxib publications.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18413874/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Peer-Reviewed Journal Editorial",
+        "referans": "C. DeAngelis, J. M. Drazen, F. A. Frizelle et al., 'Clinical trial registration: a statement from the International Committee of Medical Journal Editors', JAMA, 292(11), 2004, 1363–1364 (PMID: 15355936; DOI: 10.1001/jama.292.11.1363)",
+        "kanit_notu": "Joint ICMJE statement requiring prospective trial registration before participant enrollment as a condition of publication.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15355936/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Official Institutional Statement",
+        "referans": "U.S. Department of Justice, 'GlaxoSmithKline to Plead Guilty and Pay $3 Billion to Resolve Fraud Allegations and Failure to Report Safety Data' (July 2, 2012)",
+        "kanit_notu": "Official DOJ release detailing GSK's $3 billion settlement covering unlawful promotion and safety-data reporting failures.",
+        "url": "https://www.justice.gov/archives/opa/pr/glaxosmithkline-plead-guilty-and-pay-3-billion-resolve-fraud-allegations-and-failure-report",
+        "url_etiketi": "U.S. DOJ"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "D. A. Zarin, K. M. Fain, H. D. Dobbins et al., '10-Year Update on Study Results Submitted to ClinicalTrials.gov', New England Journal of Medicine, 381(20), 2019, 1966–1974 (PMID: 31722160; PMC8591666; DOI: 10.1056/NEJMsr1907644)",
+        "kanit_notu": "Ten-year assessment documenting progress and ongoing compliance gaps in ClinicalTrials.gov results reporting under FDAAA 2007.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8591666/",
+        "url_etiketi": "PubMed Central"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": "Study 329 (2001 publication and 2015 RIAT reanalysis) and Vioxx/VIGOR (2000 publication, 2005 NEJM Expression of Concern and 2008 JAMA ghostwriting study) share the mechanism of distorting published clinical evidence through selective reporting and ghostwriting, driving the ICMJE (2004–2005) and FDAAA 2007 mandatory registry reforms."
   },
   {
     "id": "hwang-ve-he-embriyo-arastirmasi-2004",

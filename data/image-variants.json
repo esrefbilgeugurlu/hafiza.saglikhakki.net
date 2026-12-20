@@ -543,6 +543,24 @@
       "src": "/archive-media/w/guatemala-ethically-impossible-2011-full.webp"
     }
   ],
+  "/archive-media/haestirettur-islands-2018.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/haestirettur-islands-2018-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/haestirettur-islands-2018-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/haestirettur-islands-2018-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/haestirettur-islands-2018-full.webp"
+    }
+  ],
   "/archive-media/hammurabi-louvre.jpg": [
     {
       "w": 320,
@@ -619,6 +637,24 @@
     {
       "w": 960,
       "src": "/archive-media/w/holmesburg-prison-full.webp"
+    }
+  ],
+  "/archive-media/hospital-university-pennsylvania-2010.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/hospital-university-pennsylvania-2010-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/hospital-university-pennsylvania-2010-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/hospital-university-pennsylvania-2010-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/hospital-university-pennsylvania-2010-full.webp"
     }
   ],
   "/archive-media/human-oocyte-zona-pellucida-zeiss.jpg": [
@@ -843,6 +879,20 @@
       "src": "/archive-media/w/minamata-bay-1974-full.webp"
     }
   ],
+  "/archive-media/misir-schistosoma-cdc-1986.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/misir-schistosoma-cdc-1986-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/misir-schistosoma-cdc-1986-640.webp"
+    },
+    {
+      "w": 700,
+      "src": "/archive-media/w/misir-schistosoma-cdc-1986-full.webp"
+    }
+  ],
   "/archive-media/national-womens-hospital-auckland.jpg": [
     {
       "w": 320,
@@ -859,6 +909,24 @@
     {
       "w": 1600,
       "src": "/archive-media/w/national-womens-hospital-auckland-full.webp"
+    }
+  ],
+  "/archive-media/nih-national-library-of-medicine-2002.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/nih-national-library-of-medicine-2002-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/nih-national-library-of-medicine-2002-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/nih-national-library-of-medicine-2002-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/nih-national-library-of-medicine-2002-full.webp"
     }
   ],
   "/archive-media/nuremberg-doctors-trial-judges.jpg": [
@@ -1545,6 +1613,24 @@
     {
       "w": 1280,
       "src": "/archive-media/w/tuskegee-nara-blood-draw-full.webp"
+    }
+  ],
+  "/archive-media/us-supreme-court-cruzan-2017.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/us-supreme-court-cruzan-2017-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/us-supreme-court-cruzan-2017-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/us-supreme-court-cruzan-2017-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/us-supreme-court-cruzan-2017-full.webp"
     }
   ],
   "/archive-media/vipeholm-lund-building.jpg": [

@@ -253,6 +253,24 @@
     "url_etiketi": "U.S. Public Law 97-414 (PDF)"
   },
   {
+    "id": "hasta-kendi-kaderini-tayin-yasasi-1990",
+    "yil": 1990,
+    "donem_etiketi": "1990–1991",
+    "belge_adi": "Patient Self-Determination Act (PSDA, United States)",
+    "kurum_veya_kaynak": "U.S. Congress (Public Law 101-508, §§ 4206, 4751)",
+    "kategori": "National Law / Patient Rights",
+    "tetikleyen_tarihsel_baglam": "Following In re Quinlan (1976) and Cruzan (1990), the need to institutionalize patients' rights to refuse life-sustaining treatment and execute advance directives.",
+    "temel_kazanim": "Enacted on November 5, 1990, and effective December 1, 1991, the statute required healthcare providers receiving Medicare or Medicaid funding to inform adult patients in writing upon admission of their rights to refuse treatment and formulate advance directives, and to document these in the medical record.",
+    "sinirlilik_ve_guncel_gerilim": "Bioethics literature (e.g., Wolf et al., 1991) cautions that routine paperwork alone cannot substitute for plain-language clinical counseling, accessibility and independent support safeguards.",
+    "bagli_vaka_idler": [
+      "quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976",
+      "gillick-karari-ergen-onami-1985"
+    ],
+    "referans": "United States Congress, Omnibus Budget Reconciliation Act of 1990, Public Law 101-508, §§ 4206, 4751 (104 Stat. 1388; enacted November 5, 1990, effective December 1, 1991)",
+    "url": "https://www.govinfo.gov/app/details/STATUTE-104/STATUTE-104-Pg1388",
+    "url_etiketi": "GovInfo (P.L. 101-508)"
+  },
+  {
     "id": "wma-malta-bildirgesi-1991",
     "yil": 1991,
     "donem_etiketi": "1991 (Revizyon: 2006, 2017)",
@@ -462,6 +480,24 @@
     "referans": "Human Tissue Act 2004, 2004 Chapter 30 (Royal Assent: 15 November 2004; fully in force 1 September 2006)",
     "url": "https://www.legislation.gov.uk/ukpga/2004/30/contents",
     "url_etiketi": "UK Legislation (2004 c. 30)"
+  },
+  {
+    "id": "icmje-ve-fdaaa-klinik-calisma-kaydi-2005",
+    "yil": 2005,
+    "donem_etiketi": "2005–2007",
+    "belge_adi": "ICMJE Prospective Trial Registration Mandate (2005) and U.S. FDAAA Section 801 (2007)",
+    "kurum_veya_kaynak": "ICMJE / U.S. Congress (Public Law 110-85, § 801)",
+    "kategori": "Clinical Standard Reform",
+    "tetikleyen_tarihsel_baglam": "Unpublished negative trials, selective reporting and ghostwriting—illustrated by controversies such as Study 329 (paroxetine) and Vioxx/VIGOR.",
+    "temel_kazanim": "Announced in 2004 and enforced in 2005, the ICMJE policy made prospective public trial registration before enrollment a prerequisite for publication. In 2007, Congress enacted FDAAA Section 801 mandating results reporting for applicable clinical trials on ClinicalTrials.gov.",
+    "sinirlilik_ve_guncel_gerilim": "Zarin et al. (NEJM, 2019) show that despite a decade of progress, compliance gaps in timely results reporting and independent access to raw data persist.",
+    "bagli_vaka_idler": [
+      "calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001",
+      "faz-1-profesyonel-gonulluler-ve-etik-ihraci"
+    ],
+    "referans": "International Committee of Medical Journal Editors (ICMJE), Clinical Trial Registration Policy (2004/2005; JAMA 2004;292:1363–1364, PMID: 15355936) & U.S. Food and Drug Administration Amendments Act of 2007 (Public Law 110-85, § 801)",
+    "url": "https://www.icmje.org/recommendations/browse/publishing-and-editorial-issues/clinical-trial-registration.html",
+    "url_etiketi": "ICMJE"
   },
   {
     "id": "istanbul-bildirgesi-2008",

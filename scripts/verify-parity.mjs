@@ -84,8 +84,8 @@ function main() {
     sunum: readJson("data/en/sunum.json"),
   };
 
-  assert.equal(tr.vakalar.length, 70, "TR cases count must be 70");
-  assert.equal(en.vakalar.length, 70, "EN cases count must be 70");
+  assert.equal(tr.vakalar.length, 75, "TR cases count must be 75");
+  assert.equal(en.vakalar.length, 75, "EN cases count must be 75");
   assert.deepEqual(
     tr.vakalar.map((v) => v.id),
     en.vakalar.map((v) => v.id),
@@ -103,7 +103,7 @@ function main() {
   assert.deepEqual(
     sortedTr.map((v) => v.id),
     sortedEn.map((v) => v.id),
-    "Sorted TR and EN case numbering sequence (#01/70..#70/70) must match identically"
+    "Sorted TR and EN case numbering sequence (#01/75..#75/75) must match identically"
   );
 
   // Permanent internal cross-link CI guard (zero broken bagli_vaka_id / bagli_vaka_idler 404s)
@@ -211,8 +211,8 @@ function main() {
   assert.equal(tr.golge.arsivsel_sessizlik.length, 20, "TR archival silence frames must be 20");
   assert.equal(en.golge.arsivsel_sessizlik.length, 20, "EN archival silence frames must be 20");
 
-  assert.equal(tr.etik.length, 41, "TR ethics milestones must be 41");
-  assert.equal(en.etik.length, 41, "EN ethics milestones must be 41");
+  assert.equal(tr.etik.length, 43, "TR ethics milestones must be 43");
+  assert.equal(en.etik.length, 43, "EN ethics milestones must be 43");
 
   for (const openFile of [
     "tibbin-hafizasi-vakalar-tr.csv",
@@ -235,7 +235,7 @@ function main() {
   const enCitations = en.vakalar.reduce((sum, v) => sum + v.kaynaklar.length, 0);
   const expectedMasterBib = trCitations + tr.etik.length;
   assert.equal(trCitations, enCitations, "TR and EN total case citations must match");
-  assert.ok(trCitations >= 344, `Expected >= 344 case citations, got ${trCitations}`);
+  assert.ok(trCitations >= 373, `Expected >= 373 case citations, got ${trCitations}`);
 
   // Verify Y1 badge-vs-source-tier alignment, Y2 honest search labels, Y4 per-citation URL parity, and TR===EN tier counts
   const searchUrlPattern =
@@ -416,16 +416,16 @@ function main() {
   assert.equal(tr.sunum.slaytlar.length, 20, "TR deck must contain 20 slides");
   assert.equal(en.sunum.slaytlar.length, 20, "EN deck must contain 20 slides");
   assert.ok(
-    tr.sunum.slaytlar[0].vurgulu_metrikler.some((m) => m.includes("41")),
-    "TR Slide 01 must reflect 41 ethics milestones"
+    tr.sunum.slaytlar[0].vurgulu_metrikler.some((m) => m.includes("43")),
+    "TR Slide 01 must reflect 43 ethics milestones"
   );
   assert.ok(
-    en.sunum.slaytlar[0].vurgulu_metrikler.some((m) => m.includes("41")),
-    "EN Slide 01 must reflect 41 ethics milestones"
+    en.sunum.slaytlar[0].vurgulu_metrikler.some((m) => m.includes("43")),
+    "EN Slide 01 must reflect 43 ethics milestones"
   );
   assert.ok(
-    tr.sunum.slaytlar[0].alt_baslik.includes("70") && en.sunum.slaytlar[0].alt_baslik.includes("70"),
-    "TR and EN Slide 01 subtitles must both reflect 70 documented cases"
+    tr.sunum.slaytlar[0].alt_baslik.includes("75") && en.sunum.slaytlar[0].alt_baslik.includes("75"),
+    "TR and EN Slide 01 subtitles must both reflect 75 documented cases"
   );
   assert.ok(
     !en.sunum.slaytlar[0].alt_baslik.includes("47 documented"),
@@ -493,8 +493,11 @@ function main() {
       "55 belgeli", "55 case", "55 vaka", "55 dossiers",
       "63 belgeli", "63 case", "63 vaka", "63 dossiers",
       "64 belgeli", "64 case", "64 vaka", "64 dossiers", "64 dosya",
+      "70 belgeli", "70 case", "70 vaka", "70 dossiers", "70 dosya",
       "35 etik", "35 ethics", "(35)", "35 dönüm", "35 milestones",
+      "41 etik", "41 ethics", "(41)", "41 dönüm", "41 milestones",
       "285 vaka kaynağı", "285 dossier sources", "320 kayıt", "320 entries",
+      "344 vaka kaynağı", "344 dossier sources", "385 kayıt", "385 entries",
       "17+11", "18+12", "20+13", "23+20", "33 gölge", "33 shadow", "43 gölge", "43 shadow",
       "20 isim + 13", "20 named figures + 13", "20 reclaimed names + 13",
       "11 nesne", "11 tıbbi", "11 medical", "11 material objects",
@@ -551,6 +554,7 @@ function main() {
     "55 vaka", "55 cases", "55 belgeli", "55 vakalık",
     "63 vaka", "63 cases", "63 belgeli", "63 vakalık",
     "64 vaka", "64 cases", "64 belgeli", "64 vakalık", "35 etik/hukuki", "35 bioethical",
+    "70 vaka", "70 cases", "70 belgeli", "70 vakalık", "41 etik/hukuki", "41 bioethical",
     "vaka (`47`)", "(`17+11`)", "etik eşik (`26`)", "nesne (`9`)",
   ];
   for (const docRel of [
@@ -643,7 +647,7 @@ function main() {
   if (CHECK_SITEMAP) {
     const sitemapLastmod = readJson("data/sitemap-lastmod.json");
     assert.equal(Object.keys(sitemapLastmod.routes).length, 9, "sitemap-lastmod routes count must be 9");
-    assert.equal(Object.keys(sitemapLastmod.cases).length, 70, "sitemap-lastmod cases count must be 70");
+    assert.equal(Object.keys(sitemapLastmod.cases).length, 75, "sitemap-lastmod cases count must be 75");
     const expectedRouteAndCaseDates = new Set(
       [...Object.values(sitemapLastmod.routes), ...Object.values(sitemapLastmod.cases)].map((d) =>
         new Date(d).toISOString()
@@ -659,10 +663,10 @@ function main() {
       const xml = fs.readFileSync(bodyPath, "utf8");
       const trLocs = (xml.match(/\/tr\/atlas\//g) || []).length;
       const enLocs = (xml.match(/\/en\/atlas\//g) || []).length;
-      assert.ok(trLocs >= 70, `Expected >= 70 TR case URLs in sitemap, got ${trLocs}`);
-      assert.ok(enLocs >= 70, `Expected >= 70 EN case URLs in sitemap, got ${enLocs}`);
+      assert.ok(trLocs >= 75, `Expected >= 75 TR case URLs in sitemap, got ${trLocs}`);
+      assert.ok(enLocs >= 75, `Expected >= 75 EN case URLs in sitemap, got ${enLocs}`);
       const lastmods = Array.from(xml.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)).map((m) => m[1]);
-      assert.ok(lastmods.length >= 158, `Expected >= 158 <lastmod> entries in sitemap, got ${lastmods.length}`);
+      assert.ok(lastmods.length >= 168, `Expected >= 168 <lastmod> entries in sitemap, got ${lastmods.length}`);
       for (const lm of lastmods) {
         assert.ok(!Number.isNaN(Date.parse(lm)), `Invalid ISO <lastmod> timestamp: ${lm}`);
       }
@@ -705,7 +709,7 @@ function main() {
         const htmlPath = path.join(ROOT, ".next/server/app", loc, "atlas", `${vaka.id}.html`);
         if (fs.existsSync(htmlPath)) {
           const html = fs.readFileSync(htmlPath, "utf8");
-          const expectedTag = loc === "tr" ? `DOSYA #${num} / 70` : `DOSSIER #${num} / 70`;
+          const expectedTag = loc === "tr" ? `DOSYA #${num} / 75` : `DOSSIER #${num} / 75`;
           assert.ok(
             html.includes(expectedTag),
             `Expected '${expectedTag}' in ${loc}/atlas/${vaka.id}.html`

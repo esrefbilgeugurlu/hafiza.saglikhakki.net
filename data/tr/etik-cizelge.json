@@ -253,6 +253,24 @@
     "url_etiketi": "ABD Public Law 97-414 (PDF)"
   },
   {
+    "id": "hasta-kendi-kaderini-tayin-yasasi-1990",
+    "yil": 1990,
+    "donem_etiketi": "1990–1991",
+    "belge_adi": "Hasta Kendi Kaderini Tayin Yasası (Patient Self-Determination Act, ABD)",
+    "kurum_veya_kaynak": "ABD Kongresi (Public Law 101-508, §§ 4206, 4751)",
+    "kategori": "Ulusal Mevzuat / Hasta Hakları",
+    "tetikleyen_tarihsel_baglam": "In re Quinlan (1976) ve Cruzan (1990) kararlarının ardından, hastaların yaşamı sürdüren tedaviyi reddetme ve önceden irade beyanında bulunma haklarının kurumsallaştırılması ihtiyacı.",
+    "temel_kazanim": "5 Kasım 1990'da kabul edilen ve 1 Aralık 1991'de yürürlüğe giren yasa, Medicare ve Medicaid fonu alan tüm sağlık kurumlarına yetişkin hastalara kabul sırasında tedaviyi reddetme ve önceden yönlendirme (advance directive) haklarını yazılı bildirme ve tıbbi dosyaya kaydetme yükümlülüğü getirdi.",
+    "sinirlilik_ve_guncel_gerilim": "Biçimsel form doldurmanın anlaşılır klinik danışmanlık, erişilebilirlik ve bağımsız destek mekanizmalarının yerini tutamayacağı biyoetik literatüründe (ör. Wolf ve ark., 1991) vurgulanır.",
+    "bagli_vaka_idler": [
+      "quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976",
+      "gillick-karari-ergen-onami-1985"
+    ],
+    "referans": "United States Congress, Omnibus Budget Reconciliation Act of 1990, Public Law 101-508, §§ 4206, 4751 (104 Stat. 1388; enacted November 5, 1990, effective December 1, 1991)",
+    "url": "https://www.govinfo.gov/app/details/STATUTE-104/STATUTE-104-Pg1388",
+    "url_etiketi": "GovInfo (P.L. 101-508)"
+  },
+  {
     "id": "wma-malta-bildirgesi-1991",
     "yil": 1991,
     "donem_etiketi": "1991 (Revizyon: 2006, 2017)",
@@ -462,6 +480,24 @@
     "referans": "Human Tissue Act 2004, 2004 Chapter 30 (Royal Assent: 15 November 2004; fully in force 1 September 2006)",
     "url": "https://www.legislation.gov.uk/ukpga/2004/30/contents",
     "url_etiketi": "UK Legislation (2004 c. 30)"
+  },
+  {
+    "id": "icmje-ve-fdaaa-klinik-calisma-kaydi-2005",
+    "yil": 2005,
+    "donem_etiketi": "2005–2007",
+    "belge_adi": "ICMJE Zorunlu Klinik Çalışma Kaydı (2005) ve ABD FDAAA Md. 801 (2007)",
+    "kurum_veya_kaynak": "ICMJE / ABD Kongresi (Public Law 110-85, § 801)",
+    "kategori": "Klinik Standart Reformu",
+    "tetikleyen_tarihsel_baglam": "Çalışma 329 (paroksetin) ve Vioxx/VIGOR tartışmaları dâhil olmak üzere olumsuz klinik araştırma sonuçlarının yayımlanmaması, seçici raporlama ve gölge yazarlık sorunları.",
+    "temel_kazanim": "ICMJE, 2004'te duyurduğu ve 2005'te uygulamaya koyduğu kuralla hasta alımından önce halka açık klinik çalışma kaydını yayın ön koşulu yaptı. ABD Kongresi ise 2007'de FDAAA Madde 801 ile uygun klinik araştırmaların sonuçlarının ClinicalTrials.gov üzerinden bildirilmesini yasal zorunluluğa bağladı.",
+    "sinirlilik_ve_guncel_gerilim": "Zarin ve ark. (NEJM, 2019), on yıllık ilerlemeye rağmen sonuç bildirim sürelerine uyumda ve ham verilere bağımsız erişimde eksikliklerin sürdüğünü göstermektedir.",
+    "bagli_vaka_idler": [
+      "calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001",
+      "faz-1-profesyonel-gonulluler-ve-etik-ihraci"
+    ],
+    "referans": "International Committee of Medical Journal Editors (ICMJE), Clinical Trial Registration Policy (2004/2005; JAMA 2004;292:1363–1364, PMID: 15355936) & U.S. Food and Drug Administration Amendments Act of 2007 (Public Law 110-85, § 801)",
+    "url": "https://www.icmje.org/recommendations/browse/publishing-and-editorial-issues/clinical-trial-registration.html",
+    "url_etiketi": "ICMJE"
   },
   {
     "id": "istanbul-bildirgesi-2008",

@@ -955,6 +955,66 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
       },
     ],
   },
+  "misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955": {
+    lat: 30.04,
+    lng: 31.24,
+    site: {
+      tr: "Nil Deltası ve Kahire (Mısır)",
+      en: "Nile Delta and Cairo (Egypt)",
+    },
+  },
+  "quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976": {
+    lat: 38.89,
+    lng: -77.0,
+    site: {
+      tr: "ABD Yüksek Mahkemesi, Washington, D.C. (Cruzan, 1990)",
+      en: "U.S. Supreme Court, Washington, D.C. (Cruzan, 1990)",
+    },
+    secondary: [
+      {
+        lat: 40.22,
+        lng: -74.76,
+        site: {
+          tr: "New Jersey Yüksek Mahkemesi, Trenton (Quinlan, 1976)",
+          en: "New Jersey Supreme Court, Trenton (Quinlan, 1976)",
+        },
+      },
+    ],
+  },
+  "izlanda-saglik-veritabani-ve-genetik-mahremiyet-1998": {
+    lat: 64.15,
+    lng: -21.93,
+    site: {
+      tr: "İzlanda Yüksek Mahkemesi (Hæstiréttur), Reykjavík",
+      en: "Supreme Court of Iceland (Hæstiréttur), Reykjavík",
+    },
+  },
+  "jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999": {
+    lat: 39.95,
+    lng: -75.19,
+    site: {
+      tr: "Pennsylvania Üniversitesi Hastanesi, Philadelphia (ABD)",
+      en: "Hospital of the University of Pennsylvania, Philadelphia (USA)",
+    },
+  },
+  "calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001": {
+    lat: 39.0,
+    lng: -77.1,
+    site: {
+      tr: "NIH Ulusal Tıp Kütüphanesi / ClinicalTrials.gov, Bethesda (ABD)",
+      en: "NIH National Library of Medicine / ClinicalTrials.gov, Bethesda (USA)",
+    },
+    secondary: [
+      {
+        lat: 38.9,
+        lng: -77.03,
+        site: {
+          tr: "ABD Adalet Bakanlığı, Washington, D.C.",
+          en: "U.S. Department of Justice, Washington, D.C.",
+        },
+      },
+    ],
+  },
 };
 
 export const REGIONAL_HEALTH_LANDMARKS: RegionalHeritageSite[] = [

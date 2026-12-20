@@ -185,6 +185,12 @@
     "method": "institutional",
     "ref_hash": "f60c78a071ad"
   },
+  "case-osmanli-ebelik-ve-frengi-denetimi-5": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "af78b399ff16"
+  },
   "case-anarcha-betsey-lucy-1845-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
@@ -485,6 +491,12 @@
     "method": "bibliographic_ref",
     "ref_hash": "4ac629695526"
   },
+  "case-goldberger-pelagra-ve-mahkum-bedenleri-1915-5": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "4ca67f53a65f"
+  },
   "case-dr-safiye-ali-direnis-1923-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
@@ -592,6 +604,18 @@
     "verified_at": "2026-12-20",
     "method": "primary_archive",
     "ref_hash": "9e9e735d5b60"
+  },
+  "case-bogdanov-kan-degisimi-ve-genclestirme-vaadi-1926-5": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "c1ca54330f6c"
+  },
+  "case-bogdanov-kan-degisimi-ve-genclestirme-vaadi-1926-6": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "b9e2a9bd8a2b"
   },
   "case-kuresel-ojeni-ve-aktion-t4-1927-0": {
     "verified_by": "Editorial Archive Audit (v2.5.4)",
@@ -1012,6 +1036,30 @@
     "verified_at": "2026-12-20",
     "method": "institutional",
     "ref_hash": "8fa5b8948f10"
+  },
+  "case-misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955-0": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "940541f6645c"
+  },
+  "case-misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955-1": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "12200486323d"
+  },
+  "case-misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955-2": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "primary_archive",
+    "ref_hash": "d5f7ba4d6585"
+  },
+  "case-misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955-3": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "1e496cb04490"
   },
   "case-porto-riko-enovid-denemeleri-1956-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
@@ -1451,6 +1499,36 @@
     "method": "institutional",
     "ref_hash": "93479d934c0f"
   },
+  "case-quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976-0": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "9f69494e608f"
+  },
+  "case-quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976-1": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "0642d80d6765"
+  },
+  "case-quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976-2": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "primary_archive",
+    "ref_hash": "2dc99f580efa"
+  },
+  "case-quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976-3": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "8bfae1e8bef2"
+  },
+  "case-quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976-4": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "16efd814c073"
+  },
   "case-steve-biko-ve-biko-doktorlari-1977-0": {
     "verified_by": "Editorial Archive Audit (v2.5.4)",
     "verified_at": "2026-12-18",
@@ -1727,6 +1805,30 @@
     "method": "primary_archive",
     "ref_hash": "94946e9df404"
   },
+  "case-izlanda-saglik-veritabani-ve-genetik-mahremiyet-1998-0": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "1aacdaad6036"
+  },
+  "case-izlanda-saglik-veritabani-ve-genetik-mahremiyet-1998-1": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "f4687b1ff106"
+  },
+  "case-izlanda-saglik-veritabani-ve-genetik-mahremiyet-1998-2": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "f1eda708e916"
+  },
+  "case-izlanda-saglik-veritabani-ve-genetik-mahremiyet-1998-3": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "ab06bd16e98b"
+  },
   "case-istanbul-protokolu-1999-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
@@ -1762,6 +1864,78 @@
     "verified_at": "2026-12-18",
     "method": "pubmed_doi",
     "ref_hash": "2feb01cbc0e4"
+  },
+  "case-istanbul-protokolu-1999-6": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "acdbf0b1eb81"
+  },
+  "case-istanbul-protokolu-1999-7": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "b8252b91837b"
+  },
+  "case-jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999-0": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "9ac4d77578f9"
+  },
+  "case-jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999-1": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "3a6aee2c86d9"
+  },
+  "case-jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999-2": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "fc0057015278"
+  },
+  "case-jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999-3": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "97aa2dc70b2f"
+  },
+  "case-calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001-0": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "4390a0388549"
+  },
+  "case-calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001-1": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "98f8f3407f5a"
+  },
+  "case-calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001-2": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "0423b789d364"
+  },
+  "case-calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001-3": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "78cf87bb0624"
+  },
+  "case-calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001-4": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "7fc3fd9bb1d2"
+  },
+  "case-calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001-5": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "1f26ea6a778a"
   },
   "case-hwang-ve-he-embriyo-arastirmasi-2004-0": {
     "verified_by": "Editorial Archive Audit (v2.7.0)",
@@ -2147,6 +2321,12 @@
     "method": "primary_archive",
     "ref_hash": "971ff6afa291"
   },
+  "milestone-hasta-kendi-kaderini-tayin-yasasi-1990": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "primary_archive",
+    "ref_hash": "4c4cc2362d03"
+  },
   "milestone-wma-malta-bildirgesi-1991": {
     "verified_by": "Editorial Archive Audit (v2.7.0)",
     "verified_at": "2026-12-20",
@@ -2218,6 +2398,12 @@
     "verified_at": "2026-12-18",
     "method": "primary_archive",
     "ref_hash": "c40909f0360c"
+  },
+  "milestone-icmje-ve-fdaaa-klinik-calisma-kaydi-2005": {
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "6d76c7d23bfd"
   },
   "milestone-istanbul-bildirgesi-2008": {
     "verified_by": "Editorial Archive Audit (v2.7.0)",

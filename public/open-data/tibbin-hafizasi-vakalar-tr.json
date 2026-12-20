@@ -86,7 +86,7 @@
     "kapsam": "Osmanlı",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "sensitivity": "low",
-    "kaynak_sayisi": 5,
+    "kaynak_sayisi": 6,
     "ozet": "1842–1843'te Mekteb-i Tıbbiye bünyesinde Ebelik Sınıfı'nın açılması bir yandan kadınlara resmî tıp eğitimi ve diploma yolu açarak devlet denetiminde eğitimli (diplomalı) bir kadın ebelik kuşağı oluşturdu. Diğer yandan matbu tıp söyleminde geleneksel ebeleri 'cahil acuze' diye damgalayarak doğumu özellikle büyük kent hastanelerinde erkek hekimlerin otoritesine yaklaştıran tıbbileştirme sürecini başlattı. Buna karşılık geleneksel ebeler fiiliyatta tamamen tasfiye edilmedi ve Anadolu ile kent yoksulları arasında evde doğum uzun süre baskın kaldı. Aynı yüzyılın sonunda yayılan frengi salgınında ise (1884 Altıncı Daire-i Belediye Nizamnamesi ve 1915 Emraz-ı Zühreviye Nizamnamesi) zorunlu haftalık muayene ve tecrit yükü seks işçisi ve yoksul kadınlara yüklenirken erkek müşteriler benzer denetimden muaf tutuldu.",
     "url": "https://hafiza.saglikhakki.net/tr/atlas/osmanli-ebelik-ve-frengi-denetimi"
   },
@@ -229,7 +229,7 @@
     "kapsam": "Küresel",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "sensitivity": "medium",
-    "kaynak_sayisi": 5,
+    "kaynak_sayisi": 6,
     "ozet": "20. yüzyılın başında ABD'nin güneyinde binlerce kişinin ölümüne yol açan pelagranın bulaşıcı olduğu düşünülüyordu. ABD Halk Sağlığı Servisi hekimi Joseph Goldberger, hastalığın yoksulluğa bağlı tek yönlü beslenmeden kaynaklandığını savundu. 1915'te Mississippi valisinin af vaadiyle Rankin Cezaevi Çiftliği'ndeki 11 mahkûm mısır ağırlıklı diyete alındı; altısında pelagra gelişti. 1916'da Goldberger, eşi ve meslektaşları hastaların örneklerini kendi bedenlerinde deneyerek bulaşıcılık iddiasını sınadı. Hastalığı yoksulluğa bağlayan bu bulguya bölgesel direnç uzun sürdü.",
     "url": "https://hafiza.saglikhakki.net/tr/atlas/goldberger-pelagra-ve-mahkum-bedenleri-1915"
   },
@@ -281,7 +281,7 @@
     "kapsam": "Küresel",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "sensitivity": "low",
-    "kaynak_sayisi": 5,
+    "kaynak_sayisi": 7,
     "ozet": "Hekim, filozof ve Bolşevizmin kurucularından olup 1909'da partiden ayrılan Aleksandr Bogdanov (1873–1928), kan değişiminin kayıp kanı yerine koymanın ötesinde bedeni uyaran ve gençleştiren bir etki yaratacağına inanıyordu. 1924'ten itibaren meslektaşlarıyla önce evde, sonra özel bir hastanede karşılıklı kan değişimleri yaptı. 1925'te Sağlık Halk Komiserliği'ne sunduğu öneri, 26 Şubat 1926'da Emek ve Savunma Konseyi kararına dönüştü. Mart 1926'da Halk Sağlığı Komiseri Nikolay Semaşko'nun imzaladığı emirle, tarihçilerin ve kurum tarihçesinin alanındaki ilk merkez olarak andığı kan nakli enstitüsü kuruldu; Bogdanov ilk müdür oldu. Kendi üzerinde 11 değişim yapan Bogdanov, 1928'de bir öğrenciyle gerçekleştirdiği 12. değişimden saatler sonra ağır bir transfüzyon reaksiyonu geçirdi ve 7 Nisan 1928'de öldü.",
     "url": "https://hafiza.saglikhakki.net/tr/atlas/bogdanov-kan-degisimi-ve-genclestirme-vaadi-1926"
   },
@@ -481,6 +481,19 @@
     "url": "https://hafiza.saglikhakki.net/tr/atlas/porton-down-ve-montreal-guvenlik-deneyleri-1953"
   },
   {
+    "id": "misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955",
+    "yil_siralama": 1955,
+    "donem": "1950'ler–2023",
+    "baslik": "Kitlesel Enjeksiyonlar, İyatrojenik Salgın ve Kamusal Onarım: Mısır Şistozomiyaz Kampanyaları ve Hepatit C (1950'ler–2023)",
+    "cografya": "Nil Deltası ve Kahire, Mısır",
+    "kapsam": "Küresel",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "sensitivity": "low",
+    "kaynak_sayisi": 4,
+    "ozet": "Mısır'da 1950'lerden 1980'lere kadar kırsal bölgelerde şistozomiyazla mücadele amacıyla kitlesel tartar emetik enjeksiyon kampanyaları yürütüldü. Yetersiz sterilize edilen cam şırıngaların tekrar kullanılması, milyonlarca insanda Hepatit C virüsünün (HCV) bulaşmasına yol açtı. Tıp literatürü bu süreci modern çağın en büyük iyatrojenik kan yoluyla bulaş vakalarından biri olarak kaydeder. 1980'lerde ağızdan prazikuantel tedavisine geçildi. 2018'de başlayan ulusal tarama ve tedavi programı sonrasında DSÖ, 9 Ekim 2023'te Mısır'ı Hepatit C eliminasyonu yolunda 'Altın Kademe' doğrulamasını alan ilk ülke ilan etti.",
+    "url": "https://hafiza.saglikhakki.net/tr/atlas/misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955"
+  },
+  {
     "id": "porto-riko-enovid-denemeleri-1956",
     "yil_siralama": 1956,
     "donem": "1956–1970",
@@ -650,6 +663,19 @@
     "url": "https://hafiza.saglikhakki.net/tr/atlas/cuzzam-damgalamasi-ve-turkan-saylan-1976"
   },
   {
+    "id": "quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976",
+    "yil_siralama": 1976,
+    "donem": "1976–1990",
+    "baslik": "Tedaviyi Reddetme Hakkı ve Hastane Etik Kurullarının Doğuşu: Karen Ann Quinlan (1976) ve Nancy Cruzan (1990)",
+    "cografya": "New Jersey, Missouri ve Washington, D.C., ABD",
+    "kapsam": "Küresel",
+    "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
+    "sensitivity": "medium",
+    "kaynak_sayisi": 5,
+    "ozet": "Karen Ann Quinlan 1975'te kalıcı bitkisel hayata girdi; ailesinin solunum cihazının çıkarılması talebi hekimlerce reddedildi. New Jersey Yüksek Mahkemesi, 31 Mart 1976 tarihli In re Quinlan kararında mahremiyet hakkı kapsamında yaşamı sürdüren tedaviyi reddetme hakkını tanıdı. Karar, hastane etik kurullarının yaygınlaşmasını hızlandırdı. Nancy Cruzan vakasında ise ABD Yüksek Mahkemesi 25 Haziran 1990'da tedaviyi reddetme özgürlüğünü anayasal olarak tanıdı. Ancak eyaletlerin hastanın önceki iradesine dair 'açık ve ikna edici kanıt' isteyebileceğine hükmetti. Aynı yıl kabul edilen Hasta Kendi Kaderini Tayin Yasası, önceden yönlendirme belgelerini federal sisteme yerleştirdi.",
+    "url": "https://hafiza.saglikhakki.net/tr/atlas/quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976"
+  },
+  {
     "id": "steve-biko-ve-biko-doktorlari-1977",
     "yil_siralama": 1977,
     "donem": "1977–1985",
@@ -767,6 +793,19 @@
     "url": "https://hafiza.saglikhakki.net/tr/atlas/bekaret-muayeneleri-ve-tck-287-1994"
   },
   {
+    "id": "izlanda-saglik-veritabani-ve-genetik-mahremiyet-1998",
+    "yil_siralama": 1998,
+    "donem": "1998–2003",
+    "baslik": "Varsayılan Rıza (Opt-Out) ile Ulusal Sağlık Verisi ve Ailevi Genetik Mahremiyet: İzlanda Sağlık Sektörü Veritabanı ve Guðmundsdóttir Kararı (1998–2003)",
+    "cografya": "Reykjavík, İzlanda",
+    "kapsam": "Küresel",
+    "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
+    "sensitivity": "low",
+    "kaynak_sayisi": 4,
+    "ozet": "İzlanda Parlamentosu 1998'de 139 sayılı Sağlık Sektörü Veritabanı Yasası'nı kabul etti. Yasa, tüm nüfusun tıbbi kayıtlarının varsayılan rıza (opt-out) esasıyla özel bir şirkete (deCODE genetics) devredilmesine olanak tanıyordu. Yaşayan kişiler itiraz edebiliyor, ancak vefat etmiş yakınların kayıtlarını dışarıda bırakacak açık bir hüküm bulunmuyordu. Ragnhildur Guðmundsdóttir, ölen babasının verilerinin aktarılmasını durdurmak için dava açtı. İzlanda Yüksek Mahkemesi 27 Kasım 2003'te (Dava No. 151/2003), kalıtsal bilgilerin yaşayan kızı da etkilediğine hükmederek anayasal mahremiyet ihlalini tanıdı.",
+    "url": "https://hafiza.saglikhakki.net/tr/atlas/izlanda-saglik-veritabani-ve-genetik-mahremiyet-1998"
+  },
+  {
     "id": "istanbul-protokolu-1999",
     "yil_siralama": 1999,
     "donem": "1996–2022",
@@ -775,9 +814,35 @@
     "kapsam": "Türkiye / Cumhuriyet",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "sensitivity": "high",
-    "kaynak_sayisi": 6,
+    "kaynak_sayisi": 8,
     "ozet": "1996–1999 yılları arasında Türk Tabipleri Birliği (TTB), Türkiye İnsan Hakları Vakfı (TİHV), Adli Tıp Uzmanları Derneği ve İnsan Hakları İçin Hekimler (PHR) uzmanlarının dahil olduğu uluslararası çalışma grubu İstanbul Protokolü'nü (BM OHCHR Serisi No. 8) hazırladı. Belge, işkence ve kötü muamelenin tıbbi ve psikolojik olarak belgelenmesi için ilk küresel kılavuzu oluşturdu. 4 Aralık 2000 tarihli BM Genel Kurulu A/RES/55/89 sayılı kararla ekinde yayımlanıp devletlere tavsiye edilen bu ilkeler hukuken bağlayıcı değildir. Ancak 2022'de genişletilmiş Rev.2 sürümüyle (HR/P/PT/8/Rev.2) küresel başvuru standardı hâline geldi.",
     "url": "https://hafiza.saglikhakki.net/tr/atlas/istanbul-protokolu-1999"
+  },
+  {
+    "id": "jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999",
+    "yil_siralama": 1999,
+    "donem": "1999–2005",
+    "baslik": "Araştırmada Mali Çıkar Çatışması ve Gen Tedavisi Denetimi: Jesse Gelsinger Vakası (1999–2005)",
+    "cografya": "Philadelphia, Pensilvanya, ABD",
+    "kapsam": "Küresel",
+    "kanit_seviyesi": "Hakemli Güncel Bilimsel Makale",
+    "sensitivity": "medium",
+    "kaynak_sayisi": 4,
+    "ozet": "Diyet ve ilaçla kontrol altında tutulan hafif ornitin transkarbamilaz (OTC) eksikliği bulunan 18 yaşındaki Jesse Gelsinger, 1999'da Pennsylvania Üniversitesi'nde bir Faz I adenoviral gen tedavisi deneyine katıldı. Vektöre karşı gelişen ağır sistemik inflamatuvar yanıt sonucunda 17 Eylül 1999'da hayatını kaybetti. Sonraki incelemelerde, önceki hayvan ve insan çalışmalarındaki ciddi yan etkilerin aydınlatılmış onam formunda yeterince paylaşılmadığı ortaya kondu. Ayrıca sorumlu araştırmacının ve üniversitenin deneyin sponsor şirketinde mali pay sahibi olduğu belirlendi. 2005'te ABD Adalet Bakanlığı ile kurumlar arasında hukuki uzlaşma sağlandı.",
+    "url": "https://hafiza.saglikhakki.net/tr/atlas/jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999"
+  },
+  {
+    "id": "calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001",
+    "yil_siralama": 2001,
+    "donem": "2000–2015",
+    "baslik": "Seçici Raporlama, Gölge Yazarlık ve Klinik Çalışma Kayıtları: Çalışma 329 ve Vioxx/VIGOR (2000–2015)",
+    "cografya": "ABD ve Uluslararası Hakemli Literatür",
+    "kapsam": "Küresel",
+    "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
+    "sensitivity": "medium",
+    "kaynak_sayisi": 6,
+    "ozet": "Ergen depresyonunda paroksetini değerlendiren Çalışma 329'un 2001 tarihli yayını ilacı etkili ve güvenli olarak sundu. Ancak 2015'teki bağımsız RIAT yeniden analizi ham verilerde plaseboya üstünlük olmadığını ve ciddi yan etkilerin arttığını ortaya koydu. 2000 tarihli Vioxx/VIGOR çalışmasında ise üç miyokard enfarktüsü vakasının eksik bildirildiği 2005 NEJM kaygı bildirimiyle duyuruldu. Dava belgelerine dayanan 2008 JAMA incelemesi rofekoksib yayınlarında gölge yazarlık ve konuk yazarlığı belgeledi. Her iki süreç, 2004–2005 ICMJE zorunlu klinik çalışma kaydı ve 2007 ABD FDAAA sonuç bildirim yasasının önünü açtı.",
+    "url": "https://hafiza.saglikhakki.net/tr/atlas/calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001"
   },
   {
     "id": "hwang-ve-he-embriyo-arastirmasi-2004",

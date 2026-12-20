@@ -86,7 +86,7 @@
     "kapsam": "Ottoman Empire",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "low",
-    "kaynak_sayisi": 5,
+    "kaynak_sayisi": 6,
     "ozet": "Beginning with the opening of the Midwifery Class at the Imperial Medical School in 1842–1843, Ottoman childbirth reforms followed a dual trajectory. They opened formal state-supervised training and licensing for educated women midwives. Simultaneously, medical print disparaged traditional female midwives in medical print as 'ignorant hags' and elevating male obstetric authority inside urban hospitals. In practice, traditional midwives were never eradicated, and home births attended by women remained dominant across Anatolia and among the urban poor throughout the 20th century. In late-century syphilis policing (the 1884 Sixth Municipal District regulation and 1915 Regulation on Venereal Diseases), compulsory weekly examinations and confinement fell asymmetrically on sex workers and poor women while male clients were exempted.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/osmanli-ebelik-ve-frengi-denetimi"
   },
@@ -229,7 +229,7 @@
     "kapsam": "Global",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "medium",
-    "kaynak_sayisi": 5,
+    "kaynak_sayisi": 6,
     "ozet": "In the early twentieth century pellagra, which killed thousands in the U.S. South, was thought to be infectious. U.S. Public Health Service physician Joseph Goldberger argued that it arose from the monotonous diet of poverty. In 1915, with the Mississippi governor's promise of pardon, 11 prisoners at the Rankin Prison Farm were placed on a corn-heavy diet, and six developed pellagra. In 1916 Goldberger, his wife and colleagues tested material from patients on their own bodies to show the disease was not infectious. Southern physicians and politicians long resisted a finding that tied the disease to poverty.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/goldberger-pelagra-ve-mahkum-bedenleri-1915"
   },
@@ -281,7 +281,7 @@
     "kapsam": "Global",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "low",
-    "kaynak_sayisi": 5,
+    "kaynak_sayisi": 7,
     "ozet": "Physician, philosopher and early Bolshevik leader Alexander Bogdanov (1873–1928), who left the party in 1909, believed that exchanging blood would do more than replace lost blood: it would stimulate and rejuvenate the body. From 1924 he carried out mutual blood exchanges with colleagues, first at home and then at a private hospital. In 1925 he submitted a proposal to the People's Commissariat for Health. The Council of Labor and Defense decided on February 26, 1926, to create an institute. In March 1926, an order signed by People's Commissar for Health Nikolai Semashko established the blood transfusion institute—described in institutional histories and scholarship as the first of its kind—with Bogdanov as director. Having undergone 11 exchanges himself, Bogdanov suffered a severe transfusion reaction hours after a 12th exchange with a student in 1928. He died on April 7, 1928.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/bogdanov-kan-degisimi-ve-genclestirme-vaadi-1926"
   },
@@ -481,6 +481,19 @@
     "url": "https://hafiza.saglikhakki.net/en/atlas/porton-down-ve-montreal-guvenlik-deneyleri-1953"
   },
   {
+    "id": "misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955",
+    "yil_siralama": 1955,
+    "donem": "1950s–2023",
+    "baslik": "Mass Injections, Iatrogenic Epidemic and Public Repair: Egypt's Schistosomiasis Campaigns and Hepatitis C (1950s–2023)",
+    "cografya": "Nile Delta and Cairo, Egypt",
+    "kapsam": "Global",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "sensitivity": "low",
+    "kaynak_sayisi": 4,
+    "ozet": "From the 1950s through the 1980s, Egypt ran mass parenteral tartar emetic injection campaigns against schistosomiasis in rural areas. Reusing inadequately sterilized glass syringes transmitted Hepatitis C virus (HCV) to millions of people. Medical literature records this as one of the largest iatrogenic blood-borne transmissions in modern history. Oral praziquantel replaced injections in the 1980s. After a nationwide screening and treatment campaign launched in 2018, the WHO validated Egypt on October 9, 2023, as the first country to reach 'Gold Tier' status toward HCV elimination.",
+    "url": "https://hafiza.saglikhakki.net/en/atlas/misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955"
+  },
+  {
     "id": "porto-riko-enovid-denemeleri-1956",
     "yil_siralama": 1956,
     "donem": "1956–1970",
@@ -650,6 +663,19 @@
     "url": "https://hafiza.saglikhakki.net/en/atlas/cuzzam-damgalamasi-ve-turkan-saylan-1976"
   },
   {
+    "id": "quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976",
+    "yil_siralama": 1976,
+    "donem": "1976–1990",
+    "baslik": "The Right to Refuse Treatment and the Birth of Hospital Ethics Committees: Karen Ann Quinlan (1976) and Nancy Cruzan (1990)",
+    "cografya": "New Jersey, Missouri and Washington, D.C., United States",
+    "kapsam": "Global",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "sensitivity": "medium",
+    "kaynak_sayisi": 5,
+    "ozet": "Karen Ann Quinlan entered a persistent vegetative state in 1975; physicians refused her family's request to disconnect the ventilator. In In re Quinlan (March 31, 1976), the New Jersey Supreme Court recognized a privacy right to refuse life-sustaining treatment. The ruling accelerated the spread of hospital ethics committees. In Nancy Cruzan's case, the U.S. Supreme Court (June 25, 1990) recognized a constitutional liberty interest to refuse medical treatment. However, it held that states may require 'clear and convincing evidence' of a patient's prior wishes. The 1990 Patient Self-Determination Act placed advance directives into federal healthcare law.",
+    "url": "https://hafiza.saglikhakki.net/en/atlas/quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976"
+  },
+  {
     "id": "steve-biko-ve-biko-doktorlari-1977",
     "yil_siralama": 1977,
     "donem": "1977–1985",
@@ -767,6 +793,19 @@
     "url": "https://hafiza.saglikhakki.net/en/atlas/bekaret-muayeneleri-ve-tck-287-1994"
   },
   {
+    "id": "izlanda-saglik-veritabani-ve-genetik-mahremiyet-1998",
+    "yil_siralama": 1998,
+    "donem": "1998–2003",
+    "baslik": "Opt-Out National Health Data and Familial Genetic Privacy: Iceland's Health Sector Database Act and Guðmundsdóttir v. Iceland (1998–2003)",
+    "cografya": "Reykjavík, Iceland",
+    "kapsam": "Global",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "sensitivity": "low",
+    "kaynak_sayisi": 4,
+    "ozet": "In 1998 Iceland's Parliament enacted the Health Sector Database Act (Act No. 139/1998). It authorized transferring the entire nation's medical records to a private company (deCODE genetics) on a presumed-consent (opt-out) basis. Living citizens could opt out, yet the law lacked an explicit mechanism for excluding a deceased relative's records. Ragnhildur Guðmundsdóttir sued to block the transfer of her deceased father's data. On November 27, 2003 (Case No. 151/2003), Iceland's Supreme Court held that hereditary inferences affected the living daughter, establishing a constitutional privacy violation.",
+    "url": "https://hafiza.saglikhakki.net/en/atlas/izlanda-saglik-veritabani-ve-genetik-mahremiyet-1998"
+  },
+  {
     "id": "istanbul-protokolu-1999",
     "yil_siralama": 1999,
     "donem": "1996–2022",
@@ -775,9 +814,35 @@
     "kapsam": "Türkiye / Republic",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "high",
-    "kaynak_sayisi": 6,
+    "kaynak_sayisi": 8,
     "ozet": "Between 1996 and 1999, an international coalition including the Turkish Medical Association (TTB), the Human Rights Foundation of Türkiye (TİHV), the Society of Forensic Medicine Specialists, and Physicians for Human Rights (PHR) drafted the Istanbul Protocol. Issued as UN OHCHR Professional Training Series No. 8, it established the first global manual for medical and psychological investigation and documentation of torture and ill-treatment. Annexed and commended to states by UN General Assembly Resolution A/RES/55/89 on December 4, 2000, this non-binding instrument became a global reference standard updated in 2022 as Rev.2.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/istanbul-protokolu-1999"
+  },
+  {
+    "id": "jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999",
+    "yil_siralama": 1999,
+    "donem": "1999–2005",
+    "baslik": "Financial Conflict of Interest in Research and Gene-Therapy Oversight: The Jesse Gelsinger Case (1999–2005)",
+    "cografya": "Philadelphia, Pennsylvania, United States",
+    "kapsam": "Global",
+    "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
+    "sensitivity": "medium",
+    "kaynak_sayisi": 4,
+    "ozet": "Jesse Gelsinger, an 18-year-old with mild ornithine transcarbamylase (OTC) deficiency managed by diet and medication, joined a Phase I adenoviral gene-therapy trial at the University of Pennsylvania in 1999. He died on September 17, 1999, from a severe systemic inflammatory response to the vector. Subsequent reviews found that serious adverse events from earlier animal and human studies had not been adequately disclosed in consent forms. Both the lead investigator and the university also held equity stakes in the trial's sponsor company. In 2005, institutions reached civil settlements with the U.S. Department of Justice.",
+    "url": "https://hafiza.saglikhakki.net/en/atlas/jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999"
+  },
+  {
+    "id": "calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001",
+    "yil_siralama": 2001,
+    "donem": "2000–2015",
+    "baslik": "Selective Reporting, Ghostwriting and Clinical Trial Registries: Study 329 and Vioxx/VIGOR (2000–2015)",
+    "cografya": "United States and International Peer-Reviewed Literature",
+    "kapsam": "Global",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "sensitivity": "medium",
+    "kaynak_sayisi": 6,
+    "ozet": "The 2001 publication of Study 329 presented paroxetine as effective and safe for adolescent depression. Yet a 2015 independent RIAT reanalysis of raw patient data found no efficacy over placebo and increased serious harms. In the 2000 Vioxx/VIGOR trial, a 2005 NEJM Expression of Concern disclosed three omitted myocardial infarctions. A 2008 JAMA study of litigation documents further documented guest authorship and ghostwriting in rofecoxib articles. Together, these cases drove mandatory prospective trial registration under ICMJE (2004–2005) and results reporting under the U.S. FDAAA (2007).",
+    "url": "https://hafiza.saglikhakki.net/en/atlas/calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001"
   },
   {
     "id": "hwang-ve-he-embriyo-arastirmasi-2004",

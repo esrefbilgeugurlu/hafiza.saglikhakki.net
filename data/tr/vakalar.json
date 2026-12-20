@@ -404,7 +404,7 @@
     ],
     "arastirma_notu_adsizlik": "Resmi arşivler kadınları çoğu zaman yalnızca 'fuhuşla iştigal eden' veya 'gayri diplomalı kabile' kategorileri altında anonim vaka olarak kaydetmiştir.",
     "direnis_ve_karsi_bellek": "Diplomalı ve geleneksel kadın ebelerin mahalle içi doğum ve bakım ağlarını sürdürmesi; geç Osmanlı kadın dergilerinde kadınların tıp eğitimi ve sağlık hakkı taleplerinin yükselmesi.",
-    "bugunku_izi": "Doğumda obstetrik saygısızlık tartışmaları ve cinsel sağlık politikalarında kadın bedeninin orantısız biçimde denetlenmesine yönelik eleştiriler. Aynı yüzyılda Britanya'da 1864, 1866 ve 1869 Bulaşıcı Hastalıklar Yasaları, belirli liman ve garnizon kentlerinde polise fuhuş yaptığından şüphelendiği kadınları zorunlu muayeneye gönderme yetkisi verdi; hastalık saptanan kadınlar hastanede alıkonuldu, muayeneyi reddedenler hapis cezasıyla karşılaştı. Josephine Butler'ın öncülük ettiği kadın hareketinin kampanyası, yasaların 1886'da yürürlükten kaldırılmasını sağladı.",
+    "bugunku_izi": "Doğumda obstetrik saygısızlık tartışmaları ve cinsel sağlık politikalarında kadın bedeninin orantısız biçimde denetlenmesine yönelik eleştiriler. Aynı yüzyılda Britanya'da 1864, 1866 ve 1869 Bulaşıcı Hastalıklar Yasaları, belirli liman ve garnizon kentlerinde polise fuhuş yaptığından şüphelendiği kadınları zorunlu muayeneye gönderme yetkisi verdi; hastalık saptanan kadınlar hastanede alıkonuldu, muayeneyi reddedenler hapis cezasıyla karşılaştı. Josephine Butler'ın öncülük ettiği kadın hareketinin kampanyası, yasaların 1886'da yürürlükten kaldırılmasını sağladı. Avustralya'da da 1908–1919 döneminde Batı Avustralya yönetimi, zührevi hastalık kontrolü gerekçesiyle Aborjinleri —büyük çoğunluğu kadınları— zorla toplayarak Bernier ve Dorre Adaları'ndaki 'kilitli hastanelerde' (lock hospitals) tecrit etti; bu uygulama sömürgeci tıbbi polisliğin cinsiyet ve ırk ekseninde kıtalararası paralelliğini gösterir.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "Bu dosya aşırı genellemeden kaçınmak için dört katmanı açıkça ayrıştırır: (1) 1842–1843 Mekteb-i Tıbbiye Ebelik Sınıfı aynı zamanda kadınlara resmî tıp eğitimi ve diploma yolu açarak yeni bir eğitimli kadın ebe kuşağı yaratmıştır. (2) Geleneksel ebeler matbu tıp dergilerinde sıkça küçümsense de fiiliyatta tasfiye edilmemiş, uzun süre sahada belirleyici kalmıştır. (3) Doğumun erkek hekimlerin otoritesine geçmesi öncelikle büyük kent hastaneleri, zor/komplike doğumlar ve üst/orta sınıflarda başlamış; Anadolu'da ve kent yoksullarında kadın ebelerle evde doğum 20. yüzyıl boyunca ağırlığını korumuştur. (4) 1915 nizamnamesi çerçevesinde zorunlu muayene ve tecrit denetiminin ağırlıklı olarak kayıtlı seks işçisi ve yoksul kadınlar üzerinde yoğunlaşması ayrı bir cinsiyet eşitsizliği katmanıdır; Kastamonu ve İstanbul frengi mücadele arşivleri bu dosyada ikincil kaynaklardan aktarılmıştır.",
     "kaynaklar": [
@@ -442,6 +442,13 @@
         "kanit_notu": "Yürürlükten kaldırma kampanyasının önderinin, yasaların suçlanan kadınların yurttaşlık haklarını çiğnediğini savunan dönem metnidir.",
         "url": "https://www.cambridge.org/core/books/constitution-violated/D0F057ADADA6172130A326E820C28D75",
         "url_etiketi": "Cambridge Core"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "C. A. K. Santos et al., 'Implementing healthcare decolonisation for Indigenous people: a systematic review', International Journal for Equity in Health, 25(1), 2025, 7 (PMID: 41351047; PMC12798118; DOI: 10.1186/s12939-025-02705-x)",
+        "kanit_notu": "Stingemore (2010) ve Jebb (1984) çalışmalarının belgelediği Bernier ve Dorre Adaları 'kilitli hastane' rejimini yerli sağlık tarihi bağlamında sentezler.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798118/",
+        "url_etiketi": "PubMed Central"
       }
     ],
     "inclusion": {
@@ -1139,7 +1146,7 @@
     ],
     "arastirma_notu_adsizlik": "Rankin mahkûmları tıp tarihi anlatılarında çoğunlukla yalnızca '11 mahkûm' olarak anılır; pelagradan ölen yoksulların çoğu ise ölüm kayıtlarında tanıdan ibaret kalır.",
     "direnis_ve_karsi_bellek": "Goldberger ve ekibi, pamuk değirmeni kasabalarında yaptıkları saha çalışmalarıyla hastalığın gelir ve beslenmeyle ilişkisini sistematik olarak gösterdi; bu çalışmalar sosyal epidemiyolojinin erken örnekleri arasında sayılır. Pelagranın niasin eksikliğinden kaynaklandığı 1937'de anlaşıldı ve unun zenginleştirilmesiyle hastalık ABD'de büyük ölçüde ortadan kalktı.",
-    "bugunku_izi": "Af ya da ceza indirimi karşılığında mahkûmları araştırmaya katmak bugün zorlayıcı kabul edilir ve mahkûmlar araştırma etiğinde özel koruma altındadır (bkz. Holmesburg dosyası). Pelagra öyküsü, hastalığın nedenini toplumsal koşullarda gösteren bilimin siyasi dirençle karşılaşabileceğinin erken bir örneğidir. Osmanlı esir kamplarında da pelagra yaygındı (bkz. Seydibeşir dosyası).",
+    "bugunku_izi": "Af ya da ceza indirimi karşılığında mahkûmları araştırmaya katmak bugün zorlayıcı kabul edilir ve mahkûmlar araştırma etiğinde özel koruma altındadır (bkz. Holmesburg dosyası). Pelagra öyküsü, hastalığın nedenini toplumsal koşullarda gösteren bilimin siyasi dirençle karşılaşabileceğinin erken bir örneğidir. Osmanlı esir kamplarında da pelagra yaygındı (bkz. Seydibeşir dosyası). Goldberger'in 1915 çalışmasından dokuz yıl önce, Kasım 1906'da ABD yönetimi altındaki Filipinler'de bulunan Bilibid Hapishanesi'nde Richard P. Strong'un 24 mahkûma uyguladığı kolera aşısının laboratuvar ihmali nedeniyle veba bakterisiyle (Yersinia pestis) kontamine olması sonucu 13 mahkûm öldü (Chernin, 1989); bu olay, sömürge ve cezaevi iktidarının insan deneylerinde erken dönemde nasıl kesiştiğini gösterir.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "(1) Deneyin tarihi, katılımcı sayısı ve af vaadi Goldberger ve Wheeler'in 1915 raporu ile Harkness'in 1996 tarihli incelemesiyle belgelidir. (2) Bazı ikincil kaynaklar mahkûmların deneyden çekilmek istediğini ancak buna izin verilmediğini aktarır; bu ayrıntı birincil kaynaktan doğrulanmadığından dosyaya eklenmemiştir. (3) Goldberger'e yöneltilen eleştiriler yalnız siyasi değildi; yönteme dair bilimsel kuşkular da vardı. (4) 1916'daki kendi üzerinde denemelere Goldberger'in eşi ve Halk Sağlığı Servisi'nden meslektaşları da katıldı.",
     "kaynaklar": [
@@ -1175,6 +1182,13 @@
         "tur": "Akademik Kitap",
         "referans": "Alan M. Kraut, Goldberger's War: The Life and Work of a Public Health Crusader (Hill and Wang, 2003, ISBN 978-0-374-13537-9).",
         "kanit_notu": "Goldberger'in pelagra çalışmalarını, güney siyasetiyle çatışmasını ve halk sağlığı tarihindeki yerini ele alan monografi."
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "E. Chernin, 'Richard Pearson Strong and the iatrogenic plague disaster in Bilibid Prison, Manila, 1906', Reviews of Infectious Diseases, 11(6), 1989, 996–1004 (PMID: 2690293)",
+        "kanit_notu": "Kasım 1906'da Manila Bilibid Hapishanesi'nde 24 mahkûma uygulanan kontamine kolera aşısını ve 13 ölümü birincil kaynaklarla inceleyen hakemli makale.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2690293/",
+        "url_etiketi": "PubMed"
       }
     ],
     "inclusion": {
@@ -1402,7 +1416,7 @@
     ],
     "arastirma_notu_adsizlik": "Son değişime katılan öğrencinin adı yalnızca ikincil basında geçer; birincil kayıtla doğrulanamadığı için dosyada kullanılmaz.",
     "direnis_ve_karsi_bellek": "Enstitü Bogdanov'dan sonra da sürdü; ardılları kan saklama yöntemleri ve merkezî bir ulusal kan hizmeti üzerinde çalıştı ve kurum bugün Ulusal Hematoloji Araştırma Merkezi olarak hizmet verir. Bilim tarihçileri olayı tek bir hekimin trajedisi olarak değil, 1920'lerin gençleştirme arayışı, 'proleter bilim' fikri ve kurumlaşma tarihi içinde yeniden okudu (Krementsov, 2011).",
-    "bugunku_izi": "Gençlerden alınan kanın yaşlanmayı geri çevireceği fikri bugün ticari 'genç plazma' uygulamalarında yeniden karşımıza çıkar. ABD Gıda ve İlaç Dairesi (FDA) Şubat 2019'da genç donör plazmasının yaşlanma ve bellek kaybı gibi durumlara karşı kanıtlanmış bir yararı olmadığı konusunda tüketicileri uyardı ve 6 Aralık 2024'te bu uyarıyı yineledi. Bogdanov'un hikâyesi, umut veren bir fikrin kanıt üretilmeden kurumsal ya da ticari bir vaade dönüşmesinin bedelini hatırlatır; bağımsız kanıt ve açık onam, sağlıklı yaşlanma arayışının ortak güvencesidir.",
+    "bugunku_izi": "Gençlerden alınan kanın yaşlanmayı geri çevireceği fikri bugün ticari 'genç plazma' uygulamalarında yeniden karşımıza çıkar. ABD Gıda ve İlaç Dairesi (FDA) Şubat 2019'da genç donör plazmasının yaşlanma ve bellek kaybı gibi durumlara karşı kanıtlanmış bir yararı olmadığı konusunda tüketicileri uyardı ve 6 Aralık 2024'te bu uyarıyı yineledi. Bogdanov'un hikâyesi, umut veren bir fikrin kanıt üretilmeden kurumsal ya da ticari bir vaade dönüşmesinin bedelini hatırlatır; bağımsız kanıt ve açık onam, sağlıklı yaşlanma arayışının ortak güvencesidir. Kanıtsız vaatlerin kurumsal himayeyle etik denetimi aşmasının çağdaş bir örneği, İsveç'te Karolinska Institutet'teki Paolo Macchiarini sentetik trakea vakasıdır (2011–2016): 'yaşamsal endikasyon' gerekçesiyle resmî klinik araştırma onayı dışında gerçekleştirilen nakillerde iç ihbarcılar susturuldu, 2016'da Karolinska yönetim kurulu görevden alındı, The Lancet ilgili makaleleri geri çekti ve Svea Temyiz Mahkemesi Haziran 2023'te ağır saldırı suçundan 30 ay hapis cezasına hükmetti.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "(1) Ölüm nedeni kaynaklar arasında farklı anlatılır: Kurumun kendi tarihçesi resmî soruşturmanın sonuçlarının açıklanmadığını ve reaksiyonun nedeninin hâlâ belirsiz olduğunu belirtir; tıp tarihi literatürü hemolitik transfüzyon reaksiyonunu öne çıkarır; bazı popüler anlatılar ise vericinin sıtma ve tüberküloz taşıdığını ileri sürer. Dosya kesin bir neden belirtmez. (2) Bogdanov'un kendinde gözlediğini düşündüğü 'gençleşme' etkileri kendi kayıtlarına dayanır; kontrollü bir çalışmayla doğrulanmamıştır. (3) Steinach ve Voronoff'un girişimleri bağlam olarak anılır; bu araştırmaların dönemin kabul gören bilimsel kuramları içinde tasarlandığı da kayda geçirilmelidir (Sengoopta, 1993).",
     "kaynaklar": [
@@ -1440,6 +1454,20 @@
         "kanit_notu": "Genç donör plazmasının yaşlanma ve benzeri kullanımlar için onaylanmadığını ve etkinliğini gösteren kanıt bulunmadığını belirtir.",
         "url": "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/update-important-information-about-young-donor-plasma-infusions-offered-profit",
         "url_etiketi": "FDA"
+      },
+      {
+        "tur": "Tıp Dergisi Haber Kaydı",
+        "referans": "N. Hawkes, 'Swedish government sacks entire Karolinska Institute board over Macchiarini', BMJ, 354, 2016, i4894 (PMID: 27608647; DOI: 10.1136/bmj.i4894)",
+        "kanit_notu": "İsveç hükümetinin Macchiarini vakası nedeniyle Karolinska Institutet yönetim kurulunu görevden almasını kaydeder.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27608647/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Tıp Dergisi Haber Kaydı",
+        "referans": "M. Paterlini, 'Paolo Macchiarini: Disgraced surgeon is sentenced to 30 months in prison', BMJ, 381, 2023, 1442 (PMID: 37348897; DOI: 10.1136/bmj.p1442)",
+        "kanit_notu": "Svea Temyiz Mahkemesi'nin Haziran 2023'te verdiği 30 ay hapis cezasını aktaran tıp dergisi kaydı.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37348897/",
+        "url_etiketi": "PubMed"
       }
     ],
     "inclusion": {
@@ -2462,6 +2490,69 @@
     "pairMechanism": "Devletin güvenlik gerekçesiyle, askerî ya da istihbarat bağlantılı fonlarla yürütülen deneylerde 'gönüllülük' ve 'tedavi' çerçevesinin bilgilendirilmiş onamın yerine geçmesi; zararın on yıllar sonra soruşturma, uzlaşma ve dava yoluyla tanınması."
   },
   {
+    "id": "misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955",
+    "baslik": "Kitlesel Enjeksiyonlar, İyatrojenik Salgın ve Kamusal Onarım: Mısır Şistozomiyaz Kampanyaları ve Hepatit C (1950'ler–2023)",
+    "donem": "1950'ler–2023",
+    "yil_siralama": 1955,
+    "cografya": "Nil Deltası ve Kahire, Mısır",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Sınıf Ayrımı ve Yoksulluk",
+      "Kamu Sağlığı Yönetişimi ve Şeffaflık"
+    ],
+    "ozet": "Mısır'da 1950'lerden 1980'lere kadar kırsal bölgelerde şistozomiyazla mücadele amacıyla kitlesel tartar emetik enjeksiyon kampanyaları yürütüldü. Yetersiz sterilize edilen cam şırıngaların tekrar kullanılması, milyonlarca insanda Hepatit C virüsünün (HCV) bulaşmasına yol açtı. Tıp literatürü bu süreci modern çağın en büyük iyatrojenik kan yoluyla bulaş vakalarından biri olarak kaydeder. 1980'lerde ağızdan prazikuantel tedavisine geçildi. 2018'de başlayan ulusal tarama ve tedavi programı sonrasında DSÖ, 9 Ekim 2023'te Mısır'ı Hepatit C eliminasyonu yolunda 'Altın Kademe' doğrulamasını alan ilk ülke ilan etti.",
+    "iktidar_faili_ve_mekanizma": "Yaygın bir yoksulluk hastalığını hızla kontrol altına alma hedefiyle yürütülen dikey ve kitlesel bir kamu sağlığı kampanyasında, enjeksiyon güvenliği ve sterilizasyon altyapısının kırsal nüfusta yıllarca sağlanamaması. İğne paylaşımı ve hızlı uygulama baskısı, iyi niyetli bir tedavi programını geniş ölçekli bir iyatrojenik salgına dönüştürdü; HCV henüz 1989'da tanımlanabildiği için bulaşmanın boyutları on yıllar sonra epidemiyolojik olarak görünür oldu.",
+    "silinen_isimler": [
+      "Nil Deltası ve Yukarı Mısır köylerinde 1950'ler–1980'ler arasında kitlesel enjeksiyon kampanyalarına katılan ve bireysel kayıtları tutulmayan kırsal hastalar",
+      "On yıllar sonra kronik karaciğer hastalığı, siroz veya karaciğer kanseri geliştiren ancak bulaş kaynağı kayıtlara geçmeyen yurttaşlar"
+    ],
+    "arastirma_notu_adsizlik": "Kampanya milyonlarca kırsal hastayı kapsadığı için bireysel enjeksiyon defterleri veya enfeksiyon zinciri kayıtları bulunmamaktadır. Dosya olguyu epidemiyolojik kohort çalışmaları ve resmî DSÖ verileri üzerinden aktarır.",
+    "direnis_ve_karsi_bellek": "1990'ların sonundan itibaren Mısırlı ve uluslararası epidemiyologların yürüttüğü araştırmalar, yüksek Hepatit C yaygınlığını kişisel davranışlara değil tarihsel enjeksiyon kampanyalarına bağladı. Kamu sağlığı savunuculuğu ve jenerik doğrudan etkili antiviral (DAA) ilaç üretimi, kitlesel tarama ve ücretsiz tedavi seferberliğini ('100 Million Seha') mümkün kıldı; 60 milyonu aşkın kişi tarandı.",
+    "bugunku_izi": "DSÖ, 9 Ekim 2023'te Mısır'ın Hepatit C'yi ortadan kaldırma yolunda 'Altın Kademe' eşiğine ulaşan ilk ülke olduğunu doğruladı. Dosya, iyi niyetli kitlesel halk sağlığı müdahalelerinde dahi sterilizasyon güvenliği, kayıt tutma ve bağımsız izlemenin ne kadar yaşamsal olduğunu; aynı zamanda iyatrojenik bir zararın kamusal politika, erişilebilir tedavi ve şeffaflıkla nasıl onarılabileceğini gösterir.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "(1) Hepatit C virüsü 1989'da tanımlandığı için 1950'ler–1980'ler dönemindeki tam bulaş sayısı doğrudan ölçülmemiş, geriye dönük epidemiyolojik tahminlerle hesaplanmıştır. (2) Yüksek yaygınlıkta kitlesel şistozomiyaz enjeksiyonları ana belirleyici olmakla birlikte, resmî ve gayriresmî diğer sağlık hizmetlerindeki güvenli olmayan enjeksiyonların da katkı sunduğu literatürde belirtilir. (3) Kampanyaya katılan görevlilerin virüsten haberdar olmadığı tarihsel bağlamda dikkate alınmalıdır.",
+    "kaynaklar": [
+      {
+        "tur": "Hakemli Makale",
+        "referans": "C. Frank, M. K. Mohamed, G. T. Strickland et al., 'The role of parenteral antischistosomal therapy in the spread of hepatitis C virus in Egypt', The Lancet, 355(9207), 2000, 887–891 (PMID: 10752705; DOI: 10.1016/s0140-6736(99)06527-7)",
+        "kanit_notu": "Mısır'daki yüksek Hepatit C yaygınlığını kitlesel parenteral şistozomiyaz enjeksiyon kampanyalarıyla ilişkilendiren kurucu epidemiyolojik çalışma.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10752705/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "G. T. Strickland, 'Liver disease in Egypt: hepatitis C superseded schistosomiasis as a result of iatrogenic and biological factors', Hepatology, 43(5), 2006, 915–922 (PMID: 16628669; DOI: 10.1002/hep.21173)",
+        "kanit_notu": "İyatrojenik bulaşın Mısır'da karaciğer hastalığı yükünü şistozomiyazdan Hepatit C'ye nasıl dönüştürdüğünü derler.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16628669/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Uluslararası Kurum Belgesi",
+        "referans": "World Health Organization (EMRO), 'Egypt becomes the first country to achieve WHO validation on the path to elimination of hepatitis C' (9 Ekim 2023)",
+        "kanit_notu": "DSÖ'nün Mısır'a Hepatit C eliminasyonu yolunda ilk 'Altın Kademe' doğrulamasını verdiğini ve tarama/tedavi göstergelerini kaydeder.",
+        "url": "https://www.emro.who.int/media/news/egypt-becomes-the-first-country-to-achieve-who-validation-on-the-path-to-elimination-of-hepatitis-c.html",
+        "url_etiketi": "DSÖ (EMRO)"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "A. Gomaa, M. Gomaa, G. Allam et al., 'Hepatitis C Elimination in Egypt: Story of Success', Pathogens, 13(8), 2024, 681 (PMID: 39204281; PMC11357586; DOI: 10.3390/pathogens13080681)",
+        "kanit_notu": "Ulusal tarama kampanyasını, yerel antiviral üretimini ve eliminasyon göstergelerini açık erişimli olarak inceler.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11357586/",
+        "url_etiketi": "PubMed Central"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
+  },
+  {
     "id": "porto-riko-enovid-denemeleri-1956",
     "baslik": "Porto Riko'da Doğum Kontrol Hapı (Enovid) Denemeleri: Araştırma Etiği ve Kadınların Hakları",
     "donem": "1956–1970",
@@ -3416,6 +3507,76 @@
     ]
   },
   {
+    "id": "quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976",
+    "baslik": "Tedaviyi Reddetme Hakkı ve Hastane Etik Kurullarının Doğuşu: Karen Ann Quinlan (1976) ve Nancy Cruzan (1990)",
+    "donem": "1976–1990",
+    "yil_siralama": 1976,
+    "cografya": "New Jersey, Missouri ve Washington, D.C., ABD",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Kamu Sağlığı Yönetişimi ve Şeffaflık",
+      "Engellilik ve Öjeni"
+    ],
+    "ozet": "Karen Ann Quinlan 1975'te kalıcı bitkisel hayata girdi; ailesinin solunum cihazının çıkarılması talebi hekimlerce reddedildi. New Jersey Yüksek Mahkemesi, 31 Mart 1976 tarihli In re Quinlan kararında mahremiyet hakkı kapsamında yaşamı sürdüren tedaviyi reddetme hakkını tanıdı. Karar, hastane etik kurullarının yaygınlaşmasını hızlandırdı. Nancy Cruzan vakasında ise ABD Yüksek Mahkemesi 25 Haziran 1990'da tedaviyi reddetme özgürlüğünü anayasal olarak tanıdı. Ancak eyaletlerin hastanın önceki iradesine dair 'açık ve ikna edici kanıt' isteyebileceğine hükmetti. Aynı yıl kabul edilen Hasta Kendi Kaderini Tayin Yasası, önceden yönlendirme belgelerini federal sisteme yerleştirdi.",
+    "iktidar_faili_ve_mekanizma": "Yoğun bakım ve yaşam destek teknolojilerinin hızla geliştiği dönemde, tedaviyi sürdürme kararının hastanın ve ailesinin iradesi yerine kurumsal hekimlik otoritesi ve ceza sorumluluğu kaygısıyla verilmesi. Bu klinik paternalizm karşısında yargısal denetim devreye girdi; ancak vekâleten karar verme süreçlerinde ağır engelli bireylerin yaşam hakkını koruma ile hastanın özerkliğini güvenceye alma arasında hassas bir gerilim ortaya çıktı.",
+    "silinen_isimler": [
+      "Önceden yazılı irade beyanı (advance directive) bırakamadığı için klinik kararlarda sesi duyulamayan bilinci kapalı ve ağır engelli hastalar",
+      "Kurumsal belirsizlik içinde karar yükünü taşıyan aileler ve bakım verenler"
+    ],
+    "arastirma_notu_adsizlik": "Quinlan ve Cruzan kamuya mal olmuş yüksek mahkeme davalarının öznesidir; buna karşılık aynı dönemde mahkemeye taşınmayan pek çok yoğun bakım kararı resmî istatistiklerde yer almamıştır.",
+    "direnis_ve_karsi_bellek": "Ailelerin hukuk mücadelesi, yaşam sonu kararlarının yalnızca hastane koridorlarında değil, şeffaf etik kurulları ve hasta hakları hukuku çerçevesinde ele alınmasını sağladı. 1990 tarihli Hasta Kendi Kaderini Tayin Yasası (PSDA), federal fon alan hastanelere yetişkin hastalara tedaviyi reddetme ve önceden yönlendirme hakkını yazılı bildirme yükümlülüğü getirdi.",
+    "bugunku_izi": "In re Quinlan ve Cruzan kararları, klinik biyoetiğin ve hastane etik kurullarının modern temelini oluşturdu. Bununla birlikte engellilik hakları savunucuları ve biyoetikçiler (ör. Wolf ve ark., 1991), önceden yönlendirme belgelerinin yeterli klinik bilgilendirme, erişilebilirlik ve bağımsız destek olmadan tek başına gerçek özerklik güvencesi yaratamayacağını vurgulamaya devam etmektedir.",
+    "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
+    "belirsizlik_ve_sinir": "(1) Quinlan, solunum cihazından ayrıldıktan sonra kendiliğinden nefes almaya devam etmiş ve 1985'e kadar yaşamıştır; Cruzan'da ise Yüksek Mahkeme kararının ardından ek tanıklıklarla Missouri mahkemesi yapay beslenmenin sonlandırılmasına izin vermiştir. (2) Her iki dava ABD anayasa ve eyalet hukuku çerçevesinde karara bağlanmıştır; farklı ülkelerin yaşam sonu ve tedaviyi reddetme düzenlemeleri birbirinden ayrılır. (3) Dosya, ötanazi veya hekim destekli ölümü değil, yaşamı sürdüren tıbbi tedavinin reddi ve vekâleten karar süreçlerini inceler.",
+    "kaynaklar": [
+      {
+        "tur": "Mahkeme Kararı",
+        "referans": "Supreme Court of New Jersey, In re Quinlan, 70 N.J. 10, 355 A.2d 647 (31 Mart 1976)",
+        "kanit_notu": "Mahremiyet hakkı kapsamında yaşam destek tedavisinin sonlandırılmasını ve hastane etik kurulu danışmanlığını tanıyan temel eyalet yüksek mahkeme kararı.",
+        "url": "https://www.courtlistener.com/opinion/1537678/in-re-quinlan/",
+        "url_etiketi": "CourtListener"
+      },
+      {
+        "tur": "Mahkeme Kararı",
+        "referans": "Supreme Court of the United States, Cruzan v. Director, Missouri Department of Health, 497 U.S. 261 (25 Haziran 1990)",
+        "kanit_notu": "Yetkin bireyin istenmeyen tedaviyi reddetme özgürlüğünü ve eyaletlerin 'açık ve ikna edici kanıt' şartı koyabilmesini karara bağlayan federal yüksek mahkeme içtihadı.",
+        "url": "https://www.law.cornell.edu/supremecourt/text/497/261",
+        "url_etiketi": "Cornell LII"
+      },
+      {
+        "tur": "Mevzuat",
+        "referans": "United States Congress, Patient Self-Determination Act (Omnibus Budget Reconciliation Act of 1990, Public Law 101-508, §§ 4206, 4751, 104 Stat. 1388; 5 Kasım 1990)",
+        "kanit_notu": "Federal sağlık fonu alan kurumlara önceden yönlendirme ve tedaviyi reddetme haklarını hastalara bildirme yükümlülüğü getiren yasa.",
+        "url": "https://www.govinfo.gov/app/details/STATUTE-104/STATUTE-104-Pg1388",
+        "url_etiketi": "GovInfo"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "L. O. Gostin, 'Deciding life and death in the courtroom: from Quinlan to Cruzan, Glucksberg, and Vacco', JAMA, 278(18), 1997, 1523–1528 (PMID: 9363974; DOI: 10.1001/jama.278.18.1523)",
+        "kanit_notu": "Quinlan'dan Cruzan'a tedaviyi reddetme hakkının anayasal evrimini analiz eder.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9363974/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "S. M. Wolf, P. Boyle, D. Callahan et al., 'Sources of concern about the Patient Self-Determination Act', New England Journal of Medicine, 325(23), 1991, 1666–1671 (PMID: 1944466; DOI: 10.1056/nejm199112053252334)",
+        "kanit_notu": "PSDA'nın uygulama sınırlarını ve biçimsel yönlendirme belgeleriyle gerçek hasta özerkliği arasındaki gerilimi inceler.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1944466/",
+        "url_etiketi": "PubMed"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": "Quinlan (1976, vekâleten tedaviyi reddetme ve hastane etik kurullarının doğuşu) ile Cruzan (1990, federal anayasal özgürlük ilkesi, 'açık ve ikna edici kanıt' eşiği ve Hasta Kendi Kaderini Tayin Yasası), klinik paternalizme karşı hasta özerkliğini kurumsallaştıran tek bir hukuki-etik dönüm noktası oluşturur."
+  },
+  {
     "id": "steve-biko-ve-biko-doktorlari-1977",
     "baslik": "Hekim, Gözaltı ve Sessizlik: Steve Biko'nun Ölümü ve 'Biko Doktorları' Soruşturması (1977–1985)",
     "donem": "1977–1985",
@@ -4041,6 +4202,69 @@
     "pairMechanism": null
   },
   {
+    "id": "izlanda-saglik-veritabani-ve-genetik-mahremiyet-1998",
+    "baslik": "Varsayılan Rıza (Opt-Out) ile Ulusal Sağlık Verisi ve Ailevi Genetik Mahremiyet: İzlanda Sağlık Sektörü Veritabanı ve Guðmundsdóttir Kararı (1998–2003)",
+    "donem": "1998–2003",
+    "yil_siralama": 1998,
+    "cografya": "Reykjavík, İzlanda",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Güncel Teknoloji ve Veri Önyargısı",
+      "Kamu Sağlığı Yönetişimi ve Şeffaflık"
+    ],
+    "ozet": "İzlanda Parlamentosu 1998'de 139 sayılı Sağlık Sektörü Veritabanı Yasası'nı kabul etti. Yasa, tüm nüfusun tıbbi kayıtlarının varsayılan rıza (opt-out) esasıyla özel bir şirkete (deCODE genetics) devredilmesine olanak tanıyordu. Yaşayan kişiler itiraz edebiliyor, ancak vefat etmiş yakınların kayıtlarını dışarıda bırakacak açık bir hüküm bulunmuyordu. Ragnhildur Guðmundsdóttir, ölen babasının verilerinin aktarılmasını durdurmak için dava açtı. İzlanda Yüksek Mahkemesi 27 Kasım 2003'te (Dava No. 151/2003), kalıtsal bilgilerin yaşayan kızı da etkilediğine hükmederek anayasal mahremiyet ihlalini tanıdı.",
+    "iktidar_faili_ve_mekanizma": "Devlet eliyle ulusal sağlık kayıtlarının tek bir ticari işletmeye 12 yıllık münhasır lisansla devredilmesi girişiminde, bireysel açık aydınlatılmış onam yerine 'aksi belirtilmedikçe rıza' (opt-out) modelinin tercih edilmesi. Genetik verinin doğası gereği tek bir bireyle sınırlı kalmayıp biyolojik akrabaları da ilgilendirmesi, geleneksel bireysel veri koruma sınırlarını aştı.",
+    "silinen_isimler": [
+      "Opt-out mekanizmasından yeterince haberdar olmayan veya vefat etmiş yakınlarının verileri için itiraz hakkı tanınmayan İzlanda yurttaşları",
+      "Bireysel sağlık kayıtlarını kamusal güvenle hekimlerine emanet eden hastalar"
+    ],
+    "arastirma_notu_adsizlik": "Dava kamu yararına bir yüksek mahkeme kararıyla görünür oldu; buna karşılık ölen kişilerin verilerinin aktarılması konusunda itiraz hakkını bilmeyen veya kullanmayan yurttaşların kapsamı doğrudan kayıtlı değildir.",
+    "direnis_ve_karsi_bellek": "Hekimler, akademisyenler ve yurttaşların oluşturduğu Mannvernd (Bilimde ve Tıpta Etik İçin İzlandalılar Derneği), varsayılan rıza modeline karşı kapsamlı bir kamuoyu ve etik itirazı yürüttü. Guðmundsdóttir kararı, biyobanka ve büyük sağlık verisi yönetişiminde uluslararası bir emsal oluşturdu.",
+    "bugunku_izi": "Ulusal elektronik sağlık kayıtlarının, biyobankaların ve yapay zekâ eğitim veri setlerinin ikincil kullanımında açık onam, veri güvenliği ve ailevi genetik mahremiyet tartışmaları sürerken, Guðmundsdóttir kararı yalnızca yaşayan bireyin değil bağlantılı akrabaların da veri öznelliğini hatırlatan temel referanstır.",
+    "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
+    "belirsizlik_ve_sinir": "(1) İzlanda Yüksek Mahkemesi, genomik araştırmaların kendisini veya şifreleme güvenliğini bütünüyle reddetmemiş; yasadaki tıbbi veri aktarım koşullarının belirsizliğini ve ölen babanın verisinin yaşayan kızın anayasal mahremiyetini (Madde 71) zedelediğini tespit etmiştir. (2) deCODE genetics daha sonraki çalışmalarını ayrı ve açık rızaya (opt-in) dayalı biyobanka süreçleriyle sürdürmüştür. (3) Dosya, ticari ve kamusal veri kullanımını yasaklamayı değil, açık onam ve yasal kesinlik standartlarını vurgular.",
+    "kaynaklar": [
+      {
+        "tur": "Mahkeme Kararı",
+        "referans": "Supreme Court of Iceland (Hæstiréttur Íslands), Ragnhildur Guðmundsdóttir v. The State of Iceland, Case No. 151/2003 (27 Kasım 2003); Rev Derecho Genoma Hum, 21, 2004, 127–138 (PMID: 15832805)",
+        "kanit_notu": "Vefat eden babanın sağlık kayıtlarının veritabanına aktarılmasının yaşayan kızın anayasal mahremiyet hakkını ihlal ettiğini tanıyan kararın bibliyografik kaydı.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15832805/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "R. Gertz, 'An Analysis of the Icelandic Supreme Court Judgement on the Health Sector Database Act', SCRIPT-ed, 1(2), 2004, 241–258 (DOI: 10.2966/scrip.010204.241)",
+        "kanit_notu": "151/2003 sayılı kararı, dava ehliyetini ve ailevi genetik mahremiyet gerekçesini açık erişimli hukuki incelemeyle çözümler.",
+        "url": "https://journals.ed.ac.uk/script-ed/article/view/11039",
+        "url_etiketi": "SCRIPT-ed"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "V. Árnason, 'Coding and consent: moral challenges of the database project in Iceland', Bioethics, 18(1), 2004, 27–49 (PMID: 15168697; DOI: 10.1111/j.1467-8519.2004.00377.x)",
+        "kanit_notu": "Varsayılan rıza, kodlama ve toplumsal güven boyutlarını biyoetik açıdan değerlendirir.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15168697/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "H. Jónatansson, 'Iceland's Health Sector Database: a significant head start in the search for the biological grail or an irreversible error?', American Journal of Law & Medicine, 26(1), 2000, 31–67 (PMID: 10791116)",
+        "kanit_notu": "139/1998 sayılı Yasanın mimarisini, münhasır lisans yapısını ve hukuki eleştirileri karar öncesinde belgeler.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10791116/",
+        "url_etiketi": "PubMed"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
+  },
+  {
     "id": "istanbul-protokolu-1999",
     "baslik": "İstanbul Protokolü (1999–2022): İşkenceye Karşı Tıbbi Belgeleme Standardı",
     "donem": "1996–2022",
@@ -4059,7 +4283,7 @@
     ],
     "arastirma_notu_adsizlik": "Protokolün oluşturulma süreci 1999 Lancet bildirisi, 2000 BM Genel Kurulu Kararı (A/RES/55/89) ve 2022 revizyon yayınları üzerinden bütünüyle kamuya açık tıp ve BM belgeleriyle izlenebilir.",
     "direnis_ve_karsi_bellek": "Türkiye'den ve dünyadan 75'i aşkın tıp, hukuk ve insan hakları uzmanının ortaklaşa geliştirdiği klinik belgeleme metodolojisi ve 2022 OHCHR Rev.2 güncellemesi.",
-    "bugunku_izi": "Dünya genelinde adli tıp uzmanları, birinci basamak hekimleri, ruh sağlığı çalışanları ve mahkemeler için işkence iddialarının incelenmesinde geçerli temel referans standardı; hekimin bağımsız ve baskıdan uzak muayene yapabilmesi için temel uluslararası referans.",
+    "bugunku_izi": "Dünya genelinde adli tıp uzmanları, birinci basamak hekimleri, ruh sağlığı çalışanları ve mahkemeler için işkence iddialarının incelenmesinde geçerli temel referans standardı; hekimin bağımsız ve baskıdan uzak muayene yapabilmesi için temel uluslararası referans. Benzer bir mesleki etik ve ulusal güvenlik gerilimi ruh sağlığı alanında da yaşandı: Amerikan Psikoloji Derneği (APA) yönetim kurulunun yaptırdığı 2015 tarihli bağımsız Hoffman İncelemesi, dernek yetkililerinin etik kılavuzları ABD Savunma Bakanlığı'nın ulusal güvenlik sorgulama uygulamalarıyla uyumlu biçimde yönlendirdiğini tespit etti; bunun üzerine APA, Ağustos 2015'te psikologların ulusal güvenlik sorgulamalarına katılımını yasakladı.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "İstanbul Protokolü tıbbi ve adli belgeleme alanında küresel referans standart kabul edilmekle birlikte, ulusal düzeydeki fiilî etkisi yargı makamlarının bağımsızlığına ve hekimlerin güvenli, denetimsiz muayene yapabilme koşullarına bağlıdır (Uçpınar & Baykal, 2006).",
     "kaynaklar": [
@@ -4104,6 +4328,20 @@
         "kanit_notu": "2022 Rev.2 güncellemesinin sağlık çalışanlarına sunduğu yeni klinik, psikolojik ve pediatrik belgeleme araçlarını özetler.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/35779555/",
         "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Meslek Örgütü Raporu",
+        "referans": "American Psychological Association, Independent Review Relating to APA Ethics Guidelines, National Security Interrogations, and Torture (Sidley Austin LLP / Hoffman Report, Temmuz 2015)",
+        "kanit_notu": "APA yönetim kurulu tarafından sipariş edilen ve derneğin etik politikaları ile ABD Savunma Bakanlığı sorgulama uygulamaları arasındaki ilişkiyi inceleyen bağımsız rapor.",
+        "url": "https://www.apa.org/independent-review",
+        "url_etiketi": "APA"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "D. F. Marks, 'American psychologists, the Central Intelligence Agency, and enhanced interrogation', Health Psychology Open, 5(2), 2018, 2055102918796610 (PMID: 30181893; PMC6111398; DOI: 10.1177/2055102918796610)",
+        "kanit_notu": "Hoffman İncelemesi'nin bulgularını ve meslek örgütünün kurumsal yanıtını açık erişimli olarak değerlendirir.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6111398/",
+        "url_etiketi": "PubMed Central"
       }
     ],
     "inclusion": {
@@ -4115,6 +4353,147 @@
     },
     "sensitivity": "high",
     "boardApproval": "2026-12-18 (Editör ve Dernek İç İncelemesi)"
+  },
+  {
+    "id": "jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999",
+    "baslik": "Araştırmada Mali Çıkar Çatışması ve Gen Tedavisi Denetimi: Jesse Gelsinger Vakası (1999–2005)",
+    "donem": "1999–2005",
+    "yil_siralama": 1999,
+    "cografya": "Philadelphia, Pensilvanya, ABD",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Güncel Teknoloji ve Veri Önyargısı",
+      "Ar-Ge, Fikri Mülkiyet ve Küresel Erişim"
+    ],
+    "ozet": "Diyet ve ilaçla kontrol altında tutulan hafif ornitin transkarbamilaz (OTC) eksikliği bulunan 18 yaşındaki Jesse Gelsinger, 1999'da Pennsylvania Üniversitesi'nde bir Faz I adenoviral gen tedavisi deneyine katıldı. Vektöre karşı gelişen ağır sistemik inflamatuvar yanıt sonucunda 17 Eylül 1999'da hayatını kaybetti. Sonraki incelemelerde, önceki hayvan ve insan çalışmalarındaki ciddi yan etkilerin aydınlatılmış onam formunda yeterince paylaşılmadığı ortaya kondu. Ayrıca sorumlu araştırmacının ve üniversitenin deneyin sponsor şirketinde mali pay sahibi olduğu belirlendi. 2005'te ABD Adalet Bakanlığı ile kurumlar arasında hukuki uzlaşma sağlandı.",
+    "iktidar_faili_ve_mekanizma": "Yüksek beklentili ve ticari potansiyeli büyük bir ileri teknoloji araştırmasında, araştırmacının ve ev sahibi üniversitenin sponsor biyoteknoloji şirketinde hisse (equity) sahibi olmasının yarattığı mali çıkar çatışması; önceki ciddi toksisitelerin eksik bildirimi ve protokol sapmalarının denetim ağından kaçması.",
+    "silinen_isimler": [
+      "Aynı veya benzer erken faz gen tedavisi protokollerinde yer alan ve advers olayları kamuoyuna yansımayan gönüllü katılımcılar",
+      "Gelsinger öncesinde aynı çalışmada yan etki yaşayan önceki kohort hastaları"
+    ],
+    "arastirma_notu_adsizlik": "Önceki kohort katılımcılarının kimlikleri tıbbi mahremiyet gereği yayımlanmamıştır; yalnızca advers olay kayıtları düzenleyici kurum raporları ve literatürde anonim biçimde anılır.",
+    "direnis_ve_karsi_bellek": "Jesse Gelsinger'in babası Paul Gelsinger'in şeffaflık ve hesap verebilirlik çabası, FDA ve NIH'nin insan gen tedavisi denetimini yeniden yapılandırmasını hızlandırdı. Akademik tıp merkezlerinde mali çıkar çatışması beyanı, bağımsız veri güvenliği izleme kurulları (DSMB) ve etik kurul ayrımı güçlendirildi.",
+    "bugunku_izi": "Gelsinger vakası, ileri terapi ürünlerinde (gen tedavisi, hücre terapisi, mRNA platformları) bilimsel heyecan ile kurumsal/mali çıkarlar arasındaki dengeyi sağlamanın simge örneğidir. Şubat 2005 uzlaşmalarının ardından üniversite ve araştırma merkezleri, araştırmacıların mali bağlarının aydınlatılmış onam süreçlerinde açıkça bildirilmesini standartlaştırmıştır.",
+    "kanit_seviyesi": "Hakemli Güncel Bilimsel Makale",
+    "belirsizlik_ve_sinir": "(1) 2005 tarihli ABD Adalet Bakanlığı hukuki uzlaşmaları (Pennsylvania Üniversitesi ve Children's National Medical Center) kusur kabulü içermemekte olup araştırmacılar üzerinde süreli araştırma kısıtlamaları öngörmüştür (Couzin, Science 2005). (2) Ölümün biyolojik mekanizması Wilson (2009) ve Raper ve ark. (2003) tarafından da yayımlanarak sonraki adenoviral ve AAV vektör güvenliği çalışmalarının geliştirilmesine katkı sunmuştur. (3) Dosya, yaşayan araştırmacıları yalnızca resmî düzenleyici/hukuki kararlar ve yayımlanmış hakemli metinler üzerinden anar.",
+    "kaynaklar": [
+      {
+        "tur": "Hakemli Makale",
+        "referans": "S. E. Raper, N. Chirmule, F. S. Lee et al., 'Fatal systemic inflammatory response syndrome in a ornithine transcarbamylase deficient patient following adenoviral gene transfer', Molecular Genetics and Metabolism, 80(1–2), 2003, 148–158 (PMID: 14567964; DOI: 10.1016/j.ymgme.2003.08.016)",
+        "kanit_notu": "Jesse Gelsinger'in ölümüne yol açan sistemik inflamatuvar yanıt sendromunu klinik ve immünolojik olarak belgeleyen birincil vaka raporu.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14567964/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "J. M. Wilson, 'Lessons learned from the gene therapy trial for ornithine transcarbamylase deficiency', Molecular Genetics and Metabolism, 96(4), 2009, 151–157 (PMID: 19211285; DOI: 10.1016/j.ymgme.2008.12.016)",
+        "kanit_notu": "Araştırmayı yürüten baş araştırmacının olaydan on yıl sonra protokol, vektör güvenliği ve çıkar çatışması üzerine yayımladığı geriye dönük değerlendirme.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19211285/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "J. Savulescu, 'Harm, ethics committees and the gene therapy death', Journal of Medical Ethics, 27(3), 2001, 148–150 (PMID: 11417019; PMC1733412; DOI: 10.1136/jme.27.3.148)",
+        "kanit_notu": "Etik kurulların risk değerlendirmesini ve ağır olmayan hastalığı bulunan gönüllülerin Faz I deneylerine dahil edilmesinin etik sınırlarını inceler.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1733412/",
+        "url_etiketi": "PubMed Central"
+      },
+      {
+        "tur": "Tıp Dergisi Haber Kaydı",
+        "referans": "J. Couzin, 'Gene therapy: As Gelsinger case ends, gene therapy suffers another blow', Science, 307(5712), 2005, 1028 (PMID: 15718439; DOI: 10.1126/science.307.5712.1028b)",
+        "kanit_notu": "Şubat 2005 federal hukuki uzlaşmalarını ve denetim kısıtlamalarını aktaran çağdaş bilim dergisi kaydı.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15718439/",
+        "url_etiketi": "PubMed"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": null
+  },
+  {
+    "id": "calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001",
+    "baslik": "Seçici Raporlama, Gölge Yazarlık ve Klinik Çalışma Kayıtları: Çalışma 329 ve Vioxx/VIGOR (2000–2015)",
+    "donem": "2000–2015",
+    "yil_siralama": 2001,
+    "cografya": "ABD ve Uluslararası Hakemli Literatür",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Ar-Ge, Fikri Mülkiyet ve Küresel Erişim",
+      "Kamu Sağlığı Yönetişimi ve Şeffaflık",
+      "Güncel Teknoloji ve Veri Önyargısı"
+    ],
+    "ozet": "Ergen depresyonunda paroksetini değerlendiren Çalışma 329'un 2001 tarihli yayını ilacı etkili ve güvenli olarak sundu. Ancak 2015'teki bağımsız RIAT yeniden analizi ham verilerde plaseboya üstünlük olmadığını ve ciddi yan etkilerin arttığını ortaya koydu. 2000 tarihli Vioxx/VIGOR çalışmasında ise üç miyokard enfarktüsü vakasının eksik bildirildiği 2005 NEJM kaygı bildirimiyle duyuruldu. Dava belgelerine dayanan 2008 JAMA incelemesi rofekoksib yayınlarında gölge yazarlık ve konuk yazarlığı belgeledi. Her iki süreç, 2004–2005 ICMJE zorunlu klinik çalışma kaydı ve 2007 ABD FDAAA sonuç bildirim yasasının önünü açtı.",
+    "iktidar_faili_ve_mekanizma": "Klinik araştırma ham verilerine erişimin ticari ve kurumsal olarak kapalı tutulması; olumsuz sonuçların yayımlanmaması, seçici raporlama ve gölge yazarlık yoluyla hakemli literatürün ve reçeteleme kararlarının yönlendirilmesi. Buradaki temel sorun tek bir molekül değil, kanıt üretim zincirindeki şeffaflık eksikliğidir.",
+    "silinen_isimler": [
+      "Yayımlanmayan veya eksik raporlanan klinik deney verilerine dayanarak tedavi gören hastalar, özellikle ergen hastalar ve kardiyovasküler risk taşıyan kullanıcılar",
+      "Gölge yazarlık nedeniyle kamuya gerçek katkısı ve çıkar ilişkisi görünmez kılınan okurlar ve hekimler"
+    ],
+    "arastirma_notu_adsizlik": "Etkilenen hastalar bireysel dava dosyaları ve toplu advers olay raporları dışında tek tek adlandırılmaz. Dosya kurumsal süreçleri hakemli yeniden analizler ve resmî hukuki uzlaşma kayıtları üzerinden aktarır.",
+    "direnis_ve_karsi_bellek": "Uluslararası Tıp Dergisi Editörleri Komitesi (ICMJE) 2004–2005'te hasta alımından önce halka açık kayıt şartını getirdi. ABD Kongresi 2007'de FDAAA Madde 801 ile ClinicalTrials.gov üzerinden sonuç bildirimini yasal zorunluluk hâline getirdi. Bağımsız araştırmacıların başlattığı RIAT (Görünmez ve Terk Edilmiş Deneyleri Geri Kazandırma) girişimi, 2015'te Çalışma 329'u ham verilerden yeniden yayımlayarak örnek oluşturdu.",
+    "bugunku_izi": "GlaxoSmithKline'ın Temmuz 2012'deki 3 milyar dolarlık ABD Adalet Bakanlığı uzlaşması (hukuka aykırı tanıtım ve güvenlik verisi bildirim ihmalleri dâhil) ile rofekoksib sonrası reformlar kanıt şeffaflığını dönüştürdü. Bununla birlikte Zarin ve ark. (NEJM, 2019), ClinicalTrials.gov sonuç bildiriminde uyum açıklarının sürdüğünü ve bağımsız denetimin hâlâ gerekli olduğunu göstermektedir.",
+    "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
+    "belirsizlik_ve_sinir": "(1) 2012 GSK ve 2011 Merck/Vioxx ABD Adalet Bakanlığı uzlaşmaları farklı tanıtım, fiyatlandırma ve veri bildirim başlıklarını birlikte kapsar; yalnızca tek bir makaleye indirgenemez. (2) Dosya ilaç endüstrisinin bütününü değil, yayımlanan klinik kanıtın eksik, seçici veya gölge yazarlıkla üretilmesi mekanizmasını ve şeffaflık reformlarını inceler. (3) Geriye dönük değerlendirmeler ham verilere erişim sağlandığında mümkün olmuştur.",
+    "kaynaklar": [
+      {
+        "tur": "Hakemli Makale",
+        "referans": "J. Le Noury, J. M. Nardo, D. Healy et al., 'Restoring Study 329: efficacy and harms of paroxetine and imipramine in treatment of major depression in adolescence', BMJ, 351, 2015, h4320 (PMID: 26376805; PMC4572084; DOI: 10.1136/bmj.h4320)",
+        "kanit_notu": "RIAT girişimi kapsamında Çalışma 329'un ham verilerini yeniden analiz ederek 2001 yayınının etkililik ve güvenlik sonuçlarını çürüten açık erişimli makale.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4572084/",
+        "url_etiketi": "PubMed Central"
+      },
+      {
+        "tur": "Hakemli Dergi Başyazısı",
+        "referans": "G. D. Curfman, S. Morrissey & J. M. Drazen, 'Expression of concern: Bombardier et al., Comparison of upper gastrointestinal toxicity of rofecoxib and naproxen in patients with rheumatoid arthritis', New England Journal of Medicine, 353(26), 2005, 2813–2814 (PMID: 16339408; DOI: 10.1056/NEJMe058314)",
+        "kanit_notu": "VIGOR/Vioxx makalesinde eksik bırakılan üç miyokard enfarktüsü vakasını duyuran NEJM editöryal kaygı bildirimi.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16339408/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "J. S. Ross, K. P. Hill, D. S. Egilman & H. M. Krumholz, 'Guest authorship and ghostwriting in publications related to rofecoxib: a case study of industry documents from rofecoxib litigation', JAMA, 299(15), 2008, 1800–1812 (PMID: 18413874; DOI: 10.1001/jama.299.15.1800)",
+        "kanit_notu": "Dava sürecinde açıklanan belgeler üzerinden rofekoksib yayınlarındaki gölge ve konuk yazarlık uygulamalarını inceleyen hakemli çalışma.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18413874/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Hakemli Dergi Başyazısı",
+        "referans": "C. DeAngelis, J. M. Drazen, F. A. Frizelle et al., 'Clinical trial registration: a statement from the International Committee of Medical Journal Editors', JAMA, 292(11), 2004, 1363–1364 (PMID: 15355936; DOI: 10.1001/jama.292.11.1363)",
+        "kanit_notu": "Hasta alımından önce klinik çalışma kaydını yayın ön koşulu hâline getiren ICMJE ortak bildirisi.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15355936/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Resmî Kurum Açıklaması",
+        "referans": "U.S. Department of Justice, 'GlaxoSmithKline to Plead Guilty and Pay $3 Billion to Resolve Fraud Allegations and Failure to Report Safety Data' (2 Temmuz 2012)",
+        "kanit_notu": "GSK'nın hukuka aykırı ilaç tanıtımı ve güvenlik verisi bildirim ihmallerini kapsayan 3 milyar dolarlık uzlaşmasının resmî Adalet Bakanlığı duyurusu.",
+        "url": "https://www.justice.gov/archives/opa/pr/glaxosmithkline-plead-guilty-and-pay-3-billion-resolve-fraud-allegations-and-failure-report",
+        "url_etiketi": "U.S. DOJ"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "D. A. Zarin, K. M. Fain, H. D. Dobbins et al., '10-Year Update on Study Results Submitted to ClinicalTrials.gov', New England Journal of Medicine, 381(20), 2019, 1966–1974 (PMID: 31722160; PMC8591666; DOI: 10.1056/NEJMsr1907644)",
+        "kanit_notu": "FDAAA 2007 sonrasında ClinicalTrials.gov sonuç bildirimindeki ilerlemeyi ve süren uyum boşluklarını belgeleyen 10 yıllık analiz.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8591666/",
+        "url_etiketi": "PubMed Central"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": "Çalışma 329 (2001 yayını ve 2015 RIAT yeniden analizi) ile Vioxx/VIGOR (2000 yayını, 2005 NEJM kaygı bildirimi ve 2008 JAMA gölge yazarlık incelemesi), yayımlanmış klinik kanıtın eksik veri ve gölge yazarlıkla çarpıtılması mekanizmasını paylaşır ve ICMJE (2004–2005) ile FDAAA 2007 zorunlu kayıt reformlarına bağlanır."
   },
   {
     "id": "hwang-ve-he-embriyo-arastirmasi-2004",

@@ -372,6 +372,18 @@
     "method": "institutional"
   },
   {
+    "key": "case-osmanli-ebelik-ve-frengi-denetimi-5",
+    "kind": "case",
+    "linked_id": "osmanli-ebelik-ve-frengi-denetimi",
+    "period": "1842–1921",
+    "tier_label": "Peer-Reviewed Article",
+    "referans": "C. A. K. Santos et al., 'Implementing healthcare decolonisation for Indigenous people: a systematic review', International Journal for Equity in Health, 25(1), 2025, 7 (PMID: 41351047; PMC12798118; DOI: 10.1186/s12939-025-02705-x)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798118/",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
+  },
+  {
     "key": "case-anarcha-betsey-lucy-1845-0",
     "kind": "case",
     "linked_id": "anarcha-betsey-lucy-1845",
@@ -972,6 +984,18 @@
     "method": "bibliographic_ref"
   },
   {
+    "key": "case-goldberger-pelagra-ve-mahkum-bedenleri-1915-5",
+    "kind": "case",
+    "linked_id": "goldberger-pelagra-ve-mahkum-bedenleri-1915",
+    "period": "1914–1929",
+    "tier_label": "Peer-Reviewed Article",
+    "referans": "E. Chernin, 'Richard Pearson Strong and the iatrogenic plague disaster in Bilibid Prison, Manila, 1906', Reviews of Infectious Diseases, 11(6), 1989, 996–1004 (PMID: 2690293)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2690293/",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
+  },
+  {
     "key": "case-dr-safiye-ali-direnis-1923-0",
     "kind": "case",
     "linked_id": "dr-safiye-ali-direnis-1923",
@@ -1186,6 +1210,30 @@
     "verified_by": "Editorial Archive Audit (v2.7.0)",
     "verified_at": "2026-12-20",
     "method": "primary_archive"
+  },
+  {
+    "key": "case-bogdanov-kan-degisimi-ve-genclestirme-vaadi-1926-5",
+    "kind": "case",
+    "linked_id": "bogdanov-kan-degisimi-ve-genclestirme-vaadi-1926",
+    "period": "1924–1928 (Present-Day Trace: 2019–2024)",
+    "tier_label": "Medical Journal News Record",
+    "referans": "N. Hawkes, 'Swedish government sacks entire Karolinska Institute board over Macchiarini', BMJ, 354, 2016, i4894 (PMID: 27608647; DOI: 10.1136/bmj.i4894)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27608647/",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-bogdanov-kan-degisimi-ve-genclestirme-vaadi-1926-6",
+    "kind": "case",
+    "linked_id": "bogdanov-kan-degisimi-ve-genclestirme-vaadi-1926",
+    "period": "1924–1928 (Present-Day Trace: 2019–2024)",
+    "tier_label": "Medical Journal News Record",
+    "referans": "M. Paterlini, 'Paolo Macchiarini: Disgraced surgeon is sentenced to 30 months in prison', BMJ, 381, 2023, 1442 (PMID: 37348897; DOI: 10.1136/bmj.p1442)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37348897/",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
   },
   {
     "key": "case-kuresel-ojeni-ve-aktion-t4-1927-0",
@@ -2026,6 +2074,54 @@
     "verified_by": "Editorial Archive Audit (v2.7.0)",
     "verified_at": "2026-12-20",
     "method": "institutional"
+  },
+  {
+    "key": "case-misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955-0",
+    "kind": "case",
+    "linked_id": "misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955",
+    "period": "1950s–2023",
+    "tier_label": "Peer-Reviewed Article",
+    "referans": "C. Frank, M. K. Mohamed, G. T. Strickland et al., 'The role of parenteral antischistosomal therapy in the spread of hepatitis C virus in Egypt', The Lancet, 355(9207), 2000, 887–891 (PMID: 10752705; DOI: 10.1016/s0140-6736(99)06527-7)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10752705/",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955-1",
+    "kind": "case",
+    "linked_id": "misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955",
+    "period": "1950s–2023",
+    "tier_label": "Peer-Reviewed Article",
+    "referans": "G. T. Strickland, 'Liver disease in Egypt: hepatitis C superseded schistosomiasis as a result of iatrogenic and biological factors', Hepatology, 43(5), 2006, 915–922 (PMID: 16628669; DOI: 10.1002/hep.21173)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16628669/",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955-2",
+    "kind": "case",
+    "linked_id": "misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955",
+    "period": "1950s–2023",
+    "tier_label": "International Agency Document",
+    "referans": "World Health Organization (EMRO), 'Egypt becomes the first country to achieve WHO validation on the path to elimination of hepatitis C' (October 9, 2023)",
+    "url": "https://www.emro.who.int/media/news/egypt-becomes-the-first-country-to-achieve-who-validation-on-the-path-to-elimination-of-hepatitis-c.html",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "primary_archive"
+  },
+  {
+    "key": "case-misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955-3",
+    "kind": "case",
+    "linked_id": "misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955",
+    "period": "1950s–2023",
+    "tier_label": "Peer-Reviewed Article",
+    "referans": "A. Gomaa, M. Gomaa, G. Allam et al., 'Hepatitis C Elimination in Egypt: Story of Success', Pathogens, 13(8), 2024, 681 (PMID: 39204281; PMC11357586; DOI: 10.3390/pathogens13080681)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11357586/",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
   },
   {
     "key": "case-porto-riko-enovid-denemeleri-1956-0",
@@ -2904,6 +3000,66 @@
     "method": "institutional"
   },
   {
+    "key": "case-quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976-0",
+    "kind": "case",
+    "linked_id": "quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976",
+    "period": "1976–1990",
+    "tier_label": "Court Judgment",
+    "referans": "Supreme Court of New Jersey, In re Quinlan, 70 N.J. 10, 355 A.2d 647 (March 31, 1976)",
+    "url": "https://www.courtlistener.com/opinion/1537678/in-re-quinlan/",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional"
+  },
+  {
+    "key": "case-quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976-1",
+    "kind": "case",
+    "linked_id": "quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976",
+    "period": "1976–1990",
+    "tier_label": "Court Judgment",
+    "referans": "Supreme Court of the United States, Cruzan v. Director, Missouri Department of Health, 497 U.S. 261 (June 25, 1990)",
+    "url": "https://www.law.cornell.edu/supremecourt/text/497/261",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional"
+  },
+  {
+    "key": "case-quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976-2",
+    "kind": "case",
+    "linked_id": "quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976",
+    "period": "1976–1990",
+    "tier_label": "Legislation",
+    "referans": "United States Congress, Patient Self-Determination Act (Omnibus Budget Reconciliation Act of 1990, Public Law 101-508, §§ 4206, 4751, 104 Stat. 1388; November 5, 1990)",
+    "url": "https://www.govinfo.gov/app/details/STATUTE-104/STATUTE-104-Pg1388",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "primary_archive"
+  },
+  {
+    "key": "case-quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976-3",
+    "kind": "case",
+    "linked_id": "quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976",
+    "period": "1976–1990",
+    "tier_label": "Peer-Reviewed Article",
+    "referans": "L. O. Gostin, 'Deciding life and death in the courtroom: from Quinlan to Cruzan, Glucksberg, and Vacco', JAMA, 278(18), 1997, 1523–1528 (PMID: 9363974; DOI: 10.1001/jama.278.18.1523)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9363974/",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976-4",
+    "kind": "case",
+    "linked_id": "quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976",
+    "period": "1976–1990",
+    "tier_label": "Peer-Reviewed Article",
+    "referans": "S. M. Wolf, P. Boyle, D. Callahan et al., 'Sources of concern about the Patient Self-Determination Act', New England Journal of Medicine, 325(23), 1991, 1666–1671 (PMID: 1944466; DOI: 10.1056/nejm199112053252334)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1944466/",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
+  },
+  {
     "key": "case-steve-biko-ve-biko-doktorlari-1977-0",
     "kind": "case",
     "linked_id": "steve-biko-ve-biko-doktorlari-1977",
@@ -3456,6 +3612,54 @@
     "method": "primary_archive"
   },
   {
+    "key": "case-izlanda-saglik-veritabani-ve-genetik-mahremiyet-1998-0",
+    "kind": "case",
+    "linked_id": "izlanda-saglik-veritabani-ve-genetik-mahremiyet-1998",
+    "period": "1998–2003",
+    "tier_label": "Court Judgment",
+    "referans": "Supreme Court of Iceland (Hæstiréttur Íslands), Ragnhildur Guðmundsdóttir v. The State of Iceland, Case No. 151/2003 (November 27, 2003); Rev Derecho Genoma Hum, 21, 2004, 127–138 (PMID: 15832805)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15832805/",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-izlanda-saglik-veritabani-ve-genetik-mahremiyet-1998-1",
+    "kind": "case",
+    "linked_id": "izlanda-saglik-veritabani-ve-genetik-mahremiyet-1998",
+    "period": "1998–2003",
+    "tier_label": "Peer-Reviewed Article",
+    "referans": "R. Gertz, 'An Analysis of the Icelandic Supreme Court Judgement on the Health Sector Database Act', SCRIPT-ed, 1(2), 2004, 241–258 (DOI: 10.2966/scrip.010204.241)",
+    "url": "https://journals.ed.ac.uk/script-ed/article/view/11039",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-izlanda-saglik-veritabani-ve-genetik-mahremiyet-1998-2",
+    "kind": "case",
+    "linked_id": "izlanda-saglik-veritabani-ve-genetik-mahremiyet-1998",
+    "period": "1998–2003",
+    "tier_label": "Peer-Reviewed Article",
+    "referans": "V. Árnason, 'Coding and consent: moral challenges of the database project in Iceland', Bioethics, 18(1), 2004, 27–49 (PMID: 15168697; DOI: 10.1111/j.1467-8519.2004.00377.x)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15168697/",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-izlanda-saglik-veritabani-ve-genetik-mahremiyet-1998-3",
+    "kind": "case",
+    "linked_id": "izlanda-saglik-veritabani-ve-genetik-mahremiyet-1998",
+    "period": "1998–2003",
+    "tier_label": "Peer-Reviewed Article",
+    "referans": "H. Jónatansson, 'Iceland's Health Sector Database: a significant head start in the search for the biological grail or an irreversible error?', American Journal of Law & Medicine, 26(1), 2000, 31–67 (PMID: 10791116)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10791116/",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
+  },
+  {
     "key": "case-istanbul-protokolu-1999-0",
     "kind": "case",
     "linked_id": "istanbul-protokolu-1999",
@@ -3525,6 +3729,150 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/35779555/",
     "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-istanbul-protokolu-1999-6",
+    "kind": "case",
+    "linked_id": "istanbul-protokolu-1999",
+    "period": "1996–2022",
+    "tier_label": "Professional Association Report",
+    "referans": "American Psychological Association, Independent Review Relating to APA Ethics Guidelines, National Security Interrogations, and Torture (Sidley Austin LLP / Hoffman Report, July 2015)",
+    "url": "https://www.apa.org/independent-review",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional"
+  },
+  {
+    "key": "case-istanbul-protokolu-1999-7",
+    "kind": "case",
+    "linked_id": "istanbul-protokolu-1999",
+    "period": "1996–2022",
+    "tier_label": "Peer-Reviewed Article",
+    "referans": "D. F. Marks, 'American psychologists, the Central Intelligence Agency, and enhanced interrogation', Health Psychology Open, 5(2), 2018, 2055102918796610 (PMID: 30181893; PMC6111398; DOI: 10.1177/2055102918796610)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6111398/",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999-0",
+    "kind": "case",
+    "linked_id": "jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999",
+    "period": "1999–2005",
+    "tier_label": "Peer-Reviewed Article",
+    "referans": "S. E. Raper, N. Chirmule, F. S. Lee et al., 'Fatal systemic inflammatory response syndrome in a ornithine transcarbamylase deficient patient following adenoviral gene transfer', Molecular Genetics and Metabolism, 80(1–2), 2003, 148–158 (PMID: 14567964; DOI: 10.1016/j.ymgme.2003.08.016)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14567964/",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999-1",
+    "kind": "case",
+    "linked_id": "jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999",
+    "period": "1999–2005",
+    "tier_label": "Peer-Reviewed Article",
+    "referans": "J. M. Wilson, 'Lessons learned from the gene therapy trial for ornithine transcarbamylase deficiency', Molecular Genetics and Metabolism, 96(4), 2009, 151–157 (PMID: 19211285; DOI: 10.1016/j.ymgme.2008.12.016)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19211285/",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999-2",
+    "kind": "case",
+    "linked_id": "jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999",
+    "period": "1999–2005",
+    "tier_label": "Peer-Reviewed Article",
+    "referans": "J. Savulescu, 'Harm, ethics committees and the gene therapy death', Journal of Medical Ethics, 27(3), 2001, 148–150 (PMID: 11417019; PMC1733412; DOI: 10.1136/jme.27.3.148)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1733412/",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999-3",
+    "kind": "case",
+    "linked_id": "jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999",
+    "period": "1999–2005",
+    "tier_label": "Medical Journal News Record",
+    "referans": "J. Couzin, 'Gene therapy: As Gelsinger case ends, gene therapy suffers another blow', Science, 307(5712), 2005, 1028 (PMID: 15718439; DOI: 10.1126/science.307.5712.1028b)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15718439/",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001-0",
+    "kind": "case",
+    "linked_id": "calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001",
+    "period": "2000–2015",
+    "tier_label": "Peer-Reviewed Article",
+    "referans": "J. Le Noury, J. M. Nardo, D. Healy et al., 'Restoring Study 329: efficacy and harms of paroxetine and imipramine in treatment of major depression in adolescence', BMJ, 351, 2015, h4320 (PMID: 26376805; PMC4572084; DOI: 10.1136/bmj.h4320)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4572084/",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001-1",
+    "kind": "case",
+    "linked_id": "calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001",
+    "period": "2000–2015",
+    "tier_label": "Peer-Reviewed Journal Editorial",
+    "referans": "G. D. Curfman, S. Morrissey & J. M. Drazen, 'Expression of concern: Bombardier et al., Comparison of upper gastrointestinal toxicity of rofecoxib and naproxen in patients with rheumatoid arthritis', New England Journal of Medicine, 353(26), 2005, 2813–2814 (PMID: 16339408; DOI: 10.1056/NEJMe058314)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16339408/",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001-2",
+    "kind": "case",
+    "linked_id": "calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001",
+    "period": "2000–2015",
+    "tier_label": "Peer-Reviewed Article",
+    "referans": "J. S. Ross, K. P. Hill, D. S. Egilman & H. M. Krumholz, 'Guest authorship and ghostwriting in publications related to rofecoxib: a case study of industry documents from rofecoxib litigation', JAMA, 299(15), 2008, 1800–1812 (PMID: 18413874; DOI: 10.1001/jama.299.15.1800)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18413874/",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001-3",
+    "kind": "case",
+    "linked_id": "calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001",
+    "period": "2000–2015",
+    "tier_label": "Peer-Reviewed Journal Editorial",
+    "referans": "C. DeAngelis, J. M. Drazen, F. A. Frizelle et al., 'Clinical trial registration: a statement from the International Committee of Medical Journal Editors', JAMA, 292(11), 2004, 1363–1364 (PMID: 15355936; DOI: 10.1001/jama.292.11.1363)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15355936/",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001-4",
+    "kind": "case",
+    "linked_id": "calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001",
+    "period": "2000–2015",
+    "tier_label": "Official Institutional Statement",
+    "referans": "U.S. Department of Justice, 'GlaxoSmithKline to Plead Guilty and Pay $3 Billion to Resolve Fraud Allegations and Failure to Report Safety Data' (July 2, 2012)",
+    "url": "https://www.justice.gov/archives/opa/pr/glaxosmithkline-plead-guilty-and-pay-3-billion-resolve-fraud-allegations-and-failure-report",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional"
+  },
+  {
+    "key": "case-calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001-5",
+    "kind": "case",
+    "linked_id": "calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001",
+    "period": "2000–2015",
+    "tier_label": "Peer-Reviewed Article",
+    "referans": "D. A. Zarin, K. M. Fain, H. D. Dobbins et al., '10-Year Update on Study Results Submitted to ClinicalTrials.gov', New England Journal of Medicine, 381(20), 2019, 1966–1974 (PMID: 31722160; PMC8591666; DOI: 10.1056/NEJMsr1907644)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8591666/",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
     "method": "pubmed_doi"
   },
   {
@@ -4296,6 +4644,18 @@
     "method": "primary_archive"
   },
   {
+    "key": "milestone-hasta-kendi-kaderini-tayin-yasasi-1990",
+    "kind": "milestone",
+    "linked_id": "hasta-kendi-kaderini-tayin-yasasi-1990",
+    "period": "1990–1991",
+    "tier_label": "National Law / Patient Rights",
+    "referans": "United States Congress, Omnibus Budget Reconciliation Act of 1990, Public Law 101-508, §§ 4206, 4751 (104 Stat. 1388; enacted November 5, 1990, effective December 1, 1991)",
+    "url": "https://www.govinfo.gov/app/details/STATUTE-104/STATUTE-104-Pg1388",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "primary_archive"
+  },
+  {
     "key": "milestone-wma-malta-bildirgesi-1991",
     "kind": "milestone",
     "linked_id": "wma-malta-bildirgesi-1991",
@@ -4438,6 +4798,18 @@
     "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
+  },
+  {
+    "key": "milestone-icmje-ve-fdaaa-klinik-calisma-kaydi-2005",
+    "kind": "milestone",
+    "linked_id": "icmje-ve-fdaaa-klinik-calisma-kaydi-2005",
+    "period": "2005–2007",
+    "tier_label": "Clinical Standard Reform",
+    "referans": "International Committee of Medical Journal Editors (ICMJE), Clinical Trial Registration Policy (2004/2005; JAMA 2004;292:1363–1364, PMID: 15355936) & U.S. Food and Drug Administration Amendments Act of 2007 (Public Law 110-85, § 801)",
+    "url": "https://www.icmje.org/recommendations/browse/publishing-and-editorial-issues/clinical-trial-registration.html",
+    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
   },
   {
     "key": "milestone-istanbul-bildirgesi-2008",

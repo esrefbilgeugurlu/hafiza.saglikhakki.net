@@ -114,6 +114,13 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "20 Aralık 2026",
+      "surum": "v2.8.0",
+      "baslik": "Klinik Özerklik, Veri Mahremiyeti ve Kanıt Şeffaflığı: 5 Yeni Dosya, 4 Karşılaştırma ve 2 Etik Eşik",
+      "aciklama": "En seyrek eksen ve coğrafya boşluklarını tamamlamak için K1–K5 ölçütlerini karşılayan 5 yeni dosya eklendi (toplam 75 dosya, 75/75 açık lisanslı arşiv görseli): Mısır şistozomiyaz kampanyaları ve Hepatit C eliminasyonu (1950'ler–2023), Karen Ann Quinlan ve Nancy Cruzan (1976–1990), İzlanda Sağlık Sektörü Veritabanı ve Guðmundsdóttir kararı (1998–2003), Jesse Gelsinger gen tedavisi çıkar çatışması (1999–2005) ve Çalışma 329 ile Vioxx/VIGOR klinik kanıt şeffaflığı (2000–2015). Mevcut dosyalara Bernier ve Dorre Adaları (1908–1919), Manila Bilibid Hapishanesi (1906), Karolinska/Macchiarini (2011–2016) ve APA Hoffman İncelemesi (2015) karşılaştırma paragrafları işlendi. Etik Çizelge'ye ABD Hasta Kendi Kaderini Tayin Yasası (1990) ile ICMJE/FDAAA klinik çalışma kaydı (2005–2007) eklendi (toplam 43 eşik; 373 vaka kaynağı + 43 etik eşik = 416 kayıt).",
+      "bagli_vaka_id": "calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001"
+    },
+    {
+      "tarih": "20 Aralık 2026",
       "surum": "v2.7.0",
       "baslik": "Kapsam Taraması: 6 Yeni Dosya, 11 Dosyaya Karşılaştırma ve 6 Yeni Etik Eşik",
       "aciklama": "Eksen, dönem ve coğrafya boşluklarını kapatmak için yapılan sistematik taramanın ardından K1–K5 ölçütlerini karşılayan 6 yeni dosya arşive eklendi (toplam 70 dosya): Bogdanov'un kan değişimi deneyleri (1924–1928), Pernkopf anatomi atlası ve Viyana Protokolü (1938–2023), Porton Down ve Montreal güvenlik deneyleri (1948–1965), Hwang Woo-suk ve He Jiankui (2002–2021), organ ticareti ve İstanbul Bildirgesi (2008–2018) ile Li Wenliang ve Uluslararası Sağlık Tüzüğü (2019–2025). Bulaşıcı Hastalıklar Yasaları, Barbacena, Cutter, Cumberlege incelemesi, İrlanda Anne-Bebek Evleri aşı denemeleri, Bhopal, Fransa kontamine kan davası, Kanada, ABD ve Hindistan'daki zorla kısırlaştırmalar, Japonya cüzzam tecridi, Project Coast ve İrlanda simfizyotomisi ilgili dosyalara karşılaştırma olarak işlendi. Etik Çizelge'ye Malta Bildirgesi (1991), Oviedo Sözleşmesi (1997), İstanbul Bildirgesi (2008), Viyana Protokolü (2017), DSÖ genom düzenleme önerileri (2021) ve Uluslararası Sağlık Tüzüğü 2024 değişiklikleri eklendi (toplam 41 eşik). Dosya numaraları kronolojik sıraya göre yeniden düzenlendi.",
