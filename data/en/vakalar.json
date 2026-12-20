@@ -404,7 +404,7 @@
     ],
     "arastirma_notu_adsizlik": "State archives typically classified these women not by personal biography, but under administrative risk categories such as 'engaged in prostitution' or 'unlicensed midwife.'",
     "direnis_ve_karsi_bellek": "Both licensed and traditional female midwives sustained community-based care networks across neighborhoods, while late-Ottoman women's periodicals voiced growing demands for women's medical education and bodily dignity.",
-    "bugunku_izi": "Contemporary debates on obstetric disrespect and critiques of disproportionate surveillance over women's bodies in sexual health policies.",
+    "bugunku_izi": "Contemporary debates on obstetric disrespect and critiques of disproportionate surveillance over women's bodies in sexual health policies. In the same century, Britain's Contagious Diseases Acts of 1864, 1866 and 1869 empowered police in certain ports and garrison towns to send women they suspected of prostitution for compulsory examination; women found to be infected were detained in hospital, and those who refused could be imprisoned. A campaign by the women's movement led by Josephine Butler secured the repeal of the Acts in 1886.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "To avoid sweeping generalizations, this dossier distinguishes four historical layers: (1) The 1842–1843 Imperial Midwifery Class simultaneously created a formal educational and diploma pathway for licensed women midwives under state oversight. (2) Traditional midwives were frequently belittled in medical journals yet remained influential and unextinguished in everyday practice. (3) The shift toward male obstetric authority began primarily in major urban hospitals, complicated deliveries, and upper/middle-class households, while home births attended by female midwives remained predominant across Anatolia and poorer urban districts. (4) Municipal policing under the 1915 venereal regulation constitutes a distinct layer of gender asymmetry by concentrating mandatory clinic detention upon registered sex workers and indigent women.",
     "kaynaklar": [
@@ -428,6 +428,20 @@
         "kanit_notu": "Substantiates statutory provisions on mandatory syphilis examination, reporting, and quarantine in 1915 and 1921.",
         "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=Frenginin+Men+ve+Tahdidi",
         "url_etiketi": "Search TBMM Archive"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "M. Hamilton, 'Opposition to the Contagious Diseases Acts, 1864–1886', Albion, 10(1), 1978, 14–27 (DOI: 10.2307/4048453)",
+        "kanit_notu": "Examines the powers of arrest and compulsory examination granted to police, hospital detention, and the repeal campaign.",
+        "url": "https://doi.org/10.2307/4048453",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Primary Source",
+        "referans": "J. E. Butler, The Constitution Violated (Edinburgh, 1871; Cambridge University Press reissue, 2010)",
+        "kanit_notu": "Period text by the leader of the repeal campaign arguing that the Acts violated the civil rights of accused women.",
+        "url": "https://www.cambridge.org/core/books/constitution-violated/D0F057ADADA6172130A326E820C28D75",
+        "url_etiketi": "Cambridge Core"
       }
     ],
     "inclusion": {
@@ -593,7 +607,7 @@
     ],
     "arastirma_notu_adsizlik": "Institutional registers typically logged only the referring authority and brief clinical descriptors, erasing patients' personal histories.",
     "direnis_ve_karsi_bellek": "Luigi Mongeri's humane reform movement against physical restraint, echoed today by patient-rights advocacy and community-based mental healthcare models.",
-    "bugunku_izi": "Combating mental health stigma and reinforcing transparent legal safeguards around involuntary psychiatric admission.",
+    "bugunku_izi": "Combating mental health stigma and reinforcing transparent legal safeguards around involuntary psychiatric admission. One of the gravest comparative examples of institutional confinement is Brazil's Hospital Colônia in Barbacena: according to journalist Daniela Arbex's 2013 book 'Holocausto Brasileiro', about 60,000 people died there, and according to a 2011 local press investigation, 1,853 bodies were sold to 17 medical schools until the early 1980s. Brazil's Law No. 10,216 of 2001 redirected mental health care from a hospital-centred model towards community-based services.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "Severe living conditions at Toptaşı reflected not only institutional neglect, but also broader late-Ottoman fiscal collapse, mass wartime displacement, and supply shortages. Statements about the Ottoman Archive documents in this dossier rest on State Archives catalogue entries and an editorial reading of the document images; they are not full transcriptions.",
     "kaynaklar": [
@@ -617,6 +631,27 @@
         "kanit_notu": "Documents Dr. Luigi Mongeri's institutional reforms across the transition from Süleymaniye to Toptaşı Asylum and the emergence of modern Ottoman psychiatry.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30080098/",
         "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "'Dos corpos como objeto: uma leitura pós-colonial do Holocausto Brasileiro', Saúde em Debate, 45(128), 2021, 164–177",
+        "kanit_notu": "Discusses the estimate of about 60,000 deaths in Arbex's book and conditions at the hospital in the context of psychiatric reform.",
+        "url": "https://www.scielo.br/j/sdeb/a/v9vGDrqDPfQt3KJkS5Kjndc/?lang=en",
+        "url_etiketi": "SciELO"
+      },
+      {
+        "tur": "Press Record",
+        "referans": "Tribuna de Minas, 'Holocausto Brasileiro: 50 anos sem punição' (20 November 2011)",
+        "kanit_notu": "Investigative series reporting that 1,853 bodies were sold to 17 medical schools.",
+        "url": "https://tribunademinas.com.br/noticias/cidade/20-11-2011/holocausto-brasileiro-50-anos-sem-punicao.html",
+        "url_etiketi": "Tribuna de Minas"
+      },
+      {
+        "tur": "Legislation",
+        "referans": "Lei nº 10.216, de 6 de abril de 2001 (Brazil; Diário Oficial da União, 9 April 2001)",
+        "kanit_notu": "Text of the law on the rights of people with mental disorders and the redirection of the care model.",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10216.htm",
+        "url_etiketi": "Planalto (Lei 10.216)"
       }
     ],
     "inclusion": {
@@ -1350,6 +1385,75 @@
     ]
   },
   {
+    "id": "bogdanov-kan-degisimi-ve-genclestirme-vaadi-1926",
+    "baslik": "Unproven Rejuvenation and State Patronage: Bogdanov's Blood-Exchange Experiments (1924–1928)",
+    "donem": "1924–1928 (Present-Day Trace: 2019–2024)",
+    "yil_siralama": 1926,
+    "cografya": "Moscow, USSR",
+    "kapsam": "Global",
+    "eksenler": [
+      "Public Health Governance and Transparency"
+    ],
+    "ozet": "Physician, philosopher and early Bolshevik leader Alexander Bogdanov (1873–1928), who left the party in 1909, believed that exchanging blood would do more than replace lost blood: it would stimulate and rejuvenate the body. From 1924 he carried out mutual blood exchanges with colleagues, first at home and then at a private hospital. In 1925 he submitted a proposal to the People's Commissariat for Health. The Council of Labour and Defence decided on 26 February 1926 to create an institute. In March 1926 an order signed by People's Commissar for Health Nikolai Semashko founded the world's first institute of blood transfusion, with Bogdanov as director. Having undergone 11 exchanges himself, Bogdanov suffered a severe transfusion reaction hours after a 12th exchange with a student in 1928. He died on 7 April 1928.",
+    "iktidar_faili_ve_mekanizma": "A physiological theory never tested in controlled studies (the transfer of 'vitality' through exchanged blood) was institutionalized through the experimenter's political standing and decisions at the highest levels of the state, after experiments first conducted in a small circle outside official oversight. According to Krementsov, the Soviet Union had no national standards for transfusion or for paid and unpaid donors until the 1930s. In the same decade, surgical rejuvenation attempts by Steinach and Voronoff also drew wide attention in Europe.",
+    "silinen_isimler": [
+      "Volunteers who exchanged blood with Bogdanov and whose names were largely left unrecorded, among them the student who took part in the final exchange in 1928",
+      "Donors who gave blood in the institute's early years and appear only in procedure counts"
+    ],
+    "arastirma_notu_adsizlik": "The name of the student in the final exchange appears only in secondary press accounts; because it cannot be verified against a primary record, the dossier does not use it.",
+    "direnis_ve_karsi_bellek": "The institute outlived Bogdanov; his successors worked on blood preservation and a centralized national blood service, and it operates today as the National Medical Research Center for Hematology. Historians of science have reread the episode not as one physician's tragedy but within the 1920s search for rejuvenation, the idea of 'proletarian science' and the history of institution-building (Krementsov, 2011).",
+    "bugunku_izi": "The idea that blood taken from the young can reverse ageing reappears today in commercial 'young plasma' offerings. In February 2019 the U.S. Food and Drug Administration (FDA) warned consumers that plasma from young donors has no proven benefit against conditions such as ageing or memory loss, and it repeated the warning on 6 December 2024. Bogdanov's story recalls the cost of turning a hopeful idea into an institutional or commercial promise before evidence exists; independent evidence and open consent are the shared safeguards of the search for healthy ageing.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "(1) Accounts of the cause of death differ: the institution's own history states that the results of the official inquiry were not reported and that the cause of the reaction remains unclear; the history-of-medicine literature emphasizes a hemolytic transfusion reaction; some popular accounts claim the donor had malaria and tuberculosis. The dossier states no definitive cause. (2) The 'rejuvenating' effects Bogdanov believed he observed rest on his own records and were never confirmed in a controlled study. (3) Steinach's and Voronoff's attempts are cited as context; it should also be recorded that this research was conceived within the accepted scientific doctrine of the time (Sengoopta, 1993).",
+    "kaynaklar": [
+      {
+        "tur": "Academic Book",
+        "referans": "N. Krementsov, A Martian Stranded on Earth: Alexander Bogdanov, Blood Transfusions, and Proletarian Science (University of Chicago Press, 2011; ISBN 978-0-226-45412-2)",
+        "kanit_notu": "Examines Bogdanov's theory of blood exchange, the founding of the institute and the absence of donor standards at the time, on the basis of archival documents.",
+        "url": "https://search.worldcat.org/search?q=bn:9780226454122",
+        "url_etiketi": "WorldCat (ISBN)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "'Alexander Bogdanov: the forgotten pioneer of blood transfusion', Transfusion Medicine Reviews, 21(4), 2007, 337–340 (PMID: 17900494; DOI: 10.1016/j.tmrv.2007.05.008)",
+        "kanit_notu": "Reports the institute's founding in 1926 and attributes Bogdanov's death to a hemolytic transfusion reaction.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17900494/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Institutional Source",
+        "referans": "National Medical Research Center for Hematology (Moscow), 'Alexander A. Bogdanov' — institutional history page",
+        "kanit_notu": "Records the 1926 founding decisions, Bogdanov's 11 exchanges on himself, the reaction after the 12th exchange, and that the results of the official inquiry were not reported.",
+        "url": "https://blood.ru/en/about/history/all-directors-national-medical-research-center-hematology/aleksandr-aleksandrovich-bogdanov/",
+        "url_etiketi": "blood.ru (Institutional History)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "C. Sengoopta, 'Rejuvenation and the prolongation of life: science or quackery?', Perspectives in Biology and Medicine, 37(1), 1993, 55–66 (DOI: 10.1353/pbm.1994.0024)",
+        "kanit_notu": "Assesses the rejuvenation research of the 1920s, flaws included, within the accepted scientific doctrine of the time.",
+        "url": "https://doi.org/10.1353/pbm.1994.0024",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Agency Safety Communication (FDA)",
+        "referans": "U.S. Food and Drug Administration, 'Update to Important Information about Young Donor Plasma Infusions Offered for Profit' (6 December 2024; update to the February 2019 communication)",
+        "kanit_notu": "States that 'young plasma' is not approved for such uses and that the agency is not aware of evidence demonstrating its effectiveness.",
+        "url": "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/update-important-information-about-young-donor-plasma-infusions-offered-profit",
+        "url_etiketi": "FDA"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
+  },
+  {
     "id": "kuresel-ojeni-ve-aktion-t4-1927",
     "baslik": "Global Eugenics, Compulsory Sterilization, and Aktion T4: Disability Memory",
     "donem": "1927–1975",
@@ -1496,7 +1600,7 @@
       "Over 100 children and adults poisoned by diethylene glycol in the 1937 Elixir Sulfanilamide disaster"
     ],
     "direnis_ve_karsi_bellek": "The Lübeck trial driving the 1931 Richtlinien ethics code; nationwide FDA field inspectors tracing lethal Elixir bottles in 1937 alongside bereaved families' letters to Congress winning the 1938 FD&C Act.",
-    "bugunku_izi": "Demonstrates why independent batch quality control, Good Manufacturing Practices (GMP), and mandatory premarket safety approval are indispensable to trustworthy medicine.",
+    "bugunku_izi": "Demonstrates why independent batch quality control, Good Manufacturing Practices (GMP), and mandatory premarket safety approval are indispensable to trustworthy medicine. A similar quality-control failure occurred in the United States in 1955: in some lots of Salk polio vaccine made by Cutter Laboratories the virus had not been fully inactivated; the vaccine was given to more than 200,000 children, about 40,000 fell ill, 200 were permanently paralysed and 10 died. The incident led to tighter testing and oversight of vaccine production.",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "belirsizlik_ve_sinir": "Judicial inquiries and the 2022 clinical reassessment confirm that the Lübeck tragedy resulted from local laboratory cross-contamination rather than intrinsic BCG vaccine pathogenicity; both the historical total (72) and tuberculosis-confirmed toll (67) are reported distinctly. Furthermore, the February 28, 1931 Richtlinien were enacted during the Weimar Republic prior to Nazi rule—demonstrating that written ethical guidelines alone did not prevent post-1933 medical atrocities (existence of written guidelines ≠ de facto protection).",
     "kaynaklar": [
@@ -1569,6 +1673,20 @@
         "kanit_notu": "Examines how the 1931 Richtlinien sought to prohibit exploitation of vulnerable patients.",
         "url": "https://www.uni-giessen.de/resolveuid/7d0a5498db544b7ab6e4956aabaed13e",
         "url_etiketi": "JLU Gießen Full-Text PDF"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "P. A. Offit, The Cutter Incident: How America's First Polio Vaccine Led to the Growing Vaccine Crisis (Yale University Press, 2005; ISBN 978-0-300-10864-4)",
+        "kanit_notu": "Examines the illness, paralysis and deaths caused by lots containing live virus and the regulatory changes that followed.",
+        "url": "https://search.worldcat.org/search?q=bn:9780300108644",
+        "url_etiketi": "WorldCat (ISBN)"
+      },
+      {
+        "tur": "Book Review in Peer-Reviewed Journal",
+        "referans": "M. Fitzpatrick, 'The Cutter Incident: How America's First Polio Vaccine Led to a Growing Vaccine Crisis' (review), Journal of the Royal Society of Medicine, 99(3), 2006, 156",
+        "kanit_notu": "Summarizes that in April 1955 more than 200,000 children received vaccine in which inactivation had failed.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1383764/",
+        "url_etiketi": "PubMed Central"
       }
     ],
     "inclusion": {
@@ -1755,6 +1873,75 @@
     "sensitivity": "low",
     "boardApproval": null,
     "pairMechanism": "Institutionalized mental-health and disabled residents subjected to hazardous interventions and nutritional experiments without valid consent."
+  },
+  {
+    "id": "pernkopf-atlasi-ve-viyana-protokolu-1938",
+    "baslik": "The Legacy of Unethically Obtained Knowledge: Pernkopf's Anatomical Atlas and the Vienna Protocol (1938–2023)",
+    "donem": "1938–2023",
+    "yil_siralama": 1938,
+    "cografya": "Vienna, Austria",
+    "kapsam": "Global",
+    "eksenler": [
+      "Prisoners of War and State Violence"
+    ],
+    "ozet": "Eduard Pernkopf, head of the University of Vienna's Institute of Anatomy, is known for a detailed atlas of topographical anatomy that he began in the 1930s and whose first volume appeared in 1937. After Austria's annexation by Nazi Germany in March 1938, Pernkopf became dean of the medical faculty. During the war the institute he led received the bodies of at least 1,377 people executed by the Nazi judicial system. Among them were people executed for their political views or acts of resistance and at least seven Jewish victims. In 1998 a commission appointed by the University of Vienna concluded that a considerable number of the atlas illustrations had in all likelihood been made using the bodies of these victims. Printing of the atlas and licensing of its illustrations had stopped in 1994.",
+    "iktidar_faili_ve_mekanizma": "The bodies of people executed by the Nazi judiciary were delivered to the anatomy institute; institutional leadership, political allegiance to the Nazi regime and atlas production under contract with a publisher were combined in one person. After the war the atlas served for decades as a standard reference without public debate about its sources; the question was raised widely only in the 1990s.",
+    "silinen_isimler": [
+      "At least 1,377 people executed by the Nazi judicial system in Vienna whose bodies were delivered to the Institute of Anatomy, among them political opponents, members of the resistance and at least seven Jewish victims",
+      "People executed on charges such as stealing food or socializing with German women, who remain nameless behind the atlas illustrations"
+    ],
+    "arastirma_notu_adsizlik": "The bodies delivered to the institute were documented from records by the 1998 commission; which individual bodies were used for particular illustrations can mostly not be determined. The dossier therefore gives no personal names.",
+    "direnis_ve_karsi_bellek": "Questions about the atlas's sources were raised in the 1990s by physicians and historians and led to the university's investigation. The 'Vienna Protocol', written by Rabbi Joseph A. Polak with input from Michael Grodin and arising from an expert symposium at Yad Vashem in 2017, offered an ethical framework for what to do when remains of Nazi victims are found and for the conditions that must be met before images such as the Pernkopf illustrations are used. In December 2019 Elsevier donated the known original illustrations to the Josephinum collection of the Medical University of Vienna, which stated that it treats them primarily as historical artifacts serving research, teaching and commemoration.",
+    "bugunku_izi": "The Lancet Commission on medicine, Nazism, and the Holocaust (November 2023) cited the Pernkopf atlas as an example of how Nazi-era research became part of the medical canon and recommended that this history be mandatory in all health professions education. Whether the atlas should still be used is contested: the Medical University of Vienna recommends reducing its use to a minimum and replacing it wherever possible, while some authors argue for its continued use in teaching together with its history. The debate also concerns responsibility for how the way knowledge was obtained bears on its use today.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "(1) Which victims' bodies were used for specific illustrations can mostly not be determined; the 1998 commission speaks of 'in all likelihood'. (2) The figure of 1,377 is a minimum count of bodies delivered to the institute; it does not mean that all were used for the atlas. (3) Views on using the atlas diverge; the dossier takes no side and presents both positions with their sources.",
+    "kaynaklar": [
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "H. Czech, C. Druml, W. J. Weninger & M. Müller, 'What Should Be Done with Pernkopf's Anatomical Illustrations? A Commentary from the Medical University of Vienna', Journal of Biocommunication, 45(1), 2021, E17 (PMID: 36407927; DOI: 10.5210/jbc.v45i1.10820)",
+        "kanit_notu": "Reports the delivery of at least 1,377 bodies of executed persons, the 1994 halt to printing, the 1998 commission's conclusion, the December 2019 donation and the university's recommendation to minimize use.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9302929/",
+        "url_etiketi": "PubMed Central"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "S. Hildebrandt, 'How the Pernkopf controversy facilitated a historical and ethical analysis of the anatomical sciences in Austria and Germany: a recommendation for the continued use of the Pernkopf atlas', Clinical Anatomy, 19(2), 2006, 91–100 (DOI: 10.1002/ca.20272)",
+        "kanit_notu": "Represents the position that the atlas should remain in use, with its history, as a tool for teaching anatomy, history and ethics.",
+        "url": "https://doi.org/10.1002/ca.20272",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Research Ethics Guidance",
+        "referans": "J. A. Polak, 'Vienna Protocol for when Jewish or Possibly-Jewish Human Remains are Discovered', in W. Seidelman, L. Elbaum & S. Hildebrandt (eds.), How to Deal with Holocaust Era Human Remains: Recommendations arising from a special symposium (Yad Vashem, 14 May 2017; report dated 22 November 2017)",
+        "kanit_notu": "Full text of the protocol setting out steps for discovered remains of Nazi victims and addressing the use of images such as the Pernkopf illustrations.",
+        "url": "https://www.bu.edu/jewishstudies/files/2018/08/HOW-TO-DEAL-WITH-HOLOCAUST-ERA-REMAINS.FINAL_.pdf",
+        "url_etiketi": "Boston University (Symposium Report)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "H. Czech, S. Hildebrandt, S. P. Reis et al., 'The Lancet Commission on medicine, Nazism, and the Holocaust: historical evidence, implications for today, teaching for tomorrow', The Lancet, 402(10415), 2023, 1867–1940 (DOI: 10.1016/S0140-6736(23)01845-7)",
+        "kanit_notu": "Treats the Pernkopf atlas as an example of Nazi-era research entering the medical canon and recommends that this history be mandatory in health professions education.",
+        "url": "https://doi.org/10.1016/S0140-6736(23)01845-7",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "W. E. Seidelman, 'The Role of German Academic Medicine and Science in the Medical Crimes of the Third Reich and the Shoah: The Continuing Legacy', Journal of Biocommunication, 45(1), 2021, E11 (PMID: 36407932; DOI: 10.5210/jbc.v45i1.10852)",
+        "kanit_notu": "Describes Pernkopf's appointment as dean in 1938, the charges on which victims were executed, and the place of the Vienna Protocol in the atlas debate.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9140262/",
+        "url_etiketi": "PubMed Central"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "ravensbruck-ve-birim-731",
@@ -2125,7 +2312,7 @@
       "Thousands of women harmed or sterilized by Dalkon Shield pelvic sepsis"
     ],
     "direnis_ve_karsi_bellek": "Litigation by DES Action and women's health advocates alongside the Dalkon Shield crisis made the lack of premarket medical-device oversight impossible to ignore; 1975 Congressional hearings on the Dalkon Shield, building on prior cardiac pacemaker safety failures and early regulatory reviews, strengthened passage of the 1976 Medical Device Amendments.",
-    "bugunku_izi": "Mandatory premarket clinical safety and post-market surveillance across all medical devices, from IUDs and pacemakers to orthopedic implants.",
+    "bugunku_izi": "Mandatory premarket clinical safety and post-market surveillance across all medical devices, from IUDs and pacemakers to orthopedic implants. In the United Kingdom, the independent review 'First Do No Harm' chaired by Baroness Julia Cumberlege (8 July 2020) found, through the cases of the hormone pregnancy test Primodos, the anti-epileptic drug sodium valproate and pelvic mesh, that the health system had failed to respond adequately to reports of harm from patients, most of them women; it made 9 recommendations, including a government apology and the appointment of a Patient Safety Commissioner.",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "belirsizlik_ve_sinir": "Both the 1953 Dieckmann trial and the 1971 NEJM study sit in peer-reviewed archives; global Dalkon Shield injury totals remain estimated ranges due to international distribution.",
     "kaynaklar": [
@@ -2163,6 +2350,20 @@
         "kanit_notu": "Substantiates the 1976 U.S. Medical Device Amendments strengthening premarket device oversight.",
         "url": "https://www.govinfo.gov/content/pkg/STATUTE-90/pdf/STATUTE-90-Pg539.pdf",
         "url_etiketi": "U.S. GovInfo PDF (PL 94-295)"
+      },
+      {
+        "tur": "Institutional Report",
+        "referans": "First Do No Harm: The report of the Independent Medicines and Medical Devices Safety Review (Chair: Baroness Julia Cumberlege; 8 July 2020)",
+        "kanit_notu": "Contains the findings and 9 recommendations of the review of Primodos, sodium valproate and pelvic mesh.",
+        "url": "https://www.immdsreview.org.uk/downloads/IMMDSReview_Web.pdf",
+        "url_etiketi": "IMMDS Review"
+      },
+      {
+        "tur": "Peer-Reviewed Journal Editorial",
+        "referans": "H. Haskell, 'Cumberlege review exposes stubborn and dangerous flaws in healthcare', BMJ, 370, 2020, m3099 (DOI: 10.1136/bmj.m3099)",
+        "kanit_notu": "Editorial assessing the review's recommendations and the government apology.",
+        "url": "https://doi.org/10.1136/bmj.m3099",
+        "url_etiketi": "DOI"
       }
     ],
     "inclusion": {
@@ -2175,6 +2376,90 @@
     "sensitivity": "low",
     "boardApproval": null,
     "pairMechanism": "Widespread marketing of reproductive drugs and devices without sound clinical safety proof and delayed risk disclosure."
+  },
+  {
+    "id": "porton-down-ve-montreal-guvenlik-deneyleri-1953",
+    "baslik": "Experiments in the Name of Security in the Cold War: Porton Down Nerve Agent Tests and Montreal 'Depatterning' (1948–1965)",
+    "donem": "1948–1965 (Reckoning: 1986–2025)",
+    "yil_siralama": 1953,
+    "cografya": "Porton Down, Wiltshire (United Kingdom) and Montreal, Quebec (Canada)",
+    "kapsam": "Global",
+    "eksenler": [
+      "Prisoners of War and State Violence",
+      "Disability and Eugenics"
+    ],
+    "ozet": "On 6 May 1953, at Britain's Porton Down chemical warfare research facility, liquid sarin was applied to the arm of Ronald Maddison, a 20-year-old Royal Air Force engineer who had taken part in the tests as a 'volunteer'. He died the same day. A secret inquest in 1953 returned a verdict of misadventure; at a new inquest in 2004 the jury returned a verdict of unlawful killing. In the same years, at the Allan Memorial Institute in Montreal, psychiatrist D. Ewen Cameron subjected patients who had come with depression and other complaints to 'depatterning'. The procedure combined intensive electroshock, weeks of drug-induced sleep and recorded messages played over and over, with the aim of erasing patterns of thought. This work was funded in part through covert channels linked to the U.S. Central Intelligence Agency (CIA) and in part by Canadian government research grants.",
+    "iktidar_faili_ve_mekanizma": "Military and intelligence bodies funded or conducted human experiments in the name of Cold War security. At Porton Down servicemen took part as 'volunteers' within a hierarchy, and the content of their consent later became disputed; in Montreal, patients seeking treatment and their families were not told of the experimental nature of the procedures or of the funding source. In both cases informed consent gave way to secrecy and security.",
+    "silinen_isimler": [
+      "The 360 former servicemen who took part as 'volunteers' in tests at Porton Down and were party to the group claim settled in 2008",
+      "Patients subjected to 'depatterning' at the Allan Memorial who reported memory loss and lasting harm, and the families who carried that burden for decades"
+    ],
+    "arastirma_notu_adsizlik": "Maddison's name entered the record through his family's half-century struggle. Most Montreal patients appear only in compensation applications and court files, often through the accounts of their relatives.",
+    "direnis_ve_karsi_bellek": "Maddison's family and Porton Down veterans secured the 2004 inquest and the 2008 settlement through years of campaigning; in 2006 the Ministry of Defence abandoned its attempt to quash the unlawful killing verdict, and on 31 January 2008 it reached a £3 million settlement with 360 veterans and made a written apology to Parliament. In Montreal, patients and families sought compensation from the 1980s onward; a May 1986 report by Justice Department counsel George Cooper described the procedures as unjustifiable assaults on the brain, and in 1992 an Order in Council provided for $100,000 ex gratia payments to depatterned patients without any admission of liability. In July 2025 the Superior Court of Québec authorized a class action brought by patients' relatives.",
+    "bugunku_izi": "The Porton Down case is cited as a precedent showing how voluntariness is constrained within military hierarchies. The Montreal class action covers immediate family members and estates as well as patients, bringing before a court the question of harm that persists across generations. Both cases are a reminder that independent ethics review and informed consent must come before secrecy even in research justified by security.",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "belirsizlik_ve_sinir": "(1) The jury did not state the basis for the unlawful killing verdict in Maddison's case; the court judgment lists absence of consent and gross negligence among the possible bases. (2) The 2008 settlement was made in full and final settlement without admission of liability. (3) The Cooper report did not accept legal or moral responsibility on the government's part. According to Torbay (2023), Cameron was probably unaware that the funds came from the CIA; the dossier makes no finding on this. (4) The Montreal class action is ongoing; authorization does not mean the plaintiffs have been found right. No conclusions are drawn about the defendant institutions, and the language of institutions and mechanisms is used.",
+    "kaynaklar": [
+      {
+        "tur": "Court Judgment",
+        "referans": "The Ministry of Defence v Her Majesty's Coroner for Wiltshire and Swindon & Ors [2006] EWHC 309 (Admin)",
+        "kanit_notu": "Records Maddison's death in a sarin experiment on 6 May 1953, the 2004 inquest verdict of unlawful killing, its possible bases, and the Ministry's withdrawal of its challenge.",
+        "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2006/309",
+        "url_etiketi": "The National Archives (Find Case Law)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "U. Schmidt, 'Cold War at Porton Down: Informed Consent in Britain's Biological and Chemical Warfare Experiments', Cambridge Quarterly of Healthcare Ethics, 15(4), 2006 (PMID: 17066763)",
+        "kanit_notu": "A study of the history of informed consent in the Porton Down experiments by the historian who served as expert to the coroner in the Maddison inquest.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1832084/",
+        "url_etiketi": "PubMed Central"
+      },
+      {
+        "tur": "Institutional Document (Ministry of Defence)",
+        "referans": "UK Ministry of Defence, response to Freedom of Information request FOI2015/07090 (9 May 2016)",
+        "kanit_notu": "Documents the £3 million global settlement with 360 veterans and the written apology statement made to the House of Commons on 31 January 2008.",
+        "url": "https://assets.publishing.service.gov.uk/media/5a7f8744e5274a2e87db6646/20160509_Redacted_FOI2015-07090_FINAL.pdf",
+        "url_etiketi": "GOV.UK (FOI Response)"
+      },
+      {
+        "tur": "Primary Article",
+        "referans": "D. E. Cameron, 'Psychic driving', American Journal of Psychiatry, 112(7), 1956, 502–509 (DOI: 10.1176/ajp.112.7.502)",
+        "kanit_notu": "Primary publication in which its practitioner describes the method of repeatedly playing recorded verbal messages to patients.",
+        "url": "https://doi.org/10.1176/ajp.112.7.502",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Court Judgment",
+        "referans": "Huard v. Attorney General of Canada, 2007 FC 195 (Federal Court, 20 February 2007)",
+        "kanit_notu": "Summarizes the May 1986 Cooper report and the $100,000 ex gratia payment provided for by Order in Council P.C. 1992-2302 of 16 November 1992.",
+        "url": "https://decisions.fca-caf.ca/fc-cf/decisions/en/53579/1/document.do",
+        "url_etiketi": "Federal Court of Canada"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "J. Torbay, 'The work of Donald Ewen Cameron: from psychic driving to MK Ultra', History of Psychiatry, 34(3), 2023, 320–330 (PMID: 36964704; DOI: 10.1177/0957154X231163763)",
+        "kanit_notu": "Historical study arguing that Cameron's methods predated the CIA connection and that he was probably unaware of the source of the funding.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443815/",
+        "url_etiketi": "PubMed Central"
+      },
+      {
+        "tur": "Institutional Source (Legal Information)",
+        "referans": "Éducaloi, 'A Class Action for Victims of the MKULTRA Program' (2025) — summary of the authorization judgment in Tanny c. Royal Victoria Hospital, 2025 QCCS 3590",
+        "kanit_notu": "Explains that in July 2025 the Superior Court of Québec authorized a class action on behalf of patients, their immediate families and estates, and that authorization does not mean the court has found for the plaintiffs.",
+        "url": "https://educaloi.qc.ca/en/legal-news/a-class-action-for-victims-of-the-mkultra-program/",
+        "url_etiketi": "Éducaloi"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": "In experiments conducted by the state in the name of security and funded through military or intelligence channels, the framing of 'volunteering' or 'treatment' took the place of informed consent; the harm was recognized only decades later through inquests, settlements and litigation."
   },
   {
     "id": "porto-riko-enovid-denemeleri-1956",
@@ -2256,7 +2541,7 @@
       "Children with intellectual disabilities institutionalized at Willowbrook State School"
     ],
     "direnis_ve_karsi_bellek": "Dr. Henry K. Beecher's 1966 internal critique, published in the New England Journal of Medicine, alongside disability-rights advocates who exposed Willowbrook's inhumane conditions and secured strict protections for pediatric research.",
-    "bugunku_izi": "Modern rules restricting research involving children or individuals with limited decision-making capacity to direct benefit or minimal risk under independent ethics review.",
+    "bugunku_izi": "Modern rules restricting research involving children or individuals with limited decision-making capacity to direct benefit or minimal risk under independent ethics review. In Ireland, the Final Report of the Commission of Investigation into Mother and Baby Homes (12 January 2021) identified 13 vaccine trials on children in the period 1922–1998, seven of them in institutions within its remit between 1934 and 1973, involving products of the Wellcome Foundation and Glaxo Laboratories. The report found that the trials had not complied with the relevant regulations of the time; its finding that there was no evidence of injury to the children was criticized by survivors.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "Investigators argued at the time that hepatitis was already endemic inside the overcrowded facility; modern bioethics firmly rejected that rationale as incapable of justifying deliberate infection or conditional admission.",
     "kaynaklar": [
@@ -2287,6 +2572,20 @@
         "kanit_notu": "Chronicles parent litigation and institutional reform at Willowbrook State School.",
         "url": "https://doi.org/10.4324/9781315135441",
         "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Official Commission Report",
+        "referans": "Final Report of the Commission of Investigation into Mother and Baby Homes, Chapter 34: Vaccine trials (Government of Ireland, 12 January 2021)",
+        "kanit_notu": "Contains the vaccine trials carried out in the institutions, the companies involved and the assessment of regulatory compliance.",
+        "url": "https://www.gov.ie/en/campaigns/2f291-final-report-of-the-commission-of-investigation-into-mother-and-baby-homes",
+        "url_etiketi": "gov.ie"
+      },
+      {
+        "tur": "Press Record",
+        "referans": "RTÉ News, 'Survivors of mother-and-baby homes criticise Commission's vaccine trials findings' (17 January 2021)",
+        "kanit_notu": "Reports that all 13 trials involved Wellcome or Glaxo and that survivors objected to the 'no evidence of injury' finding.",
+        "url": "https://www.rte.ie/news/mother-and-baby-homes/2021/0117/1190207-mother-baby-home-vaccine",
+        "url_etiketi": "RTÉ"
       }
     ],
     "inclusion": {
@@ -2388,7 +2687,7 @@
     ],
     "arastirma_notu_adsizlik": "Some Minamata patients entered history by testifying under their own names; those denied official diagnosis often remained invisible in the records. The children in Needleman's study appear in publications only through the lead levels in their baby teeth.",
     "direnis_ve_karsi_bellek": "In Minamata, patients and their families forced the company and the state to accept responsibility through decades of lawsuits and protests; shortly before his death, Hosokawa testified from his hospital bed that the cat experiment had been concealed. Needleman's findings were repeatedly confirmed by independent research in later years and helped remove lead from gasoline.",
-    "bugunku_izi": "The Minamata Convention on Mercury, signed in 2013, carried the disaster's name into international law. It is now widely accepted that no blood lead level in children has been proven safe; the Flint water crisis (2014) showed that acting on this knowledge remains difficult. In Türkiye, the Dilovası case shows that the tension between physicians' findings and industrial interests is still current (see the Asbestos and Dilovası dossier).",
+    "bugunku_izi": "The Minamata Convention on Mercury, signed in 2013, carried the disaster's name into international law. It is now widely accepted that no blood lead level in children has been proven safe; the Flint water crisis (2014) showed that acting on this knowledge remains difficult. In Türkiye, the Dilovası case shows that the tension between physicians' findings and industrial interests is still current (see the Asbestos and Dilovası dossier). In Bhopal, India, on 3 December 1984 more than 40 tons of methyl isocyanate gas leaked from a pesticide plant, immediately killing at least 3,800 people. The Indian Council of Medical Research (ICMR) records that doctors had to treat victims without knowing the nature of the gas; its pathology and toxicology studies covering 1984–1992 were published as a technical report only in 2010.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "(1) Hosokawa's cat experiment and its concealment rest on company and court records and later historical studies. (2) The gap between officially recognized Minamata patients and people with symptoms is the subject of a debate over diagnostic criteria; the dossier gives no definitive number. (3) The misconduct charge against Needleman was rejected in 1993, and his results were confirmed by later independent studies. (4) The dossier treats the two events as instances of the same mechanism at different scales; their magnitudes are not compared.",
     "pairMechanism": "Physicians' and researchers' findings of industrial harm being concealed by corporate decision or targeted for discrediting through industry-linked allegations, with children and poor communities bearing most of the cost.",
@@ -2420,6 +2719,20 @@
         "kanit_notu": "Documents the scientific misconduct inquiry directed at Needleman's research and integrity review process.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/1331947/",
         "url_etiketi": "PubMed Record"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "E. Broughton, 'The Bhopal disaster and its aftermath: a review', Environmental Health, 4, 2005, 6 (PMID: 15882472; DOI: 10.1186/1476-069X-4-6)",
+        "kanit_notu": "Review of the scale of the leak, the immediate deaths and the long-term health consequences.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1142333/",
+        "url_etiketi": "PubMed Central"
+      },
+      {
+        "tur": "Institutional Report",
+        "referans": "Indian Council of Medical Research, Health Effects of the Toxic Gas Leak from Union Carbide Methyl Isocyanate Plant in Bhopal: Technical Report on Pathology and Toxicology (1984–1992) (October 2010)",
+        "kanit_notu": "Official technical report recording that doctors worked without knowing the nature of the gas, with autopsy and toxicology findings.",
+        "url": "https://www.icmr.gov.in/icmrobject/custom_data/1720337800_bhopal_gas_report.pdf",
+        "url_etiketi": "ICMR"
       }
     ],
     "inclusion": {
@@ -2835,7 +3148,7 @@
       "Transfusion recipients who died without learning they had received infected blood, or who remain undiagnosed"
     ],
     "direnis_ve_karsi_bellek": "Decades of campaigning by people with hemophilia and their families (e.g. Tainted Blood) and the public inquiry announced in 2017; testimony from former Treloar's pupils; the memorial unveiled at Treloar's on 26 September 2026.",
-    "bugunku_izi": "The Infected Blood Compensation Scheme and IBCA; the government response of 17 December 2024 and the full response to the Inquiry's 12 recommendations (CP 1318); the Inquiry's call to build its clinical lessons into every doctor's training.",
+    "bugunku_izi": "The Infected Blood Compensation Scheme and IBCA; the government response of 17 December 2024 and the full response to the Inquiry's 12 recommendations (CP 1318); the Inquiry's call to build its clinical lessons into every doctor's training. In France, the scandal of HIV-contaminated blood products became public in 1991; physicians including former heads of the National Blood Transfusion Centre were convicted in 1992–1993. In 1999, of three former ministers tried before the Court of Justice of the Republic, two were acquitted and one was found guilty but exempted from punishment.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "Numbers of infected people and deaths are estimates and continue to rise after the report; some people remain undiagnosed. Historical appraisals differ on the benefit–risk balance of hemophilia treatment at the time (e.g. Ludlam, 2026); the dossier relies on the Inquiry's findings and notes this debate. Clinicians who worked at Treloar's are not named (living persons and institutional language).",
     "kaynaklar": [
@@ -2880,6 +3193,20 @@
         "kanit_notu": "A differing historical view of clinical decisions at the time; cited in the uncertainty section.",
         "url": "https://doi.org/10.1111/hae.70307",
         "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "M. Steffen, 'The nation's blood: medicine, justice, and the state in France', in E. A. Feldman & R. Bayer (eds.), Blood Feuds: AIDS, Blood, and the Politics of Medical Disaster (Oxford University Press, 1999; ISBN 0-19-512929-6)",
+        "kanit_notu": "Examines the French blood system's response to HIV contamination and the 1992–1993 trials within an eight-country comparison.",
+        "url": "https://academic.oup.com/book/54213",
+        "url_etiketi": "Oxford Academic"
+      },
+      {
+        "tur": "Press Record",
+        "referans": "Le Temps, 'Le procès du sang contaminé s'achève sur un jugement de Salomon' (March 1999)",
+        "kanit_notu": "Reports the Court of Justice of the Republic's verdict acquitting two former ministers and convicting one without penalty.",
+        "url": "https://www.letemps.ch/monde/proces-sang-contamine-sacheve-un-jugement-salomon",
+        "url_etiketi": "Le Temps"
       }
     ],
     "inclusion": {
@@ -2898,7 +3225,7 @@
     "baslik": "Coerced Sterilization of Indigenous, Migrant and Roma Women: From the U.S. and Peru to Central Europe",
     "donem": "1973–2000",
     "yil_siralama": 1973,
-    "cografya": "United States (IHS & Los Angeles) and Peru (Andean Region)",
+    "cografya": "United States (IHS & Los Angeles) and Peru (Andean Region) · Comparison: Canada (Saskatoon), USA (Georgia) and India (Bilaspur)",
     "kapsam": "Global",
     "eksenler": [
       "Patriarchy and the Female Body",
@@ -2913,7 +3240,7 @@
       "Thousands of Native American and Andean Indigenous women sterilized without valid consent"
     ],
     "direnis_ve_karsi_bellek": "Madrigal v. Quilligan catalyzing bilingual consent forms and mandatory 72-hour waiting periods in California; Peru's Ombudsman (Defensoría del Pueblo) investigations and Inter-American Commission on Human Rights (IACHR) accountability proceedings.",
-    "bugunku_izi": "Prohibitions against obtaining irreversible sterilization consent during active labor and mandatory native-language informed consent safeguards. A similar practice occurred in Central Europe: between 1966 and 2012 thousands of women in Czechoslovakia and its successor states, most of them Roma, were sterilized without informed consent, often through forms signed during labor or after a cesarean section. In 2011 the European Court of Human Rights found a violation of the Convention in V.C. v. Slovakia; in 2021 the Czech Republic passed a law compensating survivors.",
+    "bugunku_izi": "Prohibitions against obtaining irreversible sterilization consent during active labor and mandatory native-language informed consent safeguards. A similar practice occurred in Central Europe: between 1966 and 2012 thousands of women in Czechoslovakia and its successor states, most of them Roma, were sterilized without informed consent, often through forms signed during labor or after a cesarean section. In 2011 the European Court of Human Rights found a violation of the Convention in V.C. v. Slovakia; in 2021 the Czech Republic passed a law compensating survivors. In Canada, a 2017 external review commissioned by the Saskatoon Health Region documented that Indigenous women had been pushed into tubal ligation during or immediately after childbirth, and 2021 and 2022 reports of the Senate Standing Committee on Human Rights found that forced and coerced sterilization continues to this day. In the United States, a 15 November 2022 report of the Senate Permanent Subcommittee on Investigations found that women held at the Irwin County immigration detention centre in Georgia appear to have undergone excessive, invasive and often unnecessary gynaecological procedures. In India, target-driven sterilization camps trace back to the coerced vasectomies of men during the 1975–1977 Emergency; on 8 November 2014, 13 women died after tubal ligation at a camp in Bilaspur, and in September 2016 the Supreme Court, in Devika Biswas v. Union of India, called for the camps to be shut down.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "Because the 1976 GAO audit examined only 4 of 12 IHS service areas, scholars note the national scale may have been wider; however, because GAO did not interview patients, the report does not by itself establish that all 3,406 procedures lacked valid consent. Peruvian figures combine health ministry registries and human-rights ombudsman audits.",
     "kaynaklar": [
@@ -2958,6 +3285,41 @@
         "kanit_notu": "Establishes an administrative compensation mechanism for survivors unlawfully sterilized in Czechoslovakia and the Czech Republic between 1966 and 2012.",
         "url": "https://www.zakonyprolidi.cz/cs/2021-297",
         "url_etiketi": "Official Statute Text"
+      },
+      {
+        "tur": "Medical Journal News Record",
+        "referans": "R. Collier, 'Reports of coerced sterilization of Indigenous women in Canada mirrors shameful past', CMAJ, 189(33), 2017, E1080 (PMID: 28827444)",
+        "kanit_notu": "Reports on the Saskatoon Health Region external review (Boyer and Bartlett, July 2017) and the region's response.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5566614/",
+        "url_etiketi": "PubMed Central"
+      },
+      {
+        "tur": "Legislation / Transcript (Senate Committee Report)",
+        "referans": "Standing Senate Committee on Human Rights, Forced and Coerced Sterilization of Persons in Canada (Senate of Canada, June 2021)",
+        "kanit_notu": "Parliamentary report on the history and persistence of forced and coerced sterilization of Indigenous women.",
+        "url": "https://sencanada.ca/content/sen/committee/432/RIDR/Reports/RIDR_ForcedSterilization_e.pdf",
+        "url_etiketi": "Senate of Canada"
+      },
+      {
+        "tur": "Legislation / Transcript (Senate Subcommittee Report)",
+        "referans": "U.S. Senate Permanent Subcommittee on Investigations, Medical Mistreatment of Women in ICE Detention, Staff Report (15 November 2022)",
+        "kanit_notu": "Contains the findings of the 18-month bipartisan investigation into gynaecological procedures on women held at the Irwin County detention centre.",
+        "url": "https://www.hsgac.senate.gov/imo/media/doc/2022-11-15%20PSI%20Staff%20Report%20-%20Medical%20Mistreatment%20of%20Women%20in%20ICE%20Detention.pdf",
+        "url_etiketi": "U.S. Senate (PSI)"
+      },
+      {
+        "tur": "Peer-Reviewed Journal Editorial",
+        "referans": "N. Sarojini, B. Subha Sri, V. Ambhore & D. Venkatachalam, 'Bilaspur sterilisation deaths: evidence of oppressive population control policy', Indian Journal of Medical Ethics, 2015 (DOI: 10.20529/IJME.2015.001)",
+        "kanit_notu": "Addresses the deaths at the Bilaspur camp of 8 November 2014 and the background reaching back to the coerced vasectomies of the Emergency.",
+        "url": "https://doi.org/10.20529/IJME.2015.001",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Court Judgment",
+        "referans": "Devika Biswas v. Union of India and Ors., Supreme Court of India, 14 September 2016 ((2016) 10 SCC 726)",
+        "kanit_notu": "Full text of the judgment in the public interest litigation on conditions in sterilization camps.",
+        "url": "https://clpr.org.in/wp-content/uploads/2024/12/55.-Devika_Biswas_vs_Union_of_India_UOI_and_Ors_140920SC20161609161039231COM280422.pdf",
+        "url_etiketi": "CLPR (Judgment Text)"
       }
     ],
     "inclusion": {
@@ -2988,7 +3350,7 @@
       "People with leprosy hidden from families and society inside Ottoman isolation lodges and closed hospital wards"
     ],
     "direnis_ve_karsi_bellek": "Prof. Dr. Türkan Saylan and colleagues shaking patients' hands to dismantle stigma, transforming the Ministry of Health Istanbul Leprosy Hospital (Bakırköy) (1981–2002) into a scientific rehabilitation center, and earning the 1986 International Gandhi Award.",
-    "bugunku_izi": "Combating disease-related stigma through community outreach, free multidrug therapy, and social inclusion rather than institutional quarantine.",
+    "bugunku_izi": "Combating disease-related stigma through community outreach, free multidrug therapy, and social inclusion rather than institutional quarantine. In Japan, leprosy prevention legislation in force from 1907 to 1996 confined patients to sanatoriums. On 11 May 2001 the Kumamoto District Court ruled the segregation policy unconstitutional; the government did not appeal and apologized to former patients. On 28 June 2019 the same court held the state responsible also for the discrimination suffered by patients' families, and that judgment too became final.",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
     "belirsizlik_ve_sinir": "While Ottoman leprosarium history and 1980s Turkish screening programs are documented in medical history and peer-reviewed *Leprosy Review* studies, direct online archival scans of the Ministry of Health Istanbul Leprosy Hospital (Bakırköy) or Association ledgers are not yet publicly digitized; therefore this dossier relies strictly on verified peer-reviewed clinical literature without fabricating external archive links.",
     "kaynaklar": [
@@ -3019,6 +3381,20 @@
         "kanit_notu": "Peer-reviewed clinical study by non-Saylan investigators documenting disability and clinical care patterns at Istanbul Leprosy Hospital.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/9121331/",
         "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Official Institutional Statement",
+        "referans": "Government of Japan, Government Statement on the 11 May 2001 ruling of the Kumamoto District Court (25 May 2001; provisional translation)",
+        "kanit_notu": "Records the government's decision not to appeal the ruling ordering compensation to Hansen's disease patients.",
+        "url": "https://japan.kantei.go.jp/koizumispeech/2001/0525seihuseimei_e.html",
+        "url_etiketi": "Kantei (Prime Minister's Office)"
+      },
+      {
+        "tur": "Institutional Source",
+        "referans": "National Hansen's Disease Museum (Japan), 'Issues Related to Hansen's Disease'",
+        "kanit_notu": "Describes the 2001 ruling and the 28 June 2019 ruling in favour of family members.",
+        "url": "https://www.nhdm.jp/en/about/issue/",
+        "url_etiketi": "NHDM"
       }
     ],
     "kanit_alt_notu": "Peer-Reviewed Studies (1988 Lepr Rev) · Institutional Hospital Registers Awaiting Digitization",
@@ -3058,7 +3434,7 @@
     ],
     "arastirma_notu_adsizlik": "Biko's name is known worldwide, while the medical records of many others who died in detention in the same period are incomplete or unreliable. The dossier refers to the responsible doctors by role rather than by name.",
     "direnis_ve_karsi_bellek": "Neurologist Frances Ames, anatomist Phillip Tobias and four colleagues waged an eight-year legal battle at the risk of their careers and safety. After apartheid, the Truth and Reconciliation Commission examined the health sector's role in human rights violations.",
-    "bugunku_izi": "The Biko case is an emblematic case in the 'dual loyalty' debate, which holds that a physician's duty to a detainee comes before any duty to the state. The Istanbul Protocol, the standard for documenting torture and ill-treatment, grew from the same principle (see the related dossier).",
+    "bugunku_izi": "The Biko case is an emblematic case in the 'dual loyalty' debate, which holds that a physician's duty to a detainee comes before any duty to the state. The Istanbul Protocol, the standard for documenting torture and ill-treatment, grew from the same principle (see the related dossier). The apartheid military's covert chemical and biological weapons programme, Project Coast (1981–1993), was examined by the Truth and Reconciliation Commission in a special investigation in 1998; that its project officer was a physician shows how medical expertise could be drawn into programmes of state violence. As of 2026, the professional regulator's disciplinary process concerning that physician has not been concluded.",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "belirsizlik_ve_sinir": "(1) The dates of detention and death, the doctors' findings and the 1985 court ruling are documented in official records and the medical ethics literature. (2) Sources differ on the exact extent of the disciplinary penalties; this dossier notes the findings without extending unverified sanction details. (3) The dossier refers to the doctors by role, not by name; its aim is to show the institutional mechanism, not to assign individual blame. (4) Sources list the six petitioning physicians with minor differences.",
     "kaynaklar": [
@@ -3087,6 +3463,27 @@
         "kanit_notu": "Contemporary international medical-ethics critique of the Council's initial refusal to hold disciplinary hearings.",
         "url": "https://doi.org/10.1136/bmj.281.6247.1068",
         "url_etiketi": "DOI Record"
+      },
+      {
+        "tur": "Official Commission Report",
+        "referans": "Truth and Reconciliation Commission of South Africa, Final Report, Volume 2, Chapter 6: 'Special Investigation: Chemical and Biological Warfare' (29 October 1998)",
+        "kanit_notu": "Contains the findings of the Project Coast investigation based on hearings held in June and July 1998.",
+        "url": "https://www.polity.org.za/polity/govdocs/commissions/1998/trc/2chap6c.htm",
+        "url_etiketi": "TRC Final Report"
+      },
+      {
+        "tur": "International Institutional Report",
+        "referans": "C. Gould & P. Folb, Project Coast: Apartheid's Chemical and Biological Warfare Programme (UNIDIR/2002/12; United Nations Institute for Disarmament Research, 2002)",
+        "kanit_notu": "Comprehensive report on the programme's structure, its links with military and police units, and the role of physicians.",
+        "url": "https://digitallibrary.un.org/record/481899",
+        "url_etiketi": "UN Digital Library"
+      },
+      {
+        "tur": "Press Record",
+        "referans": "IOL, 'Dr Wouter Basson's appeal against disciplinary hearing denied by Gauteng High Court' (28 July 2026)",
+        "kanit_notu": "Reports that the regulator's disciplinary process continues following a court ruling.",
+        "url": "https://iol.co.za/news/crime-and-courts/2026-07-28-dr-wouter-bassons-appeal-against-disciplinary-hearing-denied-by-gauteng-high-court/",
+        "url_etiketi": "IOL"
       }
     ],
     "inclusion": {
@@ -3720,6 +4117,76 @@
     "boardApproval": "2026-12-18 (Editor & Association Internal Review)"
   },
   {
+    "id": "hwang-ve-he-embriyo-arastirmasi-2004",
+    "baslik": "Vulnerable Donors and the Germline: Hwang Woo-suk's Egg Procurement (2002–2006) and He Jiankui's Genome Editing (2018–2019)",
+    "donem": "2002–2021",
+    "yil_siralama": 2004,
+    "cografya": "Seoul (South Korea) and Shenzhen (China)",
+    "kapsam": "Global",
+    "eksenler": [
+      "Contemporary Technology and Data Bias",
+      "Patriarchy and the Female Body"
+    ],
+    "ozet": "In 2004 and 2005 the team of South Korean researcher Hwang Woo-suk announced in Science that it had derived stem cells from cloned human embryos. Investigations in 2006 by Seoul National University and the Korean National Bioethics Committee found that the results had been fabricated. They also found that more than 2,000 eggs had been collected from at least 119 women; some donors had been paid or given discounts on IVF treatment, and two were researchers in Hwang's own lab. Science retracted both papers in January 2006, and in February 2014 the Supreme Court of Korea upheld Hwang's suspended prison sentence for embezzlement and violation of the bioethics law. In November 2018 Chinese researcher He Jiankui announced the birth of twin girls from embryos whose genomes had been edited with CRISPR. On 30 December 2019 a court in Shenzhen sentenced He to three years in prison and a fine of 3 million yuan for 'illegal medical practice'.",
+    "iktidar_faili_ve_mekanizma": "Junior female researchers became donors within a laboratory hierarchy; donors were recruited with payments and IVF discounts; and the risks of egg retrieval and the purpose of the research were not fully explained to donors (National Bioethics Committee, 2006). In He's case, researchers without medical licences ran a clinical procedure that used edited embryos for reproduction and ended in births.",
+    "silinen_isimler": [
+      "Women who provided eggs for Hwang's research, some of whom were hospitalized with severe ovarian hyperstimulation syndrome, among them members of his own team",
+      "Children born from genome-edited embryos, whose long-term health is unknown"
+    ],
+    "arastirma_notu_adsizlik": "The identities of the genome-edited children and their families are protected; the dossier uses no identifying information, pseudonyms included. Egg donors are likewise anonymous in the records.",
+    "direnis_ve_karsi_bellek": "The 2006 report of the Korean National Bioethics Committee recorded that donors had been paid, that donations by lab members had been obtained through coercion and that donors had not been fully informed of the risks; it documented that numerous women were hospitalized with severe ovarian hyperstimulation syndrome. After He's announcement the World Health Organization set up a multidisciplinary expert advisory committee in December 2018, which in 2021 published the first global recommendations on the governance of human genome editing.",
+    "bugunku_izi": "The WHO recommendations call for registering human genome editing research and for mechanisms to report illegal or unethical activities. The Hwang case placed payment, dependency and risk disclosure in egg donation for research on the agenda of international bioethics. The Oviedo Convention, to which Türkiye is a party, does not permit interventions aimed at introducing heritable modifications to the human genome (Art. 13; see the Ethics Timeline). Protecting donors and children yet to be born is a shared safeguard of scientific progress in new biotechnologies.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "(1) The finding that donations by lab members were coerced rests on the National Bioethics Committee report; Hwang initially denied the allegations. (2) Hwang was acquitted of fraud; his conviction is limited to embezzlement and violation of the bioethics law. (3) Information on the judgment against He is reported through legal literature based on official announcements; the long-term health of the genome-edited children is unknown. (4) Both men are living; the dossier relies only on final court decisions and official investigative findings.",
+    "kaynaklar": [
+      {
+        "tur": "Primary Record · Journal Retraction Notice",
+        "referans": "D. Kennedy, 'Editorial retraction', Science, 311(5759), 2006, 335 (PMID: 16410485; DOI: 10.1126/science.1124926)",
+        "kanit_notu": "The journal's formal notice retracting the Hwang group's 2004 and 2005 papers.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16410485/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Academic Encyclopedia Entry",
+        "referans": "A. S. Clay, 'Hwang Woo-suk's Use of Human Eggs for Research 2002–2005', Embryo Project Encyclopedia (12 August 2014; ISSN: 1940-5030)",
+        "kanit_notu": "Drawing on the 2006 Korean National Bioethics Committee report, sets out the collection of over 2,000 eggs from at least 119 women, donations by lab members, paid donors and hospitalizations.",
+        "url": "https://hdl.handle.net/10776/8145",
+        "url_etiketi": "Embryo Project Encyclopedia"
+      },
+      {
+        "tur": "Press Record (Nature News Blog)",
+        "referans": "D. Cyranoski & S. B. Park, 'South Korean Supreme Court confirms Hwang's sentence', Nature News Blog (February 2014)",
+        "kanit_notu": "Reports that the Supreme Court upheld the suspended prison sentence for embezzlement and violation of the bioethics law.",
+        "url": "https://blogs.nature.com/blog/south-korean-supreme-court-confirms-hwangs-sentence/",
+        "url_etiketi": "Nature"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "S. Liu, 'Legal reflections on the case of genome-edited babies', Global Health Research and Policy, 2020 (PMID: 32435694; DOI: 10.1186/s41256-020-00153-4)",
+        "kanit_notu": "Reports the 30 December 2019 conviction in Shenzhen for 'illegal medical practice', the sentences, and the finding that none of the defendants held a medical licence.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7222292/",
+        "url_etiketi": "PubMed Central"
+      },
+      {
+        "tur": "International Agency Document",
+        "referans": "WHO Expert Advisory Committee on Developing Global Standards for Governance and Oversight of Human Genome Editing, Human Genome Editing: Recommendations (World Health Organization, 12 July 2021; ISBN 978-92-4-003038-1)",
+        "kanit_notu": "Contains the recommendations of the expert committee established in December 2018 on registries, reporting of illegal and unethical activities, and international collaboration.",
+        "url": "https://www.who.int/publications/i/item/9789240030381",
+        "url_etiketi": "WHO"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": "Under pressures of hierarchy, payment and speed in new biotechnology research, the consent and oversight safeguards protecting donors and children yet to be born were overridden; the harm was recognized through retraction, conviction and global governance recommendations."
+  },
+  {
     "id": "silikozis-ve-kot-taslama-iscileri-2005",
     "baslik": "Uninsured Workers' Lungs and Physician Solidarity: Silicosis Among Denim Sandblasters",
     "donem": "2005–2011 (Global Context: 1930–Present)",
@@ -3783,6 +4250,83 @@
     "pairMechanism": null
   },
   {
+    "id": "organ-ticareti-ve-istanbul-bildirgesi-2008",
+    "baslik": "Organ Trafficking and Transplant Tourism: The Pristina Medicus Case and the Declaration of Istanbul (2008–2018)",
+    "donem": "2008–2018",
+    "yil_siralama": 2008,
+    "cografya": "Pristina (Kosovo) and Istanbul (Türkiye)",
+    "kapsam": "Global",
+    "eksenler": [
+      "Class Divide and Poverty",
+      "Public Health Governance and Transparency"
+    ],
+    "ozet": "From 30 April to 2 May 2008, The Transplantation Society and the International Society of Nephrology convened a summit in Istanbul. The summit adopted the Declaration of Istanbul, which defined organ trafficking, transplant commercialism and transplant tourism and called for their prohibition. The Declaration stressed that poor people who sell their organs are exploited, whether by richer people in their own countries or by transplant tourists from abroad. In November 2008 illegal kidney transplants came to light at the private Medicus clinic near Pristina. According to press reports, donors had been brought from poor areas of Türkiye and the former Soviet Union with promises of payment. On 29 April 2013 the Basic Court of Pristina convicted five people, including the urologist who owned the clinic, of trafficking in persons and organized crime. The judgment was overturned in 2016; at a retrial in 2018 the owner and the anaesthetist were convicted again.",
+    "iktidar_faili_ve_mekanizma": "Poor people were drawn into giving organs by promises of money; a cross-border network linked brokers, private clinics and recipients able to pay high fees; weak institutional oversight and the difficulty of cross-border investigation compounded the harm. According to the Declaration of Istanbul, easier internet communication and the willingness of patients in rich countries to travel abroad and buy organs turned organ trafficking and transplant tourism into global problems.",
+    "silinen_isimler": [
+      "Poor donors brought to Pristina with promises of money who gave their kidneys; according to press reports, many came from Türkiye and the former Soviet Union",
+      "Witnesses and donors who appear in the judgments only by their initials"
+    ],
+    "arastirma_notu_adsizlik": "The judgments refer to donors and witnesses by initials to protect them; the dossier likewise uses no identifying information.",
+    "direnis_ve_karsi_bellek": "The Declaration of Istanbul was endorsed by more than 135 national and international medical societies and governmental bodies, and the Declaration of Istanbul Custodian Group, created in 2010, worked to spread its principles. In a field where very few cases reach court relative to the estimated scale of the trade, the Medicus case became one of the rare organ trafficking cases prosecuted as human trafficking (Ambagtsheer, 2021).",
+    "bugunku_izi": "The Declaration was updated in 2018; the new edition calls for organ trafficking and trafficking in persons for organ removal to be prohibited and criminalized, and for countries to pursue self-sufficiency in organ donation and transplantation. The Oviedo Convention, to which Türkiye is a party, provides that the human body and its parts shall not, as such, give rise to financial gain (Art. 21; see the Ethics Timeline). Increasing organ donation and protecting donors from exploitation are two goals that must be pursued together for the shared future of transplant medicine.",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "belirsizlik_ve_sinir": "(1) The donors' countries of origin and the payments promised are reported from the judgment and press accounts; numbers of donors and transplants vary between sources. (2) The dossier names no individuals; it draws no conclusions about suspects who were not tried or remain at large and relies only on court judgments. (3) The dossier covers only the events of 2008; separate allegations concerning the period of the Kosovo war are outside its scope.",
+    "kaynaklar": [
+      {
+        "tur": "Court Judgment",
+        "referans": "Basic Court of Pristina, P 309/10 and P 340/10, Judgment (29 April 2013; redacted English text published by EULEX)",
+        "kanit_notu": "Contains the trafficking in persons and organized crime convictions concerning illegal kidney transplants carried out at the Medicus clinic during 2008.",
+        "url": "https://eulex-kosovo.eu/eul/repository/docs/2503-P309_2010_TJ_Eng_Redacted.pdf",
+        "url_etiketi": "EULEX (Judgment Text)"
+      },
+      {
+        "tur": "International Declaration",
+        "referans": "Steering Committee of the Istanbul Summit, 'Organ trafficking and transplant tourism and commercialism: the Declaration of Istanbul', The Lancet, 372(9632), 2008, 5–6",
+        "kanit_notu": "Presents the Istanbul summit's definitions of and principles on organ trafficking, transplant commercialism and transplant tourism.",
+        "url": "https://declarationofistanbul.org/images/Policy_Documents/Declaration%20of%20Istanbul_2008.pdf",
+        "url_etiketi": "Declaration of Istanbul (2008)"
+      },
+      {
+        "tur": "International Declaration",
+        "referans": "The Declaration of Istanbul on Organ Trafficking and Transplant Tourism (2018 Edition); Transplantation, 103(2), 2019, 218–219 (DOI: 10.1097/TP.0000000000002540)",
+        "kanit_notu": "Sets out the principle that organ trafficking and trafficking in persons for organ removal be prohibited and criminalized, and records endorsement by more than 135 bodies.",
+        "url": "https://www.declarationofistanbul.org/images/documents/doi_2018_English.pdf",
+        "url_etiketi": "Declaration of Istanbul (2018)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "F. Ambagtsheer, 'Understanding the challenges to investigating and prosecuting organ trafficking: a comparative analysis of two cases', Trends in Organized Crime, 2021 (DOI: 10.1007/s12117-021-09421-2)",
+        "kanit_notu": "Analyses how the Medicus case was prosecuted as human trafficking and how cross-border cooperation problems and institutional barriers hampered the investigation.",
+        "url": "https://doi.org/10.1007/s12117-021-09421-2",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "D. E. Martin, K. Van Assche, B. Domínguez-Gil, M. López-Fraga, R. García Gallont, E. Muller & A. M. Capron, 'Strengthening Global Efforts to Combat Organ Trafficking and Transplant Tourism: Implications of the 2018 Edition of the Declaration of Istanbul', Transplantation Direct, 5(3), 2019, e433 (DOI: 10.1097/TXD.0000000000000872)",
+        "kanit_notu": "Discussion article explaining the principles of the 2018 edition of the Declaration and their practical implications.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6411225/",
+        "url_etiketi": "PubMed Central"
+      },
+      {
+        "tur": "Press Record",
+        "referans": "Reuters / Euronews, 'Kosovo doctors' organ trafficking convictions confirmed' (24 May 2018)",
+        "kanit_notu": "Reports that, after the 2013 judgment was overturned in 2016, a retrial again convicted the urologist who owned the clinic and its anaesthetist.",
+        "url": "https://www.euronews.com/2018/05/24/kosovo-doctors-organ-trafficking-convictions-confirmed",
+        "url_etiketi": "Euronews"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": null
+  },
+  {
     "id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014",
     "baslik": "Unheard in the Delivery Room: Obstetric Disrespect and Maternal Mortality Disparities",
     "donem": "1847–Present (Turning Point: 2014–2019)",
@@ -3802,7 +4346,7 @@
       "Women subjected to routine obstetric interventions without clinical justification or consent, disrespect, or delayed postpartum diagnosis"
     ],
     "direnis_ve_karsi_bellek": "Semmelweis's empirical fight for hand hygiene; legal recognition of 'obstetric violence' across Latin America; Wanda Irving's Dr. Shalon's Maternal Action Project; and WHO's 2014 Respectful Maternity Care framework.",
-    "bugunku_izi": "Pairing lifesaving clinical obstetrics with respectful listening, explicit consent, the CDC 'Hear Her' warning-sign standard, and systemic reform to close preventable racial and class gaps in maternal survival.",
+    "bugunku_izi": "Pairing lifesaving clinical obstetrics with respectful listening, explicit consent, the CDC 'Hear Her' warning-sign standard, and systemic reform to close preventable racial and class gaps in maternal survival. In Ireland, symphysiotomy, a childbirth operation that severs one of the main pelvic joints, was performed on about 1,500 girls and women between 1944 and 1987 without their free and informed consent, according to a 2014 finding of the UN Human Rights Committee, which called for a prompt, independent and thorough investigation.",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
     "belirsizlik_ve_sinir": "Modern hospital obstetrics dramatically reduced maternal mortality worldwide; Semmelweis's Vienna data (1840–1846 clinic period average) and the 2019 CDC study demonstrate that technical emergency capacity succeeds only when paired with attentive listening, consent, and equitable care. No direct causal link is implied between the 1847 Vienna ward data and 2014–2019 maternal mortality disparities; rather, they illustrate a historical parallel in how institutional authority can dismiss clinical evidence and women's symptom reports.",
     "kaynaklar": [
@@ -3833,6 +4377,13 @@
         "kanit_notu": "Analyzes the 1840–1846 maternal mortality rates across Vienna General Hospital's First and Second Clinics (98.4 vs. 36.2 per 1,000 births) and the statistical impact of Semmelweis's 1847 handwashing intervention.",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776/",
         "url_etiketi": "PubMed Central (PMC3807776)"
+      },
+      {
+        "tur": "International Agency Document",
+        "referans": "UN Human Rights Committee, Concluding observations on the fourth periodic report of Ireland, CCPR/C/IRL/CO/4 (19 August 2014), paragraph on symphysiotomy",
+        "kanit_notu": "Records that symphysiotomy was performed on about 1,500 girls and women in 1944–1987 without consent and calls for an investigation.",
+        "url": "https://digitallibrary.un.org/record/779408",
+        "url_etiketi": "UN Digital Library"
       }
     ],
     "inclusion": {
@@ -3914,6 +4465,74 @@
       "k5": true
     },
     "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
+  },
+  {
+    "id": "li-wenliang-salgin-ve-bildirim-yukumlulugu-2020",
+    "baslik": "A Silenced Warning in an Epidemic: Li Wenliang, Early Notification and the International Health Regulations (2019–2025)",
+    "donem": "2019–2025",
+    "yil_siralama": 2020,
+    "cografya": "Wuhan, Hubei (China) and Geneva (WHO)",
+    "kapsam": "Global",
+    "eksenler": [
+      "Public Health Governance and Transparency"
+    ],
+    "ozet": "On 30 December 2019 Li Wenliang, an ophthalmologist at Wuhan Central Hospital, shared a warning in a messaging group of fellow doctors about cases of a SARS-like illness; the warning helped his colleagues take precautions. Days later he was summoned by police and signed a reprimand issued to him for 'spreading false information on the internet'. Li returned to work, contracted the disease from a patient and died on 7 February 2020 at the age of 33. The National Supervisory Commission released its investigation report on 19 March 2020. It found the reprimand inappropriate and not in line with law enforcement procedures, and urged that it be revoked and those responsible held accountable. Wuhan police revoked the reprimand and apologized to his family.",
+    "iktidar_faili_ve_mekanizma": "In the first days of the outbreak, clinical warnings shared among doctors were treated as a matter of public order and 'false information'; police intervention took precedence over the assessment of health information through scientific and institutional channels; and administrative control over the flow of information was in tension with public health's need for early warning.",
+    "silinen_isimler": [
+      "The 1,716 health workers whom Chinese authorities reported infected as of 14 February 2020, and the frontline health workers who died in the first months of the outbreak"
+    ],
+    "arastirma_notu_adsizlik": "Li's name became widely known through the public mourning that followed his death; most health workers who fell ill in the first weeks of the outbreak appear only in official counts.",
+    "direnis_ve_karsi_bellek": "Li's death prompted widespread mourning in China and criticism of local authorities' initial response; on 4 March 2020 the National Health Commission and other bodies honoured him among health workers commended for fighting the epidemic. International medical journals remembered him as a face of early notification and of frontline health workers.",
+    "bugunku_izi": "Following the experience of COVID-19, the World Health Assembly adopted amendments to the International Health Regulations (2005) in June 2024, which entered into force on 19 September 2025. Early detection of epidemics depends on open and rapid notification and on health workers' warnings being assessed rather than punished; this principle underpins shared security against epidemics that know no borders.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "(1) The content of the warning message and the details of the police interview are reported through the official release of the investigation report and contemporary publications. (2) The effect of delays in assessing early warnings on the course of the epidemic cannot be measured; the dossier makes no causal claim. (3) The dossier does not name individual police officers and does not enter debates about the origins of the virus.",
+    "kaynaklar": [
+      {
+        "tur": "Official Commission Report (via Xinhua)",
+        "referans": "Xinhua, 'China releases investigation report on issues concerning Dr. Li Wenliang' (19 March 2020) — official release of the National Supervisory Commission's investigation report",
+        "kanit_notu": "Reports that the reprimand was inappropriate and did not follow law enforcement procedures, that its revocation was urged, and that Li was honoured on 4 March 2020.",
+        "url": "https://www.xinhuanet.com/english/2020-03/19/c_138896212.htm",
+        "url_etiketi": "Xinhua"
+      },
+      {
+        "tur": "Obituary",
+        "referans": "A. Green, 'Li Wenliang', The Lancet, 395(10225), 2020, 682 (DOI: 10.1016/S0140-6736(20)30382-2)",
+        "kanit_notu": "Obituary recounting Li's warning of 30 December 2019, his summons by police, his infection and the reaction to his death.",
+        "url": "https://doi.org/10.1016/S0140-6736(20)30382-2",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Peer-Reviewed Journal Editorial",
+        "referans": "E. Petersen, D. Hui, D. H. Hamer et al., 'Li Wenliang, a face to the frontline healthcare worker. The first doctor to notify the emergence of the SARS-CoV-2 (COVID-19) outbreak', International Journal of Infectious Diseases, 93, 2020, 205–207 (PMID: 32142979; DOI: 10.1016/j.ijid.2020.02.052)",
+        "kanit_notu": "Discusses the importance of openness, transparency and rapid reporting in outbreak response and the risks faced by health workers.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7129692/",
+        "url_etiketi": "PubMed Central"
+      },
+      {
+        "tur": "International Agency Document",
+        "referans": "World Health Organization, 'Amended International Health Regulations enter into force' (news release, 19 September 2025)",
+        "kanit_notu": "Announces that the amendments to the International Health Regulations adopted in 2024 entered into force on 19 September 2025.",
+        "url": "https://www.who.int/news/item/19-09-2025-amended-international-health-regulations-enter-into-force",
+        "url_etiketi": "WHO"
+      },
+      {
+        "tur": "Press Record",
+        "referans": "Radio Free Asia, 'China Exonerates Late Whistleblowing Doctor Li Wenliang' (20 March 2020)",
+        "kanit_notu": "Reports that Wuhan police revoked the reprimand and apologized to Li's family.",
+        "url": "https://www.rfa.org/english/news/china/wuhan-doctor-03202020122023.html",
+        "url_etiketi": "Radio Free Asia"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
     "boardApproval": null,
     "pairMechanism": null
   },

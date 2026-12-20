@@ -7,11 +7,11 @@
       "sira": 1,
       "bolum_etiketi": "PART I · INTRODUCTION & FRAMEWORK",
       "baslik": "Memory of Medicine: Digital Archive on Bodies, Power, and Equitable Healthcare",
-      "alt_baslik": "64 documented case dossiers, 14 material objects, 44 shadow archive records (24 named figures + 20 silence frames), and 35 ethics milestones spanning Antiquity to 21st-century algorithms.",
+      "alt_baslik": "70 documented case dossiers, 14 material objects, 44 shadow archive records (24 named figures + 20 silence frames), and 41 ethics milestones spanning Antiquity to 21st-century algorithms.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "64 Case Dossiers (Antiquity–Present)",
-        "35 Ethics Milestones (1900–2026)",
+        "70 Case Dossiers (Antiquity–Present)",
+        "41 Ethics Milestones (1900–2026)",
         "Bilingual TR & EN Open Archive"
       ],
       "maddeler": [
@@ -60,7 +60,7 @@
         },
         {
           "baslik": "Six Integrated Galleries",
-          "aciklama": "Ledger of Objects (14), Shadow Archive (24+20), Atlas of Time & Space (64), Resistance & Ethics (35), Equitable Medicine Guide, and Methodology share one verifiable timeline."
+          "aciklama": "Ledger of Objects (14), Shadow Archive (24+20), Atlas of Time & Space (70), Resistance & Ethics (41), Equitable Medicine Guide, and Methodology share one verifiable timeline."
         }
       ],
       "alt_not": "Each case dossier pairs historical context and those directly harmed with the legal and bioethical protections their struggle produced.",
@@ -518,7 +518,7 @@
       "alt_baslik": "No bioethical safeguard materialized spontaneously; every protection was secured by dissenting clinicians, survivor testimonies, and organized patient movements.",
       "tema": "acik",
       "vurgulu_metrikler": [
-        "35 Milestones (1900–2026)",
+        "41 Milestones (1900–2026)",
         "Clinician & Patient Dissent",
         "Legal & Institutional Gains"
       ],
@@ -549,7 +549,7 @@
     {
       "sira": 16,
       "bolum_etiketi": "PART III · CONCLUSION & EQUITABLE MEDICINE AGENDA",
-      "baslik": "Synthesis: 4 Core Lessons Across 64 Dossiers",
+      "baslik": "Synthesis: 4 Core Lessons Across 70 Dossiers",
       "alt_baslik": "Across centuries and continents, four structural patterns consistently separate coercive clinical power from trustworthy, equitable medicine.",
       "tema": "acik",
       "vurgulu_metrikler": [
@@ -672,7 +672,7 @@
         },
         {
           "baslik": "Explore the Full Digital Exhibition",
-          "aciklama": "Browse all 64 dossiers, the Atlas of Time & Space, the Shadow Archive, and the Equitable Medicine guide at hafiza.saglikhakki.net."
+          "aciklama": "Browse all 70 dossiers, the Atlas of Time & Space, the Shadow Archive, and the Equitable Medicine guide at hafiza.saglikhakki.net."
         }
       ],
       "alt_not": "Health Right Association · Truth Justice Memory Center – Memory and Youth Program · bilgi@saglikhakki.net · hafiza.saglikhakki.net",
@@ -689,7 +689,7 @@
       "alt_baslik": "With gratitude to witnesses reclaimed from archival silence, clinicians who defended research ethics from within, scholars, and patient-rights advocates.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "64 Dossiers · 285 Dossier Sources + 35 Milestones (320 Entries)",
+        "70 Dossiers · 344 Dossier Sources + 41 Milestones (385 Entries)",
         "CC BY-NC-SA 4.0 Open License",
         "Bilingual TR & EN Exhibition"
       ],
@@ -704,7 +704,7 @@
         },
         {
           "baslik": "Permanent Open Archive",
-          "aciklama": "Explore all 64 dossiers, one-click APA/BibTeX citations, 16 primary document records (15 zoomable facsimiles including 4 BOA records), the multi-pin map, and open-archive portals at hafiza.saglikhakki.net."
+          "aciklama": "Explore all 70 dossiers, one-click APA/BibTeX citations, 16 primary document records (15 zoomable facsimiles including 4 BOA records), the multi-pin map, and open-archive portals at hafiza.saglikhakki.net."
         }
       ],
       "alt_not": "Health Right Association · Truth Justice Memory Center – Memory and Youth Program · bilgi@saglikhakki.net · hafiza.saglikhakki.net · DOI: 10.5281/zenodo.25111010",

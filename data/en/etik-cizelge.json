@@ -253,6 +253,24 @@
     "url_etiketi": "U.S. Public Law 97-414 (PDF)"
   },
   {
+    "id": "wma-malta-bildirgesi-1991",
+    "yil": 1991,
+    "donem_etiketi": "1991 (Revizyon: 2006, 2017)",
+    "belge_adi": "WMA Declaration of Malta on Hunger Strikers",
+    "kurum_veya_kaynak": "World Medical Association (WMA)",
+    "kategori": "International Ethics Code",
+    "tetikleyen_tarihsel_baglam": "Physicians attending hunger strikers in prisons and detention caught between patient autonomy, the duty to preserve life and loyalty to the institutions employing them.",
+    "temel_kazanim": "Adopted in Malta in November 1991, the declaration states that forced feeding contrary to an informed and voluntary refusal is unjustifiable, that the physician's primary loyalty is to the patient, and that a hunger striker's earlier competent refusal should continue to be respected after loss of competence; it was revised in 2006 and 2017.",
+    "sinirlilik_ve_guncel_gerilim": "The declaration is not legally binding; protecting physicians caught between national rules and professional ethics depends largely on the support of professional bodies.",
+    "bagli_vaka_idler": [
+      "steve-biko-ve-biko-doktorlari-1977",
+      "istanbul-protokolu-1999"
+    ],
+    "referans": "World Medical Association, WMA Declaration of Malta on Hunger Strikers (43rd World Medical Assembly, St. Julian's, Malta, November 1991; revised by the 57th General Assembly, Pilanesberg, 2006, and the 68th General Assembly, Chicago, 2017)",
+    "url": "https://www.wma.net/policies-post/wma-declaration-of-malta-on-hunger-strikers/",
+    "url_etiketi": "WMA"
+  },
+  {
     "id": "nih-revitalization-act-1993",
     "yil": 1993,
     "donem_etiketi": "1993",
@@ -321,6 +339,24 @@
     "referans": "World Psychiatric Association (WPA), Madrid Declaration on Ethical Standards for Psychiatric Practice (1996)",
     "url": "https://www.globalhealthrights.org/instrument/madrid-declaration-on-ethical-standards-for-psychiatric-practice/",
     "url_etiketi": "WPA / Global Health Rights"
+  },
+  {
+    "id": "oviedo-sozlesmesi-1997",
+    "yil": 1997,
+    "donem_etiketi": "1997 (Türkiye: 2004)",
+    "belge_adi": "Convention on Human Rights and Biomedicine (Oviedo Convention)",
+    "kurum_veya_kaynak": "Council of Europe (ETS No. 164) · Türkiye: Law No. 5013",
+    "kategori": "International Convention / Legislation",
+    "tetikleyen_tarihsel_baglam": "Rapid developments in biology and medicine creating new risks to human dignity and rights; the Council of Europe Parliamentary Assembly's 1991 recommendation that a bioethics convention be drafted.",
+    "temel_kazanim": "Opened for signature in Oviedo on 4 April 1997 and in force since 1 December 1999, the Convention is the only legally binding international instrument in the biomedical field: it establishes informed consent (Art. 5), prohibits interventions aimed at heritable modification of the genome (Art. 13) and provides that the human body and its parts shall not give rise to financial gain (Art. 21). Türkiye signed on 4 April 1997; the Grand National Assembly approved ratification by Law No. 5013 of 3 December 2003 (Official Gazette, 9 December 2003), and the Convention entered into force for Türkiye on 1 November 2004.",
+    "sinirlilik_ve_guncel_gerilim": "Some Council of Europe members, such as the United Kingdom, have not signed the Convention; the extent to which it is applied in national courts and clinical practice varies from country to country.",
+    "bagli_vaka_idler": [
+      "hwang-ve-he-embriyo-arastirmasi-2004",
+      "organ-ticareti-ve-istanbul-bildirgesi-2008"
+    ],
+    "referans": "Council of Europe, Convention for the Protection of Human Rights and Dignity of the Human Being with regard to the Application of Biology and Medicine: Convention on Human Rights and Biomedicine (ETS No. 164, Oviedo, 4 April 1997); Türkiye: Law No. 5013 (Resmî Gazete, 9.12.2003, No. 25311)",
+    "url": "https://rm.coe.int/168007cf98",
+    "url_etiketi": "Council of Europe (ETS 164)"
   },
   {
     "id": "turkiye-hasta-haklari-yonetmeligi-1998",
@@ -426,6 +462,23 @@
     "referans": "Human Tissue Act 2004, 2004 Chapter 30 (Royal Assent: 15 November 2004; fully in force 1 September 2006)",
     "url": "https://www.legislation.gov.uk/ukpga/2004/30/contents",
     "url_etiketi": "UK Legislation (2004 c. 30)"
+  },
+  {
+    "id": "istanbul-bildirgesi-2008",
+    "yil": 2008,
+    "donem_etiketi": "2008 (Güncelleme: 2018)",
+    "belge_adi": "Declaration of Istanbul on Organ Trafficking and Transplant Tourism",
+    "kurum_veya_kaynak": "The Transplantation Society (TTS) and International Society of Nephrology (ISN)",
+    "kategori": "International Declaration / Ethics Standard",
+    "tetikleyen_tarihsel_baglam": "The global growth of organ trafficking and transplant tourism as patients from wealthy countries travelled abroad to buy organs from poor donors.",
+    "temel_kazanim": "Adopted at a summit in Istanbul from 30 April to 2 May 2008, the declaration defined organ trafficking, transplant commercialism and transplant tourism and called for their prohibition; it was endorsed by more than 135 national and international bodies and updated in 2018.",
+    "sinirlilik_ve_guncel_gerilim": "The declaration is a professional standard; its implementation depends on national criminal law and cross-border cooperation. The number of organ trafficking cases brought to court lags far behind the estimated scale of the crime.",
+    "bagli_vaka_idler": [
+      "organ-ticareti-ve-istanbul-bildirgesi-2008"
+    ],
+    "referans": "Steering Committee of the Istanbul Summit, 'Organ trafficking and transplant tourism and commercialism: the Declaration of Istanbul', The Lancet, 372(9632), 2008, 5–6; 2018 Edition: Transplantation, 103(2), 2019, 218–219",
+    "url": "https://declarationofistanbul.org/images/Policy_Documents/Declaration%20of%20Istanbul_2008.pdf",
+    "url_etiketi": "Declaration of Istanbul (2008)"
   },
   {
     "id": "turkiye-kot-kumlama-yasagi-2009",
@@ -550,6 +603,24 @@
     "url_etiketi": "Malta Legislation (Cap. 540)"
   },
   {
+    "id": "viyana-protokolu-2017",
+    "yil": 2017,
+    "donem_etiketi": "2017",
+    "belge_adi": "Vienna Protocol (Remains and Images of Victims of Nazi Terror)",
+    "kurum_veya_kaynak": "Rabbi Joseph A. Polak, with input from Michael Grodin · Special Symposium at Yad Vashem",
+    "kategori": "Research Ethics Guidance",
+    "tetikleyen_tarihsel_baglam": "Discoveries in 2014–2017 of further remains of Nazi-era victims in biomedical collections, and questions about using images produced from victims' bodies, such as those in the Pernkopf atlas.",
+    "temel_kazanim": "Published in the 22 November 2017 report of a symposium held at Yad Vashem on 14 May 2017, the protocol sets out steps to follow when possibly Jewish remains are found and proposes an ethical framework of conditions to be met before images obtained from victims' bodies are used.",
+    "sinirlilik_ve_guncel_gerilim": "As a responsum grounded in religious law it is not directly binding; it guides institutions and researchers with a claim to universal application.",
+    "bagli_vaka_idler": [
+      "pernkopf-atlasi-ve-viyana-protokolu-1938",
+      "ravensbruck-ve-birim-731"
+    ],
+    "referans": "J. A. Polak, 'Vienna Protocol for when Jewish or Possibly-Jewish Human Remains are Discovered', in W. Seidelman, L. Elbaum & S. Hildebrandt (eds.), How to Deal with Holocaust Era Human Remains: Recommendations arising from a special symposium (Yad Vashem, 14 May 2017; report dated 22 November 2017)",
+    "url": "https://www.bu.edu/jewishstudies/files/2018/08/HOW-TO-DEAL-WITH-HOLOCAUST-ERA-REMAINS.FINAL_.pdf",
+    "url_etiketi": "Boston University (Symposium Report)"
+  },
+  {
     "id": "trust-kodu-2018",
     "yil": 2018,
     "donem_etiketi": "2018",
@@ -586,6 +657,23 @@
     "url_etiketi": "PubMed (JASN 2021)"
   },
   {
+    "id": "dso-insan-genom-duzenleme-onerileri-2021",
+    "yil": 2021,
+    "donem_etiketi": "2021",
+    "belge_adi": "WHO Human Genome Editing: Governance Framework and Recommendations",
+    "kurum_veya_kaynak": "World Health Organization Expert Advisory Committee",
+    "kategori": "International Agency Guidance",
+    "tetikleyen_tarihsel_baglam": "WHO's establishment of a multidisciplinary expert advisory committee in December 2018, after the announcement that children had been born from genome-edited embryos.",
+    "temel_kazanim": "Two companion reports published on 12 July 2021 provided the first global recommendations on somatic, germline and heritable genome editing, calling for registration of genome editing research, mechanisms to report illegal and unethical activities, and international collaboration.",
+    "sinirlilik_ve_guncel_gerilim": "The recommendations are not binding; implementation depends on national regulatory capacity, and global debate on heritable genome editing continues.",
+    "bagli_vaka_idler": [
+      "hwang-ve-he-embriyo-arastirmasi-2004"
+    ],
+    "referans": "WHO Expert Advisory Committee on Developing Global Standards for Governance and Oversight of Human Genome Editing, Human Genome Editing: Recommendations (World Health Organization, 2021; ISBN 978-92-4-003038-1)",
+    "url": "https://www.who.int/publications/i/item/9789240030381",
+    "url_etiketi": "WHO"
+  },
+  {
     "id": "ats-spirometri-irk-reformu-2023",
     "yil": 2023,
     "donem_etiketi": "2023",
@@ -602,6 +690,24 @@
     "referans": "N. R. Bhakta et al. (ATS Official Statement), 'Race and Ethnicity in Pulmonary Function Test Interpretation: An Official American Thoracic Society Statement', AJRCCM, 207(8), 2023, 978–995 (PMID: 36973004)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36973004/",
     "url_etiketi": "PubMed (ATS 2023)"
+  },
+  {
+    "id": "uluslararasi-saglik-tuzugu-degisiklikleri-2024",
+    "yil": 2024,
+    "donem_etiketi": "2024–2025",
+    "belge_adi": "2024 Amendments to the International Health Regulations (2005)",
+    "kurum_veya_kaynak": "World Health Assembly (WHA77.17) / World Health Organization",
+    "kategori": "International Legislation (WHO)",
+    "tetikleyen_tarihsel_baglam": "Failures in early notification, information sharing and access to medical countermeasures during the COVID-19 pandemic.",
+    "temel_kazanim": "Adopted by consensus at the World Health Assembly on 1 June 2024 and in force since 19 September 2025, the amendments added provisions on equity and solidarity, access to medical countermeasures and national core capacities, becoming automatically binding on States Parties that did not reject them or enter reservations.",
+    "sinirlilik_ve_guncel_gerilim": "The amendments do not give WHO new powers; their universality and effectiveness remain a work in progress that depends on states meeting their notification and transparency obligations.",
+    "bagli_vaka_idler": [
+      "li-wenliang-salgin-ve-bildirim-yukumlulugu-2020",
+      "osmanli-karantina-ve-tahaffuzhaneler-1838"
+    ],
+    "referans": "World Health Organization, 'Amended International Health Regulations enter into force' (news release, 19 September 2025); International Health Regulations (2005) as amended 2014, 2022 and 2024 (WHA77.17)",
+    "url": "https://www.who.int/news/item/19-09-2025-amended-international-health-regulations-enter-into-force",
+    "url_etiketi": "WHO"
   },
   {
     "id": "elektronik-bilgilendirilmis-riza-yonetmeligi-2026",

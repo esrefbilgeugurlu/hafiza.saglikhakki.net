@@ -253,6 +253,24 @@
     "url_etiketi": "ABD Public Law 97-414 (PDF)"
   },
   {
+    "id": "wma-malta-bildirgesi-1991",
+    "yil": 1991,
+    "donem_etiketi": "1991 (Revizyon: 2006, 2017)",
+    "belge_adi": "DTB Açlık Grevcileri Hakkında Malta Bildirgesi",
+    "kurum_veya_kaynak": "Dünya Tabipler Birliği (DTB / WMA)",
+    "kategori": "Uluslararası Etik Kod",
+    "tetikleyen_tarihsel_baglam": "Cezaevlerinde ve gözaltında açlık grevine giden kişilerle ilgilenen hekimlerin, hastanın özerkliği, hayatı koruma yükümlülüğü ve bağlı oldukları kurumlara karşı sadakat arasında kalması.",
+    "temel_kazanim": "Kasım 1991'de Malta'da kabul edilen bildirge, bilgilendirilmiş ve gönüllü bir reddin aksine zorla besleme uygulanmasının savunulamaz olduğunu, hekimin önceliğinin hasta olduğunu ve yetkinliğini yitiren açlık grevcisinin önceki yetkin ret kararının dikkate alınmaya devam etmesi gerektiğini belirtir; 2006 ve 2017'de güncellendi.",
+    "sinirlilik_ve_guncel_gerilim": "Bildirge hukuken bağlayıcı değildir; ulusal düzenlemeler ile meslek etiği arasında kalan hekimlerin korunması büyük ölçüde meslek örgütlerinin desteğine bağlıdır.",
+    "bagli_vaka_idler": [
+      "steve-biko-ve-biko-doktorlari-1977",
+      "istanbul-protokolu-1999"
+    ],
+    "referans": "World Medical Association, WMA Declaration of Malta on Hunger Strikers (43rd World Medical Assembly, St. Julian's, Malta, November 1991; revised by the 57th General Assembly, Pilanesberg, 2006, and the 68th General Assembly, Chicago, 2017)",
+    "url": "https://www.wma.net/policies-post/wma-declaration-of-malta-on-hunger-strikers/",
+    "url_etiketi": "DTB (WMA)"
+  },
+  {
     "id": "nih-revitalization-act-1993",
     "yil": 1993,
     "donem_etiketi": "1993",
@@ -321,6 +339,24 @@
     "referans": "World Psychiatric Association (WPA), Madrid Declaration on Ethical Standards for Psychiatric Practice (1996)",
     "url": "https://www.globalhealthrights.org/instrument/madrid-declaration-on-ethical-standards-for-psychiatric-practice/",
     "url_etiketi": "WPA / Global Health Rights"
+  },
+  {
+    "id": "oviedo-sozlesmesi-1997",
+    "yil": 1997,
+    "donem_etiketi": "1997 (Türkiye: 2004)",
+    "belge_adi": "İnsan Hakları ve Biyotıp Sözleşmesi (Oviedo Sözleşmesi)",
+    "kurum_veya_kaynak": "Avrupa Konseyi (ETS No. 164) · Türkiye: 5013 sayılı Kanun",
+    "kategori": "Uluslararası Sözleşme / Mevzuat",
+    "tetikleyen_tarihsel_baglam": "Biyoloji ve tıptaki hızlı gelişmelerin insan onuru ve haklarına yönelik yeni riskler doğurması; Avrupa Konseyi Parlamenter Meclisi'nin 1991'de bir biyoetik sözleşmesi hazırlanmasını önermesi.",
+    "temel_kazanim": "4 Nisan 1997'de Oviedo'da imzaya açılan ve 1 Aralık 1999'da yürürlüğe giren Sözleşme, biyotıp alanında hukuken bağlayıcı tek uluslararası belgedir: aydınlatılmış onamı (md. 5), kalıtsal genom değişikliği amaçlayan müdahalelerin yasaklanmasını (md. 13) ve insan bedeninin ve parçalarının maddi kazanç kaynağı yapılamayacağını (md. 21) hükme bağlar. Türkiye Sözleşmeyi 4 Nisan 1997'de imzaladı; TBMM 3 Aralık 2003 tarihli 5013 sayılı Kanunla onayı uygun buldu (RG 9 Aralık 2003) ve Sözleşme Türkiye için 1 Kasım 2004'te yürürlüğe girdi.",
+    "sinirlilik_ve_guncel_gerilim": "Birleşik Krallık gibi bazı Avrupa Konseyi üyeleri Sözleşmeyi imzalamamıştır; Sözleşmenin ulusal mahkemelerde ve klinik pratikte ne ölçüde uygulandığı ülkeden ülkeye değişir.",
+    "bagli_vaka_idler": [
+      "hwang-ve-he-embriyo-arastirmasi-2004",
+      "organ-ticareti-ve-istanbul-bildirgesi-2008"
+    ],
+    "referans": "Council of Europe, Convention for the Protection of Human Rights and Dignity of the Human Being with regard to the Application of Biology and Medicine: Convention on Human Rights and Biomedicine (ETS No. 164, Oviedo, 4 April 1997); Türkiye: Law No. 5013 (Resmî Gazete, 9.12.2003, No. 25311)",
+    "url": "https://rm.coe.int/168007cf98",
+    "url_etiketi": "Avrupa Konseyi (ETS 164)"
   },
   {
     "id": "turkiye-hasta-haklari-yonetmeligi-1998",
@@ -426,6 +462,23 @@
     "referans": "Human Tissue Act 2004, 2004 Chapter 30 (Royal Assent: 15 November 2004; fully in force 1 September 2006)",
     "url": "https://www.legislation.gov.uk/ukpga/2004/30/contents",
     "url_etiketi": "UK Legislation (2004 c. 30)"
+  },
+  {
+    "id": "istanbul-bildirgesi-2008",
+    "yil": 2008,
+    "donem_etiketi": "2008 (Güncelleme: 2018)",
+    "belge_adi": "Organ Ticareti ve Nakil Turizmine Karşı İstanbul Bildirgesi",
+    "kurum_veya_kaynak": "Uluslararası Nakil Derneği (TTS) ve Uluslararası Nefroloji Derneği (ISN)",
+    "kategori": "Uluslararası Bildirge / Etik Standart",
+    "tetikleyen_tarihsel_baglam": "Varlıklı ülkelerdeki hastaların yoksul vericilerden organ satın almak için yurt dışına gitmesiyle büyüyen küresel organ ticareti ve nakil turizmi.",
+    "temel_kazanim": "30 Nisan–2 Mayıs 2008'de İstanbul'da toplanan zirvede kabul edilen bildirge organ ticaretini, nakil ticarileşmesini ve nakil turizmini tanımladı ve yasaklanmasını önerdi; 135'i aşkın ulusal ve uluslararası kuruluş tarafından desteklendi ve 2018'de güncellendi.",
+    "sinirlilik_ve_guncel_gerilim": "Bildirge mesleki bir standarttır; uygulanması ulusal ceza mevzuatına ve sınır ötesi işbirliğine bağlıdır. Yargıya taşınan organ ticareti davalarının sayısı tahmini suç boyutunun çok gerisindedir.",
+    "bagli_vaka_idler": [
+      "organ-ticareti-ve-istanbul-bildirgesi-2008"
+    ],
+    "referans": "Steering Committee of the Istanbul Summit, 'Organ trafficking and transplant tourism and commercialism: the Declaration of Istanbul', The Lancet, 372(9632), 2008, 5–6; 2018 Edition: Transplantation, 103(2), 2019, 218–219",
+    "url": "https://declarationofistanbul.org/images/Policy_Documents/Declaration%20of%20Istanbul_2008.pdf",
+    "url_etiketi": "İstanbul Bildirgesi (2008)"
   },
   {
     "id": "turkiye-kot-kumlama-yasagi-2009",
@@ -550,6 +603,24 @@
     "url_etiketi": "Malta Mevzuatı (Cap. 540)"
   },
   {
+    "id": "viyana-protokolu-2017",
+    "yil": 2017,
+    "donem_etiketi": "2017",
+    "belge_adi": "Viyana Protokolü (Nazi Kurbanlarına Ait Kalıntılar ve Görüntüler)",
+    "kurum_veya_kaynak": "Haham Joseph A. Polak, Michael Grodin'in katkısıyla · Yad Vaşem Özel Sempozyumu",
+    "kategori": "Araştırma Etiği Kılavuzu",
+    "tetikleyen_tarihsel_baglam": "2014–2017 arasında biyomedikal koleksiyonlarda Nazi dönemi kurbanlarına ait yeni kalıntıların bulunması ve Pernkopf atlası gibi kurban bedenlerinden üretilmiş görsellerin kullanımına ilişkin sorular.",
+    "temel_kazanim": "14 Mayıs 2017'de Yad Vaşem'de toplanan sempozyumun 22 Kasım 2017 tarihli raporunda yayımlanan protokol, olası Yahudi kalıntıları bulunduğunda izlenecek adımları ortaya koyar ve kurban bedenlerinden elde edilmiş görüntülerin kullanılmadan önce yerine getirilmesi gereken koşulları tanımlayan bir etik çerçeve önerir.",
+    "sinirlilik_ve_guncel_gerilim": "Din hukukuna dayanan bir yorum olarak doğrudan bağlayıcılığı yoktur; evrensel uygulanabilirlik iddiasıyla kurumlara ve araştırmacılara rehberlik eder.",
+    "bagli_vaka_idler": [
+      "pernkopf-atlasi-ve-viyana-protokolu-1938",
+      "ravensbruck-ve-birim-731"
+    ],
+    "referans": "J. A. Polak, 'Vienna Protocol for when Jewish or Possibly-Jewish Human Remains are Discovered', in W. Seidelman, L. Elbaum & S. Hildebrandt (eds.), How to Deal with Holocaust Era Human Remains: Recommendations arising from a special symposium (Yad Vashem, 14 May 2017; report dated 22 November 2017)",
+    "url": "https://www.bu.edu/jewishstudies/files/2018/08/HOW-TO-DEAL-WITH-HOLOCAUST-ERA-REMAINS.FINAL_.pdf",
+    "url_etiketi": "Boston University (Sempozyum Raporu)"
+  },
+  {
     "id": "trust-kodu-2018",
     "yil": 2018,
     "donem_etiketi": "2018",
@@ -586,6 +657,23 @@
     "url_etiketi": "PubMed (JASN 2021)"
   },
   {
+    "id": "dso-insan-genom-duzenleme-onerileri-2021",
+    "yil": 2021,
+    "donem_etiketi": "2021",
+    "belge_adi": "DSÖ İnsan Genom Düzenlemesi: Yönetişim Çerçevesi ve Öneriler",
+    "kurum_veya_kaynak": "Dünya Sağlık Örgütü Uzman Danışma Komitesi",
+    "kategori": "Uluslararası Kurum Kılavuzu",
+    "tetikleyen_tarihsel_baglam": "2018'de genomu düzenlenmiş embriyolardan çocukların doğduğunun açıklanması üzerine DSÖ'nün Aralık 2018'de çok disiplinli bir uzman danışma komitesi kurması.",
+    "temel_kazanim": "12 Temmuz 2021'de yayımlanan iki tamamlayıcı rapor, somatik, germ hattı ve kalıtsal genom düzenlemesi için ilk küresel önerileri sundu; genom düzenleme çalışmalarının kayıt altına alınmasını, yasa dışı ve etik dışı uygulamaların bildirilmesi için mekanizmalar kurulmasını ve uluslararası işbirliğini önerdi.",
+    "sinirlilik_ve_guncel_gerilim": "Öneriler bağlayıcı değildir; uygulanması ulusal düzenleyici kapasiteye bağlıdır ve kalıtsal genom düzenlemesine ilişkin küresel tartışma sürmektedir.",
+    "bagli_vaka_idler": [
+      "hwang-ve-he-embriyo-arastirmasi-2004"
+    ],
+    "referans": "WHO Expert Advisory Committee on Developing Global Standards for Governance and Oversight of Human Genome Editing, Human Genome Editing: Recommendations (World Health Organization, 2021; ISBN 978-92-4-003038-1)",
+    "url": "https://www.who.int/publications/i/item/9789240030381",
+    "url_etiketi": "DSÖ (WHO)"
+  },
+  {
     "id": "ats-spirometri-irk-reformu-2023",
     "yil": 2023,
     "donem_etiketi": "2023",
@@ -602,6 +690,24 @@
     "referans": "N. R. Bhakta et al. (ATS Official Statement), 'Race and Ethnicity in Pulmonary Function Test Interpretation: An Official American Thoracic Society Statement', AJRCCM, 207(8), 2023, 978–995 (PMID: 36973004)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36973004/",
     "url_etiketi": "PubMed (ATS 2023)"
+  },
+  {
+    "id": "uluslararasi-saglik-tuzugu-degisiklikleri-2024",
+    "yil": 2024,
+    "donem_etiketi": "2024–2025",
+    "belge_adi": "Uluslararası Sağlık Tüzüğü (2005) 2024 Değişiklikleri",
+    "kurum_veya_kaynak": "Dünya Sağlık Asamblesi (WHA77.17) / Dünya Sağlık Örgütü",
+    "kategori": "Uluslararası Mevzuat (DSÖ)",
+    "tetikleyen_tarihsel_baglam": "COVID-19 salgınında erken bildirim, bilgi paylaşımı ve tıbbi karşı önlemlere erişimde yaşanan sorunlar.",
+    "temel_kazanim": "1 Haziran 2024'te Dünya Sağlık Asamblesi'nde uzlaşıyla kabul edilen ve 19 Eylül 2025'te yürürlüğe giren değişiklikler, Tüzük'e hakkaniyet ve dayanışma, tıbbi karşı önlemlere erişim ve ulusal temel kapasiteler gibi yeni hükümler ekledi; reddetmeyen ya da çekince koymayan taraf devletler için kendiliğinden bağlayıcı hâle geldi.",
+    "sinirlilik_ve_guncel_gerilim": "Değişiklikler DSÖ'ye yeni yetkiler vermez; evrenselliği ve etkinliği, devletlerin bildirim ve şeffaflık yükümlülüklerine uymasına bağlı olarak gelişmekte olan bir süreçtir.",
+    "bagli_vaka_idler": [
+      "li-wenliang-salgin-ve-bildirim-yukumlulugu-2020",
+      "osmanli-karantina-ve-tahaffuzhaneler-1838"
+    ],
+    "referans": "World Health Organization, 'Amended International Health Regulations enter into force' (news release, 19 September 2025); International Health Regulations (2005) as amended 2014, 2022 and 2024 (WHA77.17)",
+    "url": "https://www.who.int/news/item/19-09-2025-amended-international-health-regulations-enter-into-force",
+    "url_etiketi": "DSÖ (WHO)"
   },
   {
     "id": "elektronik-bilgilendirilmis-riza-yonetmeligi-2026",

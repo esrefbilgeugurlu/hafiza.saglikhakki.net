@@ -404,7 +404,7 @@
     ],
     "arastirma_notu_adsizlik": "Resmi arşivler kadınları çoğu zaman yalnızca 'fuhuşla iştigal eden' veya 'gayri diplomalı kabile' kategorileri altında anonim vaka olarak kaydetmiştir.",
     "direnis_ve_karsi_bellek": "Diplomalı ve geleneksel kadın ebelerin mahalle içi doğum ve bakım ağlarını sürdürmesi; geç Osmanlı kadın dergilerinde kadınların tıp eğitimi ve sağlık hakkı taleplerinin yükselmesi.",
-    "bugunku_izi": "Doğumda obstetrik saygısızlık tartışmaları ve cinsel sağlık politikalarında kadın bedeninin orantısız biçimde denetlenmesine yönelik eleştiriler.",
+    "bugunku_izi": "Doğumda obstetrik saygısızlık tartışmaları ve cinsel sağlık politikalarında kadın bedeninin orantısız biçimde denetlenmesine yönelik eleştiriler. Aynı yüzyılda Britanya'da 1864, 1866 ve 1869 Bulaşıcı Hastalıklar Yasaları, belirli liman ve garnizon kentlerinde polise fuhuş yaptığından şüphelendiği kadınları zorunlu muayeneye gönderme yetkisi verdi; hastalık saptanan kadınlar hastanede alıkonuldu, muayeneyi reddedenler hapis cezasıyla karşılaştı. Josephine Butler'ın öncülük ettiği kadın hareketinin kampanyası, yasaların 1886'da yürürlükten kaldırılmasını sağladı.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "Bu dosya aşırı genellemeden kaçınmak için dört katmanı açıkça ayrıştırır: (1) 1842–1843 Mekteb-i Tıbbiye Ebelik Sınıfı aynı zamanda kadınlara resmî tıp eğitimi ve diploma yolu açarak yeni bir eğitimli kadın ebe kuşağı yaratmıştır. (2) Geleneksel ebeler matbu tıp dergilerinde sıkça küçümsense de fiiliyatta tasfiye edilmemiş, uzun süre sahada belirleyici kalmıştır. (3) Doğumun erkek hekimlerin otoritesine geçmesi öncelikle büyük kent hastaneleri, zor/komplike doğumlar ve üst/orta sınıflarda başlamış; Anadolu'da ve kent yoksullarında kadın ebelerle evde doğum 20. yüzyıl boyunca ağırlığını korumuştur. (4) 1915 nizamnamesi çerçevesinde zorunlu muayene ve tecrit denetiminin ağırlıklı olarak kayıtlı seks işçisi ve yoksul kadınlar üzerinde yoğunlaşması ayrı bir cinsiyet eşitsizliği katmanıdır; Kastamonu ve İstanbul frengi mücadele arşivleri bu dosyada ikincil kaynaklardan aktarılmıştır.",
     "kaynaklar": [
@@ -428,6 +428,20 @@
         "kanit_notu": "1915 ve 1921 frengi mevzuatının zorunlu muayene, ihbar ve tecrit hükümlerinin birincil yasa dayanağını oluşturur.",
         "url": "https://acikerisim.tbmm.gov.tr/simple-search?query=Frenginin+Men+ve+Tahdidi",
         "url_etiketi": "TBMM Arşivi'nde Ara"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "M. Hamilton, 'Opposition to the Contagious Diseases Acts, 1864–1886', Albion, 10(1), 1978, 14–27 (DOI: 10.2307/4048453)",
+        "kanit_notu": "Yasaların polise tanıdığı gözaltı ve zorunlu muayene yetkisini, hastanede alıkoymayı ve yürürlükten kaldırma kampanyasını inceler.",
+        "url": "https://doi.org/10.2307/4048453",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Birincil Eser",
+        "referans": "J. E. Butler, The Constitution Violated (Edinburgh, 1871; Cambridge University Press yeniden basımı, 2010)",
+        "kanit_notu": "Yürürlükten kaldırma kampanyasının önderinin, yasaların suçlanan kadınların yurttaşlık haklarını çiğnediğini savunan dönem metnidir.",
+        "url": "https://www.cambridge.org/core/books/constitution-violated/D0F057ADADA6172130A326E820C28D75",
+        "url_etiketi": "Cambridge Core"
       }
     ],
     "inclusion": {
@@ -593,7 +607,7 @@
     ],
     "arastirma_notu_adsizlik": "Dönemin kurumsal defterlerinde hastaların çoğunun yaşam öyküsü değil, yalnızca sevk makamı ve kısa tıbbi tanımlaması yer alır.",
     "direnis_ve_karsi_bellek": "Luigi Mongeri'nin zincirleme pratiğine son veren reform çabaları; günümüzde ruh sağlığı alanında kapatılma yerine toplum temelli bakım ve hasta hakları hareketleri.",
-    "bugunku_izi": "Ruh sağlığı hastalarının damgalanmasıyla mücadele ve zorunlu yatış süreçlerinde şeffaf hukuki güvencelerin güçlendirilmesi.",
+    "bugunku_izi": "Ruh sağlığı hastalarının damgalanmasıyla mücadele ve zorunlu yatış süreçlerinde şeffaf hukuki güvencelerin güçlendirilmesi. Kurumsal kapatmanın en ağır karşılaştırmalı örneklerinden biri Brezilya'daki Barbacena Hospital Colônia'dır: gazeteci Daniela Arbex'in 2013 tarihli 'Holocausto Brasileiro' kitabına göre bu hastanede yaklaşık 60 bin kişi öldü; yerel basının 2011'deki araştırmasına göre 1980'lerin başına dek 1.853 ceset 17 tıp fakültesine satıldı. Brezilya'da 2001'de kabul edilen 10.216 sayılı Kanun, ruh sağlığı bakımını hastane merkezli modelden toplum temelli hizmetlere yöneltti.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "Toptaşı'ndaki ağır koşullar tek başına tıbbi ihmalin değil, 19. yüzyıl sonu ve 1. Dünya Savaşı yıllarındaki imparatorluk çapındaki ekonomik çöküşün ve kıtlığın da doğrudan sonucudur. Bu dosyadaki Osmanlı Arşivi belgelerine ilişkin ifadeler, Devlet Arşivleri katalog kayıtlarına ve belge görüntülerinin editoryal okumasına dayanır; tam transkripsiyon değildir.",
     "kaynaklar": [
@@ -617,6 +631,27 @@
         "kanit_notu": "Dr. Luigi Mongeri'nin Süleymaniye'den Toptaşı Bimarhanesi'ne geçiş sürecindeki kurumsal reformlarını ve Osmanlı psikiyatrisinin modernleşmesini hakemli arşiv çalışmasıyla belgeler.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30080098/",
         "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "'Dos corpos como objeto: uma leitura pós-colonial do Holocausto Brasileiro', Saúde em Debate, 45(128), 2021, 164–177",
+        "kanit_notu": "Arbex'in kitabındaki yaklaşık 60 bin ölüm tahminini ve hastanedeki koşulları psikiyatri reformu bağlamında değerlendirir.",
+        "url": "https://www.scielo.br/j/sdeb/a/v9vGDrqDPfQt3KJkS5Kjndc/?lang=en",
+        "url_etiketi": "SciELO"
+      },
+      {
+        "tur": "Basın Kaydı",
+        "referans": "Tribuna de Minas, 'Holocausto Brasileiro: 50 anos sem punição' (20 Kasım 2011)",
+        "kanit_notu": "1.853 cesedin 17 tıp fakültesine satıldığını aktaran araştırma dizisidir.",
+        "url": "https://tribunademinas.com.br/noticias/cidade/20-11-2011/holocausto-brasileiro-50-anos-sem-punicao.html",
+        "url_etiketi": "Tribuna de Minas"
+      },
+      {
+        "tur": "Mevzuat",
+        "referans": "Lei nº 10.216, de 6 de abril de 2001 (Brezilya; Diário Oficial da União, 9 Nisan 2001)",
+        "kanit_notu": "Ruh sağlığı sorunları olan kişilerin haklarını ve bakım modelinin yeniden yönlendirilmesini düzenleyen yasa metnidir.",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10216.htm",
+        "url_etiketi": "Planalto (Lei 10.216)"
       }
     ],
     "inclusion": {
@@ -1350,6 +1385,75 @@
     ]
   },
   {
+    "id": "bogdanov-kan-degisimi-ve-genclestirme-vaadi-1926",
+    "baslik": "Kanıtsız Gençleştirme Vaadi ve Devlet Himayesi: Bogdanov'un Kan Değişimi Deneyleri (1924–1928)",
+    "donem": "1924–1928 (Bugünkü İz: 2019–2024)",
+    "yil_siralama": 1926,
+    "cografya": "Moskova, SSCB",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Kamu Sağlığı Yönetişimi ve Şeffaflık"
+    ],
+    "ozet": "Hekim, filozof ve Bolşevizmin kurucularından olup 1909'da partiden ayrılan Aleksandr Bogdanov (1873–1928), kan değişiminin kayıp kanı yerine koymanın ötesinde bedeni uyaran ve gençleştiren bir etki yaratacağına inanıyordu. 1924'ten itibaren meslektaşlarıyla önce evde, sonra özel bir hastanede karşılıklı kan değişimleri yaptı. 1925'te Sağlık Halk Komiserliği'ne sunduğu öneri, 26 Şubat 1926'da Emek ve Savunma Konseyi kararına ve Mart 1926'da Halk Sağlığı Komiseri Nikolay Semaşko'nun imzaladığı emirle dünyanın ilk kan nakli enstitüsünün kurulmasına dönüştü; Bogdanov enstitünün ilk müdürü oldu. Kendi üzerinde 11 değişim yapan Bogdanov, 1928'de bir öğrenciyle gerçekleştirdiği 12. değişimden saatler sonra ağır bir transfüzyon reaksiyonu geçirdi ve 7 Nisan 1928'de öldü.",
+    "iktidar_faili_ve_mekanizma": "Kontrollü çalışmayla sınanmamış bir fizyolojik kuramın (kan değişimiyle 'canlılığın' aktarılması), deneyleri yürüten kişinin siyasi geçmişi ve devletin üst düzey kararlarıyla kurumsallaşması; deneylerin önce resmî denetim dışında, dar bir çevrede yürütülmesi. Krementsov'a göre Sovyetler Birliği'nde 1930'lara kadar kan nakli ile ücretli ya da gönüllü donörler için ulusal standart bulunmuyordu. Aynı on yılda Avrupa'da Steinach ve Voronoff'un ameliyata dayalı gençleştirme girişimleri de geniş ilgi görüyordu.",
+    "silinen_isimler": [
+      "Bogdanov'la kan değiştiren ve adları büyük ölçüde kayıtlara geçmeyen gönüllüler; aralarında 1928'deki son değişimin öğrenci katılımcısı",
+      "Enstitünün ilk yıllarında kan veren ve yalnızca işlem sayılarında görünen donörler"
+    ],
+    "arastirma_notu_adsizlik": "Son değişime katılan öğrencinin adı yalnızca ikincil basında geçer; birincil kayıtla doğrulanamadığı için dosyada kullanılmaz.",
+    "direnis_ve_karsi_bellek": "Enstitü Bogdanov'dan sonra da sürdü; ardılları kan saklama yöntemleri ve merkezî bir ulusal kan hizmeti üzerinde çalıştı ve kurum bugün Ulusal Hematoloji Araştırma Merkezi olarak hizmet verir. Bilim tarihçileri olayı tek bir hekimin trajedisi olarak değil, 1920'lerin gençleştirme arayışı, 'proleter bilim' fikri ve kurumlaşma tarihi içinde yeniden okudu (Krementsov, 2011).",
+    "bugunku_izi": "Gençlerden alınan kanın yaşlanmayı geri çevireceği fikri bugün ticari 'genç plazma' uygulamalarında yeniden karşımıza çıkar. ABD Gıda ve İlaç Dairesi (FDA) Şubat 2019'da genç donör plazmasının yaşlanma ve bellek kaybı gibi durumlara karşı kanıtlanmış bir yararı olmadığı konusunda tüketicileri uyardı ve 6 Aralık 2024'te bu uyarıyı yineledi. Bogdanov'un hikâyesi, umut veren bir fikrin kanıt üretilmeden kurumsal ya da ticari bir vaade dönüşmesinin bedelini hatırlatır; bağımsız kanıt ve açık onam, sağlıklı yaşlanma arayışının ortak güvencesidir.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "(1) Ölüm nedeni kaynaklar arasında farklı anlatılır: Kurumun kendi tarihçesi resmî soruşturmanın sonuçlarının açıklanmadığını ve reaksiyonun nedeninin hâlâ belirsiz olduğunu belirtir; tıp tarihi literatürü hemolitik transfüzyon reaksiyonunu öne çıkarır; bazı popüler anlatılar ise vericinin sıtma ve tüberküloz taşıdığını ileri sürer. Dosya kesin bir neden belirtmez. (2) Bogdanov'un kendinde gözlediğini düşündüğü 'gençleşme' etkileri kendi kayıtlarına dayanır; kontrollü bir çalışmayla doğrulanmamıştır. (3) Steinach ve Voronoff'un girişimleri bağlam olarak anılır; bu araştırmaların dönemin kabul gören bilimsel kuramları içinde tasarlandığı da kayda geçirilmelidir (Sengoopta, 1993).",
+    "kaynaklar": [
+      {
+        "tur": "Akademik Kitap",
+        "referans": "N. Krementsov, A Martian Stranded on Earth: Alexander Bogdanov, Blood Transfusions, and Proletarian Science (University of Chicago Press, 2011; ISBN 978-0-226-45412-2)",
+        "kanit_notu": "Bogdanov'un kan değişimi kuramını, enstitünün kuruluşunu ve dönemin donör standartlarının yokluğunu belgelere dayanarak inceler.",
+        "url": "https://search.worldcat.org/search?q=bn:9780226454122",
+        "url_etiketi": "WorldCat (ISBN)"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "'Alexander Bogdanov: the forgotten pioneer of blood transfusion', Transfusion Medicine Reviews, 21(4), 2007, 337–340 (PMID: 17900494; DOI: 10.1016/j.tmrv.2007.05.008)",
+        "kanit_notu": "Enstitünün 1926'da kuruluşunu ve Bogdanov'un ölümünün hemolitik transfüzyon reaksiyonuna bağlanmasını aktarır.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17900494/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Kurumsal Kaynak",
+        "referans": "National Medical Research Center for Hematology (Moskova), 'Alexander A. Bogdanov' — kurum tarihçesi sayfası",
+        "kanit_notu": "1926 kuruluş kararlarını, Bogdanov'un kendi üzerinde yaptığı 11 değişimi, 12. değişimdeki reaksiyonu ve resmî soruşturmanın sonuçlarının açıklanmadığını kaydeder.",
+        "url": "https://blood.ru/en/about/history/all-directors-national-medical-research-center-hematology/aleksandr-aleksandrovich-bogdanov/",
+        "url_etiketi": "blood.ru (Kurum Tarihçesi)"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "C. Sengoopta, 'Rejuvenation and the prolongation of life: science or quackery?', Perspectives in Biology and Medicine, 37(1), 1993, 55–66 (DOI: 10.1353/pbm.1994.0024)",
+        "kanit_notu": "1920'lerin gençleştirme araştırmalarını, kusurlarıyla birlikte dönemin kabul gören bilimsel kuramları içinde değerlendirir.",
+        "url": "https://doi.org/10.1353/pbm.1994.0024",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Kurumsal Uyarı (FDA)",
+        "referans": "U.S. Food and Drug Administration, 'Update to Important Information about Young Donor Plasma Infusions Offered for Profit' (6 Aralık 2024; Şubat 2019 uyarısının güncellemesi)",
+        "kanit_notu": "Genç donör plazmasının yaşlanma ve benzeri kullanımlar için onaylanmadığını ve etkinliğini gösteren kanıt bulunmadığını belirtir.",
+        "url": "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/update-important-information-about-young-donor-plasma-infusions-offered-profit",
+        "url_etiketi": "FDA"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
+  },
+  {
     "id": "kuresel-ojeni-ve-aktion-t4-1927",
     "baslik": "Küresel Öjeni, Zorunlu Kısırlaştırmalar ve Aktion T4: Engellilik Hafızası",
     "donem": "1927–1975",
@@ -1496,7 +1600,7 @@
       "1937 Elixir Sulfanilamide faciasında dietilen glikol zehirlenmesinden ölen 100'ü aşkın ABD'li çocuk ve yetişkin"
     ],
     "direnis_ve_karsi_bellek": "Lübeck davasının 1931 Richtlinien etik düzenlemesini doğurması; 1937'de öldürücü ilaç şişelerini ülke çapında tek tek toplayan FDA müfettişlerinin çabası ve acılı ailelerin Kongre'ye gönderdiği mektuplarla 1938 FD&C Yasası'nın kabulü.",
-    "bugunku_izi": "Aşı üretiminde bağımsız parti/kalite kontrolünün, İyi Üretim Uygulamalarının (GMP) ve ilaçlarda ruhsat öncesi zorunlu toksisite testlerinin kamusal güvenlik açısından taşıdığı yaşamsal zorunluluğu gösterir.",
+    "bugunku_izi": "Aşı üretiminde bağımsız parti/kalite kontrolünün, İyi Üretim Uygulamalarının (GMP) ve ilaçlarda ruhsat öncesi zorunlu toksisite testlerinin kamusal güvenlik açısından taşıdığı yaşamsal zorunluluğu gösterir. Benzer bir kalite kontrol açığı 1955'te ABD'de yaşandı: Cutter Laboratories'in ürettiği Salk çocuk felci aşısının bazı partilerinde virüs tam olarak inaktive edilmemişti; aşı 200 binden fazla çocuğa uygulandı, yaklaşık 40 bin çocuk hastalandı, 200'ü kalıcı felç oldu ve 10 kişi öldü. Olay, aşı üretiminde test ve denetim süreçlerinin sıkılaştırılmasına yol açtı.",
     "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
     "belirsizlik_ve_sinir": "Lübeck faciasının BCG aşısının doğasından değil, yerel laboratuvarda virülan tüberküloz kültürüyle yaşanan çapraz kontaminasyondan kaynaklandığı mahkemece ve 2022 patolojik incelemeyle doğrulanmıştır. Tarihsel literatürdeki 72 toplam ölüm aktarımı ile 2022 çalışmasında tüberküloza bağlanan 67 ölüm birbirinden ayrıştırılarak verilmiştir. Ayrıca 28 Şubat 1931 tarihli Richtlinien'in Nazi iktidarından önce Weimar Cumhuriyeti döneminde yayımlandığı, ancak yazılı etik yönergenin varlığının 1933 sonrası tıbbi vahşeti önleyemediği (etik yönerge varlığı ≠ fiilî koruma) özellikle vurgulanır.",
     "kaynaklar": [
@@ -1569,6 +1673,20 @@
         "kanit_notu": "1931 Richtlinien'in sosyal kırılganlık istismarını yasaklayan hükümlerini tarihsel bağlamda inceler.",
         "url": "https://www.uni-giessen.de/resolveuid/7d0a5498db544b7ab6e4956aabaed13e",
         "url_etiketi": "JLU Gießen Tam Metin PDF"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "P. A. Offit, The Cutter Incident: How America's First Polio Vaccine Led to the Growing Vaccine Crisis (Yale University Press, 2005; ISBN 978-0-300-10864-4)",
+        "kanit_notu": "Canlı virüs içeren partilerin yol açtığı hastalık, felç ve ölüm sayılarını ve sonrasındaki düzenleyici değişiklikleri inceler.",
+        "url": "https://search.worldcat.org/search?q=bn:9780300108644",
+        "url_etiketi": "WorldCat (ISBN)"
+      },
+      {
+        "tur": "Hakemli Dergide Kitap Değerlendirmesi",
+        "referans": "M. Fitzpatrick, 'The Cutter Incident: How America's First Polio Vaccine Led to a Growing Vaccine Crisis' (değerlendirme), Journal of the Royal Society of Medicine, 99(3), 2006, 156",
+        "kanit_notu": "Nisan 1955'te 200 binden fazla çocuğa inaktivasyonu kusurlu aşı uygulandığını özetler.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1383764/",
+        "url_etiketi": "PubMed Central"
       }
     ],
     "inclusion": {
@@ -1755,6 +1873,75 @@
     "sensitivity": "low",
     "boardApproval": null,
     "pairMechanism": "Kurumsal bakım altındaki engelli ve akıl sağlığı hastalarının geçerli bireysel onam olmadan riskli tıbbi müdahale ve beslenme deneylerine tabi tutulması."
+  },
+  {
+    "id": "pernkopf-atlasi-ve-viyana-protokolu-1938",
+    "baslik": "Etik Dışı Elde Edilmiş Bilginin Mirası: Pernkopf Anatomi Atlası ve Viyana Protokolü (1938–2023)",
+    "donem": "1938–2023",
+    "yil_siralama": 1938,
+    "cografya": "Viyana, Avusturya",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Savaş Esirleri ve Devlet Şiddeti"
+    ],
+    "ozet": "Viyana Üniversitesi Anatomi Enstitüsü'nün başındaki Eduard Pernkopf, 1930'larda hazırlamaya başladığı ve ilk cildini 1937'de yayımladığı ayrıntılı topografik anatomi atlasıyla tanınır. Pernkopf, Avusturya'nın Mart 1938'de Nazi Almanyası'na katılmasının ardından tıp fakültesi dekanı oldu. Yönettiği enstitüye savaş boyunca Nazi yargı sisteminin idam ettiği en az 1.377 kişinin cesedi verildi; aralarında siyasi görüşleri ya da direniş eylemleri nedeniyle idam edilenler ve en az yedi Yahudi kurban vardı. Viyana Üniversitesi'nin atadığı komisyon 1998'de atlas resimlerinin önemli bir bölümünün büyük olasılıkla bu kurbanların bedenleri kullanılarak hazırlandığı sonucuna vardı. Atlasın basımı ve resimlerinin lisanslanması 1994'te durdurulmuştu.",
+    "iktidar_faili_ve_mekanizma": "Nazi yargısının idam ettiği insanların bedenlerinin anatomi enstitüsüne teslim edilmesi; enstitü yöneticiliği, Nazi rejimine siyasi bağlılık ve bir yayıncıyla sözleşmeli atlas üretiminin aynı kişide birleşmesi. Savaştan sonra atlas, kaynağı kamuoyu önünde tartışılmadan onlarca yıl standart başvuru eseri olarak kullanıldı; soru ancak 1990'larda geniş biçimde gündeme geldi.",
+    "silinen_isimler": [
+      "Nazi yargı sisteminin Viyana'da idam ettiği ve bedenleri Anatomi Enstitüsü'ne verilen en az 1.377 kişi; aralarında siyasi muhalifler, direniş üyeleri ve en az yedi Yahudi kurban",
+      "Gıda çalmak ya da Alman kadınlarla görüşmek gibi suçlamalarla idam edilen ve atlas resimlerinin arkasında adsız kalan insanlar"
+    ],
+    "arastirma_notu_adsizlik": "Enstitüye teslim edilen cesetler 1998 komisyonunca kayıtlardan belgelendi; resimlerin tek tek hangi bedenlerden hazırlandığı ise çoğunlukla saptanamaz. Dosya bu nedenle kişisel ad vermez.",
+    "direnis_ve_karsi_bellek": "Atlasın kaynağına ilişkin sorular 1990'larda hekim ve tarihçilerin çağrılarıyla gündeme geldi ve üniversitenin soruşturmasına yol açtı. 2017'de Yad Vaşem'de toplanan uzman sempozyumundan çıkan ve Haham Joseph A. Polak'ın Michael Grodin'in katkısıyla yazdığı 'Viyana Protokolü', Nazi kurbanlarına ait kalıntılar bulunduğunda izlenecek adımları ve Pernkopf resimleri gibi görsellerin kullanılmadan önce yerine getirilmesi gereken koşulları tartışan bir etik çerçeve sundu. Aralık 2019'da Elsevier, atlasın bilinen orijinal resimlerini Viyana Tıp Üniversitesi'nin Josephinum koleksiyonuna bağışladı; üniversite bu eserleri öncelikle araştırma, öğretim ve anmaya hizmet eden tarihsel nesneler olarak ele aldığını açıkladı.",
+    "bugunku_izi": "Lancet'in tıp, Nazizm ve Holokost komisyonu (Kasım 2023), Pernkopf atlasını Nazi dönemi araştırmalarının tıbbın kanonuna nasıl girdiğinin bir örneği olarak andı ve bu tarihin tüm sağlık meslekleri eğitiminde zorunlu olmasını önerdi. Atlasın bugün de kullanılıp kullanılmaması tartışmalıdır: Viyana Tıp Üniversitesi kullanımın en aza indirilmesini ve mümkün olan her yerde başka kaynaklarla değiştirilmesini önerir; bazı yazarlar ise tarihsel bağlamıyla birlikte öğretimde kullanılmasını savunur. Tartışma, bilginin nasıl elde edildiğinin bugünkü kullanımına ilişkin sorumluluğu da kapsar.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "(1) Atlastaki belirli resimlerin hangi kurbanların bedenlerinden yapıldığı çoğunlukla saptanamaz; 1998 komisyonu 'büyük olasılıkla' ifadesini kullanır. (2) 1.377 sayısı enstitüye teslim edilen cesetlerin asgari sayısıdır; tümünün atlas için kullanıldığı anlamına gelmez. (3) Atlasın kullanımına ilişkin görüşler ayrışır; dosya bu tartışmada taraf tutmaz, iki tutumu da kaynağıyla aktarır.",
+    "kaynaklar": [
+      {
+        "tur": "Hakemli Makale",
+        "referans": "H. Czech, C. Druml, W. J. Weninger & M. Müller, 'What Should Be Done with Pernkopf's Anatomical Illustrations? A Commentary from the Medical University of Vienna', Journal of Biocommunication, 45(1), 2021, E17 (PMID: 36407927; DOI: 10.5210/jbc.v45i1.10820)",
+        "kanit_notu": "En az 1.377 idam edilmiş kişinin cesedinin enstitüye verildiğini, 1994'te basımın durdurulduğunu, 1998 komisyonunun sonucunu, Aralık 2019 bağışını ve üniversitenin kullanımın en aza indirilmesi önerisini aktarır.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9302929/",
+        "url_etiketi": "PubMed Central"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "S. Hildebrandt, 'How the Pernkopf controversy facilitated a historical and ethical analysis of the anatomical sciences in Austria and Germany: a recommendation for the continued use of the Pernkopf atlas', Clinical Anatomy, 19(2), 2006, 91–100 (DOI: 10.1002/ca.20272)",
+        "kanit_notu": "Atlasın tarihsel bağlamıyla birlikte anatomi, tarih ve etik öğretiminde kullanılmaya devam etmesini savunan görüşü temsil eder.",
+        "url": "https://doi.org/10.1002/ca.20272",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Araştırma Etiği Kılavuzu",
+        "referans": "J. A. Polak, 'Vienna Protocol for when Jewish or Possibly-Jewish Human Remains are Discovered', W. Seidelman, L. Elbaum & S. Hildebrandt (ed.), How to Deal with Holocaust Era Human Remains: Recommendations arising from a special symposium (Yad Vaşem, 14 Mayıs 2017; rapor 22 Kasım 2017)",
+        "kanit_notu": "Nazi kurbanlarına ait kalıntılar bulunduğunda izlenecek adımları ve Pernkopf resimleri gibi görsellerin kullanımını tartışan protokolün tam metnidir.",
+        "url": "https://www.bu.edu/jewishstudies/files/2018/08/HOW-TO-DEAL-WITH-HOLOCAUST-ERA-REMAINS.FINAL_.pdf",
+        "url_etiketi": "Boston University (Sempozyum Raporu)"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "H. Czech, S. Hildebrandt, S. P. Reis vd., 'The Lancet Commission on medicine, Nazism, and the Holocaust: historical evidence, implications for today, teaching for tomorrow', The Lancet, 402(10415), 2023, 1867–1940 (DOI: 10.1016/S0140-6736(23)01845-7)",
+        "kanit_notu": "Pernkopf atlasını Nazi dönemine ait araştırmanın tıp kanonuna girişinin bir örneği olarak ele alır ve bu tarihin sağlık meslekleri eğitiminde zorunlu olmasını önerir.",
+        "url": "https://doi.org/10.1016/S0140-6736(23)01845-7",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "W. E. Seidelman, 'The Role of German Academic Medicine and Science in the Medical Crimes of the Third Reich and the Shoah: The Continuing Legacy', Journal of Biocommunication, 45(1), 2021, E11 (PMID: 36407932; DOI: 10.5210/jbc.v45i1.10852)",
+        "kanit_notu": "Pernkopf'un 1938'de dekanlığa atanmasını, kurbanların hangi suçlamalarla idam edildiğini ve Viyana Protokolü'nün atlas tartışmasındaki yerini aktarır.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9140262/",
+        "url_etiketi": "PubMed Central"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": null
   },
   {
     "id": "ravensbruck-ve-birim-731",
@@ -2125,7 +2312,7 @@
       "Dalkon Shield nedeniyle ağır enfeksiyon, kısırlık ve can kaybı yaşayan binlerce kadın"
     ],
     "direnis_ve_karsi_bellek": "DES hastalarının ve kadın sağlığı örgütlerinin açtığı davalar ile Dalkon Shield vakası, tıbbi cihaz güvenliğine ilişkin düzenleme ihtiyacını görünür kılan önemli gelişmelerden biriydi. 1975'te cihazla ilgili Kongre oturumları, daha önce gündeme gelen kalp pili güvenliği sorunları ve erken komite çalışmalarıyla birlikte 1976 Tıbbi Cihaz Değişiklikleri Yasası'nın kabul edilmesi yönündeki süreci güçlendirdi.",
-    "bugunku_izi": "Yalnızca ilaçların değil, rahim içi araçlardan kalp pillerine ve yapay eklemlere kadar tüm tıbbi cihazların piyasaya çıkmadan önce sıkı klinik güvenlik onayından geçmesi kuralı.",
+    "bugunku_izi": "Yalnızca ilaçların değil, rahim içi araçlardan kalp pillerine ve yapay eklemlere kadar tüm tıbbi cihazların piyasaya çıkmadan önce sıkı klinik güvenlik onayından geçmesi kuralı. Birleşik Krallık'ta Barones Julia Cumberlege başkanlığındaki bağımsız inceleme 'First Do No Harm' (8 Temmuz 2020), gebelik testi olarak kullanılan Primodos, epilepsi ilacı sodyum valproat ve pelvik mesh örneklerinde sağlık sisteminin hastaların, çoğunlukla da kadınların zarar bildirimlerine yeterince yanıt vermediğini saptadı; inceleme resmî özür ve Hasta Güvenliği Komiseri atanması dahil 9 öneri sundu.",
     "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
     "belirsizlik_ve_sinir": "DES'in etkisizliğini gösteren 1953 çalışması ve 1971 NEJM bulguları hakemli tıp arşivindedir; Dalkon Shield'ın uluslararası dağıtımı nedeniyle dünya genelindeki kesin mağdur sayısı tahmin aralıklarıyla verilir.",
     "kaynaklar": [
@@ -2163,6 +2350,20 @@
         "kanit_notu": "Kalp pili krizleri ve 1975 Dalkon Shield Kongre oturumları sonrası tıbbi cihaz ön onayını getiren 1976 Yasası'nı doğrular.",
         "url": "https://www.govinfo.gov/content/pkg/STATUTE-90/pdf/STATUTE-90-Pg539.pdf",
         "url_etiketi": "U.S. GovInfo PDF (PL 94-295)"
+      },
+      {
+        "tur": "Kurumsal Rapor",
+        "referans": "First Do No Harm: The report of the Independent Medicines and Medical Devices Safety Review (Başkan: Barones Julia Cumberlege; 8 Temmuz 2020)",
+        "kanit_notu": "Primodos, sodyum valproat ve pelvik mesh incelemesinin bulgularını ve 9 önerisini içerir.",
+        "url": "https://www.immdsreview.org.uk/downloads/IMMDSReview_Web.pdf",
+        "url_etiketi": "IMMDS Review"
+      },
+      {
+        "tur": "Hakemli Dergi Başyazısı",
+        "referans": "H. Haskell, 'Cumberlege review exposes stubborn and dangerous flaws in healthcare', BMJ, 370, 2020, m3099 (DOI: 10.1136/bmj.m3099)",
+        "kanit_notu": "İncelemenin önerilerini ve hükümet özrünü değerlendiren başyazıdır.",
+        "url": "https://doi.org/10.1136/bmj.m3099",
+        "url_etiketi": "DOI"
       }
     ],
     "inclusion": {
@@ -2175,6 +2376,90 @@
     "sensitivity": "low",
     "boardApproval": null,
     "pairMechanism": "Üreme sağlığı ürünlerinin yeterli klinik etkinlik ve güvenlik kanıtı olmadan yaygınlaştırılması ve risk uyarılarının geciktirilmesi."
+  },
+  {
+    "id": "porton-down-ve-montreal-guvenlik-deneyleri-1953",
+    "baslik": "Soğuk Savaş'ta Güvenlik Adına Deney: Porton Down Sinir Gazı Testleri ve Montreal 'Depatterning' Uygulamaları (1948–1965)",
+    "donem": "1948–1965 (Hesaplaşma: 1986–2025)",
+    "yil_siralama": 1953,
+    "cografya": "Porton Down, Wiltshire (Birleşik Krallık) ve Montreal, Quebec (Kanada)",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Savaş Esirleri ve Devlet Şiddeti",
+      "Engellilik ve Öjeni"
+    ],
+    "ozet": "6 Mayıs 1953'te Birleşik Krallık'ın Porton Down kimyasal savaş araştırma tesisinde, testlere 'gönüllü' olarak katılan 20 yaşındaki hava kuvvetleri teknisyeni Ronald Maddison'ın koluna sıvı sarin uygulandı ve Maddison aynı gün öldü. 1953'te gizli yapılan ölüm soruşturması 'talihsiz kaza' kararı verdi; 2004'te yeniden açılan soruşturmada jüri 'hukuka aykırı öldürme' kararına vardı. Aynı yıllarda Montreal'deki Allan Memorial Enstitüsü'nde psikiyatrist D. Ewen Cameron, depresyon ve başka şikâyetlerle başvuran hastalara yoğun elektroşok, haftalarca ilaçla uyutma ve banttan tekrar tekrar dinletilen mesajlarla düşünce örüntülerini silmeyi amaçlayan 'depatterning' uygulamaları yaptı. Bu çalışmalar kısmen ABD Merkezi İstihbarat Teşkilatı (CIA) bağlantılı gizli fonlarla, kısmen Kanada hükümetinin araştırma hibeleriyle desteklendi.",
+    "iktidar_faili_ve_mekanizma": "Soğuk Savaş'ın güvenlik kaygısıyla askerî ve istihbarat kurumlarının insan üzerinde deneyleri finanse etmesi ya da yürütmesi. Porton Down'da askerler hiyerarşi içinde 'gönüllü' olarak katıldı ve verilen onamın içeriği sonradan tartışma konusu oldu; Montreal'de tedavi arayan hastalar ve aileleri uygulamanın deneysel niteliği ve fon kaynağı konusunda bilgilendirilmedi. İki örnekte de bilgilendirilmiş onam, gizlilik ve güvenlik gerekçelerinin gerisinde kaldı.",
+    "silinen_isimler": [
+      "Porton Down'da testlere 'gönüllü' olarak katılan ve 2008 uzlaşmasındaki toplu talepte yer alan 360 eski asker",
+      "Allan Memorial'da 'depatterning' uygulanan, bellek kaybı ve kalıcı zarar bildiren hastalar ve bunun yükünü on yıllarca taşıyan aileleri"
+    ],
+    "arastirma_notu_adsizlik": "Maddison'ın adı ailesinin yarım asırlık mücadelesiyle kayda geçti. Montreal hastalarının çoğu ise yalnızca tazminat başvurularında ve dava dosyalarında, çoğu zaman yakınlarının anlatımıyla görünür.",
+    "direnis_ve_karsi_bellek": "Maddison'ın ailesi ve Porton Down veteranları yıllarca süren kampanyalarla 2004 soruşturmasını ve 2008 uzlaşmasını sağladı; Savunma Bakanlığı 2006'da 'hukuka aykırı öldürme' kararını bozdurma talebinden vazgeçti ve 31 Ocak 2008'de 360 veteranla 3 milyon sterlinlik uzlaşmaya varıp Parlamento'da yazılı özür açıkladı. Montreal'de hastalar ve aileleri 1980'lerden beri tazminat için mücadele etti; Kanada Adalet Bakanlığı'nın Mayıs 1986 tarihli Cooper raporu uygulamaları beyne yönelik savunulamaz saldırılar olarak nitelendirdi ve 1992'de bir kararname, 'depatterning' uygulanan hastalara sorumluluk kabul edilmeksizin 100.000 dolarlık ex gratia ödeme öngördü. Hastaların yakınlarının açtığı toplu davaya Quebec Yüksek Mahkemesi Temmuz 2025'te izin verdi.",
+    "bugunku_izi": "Porton Down davası, askerî araştırmalarda gönüllülüğün hiyerarşi içinde nasıl sınırlandığını gösteren bir emsal olarak anılır. Montreal'deki toplu dava, hastaların yanı sıra yakın aile üyelerini ve terekeleri de kapsar; böylece zararın kuşaklar boyunca sürdüğü yargı önünde tartışmaya açılmış oldu. İki örnek, güvenlik gerekçesiyle yürütülen araştırmalarda da bağımsız etik denetimin ve bilgilendirilmiş onamın gizlilikten önce gelmesi gerektiğini hatırlatır.",
+    "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
+    "belirsizlik_ve_sinir": "(1) Maddison için verilen 'hukuka aykırı öldürme' kararının dayanağı jüri tarafından belirtilmedi; mahkeme kararı onam eksikliğini ve ağır ihmali olası dayanaklar arasında sayar. (2) 2008 uzlaşması sorumluluk kabulü olmaksızın, tam ve nihai çözüm olarak yapıldı. (3) Cooper raporu hükümetin hukuki ya da ahlaki sorumluluğunu kabul etmedi. Torbay'a (2023) göre Cameron fonun CIA'dan geldiğini büyük olasılıkla bilmiyordu; dosya bu konuda hüküm kurmaz. (4) Montreal toplu davası sürmektedir; izin kararı davacıların haklı bulunduğu anlamına gelmez. Davalı kurumlar hakkında sonuç çıkarılmaz, kurum ve mekanizma dili kullanılır.",
+    "kaynaklar": [
+      {
+        "tur": "Mahkeme Kararı",
+        "referans": "The Ministry of Defence v Her Majesty's Coroner for Wiltshire and Swindon & Ors [2006] EWHC 309 (Admin)",
+        "kanit_notu": "Maddison'ın 6 Mayıs 1953'te sarin deneyinde ölümünü, 2004 soruşturmasındaki 'hukuka aykırı öldürme' kararını, kararın olası dayanaklarını ve Bakanlığın kararı bozdurma talebinden vazgeçtiğini kaydeder.",
+        "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2006/309",
+        "url_etiketi": "The National Archives (Find Case Law)"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "U. Schmidt, 'Cold War at Porton Down: Informed Consent in Britain's Biological and Chemical Warfare Experiments', Cambridge Quarterly of Healthcare Ethics, 15(4), 2006 (PMID: 17066763)",
+        "kanit_notu": "Maddison soruşturmasında tarihsel bilirkişi olarak görev yapan yazarın, Porton Down deneylerinde bilgilendirilmiş onamın tarihine ilişkin incelemesidir.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1832084/",
+        "url_etiketi": "PubMed Central"
+      },
+      {
+        "tur": "Kurumsal Belge (Savunma Bakanlığı)",
+        "referans": "UK Ministry of Defence, FOI2015/07090 sayılı bilgi edinme başvurusuna yanıt (9 Mayıs 2016)",
+        "kanit_notu": "360 veteranla 3 milyon sterlinlik toplu uzlaşmayı ve 31 Ocak 2008'de Avam Kamarası'na sunulan yazılı özür açıklamasını belgeler.",
+        "url": "https://assets.publishing.service.gov.uk/media/5a7f8744e5274a2e87db6646/20160509_Redacted_FOI2015-07090_FINAL.pdf",
+        "url_etiketi": "GOV.UK (FOI Yanıtı)"
+      },
+      {
+        "tur": "Birincil Makale",
+        "referans": "D. E. Cameron, 'Psychic driving', American Journal of Psychiatry, 112(7), 1956, 502–509 (DOI: 10.1176/ajp.112.7.502)",
+        "kanit_notu": "Hastalara kayıtlı sözlü mesajların tekrar tekrar dinletildiği yöntemi uygulayıcısının kendi ifadesiyle tanımlayan birincil yayındır.",
+        "url": "https://doi.org/10.1176/ajp.112.7.502",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Mahkeme Kararı",
+        "referans": "Huard v. Attorney General of Canada, 2007 FC 195 (Federal Court, 20 Şubat 2007)",
+        "kanit_notu": "Mayıs 1986 tarihli Cooper raporunu ve 16 Kasım 1992 tarihli P.C. 1992-2302 sayılı kararnameyle öngörülen 100.000 dolarlık ex gratia ödemeyi aktarır.",
+        "url": "https://decisions.fca-caf.ca/fc-cf/decisions/en/53579/1/document.do",
+        "url_etiketi": "Federal Court of Canada"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "J. Torbay, 'The work of Donald Ewen Cameron: from psychic driving to MK Ultra', History of Psychiatry, 34(3), 2023, 320–330 (PMID: 36964704; DOI: 10.1177/0957154X231163763)",
+        "kanit_notu": "Cameron'ın yöntemlerinin CIA bağlantısından önce geliştiğini ve fonun kaynağını büyük olasılıkla bilmediğini savunan tarihsel incelemedir.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10443815/",
+        "url_etiketi": "PubMed Central"
+      },
+      {
+        "tur": "Kurumsal Kaynak (Hukuk Bilgilendirme)",
+        "referans": "Éducaloi, 'A Class Action for Victims of the MKULTRA Program' (2025) — Tanny c. Royal Victoria Hospital, 2025 QCCS 3590 izin kararının özeti",
+        "kanit_notu": "Temmuz 2025'te Quebec Yüksek Mahkemesi'nin hastalar, yakın aileleri ve terekeleri adına toplu davaya izin verdiğini ve iznin davacıları haklı bulmak anlamına gelmediğini açıklar.",
+        "url": "https://educaloi.qc.ca/en/legal-news/a-class-action-for-victims-of-the-mkultra-program/",
+        "url_etiketi": "Éducaloi"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": "Devletin güvenlik gerekçesiyle, askerî ya da istihbarat bağlantılı fonlarla yürütülen deneylerde 'gönüllülük' ve 'tedavi' çerçevesinin bilgilendirilmiş onamın yerine geçmesi; zararın on yıllar sonra soruşturma, uzlaşma ve dava yoluyla tanınması."
   },
   {
     "id": "porto-riko-enovid-denemeleri-1956",
@@ -2256,7 +2541,7 @@
       "Willowbrook Devlet Okulu'ndaki zihinsel engelli çocuklar"
     ],
     "direnis_ve_karsi_bellek": "Dr. Henry K. Beecher'ın kendi meslektaşlarının etik ihlallerini 1966'da New England Journal of Medicine'de yayımlayarak kurumsal öz-eleştiri başlatması; engelli hakları savunucularının mücadelesiyle kurumun ağır koşullarının ifşa edilmesi ve çocuk araştırmalarında özel koruma kurallarının getirilmesi.",
-    "bugunku_izi": "Çocuklar ve karar verme yeterliliği sınırlı bireylerde araştırma yapılmasının ancak doğrudan yarar veya minimal risk şartıyla ve bağımsız etik kurul denetimiyle mümkün olması.",
+    "bugunku_izi": "Çocuklar ve karar verme yeterliliği sınırlı bireylerde araştırma yapılmasının ancak doğrudan yarar veya minimal risk şartıyla ve bağımsız etik kurul denetimiyle mümkün olması. İrlanda'da Anne-Bebek Evleri Soruşturma Komisyonu'nun Nihai Raporu (12 Ocak 2021), 1922–1998 döneminde çocuklar üzerinde 13 aşı denemesi saptadı; bunların 7'si komisyonun incelediği kurumlarda, 1934–1973 arasında, Wellcome Vakfı ve Glaxo Laboratuvarları'nın ürünleriyle yapılmıştı. Rapor denemelerin dönemin ilgili düzenlemelerine uygun yürütülmediğini belirtti; komisyonun çocuklarda aşıya bağlı zarar kanıtı bulunmadığı yönündeki bulgusu ise hayatta kalanlarca eleştirildi.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "Araştırmacılar o dönem kurumda hepatitin zaten neredeyse tüm çocuklara bulaştığını savunmuş; ancak modern biyoetik bu savunmanın kasıtlı enfeksiyonu ve zorlayıcı kayıt koşulunu meşrulaştırmadığında hemfikir olmuştur.",
     "kaynaklar": [
@@ -2287,6 +2572,20 @@
         "kanit_notu": "Willowbrook Devlet Okulu'ndaki kurumsal ihmal, aile davaları ve engelli hakları hareketinin doğuşunu arşivler.",
         "url": "https://doi.org/10.4324/9781315135441",
         "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Resmî Komisyon Raporu",
+        "referans": "Final Report of the Commission of Investigation into Mother and Baby Homes, Bölüm 34: Aşı Denemeleri (İrlanda Hükümeti, 12 Ocak 2021)",
+        "kanit_notu": "Kurumlarda yapılan aşı denemelerini, ilgili şirketleri ve düzenlemelere uyum değerlendirmesini içerir.",
+        "url": "https://www.gov.ie/en/campaigns/2f291-final-report-of-the-commission-of-investigation-into-mother-and-baby-homes",
+        "url_etiketi": "gov.ie"
+      },
+      {
+        "tur": "Basın Kaydı",
+        "referans": "RTÉ News, 'Survivors of mother-and-baby homes criticise Commission's vaccine trials findings' (17 Ocak 2021)",
+        "kanit_notu": "13 denemenin tamamının Wellcome ya da Glaxo ile bağlantılı olduğunu ve hayatta kalanların 'zarar kanıtı yok' bulgusuna itirazını aktarır.",
+        "url": "https://www.rte.ie/news/mother-and-baby-homes/2021/0117/1190207-mother-baby-home-vaccine",
+        "url_etiketi": "RTÉ"
       }
     ],
     "inclusion": {
@@ -2388,7 +2687,7 @@
     ],
     "arastirma_notu_adsizlik": "Minamata hastalarının bir kısmı adlarıyla tanıklık ederek tarihe geçti; resmî tanı alamayanlar ise kayıtlarda çoğu zaman görünmez kaldı. Needleman'ın çalışmasındaki çocuklar yayınlarda yalnızca süt dişlerindeki kurşun düzeyleriyle temsil edilir.",
     "direnis_ve_karsi_bellek": "Minamata'da hastalar ve aileleri onlarca yıl süren davalar ve eylemlerle şirketi ve devleti sorumluluğu kabule zorladı; Hosokawa ölümünden kısa süre önce hastanede verdiği ifadede kedi deneyinin gizlendiğini anlattı. Needleman'ın bulguları sonraki yıllarda bağımsız araştırmalarla defalarca doğrulandı ve kurşunun benzinden çıkarılmasına katkı yaptı.",
-    "bugunku_izi": "2013'te imzalanan Minamata Cıva Sözleşmesi, felaketin adını uluslararası hukuka taşıdı. Çocuklarda güvenli bir kan kurşun düzeyi bulunmadığı bugün geniş ölçüde kabul edilir; Flint (2014) su krizi bu bilginin uygulamaya geçmesinin hâlâ zor olduğunu gösterdi. Türkiye'de Dilovası örneği de hekim bulgusu ile endüstriyel çıkar arasındaki gerilimin güncelliğini korur (bkz. Asbest ve Dilovası dosyası).",
+    "bugunku_izi": "2013'te imzalanan Minamata Cıva Sözleşmesi, felaketin adını uluslararası hukuka taşıdı. Çocuklarda güvenli bir kan kurşun düzeyi bulunmadığı bugün geniş ölçüde kabul edilir; Flint (2014) su krizi bu bilginin uygulamaya geçmesinin hâlâ zor olduğunu gösterdi. Türkiye'de Dilovası örneği de hekim bulgusu ile endüstriyel çıkar arasındaki gerilimin güncelliğini korur (bkz. Asbest ve Dilovası dosyası). Hindistan'ın Bhopal kentinde 3 Aralık 1984'te bir pestisit fabrikasından 40 tonu aşkın metil izosiyanat gazı sızdı ve en az 3.800 kişi hemen öldü. Hindistan Tıbbi Araştırma Konseyi'nin (ICMR) raporu, hekimlerin sızan gazın niteliğini bilmeden müdahale etmek zorunda kaldığını kaydeder; 1984–1992 yıllarına ait patoloji ve toksikoloji çalışmaları ancak 2010'da teknik rapor olarak yayımlandı.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "(1) Hosokawa'nın kedi deneyi ve gizlenmesi şirket ve mahkeme kayıtlarına ve sonraki tarih çalışmalarına dayanır. (2) Resmî olarak tanınan Minamata hastası sayısı ile belirti gösteren kişi sayısı arasındaki fark, tanı ölçütleri tartışmasının konusudur; dosya kesin bir sayı vermez. (3) Needleman'a yöneltilen suistimal suçlaması 1993'te reddedildi; sonuçları sonraki bağımsız çalışmalarla doğrulandı. (4) Dosya iki olayı aynı mekanizmanın farklı ölçeklerdeki örnekleri olarak ele alır; olayların büyüklükleri karşılaştırılmaz.",
     "pairMechanism": "Endüstriyel zararı gösteren hekim ve araştırmacı bulgularının şirket kararıyla gizlenmesi ya da endüstriyle bağlantılı suçlamalarla itibarsızlaştırılmaya çalışılması; bedelin en çok çocuklar ve yoksul topluluklarca ödenmesi.",
@@ -2420,6 +2719,20 @@
         "kanit_notu": "Needleman'ın kendi çalışmasına yönelik bilimsel suistimal soruşturmasını ve araştırma bütünlüğü sürecini anlatır.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/1331947/",
         "url_etiketi": "PubMed Kaydı"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "E. Broughton, 'The Bhopal disaster and its aftermath: a review', Environmental Health, 4, 2005, 6 (PMID: 15882472; DOI: 10.1186/1476-069X-4-6)",
+        "kanit_notu": "Sızıntının boyutunu, ilk ölümleri ve uzun dönem sağlık sonuçlarını derleyen derlemedir.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1142333/",
+        "url_etiketi": "PubMed Central"
+      },
+      {
+        "tur": "Kurumsal Rapor",
+        "referans": "Indian Council of Medical Research, Health Effects of the Toxic Gas Leak from Union Carbide Methyl Isocyanate Plant in Bhopal: Technical Report on Pathology and Toxicology (1984–1992) (Ekim 2010)",
+        "kanit_notu": "Hekimlerin sızan gazın niteliğini bilmeden çalıştığını ve otopsi ile toksikoloji bulgularını kaydeden resmî teknik rapordur.",
+        "url": "https://www.icmr.gov.in/icmrobject/custom_data/1720337800_bhopal_gas_report.pdf",
+        "url_etiketi": "ICMR"
       }
     ],
     "inclusion": {
@@ -2835,7 +3148,7 @@
       "Enfekte kan aldığını hiç öğrenmeden yaşamını yitiren ya da hâlâ teşhis edilmemiş transfüzyon alıcıları"
     ],
     "direnis_ve_karsi_bellek": "Hemofili hastaları ve ailelerinin on yıllar süren kampanyaları (ör. Tainted Blood) ve 2017'de duyurulan kamu soruşturması; Treloar's eski öğrencilerinin tanıklıkları; 26 Eylül 2026'da Treloar's'ta açılan anıt.",
-    "bugunku_izi": "Enfekte Kan Tazminat Programı ve IBCA; hükümetin 17 Aralık 2024 tarihli yanıtı ve Soruşturma'nın 12 önerisine verilen tam yanıt (CP 1318); Soruşturma'nın klinik uygulamaya ilişkin derslerinin hekim eğitimine katılması önerisi.",
+    "bugunku_izi": "Enfekte Kan Tazminat Programı ve IBCA; hükümetin 17 Aralık 2024 tarihli yanıtı ve Soruşturma'nın 12 önerisine verilen tam yanıt (CP 1318); Soruşturma'nın klinik uygulamaya ilişkin derslerinin hekim eğitimine katılması önerisi. Fransa'da HIV ile kontamine kan ürünleri skandalı 1991'de basına yansıdı; Ulusal Kan Nakli Merkezi'nin eski yöneticileri dahil hekimler 1992–1993'te mahkûm edildi. 1999'da Cumhuriyet Adalet Divanı'nda yargılanan üç eski bakandan ikisi beraat etti, biri suçlu bulunmakla birlikte cezadan muaf tutuldu.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "Enfekte kişi ve ölüm sayıları tahminidir ve rapordan sonra da artmaktadır; teşhis edilmemiş kişiler vardır. Dönemin hemofili tedavisinde fayda–risk dengesine ilişkin farklı tarihî değerlendirmeler bulunur (ör. Ludlam, 2026); dosya Soruşturma'nın bulgularını esas alır ve bu tartışmayı belirtir. Treloar's'ta görev yapan klinisyenler adlandırılmaz (yaşayan kişiler ve kurum dili ilkesi).",
     "kaynaklar": [
@@ -2880,6 +3193,20 @@
         "kanit_notu": "Dönemin klinik kararlarına farklı bir tarihî bakış sunarak Belirsizlik kutusunu destekler.",
         "url": "https://doi.org/10.1111/hae.70307",
         "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "M. Steffen, 'The nation's blood: medicine, justice, and the state in France', E. A. Feldman & R. Bayer (ed.), Blood Feuds: AIDS, Blood, and the Politics of Medical Disaster (Oxford University Press, 1999; ISBN 0-19-512929-6)",
+        "kanit_notu": "Fransa'da kan sisteminin HIV kontaminasyonuna yanıtını ve 1992–1993 yargılamalarını sekiz ülkeli karşılaştırma içinde inceler.",
+        "url": "https://academic.oup.com/book/54213",
+        "url_etiketi": "Oxford Academic"
+      },
+      {
+        "tur": "Basın Kaydı",
+        "referans": "Le Temps, 'Le procès du sang contaminé s'achève sur un jugement de Salomon' (Mart 1999)",
+        "kanit_notu": "Cumhuriyet Adalet Divanı'nın iki eski bakanı beraat ettirip birini cezasız mahkûm ettiği kararı aktarır.",
+        "url": "https://www.letemps.ch/monde/proces-sang-contamine-sacheve-un-jugement-salomon",
+        "url_etiketi": "Le Temps"
       }
     ],
     "inclusion": {
@@ -2898,7 +3225,7 @@
     "baslik": "Yerli, Göçmen ve Roman Kadınların Doğumda Zorla Kısırlaştırılması: ABD'den Peru'ya ve Orta Avrupa'ya",
     "donem": "1973–2000",
     "yil_siralama": 1973,
-    "cografya": "ABD (IHS & Los Angeles) ve Peru (And Bölgesi)",
+    "cografya": "ABD (IHS & Los Angeles) ve Peru (And Bölgesi) · Karşılaştırma: Kanada (Saskatoon), ABD (Georgia) ve Hindistan (Bilaspur)",
     "kapsam": "Küresel",
     "eksenler": [
       "Ataerkillik ve Kadın Bedeni",
@@ -2913,7 +3240,7 @@
       "ABD IHS ve Peru kırsalında rızasız kısırlaştırılan binlerce Yerli kadın"
     ],
     "direnis_ve_karsi_bellek": "Madrigal v. Quilligan davası hukuken davacılar aleyhine sonuçlansa da yarattığı toplumsal baskıyla Kaliforniya'da iki dilli onam formları ve 72 saat bekleme düzenlemelerinin yerleşmesi; Peru Ombudsmanlığı (Defensoría del Pueblo) raporları ve Amerikalılar Arası İnsan Hakları Komisyonu (IACHR) önünde yürütülen uluslararası adalet mücadelesi.",
-    "bugunku_izi": "Doğum sancısı veya acil müdahale sırasında geri dönüşsüz üreme kararları alınamaması ve hastanın ana dilinde tam aydınlatılmış onam zorunluluğu. Benzer bir uygulama Orta Avrupa'da da yaşandı: Çekoslovakya ve halefi devletlerde 1966–2012 arasında çoğu Roman binlerce kadın, çoğu zaman doğum sırasında ya da sezaryen sonrasında imzalatılan formlarla, aydınlatılmış onamları alınmadan kısırlaştırıldı. Avrupa İnsan Hakları Mahkemesi 2011'de V.C. – Slovakya kararında Sözleşme ihlali saptadı; Çekya 2021'de mağdurlara tazminat yasası çıkardı.",
+    "bugunku_izi": "Doğum sancısı veya acil müdahale sırasında geri dönüşsüz üreme kararları alınamaması ve hastanın ana dilinde tam aydınlatılmış onam zorunluluğu. Benzer bir uygulama Orta Avrupa'da da yaşandı: Çekoslovakya ve halefi devletlerde 1966–2012 arasında çoğu Roman binlerce kadın, çoğu zaman doğum sırasında ya da sezaryen sonrasında imzalatılan formlarla, aydınlatılmış onamları alınmadan kısırlaştırıldı. Avrupa İnsan Hakları Mahkemesi 2011'de V.C. – Slovakya kararında Sözleşme ihlali saptadı; Çekya 2021'de mağdurlara tazminat yasası çıkardı. Kanada'da Saskatoon Sağlık Bölgesi'nin 2017'de yaptırdığı dış inceleme, yerli kadınların doğum sırasında ya da hemen sonrasında tüp ligasyonuna yönlendirildiğini belgeledi; Kanada Senatosu İnsan Hakları Komitesi'nin 2021 ve 2022 raporları zorla ve baskıyla kısırlaştırmanın günümüze kadar sürdüğünü saptadı. ABD'de Senato Daimi Soruşturmalar Alt Komitesi'nin 15 Kasım 2022 tarihli raporu, Georgia'daki Irwin County göçmen gözaltı merkezinde tutulan kadınların aşırı, invaziv ve çoğu zaman gereksiz jinekolojik işlemlere maruz kalmış göründüğü sonucuna vardı. Hindistan'da hedef odaklı kısırlaştırma kamplarının geçmişi, 1975–1977 olağanüstü hal döneminde erkeklere uygulanan zorla vazektomilere uzanır; 8 Kasım 2014'te Bilaspur'daki bir kampta tüp ligasyonu sonrasında 13 kadın öldü ve Yüksek Mahkeme Eylül 2016'da Devika Biswas – Hindistan Birliği kararıyla kampların kapatılmasını istedi.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "1976 GAO incelemesi 12 IHS bölgesinin yalnızca 4'ünü kapsadığı için ulusal ölçeğin daha geniş olabileceği değerlendirilir; ancak GAO hastalarla görüşmediğini açıkça belirttiğinden rapor 3.406 işlemin tamamının geçerli onamsız yapıldığını tek başına kanıtlamaz. Peru'daki rakamlar resmî sağlık kayıtları ile insan hakları komisyonu dosyaları üzerinden belgelenmiştir.",
     "kaynaklar": [
@@ -2958,6 +3285,41 @@
         "kanit_notu": "Çekoslovakya ve Çekya'da 1966–2012 arasında hukuka aykırı kısırlaştırmaya maruz bırakılan kişiler için idari tazminat mekanizmasını kurar.",
         "url": "https://www.zakonyprolidi.cz/cs/2021-297",
         "url_etiketi": "Resmî Kanun Metni"
+      },
+      {
+        "tur": "Tıp Dergisi Haber Kaydı",
+        "referans": "R. Collier, 'Reports of coerced sterilization of Indigenous women in Canada mirrors shameful past', CMAJ, 189(33), 2017, E1080 (PMID: 28827444)",
+        "kanit_notu": "Saskatoon Sağlık Bölgesi'nin dış inceleme raporunu (Boyer ve Bartlett, Temmuz 2017) ve bölgenin yanıtını aktarır.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5566614/",
+        "url_etiketi": "PubMed Central"
+      },
+      {
+        "tur": "Mevzuat / Tutanak (Senato Komite Raporu)",
+        "referans": "Standing Senate Committee on Human Rights, Forced and Coerced Sterilization of Persons in Canada (Kanada Senatosu, Haziran 2021)",
+        "kanit_notu": "Yerli kadınların zorla ve baskıyla kısırlaştırılmasının tarihini ve sürmesini inceleyen meclis raporudur.",
+        "url": "https://sencanada.ca/content/sen/committee/432/RIDR/Reports/RIDR_ForcedSterilization_e.pdf",
+        "url_etiketi": "Senate of Canada"
+      },
+      {
+        "tur": "Mevzuat / Tutanak (Senato Alt Komite Raporu)",
+        "referans": "U.S. Senate Permanent Subcommittee on Investigations, Medical Mistreatment of Women in ICE Detention, Staff Report (15 Kasım 2022)",
+        "kanit_notu": "Irwin County gözaltı merkezindeki kadınlara uygulanan jinekolojik işlemlere ilişkin 18 aylık iki partili soruşturmanın bulgularını içerir.",
+        "url": "https://www.hsgac.senate.gov/imo/media/doc/2022-11-15%20PSI%20Staff%20Report%20-%20Medical%20Mistreatment%20of%20Women%20in%20ICE%20Detention.pdf",
+        "url_etiketi": "U.S. Senate (PSI)"
+      },
+      {
+        "tur": "Hakemli Dergi Başyazısı",
+        "referans": "N. Sarojini, B. Subha Sri, V. Ambhore & D. Venkatachalam, 'Bilaspur sterilisation deaths: evidence of oppressive population control policy', Indian Journal of Medical Ethics, 2015 (DOI: 10.20529/IJME.2015.001)",
+        "kanit_notu": "8 Kasım 2014 Bilaspur kampındaki ölümleri ve olağanüstü hal dönemindeki zorla vazektomilere uzanan arka planı ele alır.",
+        "url": "https://doi.org/10.20529/IJME.2015.001",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Mahkeme Kararı",
+        "referans": "Devika Biswas v. Union of India and Ors., Hindistan Yüksek Mahkemesi, 14 Eylül 2016 ((2016) 10 SCC 726)",
+        "kanit_notu": "Kısırlaştırma kamplarındaki koşullara ilişkin kamu yararı davasında verilen kararın tam metnidir.",
+        "url": "https://clpr.org.in/wp-content/uploads/2024/12/55.-Devika_Biswas_vs_Union_of_India_UOI_and_Ors_140920SC20161609161039231COM280422.pdf",
+        "url_etiketi": "CLPR (Karar Metni)"
       }
     ],
     "inclusion": {
@@ -2988,7 +3350,7 @@
       "Miskinler Tekkesi ve tecrit koğuşlarında ailesinden ve toplumdan gizlenerek yaşayan cüzzam hastaları"
     ],
     "direnis_ve_karsi_bellek": "Prof. Dr. Türkan Saylan ve ekibinin hastaların elini tutarak önyargıyı kırması, 1981–2002 arasında Sağlık Bakanlığı İstanbul Lepra Hastanesi (Bakırköy)'ni bilimsel tedavi ve sosyal rehabilitasyon merkezine dönüştürmesi ve 1986'da Uluslararası Gandhi Ödülü'ne uzanan halk sağlığı seferberliği.",
-    "bugunku_izi": "Kronik ve bulaşıcı hastalıklarda tecrit ve damgalama yerine erken tanı, ücretsiz tedaviye erişim ve sosyal içerme ilkeleri.",
+    "bugunku_izi": "Kronik ve bulaşıcı hastalıklarda tecrit ve damgalama yerine erken tanı, ücretsiz tedaviye erişim ve sosyal içerme ilkeleri. Japonya'da 1907–1996 arasında yürürlükte kalan cüzzam önleme mevzuatı hastaları sanatoryumlarda tecrit etti. Kumamoto Bölge Mahkemesi 11 Mayıs 2001'de tecrit politikasının anayasaya aykırı olduğuna hükmetti; hükümet karara itiraz etmedi ve eski hastalardan özür diledi. Aynı mahkeme 28 Haziran 2019'da devletin hastaların aileleri üzerinde yarattığı ayrımcılıktan da sorumlu olduğuna karar verdi ve bu karar da kesinleşti.",
     "kanit_seviyesi": "Hakemli Güncel Bilimsel Makale",
     "belirsizlik_ve_sinir": "Osmanlı Miskinler Tekkeleri ve 1980'lerde Türkiye'deki saha taramaları tıp tarihi ve hakemli *Leprosy Review* makaleleriyle doğrulanmıştır; ancak Cüzzamla Savaş Derneği ile Bakırköy/Sağlık Bakanlığı İstanbul Lepra Hastanesi (Bakırköy)'ne ait kurumsal kayıtların doğrudan çevrimiçi tıpkıbasım linki henüz açık erişimde bulunmadığından birincil arşiv kapısı yerine yalnızca hakemli yayınlar kaynak gösterilmektedir.",
     "kaynaklar": [
@@ -3019,6 +3381,20 @@
         "kanit_notu": "Sağlık Bakanlığı İstanbul Lepra Hastanesi hastalarındaki klinik sekel ve damgalanma yükünü Saylan dışı klinisyenlerce belgeleyen hakemli araştırma.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/9121331/",
         "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Resmî Kurum Açıklaması",
+        "referans": "Japonya Hükümeti, Kumamoto Bölge Mahkemesi'nin 11 Mayıs 2001 tarihli kararına ilişkin hükümet açıklaması (25 Mayıs 2001; geçici İngilizce çeviri)",
+        "kanit_notu": "Hükümetin cüzzam hastalarına tazminat kararına itiraz etmeme kararını kaydeder.",
+        "url": "https://japan.kantei.go.jp/koizumispeech/2001/0525seihuseimei_e.html",
+        "url_etiketi": "Kantei (Başbakanlık)"
+      },
+      {
+        "tur": "Kurumsal Kaynak",
+        "referans": "National Hansen's Disease Museum (Japonya), 'Issues Related to Hansen's Disease'",
+        "kanit_notu": "2001 kararını ve aile üyeleri lehine verilen 28 Haziran 2019 kararını aktarır.",
+        "url": "https://www.nhdm.jp/en/about/issue/",
+        "url_etiketi": "NHDM"
       }
     ],
     "kanit_alt_notu": "Hakemli Yayınlar (1988 Lepr Rev) · Kurumsal Hastane Arşivleri Çevrimiçi Tarama Bekliyor",
@@ -3058,7 +3434,7 @@
     ],
     "arastirma_notu_adsizlik": "Biko'nun adı dünyaca bilinir; aynı dönemde gözaltında ölen pek çok kişinin tıbbi kayıtları ise eksik ya da güvenilmezdir. Dosya sorumlu hekimleri adlarıyla değil rolleriyle anar.",
     "direnis_ve_karsi_bellek": "Nörolog Frances Ames, anatomi profesörü Phillip Tobias ve dört meslektaşı, kariyerleri ve güvenlikleri pahasına sekiz yıl süren hukuk mücadelesini yürüttü. Apartheid sonrasında Hakikat ve Uzlaşma Komisyonu sağlık sektörünün insan hakları ihlallerindeki rolünü ele aldı.",
-    "bugunku_izi": "Biko davası, hekimin gözaltındaki kişiye karşı sorumluluğunun devlete karşı sorumluluğundan önce geldiğini vurgulayan 'çifte sadakat' tartışmasının simge vakalarından biridir. İşkence ve kötü muameleyi belgeleme standardı olan İstanbul Protokolü de aynı ilkenin ürünüdür (bkz. ilgili dosya).",
+    "bugunku_izi": "Biko davası, hekimin gözaltındaki kişiye karşı sorumluluğunun devlete karşı sorumluluğundan önce geldiğini vurgulayan 'çifte sadakat' tartışmasının simge vakalarından biridir. İşkence ve kötü muameleyi belgeleme standardı olan İstanbul Protokolü de aynı ilkenin ürünüdür (bkz. ilgili dosya). Apartheid ordusunun 1981–1993 yılları arasında yürüttüğü gizli kimyasal ve biyolojik silah programı Project Coast'u Hakikat ve Uzlaşma Komisyonu 1998'de özel bir soruşturmayla inceledi; programın proje sorumlusunun bir hekim olması, tıbbi uzmanlığın devlet şiddeti programlarında nasıl kullanılabildiğini gösterir. Bu hekim hakkındaki meslek örgütü disiplin süreci 2026 itibarıyla sonuçlanmamıştır.",
     "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
     "belirsizlik_ve_sinir": "(1) Gözaltı ve ölüm tarihleri, hekimlerin bulguları ve 1985 mahkeme kararı resmî kayıtlar ve tıp etiği literatürüyle belgelidir. (2) Disiplin cezalarının kapsamı kaynaklara göre farklı aktarılır; dosya kesin ceza ayrıntısını genişletmeden aktarır. (3) Dosya hekimleri adlarıyla değil rolleriyle anar; amaç bireysel suçlama değil kurumsal mekanizmayı göstermektir. (4) Davayı açan altı hekimin tam listesi kaynaklara göre küçük farklar gösterir.",
     "kaynaklar": [
@@ -3087,6 +3463,27 @@
         "kanit_notu": "Tıp ve Diş Hekimliği Konseyi'nin disiplin işlemi açmama kararına yönelik çağdaş uluslararası tıp etiği tepkisi.",
         "url": "https://doi.org/10.1136/bmj.281.6247.1068",
         "url_etiketi": "DOI Kaydı"
+      },
+      {
+        "tur": "Resmî Komisyon Raporu",
+        "referans": "Truth and Reconciliation Commission of South Africa, Final Report, Cilt 2, Bölüm 6: 'Special Investigation: Chemical and Biological Warfare' (29 Ekim 1998)",
+        "kanit_notu": "Haziran–Temmuz 1998 duruşmalarına dayanan Project Coast soruşturmasının bulgularını içerir.",
+        "url": "https://www.polity.org.za/polity/govdocs/commissions/1998/trc/2chap6c.htm",
+        "url_etiketi": "TRC Final Report"
+      },
+      {
+        "tur": "Uluslararası Kurum Raporu",
+        "referans": "C. Gould & P. Folb, Project Coast: Apartheid's Chemical and Biological Warfare Programme (UNIDIR/2002/12; Birleşmiş Milletler Silahsızlanma Araştırma Enstitüsü, 2002)",
+        "kanit_notu": "Programın yapısını, askerî ve polis birimleriyle bağlantılarını ve hekimlerin rolünü inceleyen kapsamlı rapordur.",
+        "url": "https://digitallibrary.un.org/record/481899",
+        "url_etiketi": "UN Digital Library"
+      },
+      {
+        "tur": "Basın Kaydı",
+        "referans": "IOL, 'Dr Wouter Basson's appeal against disciplinary hearing denied by Gauteng High Court' (28 Temmuz 2026)",
+        "kanit_notu": "Meslek örgütü disiplin sürecinin mahkeme kararıyla devam ettiğini aktarır.",
+        "url": "https://iol.co.za/news/crime-and-courts/2026-07-28-dr-wouter-bassons-appeal-against-disciplinary-hearing-denied-by-gauteng-high-court/",
+        "url_etiketi": "IOL"
       }
     ],
     "inclusion": {
@@ -3720,6 +4117,76 @@
     "boardApproval": "2026-12-18 (Editör ve Dernek İç İncelemesi)"
   },
   {
+    "id": "hwang-ve-he-embriyo-arastirmasi-2004",
+    "baslik": "Kırılgan Bağışçılar ve Germ Hattı: Hwang Woo-suk'un Yumurta Toplama Uygulamaları (2002–2006) ve He Jiankui'nin Genom Düzenlemesi (2018–2019)",
+    "donem": "2002–2021",
+    "yil_siralama": 2004,
+    "cografya": "Seul (Güney Kore) ve Shenzhen (Çin)",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Güncel Teknoloji ve Veri Önyargısı",
+      "Ataerkillik ve Kadın Bedeni"
+    ],
+    "ozet": "Güney Koreli araştırmacı Hwang Woo-suk'un ekibi 2004 ve 2005'te Science dergisinde klonlanmış insan embriyolarından kök hücre elde ettiklerini duyurdu. Seul Ulusal Üniversitesi ve Kore Ulusal Biyoetik Komitesi'nin 2006 soruşturmaları, sonuçların uydurulduğunu ve araştırma için en az 119 kadından 2.000'i aşkın yumurta toplandığını ortaya koydu. Bağışçıların bir kısmına ücret ödenmiş ya da tüp bebek indirimi sağlanmış, iki bağışçı ekibin kendi araştırmacıları olmuştu. Science iki makaleyi Ocak 2006'da geri çekti; Kore Yüksek Mahkemesi Şubat 2014'te Hwang'a zimmet ve biyoetik yasasını ihlal etmekten verilen ertelenmiş hapis cezasını kesinleştirdi. Kasım 2018'de Çinli araştırmacı He Jiankui, genomları CRISPR ile düzenlenmiş embriyolardan ikiz kız çocukların doğduğunu açıkladı. Shenzhen'de bir mahkeme 30 Aralık 2019'da He'yi 'yasa dışı tıbbi uygulama' suçundan üç yıl hapis ve 3 milyon yuan para cezasına çarptırdı.",
+    "iktidar_faili_ve_mekanizma": "Laboratuvar hiyerarşisi içinde genç kadın araştırmacıların bağışçı olması; ücret ve tüp bebek indirimiyle bağışçı bulunması; yumurta toplamanın risklerinin ve araştırmanın amacının bağışçılara tam anlatılmaması (Ulusal Biyoetik Komitesi, 2006). He örneğinde ise hekimlik ruhsatı bulunmayan araştırmacıların, düzenlenmiş embriyoları üreme amacıyla kullanarak doğumla sonuçlanan bir klinik uygulama yürütmesi.",
+    "silinen_isimler": [
+      "Hwang'ın araştırması için yumurta veren, bir kısmı ağır yumurtalık hiperstimülasyon sendromu nedeniyle hastaneye yatırılan kadınlar; aralarında ekibin kendi araştırmacıları",
+      "Genomu düzenlenmiş embriyolardan doğan ve uzun dönem sağlık durumları bilinmeyen çocuklar"
+    ],
+    "arastirma_notu_adsizlik": "Genomu düzenlenmiş çocukların ve ailelerinin kimlikleri korunmuştur; dosya takma adları dahil hiçbir tanıtıcı bilgi kullanmaz. Yumurta bağışçıları da kayıtlarda adsızdır.",
+    "direnis_ve_karsi_bellek": "Kore Ulusal Biyoetik Komitesi'nin 2006 raporu, bağışçılara ödeme yapıldığını, ekip içi bağışların zorlamayla elde edildiğini ve bağışçıların riskler konusunda tam bilgilendirilmediğini kayda geçirdi; çok sayıda kadının ağır yumurtalık hiperstimülasyon sendromu nedeniyle hastaneye yatırıldığı belgelendi. He'nin açıklamasının ardından Dünya Sağlık Örgütü Aralık 2018'de çok disiplinli bir uzman danışma komitesi kurdu; komite 2021'de insan genom düzenlemesi için ilk küresel yönetişim önerilerini yayımladı.",
+    "bugunku_izi": "DSÖ önerileri insan genom düzenleme çalışmalarının kayıt altına alınmasını ve yasa dışı ya da etik dışı uygulamaların bildirilmesi için mekanizmalar kurulmasını öngörür. Hwang davası, araştırma için yumurta bağışında ücret, bağımlılık ilişkileri ve risk bilgilendirmesine ilişkin tartışmayı uluslararası biyoetiğin gündemine taşıdı. Türkiye'nin de tarafı olduğu Oviedo Sözleşmesi, insan genomunda kalıtsal değişiklik amaçlayan müdahalelere izin vermez (md. 13; bkz. Etik Çizelge). Yeni biyoteknolojilerde bağışçıların ve doğacak çocukların korunması, bilimsel ilerlemenin ortak güvencesidir.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "(1) Ekip içi bağışların zorlamayla elde edildiği tespiti Ulusal Biyoetik Komitesi raporuna dayanır; Hwang iddiaları başlangıçta reddetmişti. (2) Hwang dolandırıcılık suçlamasından beraat etti; mahkûmiyeti zimmet ve biyoetik yasası ihlaliyle sınırlıdır. (3) He'ye ilişkin karar bilgileri resmî açıklamalara dayanan hukuk literatürü üzerinden aktarılır; genomu düzenlenmiş çocukların uzun dönem sağlık durumu bilinmemektedir. (4) Her iki kişi de yaşamaktadır; dosya yalnızca kesinleşmiş mahkeme kararlarına ve resmî soruşturma bulgularına dayanır.",
+    "kaynaklar": [
+      {
+        "tur": "Birincil Kayıt · Dergi Geri Çekme Bildirimi",
+        "referans": "D. Kennedy, 'Editorial retraction', Science, 311(5759), 2006, 335 (PMID: 16410485; DOI: 10.1126/science.1124926)",
+        "kanit_notu": "Science dergisinin Hwang ekibinin 2004 ve 2005 makalelerini geri çektiği resmî bildirimdir.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16410485/",
+        "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Akademik Ansiklopedi Maddesi",
+        "referans": "A. S. Clay, 'Hwang Woo-suk's Use of Human Eggs for Research 2002–2005', Embryo Project Encyclopedia (12 Ağustos 2014; ISSN: 1940-5030)",
+        "kanit_notu": "Kore Ulusal Biyoetik Komitesi'nin 2006 raporuna dayanarak en az 119 kadından 2.000'i aşkın yumurta toplandığını, ekip içi bağışları, ücretli bağışçıları ve hastaneye yatışları aktarır.",
+        "url": "https://hdl.handle.net/10776/8145",
+        "url_etiketi": "Embryo Project Encyclopedia"
+      },
+      {
+        "tur": "Basın Kaydı (Nature Haber Blogu)",
+        "referans": "D. Cyranoski & S. B. Park, 'South Korean Supreme Court confirms Hwang's sentence', Nature News Blog (Şubat 2014)",
+        "kanit_notu": "Yüksek Mahkeme'nin zimmet ve biyoetik yasası ihlalinden verilen ertelenmiş hapis cezasını onadığını aktarır.",
+        "url": "https://blogs.nature.com/blog/south-korean-supreme-court-confirms-hwangs-sentence/",
+        "url_etiketi": "Nature"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "S. Liu, 'Legal reflections on the case of genome-edited babies', Global Health Research and Policy, 2020 (PMID: 32435694; DOI: 10.1186/s41256-020-00153-4)",
+        "kanit_notu": "30 Aralık 2019'da Shenzhen'de verilen 'yasa dışı tıbbi uygulama' mahkûmiyetini, cezaları ve sanıkların hekimlik ruhsatı bulunmadığı tespitini aktarır.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7222292/",
+        "url_etiketi": "PubMed Central"
+      },
+      {
+        "tur": "Uluslararası Kurum Belgesi",
+        "referans": "WHO Expert Advisory Committee on Developing Global Standards for Governance and Oversight of Human Genome Editing, Human Genome Editing: Recommendations (Dünya Sağlık Örgütü, 12 Temmuz 2021; ISBN 978-92-4-003038-1)",
+        "kanit_notu": "Aralık 2018'de kurulan uzman komitenin kayıt sistemleri, yasa dışı ve etik dışı uygulamaların bildirilmesi ve uluslararası işbirliğine ilişkin önerilerini içerir.",
+        "url": "https://www.who.int/publications/i/item/9789240030381",
+        "url_etiketi": "WHO"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": "Yeni biyoteknoloji araştırmalarında hiyerarşi, ücret ve hız baskısı altında bağışçıların ve doğacak çocukların korunmasına ilişkin onam ve denetim güvencelerinin aşılması; zararın geri çekme, mahkûmiyet ve küresel yönetişim önerileriyle tanınması."
+  },
+  {
     "id": "silikozis-ve-kot-taslama-iscileri-2005",
     "baslik": "Kayıt Dışı İşçi Bedeni ve Hekim Dayanışması: Kot Taşlama İşçilerinde Silikozis Mücadelesi",
     "donem": "2005–2011 (Küresel Arka Plan: 1930–Günümüz)",
@@ -3783,6 +4250,83 @@
     "pairMechanism": null
   },
   {
+    "id": "organ-ticareti-ve-istanbul-bildirgesi-2008",
+    "baslik": "Organ Ticareti ve Nakil Turizmi: Priştine Medicus Davası ve İstanbul Bildirgesi (2008–2018)",
+    "donem": "2008–2018",
+    "yil_siralama": 2008,
+    "cografya": "Priştine (Kosova) ve İstanbul (Türkiye)",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Sınıf Ayrımı ve Yoksulluk",
+      "Kamu Sağlığı Yönetişimi ve Şeffaflık"
+    ],
+    "ozet": "Uluslararası Nakil Derneği ile Uluslararası Nefroloji Derneği, 30 Nisan–2 Mayıs 2008'de İstanbul'da bir zirve topladı. Zirvede kabul edilen İstanbul Bildirgesi, organ ticaretini, nakil ticarileşmesini ve nakil turizmini tanımladı ve yasaklanmasını önerdi. Bildirge, organlarını satan yoksul insanların ister kendi ülkelerindeki varlıklı kişilerce ister yurt dışından gelen nakil turistlerince sömürüldüğünü vurguladı. Aynı yıl Kasım 2008'de Priştine yakınlarındaki özel Medicus Kliniği'nde yasa dışı böbrek nakilleri ortaya çıktı. Basın haberlerine göre vericiler Türkiye ve eski Sovyet ülkelerinin yoksul bölgelerinden para vaadiyle getirilmişti. Priştine Temel Mahkemesi 29 Nisan 2013'te klinik sahibi ürolog dahil beş kişiyi insan ticareti ve organize suçtan mahkûm etti. Karar 2016'da bozuldu; 2018'deki yeniden yargılamada klinik sahibi ile anestezi uzmanı yeniden mahkûm edildi.",
+    "iktidar_faili_ve_mekanizma": "Yoksul insanların para vaadiyle organ vermeye yöneltilmesi; aracılar, özel klinikler ve yüksek ücret ödeyebilen alıcılardan oluşan sınır ötesi bir ağ; zayıf kurumsal denetim ve sınır ötesi soruşturmanın güçlüğü. İstanbul Bildirgesi'ne göre internetin kolaylaştırdığı iletişim ve varlıklı ülkelerdeki hastaların organ satın almak için yurt dışına gitmeye istekli olması, organ ticaretini ve nakil turizmini küresel bir soruna dönüştürdü.",
+    "silinen_isimler": [
+      "Para vaadiyle Priştine'ye getirilen ve böbreklerini veren yoksul vericiler; basın haberlerine göre birçoğu Türkiye ve eski Sovyet ülkelerinden",
+      "Mahkeme kararlarında yalnızca baş harfleriyle görünen tanıklar ve vericiler"
+    ],
+    "arastirma_notu_adsizlik": "Mahkeme kararları vericileri ve tanıkları koruma amacıyla baş harfleriyle anar; dosya da kimlik bilgisi kullanmaz.",
+    "direnis_ve_karsi_bellek": "İstanbul Bildirgesi 135'i aşkın ulusal ve uluslararası tıp derneği ve kamu kurumu tarafından desteklendi; 2010'da kurulan İstanbul Bildirgesi Gözetim Grubu ilkelerin yaygınlaşması için çalıştı. Medicus davası, organ ticaretinin tahmini boyutuna karşın çok az davanın yargıya taşınabildiği bir alanda, insan ticareti olarak kovuşturulan nadir davalardan biri oldu (Ambagtsheer, 2021).",
+    "bugunku_izi": "Bildirge 2018'de güncellendi; yeni baskı, organ ticaretinin ve organ alma amaçlı insan ticaretinin yasaklanmasını ve suç olarak tanımlanmasını, ülkelerin organ bağışı ve naklinde kendine yeterliliğe yönelmesini önerir. Türkiye'nin de tarafı olduğu Oviedo Sözleşmesi, insan bedeninin ve parçalarının bu niteliğiyle maddi kazanç kaynağı yapılamayacağını hükme bağlar (md. 21; bkz. Etik Çizelge). Organ bağışını artırmak ile vericiyi sömürüye karşı korumak, nakil tıbbının ortak geleceği için birlikte gözetilmesi gereken iki hedeftir.",
+    "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
+    "belirsizlik_ve_sinir": "(1) Vericilerin geldiği ülkeler ve vaat edilen ücretler mahkeme kararından ve basın haberlerinden aktarılır; verici ve nakil sayıları kaynaklar arasında değişir. (2) Dosya kişi adı vermez; yargılanmamış ya da firari sanıklar hakkında hiçbir sonuç çıkarılmaz ve yalnızca mahkeme kararlarına dayanılır. (3) Dosya yalnızca 2008 olaylarını kapsar; Kosova'daki savaş dönemine ilişkin ayrı iddialar bu dosyanın konusu değildir.",
+    "kaynaklar": [
+      {
+        "tur": "Mahkeme Kararı",
+        "referans": "Basic Court of Pristina, P 309/10 ve P 340/10, Judgment (29 Nisan 2013; EULEX tarafından yayımlanan anonimleştirilmiş İngilizce metin)",
+        "kanit_notu": "Medicus Kliniği'nde 2008 boyunca gerçekleştirilen yasa dışı böbrek nakillerine ilişkin insan ticareti ve organize suç mahkûmiyetlerini içerir.",
+        "url": "https://eulex-kosovo.eu/eul/repository/docs/2503-P309_2010_TJ_Eng_Redacted.pdf",
+        "url_etiketi": "EULEX (Karar Metni)"
+      },
+      {
+        "tur": "Uluslararası Bildirge",
+        "referans": "Steering Committee of the Istanbul Summit, 'Organ trafficking and transplant tourism and commercialism: the Declaration of Istanbul', The Lancet, 372(9632), 2008, 5–6",
+        "kanit_notu": "İstanbul zirvesinin organ ticareti, nakil ticarileşmesi ve nakil turizmine ilişkin tanımlarını ve ilkelerini sunar.",
+        "url": "https://declarationofistanbul.org/images/Policy_Documents/Declaration%20of%20Istanbul_2008.pdf",
+        "url_etiketi": "Declaration of Istanbul (2008)"
+      },
+      {
+        "tur": "Uluslararası Bildirge",
+        "referans": "The Declaration of Istanbul on Organ Trafficking and Transplant Tourism (2018 Edition); Transplantation, 103(2), 2019, 218–219 (DOI: 10.1097/TP.0000000000002540)",
+        "kanit_notu": "Organ ticaretinin ve organ alma amaçlı insan ticaretinin yasaklanması ve suç olarak tanımlanması ilkesini ve 135'i aşkın kuruluşun desteğini kaydeder.",
+        "url": "https://www.declarationofistanbul.org/images/documents/doi_2018_English.pdf",
+        "url_etiketi": "Declaration of Istanbul (2018)"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "F. Ambagtsheer, 'Understanding the challenges to investigating and prosecuting organ trafficking: a comparative analysis of two cases', Trends in Organized Crime, 2021 (DOI: 10.1007/s12117-021-09421-2)",
+        "kanit_notu": "Medicus davasının insan ticareti olarak kovuşturulduğunu ve sınır ötesi işbirliği ile kurumsal engellerin soruşturmayı zorlaştırdığını inceler.",
+        "url": "https://doi.org/10.1007/s12117-021-09421-2",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "D. E. Martin, K. Van Assche, B. Domínguez-Gil, M. López-Fraga, R. García Gallont, E. Muller & A. M. Capron, 'Strengthening Global Efforts to Combat Organ Trafficking and Transplant Tourism: Implications of the 2018 Edition of the Declaration of Istanbul', Transplantation Direct, 5(3), 2019, e433 (DOI: 10.1097/TXD.0000000000000872)",
+        "kanit_notu": "Bildirgenin 2018 baskısının ilkelerini ve uygulamadaki sonuçlarını açıklayan yorum makalesidir.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6411225/",
+        "url_etiketi": "PubMed Central"
+      },
+      {
+        "tur": "Basın Kaydı",
+        "referans": "Reuters / Euronews, 'Kosovo doctors' organ trafficking convictions confirmed' (24 Mayıs 2018)",
+        "kanit_notu": "2016'da bozulan kararın ardından yapılan yeniden yargılamada klinik sahibi ürolog ile anestezi uzmanının yeniden mahkûm edildiğini aktarır.",
+        "url": "https://www.euronews.com/2018/05/24/kosovo-doctors-organ-trafficking-convictions-confirmed",
+        "url_etiketi": "Euronews"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
+    "boardApproval": null,
+    "pairMechanism": null
+  },
+  {
     "id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014",
     "baslik": "Doğum Odalarında Dinlenmeyen Sesler: Obstetrik Saygısızlık ve Anne Ölümü Eşitsizliği",
     "donem": "1847–Günümüz (Dönüm: 2014–2019)",
@@ -3802,7 +4346,7 @@
       "Doğum sırasında tıbbi gereklilik açıklaması ve onamı olmaksızın uygulanan rutin müdahalelere, saygısızlığa veya geç tanıya maruz kalan kadınlar"
     ],
     "direnis_ve_karsi_bellek": "Semmelweis'in el hijyeni gözlemiyle başlattığı kurumsal mücadele; Latin Amerika'da 'obstetrik şiddet' kavramının yasalara girmesi; Wanda Irving'in kurduğu 'Dr. Shalon's Maternal Action Project' ve DSÖ'nün 2014 'Saygılı Anne Bakımı' bildirgesi.",
-    "bugunku_izi": "Modern obstetrik ve jinekolojide klinik güvenliği saygılı dinleme, aydınlatılmış onam, doğum sonrası uyarı işaretlerinin ciddiyetle izlenmesi (CDC 'Hear Her' kampanyası) ve ırksal/sınıfsal eşitlikle birleştirme gerekliliği.",
+    "bugunku_izi": "Modern obstetrik ve jinekolojide klinik güvenliği saygılı dinleme, aydınlatılmış onam, doğum sonrası uyarı işaretlerinin ciddiyetle izlenmesi (CDC 'Hear Her' kampanyası) ve ırksal/sınıfsal eşitlikle birleştirme gerekliliği. İrlanda'da doğumda leğen kemiğinin ana eklemlerinden birinin kesildiği simfizyotomi ameliyatı, BM İnsan Hakları Komitesi'nin 2014 tespitine göre 1944–1987 arasında yaklaşık 1.500 kız çocuğu ve kadına özgür ve bilgilendirilmiş onamları olmadan uygulandı; Komite hızlı, bağımsız ve kapsamlı bir soruşturma başlatılmasını istedi.",
     "kanit_seviyesi": "Hakemli Güncel Bilimsel Makale",
     "belirsizlik_ve_sinir": "Hastane temelli doğum bakımı anne ve bebek ölümlerini tarih boyunca dramatik biçimde azaltmıştır; ancak Semmelweis'in Viyana verileri (1840–1846 dönemi ortalaması) ve 2019 CDC bulguları teknik kapasitenin tek başına yetmediğini, saygılı dinleme ve eşit bakım kalitesinin ayrılmaz olduğunu gösterir. 1847 Viyana gözlemi ile 2014–2019 dönemindeki anne ölümü eşitsizliği arasında doğrudan bir nedensellik bağı değil, klinik kanıtın ve kadınların bildirimlerinin kurumsal otoritece göz ardı edilmesine ilişkin tarihsel bir paralellik kurulmaktadır.",
     "kaynaklar": [
@@ -3833,6 +4377,13 @@
         "kanit_notu": "Viyana Genel Hastanesi 1. ve 2. kliniklerinin 1840–1846 dönemindeki anne ölüm oranlarını (1.000 doğumda 98,4'e karşı 36,2) ve Semmelweis'ın 1847 el yıkama müdahalesinin istatistiksel değerlendirmesini sunar.",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776/",
         "url_etiketi": "PubMed Central (PMC3807776)"
+      },
+      {
+        "tur": "Uluslararası Kurum Belgesi",
+        "referans": "UN Human Rights Committee, Concluding observations on the fourth periodic report of Ireland, CCPR/C/IRL/CO/4 (19 Ağustos 2014), simfizyotomi paragrafı",
+        "kanit_notu": "Yaklaşık 1.500 kız çocuğu ve kadına 1944–1987 arasında onamsız simfizyotomi uygulandığını ve soruşturma çağrısını kaydeder.",
+        "url": "https://digitallibrary.un.org/record/779408",
+        "url_etiketi": "UN Digital Library"
       }
     ],
     "inclusion": {
@@ -3914,6 +4465,74 @@
       "k5": true
     },
     "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
+  },
+  {
+    "id": "li-wenliang-salgin-ve-bildirim-yukumlulugu-2020",
+    "baslik": "Salgında Susturulan Uyarı: Li Wenliang, Erken Bildirim ve Uluslararası Sağlık Tüzüğü (2019–2025)",
+    "donem": "2019–2025",
+    "yil_siralama": 2020,
+    "cografya": "Wuhan, Hubei (Çin) ve Cenevre (DSÖ)",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Kamu Sağlığı Yönetişimi ve Şeffaflık"
+    ],
+    "ozet": "Wuhan Merkez Hastanesi'nde göz hekimi olan Li Wenliang, 30 Aralık 2019'da meslektaşlarının bulunduğu bir mesajlaşma grubunda SARS benzeri bir hastalığa ilişkin vakalar konusunda uyarı paylaştı; uyarı, meslektaşlarının korunma önlemi almasına yardımcı oldu. Birkaç gün sonra polis tarafından çağrıldı ve 'internette asılsız bilgi yaymak' gerekçesiyle hakkında düzenlenen kınama belgesini imzaladı. İşine dönen Li, bir hastadan hastalığı kaptı ve 7 Şubat 2020'de 33 yaşında öldü. Ulusal Denetim Komisyonu'nun 19 Mart 2020'de yayımlanan soruşturma raporu, kınamanın uygunsuz olduğunu ve kolluk usullerine uyulmadığını belirterek kınamanın geri alınmasını ve sorumluların hesap vermesini istedi; Wuhan polisi kınamayı geri aldı ve aileden özür diledi.",
+    "iktidar_faili_ve_mekanizma": "Salgının ilk günlerinde hekimler arasında paylaşılan klinik uyarıların kamu düzeni ve 'asılsız bilgi' çerçevesinde ele alınması; kolluk müdahalesinin, sağlık bilgisinin bilimsel ve kurumsal kanallarda değerlendirilmesinin önüne geçmesi; bilgi akışı üzerindeki idari denetim ile halk sağlığının erken uyarı ihtiyacı arasındaki gerilim.",
+    "silinen_isimler": [
+      "Çin makamlarının 14 Şubat 2020 itibarıyla enfekte olduğunu açıkladığı 1.716 sağlık çalışanı ve salgının ilk aylarında yaşamını yitiren cephe sağlık çalışanları"
+    ],
+    "arastirma_notu_adsizlik": "Li'nin adı ölümünün ardından geniş bir kamusal yasla bilinir hâle geldi; salgının ilk haftalarında hastalanan sağlık çalışanlarının çoğu ise yalnızca resmî sayılarda görünür.",
+    "direnis_ve_karsi_bellek": "Li'nin ölümü Çin'de geniş bir yasa ve yerel makamların ilk tepkisine yönelik eleştirilere yol açtı; Ulusal Sağlık Komisyonu ve ilgili kurumlar 4 Mart 2020'de Li'yi salgınla mücadelede öne çıkan sağlık çalışanları arasında onurlandırdı. Uluslararası tıp dergileri Li'yi erken bildirimin ve cephe sağlık çalışanlarının yüzü olarak andı.",
+    "bugunku_izi": "COVID-19 deneyiminin ardından Dünya Sağlık Asamblesi Haziran 2024'te Uluslararası Sağlık Tüzüğü'nde (2005) değişiklikler kabul etti; değişiklikler 19 Eylül 2025'te yürürlüğe girdi. Salgınların erken saptanması, açık ve hızlı bildirime ve sağlık çalışanlarının uyarılarının cezalandırılmak yerine değerlendirilmesine bağlıdır; bu ilke, sınır tanımayan salgınlara karşı ortak güvenliğin temelidir.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "(1) Uyarı mesajının içeriği ve polis görüşmesinin ayrıntıları resmî soruşturma raporunun aktarımı ve dönemin yayınları üzerinden verilir. (2) Erken uyarının değerlendirilmesindeki gecikmenin salgının seyrine etkisi ölçülemez; dosya nedensellik iddiasında bulunmaz. (3) Dosya kolluk görevlileri için bireysel ad vermez ve salgının kökenine ilişkin tartışmalara girmez.",
+    "kaynaklar": [
+      {
+        "tur": "Resmî Komisyon Raporu (Xinhua Aktarımı)",
+        "referans": "Xinhua, 'China releases investigation report on issues concerning Dr. Li Wenliang' (19 Mart 2020) — Ulusal Denetim Komisyonu soruşturma raporunun resmî aktarımı",
+        "kanit_notu": "Kınamanın uygunsuz olduğunu ve kolluk usullerine uyulmadığını, kınamanın geri alınmasını istediğini ve Li'nin 4 Mart 2020'de onurlandırıldığını aktarır.",
+        "url": "https://www.xinhuanet.com/english/2020-03/19/c_138896212.htm",
+        "url_etiketi": "Xinhua"
+      },
+      {
+        "tur": "Ölüm İlanı",
+        "referans": "A. Green, 'Li Wenliang', The Lancet, 395(10225), 2020, 682 (DOI: 10.1016/S0140-6736(20)30382-2)",
+        "kanit_notu": "Li'nin 30 Aralık 2019 uyarısını, polis tarafından çağrılmasını, hastalığa yakalanmasını ve ölümünün yarattığı tepkiyi aktaran ölüm ilanıdır.",
+        "url": "https://doi.org/10.1016/S0140-6736(20)30382-2",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Hakemli Dergi Başyazısı",
+        "referans": "E. Petersen, D. Hui, D. H. Hamer vd., 'Li Wenliang, a face to the frontline healthcare worker. The first doctor to notify the emergence of the SARS-CoV-2 (COVID-19) outbreak', International Journal of Infectious Diseases, 93, 2020, 205–207 (PMID: 32142979; DOI: 10.1016/j.ijid.2020.02.052)",
+        "kanit_notu": "Salgın yanıtında açıklık, şeffaflık ve hızlı bildirimin önemini ve sağlık çalışanlarının karşılaştığı riskleri tartışır.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7129692/",
+        "url_etiketi": "PubMed Central"
+      },
+      {
+        "tur": "Uluslararası Kurum Belgesi",
+        "referans": "World Health Organization, 'Amended International Health Regulations enter into force' (basın açıklaması, 19 Eylül 2025)",
+        "kanit_notu": "Uluslararası Sağlık Tüzüğü'nde 2024'te kabul edilen değişikliklerin 19 Eylül 2025'te yürürlüğe girdiğini duyurur.",
+        "url": "https://www.who.int/news/item/19-09-2025-amended-international-health-regulations-enter-into-force",
+        "url_etiketi": "WHO"
+      },
+      {
+        "tur": "Basın Kaydı",
+        "referans": "Radio Free Asia, 'China Exonerates Late Whistleblowing Doctor Li Wenliang' (20 Mart 2020)",
+        "kanit_notu": "Wuhan polisinin kınamayı geri aldığını ve aileden özür dilediğini aktarır.",
+        "url": "https://www.rfa.org/english/news/china/wuhan-doctor-03202020122023.html",
+        "url_etiketi": "Radio Free Asia"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
     "boardApproval": null,
     "pairMechanism": null
   },

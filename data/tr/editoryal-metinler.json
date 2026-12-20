@@ -113,6 +113,13 @@
   ],
   "guncelleme_gunlugu": [
     {
+      "tarih": "20 Aralık 2026",
+      "surum": "v2.7.0",
+      "baslik": "Kapsam Taraması: 6 Yeni Dosya, 11 Dosyaya Karşılaştırma ve 6 Yeni Etik Eşik",
+      "aciklama": "Eksen, dönem ve coğrafya boşluklarını kapatmak için yapılan sistematik taramanın ardından K1–K5 ölçütlerini karşılayan 6 yeni dosya arşive eklendi (toplam 70 dosya): Bogdanov'un kan değişimi deneyleri (1924–1928), Pernkopf anatomi atlası ve Viyana Protokolü (1938–2023), Porton Down ve Montreal güvenlik deneyleri (1948–1965), Hwang Woo-suk ve He Jiankui (2002–2021), organ ticareti ve İstanbul Bildirgesi (2008–2018) ile Li Wenliang ve Uluslararası Sağlık Tüzüğü (2019–2025). Bulaşıcı Hastalıklar Yasaları, Barbacena, Cutter, Cumberlege incelemesi, İrlanda Anne-Bebek Evleri aşı denemeleri, Bhopal, Fransa kontamine kan davası, Kanada, ABD ve Hindistan'daki zorla kısırlaştırmalar, Japonya cüzzam tecridi, Project Coast ve İrlanda simfizyotomisi ilgili dosyalara karşılaştırma olarak işlendi. Etik Çizelge'ye Malta Bildirgesi (1991), Oviedo Sözleşmesi (1997), İstanbul Bildirgesi (2008), Viyana Protokolü (2017), DSÖ genom düzenleme önerileri (2021) ve Uluslararası Sağlık Tüzüğü 2024 değişiklikleri eklendi (toplam 41 eşik). Dosya numaraları kronolojik sıraya göre yeniden düzenlendi.",
+      "bagli_vaka_id": "organ-ticareti-ve-istanbul-bildirgesi-2008"
+    },
+    {
       "tarih": "19 Aralık 2026",
       "surum": "v2.6.1",
       "baslik": "Yeni Zelanda 'Talihsiz Deney' Dosyası, Balmis Seferi, Isabel Zendal ve Arşiv Doğrulamaları",

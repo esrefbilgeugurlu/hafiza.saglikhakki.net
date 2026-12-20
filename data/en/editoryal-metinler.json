@@ -113,6 +113,13 @@
   ],
   "guncelleme_gunlugu": [
     {
+      "tarih": "December 20, 2026",
+      "surum": "v2.7.0",
+      "baslik": "Coverage Review: 6 New Dossiers, Comparisons in 11 Dossiers and 6 New Ethics Milestones",
+      "aciklama": "Following a systematic review of gaps by axis, period and geography, 6 new dossiers meeting criteria K1–K5 were added (70 total): Bogdanov's blood-exchange experiments (1924–1928), Pernkopf's anatomical atlas and the Vienna Protocol (1938–2023), the Porton Down and Montreal security experiments (1948–1965), Hwang Woo-suk and He Jiankui (2002–2021), organ trafficking and the Declaration of Istanbul (2008–2018), and Li Wenliang and the International Health Regulations (2019–2025). The Contagious Diseases Acts, Barbacena, the Cutter incident, the Cumberlege review, vaccine trials in Irish mother and baby homes, Bhopal, the French contaminated blood affair, forced sterilization in Canada, the United States and India, Japan's leprosy segregation, Project Coast and Irish symphysiotomy were integrated into related dossiers as comparisons. The Ethics Timeline gained the Declaration of Malta (1991), the Oviedo Convention (1997), the Declaration of Istanbul (2008), the Vienna Protocol (2017), the WHO genome editing recommendations (2021) and the 2024 amendments to the International Health Regulations (41 milestones in total). Dossier numbers were renumbered in chronological order.",
+      "bagli_vaka_id": "organ-ticareti-ve-istanbul-bildirgesi-2008"
+    },
+    {
       "tarih": "December 19, 2026",
       "surum": "v2.6.1",
       "baslik": "New Zealand 'Unfortunate Experiment' Dossier, Balmis Expedition, Isabel Zendal & Archival Audits",

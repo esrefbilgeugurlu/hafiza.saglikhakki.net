@@ -86,7 +86,7 @@
     "kapsam": "Ottoman Empire",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "low",
-    "kaynak_sayisi": 3,
+    "kaynak_sayisi": 5,
     "ozet": "Beginning with the opening of the Midwifery Class at the Imperial Medical School in 1842–1843, Ottoman childbirth reforms followed a dual trajectory. They opened formal state-supervised training and licensing for educated women midwives. Simultaneously, medical print disparaged traditional female midwives in medical print as 'ignorant hags' and elevating male obstetric authority inside urban hospitals. In practice, traditional midwives were never eradicated, and home births attended by women remained dominant across Anatolia and among the urban poor throughout the 20th century. In late-century syphilis policing (the 1884 Sixth Municipal District regulation and 1915 Regulation on Venereal Diseases), compulsory weekly examinations and confinement fell asymmetrically on sex workers and poor women while male clients were exempted.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/osmanli-ebelik-ve-frengi-denetimi"
   },
@@ -125,7 +125,7 @@
     "kapsam": "Ottoman to Republic / Türkiye",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "low",
-    "kaynak_sayisi": 3,
+    "kaynak_sayisi": 6,
     "ozet": "In November 1873 it was decided to move the patients of the Süleymaniye asylum to the Toptaşı barracks in Üsküdar, citing an illness that had broken out among them and the inadequacy of the building. The transfer was completed by February 1874, opening the institutional era of modern psychiatry in the Ottoman Empire. Despite chief physician Luigi Mongeri's landmark reforms abolishing physical chains and advocating humane care, chronic underfunding, imperial wars, and severe overcrowding turned Toptaşı into a harsh space of confinement for destitute and abandoned patients until its 1927 transfer to Bakırköy.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/toptasi-bimarhanesi-1873"
   },
@@ -273,6 +273,19 @@
     "url": "https://hafiza.saglikhakki.net/en/atlas/erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926"
   },
   {
+    "id": "bogdanov-kan-degisimi-ve-genclestirme-vaadi-1926",
+    "yil_siralama": 1926,
+    "donem": "1924–1928 (Present-Day Trace: 2019–2024)",
+    "baslik": "Unproven Rejuvenation and State Patronage: Bogdanov's Blood-Exchange Experiments (1924–1928)",
+    "cografya": "Moscow, USSR",
+    "kapsam": "Global",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "sensitivity": "low",
+    "kaynak_sayisi": 5,
+    "ozet": "Physician, philosopher and early Bolshevik leader Alexander Bogdanov (1873–1928), who left the party in 1909, believed that exchanging blood would do more than replace lost blood: it would stimulate and rejuvenate the body. From 1924 he carried out mutual blood exchanges with colleagues, first at home and then at a private hospital. In 1925 he submitted a proposal to the People's Commissariat for Health. The Council of Labour and Defence decided on 26 February 1926 to create an institute. In March 1926 an order signed by People's Commissar for Health Nikolai Semashko founded the world's first institute of blood transfusion, with Bogdanov as director. Having undergone 11 exchanges himself, Bogdanov suffered a severe transfusion reaction hours after a 12th exchange with a student in 1928. He died on 7 April 1928.",
+    "url": "https://hafiza.saglikhakki.net/en/atlas/bogdanov-kan-degisimi-ve-genclestirme-vaadi-1926"
+  },
+  {
     "id": "kuresel-ojeni-ve-aktion-t4-1927",
     "yil_siralama": 1927,
     "donem": "1927–1975",
@@ -307,7 +320,7 @@
     "kapsam": "Global",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "sensitivity": "low",
-    "kaynak_sayisi": 10,
+    "kaynak_sayisi": 12,
     "ozet": "Modern pharmacovigilance and clinical safety oversight emerged from two landmark regulatory failures. [Lübeck · 1930]: In Lübeck, Germany, oral BCG tuberculosis vaccine lots accidentally cross-contaminated in a local laboratory with virulent human tubercle bacilli (the Kiel strain) were given to 251 newborns. Historical accounts long cited 72 infant deaths, though a 2022 pathological reassessment established 67 confirmed tuberculosis deaths. The disaster prompted the February 28, 1931 German Reich Guidelines on Human Experimentation (Richtlinien).\n\n[United States · 1937] Seven years later, S.E. Massengill Co. marketed 'Elixir Sulfanilamide' dissolved in toxic diethylene glycol without toxicity testing; over 100 deaths drove passage of the 1938 U.S. Federal Food, Drug, and Cosmetic Act requiring premarket safety proof.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/lubeck-bcg-ve-elixir-sulfanilamide-1930"
   },
@@ -349,6 +362,19 @@
     "kaynak_sayisi": 3,
     "ozet": "Across two continents, institutionalized mental-health and disabled patients were subjected to invasive procedures and human experiments without their own consent—exposing a shared mechanism of institutional consent failure. [Lobotomy Waves · 1935–1950s]: After Portuguese neurologist António Egas Moniz pioneered prefrontal leucotomy in 1935—and received the 1949 Nobel Prize—psychosurgery expanded rapidly. In the U.S., roughly 60% of lobotomy patients under figures such as Walter Freeman were women. Rosemary Kennedy was incapacitated in 1941 at age 23 under paternal authorization without her own consent.\n\n[Vipeholm · 1945–1955, Sweden] At Vipeholm Hospital, institutionalized patients with intellectual disabilities were fed sticky, sugar-heavy toffees without valid consent to induce and measure severe dental decay.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/lobotomi-ve-vipeholm-engellilik-1935"
+  },
+  {
+    "id": "pernkopf-atlasi-ve-viyana-protokolu-1938",
+    "yil_siralama": 1938,
+    "donem": "1938–2023",
+    "baslik": "The Legacy of Unethically Obtained Knowledge: Pernkopf's Anatomical Atlas and the Vienna Protocol (1938–2023)",
+    "cografya": "Vienna, Austria",
+    "kapsam": "Global",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "sensitivity": "medium",
+    "kaynak_sayisi": 5,
+    "ozet": "Eduard Pernkopf, head of the University of Vienna's Institute of Anatomy, is known for a detailed atlas of topographical anatomy that he began in the 1930s and whose first volume appeared in 1937. After Austria's annexation by Nazi Germany in March 1938, Pernkopf became dean of the medical faculty. During the war the institute he led received the bodies of at least 1,377 people executed by the Nazi judicial system. Among them were people executed for their political views or acts of resistance and at least seven Jewish victims. In 1998 a commission appointed by the University of Vienna concluded that a considerable number of the atlas illustrations had in all likelihood been made using the bodies of these victims. Printing of the atlas and licensing of its illustrations had stopped in 1994.",
+    "url": "https://hafiza.saglikhakki.net/en/atlas/pernkopf-atlasi-ve-viyana-protokolu-1938"
   },
   {
     "id": "ravensbruck-ve-birim-731",
@@ -437,9 +463,22 @@
     "kapsam": "Global",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "sensitivity": "low",
-    "kaynak_sayisi": 5,
+    "kaynak_sayisi": 7,
     "ozet": "Two distinct reproductive health products illustrate a shared mechanism in which clinical efficacy, regulatory oversight, and risk disclosure to women failed. [DES · 1953–1971]: Synthetic estrogen DES (diethylstilbestrol) continued to be prescribed to millions of pregnant women for 18 years even after Dieckmann et al. (1953) showed it failed to prevent miscarriages. In 1971, Herbst et al. linked prenatal DES exposure to rare clear-cell vaginal adenocarcinoma in 'DES daughters.'\n\n[Dalkon Shield · 1970–1976] Tatum et al. (1975) demonstrated in JAMA that the Dalkon Shield IUD's multifilament tail could wick vaginal bacteria upward via capillary action. The CDC's 1983 epidemiological assessment documented an approximately fivefold higher risk of pelvic inflammatory disease compared with other IUDs.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/des-ve-dalkon-shield-kadin-sagligi-1953"
+  },
+  {
+    "id": "porton-down-ve-montreal-guvenlik-deneyleri-1953",
+    "yil_siralama": 1953,
+    "donem": "1948–1965 (Reckoning: 1986–2025)",
+    "baslik": "Experiments in the Name of Security in the Cold War: Porton Down Nerve Agent Tests and Montreal 'Depatterning' (1948–1965)",
+    "cografya": "Porton Down, Wiltshire (United Kingdom) and Montreal, Quebec (Canada)",
+    "kapsam": "Global",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "sensitivity": "medium",
+    "kaynak_sayisi": 7,
+    "ozet": "On 6 May 1953, at Britain's Porton Down chemical warfare research facility, liquid sarin was applied to the arm of Ronald Maddison, a 20-year-old Royal Air Force engineer who had taken part in the tests as a 'volunteer'. He died the same day. A secret inquest in 1953 returned a verdict of misadventure; at a new inquest in 2004 the jury returned a verdict of unlawful killing. In the same years, at the Allan Memorial Institute in Montreal, psychiatrist D. Ewen Cameron subjected patients who had come with depression and other complaints to 'depatterning'. The procedure combined intensive electroshock, weeks of drug-induced sleep and recorded messages played over and over, with the aim of erasing patterns of thought. This work was funded in part through covert channels linked to the U.S. Central Intelligence Agency (CIA) and in part by Canadian government research grants.",
+    "url": "https://hafiza.saglikhakki.net/en/atlas/porton-down-ve-montreal-guvenlik-deneyleri-1953"
   },
   {
     "id": "porto-riko-enovid-denemeleri-1956",
@@ -463,7 +502,7 @@
     "kapsam": "Global",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "low",
-    "kaynak_sayisi": 4,
+    "kaynak_sayisi": 6,
     "ozet": "At New York's Willowbrook State School for children with intellectual disabilities, researchers intentionally infected children with hepatitis virus to study vaccine development, pressuring desperate parents by linking admission to research consent. In 1966, Harvard anesthesiologist Dr. Henry K. Beecher published a watershed exposé in the New England Journal of Medicine documenting 22 unethical clinical studies—including Willowbrook—sparking modern bioethics reform from inside the medical profession.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/willowbrook-ve-beecher-ifsasi-1956"
   },
@@ -489,7 +528,7 @@
     "kapsam": "Global",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "medium",
-    "kaynak_sayisi": 4,
+    "kaynak_sayisi": 6,
     "ozet": "On May 1, 1956, Hajime Hosokawa, director of Chisso's Minamata factory hospital, reported an unknown central nervous system epidemic. Cats fed factory wastewater showed the same symptoms in 1959; the company stopped the experiments and concealed results. The government acknowledged methylmercury as the cause only in 1968. In 1979 U.S. pediatrician Herbert Needleman showed symptom-free lead levels harmed children's intelligence and school performance. In 1991 industry-linked researchers triggered a misconduct probe; he was cleared in 1993.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/minamata-ve-kursun-susturulan-bulgu-1956"
   },
@@ -580,7 +619,7 @@
     "kapsam": "Global",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "medium",
-    "kaynak_sayisi": 6,
+    "kaynak_sayisi": 8,
     "ozet": "From the 1970s to the early 1990s, more than 30,000 people treated with blood and blood products in the UK were infected with HIV or hepatitis. The final report of the Infected Blood Inquiry, chaired by Sir Brian Langstaff and published on 20 May 2024, found that more than 3,000 deaths are attributable to infected blood, blood products, and tissue. It concluded that the disaster could largely have been avoided and that patients were knowingly exposed to unacceptable risks. It found that pupils with hemophilia at Lord Mayor Treloar College were regarded as \"objects for research\" rather than children and were given multiple, riskier products. Of the 122 pupils with hemophilia at the school between 1970 and 1987, about 30 were alive in 2024. The Prime Minister called it \"a day of shame for the British state\" and apologized; the Victims and Prisoners Act 2024 created the Infected Blood Compensation Authority.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/birlesik-krallik-kontamine-kan-skandali-1970"
   },
@@ -589,11 +628,11 @@
     "yil_siralama": 1973,
     "donem": "1973–2000",
     "baslik": "Coerced Sterilization of Indigenous, Migrant and Roma Women: From the U.S. and Peru to Central Europe",
-    "cografya": "United States (IHS & Los Angeles) and Peru (Andean Region)",
+    "cografya": "United States (IHS & Los Angeles) and Peru (Andean Region) · Comparison: Canada (Saskatoon), USA (Georgia) and India (Bilaspur)",
     "kapsam": "Global",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "medium",
-    "kaynak_sayisi": 6,
+    "kaynak_sayisi": 11,
     "ozet": "Coerced sterilization did not end in the 1930s—it persisted into the late 20th century against Indigenous, Black, migrant, and impoverished women. The 1976 GAO review recorded 3,406 female sterilization procedures across four Indian Health Service areas between 1973 and 1976. It found widespread non-compliance with consent requirements and deficiencies in most reviewed forms, while noting it did not interview patients and thus did not establish that all 3,406 procedures were performed without valid consent. In Madrigal v. Quilligan (1978), Mexican-origin women in Los Angeles testified they were handed English consent forms during active labor. In Peru (1996–2001), approximately 272,000 women underwent tubal ligation under a quota-driven state family-planning program (Defensoría del Pueblo records); thousands of women reported that procedures were performed under coercion, deception, or threats to withhold food aid.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/yerli-ve-gocmen-kadinlarin-zorla-kisirlastirilmasi-1973"
   },
@@ -606,7 +645,7 @@
     "kapsam": "Ottoman to Republic / Türkiye",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
     "sensitivity": "low",
-    "kaynak_sayisi": 4,
+    "kaynak_sayisi": 6,
     "ozet": "For centuries, people affected by leprosy endured intense stigma and forced isolation—from Ottoman 'Miskinler Tekkesi' compounds to early Republican leprosarium wards. Prof. Dr. Türkan Saylan founded the Association for the Struggle Against Leprosy in 1976. From 1981 to 2002 she led Istanbul Leprosy Hospital (Bakırköy) and Istanbul University's Leprosy Research Center. Her team broke the fear barrier through direct contact, multidrug therapy, field screening, and social rehabilitation.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/cuzzam-damgalamasi-ve-turkan-saylan-1976"
   },
@@ -619,7 +658,7 @@
     "kapsam": "Global",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "sensitivity": "high",
-    "kaynak_sayisi": 4,
+    "kaynak_sayisi": 7,
     "ozet": "Steve Biko, a Black Consciousness founder and former medical student, was detained in Port Elizabeth on August 18, 1977, and died of brain injuries on September 12. Two state doctors recorded injury signs but started no treatment and deferred to police refusal of hospital transfer. The South African Medical and Dental Council declined disciplinary action. After six physicians sued, the Pretoria Supreme Court ordered an inquiry on January 30, 1985. The Council found one doctor guilty of 'disgraceful' and the other of 'improper' conduct.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/steve-biko-ve-biko-doktorlari-1977"
   },
@@ -741,6 +780,19 @@
     "url": "https://hafiza.saglikhakki.net/en/atlas/istanbul-protokolu-1999"
   },
   {
+    "id": "hwang-ve-he-embriyo-arastirmasi-2004",
+    "yil_siralama": 2004,
+    "donem": "2002–2021",
+    "baslik": "Vulnerable Donors and the Germline: Hwang Woo-suk's Egg Procurement (2002–2006) and He Jiankui's Genome Editing (2018–2019)",
+    "cografya": "Seoul (South Korea) and Shenzhen (China)",
+    "kapsam": "Global",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "sensitivity": "medium",
+    "kaynak_sayisi": 5,
+    "ozet": "In 2004 and 2005 the team of South Korean researcher Hwang Woo-suk announced in Science that it had derived stem cells from cloned human embryos. Investigations in 2006 by Seoul National University and the Korean National Bioethics Committee found that the results had been fabricated. They also found that more than 2,000 eggs had been collected from at least 119 women; some donors had been paid or given discounts on IVF treatment, and two were researchers in Hwang's own lab. Science retracted both papers in January 2006, and in February 2014 the Supreme Court of Korea upheld Hwang's suspended prison sentence for embezzlement and violation of the bioethics law. In November 2018 Chinese researcher He Jiankui announced the birth of twin girls from embryos whose genomes had been edited with CRISPR. On 30 December 2019 a court in Shenzhen sentenced He to three years in prison and a fine of 3 million yuan for 'illegal medical practice'.",
+    "url": "https://hafiza.saglikhakki.net/en/atlas/hwang-ve-he-embriyo-arastirmasi-2004"
+  },
+  {
     "id": "silikozis-ve-kot-taslama-iscileri-2005",
     "yil_siralama": 2005,
     "donem": "2005–2011 (Global Context: 1930–Present)",
@@ -754,6 +806,19 @@
     "url": "https://hafiza.saglikhakki.net/en/atlas/silikozis-ve-kot-taslama-iscileri-2005"
   },
   {
+    "id": "organ-ticareti-ve-istanbul-bildirgesi-2008",
+    "yil_siralama": 2008,
+    "donem": "2008–2018",
+    "baslik": "Organ Trafficking and Transplant Tourism: The Pristina Medicus Case and the Declaration of Istanbul (2008–2018)",
+    "cografya": "Pristina (Kosovo) and Istanbul (Türkiye)",
+    "kapsam": "Global",
+    "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
+    "sensitivity": "medium",
+    "kaynak_sayisi": 6,
+    "ozet": "From 30 April to 2 May 2008, The Transplantation Society and the International Society of Nephrology convened a summit in Istanbul. The summit adopted the Declaration of Istanbul, which defined organ trafficking, transplant commercialism and transplant tourism and called for their prohibition. The Declaration stressed that poor people who sell their organs are exploited, whether by richer people in their own countries or by transplant tourists from abroad. In November 2008 illegal kidney transplants came to light at the private Medicus clinic near Pristina. According to press reports, donors had been brought from poor areas of Türkiye and the former Soviet Union with promises of payment. On 29 April 2013 the Basic Court of Pristina convicted five people, including the urologist who owned the clinic, of trafficking in persons and organized crime. The judgment was overturned in 2016; at a retrial in 2018 the owner and the anaesthetist were convicted again.",
+    "url": "https://hafiza.saglikhakki.net/en/atlas/organ-ticareti-ve-istanbul-bildirgesi-2008"
+  },
+  {
     "id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014",
     "yil_siralama": 2014,
     "donem": "1847–Present (Turning Point: 2014–2019)",
@@ -762,7 +827,7 @@
     "kapsam": "Global",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
     "sensitivity": "low",
-    "kaynak_sayisi": 4,
+    "kaynak_sayisi": 5,
     "ozet": "At Vienna General Hospital in 1847, Ignaz Semmelweis observed that maternal mortality from puerperal fever in the physicians' First Clinic (98.4 per 1,000 births across the 1840–1846 period documented in Irvine Loudon's 2013 study) was nearly triple that of the midwives' Second Clinic (36.2 per 1,000 births). After he introduced chlorinated-lime handwashing in May 1847, deaths fell sharply. This provided strong clinical evidence of hand-borne transmission even though he faced institutional ostracism. Nearly 180 years later, dismissing women's symptom reports remains fatal. The WHO's 2014 statement recognized disrespect in childbirth as a human-rights issue. A 2019 CDC MMWR report documented that Black and Indigenous mothers in the U.S. died from pregnancy-related causes at 3.2 and 2.3 times the rate of white women (symbolized by CDC epidemiologist Dr. Shalon Irving's 2017 death).",
     "url": "https://hafiza.saglikhakki.net/en/atlas/obstetrik-siddet-ve-anne-olumu-esitsizligi-2014"
   },
@@ -778,6 +843,19 @@
     "kaynak_sayisi": 5,
     "ozet": "Modern medicine long calibrated its baseline around Western, light-skinned male physiology. Following the 1977 exclusion of women of childbearing potential from early drug trials, many medications were dosed for male metabolism. In 2013, the FDA halved the recommended dose of zolpidem for women. A 2020 study documented significant sex-based pharmacokinetic differences and higher adverse drug reaction rates in women across 86 approved drugs. Globally, a 2019 Cell review by Sirugo, Williams, and Tishkoff showing that roughly 78% of GWAS Catalog participants were of European ancestry underscored systemic genomic gaps. Meanwhile, race-adjustment coefficients in kidney (eGFR) and lung (spirometry) formulas historically delayed care and transplant access for Black patients.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/ilac-dozlari-genetik-ve-klinik-formuller"
+  },
+  {
+    "id": "li-wenliang-salgin-ve-bildirim-yukumlulugu-2020",
+    "yil_siralama": 2020,
+    "donem": "2019–2025",
+    "baslik": "A Silenced Warning in an Epidemic: Li Wenliang, Early Notification and the International Health Regulations (2019–2025)",
+    "cografya": "Wuhan, Hubei (China) and Geneva (WHO)",
+    "kapsam": "Global",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "sensitivity": "medium",
+    "kaynak_sayisi": 5,
+    "ozet": "On 30 December 2019 Li Wenliang, an ophthalmologist at Wuhan Central Hospital, shared a warning in a messaging group of fellow doctors about cases of a SARS-like illness; the warning helped his colleagues take precautions. Days later he was summoned by police and signed a reprimand issued to him for 'spreading false information on the internet'. Li returned to work, contracted the disease from a patient and died on 7 February 2020 at the age of 33. The National Supervisory Commission released its investigation report on 19 March 2020. It found the reprimand inappropriate and not in line with law enforcement procedures, and urged that it be revoked and those responsible held accountable. Wuhan police revoked the reprimand and apologized to his family.",
+    "url": "https://hafiza.saglikhakki.net/en/atlas/li-wenliang-salgin-ve-bildirim-yukumlulugu-2020"
   },
   {
     "id": "bugunun-karanlik-odalari-veri-onyargisi",

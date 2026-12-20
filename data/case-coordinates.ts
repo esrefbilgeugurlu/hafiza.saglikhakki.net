@@ -867,6 +867,94 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
       },
     ],
   },
+  "bogdanov-kan-degisimi-ve-genclestirme-vaadi-1926": {
+    lat: 55.75,
+    lng: 37.62,
+    site: {
+      tr: "Kan Nakli Enstitüsü, Moskova (bugün Ulusal Hematoloji Araştırma Merkezi)",
+      en: "Institute of Blood Transfusion, Moscow (today National Medical Research Center for Hematology)",
+    },
+  },
+  "pernkopf-atlasi-ve-viyana-protokolu-1938": {
+    lat: 48.22,
+    lng: 16.36,
+    site: {
+      tr: "Viyana Üniversitesi Anatomi Enstitüsü ve Josephinum, Viyana",
+      en: "University of Vienna Institute of Anatomy and the Josephinum, Vienna",
+    },
+  },
+  "porton-down-ve-montreal-guvenlik-deneyleri-1953": {
+    lat: 51.13,
+    lng: -1.7,
+    site: {
+      tr: "Porton Down Kimyasal Savaş Araştırma Tesisi, Wiltshire (Birleşik Krallık)",
+      en: "Porton Down Chemical Defence Establishment, Wiltshire (United Kingdom)",
+    },
+    secondary: [
+      {
+        lat: 45.51,
+        lng: -73.58,
+        site: {
+          tr: "Allan Memorial Enstitüsü, Montreal (Kanada)",
+          en: "Allan Memorial Institute, Montreal (Canada)",
+        },
+      },
+    ],
+  },
+  "hwang-ve-he-embriyo-arastirmasi-2004": {
+    lat: 37.46,
+    lng: 126.95,
+    site: {
+      tr: "Seul Ulusal Üniversitesi, Seul (Güney Kore)",
+      en: "Seoul National University, Seoul (South Korea)",
+    },
+    secondary: [
+      {
+        lat: 22.54,
+        lng: 114.06,
+        site: {
+          tr: "Shenzhen (Çin)",
+          en: "Shenzhen (China)",
+        },
+      },
+    ],
+  },
+  "organ-ticareti-ve-istanbul-bildirgesi-2008": {
+    lat: 42.66,
+    lng: 21.16,
+    site: {
+      tr: "Medicus Kliniği, Priştine (Kosova)",
+      en: "Medicus Clinic, Pristina (Kosovo)",
+    },
+    secondary: [
+      {
+        lat: 41.01,
+        lng: 28.98,
+        site: {
+          tr: "İstanbul Zirvesi ve İstanbul Bildirgesi (2008)",
+          en: "Istanbul Summit and the Declaration of Istanbul (2008)",
+        },
+      },
+    ],
+  },
+  "li-wenliang-salgin-ve-bildirim-yukumlulugu-2020": {
+    lat: 30.58,
+    lng: 114.27,
+    site: {
+      tr: "Wuhan Merkez Hastanesi, Wuhan (Çin)",
+      en: "Wuhan Central Hospital, Wuhan (China)",
+    },
+    secondary: [
+      {
+        lat: 46.23,
+        lng: 6.13,
+        site: {
+          tr: "Dünya Sağlık Örgütü, Cenevre",
+          en: "World Health Organization, Geneva",
+        },
+      },
+    ],
+  },
 };
 
 export const REGIONAL_HEALTH_LANDMARKS: RegionalHeritageSite[] = [
