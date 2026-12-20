@@ -865,6 +865,28 @@ function main() {
     assert.equal(ukHits.length, 0, `G73: UK-format dates in English editorial text: ${ukHits.join(", ")}`);
   }
 
+  // G74 Image coverage guard (§2.1-C): every case, reclaimed name and ethics milestone has a complete
+  // image record whose file exists, and archive-media.json holds no orphan records for these sections.
+  {
+    const media = readJson("data/archive-media.json");
+    for (const [sec, items] of [["cases", tr.vakalar], ["shadows", tr.golge.ismi_geri_verilenler], ["milestones", tr.etik]]) {
+      const entries = media[sec] || {};
+      const ids = new Set(items.map((x) => x.id));
+      for (const id of ids) {
+        const e = entries[id];
+        assert.ok(e, `G74: ${sec}.${id} has no image record in data/archive-media.json`);
+        assert.ok(e.src && fs.existsSync(path.join(ROOT, "public", e.src)), `G74: ${sec}.${id} image file missing (${e.src})`);
+        for (const f of ["year", "source", "caption"]) {
+          for (const lang of ["tr", "en"]) {
+            assert.ok(e[f] && String(e[f][lang] || "").trim(), `G74: ${sec}.${id}.${f}.${lang} is empty`);
+          }
+        }
+        assert.ok(String(e.license || "").trim(), `G74: ${sec}.${id}.license is empty`);
+      }
+      for (const key of Object.keys(entries)) assert.ok(ids.has(key), `G74: orphan image record ${sec}.${key}`);
+    }
+  }
+
   console.log(
     `Parity OK: ${tr.vakalar.length} cases, ${trCitations} citations (TR/EN), ${trTiers.size} evidence tiers, ${trAxes.size} axes, ${tr.nesneler.length} objects, ${tr.golge.ismi_geri_verilenler.length}+${tr.golge.arsivsel_sessizlik.length} shadows, ${tr.etik.length} milestones.`
   );

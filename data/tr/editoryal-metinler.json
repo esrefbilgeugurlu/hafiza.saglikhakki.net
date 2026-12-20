@@ -156,6 +156,12 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "20 Aralık 2026",
+      "surum": "v2.12.3",
+      "baslik": "Görsel Kapsam Denetimi",
+      "aciklama": "Her vakanın, Gölge Arşiv'de adı geri verilen her kişinin ve her etik eşiğin eksiksiz bir görsel kaydı (görsel dosyası, yıl, kaynak, lisans, Türkçe ve İngilizce altyazı) taşıdığı artık her değişiklikte otomatik olarak denetleniyor; görseli ya da altyazısı eksik bir kayıt denetimde hata olarak bildiriliyor. Arşivin içeriği ve sayıları değişmedi."
+    },
+    {
+      "tarih": "20 Aralık 2026",
       "surum": "v2.12.2",
       "baslik": "Görsel Kapsam Tamamlandı",
       "aciklama": "Gölge Arşiv'de adı geri verilen 33 kişinin ve 49 etik eşiğin tamamı artık açık lisanslı görsel, veri grafiği ya da editoryal plakayla gösteriliyor; yeni görsellerin lisansları kaynak sayfalarından doğrulandı. Etik Çizelge kartlarında görsel altyazısı görünür hâle getirildi; olayla doğrudan bağı olmayan görseller altyazıda 'bağlamsal görsel' olarak belirtiliyor. Altı altyazı olgusal olarak düzeltildi (Helsinki Bildirgesi, 2024 Uluslararası Sağlık Tüzüğü, Malta Bildirgesi, NIH Yasası, Hasta Hakları Yönetmeliği, Porton Down); Hankey görselinin lisansı düzeltildi ve görsel özgün çözünürlüğüne döndürüldü."

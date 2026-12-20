@@ -156,6 +156,12 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "December 20, 2026",
+      "surum": "v2.12.3",
+      "baslik": "Visual Coverage Check",
+      "aciklama": "Every dossier, every reclaimed name in the Shadow Archive and every ethics milestone is now automatically checked on each change for a complete image record (image file, year, source, license, Turkish and English caption); an entry with a missing image or caption is reported as an error. The archive's content and counts are unchanged."
+    },
+    {
+      "tarih": "December 20, 2026",
       "surum": "v2.12.2",
       "baslik": "Visual Coverage Completed",
       "aciklama": "All 33 reclaimed names in the Shadow Archive and all 49 ethics milestones are now shown with an open-licensed image, data chart or editorial plate; the licenses of the new images were verified on their source pages. Image captions are now visible on Ethics Timeline cards, and images without a direct link to the event are marked as 'contextual image' in the caption. Six captions were factually corrected (Declaration of Helsinki, 2024 International Health Regulations, Declaration of Malta, NIH Revitalization Act, Patient Rights Regulation, Porton Down); the license of the Hankey image was corrected and the image restored to its original resolution."
