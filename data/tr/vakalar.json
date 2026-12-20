@@ -2313,7 +2313,7 @@
       },
       {
         "tur": "Mahkeme Kararı",
-        "referans": "United States v. Carl Krauch et al. (IG Farben Davası), Military Tribunal VI, Nürnberg, karar 29–30 Temmuz 1948; Trials of War Criminals Before the Nuernberg Military Tribunals, cilt VIII",
+        "referans": "United States v. Carl Krauch et al. (IG Farben Davası), Military Tribunal VI, Nürnberg, karar 30 Temmuz 1948; Trials of War Criminals Before the Nuernberg Military Tribunals, cilt VIII",
         "kanit_notu": "Kararın 'Medical Experiments' bölümü, tifüs bulaştırılan mahkûmlara Farben ilaçları verildiğini kabul eder; ilaç tedarikiyle suçlanan Lautenschläger, Mann ve Hörlein'in kusurunu makul şüphenin ötesinde kanıtlanmış saymaz.",
         "url": "https://legal-tools.org/doc/ce19e9/pdf",
         "url_etiketi": "ICC Legal Tools"
@@ -3192,7 +3192,7 @@
     "direnis_ve_karsi_bellek": "Dr. Frances Oldham Kelsey'nin kanıta dayalı kararlılığı, Avustralyalı kadın doğum uzmanı William McBride ve Alman pediatrist Widukind Lenz'in uyarıları; 1962 Kefauver-Harris Yasası ile modern ilaç güvenliği ve farmakovijilans standartlarının kurulması.",
     "bugunku_izi": "Modern ilaç geliştirmede çok aşamalı klinik güvenlik testleri, gebelik kategorileri, bağımsız ruhsat otoriteleri ve yan etki izleme (farmakovijilans) sistemleri.",
     "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
-    "belirsizlik_ve_sinir": "Talidomid'in yol açtığı travma, 1977'de FDA'nın koruma amacıyla kadınları erken faz ilaç denemelerinden dışlamasına neden olmuş; bu koruyucu refleks ise ilerleyen on yıllarda ilaç dozajlarında cinsiyet veri açığına yol açmıştır. Talidomidin Nazi döneminde geliştirildiği ya da toplama kamplarında mahkûmlar üzerinde denendiği yönünde dolaşan iddialar kaynakla doğrulanmamıştır; 2026 tarihli hakemli çalışma maddenin 1954'te sentezlendiğini belirtir ve bu iddiaları kuşkulu sayar.",
+    "belirsizlik_ve_sinir": "Talidomid'in yol açtığı travma, 1977'de FDA'nın koruma amacıyla kadınları erken faz ilaç denemelerinden dışlamasına neden olmuş; bu koruyucu refleks ise ilerleyen on yıllarda ilaç dozajlarında cinsiyet veri açığına yol açmıştır. Talidomidin 1944'te bir sarin panzehiri olarak geliştirildiği ve Auschwitz'te kadın mahkûmlar üzerinde denendiği yönünde dolaşan iddia kaynakla doğrulanmamıştır; 2026 tarihli hakemli çalışma bu iddiayı kuşkulu bir komplo teorisi olarak niteler ve maddenin 1954 baharında Grünenthal'de sentezlendiğini belgeler.",
     "kaynaklar": [
       {
         "tur": "Birincil Arşiv",
@@ -3217,10 +3217,10 @@
       },
       {
         "tur": "Hakemli Makale",
-        "referans": "Lukas Frank, Dominik Groß & Nico Biermanns, 'Before thalidomide: Heinrich Mückter and the Nazi typhus complex', Medical History, 70(3), 2026, 449–475 (DOI: 10.1017/mdh.2026.10059)",
-        "kanit_notu": "Talidomidin 1954 baharında Grünenthal'de sentezlendiğini, Mückter'in Grodno ve Kraków'daki savaş dönemi görevlerini, 1944 raporlarına dayanarak Polonyalı bit besleyicileri üzerindeki siper humması deneylerini, Polonya soruşturmasını ve Buchenwald'a doğrudan katılım kanıtı bulunmadığını belgeler; Nazi dönemi kökeni iddialarını kuşkulu sayar.",
-        "url": "https://doi.org/10.1017/mdh.2026.10059",
-        "url_etiketi": "DOI"
+        "referans": "Lukas Frank, Dominik Groß & Nico Biermanns, 'Before thalidomide: Heinrich Mückter and the Nazi typhus complex', Medical History, 70(3), 2026, 449–475 (DOI: 10.1017/mdh.2026.10059; PMID: 42003515; PMCID: PMC13311347)",
+        "kanit_notu": "Talidomidin 1954 baharında Grünenthal'de sentezlendiğini, Mückter'in Grodno ve Kraków'daki savaş dönemi görevlerini, 1944 raporlarına dayanarak Polonyalı bit besleyicileri üzerindeki siper humması deneylerini, Polonya soruşturmasını ve Buchenwald'a doğrudan katılım kanıtı bulunmadığını belgeler; talidomidin 1944'te sarin panzehiri olarak geliştirilip Auschwitz'te denendiği iddiasını kuşkulu bir komplo teorisi olarak niteler.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13311347/",
+        "url_etiketi": "PubMed Central (açık erişim)"
       },
       {
         "tur": "Basın Kaydı",

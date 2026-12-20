@@ -2313,7 +2313,7 @@
       },
       {
         "tur": "Court Judgment",
-        "referans": "United States v. Carl Krauch et al. (the IG Farben Case), Military Tribunal VI, Nuremberg, judgment of 29–30 July 1948; Trials of War Criminals Before the Nuernberg Military Tribunals, vol. VIII",
+        "referans": "United States v. Carl Krauch et al. (the IG Farben Case), Military Tribunal VI, Nuremberg, judgment of July 30, 1948; Trials of War Criminals Before the Nuernberg Military Tribunals, vol. VIII",
         "kanit_notu": "The judgment's 'Medical Experiments' section accepts that Farben drugs were given to prisoners infected with typhus, but holds that the guilt of Lautenschläger, Mann and Hörlein, charged over the supplies, was not proven beyond a reasonable doubt.",
         "url": "https://legal-tools.org/doc/ce19e9/pdf",
         "url_etiketi": "ICC Legal Tools"
@@ -3185,14 +3185,14 @@
       "R&D, Intellectual Property and Global Access"
     ],
     "ozet": "Marketed across more than 40 countries in the late 1950s as a 'completely safe' sedative and morning-sickness remedy without adequate fetal safety testing, thalidomide caused severe limb malformations in roughly 10,000 newborns worldwide and thousands of pregnancy losses. In the United States, FDA reviewer Dr. Frances Oldham Kelsey withstood intense commercial pressure, repeatedly withholding approval pending rigorous safety data, so that thalidomide was not licensed in the United States in the 1960s.",
-    "iktidar_faili_ve_mekanizma": "Weak pre-market drug regulation, insufficient research on pregnancy physiology, and aggressive commercial timelines. Thalidomide was synthesized in spring 1954 in the research unit of its manufacturer, Chemie Grünenthal of Stolberg, West Germany. The unit was led by the physician and chemist Heinrich Mückter, who had joined the company in 1946 and directed its research and production; a peer-reviewed study published in Medical History in 2026 regards him as the key figure in the drug's development, testing and launch. The same study documents Mückter's war years. In 1942 he worked at a delousing facility in occupied Grodno (now in Belarus); in December 1942 he moved to the Institute for Typhus and Virus Research of the German Army High Command (OKH) in Kraków, where he ran vaccine production. His own reports from 1944 show that he conducted trench fever experiments on Polish louse feeders at the institute, some of them minors. Polish authorities investigated him from 1945 to 1947 and issued an arrest warrant; he was never extradited. The study also records that there is no evidence of his direct involvement in the typhus experiments at Buchenwald. Mückter was among the defendants in the Contergan criminal trial that opened in Aachen in 1968. Under a settlement reached with the families on 10 April 1970, Grünenthal undertook to pay 100 million marks. On 18 December 1970, the 283rd day of hearings, the court discontinued the case without a verdict on grounds of minor guilt (German Code of Criminal Procedure, § 153). The settlement money and an equal federal contribution funded the 'Hilfswerk für behinderte Kinder' (Relief Fund for Disabled Children), founded on 31 October 1972 and now named the Conterganstiftung. Grünenthal apologized to those affected for the first time in August 2012.",
+    "iktidar_faili_ve_mekanizma": "Weak pre-market drug regulation, insufficient research on pregnancy physiology, and aggressive commercial timelines. Thalidomide was synthesized in spring 1954 in the research unit of its manufacturer, Chemie Grünenthal of Stolberg, West Germany. The unit was led by the physician and chemist Heinrich Mückter, who had joined the company in 1946 and directed its research and production; a peer-reviewed study published in Medical History in 2026 regards him as the key figure in the drug's development, testing and launch. The same study documents Mückter's war years. In 1942 he worked at a delousing facility in occupied Grodno (now in Belarus); in December 1942 he moved to the Institute for Typhus and Virus Research of the German Army High Command (OKH) in Kraków, where he ran vaccine production. His own reports from 1944 show that he conducted trench fever experiments on Polish louse feeders at the institute, some of them minors. Polish authorities investigated him from 1945 to 1947 and issued an arrest warrant; he was never extradited. The study also records that there is no evidence of his direct involvement in the typhus experiments at Buchenwald. Mückter was among the defendants in the Contergan criminal trial that opened in Aachen in 1968. Under a settlement reached with the families on April 10, 1970, Grünenthal undertook to pay 100 million marks. On December 18, 1970, the 283rd day of hearings, the court discontinued the case without a verdict on grounds of minor guilt (German Code of Criminal Procedure, § 153). The settlement money and an equal federal contribution funded the 'Hilfswerk für behinderte Kinder' (Relief Fund for Disabled Children), founded on October 31, 1972, and now named the Conterganstiftung. Grünenthal apologized to those affected for the first time in August 2012.",
     "silinen_isimler": [
       "Approximately 10,000 infants affected globally by thalidomide and women who experienced pregnancy loss"
     ],
     "direnis_ve_karsi_bellek": "Dr. Frances Oldham Kelsey's evidence-based persistence, together with clinical warnings from Australian obstetrician William McBride and German pediatrician Widukind Lenz, catalyzed the 1962 Kefauver-Harris Amendments establishing modern drug safety and pharmacovigilance.",
     "bugunku_izi": "Multi-phase clinical safety testing, pregnancy safety frameworks, independent regulatory agencies, and post-marketing pharmacovigilance systems.",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
-    "belirsizlik_ve_sinir": "In an unintended aftermath of thalidomide, the FDA's 1977 protective guideline barred women of childbearing potential from early-phase trials, contributing to decades of sex-based dosing data gaps. Circulating claims that thalidomide was developed in the Nazi era or tested on concentration camp prisoners are not supported by sources; the 2026 peer-reviewed study states that the compound was synthesized in 1954 and regards these claims as dubious.",
+    "belirsizlik_ve_sinir": "In an unintended aftermath of thalidomide, the FDA's 1977 protective guideline barred women of childbearing potential from early-phase trials, contributing to decades of sex-based dosing data gaps. The circulating claim that thalidomide was developed in 1944 as a sarin antidote and tested on women prisoners at Auschwitz is not supported by sources; the 2026 peer-reviewed study describes it as a dubious conspiracy theory and documents that the compound was synthesized at Grünenthal in spring 1954.",
     "kaynaklar": [
       {
         "tur": "Primary Archive",
@@ -3217,35 +3217,35 @@
       },
       {
         "tur": "Peer-Reviewed Article",
-        "referans": "Lukas Frank, Dominik Groß & Nico Biermanns, 'Before thalidomide: Heinrich Mückter and the Nazi typhus complex', Medical History, 70(3), 2026, 449–475 (DOI: 10.1017/mdh.2026.10059)",
-        "kanit_notu": "Documents the synthesis of thalidomide at Grünenthal in spring 1954, Mückter's wartime posts in Grodno and Kraków, his trench fever experiments on Polish louse feeders based on his 1944 reports, the Polish investigation, and the absence of evidence of direct involvement at Buchenwald; regards Nazi-origin claims as dubious.",
-        "url": "https://doi.org/10.1017/mdh.2026.10059",
-        "url_etiketi": "DOI"
+        "referans": "Lukas Frank, Dominik Groß & Nico Biermanns, 'Before thalidomide: Heinrich Mückter and the Nazi typhus complex', Medical History, 70(3), 2026, 449–475 (DOI: 10.1017/mdh.2026.10059; PMID: 42003515; PMCID: PMC13311347)",
+        "kanit_notu": "Documents the synthesis of thalidomide at Grünenthal in spring 1954, Mückter's wartime posts in Grodno and Kraków, his trench fever experiments on Polish louse feeders based on his 1944 reports, the Polish investigation, and the absence of evidence of direct involvement at Buchenwald; describes the claim that thalidomide was developed in 1944 as a sarin antidote and tested at Auschwitz as a dubious conspiracy theory.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13311347/",
+        "url_etiketi": "PubMed Central (open access)"
       },
       {
         "tur": "Press Record",
         "referans": "Legal Tribune Online (LTO), 'Contergan-Skandal: Die Fehler der anderen'",
-        "kanit_notu": "Legal publication reporting that the Contergan criminal trial in Aachen was discontinued under § 153 of the German Code of Criminal Procedure on 18 December 1970, the 283rd day of hearings, and that the settlement of 10 April 1970 provided 100 million marks for the foundation.",
+        "kanit_notu": "Legal publication reporting that the Contergan criminal trial in Aachen was discontinued under § 153 of the German Code of Criminal Procedure on December 18, 1970, the 283rd day of hearings, and that the settlement of April 10, 1970 provided 100 million marks for the foundation.",
         "url": "https://www.lto.de/recht/feuilleton/f/contergan-skandal-rechtsgeschichte-verfahren-urteile",
         "url_etiketi": "LTO"
       },
       {
         "tur": "Institutional Source (Federal Agency for Civic Education, bpb)",
         "referans": "Bundeszentrale für politische Bildung, Deutschland-Chronik, '31. Oktober 1972'",
-        "kanit_notu": "Records that the 'Hilfswerk für behinderte Kinder' was established on 31 October 1972 under the law of 17 December 1971 with 100 million marks from the manufacturer and an equal federal contribution, and that the criminal trial was discontinued on 18 December 1970.",
+        "kanit_notu": "Records that the 'Hilfswerk für behinderte Kinder' was established on October 31, 1972, under the law of December 17, 1971, with 100 million marks from the manufacturer and an equal federal contribution, and that the criminal trial was discontinued on December 18, 1970.",
         "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131979/31-oktober-1972/",
         "url_etiketi": "bpb"
       },
       {
         "tur": "Legislation",
-        "referans": "Gesetz über die Conterganstiftung (Contergan Foundation Act – ContStifG), 13 October 2005",
+        "referans": "Gesetz über die Conterganstiftung (Contergan Foundation Act – ContStifG), October 13, 2005",
         "kanit_notu": "Current statute giving the 'Hilfswerk für behinderte Kinder', established in 1972, the name 'Conterganstiftung'.",
         "url": "https://www.gesetze-im-internet.de/contstifg/BJNR296700005.html",
         "url_etiketi": "gesetze-im-internet.de"
       },
       {
         "tur": "Medical Journal News Record",
-        "referans": "Deutsches Ärzteblatt, 'Grünenthal entschuldigt sich für Contergan', 31 August 2012",
+        "referans": "Deutsches Ärzteblatt, 'Grünenthal entschuldigt sich für Contergan', August 31, 2012",
         "kanit_notu": "Reports that Grünenthal apologized to those affected for the first time, more than five decades after the disaster.",
         "url": "https://www.aerzteblatt.de/news/gruenenthal-entschuldigt-sich-fuer-contergan-87d23934-abf6-4dbd-a685-ef65f5edb2f5",
         "url_etiketi": "Deutsches Ärzteblatt"
