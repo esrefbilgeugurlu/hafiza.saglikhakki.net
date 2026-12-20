@@ -31,3 +31,6 @@ next-env.d.ts
 # State Archives e-sales contracts (contain personal data)
 *sozlesme*.pdf
 *e-satis*.pdf
+
+# Claude -> Antigravity handoff files (not published)
+/handoff/

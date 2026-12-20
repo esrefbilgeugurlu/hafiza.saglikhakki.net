@@ -62,4 +62,4 @@ Proje yeni birincil belgeler, yeni vakalar veya yıllık editoryal revizyonlarla
    - Firebase App Hosting üzerinde `main` dalına otomatik rollout açıktır; `origin/main`'e yapılan her push otomatik olarak canlıya dağıtılır.
    - Elle dağıtım yalnızca yedek yöntemdir: `npx -y firebase-tools@latest deploy --only apphosting --project hafiza-saglikhakki --non-interactive`
 5. **6 Aylık Güncellik Turu:**
-   - `node scripts/verify-parity.mjs` çıktısında raporlanan zaman-duyarlı ifadeleri (`"itibarıyla 20XX"` / `"as of ... 20XX"`), devam eden davaları (`Lacks v. Ultragenyx`), FDA FDORA kılavuz durumunu ve mevzuat izlemelerini (`AB 2026/2648`, `H5`) altı ayda bir gözden geçirin.
+   - `node scripts/verify-parity.mjs` çıktısında raporlanan zaman-duyarlı ifadeleri (`"itibarıyla 20XX"` / `"as of ... 20XX"`), devam eden davaları (`Lacks v. Ultragenyx`; Montreal toplu davası `Tanny c. Royal Victoria Hospital, 2025 QCCS 3590`) ve meslek örgütü süreçlerini (Basson hakkındaki disiplin süreci), FDA FDORA kılavuz durumunu ve mevzuat izlemelerini (`AB 2026/2648`, `H5`) altı ayda bir gözden geçirin.
