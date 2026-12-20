@@ -11,12 +11,12 @@ Medical history is conventionally narrated as a linear march of neutral scientif
 
 ## Four Analytical Pillars
 1. **Power & Biopolitics:** Mapping how legal, colonial, wartime, occupational, and market structures turned vulnerable bodies into objects of inquiry or omitted them from clinical data.
-2. **The Shadow Archive (Reclaimed Names & Archival Silence):** Centering **22 historically eclipsed or dissenting figures/collectives** alongside **19 typographic "Archival Silence" frames** confronting why thousands remain unnamed.
+2. **The Shadow Archive (Reclaimed Names & Archival Silence):** Centering **33 historically eclipsed or dissenting figures/collectives** alongside **31 typographic "Archival Silence" frames** confronting why thousands remain unnamed.
 3. **Resistance & Counter-Memory:** Highlighting both grassroots survival and internal ethical dissent—from Ravensbrück witness Jadwiga Dzido, Dr. Safiye Ali, and Prof. Dr. Türkan Saylan to FDA reviewer Dr. Frances Kelsey, Dr. Henry K. Beecher, ACT UP/TAC coalitions, and Turkish pulmonologists backing denim sandblasters.
 4. **From Historical Gaps to Multi-Stakeholder Health Equity:** A pro-science, solution-oriented framework uniting the "Exploitation vs. Exclusion" bridge with contemporary reforms across dosing, genomic biobanks, device/AI bias, respectful maternity care, and orphan-drug pricing—paired with a printable 5-question Informed Consent Guide for young people.
 
 ## Archival Integrity & Visual Ethics
 * **Three-Tier Verification:** All **77 cases**, **17 everyday medical objects**, and **49 bioethical milestones (c. 1750 BCE–2026)** are anchored in primary archives, legislative transcripts, and peer-reviewed scholarship.
 * **Myth vs. Archive Transparency:** Explicit uncertainty boxes distinguish archival facts from unverified popular rumors (e.g., WWI Seydibeşir POW narratives; claims of secret commercial trials in active war zones).
-* **No Trauma Pornography (53 Archival Visuals + 1 Typographic Frame):** Zero graphic clinical or violence imagery; 53 cases pair dignified historical documents, public-domain photographs, or editorial plates with object-based storytelling, while one dossier (the Lobotomy & Vipeholm dossier) uses an explicitly labeled typographic frame.
+* **No Trauma Pornography (77/77 Dossiers, 33/33 Reclaimed Names, and 49/49 Ethics Milestones):** Zero graphic clinical or violence imagery; all case dossiers, reclaimed Shadow Archive records, and ethics milestones pair dignified historical documents, open-licensed photographs, data charts, or editorial plates with object-based storytelling.
 * **20-Slide Briefing & Workshop Deck (TR & EN PDF):** Interactive web viewer (`/[locale]/sunum`) paired with downloadable bilingual PDF decks (`public/sunum/tibbin-hafizasi-sunum-tr.pdf` & `public/sunum/memory-of-medicine-deck-en.pdf`).

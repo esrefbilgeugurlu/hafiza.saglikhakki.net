@@ -10,7 +10,7 @@
 - **Tek Gerçeklik Kaynağı (`data/`):**
   - `data/site-config.json` — Kurumsal kimlik, `#13294B` SH Mavisi, logolar, SEO, künye, çerezsiz gizlilik ve canlı sürüm/güncelleme bilgisi
   - `data/i18n-ui.json` — Tüm TR & EN arayüz metinleri, sekmeler, filtreler ve İçerik Notu
-  - `data/archive-media.json` — vaka görselleri (77/77 dosya için açık lisanslı arşiv/belge görseli ya da veri grafiği; görseli henüz seçilmemiş bir dosya açık etiketli tipografik çerçeveyle gösterilir; duyarlı WebP varyantlı), nesne, Gölge Arşiv ve etik eşik görselleri (lisans ve telif kredileriyle)
+  - `data/archive-media.json` — `77/77` vaka, `33/33` Gölge Arşiv adı geri verilenler ve `49/49` etik eşik için açık lisanslı arşiv/belge görseli, veri grafiği veya editoryal plaka; duyarlı WebP varyantlı ve lisans/telif kredileriyle
   - `data/citation-verification.json` — Tüm 470 kaynak kaydı için doğrulanmış provenans bilgisi (`verified_by`, `verified_at`, `method`)
   - `data/tr/` & `data/en/` — `%100` ID eşli 77 vaka (`421` vaka kaynağı), `17` nesne, `33+31` Gölge Arşiv kaydı, `49` biyoetik dönüm noktası, `16` birincil belge (`15`'i tıpkıbasımlı, DSÖ bildirgesi editoryal belge kartıyla; bunların `4`'ü BOA belgesi), `20` slaytlık sunum ve 4 atölye modülü verisi (`sunum.json`), Adil Tıp rehberi ve editoryal metinler
   - `public/open-data/` — `scripts/generate-open-data.mjs` ile üretilen TR & EN açık veri paketleri (`CSV` & `JSON`, `CC BY-NC-SA 4.0`)
