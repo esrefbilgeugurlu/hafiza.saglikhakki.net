@@ -2278,7 +2278,7 @@
       "Ataerkillik ve Kadın Bedeni"
     ],
     "ozet": "2. Dünya Savaşı'nda devletler tıp bilgisini askeri araca dönüştürdü. [Ravensbrück · 1942–1943, Almanya]: Nazi doktorları Ravensbrück kadın toplama kampında 74 Polonyalı kadın mahkûmun bacaklarında kasıtlı yaralar açtı. Bu yaralara bakteri, cam ve kıymık yerleştirerek sülfonamid antibiyotiklerini test ettiler.\n\n[Birim 731 · 1935–1945, Pingfang/Mançurya] Japon ordusunun Birim 731'i Çinli, Koreli ve Rus savaş esirlerini 'kütük' (maruta) diye adlandırarak canlı diseksiyon, donma ve biyolojik silah deneylerine tabi tuttu. Savaş sonunda Nazi doktorları 1946–1947 Nürnberg Doktorlar Davası'nda yargılanırken, Birim 731 liderleri biyolojik savaş verilerini paylaşmaları karşılığında ABD'den yargı dokunulmazlığı aldı.",
-    "iktidar_faili_ve_mekanizma": "Totaliter savaş devletlerinin toplama/esir kampları ve Soğuk Savaş başlangıcında bilimsel veri uğruna uygulanan uluslararası cezasızlık politikası.",
+    "iktidar_faili_ve_mekanizma": "Totaliter savaş devletlerinin toplama/esir kampları ve Soğuk Savaş başlangıcında bilimsel veri uğruna uygulanan uluslararası cezasızlık politikası. Karşılaştırmalı bir örnek, ilaç sanayisinin kamp deneylerindeki payıdır. Ravensbrück'te sınanan ilaç sınıfı olan sülfonamidler başka kamplarda bir şirket adına da denendi. Bayer'in de içinde yer aldığı IG Farben, SS hekimi Helmuth Vetter'e düzenli ücret ödedi; Vetter, Rutenol ve başka sülfonamid preparatlarını Dachau, Auschwitz ve Gusen'de kasten enfekte edilmiş mahkûmlara verdi. Auschwitz-Birkenau Devlet Müzesi'nin kayıtlarına göre kamp hekimleri Rutenol ve Periston'u mahkûmlar üzerinde IG Farben, çoğunlukla da Bayer hesabına sınadı. Bir ABD askerî mahkemesi Vetter'i 1947'deki Mauthausen davasında mahkûm etti; Vetter Şubat 1949'da Landsberg'de idam edildi. Temmuz 1948'de karara bağlanan Nürnberg IG Farben davasında ise mahkeme, tifüs bulaştırılan mahkûmlara Farben ilaçları verildiğini kabul etti, ama ilaç tedarikiyle suçlanan üç yöneticinin kusurunu makul şüphenin ötesinde kanıtlanmış saymadı. IG Farben tesislerinde, Auschwitz-Monowitz'deki Buna fabrikası da dahil, zorla çalıştırma ayrı ve ağır bir suç tarihidir; bu dosya yalnız tıbbi deney boyutunu ele alır.",
     "silinen_isimler": [
       "Jadwiga Dzido",
       "Ravensbrück'te deneylere maruz bırakılan 74 Polonyalı kadın mahkûm ('Tavşanlar')",
@@ -2310,6 +2310,27 @@
         "kanit_notu": "Harbin/Pingfang Birim 731 biyolojik silah ve dondurma deneylerini ve veriler karşılığı verilen ABD dokunulmazlık anlaşmasını belgeler.",
         "url": "https://doi.org/10.4324/9780203435366",
         "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Mahkeme Kararı",
+        "referans": "United States v. Carl Krauch et al. (IG Farben Davası), Military Tribunal VI, Nürnberg, karar 29–30 Temmuz 1948; Trials of War Criminals Before the Nuernberg Military Tribunals, cilt VIII",
+        "kanit_notu": "Kararın 'Medical Experiments' bölümü, tifüs bulaştırılan mahkûmlara Farben ilaçları verildiğini kabul eder; ilaç tedarikiyle suçlanan Lautenschläger, Mann ve Hörlein'in kusurunu makul şüphenin ötesinde kanıtlanmış saymaz.",
+        "url": "https://legal-tools.org/doc/ce19e9/pdf",
+        "url_etiketi": "ICC Legal Tools"
+      },
+      {
+        "tur": "Akademik Ansiklopedi Maddesi",
+        "referans": "United States Holocaust Memorial Museum, 'Bayer', Holocaust Encyclopedia",
+        "kanit_notu": "Bayer'in 1925'ten itibaren IG Farben içinde yer aldığını, Vetter'e ücret ödenerek Rutenol ve başka sülfonamidlerin Dachau, Auschwitz ve Gusen'de kasten enfekte edilen mahkûmlarda denendiğini, Vetter'in 1947 Mauthausen davasında mahkûm edilip Şubat 1949'da idam edildiğini ve Auschwitz-Monowitz'deki Buna tesisinde zorla çalıştırmayı aktarır.",
+        "url": "https://encyclopedia.ushmm.org/content/en/article/bayer",
+        "url_etiketi": "USHMM"
+      },
+      {
+        "tur": "Kurumsal Kaynak (Auschwitz-Birkenau Devlet Müzesi)",
+        "referans": "Auschwitz-Birkenau State Museum, 'Other doctor-perpetrators', Medical Experiments",
+        "kanit_notu": "Vetter, Entress ve öteki kamp hekimlerinin Rutenol ve Periston'u mahkûmlar üzerinde IG Farben, çoğunlukla da Bayer hesabına denediğini kaydeder.",
+        "url": "https://www.auschwitz.org/en/history/medical-experiments/other-doctor-perpetrators",
+        "url_etiketi": "Auschwitz-Birkenau Devlet Müzesi"
       }
     ],
     "inclusion": {
@@ -3164,14 +3185,14 @@
       "Ar-Ge, Fikri Mülkiyet ve Küresel Erişim"
     ],
     "ozet": "1950'lerin sonunda hamilelik bulantısı ve uykusuzluğa karşı 'tamamen güvenli' iddiasıyla 40'tan fazla ülkede piyasaya sürülen Talidomid, gebelikte fetüs üzerindeki etkileri yeterince test edilmediği için dünya genelinde yaklaşık 10.000 bebeğin ağır uzuv gelişimi eksikliğiyle doğmasına ve binlerce gebelik kaybına yol açtı. ABD'de ise FDA inceleme uzmanı Dr. Frances Oldham Kelsey, yoğun ticari baskılara rağmen yeterli güvenlik kanıtı bulunmadığını savunarak onayı defalarca erteleyip ek güvenlik verisi istedi; talidomid 1960'larda ABD'de ruhsat almadı.",
-    "iktidar_faili_ve_mekanizma": "Yetersiz ruhsatlandırma denetimi, gebelik fizyolojisine yönelik bilimsel veri eksikliği ve hızlı pazarlama baskısı.",
+    "iktidar_faili_ve_mekanizma": "Yetersiz ruhsatlandırma denetimi, gebelik fizyolojisine yönelik bilimsel veri eksikliği ve hızlı pazarlama baskısı. Talidomid, üretici Chemie Grünenthal'in (Stolberg, Batı Almanya) araştırma biriminde 1954 baharında sentezlendi. Birimin başında, 1946'da şirkete katılan ve araştırma ile üretimi yöneten hekim ve kimyager Heinrich Mückter vardı; 2026'da Medical History'de yayımlanan hakemli bir çalışma onu ilacın geliştirilmesi, test edilmesi ve piyasaya sürülmesinin kilit adı sayar. Aynı çalışma Mückter'in savaş yıllarını da belgeler. Mückter 1942'de işgal altındaki Grodno'da (bugün Belarus) bir bit arındırma tesisinde çalıştı; Aralık 1942'de Alman Kara Kuvvetleri Yüksek Komutanlığı'na (OKH) bağlı Kraków'daki Tifüs ve Virüs Araştırma Enstitüsü'ne geçerek aşı üretimini yönetti. Kendi 1944 tarihli raporları, enstitüde bit besleyicisi olarak çalıştırılan ve aralarında reşit olmayanların da bulunduğu Polonyalılar üzerinde siper humması deneyleri yaptığını gösterir. Polonya makamları 1945–1947'de hakkında soruşturma yürütüp tutuklama kararı çıkardı; Mückter iade edilmedi. Çalışma, Buchenwald'daki tifüs deneylerine doğrudan katıldığına dair kanıt bulunmadığını da kaydeder. Mückter, 1968'de Aachen'da başlayan Contergan ceza davasının sanıkları arasındaydı. 10 Nisan 1970'te mağdur aileleriyle varılan uzlaşmayla Grünenthal 100 milyon mark ödemeyi üstlendi. Dava 18 Aralık 1970'te, 283. duruşma gününde, kusurun hafifliği gerekçesiyle (Alman Ceza Muhakemesi Kanunu § 153) hüküm kurulmadan düşürüldü. Uzlaşma parası ve aynı miktardaki federal katkıyla 31 Ekim 1972'de 'Hilfswerk für behinderte Kinder' (Engelli Çocuklara Yardım) vakfı kuruldu; vakıf bugün Conterganstiftung adını taşır. Grünenthal mağdurlardan ilk kez Ağustos 2012'de özür diledi.",
     "silinen_isimler": [
       "Dünya genelinde Talidomid'den etkilenen yaklaşık 10.000 bebek ve gebelik kaybı yaşayan kadınlar"
     ],
     "direnis_ve_karsi_bellek": "Dr. Frances Oldham Kelsey'nin kanıta dayalı kararlılığı, Avustralyalı kadın doğum uzmanı William McBride ve Alman pediatrist Widukind Lenz'in uyarıları; 1962 Kefauver-Harris Yasası ile modern ilaç güvenliği ve farmakovijilans standartlarının kurulması.",
     "bugunku_izi": "Modern ilaç geliştirmede çok aşamalı klinik güvenlik testleri, gebelik kategorileri, bağımsız ruhsat otoriteleri ve yan etki izleme (farmakovijilans) sistemleri.",
     "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
-    "belirsizlik_ve_sinir": "Talidomid'in yol açtığı travma, 1977'de FDA'nın koruma amacıyla kadınları erken faz ilaç denemelerinden dışlamasına neden olmuş; bu koruyucu refleks ise ilerleyen on yıllarda ilaç dozajlarında cinsiyet veri açığına yol açmıştır.",
+    "belirsizlik_ve_sinir": "Talidomid'in yol açtığı travma, 1977'de FDA'nın koruma amacıyla kadınları erken faz ilaç denemelerinden dışlamasına neden olmuş; bu koruyucu refleks ise ilerleyen on yıllarda ilaç dozajlarında cinsiyet veri açığına yol açmıştır. Talidomidin Nazi döneminde geliştirildiği ya da toplama kamplarında mahkûmlar üzerinde denendiği yönünde dolaşan iddialar kaynakla doğrulanmamıştır; 2026 tarihli hakemli çalışma maddenin 1954'te sentezlendiğini belirtir ve bu iddiaları kuşkulu sayar.",
     "kaynaklar": [
       {
         "tur": "Birincil Arşiv",
@@ -3193,6 +3214,41 @@
         "kanit_notu": "Frances Kelsey'nin engellemesi ardından klinik etkinlik kanıtı ve araştırma rızası hükmünü ABD federal yasasına işleyen 1962 değişikliğinin resmî metnidir.",
         "url": "https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg780.pdf",
         "url_etiketi": "U.S. GovInfo PDF (PL 87-781)"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Lukas Frank, Dominik Groß & Nico Biermanns, 'Before thalidomide: Heinrich Mückter and the Nazi typhus complex', Medical History, 70(3), 2026, 449–475 (DOI: 10.1017/mdh.2026.10059)",
+        "kanit_notu": "Talidomidin 1954 baharında Grünenthal'de sentezlendiğini, Mückter'in Grodno ve Kraków'daki savaş dönemi görevlerini, 1944 raporlarına dayanarak Polonyalı bit besleyicileri üzerindeki siper humması deneylerini, Polonya soruşturmasını ve Buchenwald'a doğrudan katılım kanıtı bulunmadığını belgeler; Nazi dönemi kökeni iddialarını kuşkulu sayar.",
+        "url": "https://doi.org/10.1017/mdh.2026.10059",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Basın Kaydı",
+        "referans": "Legal Tribune Online (LTO), 'Contergan-Skandal: Die Fehler der anderen'",
+        "kanit_notu": "Aachen'daki Contergan ceza davasının 18 Aralık 1970'te, 283. duruşma gününde Alman Ceza Muhakemesi Kanunu § 153 uyarınca düşürüldüğünü ve 10 Nisan 1970'teki uzlaşmayla vakfa 100 milyon mark ayrıldığını aktaran hukuk yayını.",
+        "url": "https://www.lto.de/recht/feuilleton/f/contergan-skandal-rechtsgeschichte-verfahren-urteile",
+        "url_etiketi": "LTO"
+      },
+      {
+        "tur": "Kurumsal Kaynak (Federal Siyasi Eğitim Merkezi, bpb)",
+        "referans": "Bundeszentrale für politische Bildung, Deutschland-Chronik, '31. Oktober 1972'",
+        "kanit_notu": "'Hilfswerk für behinderte Kinder' vakfının 17 Aralık 1971 tarihli yasa uyarınca 31 Ekim 1972'de üreticinin 100 milyon marklık katkısı ve aynı miktardaki federal katkıyla kurulduğunu, ceza davasının 18 Aralık 1970'te düşürüldüğünü kaydeder.",
+        "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131979/31-oktober-1972/",
+        "url_etiketi": "bpb"
+      },
+      {
+        "tur": "Mevzuat",
+        "referans": "Gesetz über die Conterganstiftung (Conterganstiftungsgesetz – ContStifG), 13 Ekim 2005",
+        "kanit_notu": "1972'de kurulan 'Hilfswerk für behinderte Kinder' vakfının adını 'Conterganstiftung' olarak belirleyen yürürlükteki yasa metni.",
+        "url": "https://www.gesetze-im-internet.de/contstifg/BJNR296700005.html",
+        "url_etiketi": "gesetze-im-internet.de"
+      },
+      {
+        "tur": "Tıp Dergisi Haber Kaydı",
+        "referans": "Deutsches Ärzteblatt, 'Grünenthal entschuldigt sich für Contergan', 31 Ağustos 2012",
+        "kanit_notu": "Grünenthal'in faciadan elli yılı aşkın süre sonra mağdurlardan ilk kez özür dilediğini aktarır.",
+        "url": "https://www.aerzteblatt.de/news/gruenenthal-entschuldigt-sich-fuer-contergan-87d23934-abf6-4dbd-a685-ef65f5edb2f5",
+        "url_etiketi": "Deutsches Ärzteblatt"
       }
     ],
     "inclusion": {
@@ -3202,7 +3258,7 @@
       "k4": true,
       "k5": true
     },
-    "sensitivity": "low",
+    "sensitivity": "medium",
     "boardApproval": null,
     "pairMechanism": null
   },

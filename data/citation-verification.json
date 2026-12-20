@@ -1043,6 +1043,24 @@
     "method": "pubmed_doi",
     "ref_hash": "598245342681"
   },
+  "case-ravensbruck-ve-birim-731-3": {
+    "verified_by": "Editorial Archive Audit (v2.12.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "f853514e866c"
+  },
+  "case-ravensbruck-ve-birim-731-4": {
+    "verified_by": "Editorial Archive Audit (v2.12.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "94b93759a93d"
+  },
+  "case-ravensbruck-ve-birim-731-5": {
+    "verified_by": "Editorial Archive Audit (v2.12.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "01889dbe3dac"
+  },
   "case-kanada-yerli-yatili-okul-beslenme-deneyleri-1942-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
@@ -1414,6 +1432,36 @@
     "verified_at": "2026-12-18",
     "method": "primary_archive",
     "ref_hash": "8596794ad885"
+  },
+  "case-talidomid-ve-frances-kelsey-1957-3": {
+    "verified_by": "Editorial Archive Audit (v2.12.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "65a1874bda6c"
+  },
+  "case-talidomid-ve-frances-kelsey-1957-4": {
+    "verified_by": "Editorial Archive Audit (v2.12.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "63d80cfe3d10"
+  },
+  "case-talidomid-ve-frances-kelsey-1957-5": {
+    "verified_by": "Editorial Archive Audit (v2.12.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "bccbc31e6d58"
+  },
+  "case-talidomid-ve-frances-kelsey-1957-6": {
+    "verified_by": "Editorial Archive Audit (v2.12.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "1c84811d05fc"
+  },
+  "case-talidomid-ve-frances-kelsey-1957-7": {
+    "verified_by": "Editorial Archive Audit (v2.12.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "b41dff13e305"
   },
   "case-sovyet-cezalandirici-psikiyatrisi-1960-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",

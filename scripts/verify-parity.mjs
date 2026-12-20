@@ -254,7 +254,7 @@ function main() {
   const enCitations = en.vakalar.reduce((sum, v) => sum + v.kaynaklar.length, 0);
   const expectedMasterBib = trCitations + tr.etik.length;
   assert.equal(trCitations, enCitations, "TR and EN total case citations must match");
-  assert.ok(trCitations >= 411, `Expected >= 411 case citations, got ${trCitations}`);
+  assert.ok(trCitations >= 419, `Expected >= 419 case citations, got ${trCitations}`);
 
   // Verify Y1 badge-vs-source-tier alignment, Y2 honest search labels, Y4 per-citation URL parity, and TR===EN tier counts
   const searchUrlPattern =
@@ -539,6 +539,7 @@ function main() {
       "76 belgeli", "76 vaka", "76 dosya", "76 dossiers", "76 case", "76 documented", "393 vaka kaynağı", "393 dossier sources",
       "442 kayıt", "442 entries", "31+29", "60 gölge", "60 shadow",
       "410 vaka kaynağı", "410 dossier sources", "459 kayıt", "459 entries",
+      "411 vaka kaynağı", "411 dossier sources", "460 kayıt", "460 entries",
     ]) {
       assert.ok(!rawDocLower.includes(stale), `Stale counter '${stale}' found in ${label} (${relPath})`);
     }
@@ -593,7 +594,7 @@ function main() {
     "vaka (`47`)", "(`17+11`)", "etik eşik (`26`)", "nesne (`9`)",
     "43 etik/hukuki", "43 bioethical", "14 gündelik", "14 everyday", "(`24+20`)", "etik eşik (`43`)", "nesne (`14`)",
     "75 vaka", "75 cases", "75 belgeli", "75 vakalık", "(`75`)", "(`27+27`)", "`385` vaka", ">= 385", "434 kaynak", "75/75",
-    "76 vaka", "76 cases", "76 belgeli", "76 vakalık", "(`76`)", "(`31+29`)", "`393` vaka", ">= 393", "442 kaynak", "`410` vaka", ">= 410", "459 kaynak",
+    "76 vaka", "76 cases", "76 belgeli", "76 vakalık", "(`76`)", "(`31+29`)", "`393` vaka", ">= 393", "442 kaynak", "`410` vaka", ">= 410", "459 kaynak", "`411` vaka", ">= 411", "460 kaynak",
   ];
   for (const docRel of [
     "README.md",

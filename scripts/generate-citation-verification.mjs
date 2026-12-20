@@ -4,7 +4,7 @@ import { createHash } from "node:crypto";
 
 const ROOT = process.cwd();
 const OUT_PATH = path.join(ROOT, "data", "citation-verification.json");
-const CURRENT_VERIFIED_BY = "Editorial Archive Audit (v2.11.1)";
+const CURRENT_VERIFIED_BY = "Editorial Archive Audit (v2.12.0)";
 const CURRENT_VERIFIED_AT = "2026-12-20";
 
 // Optionally add citation IDs manually re-verified in the current release when referans/url did not change.

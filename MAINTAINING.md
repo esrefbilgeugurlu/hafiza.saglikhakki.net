@@ -22,7 +22,7 @@ Bu rehber **Tıbbın Hafızası / Memory of Medicine** (`https://hafiza.saglikha
 ## 2. İçerik Güncelleme & Her Değişiklikte Otomatik CI Kontrolü
 
 - `.github/workflows/ci-parity.yml`, `main` dalına yapılan her `push` ve `pull_request` işleminde otomatik çalışır:
-  1. `node scripts/verify-parity.mjs` — TR & EN vaka (`77`), nesne (`17`), Gölge Arşiv (`33+31`), etik eşik (`49`), toplam kaynak sayısı eşitliği (`>= 411` vaka kaynağı, `>= 460` toplam kayıt), `8` ana eksen sınırı, Atlas kanıt katmanı sınırı (`5` standart etiket), tıpkıbasım dosyalarının varlığı ve `CITATION.cff` DOI kontrolü.
+  1. `node scripts/verify-parity.mjs` — TR & EN vaka (`77`), nesne (`17`), Gölge Arşiv (`33+31`), etik eşik (`49`), toplam kaynak sayısı eşitliği (`>= 419` vaka kaynağı, `>= 468` toplam kayıt), `8` ana eksen sınırı, Atlas kanıt katmanı sınırı (`5` standart etiket), tıpkıbasım dosyalarının varlığı ve `CITATION.cff` DOI kontrolü.
   2. `npx tsc --noEmit && npm run build` — Tip güvenliği ve statik sayfa üretimi.
   3. `node scripts/verify-parity.mjs --check-sitemap` — `sitemap.xml` üretim bütünlüğü.
 - Yerel bir içerik veya PDF değişikliği yaptığınızda commit öncesi sırayla çalıştırın:
