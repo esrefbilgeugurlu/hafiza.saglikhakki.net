@@ -203,6 +203,42 @@ const MEDIA_FRAMING_MAP: Record<string, MediaFraming> = {
     focalPoint: "50% 50%",
     cardFit: "cover",
   },
+  "/archive-media/hippocratic-oath-papyrus-wellcome.jpg": {
+    focalPoint: "50% 50%",
+    cardFit: "contain",
+  },
+  "/archive-media/josephine-butler-1876.jpg": {
+    focalPoint: "50% 20%",
+    cardFit: "contain",
+  },
+  "/archive-media/ema-amsterdam-2020.jpg": {
+    focalPoint: "50% 50%",
+    cardFit: "contain",
+  },
+  "/archive-media/spirometry-nih-2013.jpg": {
+    focalPoint: "50% 50%",
+    cardFit: "contain",
+  },
+  "/archive-media/facsimiles/hammurabi-sb8-louvre.jpg": {
+    focalPoint: "50% 50%",
+    cardFit: "contain",
+  },
+  "/archive-media/facsimiles/uk-anatomy-act-1832-p1.jpg": {
+    focalPoint: "50% 50%",
+    cardFit: "contain",
+  },
+  "/archive-media/facsimiles/kanun-6111-rg-27857-silikozis.jpg": {
+    focalPoint: "50% 50%",
+    cardFit: "contain",
+  },
+  "/archive-media/rosemary-kennedy-1938.jpg": {
+    focalPoint: "50% 20%",
+    cardFit: "cover",
+  },
+  "/archive-media/pittsburgh-cathedral-of-learning-2020.jpg": {
+    focalPoint: "50% 50%",
+    cardFit: "contain",
+  },
 };
 
 export function getMediaFraming(src: string): MediaFraming {

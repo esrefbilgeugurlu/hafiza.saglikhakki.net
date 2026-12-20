@@ -191,6 +191,24 @@
       "src": "/archive-media/clara-maass.webp"
     }
   ],
+  "/archive-media/council-of-europe-strasbourg.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/council-of-europe-strasbourg-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/council-of-europe-strasbourg-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/council-of-europe-strasbourg-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/council-of-europe-strasbourg-full.webp"
+    }
+  ],
   "/archive-media/el-tor-quarantine-loc.jpg": [
     {
       "w": 320,
@@ -225,6 +243,24 @@
     {
       "w": 1280,
       "src": "/archive-media/w/elixir-sulfanilamide-fda-1937-full.webp"
+    }
+  ],
+  "/archive-media/ema-amsterdam-2020.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/ema-amsterdam-2020-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/ema-amsterdam-2020-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/ema-amsterdam-2020-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/ema-amsterdam-2020-full.webp"
     }
   ],
   "/archive-media/enovid-1960-bottle.jpg": [
@@ -661,6 +697,24 @@
       "src": "/archive-media/w/heybeliada-sanatoryumu-full.webp"
     }
   ],
+  "/archive-media/hippocratic-oath-papyrus-wellcome.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/hippocratic-oath-papyrus-wellcome-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/hippocratic-oath-papyrus-wellcome-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/hippocratic-oath-papyrus-wellcome-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/hippocratic-oath-papyrus-wellcome-full.webp"
+    }
+  ],
   "/archive-media/holmesburg-prison.jpg": [
     {
       "w": 320,
@@ -779,6 +833,24 @@
       "src": "/archive-media/w/jenner-wellcome-1796-full.webp"
     }
   ],
+  "/archive-media/johns-hopkins-hospital-1900s.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/johns-hopkins-hospital-1900s-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/johns-hopkins-hospital-1900s-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/johns-hopkins-hospital-1900s-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/johns-hopkins-hospital-1900s-full.webp"
+    }
+  ],
   "/archive-media/joseph-goldberger-1914.jpg": [
     {
       "w": 320,
@@ -795,6 +867,20 @@
     {
       "w": 1600,
       "src": "/archive-media/w/joseph-goldberger-1914-full.webp"
+    }
+  ],
+  "/archive-media/josephine-butler-1876.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/josephine-butler-1876-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/josephine-butler-1876-640.webp"
+    },
+    {
+      "w": 939,
+      "src": "/archive-media/w/josephine-butler-1876-full.webp"
     }
   ],
   "/archive-media/li-wenliang-kinama-belgesi-2020.jpg": [
@@ -1063,6 +1149,24 @@
     {
       "w": 1280,
       "src": "/archive-media/w/ottoman-red-crescent-ww1-loc-full.webp"
+    }
+  ],
+  "/archive-media/pittsburgh-cathedral-of-learning-2020.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/pittsburgh-cathedral-of-learning-2020-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/pittsburgh-cathedral-of-learning-2020-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/pittsburgh-cathedral-of-learning-2020-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/pittsburgh-cathedral-of-learning-2020-full.webp"
     }
   ],
   "/archive-media/plate-10-90-vaccine-equity.webp": [
@@ -1425,6 +1529,16 @@
       "src": "/archive-media/plate-uk-infected-blood-hc569.webp"
     }
   ],
+  "/archive-media/porton-down-gate-2009.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/porton-down-gate-2009-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/porton-down-gate-2009-full.webp"
+    }
+  ],
   "/archive-media/pulse-oximeter-clinical.webp": [
     {
       "w": 320,
@@ -1447,6 +1561,74 @@
     {
       "w": 209,
       "src": "/archive-media/w/refik-saydam-1920s-full.webp"
+    }
+  ],
+  "/archive-media/rosemary-kennedy-1938.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/rosemary-kennedy-1938-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/rosemary-kennedy-1938-640.webp"
+    },
+    {
+      "w": 717,
+      "src": "/archive-media/w/rosemary-kennedy-1938-full.webp"
+    }
+  ],
+  "/archive-media/royal-college-of-physicians-london-2005.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/royal-college-of-physicians-london-2005-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/royal-college-of-physicians-london-2005-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/royal-college-of-physicians-london-2005-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/royal-college-of-physicians-london-2005-full.webp"
+    }
+  ],
+  "/archive-media/royal-college-of-surgeons-london-2023.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/royal-college-of-surgeons-london-2023-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/royal-college-of-surgeons-london-2023-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/royal-college-of-surgeons-london-2023-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/royal-college-of-surgeons-london-2023-full.webp"
+    }
+  ],
+  "/archive-media/rua-isabel-zendal-coruna.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/rua-isabel-zendal-coruna-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/rua-isabel-zendal-coruna-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/rua-isabel-zendal-coruna-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/rua-isabel-zendal-coruna-full.webp"
     }
   ],
   "/archive-media/sabuncuoglu-cerrahiyyet-1465.jpg": [
@@ -1489,6 +1671,24 @@
     {
       "w": 1280,
       "src": "/archive-media/w/salpetriere-brouillet-1887-full.webp"
+    }
+  ],
+  "/archive-media/sarah-baartman-hankey-2008.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/sarah-baartman-hankey-2008-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/sarah-baartman-hankey-2008-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/sarah-baartman-hankey-2008-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/sarah-baartman-hankey-2008-full.webp"
     }
   ],
   "/archive-media/semyon-gluzman.jpg": [
@@ -1577,6 +1777,16 @@
     {
       "w": 1280,
       "src": "/archive-media/w/sims-empty-pedestal-cp-full.webp"
+    }
+  ],
+  "/archive-media/spirometry-nih-2013.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/spirometry-nih-2013-320.webp"
+    },
+    {
+      "w": 475,
+      "src": "/archive-media/w/spirometry-nih-2013-full.webp"
     }
   ],
   "/archive-media/st-georges-hospital-tooting.jpg": [
@@ -1687,6 +1897,42 @@
       "src": "/archive-media/w/tuskegee-nara-blood-draw-full.webp"
     }
   ],
+  "/archive-media/un-general-assembly-hall-2024.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/un-general-assembly-hall-2024-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/un-general-assembly-hall-2024-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/un-general-assembly-hall-2024-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/un-general-assembly-hall-2024-full.webp"
+    }
+  ],
+  "/archive-media/university-of-helsinki-2023.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/university-of-helsinki-2023-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/university-of-helsinki-2023-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/university-of-helsinki-2023-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/university-of-helsinki-2023-full.webp"
+    }
+  ],
   "/archive-media/us-supreme-court-cruzan-2017.jpg": [
     {
       "w": 320,
@@ -1753,6 +1999,24 @@
     {
       "w": 1600,
       "src": "/archive-media/w/werner-forssmann-wellcome-full.webp"
+    }
+  ],
+  "/archive-media/who-headquarters-geneva-2020.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/who-headquarters-geneva-2020-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/who-headquarters-geneva-2020-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/who-headquarters-geneva-2020-960.webp"
+    },
+    {
+      "w": 1600,
+      "src": "/archive-media/w/who-headquarters-geneva-2020-full.webp"
     }
   ],
   "/archive-media/wien-anatomie-institut-waehringer-strasse-13.jpg": [
