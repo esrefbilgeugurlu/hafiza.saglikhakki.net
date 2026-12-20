@@ -21,7 +21,7 @@
   {
     "id": "bursa-seriyye-1524",
     "baslik": "Bursa Sharia Court Surgical Consent Deed (Rıza-nâme)",
-    "tarih": "26 Dhu al-Qi'dah 933 AH (24 August 1527; given as 1524 in the source article)",
+    "tarih": "26 Dhu al-Qi'dah 933 AH (August 24, 1527; given as 1524 in the source article)",
     "arsiv_kunyesi": "Bursa Sharia Court Register No. A-40, Folio 221a (cited in Şaylıgil & Özden 2014 as '26 Zilkade 933 / 24 August 1524')",
     "belge_turu": "Court Register / Written Consent Deed",
     "ozgun_hukum_veya_ozet": "Recorded before the qadi and named witnesses between patient and surgeon, stating that the patient voluntarily consented to the surgical procedure and waived litigation should complications or death occur despite standard care.",
@@ -31,7 +31,7 @@
     "bagli_vaka_id": "osmanli-cerrahi-riza-senetleri-1524",
     "faksimile": {
       "src": "/archive-media/facsimiles/bursa-seriyye-1524-fig1.jpg",
-      "alt": "Bursa Sharia Court Register No. A-40, Folio 221a (26 Dhu al-Qi'dah 933 / 24 August 1527; given as 1524 in source): consent deed (rıza-nâme) between Dimitri bin Nikola and surgeon Seydî Ali (Şaylıgil & Özden, 2014, Fig. 1)",
+      "alt": "Bursa Sharia Court Register No. A-40, Folio 221a (26 Dhu al-Qi'dah 933 / August 24, 1527; given as 1524 in source): consent deed (rıza-nâme) between Dimitri bin Nikola and surgeon Seydî Ali (Şaylıgil & Özden, 2014, Fig. 1)",
       "sayfa_etiketi": "Bursa Sharia Court Register A-40 · Folio 221a (PMC6074556 Fig. 1)",
       "kaynak": "Şaylıgil & Özden (Annals of Saudi Medicine, 2014)",
       "lisans": "CC BY-NC-ND 4.0 · Şaylıgil & Özden, 2014, PMC6074556"
@@ -126,9 +126,9 @@
     "bagli_vaka_id": "lubeck-bcg-ve-elixir-sulfanilamide-1930",
     "faksimile": {
       "src": "/archive-media/facsimiles/reich-richtlinien-1931-zaf-p300.jpg",
-      "alt": "Zeitschrift für ärztliche Fortbildung (Vol. 28, No. 9, 1 May 1931), p. 300: Richtlinien für neuartige Heilbehandlung und für die Vornahme wissenschaftlicher Versuche am Menschen",
-      "sayfa_etiketi": "Zeitschrift für ärztliche Fortbildung · 1 May 1931 · p. 300 (Articles 1–8)",
-      "kaynak": "Zeitschrift für ärztliche Fortbildung, 1 May 1931, p. 300 · Kujawsko-Pomorska Biblioteka Cyfrowa · official text (public domain)",
+      "alt": "Zeitschrift für ärztliche Fortbildung (Vol. 28, No. 9, May 1, 1931), p. 300: Richtlinien für neuartige Heilbehandlung und für die Vornahme wissenschaftlicher Versuche am Menschen",
+      "sayfa_etiketi": "Zeitschrift für ärztliche Fortbildung · May 1, 1931 · p. 300 (Articles 1–8)",
+      "kaynak": "Zeitschrift für ärztliche Fortbildung, May 1, 1931, p. 300 · Kujawsko-Pomorska Biblioteka Cyfrowa · official text (public domain)",
       "lisans": "Public Domain"
     }
   },
@@ -224,7 +224,7 @@
   {
     "id": "boa-piliyoti-1896",
     "baslik": "Imperial order permitting İrini Ana Piliyoti to practice medicine",
-    "tarih": "28 May 1896 (15 Dhu al-Hijjah 1313 / 16 May 1312 Rumi)",
+    "tarih": "May 28, 1896 (15 Dhu al-Hijjah 1313 / 16 May 1312 Rumi)",
     "arsiv_kunyesi": "BOA, İ..HUS. 47/26",
     "belge_turu": "Imperial order (Yıldız Palace Chief Secretariat)",
     "ozgun_hukum_veya_ozet": "States that İrini Ana Piliyoti—an Ottoman subject of the Greek Orthodox community holding a diploma from the Paris medical school—was permitted to practice medicine in the Ottoman lands at the request of the Greek Orthodox Patriarchate and \"in accordance with the established rule\". This summary rests on the State Archives catalogue entry and an editorial reading of the document image; it is not a full transcription.",
@@ -234,7 +234,7 @@
     "bagli_vaka_id": "dr-safiye-ali-direnis-1923",
     "faksimile": {
       "src": "/archive-media/facsimiles/boa_I-HUS-47-26_s1_web.jpg",
-      "alt": "BOA İ..HUS. 47/26: Imperial order of 28 May 1896 permitting İrini Ana Piliyoti to practice medicine",
+      "alt": "BOA İ..HUS. 47/26: Imperial order of May 28, 1896 permitting İrini Ana Piliyoti to practice medicine",
       "sayfa_etiketi": "BOA, İ..HUS. 47/26 · 15 Zilhicce 1313",
       "kaynak": "Presidency of State Archives of the Republic of Türkiye, Ottoman Archives (BOA), İ..HUS. 47/26",
       "lisans": "Published for scholarly purposes with attribution (Regulation on the Procedures and Principles for the Use of Archives, Art. 12; e-sales agreement Art. 4.10). Not covered by the site's open license; apply to the Presidency of State Archives of the Republic of Türkiye for reuse."
@@ -243,7 +243,7 @@
   {
     "id": "boa-karantina-nizamname-1840",
     "baslik": "Adoption of the 1840 quarantine regulation and the decision to print it",
-    "tarih": "22 June 1840 (21 Rabi al-Akhir 1256 AH)",
+    "tarih": "June 22, 1840 (21 Rabi al-Akhir 1256 AH)",
     "arsiv_kunyesi": "BOA, İ..MSM. 90/2577",
     "belge_turu": "Council report",
     "ozgun_hukum_veya_ozet": "Records the adoption of the regulation negotiated in the Quarantine Council with some foreign embassy officials, the decision to print 1,000 Turkish and 500 French copies for coastal quarantine officers and embassies, and the council's staff and salaries. This summary rests on the State Archives catalogue entry and an editorial reading of the document image; it is not a full transcription.",
@@ -253,7 +253,7 @@
     "bagli_vaka_id": "osmanli-karantina-ve-tahaffuzhaneler-1838",
     "faksimile": {
       "src": "/archive-media/facsimiles/boa_I-MSM-90-2577_s1_web.jpg",
-      "alt": "BOA İ..MSM. 90/2577: Quarantine Council report of 22 June 1840",
+      "alt": "BOA İ..MSM. 90/2577: Quarantine Council report of June 22, 1840",
       "sayfa_etiketi": "BOA, İ..MSM. 90/2577 · 21 Rebiülahir 1256",
       "kaynak": "Presidency of State Archives of the Republic of Türkiye, Ottoman Archives (BOA), İ..MSM. 90/2577",
       "lisans": "Published for scholarly purposes with attribution (Regulation on the Procedures and Principles for the Use of Archives, Art. 12; e-sales agreement Art. 4.10). Not covered by the site's open license; apply to the Presidency of State Archives of the Republic of Türkiye for reuse."
@@ -262,7 +262,7 @@
   {
     "id": "boa-toptasi-nakil-1874",
     "baslik": "Costs for the patients moved to Toptaşı",
-    "tarih": "5 February 1874 (17 Dhu al-Hijjah 1290 AH)",
+    "tarih": "February 5, 1874 (17 Dhu al-Hijjah 1290 AH)",
     "arsiv_kunyesi": "BOA, İ..DH. 679/47296",
     "belge_turu": "Grand Vizier's memorandum and imperial order",
     "ozgun_hukum_veya_ozet": "Orders that clothing and supplies for the patients and attendants moved to the Toptaşı barracks, because the Süleymaniye asylum was inadequate, be paid from the asylum's allocation. This summary rests on the State Archives catalogue entry and an editorial reading of the document image; it is not a full transcription.",
@@ -272,7 +272,7 @@
     "bagli_vaka_id": "toptasi-bimarhanesi-1873",
     "faksimile": {
       "src": "/archive-media/facsimiles/boa_I-DH-679-47296_s1_web.jpg",
-      "alt": "BOA İ..DH. 679/47296: Imperial order of 5 February 1874 on clothing and supply costs for patients moved to Toptaşı",
+      "alt": "BOA İ..DH. 679/47296: Imperial order of February 5, 1874 on clothing and supply costs for patients moved to Toptaşı",
       "sayfa_etiketi": "BOA, İ..DH. 679/47296 · 17 Zilhicce 1290",
       "kaynak": "Presidency of State Archives of the Republic of Türkiye, Ottoman Archives (BOA), İ..DH. 679/47296",
       "lisans": "Published for scholarly purposes with attribution (Regulation on the Procedures and Principles for the Use of Archives, Art. 12; e-sales agreement Art. 4.10). Not covered by the site's open license; apply to the Presidency of State Archives of the Republic of Türkiye for reuse."

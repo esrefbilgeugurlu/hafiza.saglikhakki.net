@@ -754,11 +754,11 @@ function main() {
   }
   const britHits = [];
   const enAllow = /Harmonisation|Haemophilia|Open Government Licence|Immunisierungsversuche|National Centre for Truth|National Cervical Screening Programme/i;
-  for (const rel of ["data/en/vakalar.json", "data/en/golge-arsiv.json", "data/en/sunum.json", "data/en/editoryal-metinler.json"]) {
+  for (const rel of ["data/en/vakalar.json", "data/en/etik-cizelge.json", "data/en/golge-arsiv.json", "data/en/sunum.json", "data/en/editoryal-metinler.json"]) {
     const lines = fs.readFileSync(path.join(ROOT, rel), "utf8").split("\n");
     lines.forEach((ln, idx) => {
       if (enAllow.test(ln) || /"referans"/.test(ln)) return;
-      const m = ln.match(/\b(haem\w+|foet\w+|\w+isation|immunised|sterilised|apologised|organised|criticised|criminalised|industrialised|urbanised|utilised|recognised|prioritised|centralised|marginalised|institutionalised|stigmatised|criminalises)\b/i);
+      const m = ln.match(/\b(haem\w+|foet\w+|\w+isation|immunised|sterilised|apologised|organised|criticised|criminalised|industrialised|urbanised|utilised|recognised|prioritised|centralised|marginalised|institutionalised|stigmatised|criminalises|programmes?|ageing|anaesthetist|honoured|gynaecological|licences?|travelled|favour|offence|detention centre)\b/i);
       if (m) britHits.push(`${rel}:${idx + 1} (${m[0]})`);
     });
   }
