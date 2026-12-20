@@ -184,6 +184,26 @@ export function isRegionalOttomanOrTurkey(kapsam: string): boolean {
   );
 }
 
+/** Stable in-page anchor for a glossary term (used by Metodoloji and dossier pages). */
+export function glossaryAnchor(term: string): string {
+  const map: Record<string, string> = { ç: "c", ğ: "g", ı: "i", İ: "i", ö: "o", ş: "s", ü: "u", â: "a", î: "i", û: "u" };
+  return (
+    "kavram-" +
+    term
+      .toLocaleLowerCase("tr-TR")
+      .replace(/[çğıİöşüâîû]/g, (ch) => map[ch] ?? ch)
+      .normalize("NFKD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "")
+  );
+}
+
+/** Stable in-page anchor for a primary document card on the Metodoloji page. */
+export function primaryDocAnchor(docId: string): string {
+  return `belge-${docId}`;
+}
+
 export function getCaseMedia(caseId: string): ArchiveMediaEntry | null {
   const map = archiveMedia.cases as Record<string, ArchiveMediaEntry>;
   return map[caseId] ?? null;

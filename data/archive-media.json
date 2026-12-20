@@ -179,7 +179,7 @@
     "holmesburg-hapishanesi-deneyleri-1951": {
       "src": "/archive-media/holmesburg-prison.jpg",
       "year": {
-        "tr": "2007 (Hava Fotoğrafı)",
+        "tr": "2007",
         "en": "2007 (Aerial View)"
       },
       "source": {
@@ -259,8 +259,8 @@
     "bugunun-karanlik-odalari-veri-onyargisi": {
       "src": "/archive-media/pulse-oximeter-clinical.webp",
       "year": {
-        "tr": "2011 (Cihaz Fotoğrafı)",
-        "en": "2011 (Device Photo)"
+        "tr": "2011",
+        "en": "2011"
       },
       "source": {
         "tr": "Fotoğraf: Thinkpaul / Wikimedia Commons",
@@ -268,8 +268,8 @@
       },
       "license": "CC BY-SA 3.0",
       "caption": {
-        "tr": "Parmak tipi nabız oksimetresi — 2020 NEJM çalışması koyu tenli hastalarda gizli hipokseminin yaklaşık 3 kat sık kaçırıldığını belgeledi.",
-        "en": "Fingertip pulse oximeter — A 2020 NEJM study proved occult hypoxemia was missed nearly 3x more often in Black patients."
+        "tr": "Parmak tipi nabız oksimetresi — 2020 NEJM çalışması, gizli hipokseminin Siyah hastalarda Beyaz hastalara göre yaklaşık üç kat daha sık gözden kaçtığını buldu.",
+        "en": "Fingertip pulse oximeter — A 2020 NEJM study found that occult hypoxemia went undetected nearly three times as often in Black patients as in White patients."
       }
     },
     "anarcha-betsey-lucy-1845": {
@@ -461,23 +461,7 @@
       "license": "CC0",
       "caption": {
         "tr": "Uluslararası Çalışma Örgütü (ILO) silikozis radyografi standardı — Türkiye'de kot taşlama işçileri ve hekimlerin 2009 yasağını kazandıran mücadelesi.",
-        "en": "ILO standard silicosis chest radiograph — Clinical context of Turkish denim sandblasters and pulmonologists winning the 2009 global-first ban."
-      }
-    },
-    "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014": {
-      "src": "/archive-media/ignaz-semmelweis-1860.jpg",
-      "year": {
-        "tr": "1860 / 2014–2019",
-        "en": "1860 / 2014–2019"
-      },
-      "source": {
-        "tr": "Jenő Doby gravürü / Wikimedia Commons",
-        "en": "Jenő Doby engraving / Wikimedia Commons"
-      },
-      "license": "Public Domain",
-      "caption": {
-        "tr": "Ignaz Semmelweis (1860) — 1847 Viyana doğum koğuşu uyarısından ve lohusa hummasında el hijyeni kanıtından bugünün DSÖ Saygılı Anne Bakımı ve anne ölümü eşitliği mücadelesine.",
-        "en": "Ignaz Semmelweis (1860) — Connecting the 1847 Vienna maternity ward warning to contemporary WHO Respectful Maternity Care standards."
+        "en": "ILO standard silicosis chest radiograph — the clinical context of the struggle by Turkish denim sandblasters and pulmonologists that led to the 2009 sandblasting ban."
       }
     },
     "ilac-dozlari-genetik-ve-klinik-formuller": {
@@ -707,8 +691,8 @@
     "sovyet-cezalandirici-psikiyatrisi-1960": {
       "src": "/archive-media/serbsky-institute-moscow.jpg",
       "year": {
-        "tr": "2008 (Bina Fotoğrafı)",
-        "en": "2008 (Building Photo)"
+        "tr": "2008",
+        "en": "2008"
       },
       "source": {
         "tr": "Wikimedia Commons (Rusça Vikipedi katkıcısı, 2008 · CC BY-SA 3.0)",
@@ -1199,6 +1183,22 @@
         "tr": "ABD Ulusal Tıp Kütüphanesi (NLM), Bethesda, Maryland (2002) — ClinicalTrials.gov kayıt sistemini barındıran kurum. Çalışma 329 ve Vioxx/VIGOR tartışmaları sonrasında ICMJE (2004–2005) ve FDAAA 2007 ile prospektif çalışma kaydı ve sonuç bildirimi küresel şeffaflık standardı hâline geldi.",
         "en": "U.S. National Library of Medicine (NLM), Bethesda, Maryland (2002) — Home of ClinicalTrials.gov. Following Study 329 and Vioxx/VIGOR, ICMJE (2004–2005) and FDAAA 2007 established prospective trial registration and results reporting as transparency standards."
       }
+    },
+    "semmelweis-ve-viyana-birinci-klinigi-1847": {
+      "src": "/archive-media/ignaz-semmelweis-1860.jpg",
+      "year": {
+        "tr": "1860",
+        "en": "1860"
+      },
+      "source": {
+        "tr": "Jenő Doby gravürü / Wikimedia Commons",
+        "en": "Jenő Doby engraving / Wikimedia Commons"
+      },
+      "license": "Public Domain",
+      "caption": {
+        "tr": "Ignaz Semmelweis (1860, Jenő Doby gravürü) — Viyana Genel Hastanesi Birinci Kliniği'nde lohusa hummasından ölen annelerin yüksek ölüm oranını öğrencilerin ellerine bağlayan ve el temizliğini zorunlu kılan doğum hekimi.",
+        "en": "Ignaz Semmelweis (1860, engraving by Jenő Doby) — the obstetrician who linked the high death rate of mothers from puerperal fever in the First Clinic of the Vienna General Hospital to students' hands and made handwashing compulsory."
+      }
     }
   },
   "shadows": {
@@ -1559,8 +1559,8 @@
     "mahkum-koruma-subpart-c-1978": {
       "src": "/archive-media/holmesburg-prison.jpg",
       "year": {
-        "tr": "2007 (Mekân Fotoğrafı)",
-        "en": "2007 (Site Photo)"
+        "tr": "2007",
+        "en": "2007"
       },
       "source": {
         "tr": "Historical Archive / Wikimedia Commons",
@@ -1687,8 +1687,8 @@
     "wpa-hawaii-1977": {
       "src": "/archive-media/serbsky-institute-moscow.jpg",
       "year": {
-        "tr": "2008 (Bina Fotoğrafı)",
-        "en": "2008 (Building Photo)"
+        "tr": "2008",
+        "en": "2008"
       },
       "source": {
         "tr": "Fotoğraf / Wikimedia Commons",

@@ -104,6 +104,19 @@
     "url": "https://hafiza.saglikhakki.net/tr/atlas/anarcha-betsey-lucy-1845"
   },
   {
+    "id": "semmelweis-ve-viyana-birinci-klinigi-1847",
+    "yil_siralama": 1847,
+    "donem": "1840–1865",
+    "baslik": "Viyana Birinci Kliniği'nin Anneleri ve Semmelweis: Lohusa Humması ve Dışlanan Bulgu",
+    "cografya": "Viyana Genel Hastanesi (Allgemeines Krankenhaus), Avusturya İmparatorluğu",
+    "kapsam": "Küresel",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "sensitivity": "low",
+    "kaynak_sayisi": 5,
+    "ozet": "Viyana Genel Hastanesi'nin iki doğum kliniğine kadınlar gün aşırı ve klinik bir seçim yapılmadan yatırılıyordu. Hekim ve tıp öğrencilerinin eğitim gördüğü Birinci Klinik'te 1840–1846 arasında anne ölümü 1.000 doğumda 98,4, ebelerin eğitildiği İkinci Klinik'te 36,2 oldu; ölümlerin neredeyse tamamı lohusa hummasındandı. Öğrenciler güne lohusa hummasından ölen kadınların otopsisiyle başlıyor, ellerini yıkamadan doğumhaneye geçip eğitimin parçası olarak bütün kadınlara vajinal muayene yapıyordu. Asistan Ignaz Semmelweis 1847'de kireç kloruyla el temizliğini zorunlu kıldı; 1848'de Birinci Klinik'te ölüm oranı 1.000 doğumda 12,7'ye indi. Sözleşmesi yenilenmeyen Semmelweis 1850'de Viyana'dan ayrıldı; öğretisi önde gelen doğum hekimlerinin çoğunca reddedildi.",
+    "url": "https://hafiza.saglikhakki.net/tr/atlas/semmelweis-ve-viyana-birinci-klinigi-1847"
+  },
+  {
     "id": "itaatsizligin-tibbilesmesi-1851",
     "yil_siralama": 1851,
     "donem": "19. Yüzyıl – 20. Yüzyıl Ortası",
@@ -178,7 +191,7 @@
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "sensitivity": "low",
     "kaynak_sayisi": 6,
-    "ozet": "1900'de ABD Ordusu Sarı Humma Komisyonu (Walter Reed, James Carroll, Aristides Agramonte ve Jesse W. Lazear), ABD askerî yönetimi altındaki Küba'da hastalığın sivrisinekle bulaştığı hipotezini insan gönüllüler üzerinde sınadı. Komisyon, araştırmada sistematik biçimde kullanılan ilk yazılı onam belgeleri olarak anılan sözleşmeler hazırladı: Antonio Benigno ile yapılan 26 Kasım 1900 tarihli İspanyolca sözleşme alt yaş sınırını, hastalığa yakalanma riskini ve gönüllüye yapılacak ödemeyi düzenliyordu. Komisyon üyesi Jesse Lazear Eylül 1900'de sarı hummadan öldü. Deneyler bulaşma yolunu kanıtladı; ancak ödeme karşılığında ölümcül bir hastalığa maruz bırakmanın ve askerî işgal koşullarında göçmenlerin gönüllülüğünün etik sorunları bugün de tartışılır. 1901'de Havana'da süren bağışıklık deneylerinde hemşire Clara Maass yaşamını yitirdi.",
+    "ozet": "1900'de ABD Ordusu Sarı Humma Komisyonu (Walter Reed, James Carroll, Aristides Agramonte ve Jesse W. Lazear), ABD askerî yönetimi altındaki Küba'da hastalığın sivrisinekle bulaştığı hipotezini insan gönüllüler üzerinde sınadı. Komisyon, araştırmada sistematik biçimde kullanılan ilk yazılı onam belgeleri olarak anılan sözleşmeler hazırladı: Antonio Benigno ile yapılan 26 Kasım 1900 tarihli İspanyolca sözleşme alt yaş sınırını, hastalığa yakalanma riskini ve gönüllüye yapılacak ödemeyi düzenliyordu. Komisyon üyesi Jesse Lazear Eylül 1900'de sarı hummadan öldü. Deneyler bulaşma yolunu doğruladı; ancak ödeme karşılığında ölümcül bir hastalığa maruz bırakmanın ve askerî işgal koşullarında göçmenlerin gönüllülüğünün etik sorunları bugün de tartışılır. 1901'de Havana'da süren bağışıklık deneylerinde hemşire Clara Maass yaşamını yitirdi.",
     "url": "https://hafiza.saglikhakki.net/tr/atlas/walter-reed-sari-humma-onam-sozlesmeleri-1900"
   },
   {
@@ -294,7 +307,7 @@
     "kapsam": "Küresel",
     "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
     "sensitivity": "medium",
-    "kaynak_sayisi": 5,
+    "kaynak_sayisi": 7,
     "ozet": "20. yüzyılda öjeni yalnızca totaliter rejimlere özgü değildi; demokratik ülkelerde de ana akım tıp ve hukuk desteği gördü. ABD Yüksek Mahkemesi'nin 1927 tarihli 'Buck v. Bell' kararının ardından ülke genelinde 60.000'den fazla kişi (çoğunluğu yoksul kadınlar, engelliler ve azınlıklar) zorla kısırlaştırıldı. İsveç'te 1934–1975 arasında çıkarılan yasalarla on binlerce yurttaş (önemli bir kısmı kurumsal baskı ve sosyal yardım şartıyla) kısırlaştırıldı. Nazi Almanyası ise bu mantığı uç noktaya taşıyarak 1939–1941 arasında doktorlar eliyle yürüttüğü 'Aktion T4' programında yaklaşık 70.000 engelli ve psikiyatri hastasını sistematik olarak öldürdü.",
     "url": "https://hafiza.saglikhakki.net/tr/atlas/kuresel-ojeni-ve-aktion-t4-1927"
   },
@@ -346,7 +359,7 @@
     "kapsam": "Türkiye / Cumhuriyet",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "sensitivity": "low",
-    "kaynak_sayisi": 4,
+    "kaynak_sayisi": 5,
     "ozet": "1933 Üniversite Reformu (31 Mayıs 1933 tarihli 2252 Sayılı Kanun), mevcut İstanbul Darülfünunu kadrosunun büyük bölümünü tasfiye edip yerine Nazi rejiminden kaçan bilim insanlarını davet ederek Türkiye'de tıp bilgisi ve eğitimi üzerindeki kurumsal iktidarı devlet merkezî planlamasıyla yeniden kurdu. Reform kapsamında Nazi Almanyası'ndaki 1933 tasfiyeleri (Mesleki Memurluğun Yeniden Düzenlenmesi Yasası) nedeniyle ülkelerini terk etmek zorunda kalan pek çok göçmen tıp insanı Türkiye'ye geldi. Philipp Schwartz, Erich Frank, Julius Hirsch, Rudolf Nissen, Hugo Braun ve Siegfried Oberndorfer İstanbul Tıp Fakültesi ile Ankara'daki Hıfzıssıhha kurumlarında klinik, patoloji, mikrobiyoloji ve halk sağlığı enstitülerinin inşasında belirleyici rol oynadı. Aynı süreçte yerli öğretim üyelerinin önemli bir bölümünün kadro dışı bırakılması, kurumların devlet merkezî planlamasına bağlanması ve akademik özerklik tartışmaları reformun çift yönlü mirasını oluşturdu.",
     "url": "https://hafiza.saglikhakki.net/tr/atlas/universite-reformu-tip-bilimi-1933"
   },
@@ -515,7 +528,7 @@
     "kapsam": "Küresel",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "sensitivity": "low",
-    "kaynak_sayisi": 6,
+    "kaynak_sayisi": 8,
     "ozet": "New York'taki Willowbrook Devlet Okulu'nda kalan zihinsel engelli çocuklara, hepatit aşısı geliştirmek amacıyla kasıtlı olarak hepatit virüsü bulaştırıldı. Kuruma yer bulmakta çaresiz kalan ailelere, çocuklarının kabulü için bu araştırmaya onay vermeleri yönünde örtülü baskı uygulandı. 1966'da Harvardlı anestezist Dr. Henry K. Beecher, New England Journal of Medicine dergisinde Willowbrook dahil 22 etik dışı klinik çalışmayı ifşa ederek modern tıp etiğinin içeriden dönüşümünü başlattı.",
     "url": "https://hafiza.saglikhakki.net/tr/atlas/willowbrook-ve-beecher-ifsasi-1956"
   },
@@ -886,14 +899,14 @@
   {
     "id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014",
     "yil_siralama": 2014,
-    "donem": "1847–Günümüz (Dönüm: 2014–2019)",
+    "donem": "2014–Günümüz",
     "baslik": "Doğum Odalarında Dinlenmeyen Sesler: Obstetrik Saygısızlık ve Anne Ölümü Eşitsizliği",
-    "cografya": "Küresel (Viyana Tarihsel Kökeni, ABD, Latin Amerika ve Küresel Doğum Kliniği Standartları)",
+    "cografya": "Küresel (ABD, Latin Amerika, İrlanda ve DSÖ Doğum Bakımı Standartları)",
     "kapsam": "Küresel",
     "kanit_seviyesi": "Hakemli Güncel Bilimsel Makale",
     "sensitivity": "low",
-    "kaynak_sayisi": 5,
-    "ozet": "Doğumun hastaneleştiği 1847 Viyana Genel Hastanesi'nde Ignaz Semmelweis, hekimlerin çalıştığı birinci klinikte lohusa hummasına bağlı anne ölüm oranının (Irvine Loudon 2013 çalışması / 1840–1846 dönemi ortalamasına göre 1.000 doğumda 98,4), ebelerin çalıştığı ikinci kliniğin (1.000 doğumda 36,2) yaklaşık üç katı olduğunu gözlemledi. Mayıs 1847'de kireç klorürle el temizliğini başlattıktan sonra ölüm oranı belirgin biçimde düştü. Bu durum el yoluyla bulaşan enfeksiyonlara dair güçlü bir klinik kanıt oluştursa da Semmelweis tıp otoritesi tarafından dışlandı. Yaklaşık 180 yıl sonra bile kadınların doğum sırasında ve sonrasında acı ve belirti bildirimlerinin küçümsenmesi sürmektedir. DSÖ 2014 bildirgesi doğum bakımındaki saygısızlığı küresel bir insan hakları sorunu ilan etti. 2019 CDC MMWR raporu ise ABD'de siyah ve yerli kadınların gebeliğe bağlı ölüm oranlarının beyaz kadınlardan 3,2 ve 2,3 kat yüksek olduğunu belgeledi (Dr. Shalon Irving'in 2017'deki önlenebilir ölümü bu eşitsizliğin sembolü oldu).",
+    "kaynak_sayisi": 3,
+    "ozet": "Dünya Sağlık Örgütü Eylül 2014'te yayımladığı bildirgeyle sağlık kuruluşlarındaki doğumlarda fiziksel ve sözlü şiddeti, rızasız müdahaleleri, ayrımcı muameleyi ve mahremiyet ihlallerini kadınların onurlu ve saygılı bakım hakkının ihlali olarak tanımladı. Kadınların doğum sırasında ve sonrasında bildirdiği acı ve belirtilerin küçümsenmesi ölümcül sonuçlar doğurabilir. 2019 tarihli CDC MMWR raporu, ABD'de Siyah ve Amerikan yerlisi kadınların gebeliğe bağlı ölüm oranlarının Beyaz kadınlarınkinden sırasıyla 3,2 ve 2,3 kat yüksek olduğunu belgeledi. CDC epidemiyoloğu Dr. Shalon Irving'in 2017'de doğumdan birkaç hafta sonra hayatını kaybetmesi bu eşitsizliğin simgelerinden biri oldu.",
     "url": "https://hafiza.saglikhakki.net/tr/atlas/obstetrik-siddet-ve-anne-olumu-esitsizligi-2014"
   },
   {

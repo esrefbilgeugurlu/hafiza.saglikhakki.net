@@ -10,7 +10,7 @@
       "sahne": 2,
       "etiket": "COLONIZING THE BODY",
       "baslik": "Free citizen and slave. Male baseline and female body. Captive and state power.",
-      "metin": "From Hammurabi's stone stele to 19th-century Alabama, from colonial African sleeping-sickness camps to Ottoman birthing rooms, and from World War II prison camps to informal (unregistered) textile workshops, medicine never stood outside power. The politics of each era decided whose pain counted, whose body defined the 'standard human,' and who became an object of inquiry."
+      "metin": "From Hammurabi's stone stele to 19th-century Alabama, from colonial African sleeping-sickness camps to Ottoman birthing rooms, and from World War II prison camps to informal (unregistered) textile workshops, in none of the examples gathered in this archive did medicine stand outside the power relations of its time. The politics of each era shaped whose pain counted, whose body defined the 'standard human,' and who became an object of inquiry."
     },
     {
       "sahne": 3,
@@ -142,6 +142,13 @@
     }
   ],
   "guncelleme_gunlugu": [
+    {
+      "tarih": "December 20, 2026",
+      "surum": "v2.10.0",
+      "baslik": "Unheeded Warnings: A Semmelweis Dossier, 6 Shadow Archive Records, Cross-Section Links and a Language Review",
+      "aciklama": "A new dossier centers on the mothers who died of childbed fever in the First Clinic of the Vienna General Hospital and on Ignaz Semmelweis, whose finding his colleagues did not accept; the obstetric dossier was narrowed to respectful childbirth and maternal mortality inequity after 2014. For physicians and researchers whose warnings went unheard or who were pushed out for raising them, the Shadow Archive gained Ignaz Semmelweis, Hajime Hosokawa, Herbert Needleman and Maurice Pappworth, plus two silence frames for the unnamed mothers of Vienna's First Clinic and for those in Minamata who were never recognized as patients. Pappworth's 1967 critique was added to the Willowbrook dossier, the Ashley X debate to the euthanasia and eugenics dossier as a comparative paragraph (using only the official investigative report and a press record, under the pseudonym), and the share of dismissed faculty and the reorganization of the clinics to the 1933 University Reform dossier. Ethics milestones now link to primary documents, the examples and consent questions in the Equitable Medicine guide link to their dossiers, and dossier pages link to Shadow Archive, Ledger of Objects, ethics timeline and glossary entries. The methodology gained rules on language and balance (R-e) and on criminal allegations (R-f); on that basis absolute and proof-claiming phrasing, source labels that mixed binding law with voluntary declarations, and TR/EN content gaps were corrected. Total: 76 dossiers, 393 dossier sources + 49 milestones = 442 entries.",
+      "bagli_vaka_id": "semmelweis-ve-viyana-birinci-klinigi-1847"
+    },
     {
       "tarih": "December 20, 2026",
       "surum": "v2.9.0",

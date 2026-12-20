@@ -269,6 +269,46 @@
       "resmi_tarihin_golgesi": "Li, an ophthalmologist at Wuhan Central Hospital, shared a warning with colleagues about SARS-like cases on December 30, 2019; a few days later he was summoned by police and signed a reprimand issued for 'spreading false information online'.",
       "geri_kazanilan_hafiza": "Back at work, Li caught the disease from a patient and died on February 7, 2020, aged 33. The National Supervisory Commission's report of March 19, 2020 found the reprimand improper and called for it to be withdrawn; Wuhan police revoked the reprimand and apologized to his family. International medical journals remembered Li as the face of early notification and of frontline health workers.",
       "bagli_vaka_id": "li-wenliang-salgin-ve-bildirim-yukumlulugu-2020"
+    },
+    {
+      "id": "ignaz-semmelweis",
+      "isim": "Ignaz Semmelweis",
+      "rol_etiketi": "Finding Pushed Aside / Obstetrician",
+      "donem": "1818–1865",
+      "cografya": "Vienna and Pest",
+      "resmi_tarihin_golgesi": "After he made handwashing compulsory in the First Clinic of the Vienna General Hospital in 1847, maternal deaths fell sharply; yet his contract was not renewed, he left Vienna in 1850, and most leading obstetricians rejected his doctrine.",
+      "geri_kazanilan_hafiza": "In 1865 he was committed to an asylum and died two weeks later, aged 47; sources attribute his death to injury and infection after he was beaten by attendants. His findings are today regarded as the historical foundation of hand hygiene; the medical university in Budapest bears his name.",
+      "bagli_vaka_id": "semmelweis-ve-viyana-birinci-klinigi-1847"
+    },
+    {
+      "id": "hajime-hosokawa",
+      "isim": "Dr. Hajime Hosokawa",
+      "rol_etiketi": "Suppressed Finding / Factory Hospital Physician",
+      "donem": "1901–1970",
+      "cografya": "Minamata, Japan",
+      "resmi_tarihin_golgesi": "As director of the Chisso factory hospital, he reported an unknown epidemic of the nervous system on May 1, 1956. When a cat fed food mixed with factory wastewater showed the same symptoms in 1959, the company stopped the experiments and the results were not published.",
+      "geri_kazanilan_hafiza": "Hospitalized with lung cancer in 1970, he testified for the Minamata litigation that the results of the cat experiment had been concealed; he died the same year.",
+      "bagli_vaka_id": "minamata-ve-kursun-susturulan-bulgu-1956"
+    },
+    {
+      "id": "herbert-needleman",
+      "isim": "Dr. Herbert L. Needleman",
+      "rol_etiketi": "Finding Targeted for Silencing / Pediatrician",
+      "donem": "1927–2017",
+      "cografya": "Boston and Pittsburgh, USA",
+      "resmi_tarihin_golgesi": "In 1979 he showed that low-level lead affects children's intelligence and school performance; in 1991 he was investigated after scientific misconduct allegations by researchers linked to the lead industry.",
+      "geri_kazanilan_hafiza": "He was cleared in 1993. His findings were repeatedly confirmed by independent research in later years and contributed to the removal of lead from gasoline.",
+      "bagli_vaka_id": "minamata-ve-kursun-susturulan-bulgu-1956"
+    },
+    {
+      "id": "maurice-pappworth",
+      "isim": "Dr. Maurice H. Pappworth",
+      "rol_etiketi": "Warning Pushed Aside / Physician and Teacher",
+      "donem": "1910–1994",
+      "cografya": "Liverpool and London, United Kingdom",
+      "resmi_tarihin_golgesi": "In Twentieth Century magazine in 1962 and in his 1967 book Human Guinea Pigs, he documented with references experiments carried out on patients without consent in British and American hospitals; he faced intense criticism from colleagues and was ostracized by the profession.",
+      "geri_kazanilan_hafiza": "His work hastened the Royal College of Physicians' reforms and the establishment of research ethics committees in Britain. He was made a Fellow of the College (FRCP) only in 1993, a year before his death.",
+      "bagli_vaka_id": "willowbrook-ve-beecher-ifsasi-1956"
     }
   ],
   "arsivsel_sessizlik": [
@@ -514,6 +554,24 @@
       "adini_neden_bilmiyoruz": "According to the UN Human Rights Committee's 2014 findings, symphysiotomy, an operation during childbirth that cuts one of the main joints of the pelvis, was performed in Ireland between 1944 and 1987 on about 1,500 girls and women without their free and informed consent; the Committee called for a prompt, independent and thorough investigation. Because medical records are confidential and public sources give only the total number, this record gives no personal names.",
       "kayit_turu": "UN Human Rights Committee Concluding Observations (2014)",
       "bagli_vaka_id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014"
+    },
+    {
+      "id": "sessizlik-viyana-birinci-klinik",
+      "cerceve_etiketi": "[ MONTHLY MORTALITY TABLE — 'PUERPERAL FEVER' ]",
+      "donem_ve_yer": "First Obstetric Clinic, Vienna General Hospital, 1840–1847",
+      "baslik": "The Mothers Who Died of Puerperal Fever in the First Clinic",
+      "adini_neden_bilmiyoruz": "Women were assigned to the two clinics on alternate days with no clinical selection; from 1840 to 1846, maternal mortality was 98.4 per 1,000 births in the First Clinic, where doctors and medical students trained, and 36.2 in the Second Clinic, where midwives trained (Loudon, 2013). The tables Semmelweis published in 1861 count deaths by month and clinic; the women who died are not named in them.",
+      "kayit_turu": "Clinical Tables Published by Semmelweis (1861) and Peer-Reviewed Historical Literature",
+      "bagli_vaka_id": "semmelweis-ve-viyana-birinci-klinigi-1847"
+    },
+    {
+      "id": "sessizlik-minamata-taninmayanlar",
+      "cerceve_etiketi": "[ APPLICATION — DIAGNOSTIC CRITERIA NOT MET ]",
+      "donem_ve_yer": "Minamata and the Yatsushiro Sea coast, after 1956",
+      "baslik": "Those Not Recognized as 'Minamata Disease Patients'",
+      "adini_neden_bilmiyoruz": "Among fishing families affected by methylmercury are thousands of people who, because of the official diagnostic criteria, were not recognized as 'Minamata disease patients' and were left outside compensation. Because the recorded history of the disease is bounded by official recognition, their experience is not fully reflected in statistics and files.",
+      "kayit_turu": "European Environment Agency 'Late Lessons from Early Warnings' Report (2013) and Peer-Reviewed Literature",
+      "bagli_vaka_id": "minamata-ve-kursun-susturulan-bulgu-1956"
     }
   ]
 }

@@ -6,6 +6,7 @@ import {
   AlertTriangle,
   ArrowLeft,
   ArrowRight,
+  ArrowUpRight,
   BookOpen,
   CheckCircle2,
   ChevronRight,
@@ -26,8 +27,10 @@ import {
   classifySourceTier,
   getBirincilBelgelerByVakaId,
   getCaseMedia,
+  getEditoryalMetinler,
   getEtikCizelge,
   getGolgeArsiv,
+  glossaryAnchor,
   getNesneler,
   getOpenArchiveLinks,
   getSiteConfig,
@@ -126,6 +129,9 @@ export default async function CaseDetailPage({
   );
   const matchedMilestones = etikCizelge.filter((m) =>
     m.bagli_vaka_idler.includes(vaka.id)
+  );
+  const matchedGlossary = (getEditoryalMetinler(locale).kavramlar_sozlugu ?? []).filter(
+    (term) => term.bagli_vaka_id === vaka.id
   );
   const matchedWorkshopModules = (getSunum(locale).atolye_modulleri ?? []).filter(
     (mod) => mod.vaka_idler.includes(vaka.id)
@@ -331,13 +337,13 @@ export default async function CaseDetailPage({
         <figure className="space-y-2 rounded-md border border-dashed border-[var(--border)] bg-[var(--surface-muted)]/60 p-6 text-center">
           <div className="font-mono-code text-[11px] font-semibold uppercase tracking-widest text-[var(--ink-muted)]">
             {locale === "tr"
-              ? "[ ARŞİV GÖRSELİ SEÇİLMEDİ · TİPOGRAFİK ÇERÇEVE ]"
-              : "[ NO ARCHIVAL IMAGE · TYPOGRAPHIC FRAME ]"}
+              ? "[ AÇIK LİSANSLI ARŞİV GÖRSELİ HENÜZ YOK · TİPOGRAFİK ÇERÇEVE ]"
+              : "[ NO OPEN-LICENSE ARCHIVAL IMAGE YET · TYPOGRAPHIC FRAME ]"}
           </div>
           <figcaption className="mx-auto max-w-2xl text-xs leading-relaxed text-[var(--ink-muted)]">
             {locale === "tr"
-              ? "Travma-duyarlı görsel etik ve doğrulanabilir telif disiplini gereği, kurumsal kapatılma hastalarını nesneleştirecek hasta/klinik fotoğrafları yerine bu dosya açık etiketli tipografik çerçeveyle sunulmaktadır."
-              : "In accordance with trauma-informed visual ethics and verified copyright standards, no clinical or patient photographs are reproduced here; this dossier is presented with an explicitly labeled typographic archival frame."}
+              ? "Bu dosya için lisansı doğrulanmış bir arşiv görseli seçilene kadar açık etiketli tipografik çerçeve kullanılır. Arşiv, mağdurları nesneleştirecek hasta fotoğraflarını ve lisansı belirsiz görselleri yayımlamaz."
+              : "Until an archival image with a verified license is selected for this dossier, an explicitly labeled typographic frame is used. The archive does not publish patient photographs that would objectify those harmed, or images of uncertain license."}
           </figcaption>
         </figure>
       )}
@@ -525,6 +531,10 @@ export default async function CaseDetailPage({
                 <p className="leading-relaxed text-[var(--ink)]">
                   {person.geri_kazanilan_hafiza}
                 </p>
+                <Link href={`/${locale}/golge-arsiv#${person.id}`} className="inline-flex items-center gap-1 font-mono-code text-[11px] font-medium text-[var(--navy)] hover:underline">
+                  <span>{locale === "tr" ? "Gölge Arşiv'de gör" : "See in the Shadow Archive"}</span>
+                  <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+                </Link>
               </div>
             ))}
           </div>
@@ -554,6 +564,10 @@ export default async function CaseDetailPage({
                 <p className="leading-relaxed text-[var(--ink)]/90">
                   {frame.adini_neden_bilmiyoruz}
                 </p>
+                <Link href={`/${locale}/golge-arsiv#${frame.id}`} className="inline-flex items-center gap-1 font-mono-code text-[11px] font-medium text-[var(--navy)] hover:underline">
+                  <span>{locale === "tr" ? "Gölge Arşiv'de gör" : "See in the Shadow Archive"}</span>
+                  <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+                </Link>
               </div>
             ))}
           </div>
@@ -583,6 +597,10 @@ export default async function CaseDetailPage({
                     <p className="leading-relaxed text-[var(--ink)]/90">
                       {obj.gizli_fatura}
                     </p>
+                    <Link href={`/${locale}/nesneler#${obj.id}`} className="inline-flex items-center gap-1 font-mono-code text-[11px] font-medium text-[var(--navy)] hover:underline">
+                      <span>{locale === "tr" ? "Nesnelerin Faturası'nda gör" : "See in the Ledger of Objects"}</span>
+                      <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+                    </Link>
                   </div>
                 </div>
               ))}
@@ -613,11 +631,35 @@ export default async function CaseDetailPage({
                   <p className="leading-relaxed text-[var(--ink)]/90">
                     {m.temel_kazanim}
                   </p>
+                  <Link href={`/${locale}/direnis#${m.id}`} className="inline-flex items-center gap-1 font-mono-code text-[11px] font-medium text-[var(--navy)] hover:underline">
+                    <span>{locale === "tr" ? "Direniş & Etik çizelgesinde gör" : "See on the Resistance & Ethics timeline"}</span>
+                    <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+                  </Link>
                 </div>
               ))}
             </section>
           )}
         </div>
+      )}
+
+      {matchedGlossary.length > 0 && (
+        <section className="rounded-md border border-[var(--border)] bg-[var(--surface)] p-5 space-y-3">
+          <h2 className="font-mono-code text-xs font-semibold uppercase tracking-wider text-[var(--archive-blue)]">
+            {locale === "tr" ? "İlgili Kavramlar (Sözlük)" : "Related Concepts (Glossary)"}
+          </h2>
+          <div className="grid gap-3 md:grid-cols-2">
+            {matchedGlossary.map((term) => (
+              <div key={term.terim} className="rounded border border-[var(--border)] bg-[var(--bg)] p-3.5 text-xs space-y-1.5">
+                <div className="font-serif-display text-base font-semibold text-[var(--ink)]">{term.terim}</div>
+                <p className="leading-relaxed text-[var(--ink)]/90">{term.aciklama}</p>
+                <Link href={`/${locale}/metodoloji#${glossaryAnchor(term.terim)}`} className="inline-flex items-center gap-1 font-mono-code text-[11px] font-medium text-[var(--navy)] hover:underline">
+                  <span>{locale === "tr" ? "Sözlükte gör" : "See in the glossary"}</span>
+                  <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+                </Link>
+              </div>
+            ))}
+          </div>
+        </section>
       )}
 
       {/* Contemporary Trace & Verified Sources */}

@@ -5,13 +5,29 @@
       "baslik": "Tarihsel ve Ekonomik Sömürü (Rıza Dışı veya Kırılgan Katılım)",
       "aciklama": "Toplumda güçsüz bırakılmış grupların (köleler, savaş esirleri, engelliler, yoksullar), araştırmanın doğrudan faydasını görmeden en yüksek riski taşıyan erken dönem veya rıza dışı çalışmalara konu edilmesi.",
       "tarihsel_ornek": "Anarcha, Tuskegee, sömürge Afrikası, Ravensbrück, Pernkopf atlasının resimlerinin arkasındaki idam edilmişler, Porton Down'da 'gönüllü' olarak sarin testlerine katılan askerler, Holmesburg, Guatemala ve günümüzde ekonomik güvencesizlik altındaki tekrarlı Faz I katılımı.",
-      "guncel_cozum_ilkesi": "Bağımsız etik kurul denetimi, zorlayıcı olmayan adil katılım koşulları ve araştırma sonrası tedaviye erişim güvencesi."
+      "guncel_cozum_ilkesi": "Bağımsız etik kurul denetimi, zorlayıcı olmayan adil katılım koşulları ve araştırma sonrası tedaviye erişim güvencesi.",
+      "bagli_vaka_idler": [
+        "anarcha-betsey-lucy-1845",
+        "tuskegee-frengi-deneyi-1932",
+        "somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906",
+        "ravensbruck-ve-birim-731",
+        "pernkopf-atlasi-ve-viyana-protokolu-1938",
+        "porton-down-ve-montreal-guvenlik-deneyleri-1953",
+        "holmesburg-hapishanesi-deneyleri-1951",
+        "guatemala-frengi-deneyleri-1946",
+        "faz-1-profesyonel-gonulluler-ve-etik-ihraci"
+      ]
     },
     {
       "baslik": "Veri ve Temsil Dışlanması (Kapsayıcı Araştırmalarda Yok Sayılma)",
       "aciklama": "Aynı grupların —özellikle kadınların, yaşlıların ve Avrupa dışı nüfusların— ilaç dozajını, tanı cihazlarını ve yapay zekâ modellerini belirleyen standart klinik çalışmalara ve ders kitaplarına yeterince dahil edilmemesi.",
       "tarihsel_ornek": "1977–1993 arası kadınların erken faz denemelerden dışlanması (Zolpidem), Sirugo, Williams ve Tishkoff'un 2019 tarihli Cell incelemesinde belgelendiği üzere GWAS verilerinde yaklaşık yüzde 78 Avrupa kökenli ağırlığı, nabız oksimetresi sapmaları, doğum sonrası dinlenmeyen belirtiler ve kayıt dışı işçi hastalıkları.",
-      "guncel_cozum_ilkesi": "Klinik araştırmalarda çeşitlilik eylem planları için yasal zemin oluşturan FDORA (2022; FDA'nın Haziran 2024 tarihli taslak kılavuzu Aralık 2026 itibarıyla kesinleşmedi), kapsayıcı tıp eğitimi (Mind the Gap) ve ırk/cinsiyet önyargısından arındırılmış cihaz ve algoritma denetimi."
+      "guncel_cozum_ilkesi": "Klinik araştırmalarda çeşitlilik eylem planları için yasal zemin oluşturan FDORA (2022; FDA'nın Haziran 2024 tarihli taslak kılavuzu Aralık 2026 itibarıyla kesinleşmedi), kapsayıcı tıp eğitimi (Mind the Gap) ve ırk/cinsiyet önyargısından arındırılmış cihaz ve algoritma denetimi.",
+      "bagli_vaka_idler": [
+        "ilac-dozlari-genetik-ve-klinik-formuller",
+        "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014",
+        "silikozis-ve-kot-taslama-iscileri-2005"
+      ]
     }
   ],
   "cok_paydasli_gundem": [
@@ -40,27 +56,48 @@
     {
       "sira": 1,
       "soru": "Bu işlem veya çalışma standart bir tedavi mi, yoksa henüz test edilen bir araştırma mı?",
-      "neden_onemli": "Klinik tedavi ile bilimsel araştırma arasındaki sınırı bilmek, aydınlatılmış onamın en temel şartıdır."
+      "neden_onemli": "Klinik tedavi ile bilimsel araştırma arasındaki sınırı bilmek, aydınlatılmış onamın en temel şartıdır.",
+      "bagli_vaka_idler": [
+        "jewish-chronic-disease-hospital-kanser-deneyi-1963",
+        "tuskegee-frengi-deneyi-1932"
+      ]
     },
     {
       "sira": 2,
       "soru": "Bilinen riskler, yan etkiler ve bu seçeneği reddedersem alternatif tedavilerim nelerdir?",
-      "neden_onemli": "Gerçek rıza yalnızca olası faydaların değil, belirsizliklerin ve alternatiflerin de anlaşılır bir dille açıklanmasıyla kurulur."
+      "neden_onemli": "Gerçek rıza yalnızca olası faydaların değil, belirsizliklerin ve alternatiflerin de anlaşılır bir dille açıklanmasıyla kurulur.",
+      "bagli_vaka_idler": [
+        "jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999",
+        "quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976"
+      ]
     },
     {
       "sira": 3,
       "soru": "Kişisel sağlık verilerim ve biyolojik örneklerim (kan, doku, genetik veri) gelecekte başka amaçlarla kullanılacak mı?",
-      "neden_onemli": "Henrietta Lacks vakasından miras kalan bu soru, biyobanka ve dijital sağlık çağında veri mahremiyetini korur."
+      "neden_onemli": "Henrietta Lacks vakasından miras kalan bu soru, biyobanka ve dijital sağlık çağında veri mahremiyetini korur.",
+      "bagli_vaka_idler": [
+        "henrietta-lacks-hela-1951",
+        "havasupai-kabilesi-genetik-onam-davasi-1990",
+        "izlanda-saglik-veritabani-ve-genetik-mahremiyet-1998"
+      ]
     },
     {
       "sira": 4,
       "soru": "Katılmayı reddedersem veya süreç ortasında vazgeçersem mevcut sağlık hizmetime erişimim etkilenecek mi?",
-      "neden_onemli": "Nürnberg Kodu (Md. 9) ve Türkiye Hasta Hakları Yönetmeliği (Md. 25: tedaviyi reddetme ve durdurma; Md. 33: araştırmadan vazgeçme) katılımcıya her aşamada vazgeçme hakkı tanır. Helsinki Bildirgesi ayrıca, reddetme ya da vazgeçme kararının hasta-hekim ilişkisini hiçbir şekilde olumsuz etkilememesini şart koşar."
+      "neden_onemli": "Nürnberg Kodu (Md. 9) ve Türkiye Hasta Hakları Yönetmeliği (Md. 25: tedaviyi reddetme ve durdurma; Md. 33: araştırmadan vazgeçme) katılımcıya her aşamada vazgeçme hakkı tanır. Helsinki Bildirgesi ayrıca, reddetme ya da vazgeçme kararının hasta-hekim ilişkisini hiçbir şekilde olumsuz etkilememesini şart koşar.",
+      "bagli_vaka_idler": [
+        "willowbrook-ve-beecher-ifsasi-1956",
+        "ravensbruck-ve-birim-731"
+      ]
     },
     {
       "sira": 5,
       "soru": "Bu bir araştırmaysa bağımsız etik kurul onayı var mı, araştırmaya bağlı zararlar için hangi güvence veya tazmin mekanizması bulunuyor; araştırmacının ya da kurumun bu çalışmada mali çıkarı açıklandı mı ve çalışma halka açık bir kayıtta yer alıyor mu?",
-      "neden_onemli": "Bağımsız etik kurul onayı ve katılımcı sigortası, modern klinik araştırmaların vazgeçilmez güvenlik kalkanıdır. Gelsinger davasında sorumlu araştırmacının ve üniversitenin sponsor şirkette mali payı bulunduğu sonradan ortaya çıktı; Çalışma 329 ve Vioxx ise olumsuz bulguların görünmez kalmasının bedelini gösterdi. ClinicalTrials.gov gibi halka açık kayıtlar, bir çalışmanın varlığını ve sonuçlarını izlemeyi sağlar."
+      "neden_onemli": "Bağımsız etik kurul onayı ve katılımcı sigortası, modern klinik araştırmaların vazgeçilmez güvenlik kalkanıdır. Gelsinger davasında sorumlu araştırmacının ve üniversitenin sponsor şirkette mali payı bulunduğu sonradan ortaya çıktı; Çalışma 329 ve Vioxx ise olumsuz bulguların görünmez kalmasının bedelini gösterdi. ClinicalTrials.gov gibi halka açık kayıtlar, bir çalışmanın varlığını ve sonuçlarını izlemeyi sağlar.",
+      "bagli_vaka_idler": [
+        "jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999",
+        "calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001"
+      ]
     }
   ]
 }

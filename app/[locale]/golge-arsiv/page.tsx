@@ -46,8 +46,8 @@ export default async function GolgeArsivPage({
         </h1>
         <p className="text-base leading-relaxed text-[var(--ink-muted)]">
           {locale === "tr"
-            ? "Bu dijital anıt iki bölümden oluşur: Tarihsel araştırmalar ve tanıklıklarla adı geri kazanılan özneler ile resmî kayıtlara yalnızca numara veya idari kategori olarak geçtiği için adını bugün dahi bilmediğimiz adsızlar."
-            : "This digital memorial stands in two halves: individuals whose names and agency have been recovered through archival research, and the unnamed individuals reduced in official ledgers to numbers or administrative categories."}
+            ? "Bu dijital anıt iki bölümden oluşur: Tarihsel araştırmalar ve tanıklıklarla adı geri kazanılan özneler (zarar görenler, uyarısı zamanında duyulmayan ya da bu yüzden dışlanan hekim ve araştırmacılar, direnen tanıklar) ile resmî kayıtlara yalnızca numara veya idari kategori olarak geçtiği için adını bugün dahi bilmediğimiz adsızlar."
+            : "This digital memorial stands in two halves: people whose names and agency have been recovered through archival research and testimony (those who were harmed, physicians and researchers whose warnings went unheard or who were pushed out for raising them, and witnesses who resisted), and the unnamed individuals reduced in official ledgers to numbers or administrative categories."}
         </p>
       </header>
 

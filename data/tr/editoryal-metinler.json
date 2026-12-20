@@ -10,7 +10,7 @@
       "sahne": 2,
       "etiket": "BEDENİN SÖMÜRGELEŞTİRİLMESİ",
       "baslik": "Özgür yurttaş ile köle. Erkek normu ile kadın bedeni. Savaş esiri ile devlet aklı.",
-      "metin": "Hammurabi'nin taş stelinden 19. yüzyıl Alabama'sına, sömürge Afrikası'ndaki uyku hastalığı kamplarından Osmanlı'nın doğum odalarına, 2. Dünya Savaşı esir kamplarından kayıt dışı tekstil atölyelerine kadar tıp, içinde doğduğu iktidar ilişkilerinden hiç bağımsız olmadı. Kimin acısının gerçek sayılacağına, kimin bedeninin 'standart insan' kabul edileceğine ve kimin yalnızca bir inceleme nesnesi olacağına çağın siyasi gücü karar verdi."
+      "metin": "Hammurabi'nin taş stelinden 19. yüzyıl Alabama'sına, sömürge Afrikası'ndaki uyku hastalığı kamplarından Osmanlı'nın doğum odalarına, 2. Dünya Savaşı esir kamplarından kayıt dışı tekstil atölyelerine bu arşivde ele alınan örneklerin hiçbirinde tıp, içinde doğduğu iktidar ilişkilerinden bağımsız değildi. Kimin acısının gerçek sayılacağını, kimin bedeninin 'standart insan' kabul edileceğini ve kimin yalnızca bir inceleme nesnesi olacağını belirlemede çağın siyasi gücü belirleyici oldu."
     },
     {
       "sahne": 3,
@@ -142,6 +142,13 @@
     }
   ],
   "guncelleme_gunlugu": [
+    {
+      "tarih": "20 Aralık 2026",
+      "surum": "v2.10.0",
+      "baslik": "Dinlenmeyen Uyarılar: Semmelweis Dosyası, Gölge Arşiv'e 6 Kayıt, Bölümler Arası Bağlantılar ve Dil Denetimi",
+      "aciklama": "Viyana Genel Hastanesi Birinci Kliniği'nde lohusa hummasından ölen anneleri ve bulgusu meslektaşlarınca kabul görmeyen Ignaz Semmelweis'ı merkeze alan yeni bir dosya açıldı; obstetrik dosyası 2014 sonrası saygılı doğum ve anne ölümü eşitsizliğine odaklanacak biçimde daraltıldı. Uyarısı zamanında duyulmayan ya da bu yüzden dışlanan hekim ve araştırmacılar için Gölge Arşiv'e Ignaz Semmelweis, Hajime Hosokawa, Herbert Needleman ve Maurice Pappworth ile Viyana Birinci Kliniği'nin adsız anneleri ve Minamata'da hasta olarak tanınmayanlar için iki sessizlik çerçevesi eklendi. Willowbrook dosyasına Pappworth'un 1967 tarihli eleştirisi, ötenazi ve öjeni dosyasına Ashley X tartışması (yalnız resmî soruşturma raporu ve basın kaydıyla, takma adla) karşılaştırma paragrafı olarak, 1933 Üniversite Reformu dosyasına ihraç edilen öğretim üyelerinin oranı ve kliniklerin yeniden örgütlenmesi eklendi. Etik eşikler birincil belgelere, Adil Tıp rehberindeki örnekler ve onam soruları ilgili dosyalara, dosya sayfaları Gölge Arşiv, Nesnelerin Faturası, etik çizelge ve sözlük kayıtlarına bağlandı. Metodolojiye dil ve denge (E-e) ile suç iddiaları (E-f) kuralları eklendi; bu kurallara göre mutlak ve kanıt iddiası taşıyan ifadeler, bağlayıcı hukuk ile gönüllü bildirgeleri karıştıran kaynak etiketleri ve TR/EN içerik farkları düzeltildi. Toplam: 76 dosya, 393 vaka kaynağı + 49 etik eşik = 442 kayıt.",
+      "bagli_vaka_id": "semmelweis-ve-viyana-birinci-klinigi-1847"
+    },
     {
       "tarih": "20 Aralık 2026",
       "surum": "v2.9.0",

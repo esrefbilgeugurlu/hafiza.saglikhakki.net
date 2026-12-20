@@ -76,6 +76,10 @@ export default async function MetodolojiPage({
         citations={citations}
         locale={locale}
         ui={ui}
+        docMilestones={milestones.reduce<Record<string, { id: string; belge_adi: string }[]>>((acc, m) => {
+          if (m.birincil_belge_id) (acc[m.birincil_belge_id] ??= []).push({ id: m.id, belge_adi: m.belge_adi });
+          return acc;
+        }, {})}
       />
     </div>
   );

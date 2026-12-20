@@ -14,7 +14,8 @@
     ],
     "referans": "Hammurabi Kanunları, Musée du Louvre, Doğu Eski Eserleri Bölümü, Sb 8 (bazalt stel, MÖ ~1750), §§ 215–223",
     "url": "https://collections.louvre.fr/en/ark:/53355/cl010174436",
-    "url_etiketi": "Louvre Koleksiyon Kaydı (Sb 8)"
+    "url_etiketi": "Louvre Koleksiyon Kaydı (Sb 8)",
+    "birincil_belge_id": "hammurabi-218-220"
   },
   {
     "id": "hipokrat-yemini-mo4yy",
@@ -65,7 +66,8 @@
     ],
     "referans": "Anatomy Act 1832 (2 & 3 Will. 4 c. 75), UK Parliament",
     "url": "https://www.legislation.gov.uk/ukpga/Will4/2-3/75/contents",
-    "url_etiketi": "UK Legislation"
+    "url_etiketi": "UK Legislation",
+    "birincil_belge_id": "uk-anatomy-act-1832"
   },
   {
     "id": "ama-tip-etigi-kodu-1847",
@@ -118,7 +120,8 @@
     ],
     "referans": "Prusya Din, Eğitim ve Tıp İşleri Bakanlığı Yönergesi (29 Aralık 1900; Centralblatt für die gesamte Unterrichts-Verwaltung in Preußen, 1901, s. 188–189)",
     "url": "https://scripta.bbf.dipf.de/viewer/image/985843438_0043/189/",
-    "url_etiketi": "BBF / DIPF (Centralblatt 1901)"
+    "url_etiketi": "BBF / DIPF (Centralblatt 1901)",
+    "birincil_belge_id": "prusya-yonergesi-1900"
   },
   {
     "id": "reich-insan-deneyleri-yonergesi-1931",
@@ -136,7 +139,8 @@
     ],
     "referans": "Reichsminister des Innern, Richtlinien für neuartige Heilbehandlung und für die Vornahme wissenschaftlicher Versuche am Menschen (28 Şubat 1931; Reichsgesundheitsblatt 1931, Nr. 10, s. 174–175; DMW, 57/12, 20.03.1931, s. 509); F. H. Moll & M. Krischel, Die Urologie, 62(3), 2023, 261–270 (PMC9998572); V. Roelcke, World Medical Journal, 63(3), 2017, 27–30",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9998572/",
-    "url_etiketi": "PMC Açık Erişim (PMC9998572)"
+    "url_etiketi": "PMC Açık Erişim (PMC9998572)",
+    "birincil_belge_id": "reich-richtlinien-1931"
   },
   {
     "id": "abd-fdc-ilac-guvenligi-yasasi-1938",
@@ -172,7 +176,8 @@
     ],
     "referans": "Trials of War Criminals before the Nuernberg Military Tribunals under Control Council Law No. 10, Vol. 2 (1949), pp. 181-182",
     "url": "https://nuremberg.law.harvard.edu/",
-    "url_etiketi": "Harvard Nuremberg"
+    "url_etiketi": "Harvard Nuremberg",
+    "birincil_belge_id": "nuremberg-code-1947"
   },
   {
     "id": "turkiye-224-sosyallestirme-kanunu-1961",
@@ -190,7 +195,8 @@
     ],
     "referans": "224 Sayılı Sağlık Hizmetlerinin Sosyalleştirilmesi Hakkında Kanun (Kabul: 05.01.1961, RG 12.01.1961, Sayı: 10705)",
     "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=224&MevzuatTur=1&MevzuatTertip=4",
-    "url_etiketi": "Resmî Mevzuat"
+    "url_etiketi": "Resmî Mevzuat",
+    "birincil_belge_id": "kanun-224-sosyallestirme-1961"
   },
   {
     "id": "kefauver-harris-1962",
@@ -335,7 +341,8 @@
     ],
     "referans": "The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research (18 Nisan 1979, 44 FR 23192)",
     "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html",
-    "url_etiketi": "HHS / Belmont"
+    "url_etiketi": "HHS / Belmont",
+    "birincil_belge_id": "belmont-raporu-1979"
   },
   {
     "id": "abd-yetim-ilac-yasasi-1983",
@@ -468,7 +475,7 @@
     "kurum_veya_kaynak": "Avrupa Konseyi (ETS No. 164) · Türkiye: 5013 sayılı Kanun",
     "kategori": "Uluslararası Sözleşme / Mevzuat",
     "tetikleyen_tarihsel_baglam": "Biyoloji ve tıptaki hızlı gelişmelerin insan onuru ve haklarına yönelik yeni riskler doğurması; Avrupa Konseyi Parlamenter Meclisi'nin 1991'de bir biyoetik sözleşmesi hazırlanmasını önermesi.",
-    "temel_kazanim": "4 Nisan 1997'de Oviedo'da imzaya açılan ve 1 Aralık 1999'da yürürlüğe giren Sözleşme, biyotıp alanında hukuken bağlayıcı tek uluslararası belgedir: aydınlatılmış onamı (md. 5), kalıtsal genom değişikliği amaçlayan müdahalelerin yasaklanmasını (md. 13) ve insan bedeninin ve parçalarının maddi kazanç kaynağı yapılamayacağını (md. 21) hükme bağlar. Türkiye Sözleşmeyi 4 Nisan 1997'de imzaladı; TBMM 3 Aralık 2003 tarihli 5013 sayılı Kanunla onayı uygun buldu (RG 9 Aralık 2003) ve Sözleşme Türkiye için 1 Kasım 2004'te yürürlüğe girdi.",
+    "temel_kazanim": "4 Nisan 1997'de Oviedo'da imzaya açılan ve 1 Aralık 1999'da yürürlüğe giren Sözleşme, Avrupa Konseyi'nin tanımıyla biyotıp alanında insan haklarını koruyan hukuken bağlayıcı tek uluslararası belgedir: aydınlatılmış onamı (md. 5), kalıtsal genom değişikliği amaçlayan müdahalelerin yasaklanmasını (md. 13) ve insan bedeninin ve parçalarının maddi kazanç kaynağı yapılamayacağını (md. 21) hükme bağlar. Türkiye Sözleşmeyi 4 Nisan 1997'de imzaladı; TBMM 3 Aralık 2003 tarihli 5013 sayılı Kanunla onayı uygun buldu (RG 9 Aralık 2003) ve Sözleşme Türkiye için 1 Kasım 2004'te yürürlüğe girdi.",
     "sinirlilik_ve_guncel_gerilim": "Birleşik Krallık gibi bazı Avrupa Konseyi üyeleri Sözleşmeyi imzalamamıştır; Sözleşmenin ulusal mahkemelerde ve klinik pratikte ne ölçüde uygulandığı ülkeden ülkeye değişir.",
     "bagli_vaka_idler": [
       "hwang-ve-he-embriyo-arastirmasi-2004",
@@ -633,7 +640,8 @@
     ],
     "referans": "T.C. Sağlık Bakanlığı Temel Sağlık Hizmetleri Genel Müdürlüğü, 2009/24 Sayılı Genelge (27 Mart 2009)",
     "url": "https://dosyasb.saglik.gov.tr/Eklenti/48333/0/kot-kum-genelgesipdf.pdf",
-    "url_etiketi": "Sağlık Bakanlığı Genelgesi (PDF)"
+    "url_etiketi": "Sağlık Bakanlığı Genelgesi (PDF)",
+    "birincil_belge_id": "kot-kumlama-genelgesi-2009"
   },
   {
     "id": "guatemala-resmi-ozur-ve-pcsbi-2010",
@@ -667,7 +675,8 @@
     ],
     "referans": "6111 Sayılı Kanun (Kabul: 13.02.2011, RG 25.02.2011, Sayı: 27857 1. Mükerrer; 2022 sayılı Kanun Geçici Madde 2)",
     "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6111&MevzuatTur=1&MevzuatTertip=5",
-    "url_etiketi": "Mevzuat (6111 s. Kanun)"
+    "url_etiketi": "Mevzuat (6111 s. Kanun)",
+    "birincil_belge_id": "kot-kumlama-genelgesi-2009"
   },
   {
     "id": "hela-genom-anlasmasi-2013",
@@ -721,7 +730,8 @@
     ],
     "referans": "WHO, 'The prevention and elimination of disrespect and abuse during facility-based childbirth' (WHO/RHR/14.23, 2014)",
     "url": "https://iris.who.int/handle/10665/134588",
-    "url_etiketi": "DSÖ IRIS"
+    "url_etiketi": "DSÖ IRIS",
+    "birincil_belge_id": "who-saygili-dogum-2014"
   },
   {
     "id": "malta-interseks-yasasi-2015",

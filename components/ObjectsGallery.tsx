@@ -73,7 +73,8 @@ export function ObjectsGallery({
           return (
             <article
               key={item.id}
-              className="flex flex-col justify-between rounded-md border border-[var(--border)] bg-[var(--surface)] p-6 transition-colors hover:border-[var(--navy)]/60"
+              id={item.id}
+              className="scroll-mt-28 flex flex-col justify-between rounded-md border border-[var(--border)] bg-[var(--surface)] p-6 transition-colors hover:border-[var(--navy)]/60"
             >
               <div>
                 <div className="flex items-start justify-between gap-4 border-b border-[var(--border)] pb-4">

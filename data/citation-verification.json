@@ -239,6 +239,36 @@
     "method": "institutional",
     "ref_hash": "0793cc047a8e"
   },
+  "case-semmelweis-ve-viyana-birinci-klinigi-1847-0": {
+    "verified_by": "Editorial Archive Audit (v2.10.0)",
+    "verified_at": "2026-12-20",
+    "method": "bibliographic_ref",
+    "ref_hash": "2e023cfd9a35"
+  },
+  "case-semmelweis-ve-viyana-birinci-klinigi-1847-1": {
+    "verified_by": "Editorial Archive Audit (v2.10.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "f09b08e08911"
+  },
+  "case-semmelweis-ve-viyana-birinci-klinigi-1847-2": {
+    "verified_by": "Editorial Archive Audit (v2.10.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "6ec4ee793af1"
+  },
+  "case-semmelweis-ve-viyana-birinci-klinigi-1847-3": {
+    "verified_by": "Editorial Archive Audit (v2.10.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "1f3a9cdbf73e"
+  },
+  "case-semmelweis-ve-viyana-birinci-klinigi-1847-4": {
+    "verified_by": "Editorial Archive Audit (v2.10.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "92f6b3ccb6d2"
+  },
   "case-itaatsizligin-tibbilesmesi-1851-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
@@ -689,6 +719,18 @@
     "method": "institutional",
     "ref_hash": "9d344bdee173"
   },
+  "case-kuresel-ojeni-ve-aktion-t4-1927-5": {
+    "verified_by": "Editorial Archive Audit (v2.10.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "62a4bf33e99f"
+  },
+  "case-kuresel-ojeni-ve-aktion-t4-1927-6": {
+    "verified_by": "Editorial Archive Audit (v2.10.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "0c07d1fe6296"
+  },
   "case-erken-cumhuriyet-ojeni-tartismasi-1930-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
@@ -826,6 +868,12 @@
     "verified_at": "2026-12-18",
     "method": "pubmed_doi",
     "ref_hash": "3f7110a589da"
+  },
+  "case-universite-reformu-tip-bilimi-1933-4": {
+    "verified_by": "Editorial Archive Audit (v2.10.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "dca74bd42727"
   },
   "case-lobotomi-ve-vipeholm-engellilik-1935-0": {
     "verified_by": "Editorial Archive Audit (v2.5.1)",
@@ -1168,6 +1216,18 @@
     "verified_at": "2026-12-20",
     "method": "institutional",
     "ref_hash": "16042782006b"
+  },
+  "case-willowbrook-ve-beecher-ifsasi-1956-6": {
+    "verified_by": "Editorial Archive Audit (v2.10.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "292415da91ec"
+  },
+  "case-willowbrook-ve-beecher-ifsasi-1956-7": {
+    "verified_by": "Editorial Archive Audit (v2.10.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "7a21d5588486"
   },
   "case-alice-stewart-gebelikte-rontgen-1956-0": {
     "verified_by": "Editorial Archive Audit (v2.5.4)",
@@ -2100,19 +2160,7 @@
     "ref_hash": "a5200b691a40"
   },
   "case-obstetrik-siddet-ve-anne-olumu-esitsizligi-2014-2": {
-    "verified_by": "Editorial Archive Audit (v2.5.3)",
-    "verified_at": "2026-12-18",
-    "method": "bibliographic_ref",
-    "ref_hash": "5facfe8c3054"
-  },
-  "case-obstetrik-siddet-ve-anne-olumu-esitsizligi-2014-3": {
-    "verified_by": "Editorial Archive Audit (v2.5.0)",
-    "verified_at": "2026-12-18",
-    "method": "pubmed_doi",
-    "ref_hash": "f09b08e08911"
-  },
-  "case-obstetrik-siddet-ve-anne-olumu-esitsizligi-2014-4": {
-    "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_by": "Editorial Archive Audit (v2.10.0)",
     "verified_at": "2026-12-20",
     "method": "institutional",
     "ref_hash": "cbfebe04796d"

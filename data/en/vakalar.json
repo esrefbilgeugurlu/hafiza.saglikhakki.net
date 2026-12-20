@@ -556,6 +556,76 @@
     "pairMechanism": null
   },
   {
+    "id": "semmelweis-ve-viyana-birinci-klinigi-1847",
+    "baslik": "The Mothers of Vienna's First Clinic and Semmelweis: Childbed Fever and a Finding Pushed Aside",
+    "donem": "1840–1865",
+    "yil_siralama": 1847,
+    "cografya": "Vienna General Hospital (Allgemeines Krankenhaus), Austrian Empire",
+    "kapsam": "Global",
+    "eksenler": [
+      "Patriarchy and the Female Body",
+      "Public Health Governance and Transparency"
+    ],
+    "ozet": "Women were admitted to the two maternity clinics of the Vienna General Hospital on alternate days, with no clinical selection. From 1840 to 1846, maternal mortality was 98.4 per 1,000 births in the First Clinic, where doctors and medical students trained, and 36.2 in the Second Clinic, where midwives trained; almost all deaths were from puerperal fever. Students began each day with autopsies of women who had died of puerperal fever and, without washing their hands, went to the wards to perform vaginal examinations on all the women as part of their training. In 1847 the assistant Ignaz Semmelweis made handwashing with chlorinated lime compulsory; in 1848 the First Clinic's mortality fell to 12.7 per 1,000 births. His contract was not renewed and he left Vienna in 1850; most leading obstetricians rejected his doctrine.",
+    "iktidar_faili_ve_mekanizma": "A teaching-hospital routine (students moving from the autopsy room to the delivery ward, and training examinations performed on every woman) created a fatal route of infection for women; a finding that located the source of harm in physicians' own hands clashed with the disease theories and professional hierarchy of the time.",
+    "silinen_isimler": [
+      "The mothers who died of puerperal fever in the First Clinic between 1840 and 1847 and appear only as numbers in monthly mortality tables",
+      "The women who, by Semmelweis's account, begged not to be admitted to the First Clinic or gave birth before reaching the hospital"
+    ],
+    "arastirma_notu_adsizlik": "The tables Semmelweis published in 1861 count deaths by month and clinic; the women who died are not named in them.",
+    "direnis_ve_karsi_bellek": "His colleague Joseph Škoda presented the results to the Imperial Academy of Sciences; Semmelweis published his findings as a book only in 1861. In 1865 he was committed to an asylum and died two weeks later, aged 47; sources attribute his death to injury and infection after he was beaten by attendants. Historians today also test the 'misunderstood genius' narrative: Kadar and Croft (2020) revisit the reasons for the rejection using the first publication of the results and contemporary commentary.",
+    "bugunku_izi": "Hand hygiene is today one of the basic measures for preventing healthcare-associated infections. The mothers of the First Clinic recall the cost of an institution resisting evidence of its own harm; for similar patterns, see the Minamata, Alice Stewart and Gluck–Forssmann dossiers. For the present-day form of disrespect in childbirth care and maternal mortality disparities, see the obstetric disrespect dossier.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "Mortality rates rest on the tables Semmelweis himself published and their later statistical analyses (Loudon, 2013; Noakes et al., 2008). The reasons for the rejection are debated: some historians stress the delayed publication and Semmelweis's insistence on a single cause, others how contemporaries read the evidence (Kadar & Croft, 2020). Records of the circumstances of his death are inconsistent; the dossier reports the attendants' violence as the sources relate it.",
+    "kaynaklar": [
+      {
+        "tur": "Primary Work",
+        "referans": "Ignaz Semmelweis, Die Ätiologie, der Begriff und die Prophylaxis des Kindbettfiebers (Budapest and Vienna: Hartleben, 1861); English trans. K. Codell Carter, The Etiology, Concept, and Prophylaxis of Childbed Fever (University of Wisconsin Press, 1983, ISBN 978-0-299-09364-8)",
+        "kanit_notu": "Primary work presenting, in Semmelweis's own account, the mortality tables of the First and Second Clinics, the handwashing measure and women's efforts to avoid the First Clinic.",
+        "url": "https://search.worldcat.org/search?q=bn:9780299093648",
+        "url_etiketi": "WorldCat (ISBN)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Irvine Loudon, 'Ignaz Phillip Semmelweis' studies of death in childbirth', Journal of the Royal Society of Medicine, 106(11), 2013, 461–463 (PMC3807776 / PMID: 24158918)",
+        "kanit_notu": "Reports alternate-day admission, the 1840–1846 mortality rates (98.4 vs. 36.2 per 1,000 births), students' passage from autopsy to the wards and the 1848 fall (12.7).",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776/",
+        "url_etiketi": "PubMed Central (PMC3807776)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "T. D. Noakes et al., 'Semmelweis and the aetiology of puerperal sepsis 160 years on: an historical review', Epidemiology and Infection, 136(1), 2008, 1–9 (DOI: 10.1017/S0950268807008746; PMC2870773)",
+        "kanit_notu": "Statistically reanalyzes Semmelweis's monthly mortality data for 1846–1852 and shows deaths rising again after handwashing stopped.",
+        "url": "https://doi.org/10.1017/S0950268807008746",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "N. Kadar, 'Rediscovering Ignaz Philipp Semmelweis (1818–1865)', American Journal of Obstetrics and Gynecology, 220(1), 2019, 26–39 (DOI: 10.1016/j.ajog.2018.11.1084; PMID: 30444981)",
+        "kanit_notu": "Biographical review of Semmelweis's finding, its rejection by leading obstetricians and his death after being beaten by attendants in an asylum.",
+        "url": "https://doi.org/10.1016/j.ajog.2018.11.1084",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "N. Kadar & R. D. Croft, 'Why Semmelweis's doctrine was rejected: evidence from the first publication of his results by Friedrich Wieger, and an editorial commenting on the results', The British Journal for the History of Science, 2020 (DOI: 10.1017/S0007087420000229)",
+        "kanit_notu": "Translates the first publication of the results and an accompanying editorial to test common explanations of the rejection against primary sources.",
+        "url": "https://doi.org/10.1017/S0007087420000229",
+        "url_etiketi": "DOI"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
+  },
+  {
     "id": "itaatsizligin-tibbilesmesi-1851",
     "baslik": "Drapetomania and Hysteria: Pathologizing Resistance as Disease",
     "donem": "19th Century – Mid-20th Century",
@@ -727,7 +797,7 @@
     ],
     "arastirma_notu_adsizlik": "Gluck's publications identify patients only by age, sex and diagnosis; their names are not recorded. Gerda Ditzen's role is known only from Forssmann's 1972 memoir; the 1929 paper presents the experiment as performed alone.",
     "direnis_ve_karsi_bellek": "Gluck later regained his reputation largely through head and neck surgery and laryngectomy, while joint replacement became established in the 1960s with infection control and new materials. Forssmann's method entered clinical practice through the systematic work of André Cournand and Dickinson Richards from 1941; the three shared the 1956 Nobel Prize in Physiology or Medicine. Source criticism by historians since the 2000s has shown that some scenes of the 'genius ahead of his time' story are late and single-sourced.",
-    "bugunku_izi": "Article 5 of the Nuremberg Code bars experiments where death or disabling injury is expected, but leaves an exception for cases in which the experimenting physicians also serve as subjects. That exception remains contested, and whether self-experimentation requires ethics-committee review is still debated. Staged evaluation recommendations for surgical innovation seek to bring first-in-human procedures under oversight. The question of who is credited for surgical innovation also persists (see Shadow Archive: Vivien Thomas).",
+    "bugunku_izi": "Article 5 of the Nuremberg Code bars experiments where death or disabling injury is expected, but leaves an exception for cases in which the experimenting physicians also serve as subjects. That exception remains contested, and whether self-experimentation requires ethics-committee review is still debated. Staged evaluation recommendations for surgical innovation seek to bring first-in-human procedures under oversight. The question of who is credited for surgical innovation also persists (see Shadow Archive: Vivien Thomas). For an earlier example of an institution resisting a finding that showed its own harm, see the Semmelweis dossier.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "Weight of evidence: (1) Forssmann's self-catheterization is documented by his 1929 paper and X-ray. (2) The scene in which nurse Gerda Ditzen was deceived, and the 'circus' remark attributed to Ferdinand Sauerbruch, rest on Forssmann's 1972 memoir; the first paper presents the experiment as performed alone. (3) Forssmann joined the NSDAP in 1932; this dossier does not present him solely as a victim. (4) Criticism of Gluck was partly personal and hierarchical, and partly a legitimate response to implants failing through infection. (5) No record is known of how the patients were informed; the dossier flags this as an open archival question, not an accusation.",
     "pairMechanism": "Within an institutional hierarchy lacking independent ethical oversight, the same authority both suppresses innovation and decides on whose body unsupervised risk is tested.",
@@ -935,7 +1005,7 @@
       "Racism and Colonialism",
       "Class Divide and Poverty"
     ],
-    "ozet": "In 1900 the US Army Yellow Fever Commission (Walter Reed, James Carroll, Aristides Agramonte and Jesse W. Lazear) tested, on human volunteers in US-occupied Cuba, the hypothesis that yellow fever is transmitted by mosquitoes. The Commission drafted contracts remembered as the first written consent documents used systematically in research. The Spanish-language agreement with Antonio Benigno, dated November 26, 1900, set a minimum age, disclosed the risk of contracting the disease and fixed the payment to the volunteer. Commission member Jesse Lazear died of yellow fever in September 1900. The experiments proved the route of transmission, but exposing people to a deadly disease for payment, and the voluntariness of immigrants under military occupation, remain ethically contested. In 1901, nurse Clara Maass died in the immunization experiments that continued in Havana.",
+    "ozet": "In 1900 the US Army Yellow Fever Commission (Walter Reed, James Carroll, Aristides Agramonte and Jesse W. Lazear) tested, on human volunteers in US-occupied Cuba, the hypothesis that yellow fever is transmitted by mosquitoes. The Commission drafted contracts remembered as the first written consent documents used systematically in research. The Spanish-language agreement with Antonio Benigno, dated November 26, 1900, set a minimum age, disclosed the risk of contracting the disease and fixed the payment to the volunteer. Commission member Jesse Lazear died of yellow fever in September 1900. The experiments confirmed the route of transmission, but exposing people to a deadly disease for payment, and the voluntariness of immigrants under military occupation, remain ethically contested. In 1901, nurse Clara Maass died in the immunization experiments that continued in Havana.",
     "iktidar_faili_ve_mekanizma": "US military rule in Cuba after 1898; soldier volunteers within the army hierarchy; civilian immigrants in need of cash payment; risk transferred to the volunteer by contract while the Commission's liability was limited.",
     "silinen_isimler": [
       "Antonio Benigno and the other civilian volunteers who signed contracts; while the story centered on the Commission members, their names survived only in archival files",
@@ -1550,7 +1620,7 @@
       "Tens of thousands of impoverished women and Roma sterilized in the U.S. and Sweden"
     ],
     "direnis_ve_karsi_bellek": "Public and family protests against Aktion T4; the Swedish government's official inquiry (1997–2000) and state compensation program (1999) for survivors; and the 2006 UN Convention on the Rights of Persons with Disabilities affirming bodily autonomy.",
-    "bugunku_izi": "Disability-rights bioethics guarding against the return of 'unworthy life' frameworks in genetic screening and modern biotechnology. Under Japan's Eugenic Protection Law, in force from 1948 to 1996, thousands of disabled people were forcibly sterilized; on July 3, 2024 the Supreme Court of Japan ruled the law unconstitutional and held that the 20-year limitation period could not extinguish survivors' right to compensation.",
+    "bugunku_izi": "Disability-rights bioethics guarding against the return of 'unworthy life' frameworks in genetic screening and modern biotechnology. Under Japan's Eugenic Protection Law, in force from 1948 to 1996, thousands of disabled people were forcibly sterilized; on July 3, 2024 the Supreme Court of Japan ruled the law unconstitutional and held that the 20-year limitation period could not extinguish survivors' right to compensation. The importance of independent judicial review in sterilization decisions was tested again in Seattle in 2004: a six-year-old girl with a profound developmental disability, known by the pseudonym 'Ashley', received growth-attenuating hormone treatment, and her uterus and breast buds were removed, at her parents' request and with the support of the hospital ethics committee. A May 2007 investigative report by the Washington Protection and Advocacy System found that state law required a court order for the sterilization of a child with a developmental disability and that performing the hysterectomy without one violated the law. The hospital expressed regret that no court order was obtained and that no independent third party was sought to represent the child, and agreed to corrective measures; the family's lawyer argued that the law did not apply in this case.",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "belirsizlik_ve_sinir": "Following the official halt of Aktion T4 in 1941, decentralized 'wild euthanasia' (starvation and overdoses) brought total disabled victims under Nazi rule above 200,000. Swedish inquiry reports carefully distinguish explicit legal compulsion from coerced consent tied to welfare or institutional release.",
     "kaynaklar": [
@@ -1562,7 +1632,7 @@
         "url_etiketi": "WorldCat (ISBN)"
       },
       {
-        "tur": "Legislation / Transcript",
+        "tur": "Court Judgment / Official Commission Report",
         "referans": "Buck v. Bell, 274 U.S. 200 (1927); Swedish Government Commission Report on Sterilizations (SOU 2000:20)",
         "kanit_notu": "Establishes statutory forced sterilization precedents in U.S. Supreme Court law and Sweden's official SOU inquiry.",
         "url": "https://supreme.justia.com/cases/federal/us/274/200/",
@@ -1586,6 +1656,20 @@
         "kanit_notu": "Official JFBA statement summarizing the constitutional holdings and redress implications of the July 3, 2024 Supreme Court judgment.",
         "url": "https://www.nichibenren.or.jp/en/document/statements/240703.html",
         "url_etiketi": "JFBA Statement"
+      },
+      {
+        "tur": "Institutional Report (Protection and Advocacy System)",
+        "referans": "Washington Protection and Advocacy System (now Disability Rights Washington), Investigative Report Regarding the 'Ashley Treatment' (May 8, 2007)",
+        "kanit_notu": "Official investigative report finding that the hospital violated state law by performing a hysterectomy on a child with a developmental disability without the court order the law requires, and setting out corrective measures.",
+        "url": "https://disabilityrightswa.org/reports/investigative-report-regarding-ashley-treatment/",
+        "url_etiketi": "Disability Rights Washington"
+      },
+      {
+        "tur": "Press Record",
+        "referans": "NBC News / Associated Press, 'Hospital broke law in deliberately stunting girl' (May 8, 2007)",
+        "kanit_notu": "Reports the hospital's regret that no court order was obtained, the ethics committee's prior note that court review would be required, and the family lawyer's objection.",
+        "url": "https://www.nbcnews.com/health/health-news/hospital-broke-law-deliberately-stunting-girl-flna1C9473838",
+        "url_etiketi": "NBC News"
       }
     ],
     "inclusion": {
@@ -1844,15 +1928,15 @@
       "Public Health Governance and Transparency"
     ],
     "ozet": "Türkiye's 1933 University Reform (Law No. 2252, enacted May 31, 1933) reshaped institutional power over medical knowledge and education through central state planning—dismissing a large share of incumbent Istanbul Darülfünunu faculty while recruiting émigré scientists fleeing Nazi Germany. Many were displaced by the 1933 Law for the Restoration of the Professional Civil Service. These émigrés—including Philipp Schwartz, Erich Frank, Julius Hirsch, Rudolf Nissen, Hugo Braun, and Siegfried Oberndorfer—played decisive roles in rebuilding clinical chairs, pathology, microbiology, and public-health institutes across Istanbul and Ankara's Hygiene Institute. Simultaneously, the dismissal of a substantial share of incumbent Darülfünun faculty and strong central state planning shaped long-running debates on academic autonomy and institutional governance.",
-    "iktidar_faili_ve_mekanizma": "Centralized state restructuring of higher education and medical faculties under Law No. 2252, balancing institutional modernization with executive faculty dismissals and debates over academic autonomy.",
+    "iktidar_faili_ve_mekanizma": "Centralized state restructuring of higher education and medical faculties under Law No. 2252, balancing institutional modernization with executive faculty dismissals and debates over academic autonomy. In Germany, the April 1933 law removed physicians and scientists from their chairs because they were Jewish or because of their political views; in Istanbul, according to the sources, 157 of the Darülfünun's 240 faculty members were dismissed (by another count, 89 of 150 faculty and all assistants). The change of chairs also reorganized the clinics where patients were diagnosed and treated; pathology laboratories founded by the émigré professors were decisive in the development of diagnostic services in Türkiye.",
     "silinen_isimler": [
       "Refugee physicians and assistants displaced from Nazi Germany who found a scientific refuge in Istanbul and Ankara",
-      "Incumbent Darülfünun professors and assistants dismissed without individualized public review during the 1933 transition"
+      "Native professors and assistants dismissed without stated reasons when the Darülfünun was abolished (about two-thirds of the teaching staff, according to the sources)"
     ],
     "direnis_ve_karsi_bellek": "Collaboration between the Notgemeinschaft (Emergency Association of German Scientists Abroad) led by Philipp Schwartz and Turkish reformers to build modern pathology, internal medicine, surgery, and preventive hygiene departments, alongside enduring calls for merit-based university autonomy.",
     "bugunku_izi": "Enduring lessons on how scientific excellence depends simultaneously on international solidarity for displaced scholars and transparent safeguards for university autonomy.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
-    "belirsizlik_ve_sinir": "The 1933 University Reform holds a dual historical record: it provided vital refuge to persecuted German-speaking scholars who transformed Turkish clinical medicine and public health, while Law No. 2252's sweeping dismissal of existing Darülfünun faculty sparked lasting questions regarding academic freedom and institutional continuity.",
+    "belirsizlik_ve_sinir": "The 1933 University Reform holds a dual historical record: it provided vital refuge to persecuted German-speaking scholars who transformed Turkish clinical medicine and public health, while Law No. 2252's sweeping dismissal of existing Darülfünun faculty sparked lasting questions regarding academic freedom and institutional continuity. Sarıkaya (2026) argues that the structural shortcomings identified in the Malche report were used to lend scientific legitimacy to a sweeping staff purge, and that the reform was a political restructuring rather than only a quality improvement; according to the same study, the émigré scientists brought medicine closer to international standards while native academic capacity was badly damaged. The scale of the purge varies by source; these assessments are the author's.",
     "kaynaklar": [
       {
         "tur": "Legislation / Transcript",
@@ -1881,6 +1965,13 @@
         "kanit_notu": "Traces Philipp Schwartz's coordination via the Notgemeinschaft and archival records of the 1933 Istanbul medical faculty reorganization (PMID: 35724542).",
         "url": "https://pubmed.ncbi.nlm.nih.gov/35724542/",
         "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "M. Z. Sarıkaya, 'İnkılâplar Karşısında Darülfünûn: Eleştiriler ve Kurumsal Tasfiyeye Giden Süreç' [Darülfünun in the Face of Reforms: Criticisms and the Process Leading to Institutional Abolition], Uluslararası Yönetim Akademisi Dergisi, 9(1), 2026, 232–244 (DOI: 10.33712/mana.1872439)",
+        "kanit_notu": "Compiles differing counts of the 1933 purge (157 of 240 faculty; 89 of 150 and all assistants) and argues that the Malche report was used to legitimize the purge.",
+        "url": "https://doi.org/10.33712/mana.1872439",
+        "url_etiketi": "DOI"
       }
     ],
     "inclusion": {
@@ -2334,7 +2425,7 @@
     ],
     "arastirma_notu_adsizlik": "Prison medical logs and corporate testing records remained shielded behind commercial confidentiality and institutional archives for decades.",
     "direnis_ve_karsi_bellek": "Lawsuits by former prisoners, Allen M. Hornblum's archival investigation ('Acres of Skin', 1998), the 1978 45 CFR 46 Subpart C federal safeguards, and formal apologies by the University of Pennsylvania (2021), City of Philadelphia (Oct 6, 2022), and the College of Physicians (2023).",
-    "bugunku_izi": "Strict regulatory restriction (not an absolute ban) of prison experimentation under 45 CFR 46 Subpart C alongside independent prisoner-advocate review.",
+    "bugunku_izi": "Under 45 CFR 46 Subpart C, research involving prisoners is bound by strict ethics-committee and prisoner-representation requirements rather than an absolute ban, together with oversight of the pay asymmetries of prison economies that create vulnerability.",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "belirsizlik_ve_sinir": "Federal regulations and institutional testing contracts are well documented, though long-term health outcomes for many former prisoners were never systematically tracked.",
     "kaynaklar": [
@@ -2687,7 +2778,7 @@
     "silinen_isimler": [
       "Children with intellectual disabilities institutionalized at Willowbrook State School"
     ],
-    "direnis_ve_karsi_bellek": "Dr. Henry K. Beecher's 1966 internal critique, published in the New England Journal of Medicine, alongside disability-rights advocates who exposed Willowbrook's inhumane conditions and secured strict protections for pediatric research.",
+    "direnis_ve_karsi_bellek": "Dr. Henry K. Beecher's 1966 internal critique, published in the New England Journal of Medicine, alongside disability-rights advocates who exposed Willowbrook's inhumane conditions and secured strict protections for pediatric research. In Britain, the physician Maurice Pappworth expanded the warning he published in Twentieth Century magazine in 1962 into his 1967 book Human Guinea Pigs, with referenced examples that included experiments on children, people with intellectual disabilities and prisoners. The book hastened the Royal College of Physicians' reforms and research ethics regulation in Britain; Pappworth, however, faced intense criticism from colleagues and was made a Fellow of the College (FRCP) only in 1993.",
     "bugunku_izi": "Modern rules restricting research involving children or individuals with limited decision-making capacity to direct benefit or minimal risk under independent ethics review. In Ireland, the Final Report of the Commission of Investigation into Mother and Baby Homes (January 12, 2021) identified 13 vaccine trials on children in the period 1922–1998, seven of them in institutions within its remit between 1934 and 1973, involving products of the Wellcome Foundation and Glaxo Laboratories. The report found that the trials had not complied with the relevant regulations of the time; its finding that there was no evidence of injury to the children was criticized by survivors.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "Investigators argued at the time that hepatitis was already endemic inside the overcrowded facility; modern bioethics firmly rejected that rationale as incapable of justifying deliberate infection or conditional admission.",
@@ -2733,6 +2824,20 @@
         "kanit_notu": "Reports that all 13 trials involved Wellcome or Glaxo and that survivors objected to the 'no evidence of injury' finding.",
         "url": "https://www.rte.ie/news/mother-and-baby-homes/2021/0117/1190207-mother-baby-home-vaccine",
         "url_etiketi": "RTÉ"
+      },
+      {
+        "tur": "Institutional Source",
+        "referans": "Royal College of Physicians, 'Maurice Henry Pappworth', Inspiring Physicians (Munk's Roll, vol. X, p. 373)",
+        "kanit_notu": "Institutional biography covering Human Guinea Pigs (1967), its examples of experiments on children, people with intellectual disabilities and prisoners, its effect on the College's reforms and the British research ethics code, and his 1993 FRCP.",
+        "url": "https://history.rcplondon.ac.uk/inspiring-physicians/maurice-henry-pappworth",
+        "url_etiketi": "Royal College of Physicians"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "A. Hedgecoe, '\"A Form of Practical Machinery\": The Origins of Research Ethics Committees in the UK, 1967–1972', Medical History, 53(3), 2009, 331–350 (DOI: 10.1017/s0025727300000211; PMC2706061)",
+        "kanit_notu": "Examines, in the context of the origins of British research ethics committees, how Pappworth exposed unethical research in his 1962 article and 1967 book and faced intense criticism from colleagues.",
+        "url": "https://doi.org/10.1017/s0025727300000211",
+        "url_etiketi": "DOI"
       }
     ],
     "inclusion": {
@@ -3106,13 +3211,13 @@
     "silinen_isimler": [
       "22 elderly, chronically ill hospitalized patients injected with live cancer cells without valid disclosure"
     ],
-    "direnis_ve_karsi_bellek": "Three resigning physicians (Perry Fersko, Robert Leichter, David Kagan) and hospital board member William A. Hyman (Matter of Hyman, 1965), leading to the 1966 NY Board of Regents sanctions and PHS ethics board mandates.",
+    "direnis_ve_karsi_bellek": "Three physicians who resigned in protest at the unethical study (Perry Fersko, Robert Leichter, David Kagan) and board member William A. Hyman, who won his court fight for disclosure of the patient records (Matter of Hyman, 1965); the 1966 NY Board of Regents disciplinary decision and the US Public Health Service's (PHS) requirement of prior institutional ethics review for the research it funded.",
     "bugunku_izi": "The firm bioethical rule that material research risks and experimental nature may never be concealed 'to avoid alarming the patient.'",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "belirsizlik_ve_sinir": "Investigators contended the injected cells were rapidly rejected and caused no tumors; courts and bioethicists nevertheless ruled that intentional omission of material risk violated informed consent regardless of physical outcome.",
     "kaynaklar": [
       {
-        "tur": "Legislation / Transcript",
+        "tur": "Court Judgment / Licensing Board Decision",
         "referans": "Matter of Hyman v. Jewish Chronic Disease Hospital, 15 N.Y.2d 317 (N.Y. Ct. App. 1965); New York Board of Regents Discipline Decision (1966)",
         "kanit_notu": "Documents the 1965 New York Court of Appeals ruling and 1966 state medical license discipline records.",
         "url": "https://law.justia.com/cases/new-york/court-of-appeals/1965/15-n-y-2d-317-0.html",
@@ -3386,7 +3491,7 @@
       "María Mamérita Mestanza Chávez (symbol of the Peruvian accountability case)",
       "Thousands of Native American and Andean Indigenous women sterilized without valid consent"
     ],
-    "direnis_ve_karsi_bellek": "Madrigal v. Quilligan catalyzing bilingual consent forms and mandatory 72-hour waiting periods in California; Peru's Ombudsman (Defensoría del Pueblo) investigations and Inter-American Commission on Human Rights (IACHR) accountability proceedings.",
+    "direnis_ve_karsi_bellek": "Although Madrigal v. Quilligan was decided against the plaintiffs, the public pressure it generated helped establish bilingual consent forms and 72-hour waiting periods in California; reports by Peru's Ombudsman (Defensoría del Pueblo) and the international justice effort before the Inter-American Commission on Human Rights (IACHR).",
     "bugunku_izi": "Prohibitions against obtaining irreversible sterilization consent during active labor and mandatory native-language informed consent safeguards. A similar practice occurred in Central Europe: between 1966 and 2012 thousands of women in Czechoslovakia and its successor states, most of them Roma, were sterilized without informed consent, often through forms signed during labor or after a cesarean section. In 2011 the European Court of Human Rights found a violation of the Convention in V.C. v. Slovakia; in 2021 the Czech Republic passed a law compensating survivors. In Canada, a 2017 external review commissioned by the Saskatoon Health Region documented that Indigenous women had been pushed into tubal ligation during or immediately after childbirth, and 2021 and 2022 reports of the Senate Standing Committee on Human Rights found that forced and coerced sterilization continues to this day. In the United States, a November 15, 2022 report of the Senate Permanent Subcommittee on Investigations found that women held at the Irwin County immigration detention center in Georgia appear to have undergone excessive, invasive and often unnecessary gynecological procedures. In India, target-driven sterilization camps trace back to the coerced vasectomies of men during the 1975–1977 Emergency; on November 8, 2014, 13 women died after tubal ligation at a camp in Bilaspur, and in September 2016 the Supreme Court, in Devika Biswas v. Union of India, called for the camps to be shut down.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "Because the 1976 GAO audit examined only 4 of 12 IHS service areas, scholars note the national scale may have been wider; however, because GAO did not interview patients, the report does not by itself establish that all 3,406 procedures lacked valid consent. Peruvian figures combine health ministry registries and human-rights ombudsman audits.",
@@ -3441,14 +3546,14 @@
         "url_etiketi": "PubMed Central"
       },
       {
-        "tur": "Legislation / Transcript (Senate Committee Report)",
+        "tur": "Institutional Report (Canadian Senate Human Rights Committee)",
         "referans": "Standing Senate Committee on Human Rights, Forced and Coerced Sterilization of Persons in Canada (Senate of Canada, June 2021)",
         "kanit_notu": "Parliamentary report on the history and persistence of forced and coerced sterilization of Indigenous women.",
         "url": "https://sencanada.ca/content/sen/committee/432/RIDR/Reports/RIDR_ForcedSterilization_e.pdf",
         "url_etiketi": "Senate of Canada"
       },
       {
-        "tur": "Legislation / Transcript (Senate Subcommittee Report)",
+        "tur": "Institutional Report (US Senate Permanent Subcommittee on Investigations)",
         "referans": "U.S. Senate Permanent Subcommittee on Investigations, Medical Mistreatment of Women in ICE Detention, Staff Report (15 November 2022)",
         "kanit_notu": "Contains the findings of the 18-month bipartisan investigation into gynecological procedures on women held at the Irwin County detention center.",
         "url": "https://www.hsgac.senate.gov/imo/media/doc/2022-11-15%20PSI%20Staff%20Report%20-%20Medical%20Mistreatment%20of%20Women%20in%20ICE%20Detention.pdf",
@@ -4034,7 +4139,7 @@
         "url_etiketi": "DOI"
       },
       {
-        "tur": "Legislation / Transcript",
+        "tur": "International Declaration / Court Judgment",
         "referans": "WTO, Declaration on the TRIPS Agreement and Public Health (Doha Declaration, WT/MIN(01)/DEC/2, 2001); Treatment Action Campaign (TAC) & FDA Parallel Track Archives",
         "kanit_notu": "Establishes the 2001 WTO Doha Declaration on TRIPS and public health alongside TAC litigation.",
         "url": "https://www.wto.org/english/thewto_e/minist_e/min01_e/mindecl_trips_e.htm",
@@ -4143,7 +4248,7 @@
     "silinen_isimler": [
       "Carletta Tilousi and Havasupai tribal members who donated blood in hope of diabetes treatment"
     ],
-    "direnis_ve_karsi_bellek": "Carletta Tilousi and the Havasupai Tribe's seven-year litigation (Havasupai Tribe v. Arizona Board of Regents, 2008/2010), catalyzing tiered genomic consent models and Indigenous CARE Data Governance Principles.",
+    "direnis_ve_karsi_bellek": "Carletta Tilousi and the Havasupai Tribe's seven-year litigation (Havasupai Tribe v. Arizona Board of Regents, 2008/2010), alongside tiered consent models that give Indigenous peoples a say over, and the right to withdraw, their genetic data, and the CARE Principles for Indigenous Data Governance.",
     "bugunku_izi": "Modern biobank ethics affirming that one blanket signature does not authorize unrelated future genomic studies without transparent re-consent and community oversight. For the national-scale counterpart of genetic data used beyond the scope of consent, see the Iceland Health Sector Database dossier.",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "belirsizlik_ve_sinir": "Although the 2010 legal settlement carried no formal admission of institutional liability, the case stands in NEJM and global bioethics scholarship as a watershed precedent on secondary biospecimen governance.",
@@ -4156,7 +4261,7 @@
         "url_etiketi": "PubMed"
       },
       {
-        "tur": "Legislation / Transcript",
+        "tur": "Court Judgment / Settlement Agreement",
         "referans": "Havasupai Tribe v. Arizona Board of Regents, 220 Ariz. 214, 204 P.3d 1063 (Ariz. Ct. App. 2008); Settlement Agreement & Release (Arizona Board of Regents / Havasupai Tribe, April 20, 2010)",
         "kanit_notu": "Establishes the 2008 appellate ruling and the April 20, 2010 settlement returning Havasupai DNA samples.",
         "url": "https://law.justia.com/cases/arizona/court-of-appeals-division-one/2008/1cacv070454.html",
@@ -4199,7 +4304,7 @@
       "Students of vocational health schools faced in 2001 with a rule reinstating virginity examinations"
     ],
     "direnis_ve_karsi_bellek": "The Turkish Medical Association defining the examinations as gender-based violence; Turkish forensic specialists' joint research documenting the practice; Human Rights Watch's 2001 letter to the Prime Minister against a rule reinstating virginity examinations for students of vocational health schools.",
-    "bugunku_izi": "Article 287 of the Turkish Penal Code; the 2018 joint statement of WHO, OHCHR and UN Women (no scientific basis, documented in at least 20 countries; a call for elimination).",
+    "bugunku_izi": "Article 287 of the Turkish Penal Code; the 2018 joint statement of WHO, OHCHR and UN Women (no scientific basis, documented in at least 20 countries; a call for elimination). Related dossier: Unheard in the Delivery Room.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "Article 287 does not expressly require the woman's own consent; a judge's or prosecutor's order can stand in for it. The CEDAW Committee recommended in 2010 that consent be a prerequisite and repeated its concern about virginity testing in 2016. No current national data exist on the practice; the JAMA survey reflects 1998 and voluntary respondents.",
     "kaynaklar": [
@@ -4351,7 +4456,7 @@
         "url_etiketi": "UN OHCHR (HR/P/PT/8)"
       },
       {
-        "tur": "Statute / Transcript",
+        "tur": "International Agency Resolution (UN General Assembly)",
         "referans": "United Nations General Assembly, Resolution 55/89: Principles on the Effective Investigation and Documentation of Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment (A/RES/55/89, 4 December 2000)",
         "kanit_notu": "Official UN General Assembly resolution annexing and commending the Istanbul Protocol principles to member states.",
         "url": "https://docs.un.org/en/A/RES/55/89",
@@ -4778,29 +4883,28 @@
   {
     "id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014",
     "baslik": "Unheard in the Delivery Room: Obstetric Disrespect and Maternal Mortality Disparities",
-    "donem": "1847–Present (Turning Point: 2014–2019)",
+    "donem": "2014–Present",
     "yil_siralama": 2014,
-    "cografya": "Global (Historical Vienna Roots, United States, Latin America & WHO Standards)",
+    "cografya": "Global (United States, Latin America, Ireland & WHO Maternity Care Standards)",
     "kapsam": "Global",
     "eksenler": [
       "Patriarchy and the Female Body",
       "Racism and Colonialism",
       "Class Divide and Poverty"
     ],
-    "ozet": "At Vienna General Hospital in 1847, Ignaz Semmelweis observed that maternal mortality from puerperal fever in the physicians' First Clinic (98.4 per 1,000 births across the 1840–1846 period documented in Irvine Loudon's 2013 study) was nearly triple that of the midwives' Second Clinic (36.2 per 1,000 births). After he introduced chlorinated-lime handwashing in May 1847, deaths fell sharply. This provided strong clinical evidence of hand-borne transmission even though he faced institutional ostracism. Nearly 180 years later, dismissing women's symptom reports remains fatal. The WHO's 2014 statement recognized disrespect in childbirth as a human-rights issue. A 2019 CDC MMWR report documented that Black and Indigenous mothers in the U.S. died from pregnancy-related causes at 3.2 and 2.3 times the rate of white women (symbolized by CDC epidemiologist Dr. Shalon Irving's 2017 death).",
+    "ozet": "In a statement issued in September 2014, the World Health Organization defined physical and verbal abuse, non-consented procedures, discriminatory treatment and violations of privacy during facility-based childbirth as violations of women's right to dignified, respectful care. Dismissing the pain and symptoms women report during and after childbirth can be fatal. A 2019 CDC MMWR report documented pregnancy-related death rates 3.2 and 2.3 times higher, respectively, for Black and American Indian/Alaska Native women than for White women in the U.S. The death of CDC epidemiologist Dr. Shalon Irving a few weeks after giving birth in 2017 became one of the symbols of this disparity.",
     "iktidar_faili_ve_mekanizma": "Hierarchical clinical authority, non-consensual obstetric interventions, and implicit bias leading clinicians to dismiss pain and postpartum warning signs among Black, Indigenous, and low-income mothers.",
     "silinen_isimler": [
-      "Impoverished mothers who died of preventable puerperal fever in the First Obstetric Clinic of the Vienna General Hospital, 1847",
       "Dr. Shalon Irving (1980–2017, CDC health-equity epidemiologist)",
       "Women subjected to routine obstetric interventions without clinical justification or consent, disrespect, or delayed postpartum diagnosis"
     ],
-    "direnis_ve_karsi_bellek": "Semmelweis's empirical fight for hand hygiene; legal recognition of 'obstetric violence' across Latin America; Wanda Irving's Dr. Shalon's Maternal Action Project; and WHO's 2014 Respectful Maternity Care framework.",
+    "direnis_ve_karsi_bellek": "Legal recognition of 'obstetric violence' across Latin America; Wanda Irving's Dr. Shalon's Maternal Action Project; and WHO's 2014 Respectful Maternity Care framework.",
     "bugunku_izi": "Pairing lifesaving clinical obstetrics with respectful listening, explicit consent, the CDC 'Hear Her' warning-sign standard, and systemic reform to close preventable racial and class gaps in maternal survival. In Ireland, symphysiotomy, a childbirth operation that severs one of the main pelvic joints, was performed on about 1,500 girls and women between 1944 and 1987 without their free and informed consent, according to a 2014 finding of the UN Human Rights Committee, which called for a prompt, independent and thorough investigation.",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
-    "belirsizlik_ve_sinir": "Modern hospital obstetrics dramatically reduced maternal mortality worldwide; Semmelweis's Vienna data (1840–1846 clinic period average) and the 2019 CDC study demonstrate that technical emergency capacity succeeds only when paired with attentive listening, consent, and equitable care. No direct causal link is implied between the 1847 Vienna ward data and 2014–2019 maternal mortality disparities; rather, they illustrate a historical parallel in how institutional authority can dismiss clinical evidence and women's symptom reports.",
+    "belirsizlik_ve_sinir": "Hospital-based maternity care has greatly reduced maternal and infant deaths over time; this dossier addresses not hospital birth itself but gaps in respect, consent and equity of care. The 2019 CDC data show that technical capacity alone is not enough and that listening to women's reports and equal quality of care are inseparable. For infection carried through women's bodies and a finding pushed aside in the early era of hospital birth, see the Semmelweis dossier.",
     "kaynaklar": [
       {
-        "tur": "Legislation / Transcript",
+        "tur": "International Agency Document",
         "referans": "World Health Organization (WHO), 'The prevention and elimination of disrespect and abuse during facility-based childbirth' (WHO/RHR/14.23, 2014)",
         "kanit_notu": "Establishes the 2014 WHO policy statement classifying disrespectful childbirth practices as rights violations.",
         "url": "https://iris.who.int/handle/10665/134588",
@@ -4812,20 +4916,6 @@
         "kanit_notu": "Quantifies two-to-threefold racial disparities in U.S. pregnancy-related mortality (CDC MMWR 2019).",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31487273/",
         "url_etiketi": "PubMed (CDC MMWR)"
-      },
-      {
-        "tur": "Academic Book",
-        "referans": "Ignaz Semmelweis, The Etiology, Concept, and Prophylaxis of Childbed Fever (1861; trans. K. Codell Carter, 1983, ISBN 978-0-299-09364-8)",
-        "kanit_notu": "Primary 1861 clinical treatise analyzing the 1840–1846 maternal mortality gap between Vienna's two maternity clinics.",
-        "url": "https://search.worldcat.org/search?q=bn:9780299093648",
-        "url_etiketi": "WorldCat (ISBN)"
-      },
-      {
-        "tur": "Peer-Reviewed Article",
-        "referans": "Irvine Loudon, 'Ignaz Phillip Semmelweis' studies of death in childbirth', Journal of the Royal Society of Medicine, 106(11), 2013, 461–463 (PMC3807776 / PMID: 24158918)",
-        "kanit_notu": "Analyzes the 1840–1846 maternal mortality rates across Vienna General Hospital's First and Second Clinics (98.4 vs. 36.2 per 1,000 births) and the statistical impact of Semmelweis's 1847 handwashing intervention.",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776/",
-        "url_etiketi": "PubMed Central (PMC3807776)"
       },
       {
         "tur": "International Agency Document",
@@ -4866,7 +4956,7 @@
       "Non-European populations underrepresented in global genomic databases"
     ],
     "direnis_ve_karsi_bellek": "The 1993 NIH Revitalization Act and 2022 U.S. FDORA diversity action plan mandates; medical societies formally removing race adjustments from eGFR (2021) and spirometry (2023); and inclusive biobank initiatives such as NIH's 'All of Us.'",
-    "bugunku_izi": "Provides the scientific basis for mandatory demographic representation and sex-aware dosing across clinical trials.",
+    "bugunku_izi": "Provides the scientific basis for representing women and genetically diverse populations safely and equitably in clinical research, including sex-aware dosing.",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
     "belirsizlik_ve_sinir": "FDORA (2022) created the Diversity Action Plan requirement, which takes effect only for studies enrolling 180 days after final guidance is published. The June 2024 draft guidance was removed from FDA's website in January 2025 and restored under a court order on February 11, 2025; as of December 2026 no final guidance has been issued. FDA has reported to Congress that it received voluntary diversity plans for some studies in the meantime.",
     "kaynaklar": [
@@ -4899,7 +4989,7 @@
         "url_etiketi": "PubMed (ATS 2023)"
       },
       {
-        "tur": "Legislation / Transcript",
+        "tur": "Agency Document (Draft Guidance)",
         "referans": "FDA Draft Guidance: Diversity Action Plans to Improve Enrollment of Participants From Underrepresented Populations in Clinical Studies (FDORA 2022, June 2024 Draft)",
         "kanit_notu": "Establishes the statutory Diversity Action Plan framework alongside FDA's June 2024 draft status ('Not for implementation').",
         "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/diversity-action-plans-improve-enrollment-participants-underrepresented-populations-clinical-studies",
@@ -5158,7 +5248,7 @@
       "Low-income citizens dying from preventable neglected tropical diseases",
       "Frontline healthcare workers and civilians in low-income countries who faced prolonged delays in pandemic vaccine access"
     ],
-    "direnis_ve_karsi_bellek": "Multi-stakeholder public-private-civil initiatives such as the Drugs for Neglected Diseases initiative (DNDi) and the UN-backed Medicines Patent Pool (MPP), expanding non-profit R&D and voluntary licensing.",
+    "direnis_ve_karsi_bellek": "Multi-stakeholder public-private-civil initiatives such as the Drugs for Neglected Diseases initiative (DNDi) and the UN-backed Medicines Patent Pool (MPP), whose voluntary licensing and non-profit R&D models have made new treatments more accessible.",
     "bugunku_izi": "Designing a sustainable global health architecture that funds breakthrough innovation while embedding regional manufacturing, technology transfer, and tiered pricing for equitable access. This structural tension resurfaced globally during the COVID-19 pandemic: the WTO 12th Ministerial Conference (MC12) TRIPS decision of June 17, 2022 applied strictly to vaccines and did not mandate automatic transfer of manufacturing know-how. Subsequently, the WHO Pandemic Agreement adopted on May 20, 2025 at WHA78 (Resolution WHA78.1) awaits completion of its Pathogen Access and Benefit-Sharing (PABS) Annex by the Intergovernmental Working Group (IGWG) and 60 national ratifications before entering into force. In May 2026, WHA79 extended the IGWG's mandate so that the annex can be submitted to WHA80 (May 2027) or to an earlier special session.",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
     "belirsizlik_ve_sinir": "The 10/90 ratio serves as a historical benchmark; although public-private partnerships and voluntary licensing have expanded funding for neglected diseases over the past two decades, structural R&D disparities remain significant.",
@@ -5178,7 +5268,7 @@
         "url_etiketi": "Wellcome Collection"
       },
       {
-        "tur": "International Declaration / Statute",
+        "tur": "International Declaration",
         "referans": "World Trade Organization (WTO), Doha Declaration on the TRIPS Agreement and Public Health (WT/MIN(01)/DEC/2, 2001)",
         "kanit_notu": "Ministerial declaration affirming TRIPS flexibility to protect public health and access to medicines.",
         "url": "https://www.wto.org/english/thewto_e/minist_e/min01_e/mindecl_trips_e.htm",

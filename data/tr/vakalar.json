@@ -556,6 +556,76 @@
     "pairMechanism": null
   },
   {
+    "id": "semmelweis-ve-viyana-birinci-klinigi-1847",
+    "baslik": "Viyana Birinci Kliniği'nin Anneleri ve Semmelweis: Lohusa Humması ve Dışlanan Bulgu",
+    "donem": "1840–1865",
+    "yil_siralama": 1847,
+    "cografya": "Viyana Genel Hastanesi (Allgemeines Krankenhaus), Avusturya İmparatorluğu",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Ataerkillik ve Kadın Bedeni",
+      "Kamu Sağlığı Yönetişimi ve Şeffaflık"
+    ],
+    "ozet": "Viyana Genel Hastanesi'nin iki doğum kliniğine kadınlar gün aşırı ve klinik bir seçim yapılmadan yatırılıyordu. Hekim ve tıp öğrencilerinin eğitim gördüğü Birinci Klinik'te 1840–1846 arasında anne ölümü 1.000 doğumda 98,4, ebelerin eğitildiği İkinci Klinik'te 36,2 oldu; ölümlerin neredeyse tamamı lohusa hummasındandı. Öğrenciler güne lohusa hummasından ölen kadınların otopsisiyle başlıyor, ellerini yıkamadan doğumhaneye geçip eğitimin parçası olarak bütün kadınlara vajinal muayene yapıyordu. Asistan Ignaz Semmelweis 1847'de kireç kloruyla el temizliğini zorunlu kıldı; 1848'de Birinci Klinik'te ölüm oranı 1.000 doğumda 12,7'ye indi. Sözleşmesi yenilenmeyen Semmelweis 1850'de Viyana'dan ayrıldı; öğretisi önde gelen doğum hekimlerinin çoğunca reddedildi.",
+    "iktidar_faili_ve_mekanizma": "Eğitim hastanesinde öğretim düzeninin (otopsi salonundan doğumhaneye geçen öğrenciler ve her kadına uygulanan eğitim muayeneleri) kadınlar için ölümcül bir bulaş yolu oluşturması; zararın kaynağını hekimlerin kendi ellerinde gösteren bulgunun dönemin hastalık kuramları ve mesleki hiyerarşiyle çatışması.",
+    "silinen_isimler": [
+      "1840–1847 arasında Birinci Klinik'te lohusa hummasından ölen ve yalnızca aylık ölüm tablolarında sayı olarak görünen anneler",
+      "Semmelweis'in anlatımına göre Birinci Klinik'e yatırılmamak için yalvaran ya da hastaneye varmadan doğuran kadınlar"
+    ],
+    "arastirma_notu_adsizlik": "Semmelweis'in 1861'de yayımladığı tablolar ölümleri aylara ve kliniklere göre sayar; ölen kadınların adları bu tablolarda yer almaz.",
+    "direnis_ve_karsi_bellek": "Meslektaşı Joseph Škoda sonuçları İmparatorluk Bilimler Akademisi'nde anlattı; Semmelweis bulgularını ancak 1861'de kitap olarak yayımladı. 1865'te bir akıl hastanesine yatırıldı ve iki hafta sonra 47 yaşında öldü; kaynaklar ölümünü görevlilerce dövülmesinin ardından gelişen yaralanma ve enfeksiyona bağlar. Tarihçiler bugün 'anlaşılmayan dahi' anlatısını da sınar: Kadar ve Croft (2020) sonuçların ilk yayımına ve dönemin yorumlarına dayanarak reddin nedenlerini yeniden tartışır.",
+    "bugunku_izi": "El hijyeni bugün sağlık hizmetiyle ilişkili enfeksiyonları önlemenin temel önlemlerinden biridir. Birinci Klinik'in anneleri, bir kurumun kendi zararını gösteren kanıta direnmesinin bedelini hatırlatır; benzer örüntüler için bkz. Minamata, Alice Stewart ve Gluck–Forssmann dosyaları. Doğum bakımında saygısızlık ve anne ölümü eşitsizliğinin güncel biçimi için bkz. Obstetrik saygısızlık dosyası.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "Ölüm oranları Semmelweis'in kendi yayımladığı tablolara ve bunların sonraki istatistik çözümlemelerine dayanır (Loudon, 2013; Noakes vd., 2008). Reddin nedenleri tartışmalıdır: bazı tarihçiler gecikmiş yayını ve Semmelweis'in tek neden ısrarını öne çıkarır, bazıları kanıtın çağdaşlarınca nasıl okunduğunu vurgular (Kadar ve Croft, 2020). Ölümünün koşullarına ilişkin kayıtlar tutarsızdır; dosya görevlilerin şiddetini kaynakların aktardığı biçimde verir.",
+    "kaynaklar": [
+      {
+        "tur": "Birincil Eser",
+        "referans": "Ignaz Semmelweis, Die Ätiologie, der Begriff und die Prophylaxis des Kindbettfiebers (Budapeşte ve Viyana: Hartleben, 1861); İng. çev. K. Codell Carter, The Etiology, Concept, and Prophylaxis of Childbed Fever (University of Wisconsin Press, 1983, ISBN 978-0-299-09364-8)",
+        "kanit_notu": "Birinci ve İkinci Klinik'in ölüm tablolarını, el temizliği uygulamasını ve kadınların Birinci Klinik'ten kaçınma çabasını Semmelweis'in kendi anlatımıyla sunan birincil eser.",
+        "url": "https://search.worldcat.org/search?q=bn:9780299093648",
+        "url_etiketi": "WorldCat (ISBN)"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Irvine Loudon, 'Ignaz Phillip Semmelweis' studies of death in childbirth', Journal of the Royal Society of Medicine, 106(11), 2013, 461–463 (PMC3807776 / PMID: 24158918)",
+        "kanit_notu": "Kliniklere gün aşırı kabulü, 1840–1846 ölüm oranlarını (1.000 doğumda 98,4'e karşı 36,2), öğrencilerin otopsiden doğumhaneye geçişini ve 1848'deki düşüşü (12,7) aktarır.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776/",
+        "url_etiketi": "PubMed Central (PMC3807776)"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "T. D. Noakes vd., 'Semmelweis and the aetiology of puerperal sepsis 160 years on: an historical review', Epidemiology and Infection, 136(1), 2008, 1–9 (DOI: 10.1017/S0950268807008746; PMC2870773)",
+        "kanit_notu": "Semmelweis'in 1846–1852 aylık ölüm verilerini istatistik olarak yeniden çözümler; el yıkamanın bırakılmasının ardından ölümlerin yeniden arttığını gösterir.",
+        "url": "https://doi.org/10.1017/S0950268807008746",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "N. Kadar, 'Rediscovering Ignaz Philipp Semmelweis (1818–1865)', American Journal of Obstetrics and Gynecology, 220(1), 2019, 26–39 (DOI: 10.1016/j.ajog.2018.11.1084; PMID: 30444981)",
+        "kanit_notu": "Semmelweis'in bulgusunu, önde gelen doğum hekimlerinin reddini ve akıl hastanesinde görevlilerce dövüldükten sonra ölümünü aktaran biyografik inceleme.",
+        "url": "https://doi.org/10.1016/j.ajog.2018.11.1084",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "N. Kadar & R. D. Croft, 'Why Semmelweis's doctrine was rejected: evidence from the first publication of his results by Friedrich Wieger, and an editorial commenting on the results', The British Journal for the History of Science, 2020 (DOI: 10.1017/S0007087420000229)",
+        "kanit_notu": "Sonuçların ilk yayımını ve buna yazılan başyazıyı çevirerek reddin nedenlerine ilişkin yaygın açıklamaları birincil kaynaklarla sınar.",
+        "url": "https://doi.org/10.1017/S0007087420000229",
+        "url_etiketi": "DOI"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
+  },
+  {
     "id": "itaatsizligin-tibbilesmesi-1851",
     "baslik": "Drapetomani ve Histeri: İtaatsizliği Hastalık İlan Etmek",
     "donem": "19. Yüzyıl – 20. Yüzyıl Ortası",
@@ -573,7 +643,7 @@
       "Aile içi veya politik itaatsizlik nedeniyle akıl hastanelerine kapatılan kadınlar"
     ],
     "direnis_ve_karsi_bellek": "Kölelik karşıtı siyah entelektüellerin Cartwright'ın tezlerini bizzat 19. yüzyılda alaya alarak çürütmesi; 1970'lerde feminist hareketin ve LGBTQ+ aktivistlerinin psikiyatrik damgalamaya karşı yürüttüğü mücadele (eşcinselliğin 1973'te DSM'den çıkarılması ve 'histeri'nin 1980'de DSM-III'ten silinmesi).",
-    "bugunku_izi": "Ruh sağlığı tanı ölçütlerinin kültürel, toplumsal cinsiyet ve politik önyargılardan arındırılmasına yönelik süregelen eleştirel psikiyatri tartışmaları.",
+    "bugunku_izi": "Ruh sağlığı tanı ölçütlerinin kültürel, ırksal, toplumsal cinsiyet temelli ve politik önyargılardan arındırılmasına yönelik süregelen eleştirel psikiyatri tartışmaları.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "Drapetomani tanısı Güney eyaletlerindeki kölelik savunucusu tıp dergilerinde yayımlanmış, Kuzey'de ise daha o dönemde eleştirilmiştir; dolayısıyla tüm tıp dünyasında oybirliğiyle kabul görmüş bir tanı değildir.",
     "kaynaklar": [
@@ -727,7 +797,7 @@
     ],
     "arastirma_notu_adsizlik": "Gluck'un yayınları hastaları yaş, cinsiyet ve tanıyla anar; adları kayıtlarda yer almaz. Gerda Ditzen'in deneydeki rolü yalnızca Forssmann'ın 1972 tarihli anılarından bilinir; 1929 tarihli ilk makalede deney tek başına yapılmış gibi anlatılır.",
     "direnis_ve_karsi_bellek": "Gluck itibarını sonradan büyük ölçüde baş-boyun cerrahisi ve larenjektomi çalışmalarıyla geri kazandı; eklem protezi ise enfeksiyon denetimi ve yeni malzemelerle 1960'larda yerleşti. Forssmann'ın yöntemi 1941'den itibaren André Cournand ve Dickinson Richards'ın sistematik çalışmalarıyla kliniğe girdi; üçü 1956 Nobel Fizyoloji veya Tıp Ödülü'nü paylaştı. 2000'lerden bu yana tarihçilerin yaptığı kaynak eleştirisi, 'zamanının ötesindeki dahi' anlatısının bazı sahnelerinin geç ve tek kaynaklı olduğunu gösterdi.",
-    "bugunku_izi": "Nürnberg Kodu'nun 5. maddesi, ölüm ya da kalıcı hasar beklenen deneyleri yasaklarken 'deneyi yapan hekimlerin denek de olduğu' durumlar için bir istisna bırakır. Bu istisna bugün de tartışmalıdır; kendi üzerinde deneyin etik kurul incelemesine tabi olup olmadığı sorulmaya devam eder. Yenilikçi cerrahi için aşamalı değerlendirme önerileri ilk insan uygulamalarını denetime bağlamaya çalışır. Cerrahi yenilikte emeğin kime yazıldığı sorusu da sürüyor (bkz. Gölge Arşiv: Vivien Thomas).",
+    "bugunku_izi": "Nürnberg Kodu'nun 5. maddesi, ölüm ya da kalıcı hasar beklenen deneyleri yasaklarken 'deneyi yapan hekimlerin denek de olduğu' durumlar için bir istisna bırakır. Bu istisna bugün de tartışmalıdır; kendi üzerinde deneyin etik kurul incelemesine tabi olup olmadığı sorulmaya devam eder. Yenilikçi cerrahi için aşamalı değerlendirme önerileri ilk insan uygulamalarını denetime bağlamaya çalışır. Cerrahi yenilikte emeğin kime yazıldığı sorusu da sürüyor (bkz. Gölge Arşiv: Vivien Thomas). Kendi zararını gösteren bulguya direnen bir kurumun daha erken bir örneği için bkz. Semmelweis dosyası.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "Kanıt ağırlığı ayrımı: (1) Forssmann'ın kendi üzerinde kateterizasyonu 1929 tarihli makale ve röntgen görüntüsüyle belgelidir. (2) Hemşire Gerda Ditzen'in kandırıldığı sahne ve Ferdinand Sauerbruch'a atfedilen 'sirk' sözü Forssmann'ın 1972 anılarına dayanır; ilk makale deneyi tek başına yapılmış gibi anlatır. (3) Forssmann 1932'de NSDAP'ye katılmıştır; dosya onu yalnızca kurban olarak sunmaz. (4) Gluck'a yöneltilen eleştiriler kısmen kişisel ve hiyerarşikti, kısmen de protezlerin enfeksiyonla başarısız olmasına verilmiş meşru bir tepkiydi. (5) Hastaların nasıl bilgilendirildiğine dair kayıt bilinmiyor; dosya bunu bir suçlama olarak değil, arşivde açık bir soru olarak işaretler.",
     "pairMechanism": "Bağımsız etik denetimin olmadığı kurumsal hiyerarşide aynı otoritenin hem yeniliği bastırması hem de denetimsiz riskin kimin bedeninde sınanacağını belirlemesi.",
@@ -935,7 +1005,7 @@
       "Irkçılık ve Sömürgecilik",
       "Sınıf Ayrımı ve Yoksulluk"
     ],
-    "ozet": "1900'de ABD Ordusu Sarı Humma Komisyonu (Walter Reed, James Carroll, Aristides Agramonte ve Jesse W. Lazear), ABD askerî yönetimi altındaki Küba'da hastalığın sivrisinekle bulaştığı hipotezini insan gönüllüler üzerinde sınadı. Komisyon, araştırmada sistematik biçimde kullanılan ilk yazılı onam belgeleri olarak anılan sözleşmeler hazırladı: Antonio Benigno ile yapılan 26 Kasım 1900 tarihli İspanyolca sözleşme alt yaş sınırını, hastalığa yakalanma riskini ve gönüllüye yapılacak ödemeyi düzenliyordu. Komisyon üyesi Jesse Lazear Eylül 1900'de sarı hummadan öldü. Deneyler bulaşma yolunu kanıtladı; ancak ödeme karşılığında ölümcül bir hastalığa maruz bırakmanın ve askerî işgal koşullarında göçmenlerin gönüllülüğünün etik sorunları bugün de tartışılır. 1901'de Havana'da süren bağışıklık deneylerinde hemşire Clara Maass yaşamını yitirdi.",
+    "ozet": "1900'de ABD Ordusu Sarı Humma Komisyonu (Walter Reed, James Carroll, Aristides Agramonte ve Jesse W. Lazear), ABD askerî yönetimi altındaki Küba'da hastalığın sivrisinekle bulaştığı hipotezini insan gönüllüler üzerinde sınadı. Komisyon, araştırmada sistematik biçimde kullanılan ilk yazılı onam belgeleri olarak anılan sözleşmeler hazırladı: Antonio Benigno ile yapılan 26 Kasım 1900 tarihli İspanyolca sözleşme alt yaş sınırını, hastalığa yakalanma riskini ve gönüllüye yapılacak ödemeyi düzenliyordu. Komisyon üyesi Jesse Lazear Eylül 1900'de sarı hummadan öldü. Deneyler bulaşma yolunu doğruladı; ancak ödeme karşılığında ölümcül bir hastalığa maruz bırakmanın ve askerî işgal koşullarında göçmenlerin gönüllülüğünün etik sorunları bugün de tartışılır. 1901'de Havana'da süren bağışıklık deneylerinde hemşire Clara Maass yaşamını yitirdi.",
     "iktidar_faili_ve_mekanizma": "ABD'nin 1898 sonrası Küba'daki askerî yönetimi; ordu hiyerarşisi içindeki asker gönüllüler; nakit ödemeye ihtiyaç duyan sivil göçmenler; riskin sözleşmeyle gönüllüye aktarılması ve komisyonun sorumluluğunun sınırlandırılması.",
     "silinen_isimler": [
       "Antonio Benigno ve sözleşme imzalayan diğer sivil gönüllüler; anlatı komisyon üyelerini öne çıkarırken adları yalnızca arşiv dosyalarında kaldı",
@@ -1550,7 +1620,7 @@
       "ABD ve İsveç'te zorunlu veya baskı altında kısırlaştırılan on binlerce yoksul kadın ve Roman"
     ],
     "direnis_ve_karsi_bellek": "Aktion T4'e karşı ailelerin ve yerel çevrelerin yükselen itirazları; İsveç hükümetinin 1997–2000 arasında resmi araştırma komisyonu kurarak 1999'da hayatta kalanlara tazminat ödemesi; 2006 BM Engelli Hakları Sözleşmesi ile engelli bireylerin bedensel özerkliğinin güvenceye alınması.",
-    "bugunku_izi": "Genetik tarama ve modern biyoteknolojide 'istenmeyen beden' kavramının geri dönmesini önleyen engelli hakları temelli biyoetik çerçevesi. Japonya'da 1948–1996 yılları arasında yürürlükte kalan Öjenik Koruma Yasası kapsamında binlerce engelli kişi zorla kısırlaştırıldı; Japonya Yüksek Mahkemesi 3 Temmuz 2024'te yasanın Anayasa'ya aykırı olduğuna ve 20 yıllık zamanaşımının mağdurların tazminat hakkını ortadan kaldıramayacağına hükmetti.",
+    "bugunku_izi": "Genetik tarama ve modern biyoteknolojide 'istenmeyen beden' kavramının geri dönmesini önleyen engelli hakları temelli biyoetik çerçevesi. Japonya'da 1948–1996 yılları arasında yürürlükte kalan Öjenik Koruma Yasası kapsamında binlerce engelli kişi zorla kısırlaştırıldı; Japonya Yüksek Mahkemesi 3 Temmuz 2024'te yasanın Anayasa'ya aykırı olduğuna ve 20 yıllık zamanaşımının mağdurların tazminat hakkını ortadan kaldıramayacağına hükmetti. Kısırlaştırma kararlarında bağımsız yargı denetiminin önemi 2004'te ABD'nin Seattle kentinde yeniden sınandı: ağır gelişimsel engeli olan ve 'Ashley' takma adıyla anılan altı yaşındaki bir kız çocuğuna, ailesinin isteği ve hastane etik kurulunun desteğiyle büyümeyi sınırlayan hormon tedavisi uygulandı, rahmi ve meme dokusu alındı. Washington Koruma ve Savunuculuk Sistemi'nin Mayıs 2007 tarihli soruşturma raporu, gelişimsel engelli bir çocuğun kısırlaştırılması için eyalet hukukunun mahkeme kararı aradığını ve histerektominin bu karar alınmadan yapılmasının yasayı ihlal ettiğini saptadı. Hastane mahkeme kararı alınmadığı ve çocuğu temsil edecek bağımsız bir üçüncü kişi aranmadığı için üzüntü bildirdi ve düzeltici önlemler almayı kabul etti; ailenin avukatı ise yasanın bu duruma uygulanmadığını savundu.",
     "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
     "belirsizlik_ve_sinir": "Aktion T4'ün 1941'de resmen durdurulmasının ardından savaş sonuna kadar 'vahşi ötanazi' (aç bırakma ve aşırı doz) ile öldürülen engelli sayısıyla birlikte toplam kayıp 200.000'in üzerindedir. İsveç verilerinde açık zorlama ile sosyal baskı altındaki rıza oranları komisyon raporlarında ayrı kategorilerde incelenir.",
     "kaynaklar": [
@@ -1562,7 +1632,7 @@
         "url_etiketi": "WorldCat (ISBN)"
       },
       {
-        "tur": "Mevzuat / Tutanak",
+        "tur": "Mahkeme Kararı / Resmî Komisyon Raporu",
         "referans": "Buck v. Bell, 274 U.S. 200 (1927); Swedish Government Commission Report on Sterilizations (SOU 2000:20)",
         "kanit_notu": "ABD 1927 Buck v. Bell kararını ve İsveç resmî komisyonunun zorla kısırlaştırma bilançosunu birincil hukuk metinleriyle belgeler.",
         "url": "https://supreme.justia.com/cases/federal/us/274/200/",
@@ -1586,6 +1656,20 @@
         "kanit_notu": "Japonya Barolar Birliği'nin 3 Temmuz 2024 tarihli Büyük Daire kararının anayasal gerekçelerini ve tazminat etkilerini özetleyen resmî açıklaması.",
         "url": "https://www.nichibenren.or.jp/en/document/statements/240703.html",
         "url_etiketi": "JFBA Açıklaması"
+      },
+      {
+        "tur": "Kurum Raporu (Koruma ve Savunuculuk Sistemi)",
+        "referans": "Washington Protection and Advocacy System (bugün Disability Rights Washington), Investigative Report Regarding the 'Ashley Treatment' (8 Mayıs 2007)",
+        "kanit_notu": "Hastanenin, gelişimsel engelli bir çocuğun kısırlaştırılması için eyalet hukukunun aradığı mahkeme kararını almadan histerektomi yaparak yasayı ihlal ettiğini saptayan ve düzeltici önlemleri içeren resmî soruşturma raporu.",
+        "url": "https://disabilityrightswa.org/reports/investigative-report-regarding-ashley-treatment/",
+        "url_etiketi": "Disability Rights Washington"
+      },
+      {
+        "tur": "Basın Kaydı",
+        "referans": "NBC News / Associated Press, 'Hospital broke law in deliberately stunting girl' (8 Mayıs 2007)",
+        "kanit_notu": "Hastanenin mahkeme kararı alınmamasından duyduğu üzüntüyü, etik kurulun mahkeme incelemesinin gerektiğini önceden belirttiğini ve aile avukatının itirazını aktarır.",
+        "url": "https://www.nbcnews.com/health/health-news/hospital-broke-law-deliberately-stunting-girl-flna1C9473838",
+        "url_etiketi": "NBC News"
       }
     ],
     "inclusion": {
@@ -1844,15 +1928,15 @@
       "Kamu Sağlığı Yönetişimi ve Şeffaflık"
     ],
     "ozet": "1933 Üniversite Reformu (31 Mayıs 1933 tarihli 2252 Sayılı Kanun), mevcut İstanbul Darülfünunu kadrosunun büyük bölümünü tasfiye edip yerine Nazi rejiminden kaçan bilim insanlarını davet ederek Türkiye'de tıp bilgisi ve eğitimi üzerindeki kurumsal iktidarı devlet merkezî planlamasıyla yeniden kurdu. Reform kapsamında Nazi Almanyası'ndaki 1933 tasfiyeleri (Mesleki Memurluğun Yeniden Düzenlenmesi Yasası) nedeniyle ülkelerini terk etmek zorunda kalan pek çok göçmen tıp insanı Türkiye'ye geldi. Philipp Schwartz, Erich Frank, Julius Hirsch, Rudolf Nissen, Hugo Braun ve Siegfried Oberndorfer İstanbul Tıp Fakültesi ile Ankara'daki Hıfzıssıhha kurumlarında klinik, patoloji, mikrobiyoloji ve halk sağlığı enstitülerinin inşasında belirleyici rol oynadı. Aynı süreçte yerli öğretim üyelerinin önemli bir bölümünün kadro dışı bırakılması, kurumların devlet merkezî planlamasına bağlanması ve akademik özerklik tartışmaları reformun çift yönlü mirasını oluşturdu.",
-    "iktidar_faili_ve_mekanizma": "Yükseköğretim ve tıp eğitiminin 2252 Sayılı Kanun aracılığıyla merkezî devlet planlamasıyla yeniden yapılandırılması; kadro tasfiyesi yetkisi ile akademik özerklik gerilimi.",
+    "iktidar_faili_ve_mekanizma": "Yükseköğretim ve tıp eğitiminin 2252 Sayılı Kanun aracılığıyla merkezî devlet planlamasıyla yeniden yapılandırılması; kadro tasfiyesi yetkisi ile akademik özerklik gerilimi. Almanya'da Nisan 1933 yasası Yahudi oldukları ya da siyasi görüşleri nedeniyle hekim ve bilim insanlarını kürsülerinden uzaklaştırdı; İstanbul'da ise kaynaklara göre Darülfünun'un 240 öğretim üyesinden 157'si kadro dışı kaldı (başka bir hesaba göre 150 öğretim üyesinden 89'u ve tüm asistanlar). Kürsülerin el değiştirmesi hastaların tanı ve tedavi gördüğü klinikleri de yeniden örgütledi; göçmen hocaların kurduğu patoloji laboratuvarları Türkiye'de tanı hizmetlerinin gelişiminde belirleyici oldu.",
     "silinen_isimler": [
       "1933'te Nazi Almanyası'ndan sürgün edilip yeni bir akademik yuva bulan göçmen tıp araştırmacıları ve asistanları",
-      "Darülfünun'un ilgasıyla gerekçesi açıklanmadan kadro dışı bırakılan yerli müderris ve asistanların bir bölümü"
+      "Darülfünun'un ilgasıyla gerekçesi açıklanmadan kadro dışı bırakılan yerli müderris ve asistanlar (kaynaklara göre öğretim kadrosunun yaklaşık üçte ikisi)"
     ],
     "direnis_ve_karsi_bellek": "Philipp Schwartz öncülüğündeki Yurtdışı Alman Bilim İnsanları Acil Yardım Cemiyeti (Notgemeinschaft) ile Türkiye'deki tıp reformunun buluşması; modern patoloji, iç hastalıkları, cerrahi ve koruyucu hekimlik kürsülerinin kurulması ile ilerleyen on yıllarda üniversite özerkliği taleplerinin savunulması.",
     "bugunku_izi": "Bilimsel üretimin hem uluslararası akademik dayanışmaya ve özgür düşünceye hem de şeffaf liyakat ve kurumsal özerklik güvencelerine duyduğu gereksinim.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
-    "belirsizlik_ve_sinir": "1933 Üniversite Reformu iki boyutlu değerlendirilmelidir: Bir yandan Nazi zulmünden kaçan bilim insanlarına sığınak sağlayarak Türkiye'de modern tıp ve halk sağlığı enstitülerinin düzeyini sıçrattı; diğer yandan 2252 Sayılı Kanun ile Darülfünun öğretim üyelerinin büyük kısmının emekli veya kadro dışı bırakılması yükseköğretimde akademik özerklik ve kurumsal süreklilik tartışmalarını beraberinde getirdi.",
+    "belirsizlik_ve_sinir": "1933 Üniversite Reformu iki boyutlu değerlendirilmelidir: Bir yandan Nazi zulmünden kaçan bilim insanlarına sığınak sağlayarak Türkiye'de modern tıp ve halk sağlığı enstitülerinin düzeyini sıçrattı; diğer yandan 2252 Sayılı Kanun ile Darülfünun öğretim üyelerinin büyük kısmının emekli veya kadro dışı bırakılması yükseköğretimde akademik özerklik ve kurumsal süreklilik tartışmalarını beraberinde getirdi. Sarıkaya (2026), Malche raporundaki yapısal eksiklik tespitlerinin kapsamlı bir kadro tasfiyesine bilimsel meşruiyet sağlamak için kullanıldığını ve reformun yalnız bir nitelik artışı değil siyasi bir yeniden yapılanma olduğunu savunur; aynı çalışmaya göre göçmen bilim insanları tıpta uluslararası düzeye yaklaşmayı sağlarken yerli akademik kapasite ağır zarar gördü. Tasfiyenin boyutu kaynaktan kaynağa değişir; bu değerlendirmeler yazarına aittir.",
     "kaynaklar": [
       {
         "tur": "Mevzuat / Tutanak",
@@ -1881,6 +1965,13 @@
         "kanit_notu": "Philipp Schwartz'ın Notgemeinschaft aracılığıyla 1933 İstanbul tıp reformundaki rolünü ve arşiv belgelerini aktarır.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/35724542/",
         "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "M. Z. Sarıkaya, 'İnkılâplar Karşısında Darülfünûn: Eleştiriler ve Kurumsal Tasfiyeye Giden Süreç', Uluslararası Yönetim Akademisi Dergisi, 9(1), 2026, 232–244 (DOI: 10.33712/mana.1872439)",
+        "kanit_notu": "1933 tasfiyesinin boyutuna ilişkin farklı hesapları (240 öğretim üyesinden 157'si; 150'den 89'u ve tüm asistanlar) derler ve Malche raporunun tasfiyeye meşruiyet sağlamak için kullanıldığını savunur.",
+        "url": "https://doi.org/10.33712/mana.1872439",
+        "url_etiketi": "DOI"
       }
     ],
     "inclusion": {
@@ -2687,7 +2778,7 @@
     "silinen_isimler": [
       "Willowbrook Devlet Okulu'ndaki zihinsel engelli çocuklar"
     ],
-    "direnis_ve_karsi_bellek": "Dr. Henry K. Beecher'ın kendi meslektaşlarının etik ihlallerini 1966'da New England Journal of Medicine'de yayımlayarak kurumsal öz-eleştiri başlatması; engelli hakları savunucularının mücadelesiyle kurumun ağır koşullarının ifşa edilmesi ve çocuk araştırmalarında özel koruma kurallarının getirilmesi.",
+    "direnis_ve_karsi_bellek": "Dr. Henry K. Beecher'ın kendi meslektaşlarının etik ihlallerini 1966'da New England Journal of Medicine'de yayımlayarak kurumsal öz-eleştiri başlatması; engelli hakları savunucularının mücadelesiyle kurumun ağır koşullarının ifşa edilmesi ve çocuk araştırmalarında özel koruma kurallarının getirilmesi. Britanya'da hekim Maurice Pappworth, 1962'de Twentieth Century dergisinde yayımladığı uyarıyı 1967'de Human Guinea Pigs kitabında, aralarında çocuklar, zihinsel engelliler ve mahkûmlar üzerindeki deneylerin de bulunduğu kaynaklı örneklerle genişletti. Kitap Kraliyet Hekimler Koleji'nin reformlarını ve Britanya'da insan üzerinde araştırma etiği düzenlemelerini hızlandırdı; Pappworth ise meslektaşlarından yoğun eleştiri gördü ve Koleje üyelik (FRCP) ancak 1993'te verildi.",
     "bugunku_izi": "Çocuklar ve karar verme yeterliliği sınırlı bireylerde araştırma yapılmasının ancak doğrudan yarar veya minimal risk şartıyla ve bağımsız etik kurul denetimiyle mümkün olması. İrlanda'da Anne-Bebek Evleri Soruşturma Komisyonu'nun Nihai Raporu (12 Ocak 2021), 1922–1998 döneminde çocuklar üzerinde 13 aşı denemesi saptadı; bunların 7'si komisyonun incelediği kurumlarda, 1934–1973 arasında, Wellcome Vakfı ve Glaxo Laboratuvarları'nın ürünleriyle yapılmıştı. Rapor denemelerin dönemin ilgili düzenlemelerine uygun yürütülmediğini belirtti; komisyonun çocuklarda aşıya bağlı zarar kanıtı bulunmadığı yönündeki bulgusu ise hayatta kalanlarca eleştirildi.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "Araştırmacılar o dönem kurumda hepatitin zaten neredeyse tüm çocuklara bulaştığını savunmuş; ancak modern biyoetik bu savunmanın kasıtlı enfeksiyonu ve zorlayıcı kayıt koşulunu meşrulaştırmadığında hemfikir olmuştur.",
@@ -2733,6 +2824,20 @@
         "kanit_notu": "13 denemenin tamamının Wellcome ya da Glaxo ile bağlantılı olduğunu ve hayatta kalanların 'zarar kanıtı yok' bulgusuna itirazını aktarır.",
         "url": "https://www.rte.ie/news/mother-and-baby-homes/2021/0117/1190207-mother-baby-home-vaccine",
         "url_etiketi": "RTÉ"
+      },
+      {
+        "tur": "Kurumsal Kaynak",
+        "referans": "Royal College of Physicians, 'Maurice Henry Pappworth', Inspiring Physicians (Munk's Roll, cilt X, s. 373)",
+        "kanit_notu": "Pappworth'ün Human Guinea Pigs (1967) kitabını, çocuklar, zihinsel engelliler ve mahkûmlar üzerindeki deney örneklerini, Kolej reformlarına ve Britanya araştırma etiği koduna etkisini ve 1993'teki FRCP üyeliğini aktaran kurumsal biyografi.",
+        "url": "https://history.rcplondon.ac.uk/inspiring-physicians/maurice-henry-pappworth",
+        "url_etiketi": "Royal College of Physicians"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "A. Hedgecoe, '\"A Form of Practical Machinery\": The Origins of Research Ethics Committees in the UK, 1967–1972', Medical History, 53(3), 2009, 331–350 (DOI: 10.1017/s0025727300000211; PMC2706061)",
+        "kanit_notu": "Pappworth'ün 1962 makalesi ve 1967 kitabıyla etik dışı araştırmaları ifşa ettiğini ve meslektaşlarından yoğun eleştiri gördüğünü, Britanya'da etik kurullarının doğuşu bağlamında inceler.",
+        "url": "https://doi.org/10.1017/s0025727300000211",
+        "url_etiketi": "DOI"
       }
     ],
     "inclusion": {
@@ -3106,13 +3211,13 @@
     "silinen_isimler": [
       "Canlı kanser hücresi enjeksiyonu yapılan 22 yaşlı ve kronik hastalığı bulunan yatan hasta"
     ],
-    "direnis_ve_karsi_bellek": "Etik dışı çalışmaya itiraz ederek istifa eden üç hekim (Perry Fersko, Robert Leichter, David Kagan) ile hasta dosyalarının açıklanması için yargı mücadelesini kazanan yönetim kurulu üyesi William A. Hyman; 1966'da NY Board of Regents disiplin kararı ve ABD PHS'nin tüm kurumlarda zorunlu ön etik inceleme başlatması.",
+    "direnis_ve_karsi_bellek": "Etik dışı çalışmaya itiraz ederek istifa eden üç hekim (Perry Fersko, Robert Leichter, David Kagan) ile hasta dosyalarının açıklanması için yargı mücadelesini kazanan yönetim kurulu üyesi William A. Hyman; 1966'da NY Board of Regents disiplin kararı ve ABD Halk Sağlığı Servisi'nin (PHS) desteklediği araştırmalarda kurumsal ön etik incelemeyi zorunlu kılması.",
     "bugunku_izi": "Katılımcıyı 'kaygılandırmamak' adına dahi risk veya deney içeriğinin gizlenemeyeceği; aydınlatılmış onamın tam ve dürüst bilgiye dayanma zorunluluğu.",
     "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
     "belirsizlik_ve_sinir": "Araştırmacılar enjekte edilen hücrelerin alıcı vücudunda reddedildiğini ve tümöre yol açmadığını savunmuştur; ancak mahkeme ve tıp etiği kurulları zarar oluşmasa bile dürüst bilgilendirme olmadan yapılan müdahalenin temel onam ihlali olduğu kararını vermiştir.",
     "kaynaklar": [
       {
-        "tur": "Mevzuat / Tutanak",
+        "tur": "Mahkeme Kararı / Lisans Kurulu Kararı",
         "referans": "Matter of Hyman v. Jewish Chronic Disease Hospital, 15 N.Y.2d 317 (N.Y. Ct. App. 1965); Board of Regents of the State of New York Discipline Record (1966)",
         "kanit_notu": "New York Temyiz Mahkemesi'nin 1965 Hyman kararını ve Chester Southam'a verilen 1966 mesleki disiplin cezasını belgeler.",
         "url": "https://law.justia.com/cases/new-york/court-of-appeals/1965/15-n-y-2d-317-0.html",
@@ -3441,14 +3546,14 @@
         "url_etiketi": "PubMed Central"
       },
       {
-        "tur": "Mevzuat / Tutanak (Senato Komite Raporu)",
+        "tur": "Kurumsal Rapor (Kanada Senatosu İnsan Hakları Komitesi)",
         "referans": "Standing Senate Committee on Human Rights, Forced and Coerced Sterilization of Persons in Canada (Kanada Senatosu, Haziran 2021)",
         "kanit_notu": "Yerli kadınların zorla ve baskıyla kısırlaştırılmasının tarihini ve sürmesini inceleyen meclis raporudur.",
         "url": "https://sencanada.ca/content/sen/committee/432/RIDR/Reports/RIDR_ForcedSterilization_e.pdf",
         "url_etiketi": "Senate of Canada"
       },
       {
-        "tur": "Mevzuat / Tutanak (Senato Alt Komite Raporu)",
+        "tur": "Kurumsal Rapor (ABD Senatosu Daimi Soruşturma Alt Komitesi)",
         "referans": "U.S. Senate Permanent Subcommittee on Investigations, Medical Mistreatment of Women in ICE Detention, Staff Report (15 Kasım 2022)",
         "kanit_notu": "Irwin County gözaltı merkezindeki kadınlara uygulanan jinekolojik işlemlere ilişkin 18 aylık iki partili soruşturmanın bulgularını içerir.",
         "url": "https://www.hsgac.senate.gov/imo/media/doc/2022-11-15%20PSI%20Staff%20Report%20-%20Medical%20Mistreatment%20of%20Women%20in%20ICE%20Detention.pdf",
@@ -4034,7 +4139,7 @@
         "url_etiketi": "DOI"
       },
       {
-        "tur": "Mevzuat / Tutanak",
+        "tur": "Uluslararası Bildirge / Mahkeme Kararı",
         "referans": "WTO, Declaration on the TRIPS Agreement and Public Health (Doha Declaration, WT/MIN(01)/DEC/2, 2001); Treatment Action Campaign (TAC) & FDA Parallel Track Archives",
         "kanit_notu": "2001 DTÖ Doha Bildirgesi'ni ve Güney Afrika TAC'nin uygun fiyatlı antiretrovirallere erişim zaferini birincil belgelerle belgeler.",
         "url": "https://www.wto.org/english/thewto_e/minist_e/min01_e/mindecl_trips_e.htm",
@@ -4156,7 +4261,7 @@
         "url_etiketi": "PubMed"
       },
       {
-        "tur": "Mevzuat / Tutanak",
+        "tur": "Mahkeme Kararı / Uzlaşma Belgesi",
         "referans": "Havasupai Tribe v. Arizona Board of Regents, 220 Ariz. 214, 204 P.3d 1063 (Ariz. Ct. App. 2008); Settlement Agreement between Havasupai Tribe & Arizona Board of Regents (20 Nisan 2010)",
         "kanit_notu": "Arizona Temyiz Mahkemesi kararını (2008) ve kan örneklerinin iadesini sağlayan 20 Nisan 2010 uzlaşma anlaşmasını belgeler.",
         "url": "https://law.justia.com/cases/arizona/court-of-appeals-division-one/2008/1cacv070454.html",
@@ -4199,7 +4304,7 @@
       "2001'de bekâret muayenesini yeniden öngören düzenlemeyle karşı karşıya kalan sağlık meslek lisesi öğrencileri"
     ],
     "direnis_ve_karsi_bellek": "Türk Tabipleri Birliği'nin muayeneleri toplumsal cinsiyete dayalı şiddet olarak tanımlaması; Türk adli tıp uzmanlarının uygulamayı belgeleyen ortak araştırması; İnsan Hakları İzleme Örgütü'nün 2001'de sağlık meslek liselerinde bekâret muayenesini yeniden öngören düzenlemeye karşı Başbakan'a yazdığı mektup.",
-    "bugunku_izi": "TCK m. 287; DSÖ, BM İnsan Hakları Yüksek Komiserliği ve BM Kadın'ın 2018 ortak bildirgesi (uygulamanın bilimsel dayanağı olmadığı ve en az 20 ülkede belgelendiği; sona erdirilmesi çağrısı). İlgili dosya: Obstetrik Şiddet ve Anne Ölümü Eşitsizliği.",
+    "bugunku_izi": "TCK m. 287; DSÖ, BM İnsan Hakları Yüksek Komiserliği ve BM Kadın'ın 2018 ortak bildirgesi (uygulamanın bilimsel dayanağı olmadığı ve en az 20 ülkede belgelendiği; sona erdirilmesi çağrısı). İlgili dosya: Doğum Odalarında Dinlenmeyen Sesler.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "287. madde kadının kendi rızasını açıkça şart koşmaz; hâkim ya da savcı kararı rızanın yerine geçebilir. CEDAW Komitesi 2010'da rızanın ön koşul olmasını önerdi, 2016'da bekâret testlerine ilişkin kaygısını yineledi. Muayenelerin bugünkü yaygınlığına dair güncel ulusal veri yoktur; JAMA anketi 1998 yılına ve gönüllü katılımcılara dayanır.",
     "kaynaklar": [
@@ -4351,7 +4456,7 @@
         "url_etiketi": "UN OHCHR (HR/P/PT/8)"
       },
       {
-        "tur": "Mevzuat / Tutanak",
+        "tur": "Uluslararası Kurum Kararı (BM Genel Kurulu)",
         "referans": "United Nations General Assembly, Resolution 55/89: Principles on the Effective Investigation and Documentation of Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment (A/RES/55/89, 4 December 2000)",
         "kanit_notu": "İstanbul Protokolü ilkelerini ekinde yayımlayarak devletlere tavsiye eden Birleşmiş Milletler Genel Kurulu karar metnidir.",
         "url": "https://docs.un.org/en/A/RES/55/89",
@@ -4778,29 +4883,28 @@
   {
     "id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014",
     "baslik": "Doğum Odalarında Dinlenmeyen Sesler: Obstetrik Saygısızlık ve Anne Ölümü Eşitsizliği",
-    "donem": "1847–Günümüz (Dönüm: 2014–2019)",
+    "donem": "2014–Günümüz",
     "yil_siralama": 2014,
-    "cografya": "Küresel (Viyana Tarihsel Kökeni, ABD, Latin Amerika ve Küresel Doğum Kliniği Standartları)",
+    "cografya": "Küresel (ABD, Latin Amerika, İrlanda ve DSÖ Doğum Bakımı Standartları)",
     "kapsam": "Küresel",
     "eksenler": [
       "Ataerkillik ve Kadın Bedeni",
       "Irkçılık ve Sömürgecilik",
       "Sınıf Ayrımı ve Yoksulluk"
     ],
-    "ozet": "Doğumun hastaneleştiği 1847 Viyana Genel Hastanesi'nde Ignaz Semmelweis, hekimlerin çalıştığı birinci klinikte lohusa hummasına bağlı anne ölüm oranının (Irvine Loudon 2013 çalışması / 1840–1846 dönemi ortalamasına göre 1.000 doğumda 98,4), ebelerin çalıştığı ikinci kliniğin (1.000 doğumda 36,2) yaklaşık üç katı olduğunu gözlemledi. Mayıs 1847'de kireç klorürle el temizliğini başlattıktan sonra ölüm oranı belirgin biçimde düştü. Bu durum el yoluyla bulaşan enfeksiyonlara dair güçlü bir klinik kanıt oluştursa da Semmelweis tıp otoritesi tarafından dışlandı. Yaklaşık 180 yıl sonra bile kadınların doğum sırasında ve sonrasında acı ve belirti bildirimlerinin küçümsenmesi sürmektedir. DSÖ 2014 bildirgesi doğum bakımındaki saygısızlığı küresel bir insan hakları sorunu ilan etti. 2019 CDC MMWR raporu ise ABD'de siyah ve yerli kadınların gebeliğe bağlı ölüm oranlarının beyaz kadınlardan 3,2 ve 2,3 kat yüksek olduğunu belgeledi (Dr. Shalon Irving'in 2017'deki önlenebilir ölümü bu eşitsizliğin sembolü oldu).",
+    "ozet": "Dünya Sağlık Örgütü Eylül 2014'te yayımladığı bildirgeyle sağlık kuruluşlarındaki doğumlarda fiziksel ve sözlü şiddeti, rızasız müdahaleleri, ayrımcı muameleyi ve mahremiyet ihlallerini kadınların onurlu ve saygılı bakım hakkının ihlali olarak tanımladı. Kadınların doğum sırasında ve sonrasında bildirdiği acı ve belirtilerin küçümsenmesi ölümcül sonuçlar doğurabilir. 2019 tarihli CDC MMWR raporu, ABD'de Siyah ve Amerikan yerlisi kadınların gebeliğe bağlı ölüm oranlarının Beyaz kadınlarınkinden sırasıyla 3,2 ve 2,3 kat yüksek olduğunu belgeledi. CDC epidemiyoloğu Dr. Shalon Irving'in 2017'de doğumdan birkaç hafta sonra hayatını kaybetmesi bu eşitsizliğin simgelerinden biri oldu.",
     "iktidar_faili_ve_mekanizma": "Kurumsal doğum kliniklerinde hiyerarşik hekim-hasta iletişimi, rızasız müdahaleler ve siyah, yerli veya yoksul kadınların doğum sonrası uyarı belirtilerini 'abartı' olarak geçiştiren klinik önyargılar.",
     "silinen_isimler": [
-      "1847 Viyana Genel Hastanesi Birinci Kliniği'nde önlenebilir lohusa hummasıyla ölen yoksul anneler",
       "Dr. Shalon Irving (1980–2017, CDC epidemiyoloğu)",
       "Doğum sırasında tıbbi gereklilik açıklaması ve onamı olmaksızın uygulanan rutin müdahalelere, saygısızlığa veya geç tanıya maruz kalan kadınlar"
     ],
-    "direnis_ve_karsi_bellek": "Semmelweis'in el hijyeni gözlemiyle başlattığı kurumsal mücadele; Latin Amerika'da 'obstetrik şiddet' kavramının yasalara girmesi; Wanda Irving'in kurduğu 'Dr. Shalon's Maternal Action Project' ve DSÖ'nün 2014 'Saygılı Anne Bakımı' bildirgesi.",
+    "direnis_ve_karsi_bellek": "Latin Amerika'da 'obstetrik şiddet' kavramının yasalara girmesi; Wanda Irving'in kurduğu 'Dr. Shalon's Maternal Action Project' ve DSÖ'nün 2014 'Saygılı Anne Bakımı' bildirgesi.",
     "bugunku_izi": "Modern obstetrik ve jinekolojide klinik güvenliği saygılı dinleme, aydınlatılmış onam, doğum sonrası uyarı işaretlerinin ciddiyetle izlenmesi (CDC 'Hear Her' kampanyası) ve ırksal/sınıfsal eşitlikle birleştirme gerekliliği. İrlanda'da doğumda leğen kemiğinin ana eklemlerinden birinin kesildiği simfizyotomi ameliyatı, BM İnsan Hakları Komitesi'nin 2014 tespitine göre 1944–1987 arasında yaklaşık 1.500 kız çocuğu ve kadına özgür ve bilgilendirilmiş onamları olmadan uygulandı; Komite hızlı, bağımsız ve kapsamlı bir soruşturma başlatılmasını istedi.",
     "kanit_seviyesi": "Hakemli Güncel Bilimsel Makale",
-    "belirsizlik_ve_sinir": "Hastane temelli doğum bakımı anne ve bebek ölümlerini tarih boyunca dramatik biçimde azaltmıştır; ancak Semmelweis'in Viyana verileri (1840–1846 dönemi ortalaması) ve 2019 CDC bulguları teknik kapasitenin tek başına yetmediğini, saygılı dinleme ve eşit bakım kalitesinin ayrılmaz olduğunu gösterir. 1847 Viyana gözlemi ile 2014–2019 dönemindeki anne ölümü eşitsizliği arasında doğrudan bir nedensellik bağı değil, klinik kanıtın ve kadınların bildirimlerinin kurumsal otoritece göz ardı edilmesine ilişkin tarihsel bir paralellik kurulmaktadır.",
+    "belirsizlik_ve_sinir": "Hastane temelli doğum bakımı anne ve bebek ölümlerini tarih boyunca büyük ölçüde azaltmıştır; dosya hastanede doğumu değil, bakımın saygı, onam ve eşitlik boyutundaki açıkları ele alır. 2019 CDC verileri teknik kapasitenin tek başına yetmediğini, kadınların bildirimlerinin dinlenmesinin ve eşit bakım kalitesinin ayrılmaz olduğunu gösterir. Hastanede doğumun erken döneminde kadınların bedeni üzerinden işleyen bulaş ve dışlanan bulgu için bkz. Semmelweis dosyası.",
     "kaynaklar": [
       {
-        "tur": "Mevzuat / Tutanak",
+        "tur": "Uluslararası Kurum Belgesi",
         "referans": "World Health Organization (WHO), 'The prevention and elimination of disrespect and abuse during facility-based childbirth' (WHO/RHR/14.23, 2014)",
         "kanit_notu": "Doğumda saygısızlık ve rızasız müdahaleleri insan hakkı ihlali sayan 2014 DSÖ küresel bildirgesini birincil belge olarak sunar.",
         "url": "https://iris.who.int/handle/10665/134588",
@@ -4812,20 +4916,6 @@
         "kanit_notu": "ABD 2007–2016 verilerinde Siyah ve Yerli kadınların anne ölüm oranlarının beyaz kadınlara kıyasla 2–3 kat yüksek olduğunu gösterir.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31487273/",
         "url_etiketi": "PubMed (CDC MMWR)"
-      },
-      {
-        "tur": "Akademik Kitap",
-        "referans": "Ignaz Semmelweis, The Etiology, Concept, and Prophylaxis of Childbed Fever (1861; İng. çev. K. Codell Carter, 1983, ISBN 978-0-299-09364-8)",
-        "kanit_notu": "Viyana'daki iki doğum kliniği arasındaki 1840–1846 dönemi loğusa humması ölüm farkının klasik birincil klinik analizini içerir.",
-        "url": "https://search.worldcat.org/search?q=bn:9780299093648",
-        "url_etiketi": "WorldCat (ISBN)"
-      },
-      {
-        "tur": "Hakemli Makale",
-        "referans": "Irvine Loudon, 'Ignaz Phillip Semmelweis' studies of death in childbirth', Journal of the Royal Society of Medicine, 106(11), 2013, 461–463 (PMC3807776 / PMID: 24158918)",
-        "kanit_notu": "Viyana Genel Hastanesi 1. ve 2. kliniklerinin 1840–1846 dönemindeki anne ölüm oranlarını (1.000 doğumda 98,4'e karşı 36,2) ve Semmelweis'ın 1847 el yıkama müdahalesinin istatistiksel değerlendirmesini sunar.",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776/",
-        "url_etiketi": "PubMed Central (PMC3807776)"
       },
       {
         "tur": "Uluslararası Kurum Belgesi",
@@ -4866,7 +4956,7 @@
       "Genetik veritabanlarında yeterince temsil edilmeyen Avrupa dışı nüfuslar"
     ],
     "direnis_ve_karsi_bellek": "1993 NIH Yasası ve 2022 ABD FDORA (Klinik Araştırma Çeşitlilik Planları) düzenlemesi; akademik derneklerin 2021'de eGFR'den, 2023'te spirometreden ırk katsayısını kaldırması; NIH 'All of Us' gibi kapsayıcı biyobanka girişimleri.",
-    "bugunku_izi": "Kadınların ve farklı genetik nüfusların klinik araştırmalarda güvenli ve eşit biçimde temsil edilmesi gerektiğini gösteren bilimsel temel oluşturur.",
+    "bugunku_izi": "Kadınların ve farklı genetik nüfusların klinik araştırmalarda güvenli ve eşit biçimde temsil edilmesi ve cinsiyete duyarlı dozlama gerektiğini gösteren bilimsel temel oluşturur.",
     "kanit_seviyesi": "Hakemli Güncel Bilimsel Makale",
     "belirsizlik_ve_sinir": "2022 FDORA yasası çeşitlilik eylem planı yükümlülüğünü getirdi; ancak yükümlülük, nihai kılavuzun yayımlanmasından 180 gün sonra başlayan çalışmalar için yürürlüğe girecektir. Haziran 2024 taslak kılavuzu Ocak 2025'te FDA sitesinden kaldırılmış, 11 Şubat 2025'te mahkeme kararıyla geri yüklenmiştir; Aralık 2026 itibarıyla nihai kılavuz yayımlanmış değildir. FDA, yürürlük öncesinde de bazı çalışmalar için gönüllü çeşitlilik planları aldığını Kongre'ye raporlamıştır.",
     "kaynaklar": [
@@ -4899,7 +4989,7 @@
         "url_etiketi": "PubMed (ATS 2023)"
       },
       {
-        "tur": "Mevzuat / Tutanak",
+        "tur": "Kurum Belgesi (Taslak Kılavuz)",
         "referans": "FDA Draft Guidance: Diversity Action Plans to Improve Enrollment of Participants From Underrepresented Populations in Clinical Studies (FDORA 2022, Haziran 2024 Taslak)",
         "kanit_notu": "FDORA 2022 yasal zemini üzerine FDA'nın yayımladığı taslak çeşitlilik eylem planı kılavuzunu (henüz yürürlükte olmadığını belirten statü notuyla) sunar.",
         "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/diversity-action-plans-improve-enrollment-participants-underrepresented-populations-clinical-studies",
@@ -5178,7 +5268,7 @@
         "url_etiketi": "Wellcome Collection"
       },
       {
-        "tur": "Uluslararası Bildirge / Mevzuat",
+        "tur": "Uluslararası Bildirge",
         "referans": "World Trade Organization (WTO), Doha Declaration on the TRIPS Agreement and Public Health (WT/MIN(01)/DEC/2, 2001)",
         "kanit_notu": "TRIPS fikrî mülkiyet kurallarının halk sağlığını koruma ve ilaca erişim esnekliğini dışlayamayacağını teyit eden bakanlar bildirgesi.",
         "url": "https://www.wto.org/english/thewto_e/minist_e/min01_e/mindecl_trips_e.htm",

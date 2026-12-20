@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowUpRight, FileText, Frame, UserCheck, ZoomIn } from "lucide-react";
 import type { GolgeArsivVerisi, Locale } from "@/types/archive";
@@ -21,6 +21,31 @@ export function ShadowArchiveView({
 }) {
   const { openLightbox } = useImageLightbox();
   const [tab, setTab] = useState<ShadowTab>("reclaimed");
+  const [anchorTick, setAnchorTick] = useState(0);
+  const pendingAnchor = useRef<string | null>(null);
+
+  // Deep links from dossiers (/golge-arsiv#<id>) open the right tab and scroll to the card.
+  useEffect(() => {
+    const id = decodeURIComponent(window.location.hash.replace(/^#/, ""));
+    if (!id) return;
+    const inSilence = data.arsivsel_sessizlik.some((f) => f.id === id);
+    const inReclaimed = data.ismi_geri_verilenler.some((p) => p.id === id);
+    if (!inSilence && !inReclaimed) return;
+    pendingAnchor.current = id;
+    setTab(inSilence ? "silence" : "reclaimed");
+    setAnchorTick((n) => n + 1);
+  }, [data]);
+
+  // Scroll only after the target tab panel has been rendered visible.
+  useEffect(() => {
+    const id = pendingAnchor.current;
+    if (!id) return;
+    const timer = window.setTimeout(() => {
+      document.getElementById(id)?.scrollIntoView({ block: "start" });
+      pendingAnchor.current = null;
+    }, 60);
+    return () => window.clearTimeout(timer);
+  }, [tab, anchorTick]);
 
   return (
     <div className="space-y-8">
@@ -82,7 +107,8 @@ export function ShadowArchiveView({
             return (
               <article
                 key={person.id}
-                className="flex flex-col justify-between rounded-md border border-[var(--border)] bg-[var(--surface)] p-6"
+                id={person.id}
+                className="scroll-mt-28 flex flex-col justify-between rounded-md border border-[var(--border)] bg-[var(--surface)] p-6"
               >
                 <div>
                   <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)] pb-3">
@@ -190,7 +216,8 @@ export function ShadowArchiveView({
         {data.arsivsel_sessizlik.map((frame) => (
           <article
             key={frame.id}
-            className="flex flex-col justify-between rounded-md border-2 border-dashed border-[var(--border)] bg-[var(--bg)] p-6"
+            id={frame.id}
+            className="scroll-mt-28 flex flex-col justify-between rounded-md border-2 border-dashed border-[var(--border)] bg-[var(--bg)] p-6"
           >
             <div>
               {/* Empty Portrait Placeholder Box */}

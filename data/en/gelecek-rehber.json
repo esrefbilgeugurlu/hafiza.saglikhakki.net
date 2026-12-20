@@ -5,13 +5,29 @@
       "baslik": "Historical and Economic Exploitation (Non-Consensual or Precarious Participation)",
       "aciklama": "Marginalized groups—enslaved people, prisoners of war, disabled individuals, and low-income workers—bearing the highest risks in non-consensual or early-stage studies without sharing in the resulting benefits.",
       "tarihsel_ornek": "Anarcha, Tuskegee, colonial Africa, Ravensbrück, the executed people behind the Pernkopf atlas illustrations, the servicemen who 'volunteered' for sarin tests at Porton Down, Holmesburg, Guatemala, and contemporary serial Phase I enrollment driven by economic precarity.",
-      "guncel_cozum_ilkesi": "Independent ethics review, non-coercive participation safeguards, and enforceable post-trial access to proven treatments."
+      "guncel_cozum_ilkesi": "Independent ethics review, non-coercive participation safeguards, and enforceable post-trial access to proven treatments.",
+      "bagli_vaka_idler": [
+        "anarcha-betsey-lucy-1845",
+        "tuskegee-frengi-deneyi-1932",
+        "somurge-afrikasi-uyku-hastaligi-ve-lomidine-1906",
+        "ravensbruck-ve-birim-731",
+        "pernkopf-atlasi-ve-viyana-protokolu-1938",
+        "porton-down-ve-montreal-guvenlik-deneyleri-1953",
+        "holmesburg-hapishanesi-deneyleri-1951",
+        "guatemala-frengi-deneyleri-1946",
+        "faz-1-profesyonel-gonulluler-ve-etik-ihraci"
+      ]
     },
     {
       "baslik": "Data and Representational Exclusion (Omission from Standard Research)",
       "aciklama": "The same historically marginalized populations—especially women, older adults, and non-European communities—being underrepresented in the standard clinical trials, textbooks, and datasets that determine dosing, diagnostics, and AI.",
       "tarihsel_ornek": "1977–1993 exclusion of women from early trials (zolpidem), roughly 78% European ancestry in GWAS biobanks (documented in Sirugo, Williams & Tishkoff, Cell 2019), pulse oximeter disparities, unheard postpartum symptoms, and unregistered occupational diseases.",
-      "guncel_cozum_ilkesi": "Statutory diversity action plan frameworks such as FDORA (2022; FDA's June 2024 draft guidance had not been finalized as of December 2026), inclusive medical curricula (Mind the Gap), and device/algorithm bias audits."
+      "guncel_cozum_ilkesi": "Statutory diversity action plan frameworks such as FDORA (2022; FDA's June 2024 draft guidance had not been finalized as of December 2026), inclusive medical curricula (Mind the Gap), and device/algorithm bias audits.",
+      "bagli_vaka_idler": [
+        "ilac-dozlari-genetik-ve-klinik-formuller",
+        "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014",
+        "silikozis-ve-kot-taslama-iscileri-2005"
+      ]
     }
   ],
   "cok_paydasli_gundem": [
@@ -40,27 +56,48 @@
     {
       "sira": 1,
       "soru": "Is this procedure or intervention standard clinical care, or an investigational research study?",
-      "neden_onemli": "Knowing the boundary between routine therapy and experimental research is the bedrock of informed consent."
+      "neden_onemli": "Knowing the boundary between routine therapy and experimental research is the bedrock of informed consent.",
+      "bagli_vaka_idler": [
+        "jewish-chronic-disease-hospital-kanser-deneyi-1963",
+        "tuskegee-frengi-deneyi-1932"
+      ]
     },
     {
       "sira": 2,
       "soru": "What are the known risks, side effects, and my alternative options if I decline?",
-      "neden_onemli": "Genuine consent requires plain-language clarity not only on potential benefits, but equally on uncertainties and alternatives."
+      "neden_onemli": "Genuine consent requires plain-language clarity not only on potential benefits, but equally on uncertainties and alternatives.",
+      "bagli_vaka_idler": [
+        "jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999",
+        "quinlan-cruzan-ve-tedaviyi-reddetme-hakki-1976"
+      ]
     },
     {
       "sira": 3,
       "soru": "Will my personal health data or biological samples (blood, tissue, genetic data) be stored or reused for future purposes?",
-      "neden_onemli": "A direct lesson from Henrietta Lacks's legacy, protecting bodily and data sovereignty in the era of biobanks and digital health."
+      "neden_onemli": "A direct lesson from Henrietta Lacks's legacy, protecting bodily and data sovereignty in the era of biobanks and digital health.",
+      "bagli_vaka_idler": [
+        "henrietta-lacks-hela-1951",
+        "havasupai-kabilesi-genetik-onam-davasi-1990",
+        "izlanda-saglik-veritabani-ve-genetik-mahremiyet-1998"
+      ]
     },
     {
       "sira": 4,
       "soru": "If I decline or withdraw midway, will my access to regular medical care be affected in any way?",
-      "neden_onemli": "The Nuremberg Code (Art. 9) and Türkiye's Patient Rights Regulation (Art. 25 on refusing or stopping treatment; Art. 33 on withdrawing from research) guarantee the right to withdraw at any stage. The Declaration of Helsinki adds that refusal or withdrawal must never adversely affect the patient–physician relationship."
+      "neden_onemli": "The Nuremberg Code (Art. 9) and Türkiye's Patient Rights Regulation (Art. 25 on refusing or stopping treatment; Art. 33 on withdrawing from research) guarantee the right to withdraw at any stage. The Declaration of Helsinki adds that refusal or withdrawal must never adversely affect the patient–physician relationship.",
+      "bagli_vaka_idler": [
+        "willowbrook-ve-beecher-ifsasi-1956",
+        "ravensbruck-ve-birim-731"
+      ]
     },
     {
       "sira": 5,
       "soru": "If this is research, has it been approved by an independent ethics committee, what compensation or coverage applies in case of research-related injury, has any financial interest of the researcher or institution in this study been disclosed, and is the study listed in a public registry?",
-      "neden_onemli": "Independent ethical oversight and participant insurance are non-negotiable safety shields in modern clinical research. In the Gelsinger case, it emerged later that the lead investigator and the university held financial stakes in the sponsoring company; Study 329 and Vioxx showed the cost of negative findings remaining invisible. Public registries such as ClinicalTrials.gov make it possible to track a study's existence and results."
+      "neden_onemli": "Independent ethical oversight and participant insurance are non-negotiable safety shields in modern clinical research. In the Gelsinger case, it emerged later that the lead investigator and the university held financial stakes in the sponsoring company; Study 329 and Vioxx showed the cost of negative findings remaining invisible. Public registries such as ClinicalTrials.gov make it possible to track a study's existence and results.",
+      "bagli_vaka_idler": [
+        "jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999",
+        "calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001"
+      ]
     }
   ]
 }

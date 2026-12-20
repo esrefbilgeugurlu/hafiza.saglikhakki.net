@@ -14,7 +14,8 @@
     ],
     "referans": "Code of Hammurabi, Musée du Louvre, Department of Near Eastern Antiquities, Sb 8 (basalt stele, c. 1750 BCE), §§ 215–223",
     "url": "https://collections.louvre.fr/en/ark:/53355/cl010174436",
-    "url_etiketi": "Louvre Collection Record (Sb 8)"
+    "url_etiketi": "Louvre Collection Record (Sb 8)",
+    "birincil_belge_id": "hammurabi-218-220"
   },
   {
     "id": "hipokrat-yemini-mo4yy",
@@ -65,7 +66,8 @@
     ],
     "referans": "Anatomy Act 1832 (2 & 3 Will. 4 c. 75), UK Parliament",
     "url": "https://www.legislation.gov.uk/ukpga/Will4/2-3/75/contents",
-    "url_etiketi": "UK Legislation"
+    "url_etiketi": "UK Legislation",
+    "birincil_belge_id": "uk-anatomy-act-1832"
   },
   {
     "id": "ama-tip-etigi-kodu-1847",
@@ -118,7 +120,8 @@
     ],
     "referans": "Prussian Ministry for Religious, Educational, and Medical Affairs Directive (29 December 1900; Centralblatt für die gesamte Unterrichts-Verwaltung in Preußen, 1901, pp. 188–189)",
     "url": "https://scripta.bbf.dipf.de/viewer/image/985843438_0043/189/",
-    "url_etiketi": "BBF / DIPF (Centralblatt 1901)"
+    "url_etiketi": "BBF / DIPF (Centralblatt 1901)",
+    "birincil_belge_id": "prusya-yonergesi-1900"
   },
   {
     "id": "reich-insan-deneyleri-yonergesi-1931",
@@ -136,7 +139,8 @@
     ],
     "referans": "Reichsminister des Innern, Richtlinien für neuartige Heilbehandlung und für die Vornahme wissenschaftlicher Versuche am Menschen (Feb 28, 1931; Reichsgesundheitsblatt 1931, No. 10, pp. 174–175; DMW, Vol. 57, No. 12, Mar 20, 1931, p. 509); F. H. Moll & M. Krischel, Die Urologie, 62(3), 2023, 261–270 (PMC9998572); V. Roelcke, World Medical Journal, 63(3), 2017, 27–30",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9998572/",
-    "url_etiketi": "PMC Open Access (PMC9998572)"
+    "url_etiketi": "PMC Open Access (PMC9998572)",
+    "birincil_belge_id": "reich-richtlinien-1931"
   },
   {
     "id": "abd-fdc-ilac-guvenligi-yasasi-1938",
@@ -172,7 +176,8 @@
     ],
     "referans": "Trials of War Criminals before the Nuernberg Military Tribunals under Control Council Law No. 10, Vol. 2 (1949), pp. 181–182",
     "url": "https://nuremberg.law.harvard.edu/",
-    "url_etiketi": "Harvard Nuremberg"
+    "url_etiketi": "Harvard Nuremberg",
+    "birincil_belge_id": "nuremberg-code-1947"
   },
   {
     "id": "turkiye-224-sosyallestirme-kanunu-1961",
@@ -190,7 +195,8 @@
     ],
     "referans": "Law No. 224 (Sağlık Hizmetlerinin Sosyalleştirilmesi Hakkında Kanun, Jan 5, 1961; Official Gazette Jan 12, 1961, No. 10705)",
     "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=224&MevzuatTur=1&MevzuatTertip=4",
-    "url_etiketi": "Official Statute"
+    "url_etiketi": "Official Statute",
+    "birincil_belge_id": "kanun-224-sosyallestirme-1961"
   },
   {
     "id": "kefauver-harris-1962",
@@ -335,7 +341,8 @@
     ],
     "referans": "The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research (April 18, 1979, 44 FR 23192)",
     "url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html",
-    "url_etiketi": "HHS / Belmont"
+    "url_etiketi": "HHS / Belmont",
+    "birincil_belge_id": "belmont-raporu-1979"
   },
   {
     "id": "abd-yetim-ilac-yasasi-1983",
@@ -468,7 +475,7 @@
     "kurum_veya_kaynak": "Council of Europe (ETS No. 164) · Türkiye: Law No. 5013",
     "kategori": "International Convention / Legislation",
     "tetikleyen_tarihsel_baglam": "Rapid developments in biology and medicine creating new risks to human dignity and rights; the Council of Europe Parliamentary Assembly's 1991 recommendation that a bioethics convention be drafted.",
-    "temel_kazanim": "Opened for signature in Oviedo on April 4, 1997 and in force since December 1, 1999, the Convention is the only legally binding international instrument in the biomedical field: it establishes informed consent (Art. 5), prohibits interventions aimed at heritable modification of the genome (Art. 13) and provides that the human body and its parts shall not give rise to financial gain (Art. 21). Türkiye signed on April 4, 1997; the Grand National Assembly approved ratification by Law No. 5013 of December 3, 2003 (Official Gazette, December 9, 2003), and the Convention entered into force for Türkiye on November 1, 2004.",
+    "temel_kazanim": "Opened for signature in Oviedo on April 4, 1997 and in force since December 1, 1999, the Convention is, in the Council of Europe's description, the only legally binding international instrument protecting human rights in the biomedical field: it establishes informed consent (Art. 5), prohibits interventions aimed at heritable modification of the genome (Art. 13) and provides that the human body and its parts shall not give rise to financial gain (Art. 21). Türkiye signed on April 4, 1997; the Grand National Assembly approved ratification by Law No. 5013 of December 3, 2003 (Official Gazette, December 9, 2003), and the Convention entered into force for Türkiye on November 1, 2004.",
     "sinirlilik_ve_guncel_gerilim": "Some Council of Europe members, such as the United Kingdom, have not signed the Convention; the extent to which it is applied in national courts and clinical practice varies from country to country.",
     "bagli_vaka_idler": [
       "hwang-ve-he-embriyo-arastirmasi-2004",
@@ -633,7 +640,8 @@
     ],
     "referans": "Turkish Ministry of Health Circular No. 2009/24 (27 March 2009)",
     "url": "https://dosyasb.saglik.gov.tr/Eklenti/48333/0/kot-kum-genelgesipdf.pdf",
-    "url_etiketi": "Ministry of Health Circular (PDF)"
+    "url_etiketi": "Ministry of Health Circular (PDF)",
+    "birincil_belge_id": "kot-kumlama-genelgesi-2009"
   },
   {
     "id": "guatemala-resmi-ozur-ve-pcsbi-2010",
@@ -667,7 +675,8 @@
     ],
     "referans": "Law No. 6111 (Official Gazette 25 February 2011, No. 27857 1st Repeated; Law No. 2022 Provisional Art. 2)",
     "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6111&MevzuatTur=1&MevzuatTertip=5",
-    "url_etiketi": "Official Statute (Law 6111)"
+    "url_etiketi": "Official Statute (Law 6111)",
+    "birincil_belge_id": "kot-kumlama-genelgesi-2009"
   },
   {
     "id": "hela-genom-anlasmasi-2013",
@@ -721,7 +730,8 @@
     ],
     "referans": "WHO, 'The prevention and elimination of disrespect and abuse during facility-based childbirth' (WHO/RHR/14.23, 2014)",
     "url": "https://iris.who.int/handle/10665/134588",
-    "url_etiketi": "WHO IRIS"
+    "url_etiketi": "WHO IRIS",
+    "birincil_belge_id": "who-saygili-dogum-2014"
   },
   {
     "id": "malta-interseks-yasasi-2015",

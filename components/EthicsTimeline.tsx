@@ -10,6 +10,7 @@ import {
   getMilestoneMedia,
   resolveCitationLink,
   type UiStrings,
+  primaryDocAnchor,
 } from "@/lib/archive-data";
 import { getMediaFraming } from "@/lib/media-framing";
 import { useImageLightbox } from "./ImageLightboxContext";
@@ -80,7 +81,7 @@ export function EthicsTimeline({
         {visible.map((item) => {
           const media = getMilestoneMedia(item.id);
           return (
-            <li key={item.id} className="relative">
+            <li key={item.id} id={item.id} className="relative scroll-mt-28">
               <span
                 aria-hidden="true"
                 className="absolute -left-[29px] top-6 h-4 w-4 rounded-full border-2 border-[var(--green)] bg-[var(--bg)] sm:-left-[41px]"
@@ -205,6 +206,15 @@ export function EthicsTimeline({
                         <ArrowUpRight className="h-3 w-3 shrink-0" aria-hidden="true" />
                       </Link>
                     ))}
+                    {item.birincil_belge_id && (
+                      <Link
+                        href={`/${locale}/metodoloji#${primaryDocAnchor(item.birincil_belge_id)}`}
+                        className="inline-flex items-center gap-1 rounded border border-[var(--green)]/45 bg-[var(--green)]/5 px-2.5 py-1 text-left text-xs font-medium text-[var(--green)] transition-colors hover:bg-[var(--green)]/15"
+                      >
+                        <span>{locale === "tr" ? "Birincil belgeyi incele" : "View the primary document"}</span>
+                        <ArrowUpRight className="h-3 w-3 shrink-0" aria-hidden="true" />
+                      </Link>
+                    )}
                   </div>
 
                   <div className="flex flex-wrap items-center gap-2 font-mono-code text-[11px] text-[var(--ink-muted)]">

@@ -269,6 +269,46 @@
       "resmi_tarihin_golgesi": "Wuhan Merkez Hastanesi'nde göz hekimi olan Li, 30 Aralık 2019'da meslektaşlarıyla SARS benzeri vakalar konusunda uyarı paylaştı; birkaç gün sonra polis tarafından çağrıldı ve 'internette asılsız bilgi yaymak' gerekçesiyle düzenlenen kınama belgesini imzaladı.",
       "geri_kazanilan_hafiza": "İşine dönen Li bir hastadan hastalığı kaptı ve 7 Şubat 2020'de 33 yaşında öldü. Ulusal Denetim Komisyonu'nun 19 Mart 2020 raporu kınamanın uygunsuz olduğunu belirterek geri alınmasını istedi; Wuhan polisi kınamayı geri aldı ve aileden özür diledi. Uluslararası tıp dergileri Li'yi erken bildirimin ve cephe sağlık çalışanlarının yüzü olarak andı.",
       "bagli_vaka_id": "li-wenliang-salgin-ve-bildirim-yukumlulugu-2020"
+    },
+    {
+      "id": "ignaz-semmelweis",
+      "isim": "Ignaz Semmelweis",
+      "rol_etiketi": "Dışlanan Bulgu / Doğum Hekimi",
+      "donem": "1818–1865",
+      "cografya": "Viyana ve Pest",
+      "resmi_tarihin_golgesi": "Viyana Genel Hastanesi Birinci Kliniği'nde 1847'de el temizliğini zorunlu kıldıktan sonra anne ölümleri belirgin biçimde düştü; ama sözleşmesi yenilenmedi, 1850'de Viyana'dan ayrıldı ve öğretisi önde gelen doğum hekimlerinin çoğunca reddedildi.",
+      "geri_kazanilan_hafiza": "1865'te bir akıl hastanesine yatırıldı ve iki hafta sonra 47 yaşında öldü; kaynaklar ölümünü görevlilerce dövülmesinin ardından gelişen yaralanma ve enfeksiyona bağlar. Bulguları bugün el hijyeninin tarihsel temeli sayılır; Budapeşte'deki tıp üniversitesi adını taşır.",
+      "bagli_vaka_id": "semmelweis-ve-viyana-birinci-klinigi-1847"
+    },
+    {
+      "id": "hajime-hosokawa",
+      "isim": "Dr. Hajime Hosokawa",
+      "rol_etiketi": "Susturulan Bulgu / Fabrika Hastanesi Hekimi",
+      "donem": "1901–1970",
+      "cografya": "Minamata, Japonya",
+      "resmi_tarihin_golgesi": "Chisso fabrika hastanesinin müdürü olarak 1 Mayıs 1956'da bilinmeyen bir sinir sistemi salgınını bildirdi. 1959'da fabrika atık suyu karıştırılmış yemle beslediği kedide aynı belirtiler görülünce şirket deneyleri durdurdu ve sonuçlar yayımlanmadı.",
+      "geri_kazanilan_hafiza": "1970'te akciğer kanseri nedeniyle hastanede yatarken Minamata davası için verdiği ifadede kedi deneyinin sonuçlarının gizlendiğini anlattı; aynı yıl öldü.",
+      "bagli_vaka_id": "minamata-ve-kursun-susturulan-bulgu-1956"
+    },
+    {
+      "id": "herbert-needleman",
+      "isim": "Dr. Herbert L. Needleman",
+      "rol_etiketi": "Susturulmak İstenen Bulgu / Çocuk Hekimi",
+      "donem": "1927–2017",
+      "cografya": "Boston ve Pittsburgh, ABD",
+      "resmi_tarihin_golgesi": "1979'da düşük düzey kurşunun çocuklarda zekâ ve okul başarısını etkilediğini gösterdi; 1991'de kurşun endüstrisiyle bağlantılı araştırmacıların bilimsel suistimal suçlamasıyla hakkında soruşturma açıldı.",
+      "geri_kazanilan_hafiza": "1993'te aklandı. Bulguları sonraki yıllarda bağımsız araştırmalarla defalarca doğrulandı ve kurşunun benzinden çıkarılmasına katkı yaptı.",
+      "bagli_vaka_id": "minamata-ve-kursun-susturulan-bulgu-1956"
+    },
+    {
+      "id": "maurice-pappworth",
+      "isim": "Dr. Maurice H. Pappworth",
+      "rol_etiketi": "Dışlanan Uyarı / Hekim ve Eğitmen",
+      "donem": "1910–1994",
+      "cografya": "Liverpool ve Londra, Birleşik Krallık",
+      "resmi_tarihin_golgesi": "1962'de Twentieth Century dergisinde, 1967'de Human Guinea Pigs kitabında Britanya ve ABD hastanelerinde hastalar üzerinde onam alınmadan yapılan deneyleri kaynaklarıyla belgeledi; meslektaşlarından yoğun eleştiri gördü ve meslek çevrelerince dışlandı.",
+      "geri_kazanilan_hafiza": "Çalışması Kraliyet Hekimler Koleji'nin reformlarını ve Britanya'da araştırma etik kurullarının kurulmasını hızlandırdı. Koleje üyelik (FRCP) ancak 1993'te, ölümünden bir yıl önce verildi.",
+      "bagli_vaka_id": "willowbrook-ve-beecher-ifsasi-1956"
     }
   ],
   "arsivsel_sessizlik": [
@@ -514,6 +554,24 @@
       "adini_neden_bilmiyoruz": "Doğumda leğen kemiğinin ana eklemlerinden birinin kesildiği simfizyotomi ameliyatı, BM İnsan Hakları Komitesi'nin 2014 tespitine göre İrlanda'da 1944–1987 arasında yaklaşık 1.500 kız çocuğu ve kadına özgür ve bilgilendirilmiş onamları olmadan uygulandı; Komite hızlı, bağımsız ve kapsamlı bir soruşturma başlatılmasını istedi. Tıbbi kayıtlar mahremiyet kapsamında olduğu ve kamuya açık kaynaklar yalnızca toplam sayıyı verdiği için bu kayıt kişisel ad vermez.",
       "kayit_turu": "BM İnsan Hakları Komitesi Sonuç Gözlemleri (2014)",
       "bagli_vaka_id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014"
+    },
+    {
+      "id": "sessizlik-viyana-birinci-klinik",
+      "cerceve_etiketi": "[ AYLIK ÖLÜM TABLOSU — 'LOHUSA HUMMASI' ]",
+      "donem_ve_yer": "Viyana Genel Hastanesi Birinci Doğum Kliniği, 1840–1847",
+      "baslik": "Birinci Klinik'te Lohusa Hummasından Ölen Anneler",
+      "adini_neden_bilmiyoruz": "Kadınlar iki kliniğe gün aşırı ve klinik seçim yapılmadan dağıtıldı; hekim ve tıp öğrencilerinin eğitim gördüğü Birinci Klinik'te 1840–1846 arasında anne ölümü 1.000 doğumda 98,4, ebelerin eğitildiği İkinci Klinik'te 36,2 oldu (Loudon, 2013). Semmelweis'in 1861'de yayımladığı tablolar ölümleri aylara ve kliniklere göre sayar; ölen kadınların adları bu tablolarda yer almaz.",
+      "kayit_turu": "Semmelweis'in Yayımladığı Klinik Tabloları (1861) ve Hakemli Tarih Literatürü",
+      "bagli_vaka_id": "semmelweis-ve-viyana-birinci-klinigi-1847"
+    },
+    {
+      "id": "sessizlik-minamata-taninmayanlar",
+      "cerceve_etiketi": "[ BAŞVURU — TANI ÖLÇÜTÜ KARŞILANMADI ]",
+      "donem_ve_yer": "Minamata ve Yatsushiro Denizi kıyıları, 1956 sonrası",
+      "baslik": "'Minamata Hastası' Olarak Tanınmayanlar",
+      "adini_neden_bilmiyoruz": "Metil cıvadan etkilenen balıkçı aileleri arasında, resmî tanı ölçütleri nedeniyle 'Minamata hastası' olarak tanınmayan ve tazminatın dışında kalan binlerce kişi vardır. Hastalığın kayıtlı tarihi resmî tanınmayla sınırlı kaldığı için bu insanların deneyimi istatistiklere ve dosyalara bütünüyle yansımadı.",
+      "kayit_turu": "Avrupa Çevre Ajansı 'Late Lessons from Early Warnings' Raporu (2013) ve Hakemli Literatür",
+      "bagli_vaka_id": "minamata-ve-kursun-susturulan-bulgu-1956"
     }
   ]
 }

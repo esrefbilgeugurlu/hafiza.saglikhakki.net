@@ -30,6 +30,8 @@ import {
   type AggregatedCitation,
   type MethodologyPrinciple,
   type UiStrings,
+  glossaryAnchor,
+  primaryDocAnchor,
 } from "@/lib/archive-data";
 import { PrimaryDocFacsimileButton } from "./PrimaryDocFacsimileButton";
 
@@ -43,6 +45,7 @@ export function MethodologyView({
   citations,
   locale,
   ui,
+  docMilestones = {},
 }: {
   principles: MethodologyPrinciple[];
   glossary: GlossaryTerm[];
@@ -53,6 +56,8 @@ export function MethodologyView({
   citations: AggregatedCitation[];
   locale: Locale;
   ui: UiStrings;
+  /** Ethics timeline entries that correspond to each primary document (doc id -> milestones). */
+  docMilestones?: Record<string, { id: string; belge_adi: string }[]>;
 }) {
   const [query, setQuery] = useState("");
   const [typeFilter, setTypeFilter] = useState("ALL");
@@ -209,12 +214,16 @@ export function MethodologyView({
                   "E-b · Hassasiyet sınıfı: Her dosya Düşük, Orta ya da Yüksek hassasiyet etiketi alır. Yüksek sınıftaki dosyalar yayından önce Danışma Kurulu onayından geçer ve kişi fotoğrafı yerine editoryal plaka kullanır.",
                   "E-c · Gözden geçirme: Kurala uyum her sürümde kontrol edilir. Uymayan dosya daraltılır ya da arşivden çıkarılır; çıkarma gerekçesiyle sürüm notuna yazılır.",
                   "E-d · Biçim seçimi: Ölçütlere uyan ama mevcut bir dosyadan ayrı bir mekanizma taşımayan olay, o dosyada karşılaştırma paragrafı olarak yer alır; anlamı bir kişinin adında toplanan hikâye Gölge Arşiv'e girer. Konu dışı kalan ya da arşivin odağını dağıtacak olaylar alınmaz.",
+                  "E-e · Dil ve denge: Metinler slogan dili, mutlak ifadeler ('her zaman', 'ilk ve tek', 'kesin olarak kanıtlar') ve bir paydaşı topyekûn suçlayan genellemeler yerine kurum, mekanizma ve kaynak diliyle yazılır; bağlayıcı hukuk ile gönüllü bildirge ve kılavuzlar ayrı adlandırılır. Mağdurların adları, sayılar ve zarar yumuşatılmaz.",
+                  "E-f · Suç iddiaları: Arşiv suç yargılaması yapmaz. Tıbbi boyutu, resmî bulgularca doğrulanmamış suç iddialarından ayrılamayan olaylar dosya olarak alınmaz; çekişmeli konularda resmî bulgular ve tarafların görüşleri kime ait olduğu belirtilerek verilir.",
                 ]
               : [
                   "R-a · Single subject: Each dossier covers one event or one mechanism. Several events share a dossier only when their common medical actor and common mechanism are stated explicitly in the summary (comparative pairs, e.g. Lübeck BCG and Elixir Sulfanilamide).",
                   "R-b · Sensitivity tier: Every dossier is tagged Low, Medium or High sensitivity. High-tier dossiers pass Advisory Board review before publication and use an editorial plate instead of photographs of people.",
                   "R-c · Review: Compliance is checked at every release. A non-compliant dossier is narrowed or withdrawn, and a withdrawal is recorded with its rationale in the release notes.",
                   "R-d · Format: An event that meets the criteria but carries no mechanism distinct from an existing dossier appears in that dossier as a comparative paragraph; a story whose meaning gathers around one person's name enters the Shadow Archive. Events that are off-topic or would dilute the archive's focus are not included.",
+                  "R-e · Language and balance: Texts use institutional, mechanism- and source-based language instead of slogans, absolute claims ('always', 'first and only', 'conclusively proves') or blanket blame of a single stakeholder; binding law is named separately from voluntary declarations and guidance. Victims' names, figures and harm are not softened.",
+                  "R-f · Criminal allegations: The archive does not adjudicate crimes. Events whose medical dimension cannot be separated from criminal allegations not confirmed by official findings are not taken in as dossiers; on contested matters, official findings and each party's views are given with attribution.",
                 ]
             ).map((rule) => (
               <li key={rule}>{rule}</li>
@@ -419,7 +428,8 @@ export function MethodologyView({
             {primaryDocs.map((doc) => (
               <article
                 key={doc.id}
-                className="flex flex-col justify-between rounded-md border border-[var(--border)] bg-[var(--surface)] p-5 space-y-3"
+                id={primaryDocAnchor(doc.id)}
+                className="scroll-mt-28 flex flex-col justify-between rounded-md border border-[var(--border)] bg-[var(--surface)] p-5 space-y-3"
               >
                 <div className="space-y-2">
                   <div className="flex flex-wrap items-center justify-between gap-2 font-mono-code text-[11px]">
@@ -464,6 +474,17 @@ export function MethodologyView({
                     <ExternalLink className="h-3 w-3" aria-hidden="true" />
                   </a>
 
+                  {(docMilestones[doc.id] ?? []).map((m) => (
+                    <Link
+                      key={m.id}
+                      href={`/${locale}/direnis#${m.id}`}
+                      aria-label={`${m.belge_adi} — ${locale === "tr" ? "Direniş & Etik çizelgesinde gör" : "See it on the Resistance & Ethics timeline"}`}
+                      className="inline-flex items-center gap-1 rounded border border-[var(--green)]/45 bg-[var(--green)]/5 px-2.5 py-1 text-xs font-medium text-[var(--green)] transition-colors hover:bg-[var(--green)]/15"
+                    >
+                      <span>{locale === "tr" ? "Etik çizelgede gör" : "On the ethics timeline"}</span>
+                      <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+                    </Link>
+                  ))}
                   <Link
                     href={`/${locale}/atlas/${doc.bagli_vaka_id}`}
                     aria-label={`${doc.baslik} — ${ui.labels.inspect_archive}`}
@@ -495,7 +516,8 @@ export function MethodologyView({
             {glossary.map((item) => (
               <article
                 key={item.terim}
-                className="flex flex-col justify-between rounded-md border border-[var(--border)] bg-[var(--surface)] p-5"
+                id={glossaryAnchor(item.terim)}
+                className="scroll-mt-28 flex flex-col justify-between rounded-md border border-[var(--border)] bg-[var(--surface)] p-5"
               >
                 <div>
                   <span className="font-mono-code text-[11px] uppercase tracking-wider text-[var(--ink-muted)]">

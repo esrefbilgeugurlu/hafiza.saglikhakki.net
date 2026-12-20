@@ -8,16 +8,49 @@ import type { UiStrings } from "@/lib/archive-data";
 import { useImageLightbox } from "./ImageLightboxContext";
 import { responsiveImage } from "@/lib/responsive-image";
 
+function RelatedCaseChips({
+  ids,
+  caseTitles,
+  locale,
+  className = "",
+}: {
+  ids?: string[];
+  caseTitles: Record<string, string>;
+  locale: Locale;
+  className?: string;
+}) {
+  if (!ids || ids.length === 0) return null;
+  return (
+    <div className={`flex flex-wrap items-center gap-1.5 ${className}`}>
+      <span className="font-mono-code text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">
+        {locale === "tr" ? "İlgili dosyalar:" : "Related dossiers:"}
+      </span>
+      {ids.map((id) => (
+        <Link
+          key={id}
+          href={`/${locale}/atlas/${id}`}
+          className="inline-flex items-center gap-1 rounded border border-[var(--navy)]/30 bg-[var(--bg)] px-2 py-0.5 text-[11px] font-medium text-[var(--navy)] transition-colors hover:bg-[var(--navy-solid)] hover:text-[#F5F2EB]"
+        >
+          <span>{caseTitles[id] ?? id}</span>
+          <ArrowRight className="h-3 w-3 shrink-0" aria-hidden="true" />
+        </Link>
+      ))}
+    </div>
+  );
+}
+
 export function FutureGuideView({
   data,
   locale,
   ui,
   slideCount = 20,
+  caseTitles = {},
 }: {
   data: GelecekRehberVerisi;
   locale: Locale;
   ui: UiStrings;
   slideCount?: number;
+  caseTitles?: Record<string, string>;
 }) {
   const { openLightbox } = useImageLightbox();
   return (
@@ -125,6 +158,7 @@ export function FutureGuideView({
                   </span>
                   <span>{item.tarihsel_ornek}</span>
                 </div>
+                <RelatedCaseChips ids={item.bagli_vaka_idler} caseTitles={caseTitles} locale={locale} className="mt-3" />
               </div>
 
               <div className="mt-4 rounded border border-[var(--green)]/35 bg-[var(--green)]/5 p-3.5 text-xs leading-relaxed">
@@ -230,6 +264,7 @@ export function FutureGuideView({
                     />
                     <span>{q.neden_onemli}</span>
                   </p>
+                  <RelatedCaseChips ids={q.bagli_vaka_idler} caseTitles={caseTitles} locale={locale} className="no-print mt-2" />
                 </div>
               </div>
             </li>

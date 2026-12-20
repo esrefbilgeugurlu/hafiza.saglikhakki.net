@@ -5,6 +5,7 @@ import { buildLocaleMetadata } from "@/config/seo-next-metadata";
 import {
   getGelecekRehber,
   getSunum,
+  getVakalar,
   getUiStrings,
   isValidLocale,
 } from "@/lib/archive-data";
@@ -37,6 +38,7 @@ export default async function GelecekPage({
   const data = getGelecekRehber(locale);
   const ui = getUiStrings(locale);
   const sunum = getSunum(locale);
+  const caseTitles = Object.fromEntries(getVakalar(locale).map((v) => [v.id, v.baslik]));
 
   return (
     <div className="space-y-8">
@@ -61,6 +63,7 @@ export default async function GelecekPage({
         locale={locale}
         ui={ui}
         slideCount={sunum.slaytlar.length}
+        caseTitles={caseTitles}
       />
     </div>
   );

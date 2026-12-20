@@ -104,6 +104,19 @@
     "url": "https://hafiza.saglikhakki.net/en/atlas/anarcha-betsey-lucy-1845"
   },
   {
+    "id": "semmelweis-ve-viyana-birinci-klinigi-1847",
+    "yil_siralama": 1847,
+    "donem": "1840–1865",
+    "baslik": "The Mothers of Vienna's First Clinic and Semmelweis: Childbed Fever and a Finding Pushed Aside",
+    "cografya": "Vienna General Hospital (Allgemeines Krankenhaus), Austrian Empire",
+    "kapsam": "Global",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "sensitivity": "low",
+    "kaynak_sayisi": 5,
+    "ozet": "Women were admitted to the two maternity clinics of the Vienna General Hospital on alternate days, with no clinical selection. From 1840 to 1846, maternal mortality was 98.4 per 1,000 births in the First Clinic, where doctors and medical students trained, and 36.2 in the Second Clinic, where midwives trained; almost all deaths were from puerperal fever. Students began each day with autopsies of women who had died of puerperal fever and, without washing their hands, went to the wards to perform vaginal examinations on all the women as part of their training. In 1847 the assistant Ignaz Semmelweis made handwashing with chlorinated lime compulsory; in 1848 the First Clinic's mortality fell to 12.7 per 1,000 births. His contract was not renewed and he left Vienna in 1850; most leading obstetricians rejected his doctrine.",
+    "url": "https://hafiza.saglikhakki.net/en/atlas/semmelweis-ve-viyana-birinci-klinigi-1847"
+  },
+  {
     "id": "itaatsizligin-tibbilesmesi-1851",
     "yil_siralama": 1851,
     "donem": "19th Century – Mid-20th Century",
@@ -178,7 +191,7 @@
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "low",
     "kaynak_sayisi": 6,
-    "ozet": "In 1900 the US Army Yellow Fever Commission (Walter Reed, James Carroll, Aristides Agramonte and Jesse W. Lazear) tested, on human volunteers in US-occupied Cuba, the hypothesis that yellow fever is transmitted by mosquitoes. The Commission drafted contracts remembered as the first written consent documents used systematically in research. The Spanish-language agreement with Antonio Benigno, dated November 26, 1900, set a minimum age, disclosed the risk of contracting the disease and fixed the payment to the volunteer. Commission member Jesse Lazear died of yellow fever in September 1900. The experiments proved the route of transmission, but exposing people to a deadly disease for payment, and the voluntariness of immigrants under military occupation, remain ethically contested. In 1901, nurse Clara Maass died in the immunization experiments that continued in Havana.",
+    "ozet": "In 1900 the US Army Yellow Fever Commission (Walter Reed, James Carroll, Aristides Agramonte and Jesse W. Lazear) tested, on human volunteers in US-occupied Cuba, the hypothesis that yellow fever is transmitted by mosquitoes. The Commission drafted contracts remembered as the first written consent documents used systematically in research. The Spanish-language agreement with Antonio Benigno, dated November 26, 1900, set a minimum age, disclosed the risk of contracting the disease and fixed the payment to the volunteer. Commission member Jesse Lazear died of yellow fever in September 1900. The experiments confirmed the route of transmission, but exposing people to a deadly disease for payment, and the voluntariness of immigrants under military occupation, remain ethically contested. In 1901, nurse Clara Maass died in the immunization experiments that continued in Havana.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/walter-reed-sari-humma-onam-sozlesmeleri-1900"
   },
   {
@@ -294,7 +307,7 @@
     "kapsam": "Global",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "sensitivity": "medium",
-    "kaynak_sayisi": 5,
+    "kaynak_sayisi": 7,
     "ozet": "Twentieth-century eugenics was not confined to totalitarian regimes; it commanded mainstream medical and legal backing in democratic states. Following the U.S. Supreme Court's 1927 Buck v. Bell ruling, more than 60,000 Americans—disproportionately poor women, disabled people, and minorities—were forcibly sterilized. In Sweden, legislation in force from 1934 to 1975 resulted in tens of thousands of sterilizations, many carried out under institutional or welfare coercion. Nazi Germany carried eugenic logic to systematic murder: under the physician-run Aktion T4 program (1939–1941), approximately 70,000 disabled adults and children were murdered.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/kuresel-ojeni-ve-aktion-t4-1927"
   },
@@ -346,7 +359,7 @@
     "kapsam": "Türkiye / Republic",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "low",
-    "kaynak_sayisi": 4,
+    "kaynak_sayisi": 5,
     "ozet": "Türkiye's 1933 University Reform (Law No. 2252, enacted May 31, 1933) reshaped institutional power over medical knowledge and education through central state planning—dismissing a large share of incumbent Istanbul Darülfünunu faculty while recruiting émigré scientists fleeing Nazi Germany. Many were displaced by the 1933 Law for the Restoration of the Professional Civil Service. These émigrés—including Philipp Schwartz, Erich Frank, Julius Hirsch, Rudolf Nissen, Hugo Braun, and Siegfried Oberndorfer—played decisive roles in rebuilding clinical chairs, pathology, microbiology, and public-health institutes across Istanbul and Ankara's Hygiene Institute. Simultaneously, the dismissal of a substantial share of incumbent Darülfünun faculty and strong central state planning shaped long-running debates on academic autonomy and institutional governance.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/universite-reformu-tip-bilimi-1933"
   },
@@ -515,7 +528,7 @@
     "kapsam": "Global",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "low",
-    "kaynak_sayisi": 6,
+    "kaynak_sayisi": 8,
     "ozet": "At New York's Willowbrook State School for children with intellectual disabilities, researchers intentionally infected children with hepatitis virus to study vaccine development, pressuring desperate parents by linking admission to research consent. In 1966, Harvard anesthesiologist Dr. Henry K. Beecher published a watershed exposé in the New England Journal of Medicine documenting 22 unethical clinical studies—including Willowbrook—sparking modern bioethics reform from inside the medical profession.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/willowbrook-ve-beecher-ifsasi-1956"
   },
@@ -886,14 +899,14 @@
   {
     "id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014",
     "yil_siralama": 2014,
-    "donem": "1847–Present (Turning Point: 2014–2019)",
+    "donem": "2014–Present",
     "baslik": "Unheard in the Delivery Room: Obstetric Disrespect and Maternal Mortality Disparities",
-    "cografya": "Global (Historical Vienna Roots, United States, Latin America & WHO Standards)",
+    "cografya": "Global (United States, Latin America, Ireland & WHO Maternity Care Standards)",
     "kapsam": "Global",
     "kanit_seviyesi": "Peer-Reviewed Contemporary Study",
     "sensitivity": "low",
-    "kaynak_sayisi": 5,
-    "ozet": "At Vienna General Hospital in 1847, Ignaz Semmelweis observed that maternal mortality from puerperal fever in the physicians' First Clinic (98.4 per 1,000 births across the 1840–1846 period documented in Irvine Loudon's 2013 study) was nearly triple that of the midwives' Second Clinic (36.2 per 1,000 births). After he introduced chlorinated-lime handwashing in May 1847, deaths fell sharply. This provided strong clinical evidence of hand-borne transmission even though he faced institutional ostracism. Nearly 180 years later, dismissing women's symptom reports remains fatal. The WHO's 2014 statement recognized disrespect in childbirth as a human-rights issue. A 2019 CDC MMWR report documented that Black and Indigenous mothers in the U.S. died from pregnancy-related causes at 3.2 and 2.3 times the rate of white women (symbolized by CDC epidemiologist Dr. Shalon Irving's 2017 death).",
+    "kaynak_sayisi": 3,
+    "ozet": "In a statement issued in September 2014, the World Health Organization defined physical and verbal abuse, non-consented procedures, discriminatory treatment and violations of privacy during facility-based childbirth as violations of women's right to dignified, respectful care. Dismissing the pain and symptoms women report during and after childbirth can be fatal. A 2019 CDC MMWR report documented pregnancy-related death rates 3.2 and 2.3 times higher, respectively, for Black and American Indian/Alaska Native women than for White women in the U.S. The death of CDC epidemiologist Dr. Shalon Irving a few weeks after giving birth in 2017 became one of the symbols of this disparity.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/obstetrik-siddet-ve-anne-olumu-esitsizligi-2014"
   },
   {

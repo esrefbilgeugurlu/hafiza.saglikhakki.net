@@ -134,6 +134,8 @@ export interface EtikBelge {
   referans: string;
   url?: string;
   url_etiketi?: string;
+  /** Matching record in the primary document selection (Metodoloji), when one exists. */
+  birincil_belge_id?: string;
 }
 
 export interface KavramsalKopruMaddesi {
@@ -141,6 +143,7 @@ export interface KavramsalKopruMaddesi {
   aciklama: string;
   tarihsel_ornek: string;
   guncel_cozum_ilkesi: string;
+  bagli_vaka_idler?: string[];
 }
 
 export interface PaydasSorumlulugu {
@@ -153,6 +156,7 @@ export interface OnamSorusu {
   sira: number;
   soru: string;
   neden_onemli: string;
+  bagli_vaka_idler?: string[];
 }
 
 export interface GelecekRehberVerisi {

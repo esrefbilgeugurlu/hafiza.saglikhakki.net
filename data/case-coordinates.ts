@@ -792,11 +792,19 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
     regionHighlight: true,
   },
   "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014": {
-    lat: 48.21,
-    lng: 16.37,
+    lat: 46.23,
+    lng: 6.13,
     site: {
-      tr: "Viyana (Semmelweis) & Küresel DSÖ Standartları",
-      en: "Vienna (Semmelweis) & Global WHO Standards",
+      tr: "Cenevre (DSÖ 2014 bildirgesi) & küresel doğum bakımı standartları",
+      en: "Geneva (WHO 2014 statement) & global maternity care standards",
+    },
+  },
+  "semmelweis-ve-viyana-birinci-klinigi-1847": {
+    lat: 48.22,
+    lng: 16.35,
+    site: {
+      tr: "Viyana Genel Hastanesi Birinci Doğum Kliniği",
+      en: "Vienna General Hospital, First Obstetric Clinic",
     },
   },
   "ilac-dozlari-genetik-ve-klinik-formuller": {

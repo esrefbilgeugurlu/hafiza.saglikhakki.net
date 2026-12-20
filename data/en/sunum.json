@@ -7,10 +7,10 @@
       "sira": 1,
       "bolum_etiketi": "PART I · INTRODUCTION & FRAMEWORK",
       "baslik": "Memory of Medicine: Digital Archive on Bodies, Power, and Equitable Healthcare",
-      "alt_baslik": "75 documented case dossiers, 17 material objects, 54 shadow archive records (27 named figures + 27 silence frames), and 49 ethics milestones spanning Antiquity to 21st-century algorithms.",
+      "alt_baslik": "76 documented case dossiers, 17 material objects, 60 shadow archive records (31 named figures + 29 silence frames), and 49 ethics milestones spanning Antiquity to 21st-century algorithms.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "75 Case Dossiers (Antiquity–Present)",
+        "76 Case Dossiers (Antiquity–Present)",
         "49 Ethics Milestones (c. 1750 BCE–2026)",
         "Bilingual TR & EN Open Archive"
       ],
@@ -60,7 +60,7 @@
         },
         {
           "baslik": "Six Integrated Galleries",
-          "aciklama": "Ledger of Objects (17), Shadow Archive (27+27), Atlas of Time & Space (75), Resistance & Ethics (49), Equitable Medicine Guide, and Methodology share one verifiable timeline."
+          "aciklama": "Ledger of Objects (17), Shadow Archive (31+29), Atlas of Time & Space (76), Resistance & Ethics (49), Equitable Medicine Guide, and Methodology share one verifiable timeline."
         }
       ],
       "alt_not": "Each case dossier pairs historical context and those directly harmed with the legal and bioethical protections their struggle produced.",
@@ -270,7 +270,7 @@
         },
         {
           "baslik": "Türkan Saylan & Leprosy Reform",
-          "aciklama": "By replacing forced isolation with outreach, housing, and outpatient follow-up in Bakırköy, Saylan showed how medical care defeats social stigma."
+          "aciklama": "By replacing forced isolation with outreach, housing support, and outpatient follow-up in Bakırköy, Türkan Saylan and the Association for the Fight Against Leprosy showed that community-based care can reduce isolation and stigma."
         },
         {
           "baslik": "Environmental Health, Asbestos, Article 287 & Workers' Health",
@@ -295,7 +295,7 @@
       "sira": 9,
       "bolum_etiketi": "PART II · HISTORICAL SYNTHESIS",
       "baslik": "Early Clinical Guidelines & Interwar Drug Safety Disasters",
-      "alt_baslik": "Prussia and Weimar Germany drafted written consent norms decades before Nuremberg, yet the 1930 Lübeck and 1937 US tragedies proved rules without oversight fail.",
+      "alt_baslik": "Prussia and Weimar Germany drafted written consent norms decades before Nuremberg, yet the 1930 Lübeck and 1937 US tragedies showed the limits of rules without enforcement.",
       "tema": "acik",
       "vurgulu_metrikler": [
         "1900 Prussian Directive",
@@ -432,6 +432,7 @@
         "alt": "Editorial plate representing Havasupai biobank secondary-use consent boundaries"
       },
       "bagli_vaka_idler": [
+        "semmelweis-ve-viyana-birinci-klinigi-1847",
         "henrietta-lacks-hela-1951",
         "porto-riko-enovid-denemeleri-1956",
         "des-ve-dalkon-shield-kadin-sagligi-1953",
@@ -549,7 +550,7 @@
     {
       "sira": 16,
       "bolum_etiketi": "PART III · CONCLUSION & EQUITABLE MEDICINE AGENDA",
-      "baslik": "Synthesis: 4 Core Lessons Across 75 Dossiers",
+      "baslik": "Synthesis: 4 Core Lessons Across 76 Dossiers",
       "alt_baslik": "Across centuries and continents, four structural patterns consistently separate coercive clinical power from trustworthy, equitable medicine.",
       "tema": "acik",
       "vurgulu_metrikler": [
@@ -572,7 +573,7 @@
         },
         {
           "baslik": "4. Scientific Rigor & Human Rights Reinforce Each Other",
-          "aciklama": "Safiye Ali, Frances Kelsey, Nusret Fişek, and ACT UP proved that accountable, inclusive medicine produces stronger evidence and better clinical outcomes."
+          "aciklama": "As the examples of Safiye Ali, Frances Kelsey, Nusret Fişek, and ACT UP show, equitable and accountable medicine is both more reliable and more healing."
         }
       ],
       "alt_not": "Memory of Medicine examines historical failure not to reject clinical care, but to reinforce its public safeguards.",
@@ -672,7 +673,7 @@
         },
         {
           "baslik": "Explore the Full Digital Exhibition",
-          "aciklama": "Browse all 75 dossiers, the Atlas of Time & Space, the Shadow Archive, and the Equitable Medicine guide at hafiza.saglikhakki.net."
+          "aciklama": "Browse all 76 dossiers, the Atlas of Time & Space, the Shadow Archive, and the Equitable Medicine guide at hafiza.saglikhakki.net."
         }
       ],
       "alt_not": "Health Right Association · Truth Justice Memory Center – Memory and Youth Program · bilgi@saglikhakki.net · hafiza.saglikhakki.net",
@@ -689,7 +690,7 @@
       "alt_baslik": "With gratitude to witnesses reclaimed from archival silence, clinicians who defended research ethics from within, scholars, and patient-rights advocates.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "75 Dossiers · 385 Dossier Sources + 49 Milestones (434 Entries)",
+        "76 Dossiers · 393 Dossier Sources + 49 Milestones (442 Entries)",
         "CC BY-NC-SA 4.0 Open License",
         "Bilingual TR & EN Exhibition"
       ],
@@ -704,7 +705,7 @@
         },
         {
           "baslik": "Permanent Open Archive",
-          "aciklama": "Explore all 75 dossiers, one-click APA/BibTeX citations, 16 primary document records (15 zoomable facsimiles including 4 BOA records, plus 1 editorial document card for the WHO statement), the multi-pin map, and open-archive portals at hafiza.saglikhakki.net."
+          "aciklama": "Explore all 76 dossiers, one-click APA/BibTeX citations, 16 primary document records (15 zoomable facsimiles including 4 BOA records, plus 1 editorial document card for the WHO statement), the multi-pin map, and open-archive portals at hafiza.saglikhakki.net."
         }
       ],
       "alt_not": "Health Right Association · Truth Justice Memory Center – Memory and Youth Program · bilgi@saglikhakki.net · hafiza.saglikhakki.net · DOI: 10.5281/zenodo.25111010",
