@@ -109,9 +109,46 @@
       "donem_veya_baglam": "1977 Exclusion → 2023 Clinical Formula Reforms",
       "aciklama": "How calibrating clinical devices (pulse oximeters), dosing regimens (zolpidem), genomic biobanks (78% European), and healthcare AI around narrow male or light-skinned cohorts produces measurable diagnostic and treatment errors for everyone else.",
       "bagli_vaka_id": "ilac-dozlari-genetik-ve-klinik-formuller"
+    },
+    {
+      "terim": "Presumed Consent (Opt-out)",
+      "donem_veya_baglam": "1998 Icelandic Health Sector Database Act → Present",
+      "aciklama": "A consent model in which a person's data or body is included in a practice unless they object. In 1998 Iceland planned to transfer the whole population's health records to a single company on this basis; because genetic information also concerns relatives, an individual right to opt out did not provide adequate protection, and in 2003 the Supreme Court recognized a constitutional privacy violation.",
+      "bagli_vaka_id": "izlanda-saglik-veritabani-ve-genetik-mahremiyet-1998"
+    },
+    {
+      "terim": "Ghostwriting and Guest Authorship",
+      "donem_veya_baglam": "2000s Clinical-Evidence Transparency Debate",
+      "aciklama": "Concealing the name of the person who actually wrote an article (often a medical writer engaged by the sponsoring company) while listing academics with limited contributions as authors. A 2008 JAMA study based on litigation documents documented these practices in rofecoxib publications. Ghostwriting hides from readers whose interests the evidence was produced for.",
+      "bagli_vaka_id": "calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001"
+    },
+    {
+      "terim": "Iatrogenic Epidemic",
+      "donem_veya_baglam": "1950s–1980s Egypt → Present-Day Injection Safety",
+      "aciklama": "Widespread transmission caused by health care itself, for example by non-sterile injection equipment. In Egypt, glass syringes reused in mass injection campaigns against schistosomiasis infected millions of people with hepatitis C; a well-intentioned public health program became one of the largest iatrogenic blood-borne transmission events of the modern era.",
+      "bagli_vaka_id": "misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955"
+    },
+    {
+      "terim": "Germline Genome Editing",
+      "donem_veya_baglam": "2018 Shenzhen Twins → International Governance Debate",
+      "aciklama": "Changes made to the genome of embryos, eggs or sperm that can be passed on to later generations. In 2018 twin girls were born from embryos whose genomes had been edited with CRISPR; in 2019 a court in Shenzhen sentenced the researcher to prison for 'illegal medical practice'. The long-term health of the children is unknown.",
+      "bagli_vaka_id": "hwang-ve-he-embriyo-arastirmasi-2004"
+    },
+    {
+      "terim": "Organ Trafficking and Transplant Tourism",
+      "donem_veya_baglam": "2008 Declaration of Istanbul → 2018 Update",
+      "aciklama": "Obtaining organs for money or other gain, and patients traveling to other countries to buy organs. The Declaration of Istanbul, adopted at a summit held in Istanbul in 2008, defined these concepts and called for their prohibition; according to the Declaration, poor people who sell their organs are exploited either by richer people in their own countries or by transplant tourists from abroad.",
+      "bagli_vaka_id": "organ-ticareti-ve-istanbul-bildirgesi-2008"
     }
   ],
   "guncelleme_gunlugu": [
+    {
+      "tarih": "December 20, 2026",
+      "surum": "v2.9.0",
+      "baslik": "The Memory Principle: 5 Comparative Entries, 6 Pre-1900 Ethics Milestones, 10 Shadow Archive Records and a WHO Document Card",
+      "aciklama": "The memory principle for topic selection was clarified: events that meet the criteria but carry no mechanism distinct from an existing dossier appear as comparative paragraphs in that dossier, and stories whose meaning gathers around one person's name enter the Shadow Archive (Methodology, R-d). On this basis the opioid crisis and Purdue Pharma (Study 329 dossier), Wu Lien-teh and the 1910–1911 Manchurian plague (British India plague camps), the Haiti cholera epidemic and the UN's 2016 apology (Li Wenliang), al-Ruhawi's Adab al-Tabib (Ottoman surgical consent deeds) and the 2005 MDRI report with the CPT's findings (Toptaşı) were added as comparative paragraphs, and Orlikow v. United States (1988) was added to the Montreal litigation. The Resistance & Ethics Timeline was extended before 1900, in line with the primary document selection: the Code of Hammurabi, the Hippocratic Oath, Adab al-Tabib, the 1832 Anatomy Act, the 1847 AMA Code and the 1886 repeal of the Contagious Diseases Acts (49 milestones in total). Ronald Maddison, Jesse Gelsinger and Li Wenliang and seven archival silence frames were added to the Shadow Archive, three objects to the Ledger of Objects and five terms to the glossary; the fifth consent question in the Equitable Medicine guide now also covers financial interest disclosure and trial registration. The WHO statement on disrespect and abuse during childbirth, whose original cover is protected by WHO copyright, is now shown with an editorial document card clearly labeled as not the original cover. Totals: 385 dossier sources + 49 ethics milestones = 434 entries.",
+      "bagli_vaka_id": "toptasi-bimarhanesi-1873"
+    },
     {
       "tarih": "December 20, 2026",
       "surum": "v2.8.0",

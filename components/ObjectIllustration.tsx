@@ -202,6 +202,42 @@ export function ObjectIllustration({ id }: { id: string }) {
         </svg>
       );
 
+    case "cam-siringa-1955":
+      return (
+        <svg viewBox="0 0 120 90" className="h-20 w-28" fill="none" aria-hidden="true">
+          <rect x="32" y="40" width="48" height="14" rx="2" stroke={stroke} strokeWidth="1.7" />
+          <path d="M80 47 L99 47" stroke={stroke} strokeWidth="1.5" strokeLinecap="round" />
+          <path d="M18 47 L32 47 M18 39 L18 55" stroke={stroke} strokeWidth="1.7" strokeLinecap="round" />
+          <path d="M42 40 L42 45 M52 40 L52 45 M62 40 L62 45 M72 40 L72 45" stroke="#2B4C6F" strokeWidth="1.2" />
+          <path d="M36 50 L66 50" stroke="#8C2D2D" strokeWidth="1.4" strokeDasharray="3 2" />
+          <path d="M48 28 C52 18, 68 18, 72 28" stroke="#8C2D2D" strokeWidth="1.4" strokeLinecap="round" />
+          <path d="M72 28 L67 25 M72 28 L74 23" stroke="#8C2D2D" strokeWidth="1.4" strokeLinecap="round" />
+          <path d="M48 66 C52 76, 68 76, 72 66" stroke="#8C2D2D" strokeWidth="1.4" strokeLinecap="round" />
+          <path d="M48 66 L53 69 M48 66 L46 71" stroke="#8C2D2D" strokeWidth="1.4" strokeLinecap="round" />
+        </svg>
+      );
+
+    case "nakil-bekleme-listesi-2008":
+      return (
+        <svg viewBox="0 0 120 90" className="h-20 w-28" fill="none" aria-hidden="true">
+          <path d="M26 20 L94 20 L94 36 C89 36, 89 46, 94 46 L94 70 L26 70 L26 46 C31 46, 31 36, 26 36 Z" stroke={stroke} strokeWidth="1.7" strokeLinejoin="round" />
+          <path d="M40 31 L40 59 M50 31 L50 59 M36 40 L54 40 M36 50 L54 50" stroke="#2B4C6F" strokeWidth="1.4" />
+          <path d="M74 32 C66 32, 64 42, 69 46 C64 50, 66 60, 74 59 C82 58, 84 33, 74 32 Z" stroke="#8C2D2D" strokeWidth="1.5" />
+          <path d="M62 64 L86 64" stroke={stroke} strokeWidth="1.2" strokeDasharray="2 2" />
+        </svg>
+      );
+
+    case "pernkopf-atlasi-1937":
+      return (
+        <svg viewBox="0 0 120 90" className="h-20 w-28" fill="none" aria-hidden="true">
+          <path d="M60 22 C50 17, 34 17, 22 21 L22 72 C34 68, 50 68, 60 73 Z" stroke={stroke} strokeWidth="1.7" strokeLinejoin="round" />
+          <path d="M60 22 C70 17, 86 17, 98 21 L98 72 C86 68, 70 68, 60 73 Z" stroke={stroke} strokeWidth="1.7" strokeLinejoin="round" />
+          <path d="M34 30 C40 36, 40 50, 34 60 M44 30 C38 40, 40 52, 46 58" stroke="#8C2D2D" strokeWidth="1.3" strokeLinecap="round" />
+          <path d="M70 32 L88 32 M70 40 L86 40 M70 48 L88 48" stroke="#2B4C6F" strokeWidth="1.2" />
+          <rect x="70" y="54" width="16" height="8" stroke="#8C2D2D" strokeWidth="1.2" strokeDasharray="2 2" />
+        </svg>
+      );
+
     case "yetim-ilac-flakonu":
     default:
       return (

@@ -124,5 +124,32 @@
     "gorunen_yuz": "1926 tarihli 839 sayılı Sıtma Mücadelesi Kanunu ile yoksul köylüye ücretsiz dağıtılan hayat kurtarıcı sıtma ilacı.",
     "gizli_fatura": "Aynı kanun yoksullara ücretsiz kinin ve tedavi sağlarken (Md. 3), 15–65 yaş aralığındaki mahallî ahaliye bataklık kurutma işlerinde bedenî çalışma yükümlülüğü getirdi (Md. 6) ve köy nakline izin verdi (Md. 13); halk sağlığı kazanımı ile devlet zorunluluğu arasındaki tarihî gerilimi görünür kılar.",
     "bagli_vaka_id": "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926"
+  },
+  {
+    "id": "cam-siringa-1955",
+    "nesne_adi": "Yeniden Kullanılan Cam Şırınga (Şistozomiyaz Kampanyaları)",
+    "donem": "1950'ler–1980'ler",
+    "cografya": "Nil Deltası ve Yukarı Mısır",
+    "gorunen_yuz": "Kırsal Mısır'da yaygın bir yoksulluk hastalığı olan şistozomiyaza karşı milyonlarca insana ulaştırılan kitlesel enjeksiyon tedavisinin aracı.",
+    "gizli_fatura": "Yetersiz sterilize edilip tekrar tekrar kullanılan cam şırıngalar milyonlarca insana hepatit C bulaştırdı; tıp literatürü bunu modern çağın en büyük iyatrojenik kan yoluyla bulaş olaylarından biri olarak kaydeder. Bedeli on yıllar sonra karaciğer hastalıklarıyla ödendi; Mısır'ın 2018'de başlattığı ulusal tarama ve tedavi programı DSÖ'nün 2023'teki 'Altın Kademe' doğrulamasıyla sonuçlandı.",
+    "bagli_vaka_id": "misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955"
+  },
+  {
+    "id": "nakil-bekleme-listesi-2008",
+    "nesne_adi": "Nakil Bekleme Listesi Sıra Numarası",
+    "donem": "2008–",
+    "cografya": "Priştine, İstanbul ve sınır ötesi nakil ağları",
+    "gorunen_yuz": "Bağışlanan organların tıbbi ölçütlere ve sıraya göre dağıtılmasını sağlayan, nakil sisteminin adalet güvencesi.",
+    "gizli_fatura": "Yüksek ücret ödeyebilen alıcılara organ ticareti ağları bu sıranın dışında bir yol sundu; bedeli para vaadiyle böbreğini veren yoksul vericiler ödedi. 2008'de İstanbul'da kabul edilen İstanbul Bildirgesi organ ticaretini, nakil ticarileşmesini ve nakil turizmini tanımlayarak yasaklanmasını önerdi; aynı yıl ortaya çıkan Medicus davası sınır ötesi ağların yargılanmasının güçlüğünü gösterdi.",
+    "bagli_vaka_id": "organ-ticareti-ve-istanbul-bildirgesi-2008"
+  },
+  {
+    "id": "pernkopf-atlasi-1937",
+    "nesne_adi": "Pernkopf Topografik Anatomi Atlası",
+    "donem": "1937–1994",
+    "cografya": "Viyana, Avusturya",
+    "gorunen_yuz": "Ayrıntılı ve renkli resimleriyle onlarca yıl cerrahların ve anatomistlerin standart başvuru kaynağı olan topografik anatomi atlası.",
+    "gizli_fatura": "Viyana Üniversitesi'nin atadığı komisyon 1998'de, resimlerin önemli bir bölümünün büyük olasılıkla Nazi yargısının idam ettiği ve bedenleri Anatomi Enstitüsü'ne verilen insanların bedenleri kullanılarak hazırlandığı sonucuna vardı; basımı ve resimlerinin lisanslanması 1994'te durdurulmuştu. Atlasın bugün kullanılıp kullanılmaması hâlâ tartışmalıdır.",
+    "bagli_vaka_id": "pernkopf-atlasi-ve-viyana-protokolu-1938"
   }
 ]

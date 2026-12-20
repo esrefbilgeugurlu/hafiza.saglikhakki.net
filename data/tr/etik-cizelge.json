@@ -1,5 +1,107 @@
 [
   {
+    "id": "hammurabi-hekim-ucret-ve-ceza-maddeleri-mo1750",
+    "yil": -1750,
+    "donem_etiketi": "MÖ ~1750",
+    "belge_adi": "Hammurabi Kanunları — Hekim Ücret ve Ceza Maddeleri (§§ 215–223)",
+    "kurum_veya_kaynak": "Babil Kralı Hammurabi; Louvre Müzesi Sb 8 steli",
+    "kategori": "Yasal Düzenleme / Mevzuat",
+    "tetikleyen_tarihsel_baglam": "Mezopotamya'da hekimlik ve cerrahinin kent hukukunun konusu hâline gelmesi; Babil'de ücret, tazminat ve cezanın bir taş stel üzerinde kamuya ilan edilmesi.",
+    "temel_kazanim": "Hekimin başarılı tedavi için alacağı ücreti ve başarısız ameliyatın sonuçlarını yazılı hukuka bağladı; tıbbi müdahalenin hesap verebilirliğine ilişkin bilinen en eski yazılı düzenlemelerden biridir.",
+    "sinirlilik_ve_guncel_gerilim": "Ücret ve yaptırım hastanın özgür, yarı özgür ya da köle olmasına göre değişiyordu: özgür bir hastanın ölümünde hekimin eli kesilirken, köle hastanın ölümünde sahibine köle karşılığı köle ödeniyordu. Beden, rızanın değil statünün ve mülkiyetin konusuydu.",
+    "bagli_vaka_idler": [
+      "antik-cag-beden-hiyerarsisi"
+    ],
+    "referans": "Hammurabi Kanunları, Musée du Louvre, Doğu Eski Eserleri Bölümü, Sb 8 (bazalt stel, MÖ ~1750), §§ 215–223",
+    "url": "https://collections.louvre.fr/en/ark:/53355/cl010174436",
+    "url_etiketi": "Louvre Koleksiyon Kaydı (Sb 8)"
+  },
+  {
+    "id": "hipokrat-yemini-mo4yy",
+    "yil": -400,
+    "donem_etiketi": "MÖ 5.–4. yy (tahmini)",
+    "belge_adi": "Hipokrat Yemini (Horkos)",
+    "kurum_veya_kaynak": "Hipokrat Külliyatı; yazarı bilinmiyor",
+    "kategori": "Meslek Etik Kodu",
+    "tetikleyen_tarihsel_baglam": "Kos adasındaki Hipokratik hekimlik geleneğinin öğretiyi aile dışından öğrencilere açması ve mesleğe girişi öğretmene ve meslek topluluğuna sıkı bağlılık yeminine bağlaması.",
+    "temel_kazanim": "Hekime yeteneği ve yargısı ölçüsünde hastanın yararına tedavi uygulamayı, istense bile öldürücü ilaç vermemeyi, girdiği evlerde haksızlık ve istismardan kaçınmayı ve hastaların yaşamında görüp duyduklarını gizli tutmayı yemin ettirdi; mesleki etik ve hasta mahremiyetinin yüzyıllar boyunca yeniden yazılan simgesi oldu.",
+    "sinirlilik_ve_guncel_gerilim": "Yemin hastanın bilgilendirilmesinden ya da rızasından söz etmez; hekimin yükümlülüğünü öğretmenine ve meslek topluluğuna sadakat üzerinden kurar. Sık atfedilen 'önce zarar verme' ifadesi metinde bu biçimde geçmez ve günümüzde tıp fakültelerinin çoğu özgün yemini zorunlu tutmaz.",
+    "bagli_vaka_idler": [
+      "antik-cag-beden-hiyerarsisi"
+    ],
+    "referans": "Hipokrat Yemini, Michael North çevirisi (ABD Ulusal Tıp Kütüphanesi, 2002), 'Greek Medicine' sayfası",
+    "url": "https://www.nlm.nih.gov/hmd/topics/greek-medicine/index.html",
+    "url_etiketi": "ABD Ulusal Tıp Kütüphanesi (NLM)"
+  },
+  {
+    "id": "ruhavi-edebut-tabib-10yy",
+    "yil": 900,
+    "donem_etiketi": "9.–10. yy (931'den önce)",
+    "belge_adi": "Edebü't-Tabîb (Hekimin Ahlâkı)",
+    "kurum_veya_kaynak": "İshak b. Ali er-Ruhâvî (Ruha/Urfa doğumlu hekim)",
+    "kategori": "Meslek Etik Kodu",
+    "tetikleyen_tarihsel_baglam": "Galen ve Platon'a dayanan Yunan tıp ve felsefe mirasının Arapça tıp ortamında benimsenmesi; hekimlik hatasının öbür mesleklerdeki hatalardan farklı ve can alıcı sonuçlar doğurabildiğinin fark edilmesi.",
+    "temel_kazanim": "Arapça tıp etiği literatürünün günümüze ulaşan en erken örneklerinden biri olarak hekimin bilgisini, karakterini ve hastaya karşı tutumunu ele aldı ve hekimlerin mesleğe başlamadan önce sınanmasını önerdi. Bilinen tek yazma nüshası Edirne Selimiye Kütüphanesi'nde (no. 1658) korunur.",
+    "sinirlilik_ve_guncel_gerilim": "Hekimin erdemine ve otoritesine dayanan bir ahlâk anlayışıdır; hastanın bilgilendirilmesini ya da rızasını bağımsız bir hak olarak tanımlamaz. Metin tek bir yazmayla korunduğundan sonraki hekimler üzerindeki etkisinin boyutunu belirlemek güçtür.",
+    "bagli_vaka_idler": [
+      "osmanli-cerrahi-riza-senetleri-1524"
+    ],
+    "referans": "İlhan Kutluer, 'İshak b. Ali er-Ruhâvî', TDV İslâm Ansiklopedisi (2000); İngilizce çeviri: M. Levey, Medical Ethics of Medieval Islam with Special Reference to al-Ruhāwī's 'Practical Ethics of the Physician' (1967)",
+    "url": "https://islamansiklopedisi.org.tr/ishak-b-ali-er-ruhavi",
+    "url_etiketi": "TDV İslâm Ansiklopedisi"
+  },
+  {
+    "id": "anatomi-yasasi-ruhsat-ve-denetim-1832",
+    "yil": 1832,
+    "donem_etiketi": "1832",
+    "belge_adi": "Anatomi Yasası (Anatomy Act, 2 & 3 Will. 4 c. 75)",
+    "kurum_veya_kaynak": "Birleşik Krallık Parlamentosu",
+    "kategori": "Ulusal Mevzuat / Beden Özerkliği",
+    "tetikleyen_tarihsel_baglam": "Tıp okullarının kadavra ihtiyacının mezar soygunculuğunu beslemesi ve 1828'de Edinburgh'da diseksiyona satmak için işlenen Burke ve Hare cinayetlerinin yarattığı kamu tepkisi.",
+    "temel_kazanim": "Anatomi öğretimini ruhsata ve denetime bağladı; teslim edilen bedenler için kayıt, ölüm belgesi ve ölümden sonra 48 saatlik bekleme süresi şartı getirdi; ölenin sağlığında itiraz etmiş olması ya da yakınlarının talep etmesi hâlinde bedenin diseksiyona verilmesini engelledi.",
+    "sinirlilik_ve_guncel_gerilim": "Sahiplenilmeyen ya da cenaze masrafı karşılanamayan düşkünler evi ve hastane ölülerinin diseksiyona verilmesine izin verdiği için diseksiyon yükünü yoksulların bedenine aktardı; bugünkü gönüllü beden bağışı ilkesi bu tarihe karşı kuruldu.",
+    "bagli_vaka_idler": [
+      "ingiltere-anatomi-yasasi-1832"
+    ],
+    "referans": "Anatomy Act 1832 (2 & 3 Will. 4 c. 75), UK Parliament",
+    "url": "https://www.legislation.gov.uk/ukpga/Will4/2-3/75/contents",
+    "url_etiketi": "UK Legislation"
+  },
+  {
+    "id": "ama-tip-etigi-kodu-1847",
+    "yil": 1847,
+    "donem_etiketi": "1847",
+    "belge_adi": "Amerikan Tabipler Birliği Tıp Etiği Kodu",
+    "kurum_veya_kaynak": "Amerikan Tabipler Birliği (AMA), Philadelphia",
+    "kategori": "Meslek Etik Kodu",
+    "tetikleyen_tarihsel_baglam": "ABD'de hekimliğin ulusal ölçekte örgütlenmesi; AMA'nın Mayıs 1847'deki kuruluş toplantısında Thomas Percival'in 1803 tarihli Medical Ethics eserine büyük ölçüde dayanan bir kod benimsenmesi.",
+    "temel_kazanim": "AMA'ya göre herhangi bir meslek için ulusal ölçekte kodlanmış ilk etik metin olarak hekimin hastalara, meslektaşlarına ve topluma karşı yükümlülüklerini yazılı hâle getirdi; sonraki yıllarda güncellenen yaşayan bir belge oldu.",
+    "sinirlilik_ve_guncel_gerilim": "Hasta özerkliğini değil hekim otoritesini merkeze aldı: 'hastaların hekimlerine karşı yükümlülükleri' bölümü hastanın reçeteye itaatinin hızlı ve kayıtsız şartsız olmasını istiyor, hekime ölüm tehlikesini öncelikle hastanın yakınlarına, hastanın kendisine ise ancak kesinlikle gerekliyse bildirmesini öğütlüyordu. Aynı yıllarda köleleştirilmiş kadınlar üzerinde rızasız ameliyatlar yapılmaktaydı.",
+    "bagli_vaka_idler": [
+      "anarcha-betsey-lucy-1845"
+    ],
+    "referans": "Code of Ethics of the American Medical Association, adopted May 1847 (Philadelphia: T. K. and P. G. Collins, 1848)",
+    "url": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-63310410R-bk",
+    "url_etiketi": "NLM Digital Collections"
+  },
+  {
+    "id": "bulasici-hastaliklar-yasalarinin-kaldirilmasi-1886",
+    "yil": 1886,
+    "donem_etiketi": "1883–1886",
+    "belge_adi": "Bulaşıcı Hastalıklar Yasalarının Askıya Alınması ve Yürürlükten Kaldırılması",
+    "kurum_veya_kaynak": "Birleşik Krallık Parlamentosu; Josephine Butler ve Ladies' National Association kampanyası",
+    "kategori": "Ulusal Mevzuat / Beden Özerkliği",
+    "tetikleyen_tarihsel_baglam": "1864, 1866 ve 1869 Bulaşıcı Hastalıklar Yasalarının garnizon ve liman kentlerinde fuhuş yaptığından şüphelenilen kadınları zorunlu muayeneye ve hastanede alıkonmaya tabi tutması; Josephine Butler'ın önderliğindeki Ladies' National Association'ın, cezalandırılması gerekenlerin kadınlar değil onlara başvuran erkekler olduğunu savunan kampanyası.",
+    "temel_kazanim": "Yasalar 1883'te askıya alındı ve 1886'da yürürlükten kaldırıldı; kadınların rızası dışındaki zorunlu muayeneye karşı yürütülen kampanya, beden özerkliği için örgütlü direnişin tıp tarihindeki erken başarılarından biri oldu.",
+    "sinirlilik_ve_guncel_gerilim": "Kaldırma yalnızca Britanya'daki yasaları kapsadı; zührevi hastalık denetiminde kadın bedenini ve sömürge halklarını hedef alan yaklaşım başka ülkelerde ve sömürge yönetimlerinde sürdü (bkz. Osmanlı ebelik ve frengi denetimi dosyasındaki Bernier ve Dorre adaları örneği).",
+    "bagli_vaka_idler": [
+      "osmanli-ebelik-ve-frengi-denetimi"
+    ],
+    "referans": "UK Parliament, 'Regulating sexual behaviour: the 19th century' (Living Heritage)",
+    "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/relationships/overview/sexualbehaviour19thcentury/",
+    "url_etiketi": "UK Parliament (Living Heritage)"
+  },
+  {
     "id": "prusya-insan-deneyleri-yonergesi-1900",
     "yil": 1900,
     "donem_etiketi": "1900",

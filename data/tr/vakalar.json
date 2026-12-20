@@ -148,7 +148,7 @@
       "Küpeli Saliha Hatun (17. yüzyıl Üsküdar sicillerinde kayda geçen kadın cerrah)"
     ],
     "direnis_ve_karsi_bellek": "Şer'iyye sicilleri araştırmacıları ve tıp tarihçilerinin (Ömür Şaylıgil ve Hilmi Özden, 2014 vd.) arşivlerden bu erken hasta-cerrah yazılı sözleşmelerini gün ışığına çıkararak yazılı rıza tarihini yalnızca 20. yüzyıl Batı metinleriyle sınırlayan tek yönlü anlatıyı düzeltmesi.",
-    "bugunku_izi": "Yazılı rızanın yalnızca hekimi davadan koruyan bir 'sorumluluk reddi' kâğıdına dönüşmemesi; 1998 Hasta Hakları Yönetmeliği'nde olduğu gibi hastanın kendi bedeni üzerinde özgür ve anlaşılır bilgiyle karar vermesini sağlaması.",
+    "bugunku_izi": "Yazılı rızanın yalnızca hekimi davadan koruyan bir 'sorumluluk reddi' kâğıdına dönüşmemesi; 1998 Hasta Hakları Yönetmeliği'nde olduğu gibi hastanın kendi bedeni üzerinde özgür ve anlaşılır bilgiyle karar vermesini sağlaması. Bu senetlerden yüzyıllar önce, Ruha'da (Urfa) doğan ve 931'den önce ölen hekim İshak b. Ali er-Ruhâvî, Arapça tıp etiği literatürünün günümüze ulaşan en erken örneklerinden sayılan Edebü't-Tabîb'i yazdı. Ruhâvî, deney ilkesini gözetmeyen hekimin sağlıklıyı hasta edebileceğini ya da hastanın ölümüne yol açabileceğini yazdı, tıbbi hatanın öbür mesleklerdeki hatalardan farklı olduğunu vurguladı ve hekimlerin mesleğe başlamadan önce sınanmasını önerdi; eserin bilinen tek yazma nüshası bugün Edirne Selimiye Kütüphanesi'nde (no. 1658) bulunur (Kutluer, 2000; Levey, 1967). Rıza senetleri cerrahı diyet sorumluluğundan korurken, bu gelenek hekimin yetkinliğini hastanın güvenliğinin ön koşulu sayıyordu.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "Tarihsel sınırlar: Kaynak makale Şaylıgil & Özden (2014) belgenin tarihini '26 Zilkade 933 (24 Ağustos 1524)' olarak vermekte olup Hicrî/Miladî çevrim kendi içinde tutarsızdır (26 Zilkade 933 Jülyen takvimiyle 24 Ağustos 1527'ye denk gelir; gün ve ayın tam örtüşmesi Hicrî yılın doğru, Miladî yılın hatalı verildiğini düşündürür); defter aslı (Bursa A-40/221a) paleografik inceleme gerektirdiğinden makale künyesi uyumsuzluk notuyla korunmuştur. Konya, Gaziantep ve Trablusşam'daki ek örnekler bu iki açık erişimli makalede değil genel Osmanlı tıp tarihi literatüründe anılmaktadır.",
     "kaynaklar": [
@@ -179,6 +179,20 @@
         "kanit_notu": "Osmanlı yargı kayıtlarındaki tıbbi rıza belgelerinin hukuki kapsamını ve tarihsel sürekliliğini inceleyen bağımsız hakemli makale.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/40897539/",
         "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Akademik Ansiklopedi Maddesi",
+        "referans": "İlhan Kutluer, 'İshak b. Ali er-Ruhâvî', TDV İslâm Ansiklopedisi (İstanbul: TDV İslâm Araştırmaları Merkezi, 2000)",
+        "kanit_notu": "Ruhâvî'nin Ruha'da doğduğunu ve 931'den önce öldüğünü, Edebü't-Tabîb'in ana konularını ve eserin bilinen tek yazmasının Edirne Selimiye Kütüphanesi'nde (no. 1658) bulunduğunu aktarır.",
+        "url": "https://islamansiklopedisi.org.tr/ishak-b-ali-er-ruhavi",
+        "url_etiketi": "TDV İslâm Ansiklopedisi"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "M. Levey, Medical Ethics of Medieval Islam with Special Reference to al-Ruhāwī's 'Practical Ethics of the Physician', Transactions of the American Philosophical Society, N.S. 57(3), 1967",
+        "kanit_notu": "Edebü't-Tabîb'in İngilizce çevirisini ve incelemesini içerir.",
+        "url": "https://search.worldcat.org/search?q=bn:9781422375891",
+        "url_etiketi": "WorldCat (ISBN)"
       }
     ],
     "inclusion": {
@@ -614,7 +628,7 @@
     ],
     "arastirma_notu_adsizlik": "Dönemin kurumsal defterlerinde hastaların çoğunun yaşam öyküsü değil, yalnızca sevk makamı ve kısa tıbbi tanımlaması yer alır.",
     "direnis_ve_karsi_bellek": "Luigi Mongeri'nin zincirleme pratiğine son veren reform çabaları; günümüzde ruh sağlığı alanında kapatılma yerine toplum temelli bakım ve hasta hakları hareketleri.",
-    "bugunku_izi": "Ruh sağlığı hastalarının damgalanmasıyla mücadele ve zorunlu yatış süreçlerinde şeffaf hukuki güvencelerin güçlendirilmesi. Kurumsal kapatmanın en ağır karşılaştırmalı örneklerinden biri Brezilya'daki Barbacena Hospital Colônia'dır: gazeteci Daniela Arbex'in 2013 tarihli 'Holocausto Brasileiro' kitabına göre bu hastanede yaklaşık 60 bin kişi öldü; yerel basının 2011'deki araştırmasına göre 1980'lerin başına dek 1.853 ceset 17 tıp fakültesine satıldı. Brezilya'da 2001'de kabul edilen 10.216 sayılı Kanun, ruh sağlığı bakımını hastane merkezli modelden toplum temelli hizmetlere yöneltti.",
+    "bugunku_izi": "Ruh sağlığı hastalarının damgalanmasıyla mücadele ve zorunlu yatış süreçlerinde şeffaf hukuki güvencelerin güçlendirilmesi. Kurumsal kapatmanın en ağır karşılaştırmalı örneklerinden biri Brezilya'daki Barbacena Hospital Colônia'dır: gazeteci Daniela Arbex'in 2013 tarihli 'Holocausto Brasileiro' kitabına göre bu hastanede yaklaşık 60 bin kişi öldü; yerel basının 2011'deki araştırmasına göre 1980'lerin başına dek 1.853 ceset 17 tıp fakültesine satıldı. Brezilya'da 2001'de kabul edilen 10.216 sayılı Kanun, ruh sağlığı bakımını hastane merkezli modelden toplum temelli hizmetlere yöneltti. Kurumsal kapatmanın Türkiye'deki yakın dönem izini tartışmaya açan belgelerden biri, ABD merkezli Mental Disability Rights International'ın (MDRI) 28 Eylül 2005'te İstanbul'da açıkladığı 'Behind Closed Doors' raporudur; rapor psikiyatri hastaneleri, yetimhaneler ve rehabilitasyon merkezlerinde anestezisiz (modifiye edilmemiş) elektrokonvülsif tedavi (EKT) uygulandığını ve ağır insan hakları ihlalleri yaşandığını ileri sürdü. Avrupa İşkencenin Önlenmesi Komitesi'nin (CPT) Aralık 2005 ziyaretine ilişkin raporu, Bakırköy Ruh ve Sinir Hastalıkları Hastanesi'nde 2005'te yapılan 15.877 EKT seansının yalnızca 512'sinin anestezi ve kas gevşetici eşliğinde uygulandığını, bazı servislerde hastaların yüzde 60'ından fazlasına EKT verildiğini ve onam formlarının kimi zaman tarihsiz, eksik ya da polis tarafından imzalanmış olduğunu kaydetti; Komite modifiye EKT'ye öncelik verilmesini ve tedaviden önce yazılı onam alınmasını tavsiye etti. 2008'de yayımlanan bir hastane çalışması, inceleme döneminde Bakırköy'de EKT uygulanan tüm hastalarda modifiye yöntemin kullanıldığını bildirdi (Saatçioğlu ve Tomruk, 2008).",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "Toptaşı'ndaki ağır koşullar tek başına tıbbi ihmalin değil, 19. yüzyıl sonu ve 1. Dünya Savaşı yıllarındaki imparatorluk çapındaki ekonomik çöküşün ve kıtlığın da doğrudan sonucudur. Bu dosyadaki Osmanlı Arşivi belgelerine ilişkin ifadeler, Devlet Arşivleri katalog kayıtlarına ve belge görüntülerinin editoryal okumasına dayanır; tam transkripsiyon değildir.",
     "kaynaklar": [
@@ -659,6 +673,27 @@
         "kanit_notu": "Ruh sağlığı sorunları olan kişilerin haklarını ve bakım modelinin yeniden yönlendirilmesini düzenleyen yasa metnidir.",
         "url": "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10216.htm",
         "url_etiketi": "Planalto (Lei 10.216)"
+      },
+      {
+        "tur": "Kurum Raporu (Sivil Toplum Kuruluşu)",
+        "referans": "Mental Disability Rights International (MDRI), Behind Closed Doors: Human Rights Abuses in the Psychiatric Facilities, Orphanages and Rehabilitation Centers of Turkey (2005; 28 Eylül 2005'te İstanbul'da açıklandı)",
+        "kanit_notu": "Türkiye'deki psikiyatri hastaneleri, yetimhaneler ve rehabilitasyon merkezlerinde anestezisiz EKT ve başka insan hakları ihlalleri iddialarını içeren raporun kaydıdır.",
+        "url": "https://www.driadvocacy.org/reports/behind-closed-doors-human-rights-abuses-psychiatric-facilities-orphanages-and",
+        "url_etiketi": "Disability Rights International"
+      },
+      {
+        "tur": "Uluslararası Kurum Raporu (Avrupa Konseyi CPT)",
+        "referans": "Avrupa Konseyi İşkencenin Önlenmesi Komitesi (CPT), Report to the Turkish Government on the visit to Turkey carried out from 7 to 14 December 2005, CPT/Inf (2006) 30, para. 61–68",
+        "kanit_notu": "Bakırköy Ruh ve Sinir Hastalıkları Hastanesi'nde 2005'teki EKT seans sayılarını, modifiye uygulama oranını, onam formlarındaki eksiklikleri ve Komite tavsiyelerini kaydeder.",
+        "url": "https://rm.coe.int/168069824a",
+        "url_etiketi": "Avrupa Konseyi (CPT)"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Ö. Saatçioğlu & N. B. Tomruk, 'Practice of electroconvulsive therapy at the research and training hospital in Turkey', Social Psychiatry and Psychiatric Epidemiology, 43(8), 2008 (DOI: 10.1007/s00127-008-0351-z)",
+        "kanit_notu": "Bakırköy'de inceleme döneminde EKT uygulanan 1.531 hastanın tamamında modifiye EKT kullanıldığını bildirir.",
+        "url": "https://doi.org/10.1007/s00127-008-0351-z",
+        "url_etiketi": "DOI"
       }
     ],
     "inclusion": {
@@ -831,7 +866,7 @@
       "1902 Mulkowal tetanos olayında yaşamını yitiren 19 Pencaplı köylü"
     ],
     "direnis_ve_karsi_bellek": "Hint basınının (Kesari ve Bal Gangadhar Tilak) sömürge yönetiminin zorlayıcı arama ve karantina uygulamalarını eleştirmesi, zorunlu muayenelere karşı kitlesel grev ve mahalle dayanışması; Ronald Ross ve Lister Enstitüsü dâhil bilim insanlarının Mulkowal soruşturmasındaki savunması ve sonrasında hem saha aşılama tekniklerinin hem laboratuvar kalite standartlarının sıkılaştırılması.",
-    "bugunku_izi": "1897 tarihli kolonyal Salgın Hastalıklar Yasası'nın Güney Asya hukuk sistemlerinde bıraktığı tartışmalı olağanüstü hâl mirası ve salgın müdahalelerinde halkın güvenini kazanan rıza odaklı şeffaf denetim yaklaşımlarının önemi.",
+    "bugunku_izi": "1897 tarihli kolonyal Salgın Hastalıklar Yasası'nın Güney Asya hukuk sistemlerinde bıraktığı tartışmalı olağanüstü hâl mirası ve salgın müdahalelerinde halkın güvenini kazanan rıza odaklı şeffaf denetim yaklaşımlarının önemi. Karşılaştırmalı bir örnek, 1910–1911 kışında Mançurya'daki pnömonik veba salgınıdır: yedi ay süren salgında tahminen 60.000 kişi öldü. Çin hükümetinin görevlendirdiği Penang doğumlu ve Cambridge eğitimli hekim Wu Lien-teh, gazlı bez ve pamuktan maske kullanımını yaygınlaştırdı ve Nisan 1911'de 11 ülkenin katıldığı Mukden (bugün Şenyang) Uluslararası Veba Konferansı'nda Çin heyetine başkanlık etti. Ancak bu kampanya da zorlayıcıydı: halkın hareketi kısıtlandı, yaklaşık 1.200 asker tren yolcularını izledi, 600 polis kapı kapı hasta aradı, hastalar Rus makamlarının ödünç verdiği yük vagonlarında tutuldu ve donmuş topraktaki 2.000'i aşkın ceset, yerel inançlarda saygısızlık sayılmasına karşın imparatorluk fermanıyla toplu olarak yakıldı (Lee vd., 2014). Lynteris (2018) bu salgında kullanılan maskelerin salgına karşı kişisel koruyucu ekipmanın görsel tarihindeki yerini inceler. Mançurya örneği, sömürge yönetiminin dışında yürütülen bir müdahalenin de bedensel ve kültürel bedeller yüklediğini; salgın denetiminin meşruiyetinin yalnızca kimin yürüttüğüne değil, zorlamanın ölçüsüne ve hesap verebilirliğine bağlı olduğunu gösterir.",
     "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
     "belirsizlik_ve_sinir": "1902 Mulkowal olayında (şişe 53N) yaşanan 19 ölüm verisi 1903 soruşturma kayıtları ile Eli Chernin (1991, PMID: 2056169) ve Pratik Chakrabarti (2012) çalışmalarına dayanır. İlk sömürge soruşturması Waldemar Haffkine'i ve Bombay laboratuvarındaki hazırlama sürecini sorumlu tutarak Haffkine'i görevden aldı; ancak Ronald Ross ve Lister Enstitüsü dâhil bağımsız bilim insanlarının incelemeleri kontaminasyonun saha uygulamasında (şişe açılırken kullanılan aletin yere düşüp yeterince sterilize edilmeden yeniden kullanılması olasılığı) meydana gelmiş olabileceğini ortaya koydu ve Haffkine 1907'de resmen aklandı. Bu nedenle laboratuvar sterilitesi ile saha kontaminasyonu tartışması kesinleşmiş bir üretim hatasına indirgenemez.",
     "kaynaklar": [
@@ -862,6 +897,20 @@
         "kanit_notu": "1902 Mulkowal olayı sonrası laboratuvar vs. saha kontaminasyonu tartışmasını, Ronald Ross'un savunmasını ve Haffkine'in 1907'de aklanmasını belgeler.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/2056169/",
         "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "K. H. Lee, D. T. Wong, T. M. Ho & K. H. Ng, 'Dr Wu Lien-teh: modernising post-1911 China's public health service', Singapore Medical Journal, 55(2), 2014, 99–102 (DOI: 10.11622/smedj.2014025; PMC4291938)",
+        "kanit_notu": "1910–1911 Mançurya salgınında ölü sayısını, maske, tecrit ve hareket kısıtlaması önlemlerini, asker ve polis görevlendirmesini, toplu yakma fermanını ve Mukden konferansını aktarır.",
+        "url": "https://doi.org/10.11622/smedj.2014025",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "C. Lynteris, 'Plague Masks: The Visual Emergence of Anti-Epidemic Personal Protection Equipment', Medical Anthropology, 37(6), 2018, 442–457 (DOI: 10.1080/01459740.2017.1423072)",
+        "kanit_notu": "1910–1911 Mançurya salgınındaki maskelerin salgına karşı kişisel koruyucu ekipmanın görsel tarihindeki yerini inceler.",
+        "url": "https://doi.org/10.1080/01459740.2017.1423072",
+        "url_etiketi": "DOI"
       }
     ],
     "inclusion": {
@@ -970,7 +1019,7 @@
     ],
     "arastirma_notu_adsizlik": "Sömürge sıhhiye raporları uygulanan enjeksiyon sayısını ve ölüm oranlarını bürokratik istatistiklerle tutarken, rızasız enjeksiyona tabi tutulan köylülerin bireysel adlarını ve tanıklıklarını nadiren kaydetti.",
     "direnis_ve_karsi_bellek": "Orta Afrikalı toplulukların mobil sağlık ekiplerinin geldiği günlerde köyleri terk ederek zorunlu uygulamalara karşı geliştirdiği kaçınma stratejileri (Lachenal, 2017) ile günümüzde küresel sağlıkta topluluk rızası mücadelesi.",
-    "bugunku_izi": "Uluslararası salgın müdahalelerinde yerel topluluk rızası, sömürge döneminden miras kalan tıbbi güvensizliğin nedenleri (Lowes ve Montero'nun ampirik çalışmaları) ve küresel sağlıkta tepeden inmeci 'tek kurşun' teknolojizmine karşı eşit ortaklık ilkesi.",
+    "bugunku_izi": "Uluslararası salgın müdahalelerinde yerel topluluk rızası, sömürge döneminden miras kalan tıbbi güvensizliğin nedenleri (Lowes ve Montero'nun ampirik çalışmaları) ve küresel sağlıkta tepeden inmeci 'tek kurşun' teknolojizmine karşı eşit ortaklık ilkesi. Kitlesel enjeksiyon kampanyalarının on yıllar sonra görünür olan iyatrojenik bedeli için bkz. Mısır şistozomiyaz kampanyaları dosyası.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "kanit_alt_notu": "Dönemsel Birincil Yayın (Atoxyl, 1907) · Arşiv Temelli Akademik Araştırma (Lomidine, 1948–1954)",
     "belirsizlik_ve_sinir": "İddia–kaynak eşleştirmesi açısından dört katman birbirinden ayrılır: (1) 1948–1954 arasında Fransız Ekvator Afrikası, Kamerun ve Belçika Kongosu'nda yürütülen 10 milyonu aşkın koruyucu pentamidin/Lomidine enjeksiyonunun nicel kapsamı Guillaume Lachenal (2017) ile Lowes & Montero (2021, s. 1284–1314) çalışmalarına dayanır. (2) Zorunlu köy yoklamaları özellikle Kamerun ve Fransız Ekvator Afrikası kırsalında SGHMP mobil ekipleri eliyle yürütülmüştür. (3) Avrupalı yurttaşlara gönüllülük, sömürge tebaasına ise zorunluluk uygulanmasındaki yazılı onam asimetrisi Fransız ve Kamerun sömürge sıhhiye arşivleri üzerinden Lachenal (2017) tarafından belgelenmiştir. (4) Kasım 1954 Gribi (Yokadouma) olayındaki ~300 enjeksiyon, yüzlerce nekroz ve ~30–32 gazlı kangren ölümü Lachenal'in aktardığı sömürge soruşturma dosyalarından alınmıştır; yetkililer kontaminasyon dışındaki genel toksisite ve etkinlik şüphelerine rağmen kampanyayı yıllarca sürdürmüştür. Kanıt katmanı ayrımı: Kaynakçadaki 1907 tarihli British Medical Journal kaydı (PMC2356542) yalnızca 1906–1907 Doğu Afrika Atoxyl seferine ait dönemsel birincil yayındır. 1948–1954 Lomidine kampanyaları ve Kasım 1954 Gribi soruşturmasının birincil Fransız/Kamerun sömürge arşiv belgeleri ise doğrudan burada değil, Guillaume Lachenal'in (2017) arşiv temelli akademik monografisi ve Lowes & Montero'nun (2021) hakemli çalışması üzerinden aktarılmaktadır.",
@@ -2423,7 +2472,7 @@
       "Allan Memorial'da 'depatterning' uygulanan, bellek kaybı ve kalıcı zarar bildiren hastalar ve bunun yükünü on yıllarca taşıyan aileleri"
     ],
     "arastirma_notu_adsizlik": "Maddison'ın adı ailesinin yarım asırlık mücadelesiyle kayda geçti. Montreal hastalarının çoğu ise yalnızca tazminat başvurularında ve dava dosyalarında, çoğu zaman yakınlarının anlatımıyla görünür.",
-    "direnis_ve_karsi_bellek": "Maddison'ın ailesi ve Porton Down veteranları yıllarca süren kampanyalarla 2004 soruşturmasını ve 2008 uzlaşmasını sağladı; Savunma Bakanlığı 2006'da 'hukuka aykırı öldürme' kararını bozdurma talebinden vazgeçti ve 31 Ocak 2008'de 360 veteranla 3 milyon sterlinlik uzlaşmaya varıp Parlamento'da yazılı özür açıkladı. Montreal'de hastalar ve aileleri 1980'lerden beri tazminat için mücadele etti; Kanada Adalet Bakanlığı'nın Mayıs 1986 tarihli Cooper raporu uygulamaları beyne yönelik savunulamaz saldırılar olarak nitelendirdi ve 1992'de bir kararname, 'depatterning' uygulanan hastalara sorumluluk kabul edilmeksizin 100.000 dolarlık ex gratia ödeme öngördü. Hastaların yakınlarının açtığı toplu davaya Quebec Yüksek Mahkemesi Temmuz 2025'te izin verdi.",
+    "direnis_ve_karsi_bellek": "Maddison'ın ailesi ve Porton Down veteranları yıllarca süren kampanyalarla 2004 soruşturmasını ve 2008 uzlaşmasını sağladı; Savunma Bakanlığı 2006'da 'hukuka aykırı öldürme' kararını bozdurma talebinden vazgeçti ve 31 Ocak 2008'de 360 veteranla 3 milyon sterlinlik uzlaşmaya varıp Parlamento'da yazılı özür açıkladı. Montreal'de hastalar ve aileleri 1980'lerden beri tazminat için mücadele etti; Kanada Adalet Bakanlığı'nın Mayıs 1986 tarihli Cooper raporu uygulamaları beyne yönelik savunulamaz saldırılar olarak nitelendirdi ve 1992'de bir kararname, 'depatterning' uygulanan hastalara sorumluluk kabul edilmeksizin 100.000 dolarlık ex gratia ödeme öngördü. Hastaların yakınlarının açtığı toplu davaya Quebec Yüksek Mahkemesi Temmuz 2025'te izin verdi. ABD'de ise aralarında Velma Orlikow'un da bulunduğu eski hastalar, Cameron'un araştırmasının CIA fonlarıyla yürütüldüğü gerekçesiyle Federal Haksız Fiil Sorumluluğu Yasası kapsamında ABD hükümetine dava açtı (Orlikow v. United States, 682 F. Supp. 77, 1988).",
     "bugunku_izi": "Porton Down davası, askerî araştırmalarda gönüllülüğün hiyerarşi içinde nasıl sınırlandığını gösteren bir emsal olarak anılır. Montreal'deki toplu dava, hastaların yanı sıra yakın aile üyelerini ve terekeleri de kapsar; böylece zararın kuşaklar boyunca sürdüğü yargı önünde tartışmaya açılmış oldu. İki örnek, güvenlik gerekçesiyle yürütülen araştırmalarda da bağımsız etik denetimin ve bilgilendirilmiş onamın gizlilikten önce gelmesi gerektiğini hatırlatır.",
     "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
     "belirsizlik_ve_sinir": "(1) Maddison için verilen 'hukuka aykırı öldürme' kararının dayanağı jüri tarafından belirtilmedi; mahkeme kararı onam eksikliğini ve ağır ihmali olası dayanaklar arasında sayar. (2) 2008 uzlaşması sorumluluk kabulü olmaksızın, tam ve nihai çözüm olarak yapıldı. (3) Cooper raporu hükümetin hukuki ya da ahlaki sorumluluğunu kabul etmedi. Torbay'a (2023) göre Cameron fonun CIA'dan geldiğini büyük olasılıkla bilmiyordu; dosya bu konuda hüküm kurmaz. (4) Montreal toplu davası sürmektedir; izin kararı davacıların haklı bulunduğu anlamına gelmez. Davalı kurumlar hakkında sonuç çıkarılmaz, kurum ve mekanizma dili kullanılır.",
@@ -2476,6 +2525,13 @@
         "kanit_notu": "Temmuz 2025'te Quebec Yüksek Mahkemesi'nin hastalar, yakın aileleri ve terekeleri adına toplu davaya izin verdiğini ve iznin davacıları haklı bulmak anlamına gelmediğini açıklar.",
         "url": "https://educaloi.qc.ca/en/legal-news/a-class-action-for-victims-of-the-mkultra-program/",
         "url_etiketi": "Éducaloi"
+      },
+      {
+        "tur": "Mahkeme Kararı",
+        "referans": "Orlikow v. United States, 682 F. Supp. 77 (D.D.C., 19 Ocak 1988)",
+        "kanit_notu": "Davacıların, CIA tarafından finanse edildiğini ileri sürdükleri ve Dr. Ewen Cameron'un yürüttüğü araştırma projesinden doğan zararlar için Federal Haksız Fiil Sorumluluğu Yasası kapsamında açtığı davadaki karardır.",
+        "url": "https://leagle.com/decision/1988759682fsupp771735",
+        "url_etiketi": "Leagle"
       }
     ],
     "inclusion": {
@@ -2508,7 +2564,7 @@
     ],
     "arastirma_notu_adsizlik": "Kampanya milyonlarca kırsal hastayı kapsadığı için bireysel enjeksiyon defterleri veya enfeksiyon zinciri kayıtları bulunmamaktadır. Dosya olguyu epidemiyolojik kohort çalışmaları ve resmî DSÖ verileri üzerinden aktarır.",
     "direnis_ve_karsi_bellek": "1990'ların sonundan itibaren Mısırlı ve uluslararası epidemiyologların yürüttüğü araştırmalar, yüksek Hepatit C yaygınlığını kişisel davranışlara değil tarihsel enjeksiyon kampanyalarına bağladı. Kamu sağlığı savunuculuğu ve jenerik doğrudan etkili antiviral (DAA) ilaç üretimi, kitlesel tarama ve ücretsiz tedavi seferberliğini ('100 Million Seha') mümkün kıldı; 60 milyonu aşkın kişi tarandı.",
-    "bugunku_izi": "DSÖ, 9 Ekim 2023'te Mısır'ın Hepatit C'yi ortadan kaldırma yolunda 'Altın Kademe' eşiğine ulaşan ilk ülke olduğunu doğruladı. Dosya, iyi niyetli kitlesel halk sağlığı müdahalelerinde dahi sterilizasyon güvenliği, kayıt tutma ve bağımsız izlemenin ne kadar yaşamsal olduğunu; aynı zamanda iyatrojenik bir zararın kamusal politika, erişilebilir tedavi ve şeffaflıkla nasıl onarılabileceğini gösterir.",
+    "bugunku_izi": "DSÖ, 9 Ekim 2023'te Mısır'ın Hepatit C'yi ortadan kaldırma yolunda 'Altın Kademe' eşiğine ulaşan ilk ülke olduğunu doğruladı. Dosya, iyi niyetli kitlesel halk sağlığı müdahalelerinde dahi sterilizasyon güvenliği, kayıt tutma ve bağımsız izlemenin ne kadar yaşamsal olduğunu; aynı zamanda iyatrojenik bir zararın kamusal politika, erişilebilir tedavi ve şeffaflıkla nasıl onarılabileceğini gösterir. Sömürge döneminde kitlesel enjeksiyon kampanyalarının benzer riskleri için bkz. Sömürge Afrikası Lomidine dosyası.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "(1) Hepatit C virüsü 1989'da tanımlandığı için 1950'ler–1980'ler dönemindeki tam bulaş sayısı doğrudan ölçülmemiş, geriye dönük epidemiyolojik tahminlerle hesaplanmıştır. (2) Yüksek yaygınlıkta kitlesel şistozomiyaz enjeksiyonları ana belirleyici olmakla birlikte, resmî ve gayriresmî diğer sağlık hizmetlerindeki güvenli olmayan enjeksiyonların da katkı sunduğu literatürde belirtilir. (3) Kampanyaya katılan görevlilerin virüsten haberdar olmadığı tarihsel bağlamda dikkate alınmalıdır.",
     "kaynaklar": [
@@ -2710,7 +2766,7 @@
     ],
     "arastirma_notu_adsizlik": "8.513 vakayı kapsayan Oxford Çocukluk Kanserleri Araştırması'nda çocuklar ve aileleri yayınlarda yalnızca vaka-kontrol çiftleri olarak yer alır.",
     "direnis_ve_karsi_bellek": "Stewart, istatistikçi George Kneale ile analizlerini sürdürerek eleştirilere yanıt verdi ve 1975'te 8.513 vakayı kapsayan gözden geçirmeyi yayımladı. Emeklilik çağında ABD'deki Hanford nükleer tesisi işçilerinin sağlık verilerini inceleyen çalışmaya katıldı; bulgular düşük doz radyasyonun riskinin resmî kabulden yüksek olabileceğini gösterdi. 2002'de 95 yaşında öldüğünde gebelikte rutin röntgen çoktan terk edilmişti.",
-    "bugunku_izi": "Gebelikte iyonlaştırıcı radyasyondan kaçınma ve 'mümkün olan en düşük doz' ilkesi bugün radyolojinin temel kurallarındandır. Stewart'ın öyküsü, hatırlama yanlılığı riskine karşın hasta ve yakın anlatısının bir zararın ilk işareti olabileceğini de gösterir; Talidomid'de Kelsey'nin kuşkusunu hatırlatır (bkz. ilgili dosya).",
+    "bugunku_izi": "Gebelikte iyonlaştırıcı radyasyondan kaçınma ve 'mümkün olan en düşük doz' ilkesi bugün radyolojinin temel kurallarındandır. Stewart'ın öyküsü, hatırlama yanlılığı riskine karşın hasta ve yakın anlatısının bir zararın ilk işareti olabileceğini de gösterir; Talidomid'de Kelsey'nin kuşkusunu hatırlatır (bkz. ilgili dosya). Erken uyarının cezalandırılmasının bir salgın sırasında aldığı biçim için bkz. Li Wenliang dosyası.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "(1) Bulgu Lancet 1956 ve BMJ 1958 yayınları ile 1975 gözden geçirmesiyle belgelidir. (2) Erken eleştiriler yalnız kurumsal direnç değildi; vaka-kontrol yönteminin hatırlama yanlılığına açık olması meşru bir bilimsel soruydu ve Stewart bunu sonraki çalışmalarında ele aldı. (3) Bazı prospektif çalışmaların ilişkiyi göstermemesi tartışmayı uzattı. (4) Risk artışının büyüklüğüne ilişkin tahminler çalışmalara göre değişir.",
     "kaynaklar": [
@@ -2778,7 +2834,7 @@
     ],
     "arastirma_notu_adsizlik": "Minamata hastalarının bir kısmı adlarıyla tanıklık ederek tarihe geçti; resmî tanı alamayanlar ise kayıtlarda çoğu zaman görünmez kaldı. Needleman'ın çalışmasındaki çocuklar yayınlarda yalnızca süt dişlerindeki kurşun düzeyleriyle temsil edilir.",
     "direnis_ve_karsi_bellek": "Minamata'da hastalar ve aileleri onlarca yıl süren davalar ve eylemlerle şirketi ve devleti sorumluluğu kabule zorladı; Hosokawa ölümünden kısa süre önce hastanede verdiği ifadede kedi deneyinin gizlendiğini anlattı. Needleman'ın bulguları sonraki yıllarda bağımsız araştırmalarla defalarca doğrulandı ve kurşunun benzinden çıkarılmasına katkı yaptı.",
-    "bugunku_izi": "2013'te imzalanan Minamata Cıva Sözleşmesi, felaketin adını uluslararası hukuka taşıdı. Çocuklarda güvenli bir kan kurşun düzeyi bulunmadığı bugün geniş ölçüde kabul edilir; Flint (2014) su krizi bu bilginin uygulamaya geçmesinin hâlâ zor olduğunu gösterdi. Türkiye'de Dilovası örneği de hekim bulgusu ile endüstriyel çıkar arasındaki gerilimin güncelliğini korur (bkz. Asbest ve Dilovası dosyası). Hindistan'ın Bhopal kentinde 3 Aralık 1984'te bir pestisit fabrikasından 40 tonu aşkın metil izosiyanat gazı sızdı ve en az 3.800 kişi hemen öldü. Hindistan Tıbbi Araştırma Konseyi'nin (ICMR) raporu, hekimlerin sızan gazın niteliğini bilmeden müdahale etmek zorunda kaldığını kaydeder; 1984–1992 yıllarına ait patoloji ve toksikoloji çalışmaları ancak 2010'da teknik rapor olarak yayımlandı.",
+    "bugunku_izi": "2013'te imzalanan Minamata Cıva Sözleşmesi, felaketin adını uluslararası hukuka taşıdı. Çocuklarda güvenli bir kan kurşun düzeyi bulunmadığı bugün geniş ölçüde kabul edilir; Flint (2014) su krizi bu bilginin uygulamaya geçmesinin hâlâ zor olduğunu gösterdi. Türkiye'de Dilovası örneği de hekim bulgusu ile endüstriyel çıkar arasındaki gerilimin güncelliğini korur (bkz. Asbest ve Dilovası dosyası). Hindistan'ın Bhopal kentinde 3 Aralık 1984'te bir pestisit fabrikasından 40 tonu aşkın metil izosiyanat gazı sızdı ve en az 3.800 kişi hemen öldü. Hindistan Tıbbi Araştırma Konseyi'nin (ICMR) raporu, hekimlerin sızan gazın niteliğini bilmeden müdahale etmek zorunda kaldığını kaydeder; 1984–1992 yıllarına ait patoloji ve toksikoloji çalışmaları ancak 2010'da teknik rapor olarak yayımlandı. Erken uyarının cezalandırılmasının bir salgın sırasında aldığı biçim için bkz. Li Wenliang dosyası.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "(1) Hosokawa'nın kedi deneyi ve gizlenmesi şirket ve mahkeme kayıtlarına ve sonraki tarih çalışmalarına dayanır. (2) Resmî olarak tanınan Minamata hastası sayısı ile belirti gösteren kişi sayısı arasındaki fark, tanı ölçütleri tartışmasının konusudur; dosya kesin bir sayı vermez. (3) Needleman'a yöneltilen suistimal suçlaması 1993'te reddedildi; sonuçları sonraki bağımsız çalışmalarla doğrulandı. (4) Dosya iki olayı aynı mekanizmanın farklı ölçeklerdeki örnekleri olarak ele alır; olayların büyüklükleri karşılaştırılmaz.",
     "pairMechanism": "Endüstriyel zararı gösteren hekim ve araştırmacı bulgularının şirket kararıyla gizlenmesi ya da endüstriyle bağlantılı suçlamalarla itibarsızlaştırılmaya çalışılması; bedelin en çok çocuklar ve yoksul topluluklarca ödenmesi.",
@@ -3737,7 +3793,7 @@
       "Dilovası araştırmasına katılan anneler ve bebekleri; araştırma etiği gereği adları gizlidir"
     ],
     "direnis_ve_karsi_bellek": "Göğüs hastalıkları ve halk sağlığı uzmanlarının köylerde toprak örneği ve radyografi taramaları; Türk Mezotelyoma Çalışma Grubu ile Türkiye Halk Sağlığı Kurumu'nun Ulusal Mezotelyoma Sürveyansı ve Çevresel Asbest Maruziyeti Kontrol Programı (TUNMES) ve Türkiye Asbest Kontrolü Stratejik Planı (2012); Türk Tabipleri Birliği'nin Dilovası Raporu (2011) ve bölgenin pilot bölge ilan edilmesi önerisi; meslektaşların Hamzaoğlu ile dayanışması ve Türkiye Biyoetik Derneği'nin Araştırma Etiği Ödülü.",
-    "bugunku_izi": "2013 tarihli Asbestle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik; TUNMES verilerine göre 2008–2012'de 5.617 doğrulanmış mezotelyoma olgusu saptandı, 379 köyde maruziyet sürüyordu ve 158.068 kişi yüksek riskli alanlarda yaşıyordu (Metintaş vd., 2017); deprem sonrası enkaz kaldırma ve kentsel dönüşümde asbest riski (Direniş sayfasındaki 2010–2013 kilometre taşı); bilimsel halk sağlığı bulgularını kamuyla paylaşma özgürlüğünün sağlık hakkının parçası sayılması.",
+    "bugunku_izi": "2013 tarihli Asbestle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik; TUNMES verilerine göre 2008–2012'de 5.617 doğrulanmış mezotelyoma olgusu saptandı, 379 köyde maruziyet sürüyordu ve 158.068 kişi yüksek riskli alanlarda yaşıyordu (Metintaş vd., 2017); deprem sonrası enkaz kaldırma ve kentsel dönüşümde asbest riski (Direniş sayfasındaki 2010–2013 kilometre taşı); bilimsel halk sağlığı bulgularını kamuyla paylaşma özgürlüğünün sağlık hakkının parçası sayılması. Erken uyarının cezalandırılmasının bir salgın sırasında aldığı biçim için bkz. Li Wenliang dosyası.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "Dilovası ağır metal bulguları küçük örneklemli bir ön rapora (Hamzaoğlu vd., 2014), ölüm nedenleri çalışması ise tanımlayıcı bir analize (2011) dayanır; bu çalışmalar tek tek kanser olgularıyla nedensellik kurmaz. Dosya bulguların kesinliğini değil, bulguyu açıklayan hekime yönelik idari ve hukuki tepkiyi ve kamunun bilme hakkını belgeler. Asbest ve erionit ile mezotelyoma arasındaki ilişki uluslararası hakemli literatürde sağlamdır; ulusal insidans tahminleri yönteme göre değişir. \"Şarlatan\" nitelemesiyle ilgili yargı süreci farklı aşamalarda farklı sonuçlanmıştır; dosya bu süreci sonuç bildirmeden anar.",
     "kaynaklar": [
@@ -4088,7 +4144,7 @@
       "Carletta Tilousi ve diyabet tedavisi umuduyla kan örneği veren Havasupai Kabilesi üyeleri"
     ],
     "direnis_ve_karsi_bellek": "Carletta Tilousi ve Havasupai Kabilesi'nin 7 yıl süren yargı mücadelesi (Havasupai Tribe v. Arizona Board of Regents, 2008/2010); yerli halkların genetik veri üzerinde söz ve geri çekme hakkı tanıyan kademeli onam (tiered consent) ve CARE Veri Yönetişimi İlkeleri.",
-    "bugunku_izi": "Modern biyobankacılıkta 'tek bir genel imzanın her gelecek araştırmayı kapsayamayacağı' ilkesi, çok basamaklı onam formları ve topluluk temelli veri egemenliği.",
+    "bugunku_izi": "Modern biyobankacılıkta 'tek bir genel imzanın her gelecek araştırmayı kapsayamayacağı' ilkesi, çok basamaklı onam formları ve topluluk temelli veri egemenliği. Genetik verinin onam kapsamı dışında kullanılmasının ulusal ölçekteki karşılığı için bkz. İzlanda Sağlık Veritabanı dosyası.",
     "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
     "belirsizlik_ve_sinir": "Uzlaşma metni üniversite açısından yasal kusur ikrarı içermemiş olsa da, vaka küresel biyoetik ve NEJM literatüründe ikincil biyolojik örnek kullanım sınırlarının dönüm noktası olarak kabul edilir.",
     "kaynaklar": [
@@ -4220,7 +4276,7 @@
     ],
     "arastirma_notu_adsizlik": "Dava kamu yararına bir yüksek mahkeme kararıyla görünür oldu; buna karşılık ölen kişilerin verilerinin aktarılması konusunda itiraz hakkını bilmeyen veya kullanmayan yurttaşların kapsamı doğrudan kayıtlı değildir.",
     "direnis_ve_karsi_bellek": "Hekimler, akademisyenler ve yurttaşların oluşturduğu Mannvernd (Bilimde ve Tıpta Etik İçin İzlandalılar Derneği), varsayılan rıza modeline karşı kapsamlı bir kamuoyu ve etik itirazı yürüttü. Guðmundsdóttir kararı, biyobanka ve büyük sağlık verisi yönetişiminde uluslararası bir emsal oluşturdu.",
-    "bugunku_izi": "Ulusal elektronik sağlık kayıtlarının, biyobankaların ve yapay zekâ eğitim veri setlerinin ikincil kullanımında açık onam, veri güvenliği ve ailevi genetik mahremiyet tartışmaları sürerken, Guðmundsdóttir kararı yalnızca yaşayan bireyin değil bağlantılı akrabaların da veri öznelliğini hatırlatan temel referanstır.",
+    "bugunku_izi": "Ulusal elektronik sağlık kayıtlarının, biyobankaların ve yapay zekâ eğitim veri setlerinin ikincil kullanımında açık onam, veri güvenliği ve ailevi genetik mahremiyet tartışmaları sürerken, Guðmundsdóttir kararı yalnızca yaşayan bireyin değil bağlantılı akrabaların da veri öznelliğini hatırlatan temel referanstır. Genetik örneklerin onam kapsamı dışında kullanılmasının bir topluluk üzerindeki etkisi için bkz. Havasupai dosyası.",
     "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
     "belirsizlik_ve_sinir": "(1) İzlanda Yüksek Mahkemesi, genomik araştırmaların kendisini veya şifreleme güvenliğini bütünüyle reddetmemiş; yasadaki tıbbi veri aktarım koşullarının belirsizliğini ve ölen babanın verisinin yaşayan kızın anayasal mahremiyetini (Madde 71) zedelediğini tespit etmiştir. (2) deCODE genetics daha sonraki çalışmalarını ayrı ve açık rızaya (opt-in) dayalı biyobanka süreçleriyle sürdürmüştür. (3) Dosya, ticari ve kamusal veri kullanımını yasaklamayı değil, açık onam ve yasal kesinlik standartlarını vurgular.",
     "kaynaklar": [
@@ -4437,7 +4493,7 @@
     ],
     "arastirma_notu_adsizlik": "Etkilenen hastalar bireysel dava dosyaları ve toplu advers olay raporları dışında tek tek adlandırılmaz. Dosya kurumsal süreçleri hakemli yeniden analizler ve resmî hukuki uzlaşma kayıtları üzerinden aktarır.",
     "direnis_ve_karsi_bellek": "Uluslararası Tıp Dergisi Editörleri Komitesi (ICMJE) 2004–2005'te hasta alımından önce halka açık kayıt şartını getirdi. ABD Kongresi 2007'de FDAAA Madde 801 ile ClinicalTrials.gov üzerinden sonuç bildirimini yasal zorunluluk hâline getirdi. Bağımsız araştırmacıların başlattığı RIAT (Görünmez ve Terk Edilmiş Deneyleri Geri Kazandırma) girişimi, 2015'te Çalışma 329'u ham verilerden yeniden yayımlayarak örnek oluşturdu.",
-    "bugunku_izi": "GlaxoSmithKline'ın Temmuz 2012'deki 3 milyar dolarlık ABD Adalet Bakanlığı uzlaşması (hukuka aykırı tanıtım ve güvenlik verisi bildirim ihmalleri dâhil) ile rofekoksib sonrası reformlar kanıt şeffaflığını dönüştürdü. Bununla birlikte Zarin ve ark. (NEJM, 2019), ClinicalTrials.gov sonuç bildiriminde uyum açıklarının sürdüğünü ve bağımsız denetimin hâlâ gerekli olduğunu göstermektedir.",
+    "bugunku_izi": "GlaxoSmithKline'ın Temmuz 2012'deki 3 milyar dolarlık ABD Adalet Bakanlığı uzlaşması (hukuka aykırı tanıtım ve güvenlik verisi bildirim ihmalleri dâhil) ile rofekoksib sonrası reformlar kanıt şeffaflığını dönüştürdü. Bununla birlikte Zarin ve ark. (NEJM, 2019), ClinicalTrials.gov sonuç bildiriminde uyum açıklarının sürdüğünü ve bağımsız denetimin hâlâ gerekli olduğunu göstermektedir. Aynı dönemde ABD'deki opioid krizi, ticari tanıtımın risk bilgisinin önüne geçmesinin halk sağlığına bedelini gösterdi. Purdue Pharma'nın 1996'da piyasaya sürdüğü uzun etkili oksikodon OxyContin yoğun biçimde pazarlandı ve satışları 1996'daki 48 milyon dolardan 2000'de yaklaşık 1,1 milyar dolara çıktı; Mayıs 2007'de Purdue'nun bağlı şirketi ve üç yöneticisi, ilacın öteki opioidlerden daha az bağımlılık yaptığını ve kötüye kullanıma daha az elverişli olduğunu ileri sürerek yanlış markalama suçunu kabul etti (Van Zee, 2009). Kasım 2020'de Purdue Pharma, ABD'yi dolandırmaya ve Gıda, İlaç ve Kozmetik Yasası'nı ihlale yönelik komplo ile iki ayrı yasa dışı geri ödeme (rüşvet) komplosu suçlamasını kabul etti (ABD Adalet Bakanlığı, 2020). Çalışma 329 ve Vioxx'ta olduğu gibi burada da sorun, ilacın risklerine dair bilginin satış stratejisinin hizmetine sokulmasıydı.",
     "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
     "belirsizlik_ve_sinir": "(1) 2012 GSK ve 2011 Merck/Vioxx ABD Adalet Bakanlığı uzlaşmaları farklı tanıtım, fiyatlandırma ve veri bildirim başlıklarını birlikte kapsar; yalnızca tek bir makaleye indirgenemez. (2) Dosya ilaç endüstrisinin bütününü değil, yayımlanan klinik kanıtın eksik, seçici veya gölge yazarlıkla üretilmesi mekanizmasını ve şeffaflık reformlarını inceler. (3) Geriye dönük değerlendirmeler ham verilere erişim sağlandığında mümkün olmuştur.",
     "kaynaklar": [
@@ -4482,6 +4538,20 @@
         "kanit_notu": "FDAAA 2007 sonrasında ClinicalTrials.gov sonuç bildirimindeki ilerlemeyi ve süren uyum boşluklarını belgeleyen 10 yıllık analiz.",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8591666/",
         "url_etiketi": "PubMed Central"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "A. Van Zee, 'The Promotion and Marketing of OxyContin: Commercial Triumph, Public Health Tragedy', American Journal of Public Health, 99(2), 2009, 221–227 (DOI: 10.2105/AJPH.2007.131714; PMC2622774)",
+        "kanit_notu": "OxyContin'in 1996 sonrası pazarlama stratejisini, satış artışını ve Mayıs 2007'deki yanlış markalama suç ikrarını belgeler.",
+        "url": "https://doi.org/10.2105/AJPH.2007.131714",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Resmî Kurum Açıklaması",
+        "referans": "ABD Adalet Bakanlığı, 'Opioid Manufacturer Purdue Pharma Pleads Guilty to Fraud and Kickback Conspiracies' (24 Kasım 2020)",
+        "kanit_notu": "Purdue Pharma'nın dolandırıcılık ve mevzuat ihlaline yönelik komplo ile iki geri ödeme komplosu suçlamasını federal mahkemede kabul ettiğini duyuran resmî açıklamadır.",
+        "url": "https://www.justice.gov/archives/opa/pr/opioid-manufacturer-purdue-pharma-pleads-guilty-fraud-and-kickback-conspiracies",
+        "url_etiketi": "U.S. Department of Justice"
       }
     ],
     "inclusion": {
@@ -4864,7 +4934,7 @@
     ],
     "arastirma_notu_adsizlik": "Li'nin adı ölümünün ardından geniş bir kamusal yasla bilinir hâle geldi; salgının ilk haftalarında hastalanan sağlık çalışanlarının çoğu ise yalnızca resmî sayılarda görünür.",
     "direnis_ve_karsi_bellek": "Li'nin ölümü Çin'de geniş bir yasa ve yerel makamların ilk tepkisine yönelik eleştirilere yol açtı; Ulusal Sağlık Komisyonu ve ilgili kurumlar 4 Mart 2020'de Li'yi salgınla mücadelede öne çıkan sağlık çalışanları arasında onurlandırdı. Uluslararası tıp dergileri Li'yi erken bildirimin ve cephe sağlık çalışanlarının yüzü olarak andı.",
-    "bugunku_izi": "COVID-19 deneyiminin ardından Dünya Sağlık Asamblesi Haziran 2024'te Uluslararası Sağlık Tüzüğü'nde (2005) değişiklikler kabul etti; değişiklikler 19 Eylül 2025'te yürürlüğe girdi. Salgınların erken saptanması, açık ve hızlı bildirime ve sağlık çalışanlarının uyarılarının cezalandırılmak yerine değerlendirilmesine bağlıdır; bu ilke, sınır tanımayan salgınlara karşı ortak güvenliğin temelidir.",
+    "bugunku_izi": "COVID-19 deneyiminin ardından Dünya Sağlık Asamblesi Haziran 2024'te Uluslararası Sağlık Tüzüğü'nde (2005) değişiklikler kabul etti; değişiklikler 19 Eylül 2025'te yürürlüğe girdi. Salgınların erken saptanması, açık ve hızlı bildirime ve sağlık çalışanlarının uyarılarının cezalandırılmak yerine değerlendirilmesine bağlıdır; bu ilke, sınır tanımayan salgınlara karşı ortak güvenliğin temelidir. Bildirimin ve sorumluluğun kabulünün geciktirilmesi, salgının kaynağı bir kurum olduğunda da görülür. Ekim 2010'da Haiti'de, bir yüzyılı aşkın süredir kolera bildirilmemiş bir ülkede salgın başladı. Fransız ve Haitili araştırmacıların saha soruşturması, ilk kümelenmenin Mirebalais yakınında sanitasyonu yetersiz bir Birleşmiş Milletler kampının yanında ortaya çıktığını ve bulguların, salgının bu askerî kampın aşağısında Artibonite Nehri ile kollarından birinin kirlenmesiyle tetiklendiğini güçlü biçimde düşündürdüğünü bildirdi (Piarroux vd., 2011). Salgının başlamasından altı yıl sonra, 1 Aralık 2016'da BM Genel Sekreteri Ban Ki-moon Genel Kurul'da Haiti halkından özür diledi; BM'nin salgına ve yayılmasına karşı yeterince şey yapmadığını söyledi ve örgütün rolünden duyduğu derin üzüntüyü dile getirdi, ancak salgının kaynağını doğrudan barış gücüne bağlamadı. Uyarıyı yapanın susturulması ya da bulguların bastırılması örüntüsünün daha önceki örnekleri için bkz. Minamata, Alice Stewart ve asbest dosyaları.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "(1) Uyarı mesajının içeriği ve polis görüşmesinin ayrıntıları resmî soruşturma raporunun aktarımı ve dönemin yayınları üzerinden verilir. (2) Erken uyarının değerlendirilmesindeki gecikmenin salgının seyrine etkisi ölçülemez; dosya nedensellik iddiasında bulunmaz. (3) Dosya kolluk görevlileri için bireysel ad vermez ve salgının kökenine ilişkin tartışmalara girmez.",
     "kaynaklar": [
@@ -4902,6 +4972,20 @@
         "kanit_notu": "Wuhan polisinin kınamayı geri aldığını ve aileden özür dilediğini aktarır.",
         "url": "https://www.rfa.org/english/news/china/wuhan-doctor-03202020122023.html",
         "url_etiketi": "Radio Free Asia"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "R. Piarroux vd., 'Understanding the Cholera Epidemic, Haiti', Emerging Infectious Diseases, 17(7), 2011, 1161–1168 (DOI: 10.3201/eid1707.110059; PMC3381400)",
+        "kanit_notu": "Fransız-Haitili saha soruşturmasının uzay-zamansal analiziyle ilk kümelenmenin Mirebalais'deki BM kampının yanında başladığını ve Artibonite'nin kirlenmesinin salgını tetiklediğini güçlü biçimde düşündürdüğünü bildirir.",
+        "url": "https://doi.org/10.3201/eid1707.110059",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Uluslararası Kurum Belgesi",
+        "referans": "Birleşmiş Milletler, 'Secretary-General Apologizes for United Nations Role in Haiti Cholera Epidemic, Urges International Funding of New Response to Disease' (SG/SM/18323, 1 Aralık 2016)",
+        "kanit_notu": "Genel Sekreter Ban Ki-moon'un Genel Kurul konuşmasında Haiti halkından özür dilediğini ve yaklaşık 400 milyon dolarlık iki aşamalı yeni yaklaşımı açıkladığını kaydeder.",
+        "url": "https://press.un.org/en/2016/sgsm18323.doc.htm",
+        "url_etiketi": "UN Press"
       }
     ],
     "inclusion": {

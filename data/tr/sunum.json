@@ -7,11 +7,11 @@
       "sira": 1,
       "bolum_etiketi": "BÖLÜM I · GİRİŞ VE KAVRAMSAL ÇERÇEVE",
       "baslik": "Tıbbın Hafızası: Beden, İktidar ve Adil Tıp İçin Dijital Arşiv",
-      "alt_baslik": "Antik çağdan 21. yüzyıl algoritmalarına uzanan 75 belgeli vaka, 14 nesne, 44 gölge arşiv kaydı (24 isim + 20 boş çerçeve) ve 43 etik dönüm noktası.",
+      "alt_baslik": "Antik çağdan 21. yüzyıl algoritmalarına uzanan 75 belgeli vaka, 17 nesne, 54 gölge arşiv kaydı (27 isim + 27 boş çerçeve) ve 49 etik dönüm noktası.",
       "tema": "koyu",
       "vurgulu_metrikler": [
         "75 Belgeli Vaka (Antik Çağ–Günümüz)",
-        "43 Etik Eşik (1900–2026)",
+        "49 Etik Eşik (MÖ ~1750–2026)",
         "TR & EN Açık Erişim Arşivi"
       ],
       "maddeler": [
@@ -60,7 +60,7 @@
         },
         {
           "baslik": "Sergi Mimarisi",
-          "aciklama": "Nesnelerin Faturası (14), Gölge Arşiv (24+20), Zaman & Mekân Atlası (75), Direniş & Etik (43), Adil Tıp Rehberi ve Metodoloji salonları tek kronolojik omurgada birleşir."
+          "aciklama": "Nesnelerin Faturası (17), Gölge Arşiv (27+27), Zaman & Mekân Atlası (75), Direniş & Etik (49), Adil Tıp Rehberi ve Metodoloji salonları tek kronolojik omurgada birleşir."
         }
       ],
       "alt_not": "Her vaka dosyası tarihsel bağlamı, doğrudan zarar görenleri ve ortaya çıkardığı hukuki-etik kazanımı birlikte sergiler.",
@@ -95,7 +95,7 @@
         },
         {
           "baslik": "Nesnelerin Faturası",
-          "aciklama": "On dört gündelik klinik araç ve belge (spekulum, sülfonamid şişesi, HeLa kültürü, doğum kontrol hapı, rahim içi araç, nabız oksimetresi, 1900 sarı humma sözleşmesi, talidomid tableti, kinin tableti ve 5 arşiv nesnesi daha) nesne tarihi üzerinden okunur."
+          "aciklama": "On yedi gündelik klinik araç ve belge (spekulum, sülfonamid şişesi, HeLa kültürü, doğum kontrol hapı, rahim içi araç, nabız oksimetresi, 1900 sarı humma sözleşmesi, talidomid tableti, kinin tableti, cam şırınga, Pernkopf atlası ve 6 arşiv nesnesi daha) nesne tarihi üzerinden okunur."
         },
         {
           "baslik": "Küresel & Yerel Bütünlük",
@@ -514,18 +514,18 @@
     {
       "sira": 15,
       "bolum_etiketi": "BÖLÜM II · TARİHSEL İNCELEME",
-      "baslik": "1900–2026 Direniş Çizelgesi: İtirazlarla Yazılan Hukuk",
+      "baslik": "MÖ ~1750–2026 Direniş Çizelgesi: İtirazlarla Yazılan Hukuk",
       "alt_baslik": "Tıbbi etik ilkeler kendiliğinden olgunlaşmadı; her madde itiraz eden hekimlerin, hasta örgütlerinin ve hayatta kalanların mücadelesiyle yürürlüğe girdi.",
       "tema": "acik",
       "vurgulu_metrikler": [
-        "43 Dönüm Noktası (1900–2026)",
+        "49 Dönüm Noktası (MÖ ~1750–2026)",
         "Hasta & Hekim Etik İtirazı",
         "Hukuki & Kurumsal Kazanımlar"
       ],
       "maddeler": [
         {
-          "baslik": "1900–1964: İlk Yasal ve Etik Çerçeveler",
-          "aciklama": "1900 Prusya ve 1931 Alman Richtlinien yönergelerinden 1947 Nürnberg Kodu'na, 1961 Türkiye 224 sayılı Kanunu ve 1962 Kefauver-Harris ile 1964 Helsinki Bildirgesi'ne uzanan temeller."
+          "baslik": "MÖ ~1750–1964: Antik Kodlardan İlk Yasal ve Etik Çerçevelere",
+          "aciklama": "Hammurabi Kanunları, Hipokrat Yemini, Ruha'lı hekim Er-Ruhâvî'nin Edebü't-Tabîb'i, 1847 AMA Kodu ve 1886'da Bulaşıcı Hastalıklar Yasalarını kaldırtan kadın hareketinden 1900 Prusya ve 1931 Alman yönergelerine, 1947 Nürnberg Kodu'na, 1961 Türkiye 224 sayılı Kanunu ve 1962 Kefauver-Harris ile 1964 Helsinki Bildirgesi'ne uzanan temeller."
         },
         {
           "baslik": "1973–1998: Kurumsal Denetim ve Hasta Hakları",
@@ -689,7 +689,7 @@
       "alt_baslik": "Adı arşivlerde geri verilen tanıklara, etik itirazıyla tıbbı dönüştüren sağlık emekçilerine, araştırmacılara ve hak savunucularına saygıyla.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "75 Vaka · 373 Vaka Kaynağı + 43 Etik Eşik (416 Kayıt)",
+        "75 Vaka · 385 Vaka Kaynağı + 49 Etik Eşik (434 Kayıt)",
         "CC BY-NC-SA 4.0 Açık Erişim",
         "TR & EN Çift Dilli Sergi"
       ],
@@ -704,7 +704,7 @@
         },
         {
           "baslik": "Kalıcı Çevrimiçi Arşiv",
-          "aciklama": "Tüm 75 vaka dosyasına, APA/BibTeX atıf kartlarına, 16 birincil belge seçkisine (4'ü Osmanlı Arşivi belgesi olmak üzere 15 büyütülebilir tıpkıbasım), coğrafi haritaya ve açık arşiv kapılarına hafiza.saglikhakki.net üzerinden erişebilirsiniz."
+          "aciklama": "Tüm 75 vaka dosyasına, APA/BibTeX atıf kartlarına, 16 birincil belge seçkisine (4'ü Osmanlı Arşivi belgesi olmak üzere 15 büyütülebilir tıpkıbasım ve DSÖ bildirgesi için 1 editoryal belge kartı), coğrafi haritaya ve açık arşiv kapılarına hafiza.saglikhakki.net üzerinden erişebilirsiniz."
         }
       ],
       "alt_not": "Sağlık Hakkı Derneği · Hafıza Merkezi – Hafıza ve Gençlik Programı · bilgi@saglikhakki.net · hafiza.saglikhakki.net · DOI: 10.5281/zenodo.25111010",

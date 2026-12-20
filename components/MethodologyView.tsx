@@ -208,11 +208,13 @@ export function MethodologyView({
                   "E-a · Tek konu: Her dosya tek bir olayı ya da tek bir mekanizmayı anlatır. Birden fazla olay, ancak ortak tıbbi özne ve ortak mekanizma özette açıkça yazıldığında aynı dosyada yer alır (karşılaştırmalı çiftler, ör. Lübeck BCG ve Elixir Sulfanilamide).",
                   "E-b · Hassasiyet sınıfı: Her dosya Düşük, Orta ya da Yüksek hassasiyet etiketi alır. Yüksek sınıftaki dosyalar yayından önce Danışma Kurulu onayından geçer ve kişi fotoğrafı yerine editoryal plaka kullanır.",
                   "E-c · Gözden geçirme: Kurala uyum her sürümde kontrol edilir. Uymayan dosya daraltılır ya da arşivden çıkarılır; çıkarma gerekçesiyle sürüm notuna yazılır.",
+                  "E-d · Biçim seçimi: Ölçütlere uyan ama mevcut bir dosyadan ayrı bir mekanizma taşımayan olay, o dosyada karşılaştırma paragrafı olarak yer alır; anlamı bir kişinin adında toplanan hikâye Gölge Arşiv'e girer. Konu dışı kalan ya da arşivin odağını dağıtacak olaylar alınmaz.",
                 ]
               : [
                   "R-a · Single subject: Each dossier covers one event or one mechanism. Several events share a dossier only when their common medical actor and common mechanism are stated explicitly in the summary (comparative pairs, e.g. Lübeck BCG and Elixir Sulfanilamide).",
                   "R-b · Sensitivity tier: Every dossier is tagged Low, Medium or High sensitivity. High-tier dossiers pass Advisory Board review before publication and use an editorial plate instead of photographs of people.",
                   "R-c · Review: Compliance is checked at every release. A non-compliant dossier is narrowed or withdrawn, and a withdrawal is recorded with its rationale in the release notes.",
+                  "R-d · Format: An event that meets the criteria but carries no mechanism distinct from an existing dossier appears in that dossier as a comparative paragraph; a story whose meaning gathers around one person's name enters the Shadow Archive. Events that are off-topic or would dilute the archive's focus are not included.",
                 ]
             ).map((rule) => (
               <li key={rule}>{rule}</li>

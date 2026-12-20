@@ -219,7 +219,16 @@
     "destekledigi_iddia": "Confirms that obstetric violence is recognized in international public-health policy as a measurable structural rights violation rather than isolated bedside friction.",
     "acik_erisim_url": "https://iris.who.int/handle/10665/134588",
     "acik_erisim_etiketi": "WHO IRIS Official Document Record",
-    "bagli_vaka_id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014"
+    "bagli_vaka_id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/who-rhr-14-23-document-card-en.jpg",
+      "alt": "Typographic document card prepared by the Health Right Association: the original title, bibliographic record and an editorial summary of the five calls of WHO statement WHO/RHR/14.23. Not the original cover; contains no WHO emblem or cover photograph.",
+      "sayfa_etiketi": "Editorial Document Card · Not the original cover",
+      "kaynak": "Health Right Association (from the WHO document's bibliographic record)",
+      "lisans": "CC BY-NC-SA 4.0",
+      "buton_etiketi": "Zoom Document Card",
+      "tur": "editoryal_kart"
+    }
   },
   {
     "id": "boa-piliyoti-1896",

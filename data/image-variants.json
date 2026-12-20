@@ -487,6 +487,42 @@
       "src": "/archive-media/w/facsimiles/uk-anatomy-act-1832-p1-full.webp"
     }
   ],
+  "/archive-media/facsimiles/who-rhr-14-23-belge-karti-tr.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/facsimiles/who-rhr-14-23-belge-karti-tr-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/facsimiles/who-rhr-14-23-belge-karti-tr-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/facsimiles/who-rhr-14-23-belge-karti-tr-960.webp"
+    },
+    {
+      "w": 1200,
+      "src": "/archive-media/w/facsimiles/who-rhr-14-23-belge-karti-tr-full.webp"
+    }
+  ],
+  "/archive-media/facsimiles/who-rhr-14-23-document-card-en.jpg": [
+    {
+      "w": 320,
+      "src": "/archive-media/w/facsimiles/who-rhr-14-23-document-card-en-320.webp"
+    },
+    {
+      "w": 640,
+      "src": "/archive-media/w/facsimiles/who-rhr-14-23-document-card-en-640.webp"
+    },
+    {
+      "w": 960,
+      "src": "/archive-media/w/facsimiles/who-rhr-14-23-document-card-en-960.webp"
+    },
+    {
+      "w": 1200,
+      "src": "/archive-media/w/facsimiles/who-rhr-14-23-document-card-en-full.webp"
+    }
+  ],
   "/archive-media/fernald-state-school.jpg": [
     {
       "w": 320,

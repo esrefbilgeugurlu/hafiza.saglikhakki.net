@@ -156,6 +156,30 @@
     "method": "pubmed_doi"
   },
   {
+    "key": "case-osmanli-cerrahi-riza-senetleri-1524-4",
+    "kind": "case",
+    "linked_id": "osmanli-cerrahi-riza-senetleri-1524",
+    "period": "1527–1677",
+    "tier_label": "Akademik Ansiklopedi Maddesi",
+    "referans": "İlhan Kutluer, 'İshak b. Ali er-Ruhâvî', TDV İslâm Ansiklopedisi (İstanbul: TDV İslâm Araştırmaları Merkezi, 2000)",
+    "url": "https://islamansiklopedisi.org.tr/ishak-b-ali-er-ruhavi",
+    "verified_by": "Editorial Archive Audit (v2.9.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional"
+  },
+  {
+    "key": "case-osmanli-cerrahi-riza-senetleri-1524-5",
+    "kind": "case",
+    "linked_id": "osmanli-cerrahi-riza-senetleri-1524",
+    "period": "1527–1677",
+    "tier_label": "Akademik Kitap",
+    "referans": "M. Levey, Medical Ethics of Medieval Islam with Special Reference to al-Ruhāwī's 'Practical Ethics of the Physician', Transactions of the American Philosophical Society, N.S. 57(3), 1967",
+    "url": "https://search.worldcat.org/search?q=bn:9781422375891",
+    "verified_by": "Editorial Archive Audit (v2.9.0)",
+    "verified_at": "2026-12-20",
+    "method": "bibliographic_ref"
+  },
+  {
     "key": "case-cicek-asisinin-bedenleri-1721-0",
     "kind": "case",
     "linked_id": "cicek-asisinin-bedenleri-1721",
@@ -564,6 +588,42 @@
     "method": "institutional"
   },
   {
+    "key": "case-toptasi-bimarhanesi-1873-6",
+    "kind": "case",
+    "linked_id": "toptasi-bimarhanesi-1873",
+    "period": "1873–1927",
+    "tier_label": "Kurum Raporu (Sivil Toplum Kuruluşu)",
+    "referans": "Mental Disability Rights International (MDRI), Behind Closed Doors: Human Rights Abuses in the Psychiatric Facilities, Orphanages and Rehabilitation Centers of Turkey (2005; 28 Eylül 2005'te İstanbul'da açıklandı)",
+    "url": "https://www.driadvocacy.org/reports/behind-closed-doors-human-rights-abuses-psychiatric-facilities-orphanages-and",
+    "verified_by": "Editorial Archive Audit (v2.9.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional"
+  },
+  {
+    "key": "case-toptasi-bimarhanesi-1873-7",
+    "kind": "case",
+    "linked_id": "toptasi-bimarhanesi-1873",
+    "period": "1873–1927",
+    "tier_label": "Uluslararası Kurum Raporu (Avrupa Konseyi CPT)",
+    "referans": "Avrupa Konseyi İşkencenin Önlenmesi Komitesi (CPT), Report to the Turkish Government on the visit to Turkey carried out from 7 to 14 December 2005, CPT/Inf (2006) 30, para. 61–68",
+    "url": "https://rm.coe.int/168069824a",
+    "verified_by": "Editorial Archive Audit (v2.9.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional"
+  },
+  {
+    "key": "case-toptasi-bimarhanesi-1873-8",
+    "kind": "case",
+    "linked_id": "toptasi-bimarhanesi-1873",
+    "period": "1873–1927",
+    "tier_label": "Hakemli Makale",
+    "referans": "Ö. Saatçioğlu & N. B. Tomruk, 'Practice of electroconvulsive therapy at the research and training hospital in Turkey', Social Psychiatry and Psychiatric Epidemiology, 43(8), 2008 (DOI: 10.1007/s00127-008-0351-z)",
+    "url": "https://doi.org/10.1007/s00127-008-0351-z",
+    "verified_by": "Editorial Archive Audit (v2.9.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
+  },
+  {
     "key": "case-gluck-forssmann-yenilik-ve-hiyerarsi-1890-0",
     "kind": "case",
     "linked_id": "gluck-forssmann-yenilik-ve-hiyerarsi-1890",
@@ -729,6 +789,30 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/2056169/",
     "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-britanya-hindistani-veba-kamplari-1897-4",
+    "kind": "case",
+    "linked_id": "britanya-hindistani-veba-kamplari-1897",
+    "period": "1896–1907",
+    "tier_label": "Hakemli Makale",
+    "referans": "K. H. Lee, D. T. Wong, T. M. Ho & K. H. Ng, 'Dr Wu Lien-teh: modernising post-1911 China's public health service', Singapore Medical Journal, 55(2), 2014, 99–102 (DOI: 10.11622/smedj.2014025; PMC4291938)",
+    "url": "https://doi.org/10.11622/smedj.2014025",
+    "verified_by": "Editorial Archive Audit (v2.9.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-britanya-hindistani-veba-kamplari-1897-5",
+    "kind": "case",
+    "linked_id": "britanya-hindistani-veba-kamplari-1897",
+    "period": "1896–1907",
+    "tier_label": "Hakemli Makale",
+    "referans": "C. Lynteris, 'Plague Masks: The Visual Emergence of Anti-Epidemic Personal Protection Equipment', Medical Anthropology, 37(6), 2018, 442–457 (DOI: 10.1080/01459740.2017.1423072)",
+    "url": "https://doi.org/10.1080/01459740.2017.1423072",
+    "verified_by": "Editorial Archive Audit (v2.9.0)",
+    "verified_at": "2026-12-20",
     "method": "pubmed_doi"
   },
   {
@@ -2072,6 +2156,18 @@
     "referans": "Éducaloi, 'A Class Action for Victims of the MKULTRA Program' (2025) — Tanny c. Royal Victoria Hospital, 2025 QCCS 3590 izin kararının özeti",
     "url": "https://educaloi.qc.ca/en/legal-news/a-class-action-for-victims-of-the-mkultra-program/",
     "verified_by": "Editorial Archive Audit (v2.7.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional"
+  },
+  {
+    "key": "case-porton-down-ve-montreal-guvenlik-deneyleri-1953-7",
+    "kind": "case",
+    "linked_id": "porton-down-ve-montreal-guvenlik-deneyleri-1953",
+    "period": "1948–1965 (Hesaplaşma: 1986–2025)",
+    "tier_label": "Mahkeme Kararı",
+    "referans": "Orlikow v. United States, 682 F. Supp. 77 (D.D.C., 19 Ocak 1988)",
+    "url": "https://leagle.com/decision/1988759682fsupp771735",
+    "verified_by": "Editorial Archive Audit (v2.9.0)",
     "verified_at": "2026-12-20",
     "method": "institutional"
   },
@@ -3876,6 +3972,30 @@
     "method": "pubmed_doi"
   },
   {
+    "key": "case-calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001-6",
+    "kind": "case",
+    "linked_id": "calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001",
+    "period": "2000–2015",
+    "tier_label": "Hakemli Makale",
+    "referans": "A. Van Zee, 'The Promotion and Marketing of OxyContin: Commercial Triumph, Public Health Tragedy', American Journal of Public Health, 99(2), 2009, 221–227 (DOI: 10.2105/AJPH.2007.131714; PMC2622774)",
+    "url": "https://doi.org/10.2105/AJPH.2007.131714",
+    "verified_by": "Editorial Archive Audit (v2.9.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001-7",
+    "kind": "case",
+    "linked_id": "calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001",
+    "period": "2000–2015",
+    "tier_label": "Resmî Kurum Açıklaması",
+    "referans": "ABD Adalet Bakanlığı, 'Opioid Manufacturer Purdue Pharma Pleads Guilty to Fraud and Kickback Conspiracies' (24 Kasım 2020)",
+    "url": "https://www.justice.gov/archives/opa/pr/opioid-manufacturer-purdue-pharma-pleads-guilty-fraud-and-kickback-conspiracies",
+    "verified_by": "Editorial Archive Audit (v2.9.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional"
+  },
+  {
     "key": "case-hwang-ve-he-embriyo-arastirmasi-2004-0",
     "kind": "case",
     "linked_id": "hwang-ve-he-embriyo-arastirmasi-2004",
@@ -4236,6 +4356,30 @@
     "method": "institutional"
   },
   {
+    "key": "case-li-wenliang-salgin-ve-bildirim-yukumlulugu-2020-5",
+    "kind": "case",
+    "linked_id": "li-wenliang-salgin-ve-bildirim-yukumlulugu-2020",
+    "period": "2019–2025",
+    "tier_label": "Hakemli Makale",
+    "referans": "R. Piarroux vd., 'Understanding the Cholera Epidemic, Haiti', Emerging Infectious Diseases, 17(7), 2011, 1161–1168 (DOI: 10.3201/eid1707.110059; PMC3381400)",
+    "url": "https://doi.org/10.3201/eid1707.110059",
+    "verified_by": "Editorial Archive Audit (v2.9.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi"
+  },
+  {
+    "key": "case-li-wenliang-salgin-ve-bildirim-yukumlulugu-2020-6",
+    "kind": "case",
+    "linked_id": "li-wenliang-salgin-ve-bildirim-yukumlulugu-2020",
+    "period": "2019–2025",
+    "tier_label": "Uluslararası Kurum Belgesi",
+    "referans": "Birleşmiş Milletler, 'Secretary-General Apologizes for United Nations Role in Haiti Cholera Epidemic, Urges International Funding of New Response to Disease' (SG/SM/18323, 1 Aralık 2016)",
+    "url": "https://press.un.org/en/2016/sgsm18323.doc.htm",
+    "verified_by": "Editorial Archive Audit (v2.9.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional"
+  },
+  {
     "key": "case-bugunun-karanlik-odalari-veri-onyargisi-0",
     "kind": "case",
     "linked_id": "bugunun-karanlik-odalari-veri-onyargisi",
@@ -4474,6 +4618,78 @@
     "verified_by": "Editorial Archive Audit (v2.5.1)",
     "verified_at": "2026-12-18",
     "method": "primary_archive"
+  },
+  {
+    "key": "milestone-hammurabi-hekim-ucret-ve-ceza-maddeleri-mo1750",
+    "kind": "milestone",
+    "linked_id": "hammurabi-hekim-ucret-ve-ceza-maddeleri-mo1750",
+    "period": "MÖ ~1750",
+    "tier_label": "Yasal Düzenleme / Mevzuat",
+    "referans": "Hammurabi Kanunları, Musée du Louvre, Doğu Eski Eserleri Bölümü, Sb 8 (bazalt stel, MÖ ~1750), §§ 215–223",
+    "url": "https://collections.louvre.fr/en/ark:/53355/cl010174436",
+    "verified_by": "Editorial Archive Audit (v2.9.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional"
+  },
+  {
+    "key": "milestone-hipokrat-yemini-mo4yy",
+    "kind": "milestone",
+    "linked_id": "hipokrat-yemini-mo4yy",
+    "period": "MÖ 5.–4. yy (tahmini)",
+    "tier_label": "Meslek Etik Kodu",
+    "referans": "Hipokrat Yemini, Michael North çevirisi (ABD Ulusal Tıp Kütüphanesi, 2002), 'Greek Medicine' sayfası",
+    "url": "https://www.nlm.nih.gov/hmd/topics/greek-medicine/index.html",
+    "verified_by": "Editorial Archive Audit (v2.9.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional"
+  },
+  {
+    "key": "milestone-ruhavi-edebut-tabib-10yy",
+    "kind": "milestone",
+    "linked_id": "ruhavi-edebut-tabib-10yy",
+    "period": "9.–10. yy (931'den önce)",
+    "tier_label": "Meslek Etik Kodu",
+    "referans": "İlhan Kutluer, 'İshak b. Ali er-Ruhâvî', TDV İslâm Ansiklopedisi (2000); İngilizce çeviri: M. Levey, Medical Ethics of Medieval Islam with Special Reference to al-Ruhāwī's 'Practical Ethics of the Physician' (1967)",
+    "url": "https://islamansiklopedisi.org.tr/ishak-b-ali-er-ruhavi",
+    "verified_by": "Editorial Archive Audit (v2.9.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional"
+  },
+  {
+    "key": "milestone-anatomi-yasasi-ruhsat-ve-denetim-1832",
+    "kind": "milestone",
+    "linked_id": "anatomi-yasasi-ruhsat-ve-denetim-1832",
+    "period": "1832",
+    "tier_label": "Ulusal Mevzuat / Beden Özerkliği",
+    "referans": "Anatomy Act 1832 (2 & 3 Will. 4 c. 75), UK Parliament",
+    "url": "https://www.legislation.gov.uk/ukpga/Will4/2-3/75/contents",
+    "verified_by": "Editorial Archive Audit (v2.9.0)",
+    "verified_at": "2026-12-20",
+    "method": "primary_archive"
+  },
+  {
+    "key": "milestone-ama-tip-etigi-kodu-1847",
+    "kind": "milestone",
+    "linked_id": "ama-tip-etigi-kodu-1847",
+    "period": "1847",
+    "tier_label": "Meslek Etik Kodu",
+    "referans": "Code of Ethics of the American Medical Association, adopted May 1847 (Philadelphia: T. K. and P. G. Collins, 1848)",
+    "url": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-63310410R-bk",
+    "verified_by": "Editorial Archive Audit (v2.9.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional"
+  },
+  {
+    "key": "milestone-bulasici-hastaliklar-yasalarinin-kaldirilmasi-1886",
+    "kind": "milestone",
+    "linked_id": "bulasici-hastaliklar-yasalarinin-kaldirilmasi-1886",
+    "period": "1883–1886",
+    "tier_label": "Ulusal Mevzuat / Beden Özerkliği",
+    "referans": "UK Parliament, 'Regulating sexual behaviour: the 19th century' (Living Heritage)",
+    "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/relationships/overview/sexualbehaviour19thcentury/",
+    "verified_by": "Editorial Archive Audit (v2.9.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional"
   },
   {
     "key": "milestone-prusya-insan-deneyleri-yonergesi-1900",

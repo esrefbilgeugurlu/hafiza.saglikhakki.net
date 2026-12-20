@@ -239,6 +239,36 @@
       "resmi_tarihin_golgesi": "Seferin hafızası iki yüzyıl boyunca hekim Francisco Javier de Balmis'in adıyla anıldı; aşıyı taşıyan çocuklara yolculuk boyunca bakan tek kadın sefer üyesinin adı ise kayıtlarda bile farklı yazıldı.",
       "geri_kazanilan_hafiza": "A Coruña yetimhanesinin müdiresiydi; kendi oğlu da aşıyı taşıyan çocuklar arasındaydı. Adı uzun süre 'Isabel López Gandalia' olarak anıldı; A Coruña'daki sokak adı 2017'de 'Isabel Zendal Gómez' olarak düzeltildi. Seferden sonra Meksika'da kaldı; Madrid Bölgesi bir acil durum hastanesine onun adını verdi.",
       "bagli_vaka_id": "cicek-asisinin-bedenleri-1721"
+    },
+    {
+      "id": "ronald-maddison",
+      "isim": "Ronald Maddison",
+      "rol_etiketi": "Bedel Ödeyen / Asker Denek",
+      "donem": "1933–1953",
+      "cografya": "Consett ve Porton Down, Birleşik Krallık",
+      "resmi_tarihin_golgesi": "6 Mayıs 1953'te Porton Down'da testlere 'gönüllü' olarak katılan 20 yaşındaki hava kuvvetleri teknisyeninin koluna sıvı sarin uygulandı ve Maddison aynı gün öldü; aynı yıl gizli yürütülen ölüm soruşturması olayı 'talihsiz kaza' kararıyla kapattı.",
+      "geri_kazanilan_hafiza": "Ailesinin ve Porton Down veteranlarının kampanyası sonucunda 2004'te yeniden açılan soruşturmada jüri 'hukuka aykırı öldürme' kararı verdi. Savunma Bakanlığı 2006'da bu kararı bozdurma talebinden vazgeçti ve 2008'de 360 veteranla uzlaşarak Parlamento'da yazılı özür açıkladı.",
+      "bagli_vaka_id": "porton-down-ve-montreal-guvenlik-deneyleri-1953"
+    },
+    {
+      "id": "jesse-gelsinger",
+      "isim": "Jesse Gelsinger",
+      "rol_etiketi": "Bedel Ödeyen / Araştırma Gönüllüsü",
+      "donem": "1981–1999",
+      "cografya": "Philadelphia, ABD",
+      "resmi_tarihin_golgesi": "Diyet ve ilaçla kontrol altında tutulan hafif OTC eksikliğiyle yaşayan 18 yaşındaki gönüllü, Pennsylvania Üniversitesi'ndeki bir gen tedavisi deneyinde 17 Eylül 1999'da öldü. Sonraki incelemeler, önceki çalışmalardaki ciddi yan etkilerin onam formunda yeterince paylaşılmadığını ve sorumlu araştırmacı ile üniversitenin sponsor şirkette mali payı bulunduğunu ortaya koydu.",
+      "geri_kazanilan_hafiza": "Babası Paul Gelsinger'in şeffaflık ve hesap verebilirlik çabası, FDA ve NIH'nin insan gen tedavisi denetimini yeniden yapılandırmasını hızlandırdı; akademik tıp merkezlerinde mali çıkar çatışması beyanı ve bağımsız veri güvenliği izleme kurulları güçlendirildi.",
+      "bagli_vaka_id": "jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999"
+    },
+    {
+      "id": "li-wenliang",
+      "isim": "Li Wenliang",
+      "rol_etiketi": "İhbarcı / Etik Direniş",
+      "donem": "1986–2020",
+      "cografya": "Wuhan, Çin",
+      "resmi_tarihin_golgesi": "Wuhan Merkez Hastanesi'nde göz hekimi olan Li, 30 Aralık 2019'da meslektaşlarıyla SARS benzeri vakalar konusunda uyarı paylaştı; birkaç gün sonra polis tarafından çağrıldı ve 'internette asılsız bilgi yaymak' gerekçesiyle düzenlenen kınama belgesini imzaladı.",
+      "geri_kazanilan_hafiza": "İşine dönen Li bir hastadan hastalığı kaptı ve 7 Şubat 2020'de 33 yaşında öldü. Ulusal Denetim Komisyonu'nun 19 Mart 2020 raporu kınamanın uygunsuz olduğunu belirterek geri alınmasını istedi; Wuhan polisi kınamayı geri aldı ve aileden özür diledi. Uluslararası tıp dergileri Li'yi erken bildirimin ve cephe sağlık çalışanlarının yüzü olarak andı.",
+      "bagli_vaka_id": "li-wenliang-salgin-ve-bildirim-yukumlulugu-2020"
     }
   ],
   "arsivsel_sessizlik": [
@@ -421,6 +451,69 @@
       "adini_neden_bilmiyoruz": "1892'de Breslau'da dermatoloji profesörü Albert Neisser, frengiye karşı koruma umuduyla hastanede başka nedenlerle yatan kadın hastalara, aralarında reşit olmayanlar ve seks işçileri de bulunan kişilere, haberleri ve rızaları olmadan frengili hastaların serumunu enjekte etti. Neisser sonraki yıllarda frengiye yakalananların hastalığı mesleklerinden kaptığını savundu. Bu kadınlar yayınlarda yalnızca vaka numaralarıyla yer aldı; tartışma 1900'de Prusya'nın insan üzerinde araştırmada onamı zorunlu kılan yönergesine yol açtı.",
       "kayit_turu": "Klinik Yayın, Disiplin Mahkemesi Kararı ve Hakemli Tarih Literatürü",
       "bagli_vaka_id": "walter-reed-sari-humma-onam-sozlesmeleri-1900"
+    },
+    {
+      "id": "sessizlik-pernkopf-viyana",
+      "cerceve_etiketi": "[ TESLİM DEFTERİ — 'İDAM EDİLMİŞ' ]",
+      "donem_ve_yer": "Viyana, 1938–1945",
+      "baslik": "Pernkopf Atlası'nın Resimlerinin Arkasındaki İdam Edilmişler",
+      "adini_neden_bilmiyoruz": "Nazi yargısının Viyana'da idam ettiği en az 1.377 kişinin cesedi Viyana Üniversitesi Anatomi Enstitüsü'ne teslim edildi; aralarında siyasi muhalifler, direniş üyeleri ve en az yedi Yahudi kurban vardı. Viyana Üniversitesi'nin atadığı komisyon 1998'de teslimleri kayıtlardan belgeledi ve atlas resimlerinin önemli bir bölümünün büyük olasılıkla bu bedenlerden hazırlandığı sonucuna vardı. Tek tek resimlerin kimin bedeninden çizildiği ise çoğunlukla saptanamadığı için bu kayıt kişisel ad vermez; onlarca yıl standart başvuru eseri olarak kullanılan atlasın sayfalarında da hiçbirinin adı yoktur.",
+      "kayit_turu": "Anatomi Enstitüsü Teslim Kayıtları, Viyana Üniversitesi Komisyon Raporu (1998) ve Hakemli Tarih Literatürü",
+      "bagli_vaka_id": "pernkopf-atlasi-ve-viyana-protokolu-1938"
+    },
+    {
+      "id": "sessizlik-misir-cam-siringa",
+      "cerceve_etiketi": "[ KAMPANYA KAYDI — YALNIZCA ENJEKSİYON SAYISI ]",
+      "donem_ve_yer": "Nil Deltası ve Yukarı Mısır, 1950'ler–1980'ler",
+      "baslik": "Cam Şırıngalarla Tedavi Edilip Hepatit C ile Yaşamak Zorunda Kalan Köylüler",
+      "adini_neden_bilmiyoruz": "Şistozomiyaza karşı yürütülen kitlesel tartar emetik enjeksiyon kampanyalarında yetersiz sterilize edilen cam şırıngalar tekrar tekrar kullanıldı ve milyonlarca insana hepatit C bulaştı. Kampanyalar bireysel hasta kaydı tutmadı; virüs ancak 1989'da tanımlanabildiği için bulaşın boyutu on yıllar sonra epidemiyolojik çalışmalarla görünür oldu. Kronik karaciğer hastalığı, siroz ya da karaciğer kanseri geliştirenlerin kayıtlarında bulaşın kaynağı görünmez.",
+      "kayit_turu": "Hakemli Epidemiyoloji Literatürü (Frank vd., 2000; Strickland, 2006) ve DSÖ Kayıtları",
+      "bagli_vaka_id": "misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955"
+    },
+    {
+      "id": "sessizlik-hwang-bagiscilar",
+      "cerceve_etiketi": "[ BAĞIŞÇI KODU — YUMURTA ADEDİ ]",
+      "donem_ve_yer": "Seul, Güney Kore, 2004–2006",
+      "baslik": "Hwang Araştırması İçin Yumurta Veren Kadınlar",
+      "adini_neden_bilmiyoruz": "Seul Ulusal Üniversitesi ve Kore Ulusal Biyoetik Komitesi'nin 2006 soruşturmaları, sonuçları uydurulan araştırma için en az 119 kadından 2.000'i aşkın yumurta toplandığını ortaya koydu. Bağışçıların bir kısmına ücret ödendi ya da tüp bebek indirimi sağlandı; ikisi ekibin kendi araştırmacısıydı ve bazıları ağır yumurtalık hiperstimülasyon sendromu nedeniyle hastaneye yatırıldı. Kimliklerinin gizli kalması doğru bir korumaydı; ancak bilimsel sahtekârlık öyküsü, bu kadınların bedenleriyle ödediği bedeli çoğu zaman anlatının dışında bıraktı.",
+      "kayit_turu": "Kore Ulusal Biyoetik Komitesi ve Seul Ulusal Üniversitesi Soruşturma Raporları (2006)",
+      "bagli_vaka_id": "hwang-ve-he-embriyo-arastirmasi-2004"
+    },
+    {
+      "id": "sessizlik-medicus-vericiler",
+      "cerceve_etiketi": "[ MAHKEME KARARI — YALNIZCA BAŞ HARFLER ]",
+      "donem_ve_yer": "Priştine, Kosova, 2008",
+      "baslik": "Medicus Kliniği'nde Böbreklerini Veren Yoksul Vericiler",
+      "adini_neden_bilmiyoruz": "Kasım 2008'de Priştine yakınlarındaki özel Medicus Kliniği'nde ortaya çıkan yasa dışı nakillerde vericiler, basın haberlerine göre Türkiye ve eski Sovyet ülkelerinin yoksul bölgelerinden para vaadiyle getirilmişti. Priştine Temel Mahkemesi'nin 2013 kararında tanıklar ve vericiler yalnızca baş harfleriyle yer aldı. Bu anonimlik koruyucuydu; aynı zamanda vericilerin nakil sonrası yaşamlarının kamuya açık kayıtlarda izlenmesini olanaksız kılıyor.",
+      "kayit_turu": "Priştine Temel Mahkemesi Kararı (2013, EULEX anonimleştirilmiş metni) ve Basın Kayıtları",
+      "bagli_vaka_id": "organ-ticareti-ve-istanbul-bildirgesi-2008"
+    },
+    {
+      "id": "sessizlik-bernier-dorre",
+      "cerceve_etiketi": "[ KİLİTLİ HASTANE — SEVK KAYDI ]",
+      "donem_ve_yer": "Bernier ve Dorre Adaları, Batı Avustralya, 1908–1919",
+      "baslik": "Kilitli Hastanelerde Tutulan Aborjin Erkekler, Kadınlar ve Çocuklar",
+      "adini_neden_bilmiyoruz": "Batı Avustralya yönetimi 1908–1919 döneminde zührevi hastalık taşıdığından şüphelendiği Aborjinleri yurtlarından zorla koparıp erkekleri Bernier, kadınları ve çocukları Dorre Adası'ndaki kilitli hastanelerde tuttu. Arşiv belgeleri ve sözlü tarih, tutulanların pek azının gerçekte frengi taşıdığına işaret eder. Sömürge sağlık kayıtları onları tanı ve sevk kategorileriyle kaydetti; adalarda yaşadıklarına dair bilinenler büyük ölçüde sözlü tarih ve sonraki araştırmalarla geri kazanıldı.",
+      "kayit_turu": "Sömürge Sağlık Kayıtları, Sözlü Tarih ve Hakemli Literatür (Stingemore ve Meyer, 2009)",
+      "bagli_vaka_id": "osmanli-ebelik-ve-frengi-denetimi"
+    },
+    {
+      "id": "sessizlik-bilibid-1906",
+      "cerceve_etiketi": "[ CEZAEVİ KAYDI — 'MAHKÛM' ]",
+      "donem_ve_yer": "Bilibid Hapishanesi, Manila, Kasım 1906",
+      "baslik": "Kontamine Kolera Aşısıyla Ölen 13 Mahkûm",
+      "adini_neden_bilmiyoruz": "Kasım 1906'da ABD yönetimindeki Filipinler'de Bilibid Hapishanesi'nde Richard P. Strong'un 24 mahkûma uyguladığı kolera aşısı, laboratuvar ihmali nedeniyle veba bakterisiyle (Yersinia pestis) kontamine olmuştu; 13 mahkûm öldü (Chernin, 1989). Olay tarih literatüründe bir laboratuvar hatası ve bir ölüm sayısı olarak aktarılır; ölenler adlarıyla değil sayılarıyla anılır.",
+      "kayit_turu": "Hakemli Tarih Literatürü (Chernin, 1989)",
+      "bagli_vaka_id": "goldberger-pelagra-ve-mahkum-bedenleri-1915"
+    },
+    {
+      "id": "sessizlik-irlanda-simfizyotomi",
+      "cerceve_etiketi": "[ AMELİYAT KAYDI — ONAM ALANI BOŞ ]",
+      "donem_ve_yer": "İrlanda, 1944–1987",
+      "baslik": "Onamları Olmadan Simfizyotomi Uygulanan Kız Çocukları ve Kadınlar",
+      "adini_neden_bilmiyoruz": "Doğumda leğen kemiğinin ana eklemlerinden birinin kesildiği simfizyotomi ameliyatı, BM İnsan Hakları Komitesi'nin 2014 tespitine göre İrlanda'da 1944–1987 arasında yaklaşık 1.500 kız çocuğu ve kadına özgür ve bilgilendirilmiş onamları olmadan uygulandı; Komite hızlı, bağımsız ve kapsamlı bir soruşturma başlatılmasını istedi. Tıbbi kayıtlar mahremiyet kapsamında olduğu ve kamuya açık kaynaklar yalnızca toplam sayıyı verdiği için bu kayıt kişisel ad vermez.",
+      "kayit_turu": "BM İnsan Hakları Komitesi Sonuç Gözlemleri (2014)",
+      "bagli_vaka_id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014"
     }
   ]
 }

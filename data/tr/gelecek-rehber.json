@@ -4,7 +4,7 @@
     {
       "baslik": "Tarihsel ve Ekonomik Sömürü (Rıza Dışı veya Kırılgan Katılım)",
       "aciklama": "Toplumda güçsüz bırakılmış grupların (köleler, savaş esirleri, engelliler, yoksullar), araştırmanın doğrudan faydasını görmeden en yüksek riski taşıyan erken dönem veya rıza dışı çalışmalara konu edilmesi.",
-      "tarihsel_ornek": "Anarcha, Tuskegee, sömürge Afrikası, Ravensbrück, Holmesburg, Guatemala ve günümüzde ekonomik güvencesizlik altındaki tekrarlı Faz I katılımı.",
+      "tarihsel_ornek": "Anarcha, Tuskegee, sömürge Afrikası, Ravensbrück, Pernkopf atlasının resimlerinin arkasındaki idam edilmişler, Porton Down'da 'gönüllü' olarak sarin testlerine katılan askerler, Holmesburg, Guatemala ve günümüzde ekonomik güvencesizlik altındaki tekrarlı Faz I katılımı.",
       "guncel_cozum_ilkesi": "Bağımsız etik kurul denetimi, zorlayıcı olmayan adil katılım koşulları ve araştırma sonrası tedaviye erişim güvencesi."
     },
     {
@@ -22,13 +22,13 @@
     },
     {
       "paydas": "Akademi ve Tıp Eğitimi",
-      "temel_sorumluluk": "Tıp tarihi ve biyoetiği müfredatın yan dersi olmaktan çıkarıp çekirdek eğitime almak; ders kitaplarında farklı cilt tonları ve cinsiyete duyarlı semptom temsillerini standartlaştırmak.",
-      "somut_iyi_ornek": "Klinik formüllerden ırk katsayılarının kaldırılması (NKF-ASN 2021, ATS 2023), 'Mind the Gap' açık erişim dermatoloji rehberi ve NIH 'All of Us' kapsayıcı biyobankası."
+      "temel_sorumluluk": "Tıp tarihi ve biyoetiği müfredatın yan dersi olmaktan çıkarıp çekirdek eğitime almak; ders kitaplarında farklı cilt tonları ve cinsiyete duyarlı semptom temsillerini standartlaştırmak. Araştırmacıların mali çıkar çatışmalarını açıkça beyan etmesini ve klinik çalışmaların önceden kayıt altına alınmasını yayın koşulu olarak savunmak.",
+      "somut_iyi_ornek": "Klinik formüllerden ırk katsayılarının kaldırılması (NKF-ASN 2021, ATS 2023), 'Mind the Gap' açık erişim dermatoloji rehberi ve NIH 'All of Us' kapsayıcı biyobankası. ICMJE'nin klinik çalışmaların önceden kaydını yayın koşulu yapması (2004–2005)."
     },
     {
       "paydas": "İlaç ve Sağlık Teknolojisi Ekosistemi",
-      "temel_sorumluluk": "Klinik araştırma tasarımlarına hasta örgütlerini erken aşamada ortak etmek; düşük ve orta gelirli ülkelerde kademeli fiyatlandırma, gönüllü lisanslama ve teknoloji transferi modellerini genişletmek.",
-      "somut_iyi_ornek": "ICH-GCP (1996) küresel kalite standartları, FDA FDORA (2022) çeşitlilik planı hazırlıkları, hasta danışma kurulları (patient advisory boards), erken/şefkatli erişim programlarında şeffaf kriterler, Medicines Patent Pool (MPP) gönüllü lisans anlaşmaları ve DNDi kamu-özel-STK Ar-Ge ortaklıkları."
+      "temel_sorumluluk": "Klinik araştırma tasarımlarına hasta örgütlerini erken aşamada ortak etmek; düşük ve orta gelirli ülkelerde kademeli fiyatlandırma, gönüllü lisanslama ve teknoloji transferi modellerini genişletmek. Klinik çalışmaları önceden kaydetmek ve olumsuz olanlar dâhil tüm sonuçları yayımlamak.",
+      "somut_iyi_ornek": "ICH-GCP (1996) küresel kalite standartları, FDA FDORA (2022) çeşitlilik planı hazırlıkları, hasta danışma kurulları (patient advisory boards), erken/şefkatli erişim programlarında şeffaf kriterler, Medicines Patent Pool (MPP) gönüllü lisans anlaşmaları ve DNDi kamu-özel-STK Ar-Ge ortaklıkları. ABD FDAAA (2007) kapsamında ClinicalTrials.gov sonuç bildirim yükümlülüğü."
     },
     {
       "paydas": "Sivil Toplum, Hasta Örgütleri ve Gençlik",
@@ -59,8 +59,8 @@
     },
     {
       "sira": 5,
-      "soru": "Bu bir araştırmaysa bağımsız etik kurul onayı var mı ve araştırmaya bağlı zararlar için hangi güvence veya tazmin mekanizması bulunuyor?",
-      "neden_onemli": "Bağımsız etik kurul onayı ve katılımcı sigortası, modern klinik araştırmaların vazgeçilmez güvenlik kalkanıdır."
+      "soru": "Bu bir araştırmaysa bağımsız etik kurul onayı var mı, araştırmaya bağlı zararlar için hangi güvence veya tazmin mekanizması bulunuyor; araştırmacının ya da kurumun bu çalışmada mali çıkarı açıklandı mı ve çalışma halka açık bir kayıtta yer alıyor mu?",
+      "neden_onemli": "Bağımsız etik kurul onayı ve katılımcı sigortası, modern klinik araştırmaların vazgeçilmez güvenlik kalkanıdır. Gelsinger davasında sorumlu araştırmacının ve üniversitenin sponsor şirkette mali payı bulunduğu sonradan ortaya çıktı; Çalışma 329 ve Vioxx ise olumsuz bulguların görünmez kalmasının bedelini gösterdi. ClinicalTrials.gov gibi halka açık kayıtlar, bir çalışmanın varlığını ve sonuçlarını izlemeyi sağlar."
     }
   ]
 }

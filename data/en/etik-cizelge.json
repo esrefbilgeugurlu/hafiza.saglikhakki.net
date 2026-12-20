@@ -1,5 +1,107 @@
 [
   {
+    "id": "hammurabi-hekim-ucret-ve-ceza-maddeleri-mo1750",
+    "yil": -1750,
+    "donem_etiketi": "c. 1750 BCE",
+    "belge_adi": "Code of Hammurabi — Physician Fee and Penalty Clauses (§§ 215–223)",
+    "kurum_veya_kaynak": "King Hammurabi of Babylon; Louvre stele Sb 8",
+    "kategori": "Legislation / Regulation",
+    "tetikleyen_tarihsel_baglam": "Medicine and surgery in Mesopotamia became matters of city law; in Babylon fees, compensation and penalties were proclaimed publicly on a stone stele.",
+    "temel_kazanim": "Bound the physician's fee for successful treatment and the consequences of a failed operation to written law; one of the earliest known written provisions on accountability for medical intervention.",
+    "sinirlilik_ve_guncel_gerilim": "Fees and penalties varied by whether the patient was free, semi-free or enslaved: if a free patient died, the physician's hand was cut off, whereas the death of an enslaved patient was compensated to the owner slave for slave. The body was a matter of status and property, not consent.",
+    "bagli_vaka_idler": [
+      "antik-cag-beden-hiyerarsisi"
+    ],
+    "referans": "Code of Hammurabi, Musée du Louvre, Department of Near Eastern Antiquities, Sb 8 (basalt stele, c. 1750 BCE), §§ 215–223",
+    "url": "https://collections.louvre.fr/en/ark:/53355/cl010174436",
+    "url_etiketi": "Louvre Collection Record (Sb 8)"
+  },
+  {
+    "id": "hipokrat-yemini-mo4yy",
+    "yil": -400,
+    "donem_etiketi": "5th–4th c. BCE (est.)",
+    "belge_adi": "Hippocratic Oath (Horkos)",
+    "kurum_veya_kaynak": "Hippocratic Corpus; author unknown",
+    "kategori": "Professional Ethics Code",
+    "tetikleyen_tarihsel_baglam": "The Hippocratic medical tradition of Kos opened its teaching to students outside the founding families and tied entry into the profession to an oath of strict loyalty to teacher and professional community.",
+    "temel_kazanim": "Bound the physician to treat for the patient's benefit according to ability and judgment, to give no deadly drug even when asked, to avoid injustice and abuse in the homes entered, and to keep secret what is seen and heard in patients' lives; it became the symbol of professional ethics and patient confidentiality, rewritten over centuries.",
+    "sinirlilik_ve_guncel_gerilim": "The Oath says nothing about informing the patient or obtaining consent; it grounds the physician's duty in loyalty to teacher and professional community. The often-attributed phrase 'first, do no harm' does not appear in it in that form, and most medical schools today do not require the original oath.",
+    "bagli_vaka_idler": [
+      "antik-cag-beden-hiyerarsisi"
+    ],
+    "referans": "The Hippocratic Oath, trans. Michael North (U.S. National Library of Medicine, 2002), 'Greek Medicine' page",
+    "url": "https://www.nlm.nih.gov/hmd/topics/greek-medicine/index.html",
+    "url_etiketi": "U.S. National Library of Medicine (NLM)"
+  },
+  {
+    "id": "ruhavi-edebut-tabib-10yy",
+    "yil": 900,
+    "donem_etiketi": "9th–10th c. (before 931)",
+    "belge_adi": "Adab al-Tabib (Practical Ethics of the Physician)",
+    "kurum_veya_kaynak": "Ishaq ibn Ali al-Ruhawi (physician born in Ruha/Urfa)",
+    "kategori": "Professional Ethics Code",
+    "tetikleyen_tarihsel_baglam": "The adoption of the Greek medical and philosophical heritage of Galen and Plato in Arabic medicine, and the recognition that medical error, unlike error in other professions, can have fatal consequences.",
+    "temel_kazanim": "As one of the earliest surviving works of Arabic medical ethics, it addressed the physician's knowledge, character and conduct toward patients and proposed that physicians be examined before they begin to practice. Its only known manuscript is preserved in the Selimiye Library in Edirne (no. 1658).",
+    "sinirlilik_ve_guncel_gerilim": "Its ethics rest on the physician's virtue and authority; it does not define informing the patient or the patient's consent as an independent right. Because the text survives in a single manuscript, the extent of its influence on later physicians is hard to establish.",
+    "bagli_vaka_idler": [
+      "osmanli-cerrahi-riza-senetleri-1524"
+    ],
+    "referans": "İlhan Kutluer, 'İshak b. Ali er-Ruhâvî', TDV İslâm Ansiklopedisi (2000); English translation: M. Levey, Medical Ethics of Medieval Islam with Special Reference to al-Ruhāwī's 'Practical Ethics of the Physician' (1967)",
+    "url": "https://islamansiklopedisi.org.tr/ishak-b-ali-er-ruhavi",
+    "url_etiketi": "TDV İslâm Ansiklopedisi"
+  },
+  {
+    "id": "anatomi-yasasi-ruhsat-ve-denetim-1832",
+    "yil": 1832,
+    "donem_etiketi": "1832",
+    "belge_adi": "Anatomy Act (2 & 3 Will. 4 c. 75)",
+    "kurum_veya_kaynak": "Parliament of the United Kingdom",
+    "kategori": "National Legislation / Bodily Autonomy",
+    "tetikleyen_tarihsel_baglam": "Medical schools' demand for cadavers fueled grave robbing, and public outrage followed the 1828 Burke and Hare murders in Edinburgh, committed to sell bodies for dissection.",
+    "temel_kazanim": "Placed anatomy teaching under licensing and inspection; required records, a death certificate and a 48-hour wait after death for bodies received; and barred dissection where the deceased had objected in life or relatives requested otherwise.",
+    "sinirlilik_ve_guncel_gerilim": "By permitting the dissection of workhouse and hospital dead who went unclaimed or whose burial costs could not be met, it shifted the burden of dissection onto the bodies of the poor; today's principle of voluntary body donation was built against this history.",
+    "bagli_vaka_idler": [
+      "ingiltere-anatomi-yasasi-1832"
+    ],
+    "referans": "Anatomy Act 1832 (2 & 3 Will. 4 c. 75), UK Parliament",
+    "url": "https://www.legislation.gov.uk/ukpga/Will4/2-3/75/contents",
+    "url_etiketi": "UK Legislation"
+  },
+  {
+    "id": "ama-tip-etigi-kodu-1847",
+    "yil": 1847,
+    "donem_etiketi": "1847",
+    "belge_adi": "American Medical Association Code of Medical Ethics",
+    "kurum_veya_kaynak": "American Medical Association (AMA), Philadelphia",
+    "kategori": "Professional Ethics Code",
+    "tetikleyen_tarihsel_baglam": "The national organization of medicine in the United States; at its founding meeting in May 1847 the AMA adopted a code drawing heavily on Thomas Percival's Medical Ethics of 1803.",
+    "temel_kazanim": "Described by the AMA as the first national code of ethics for any profession, it set out in writing the physician's duties to patients, colleagues and the public, and became a living document revised in later years.",
+    "sinirlilik_ve_guncel_gerilim": "It centered physician authority rather than patient autonomy: its section on the obligations of patients to their physicians asked that a patient's obedience to prescriptions be prompt and implicit, and it advised physicians to give notice of danger first to the patient's friends and to the patient only if absolutely necessary. In the same years, surgery was being performed without consent on enslaved women.",
+    "bagli_vaka_idler": [
+      "anarcha-betsey-lucy-1845"
+    ],
+    "referans": "Code of Ethics of the American Medical Association, adopted May 1847 (Philadelphia: T. K. and P. G. Collins, 1848)",
+    "url": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-63310410R-bk",
+    "url_etiketi": "NLM Digital Collections"
+  },
+  {
+    "id": "bulasici-hastaliklar-yasalarinin-kaldirilmasi-1886",
+    "yil": 1886,
+    "donem_etiketi": "1883–1886",
+    "belge_adi": "Suspension and Repeal of the Contagious Diseases Acts",
+    "kurum_veya_kaynak": "Parliament of the United Kingdom; campaign of Josephine Butler and the Ladies' National Association",
+    "kategori": "National Legislation / Bodily Autonomy",
+    "tetikleyen_tarihsel_baglam": "The Contagious Diseases Acts of 1864, 1866 and 1869 subjected women suspected of prostitution in garrison and port towns to compulsory examination and detention in hospital; the Ladies' National Association, led by Josephine Butler, campaigned on the argument that it was the men who used prostitutes who should be punished, not the women.",
+    "temel_kazanim": "The Acts were suspended in 1883 and repealed in 1886; the campaign against compulsory examination without women's consent became one of the early successes of organized resistance for bodily autonomy in the history of medicine.",
+    "sinirlilik_ve_guncel_gerilim": "The repeal covered only the Acts in Britain; approaches to venereal disease control that targeted women's bodies and colonized peoples continued in other countries and under colonial administrations (see the Bernier and Dorre Islands example in the Ottoman midwifery and syphilis control dossier).",
+    "bagli_vaka_idler": [
+      "osmanli-ebelik-ve-frengi-denetimi"
+    ],
+    "referans": "UK Parliament, 'Regulating sexual behaviour: the 19th century' (Living Heritage)",
+    "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/relationships/overview/sexualbehaviour19thcentury/",
+    "url_etiketi": "UK Parliament (Living Heritage)"
+  },
+  {
     "id": "prusya-insan-deneyleri-yonergesi-1900",
     "yil": 1900,
     "donem_etiketi": "1900",

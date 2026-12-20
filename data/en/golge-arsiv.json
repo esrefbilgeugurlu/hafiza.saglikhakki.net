@@ -239,6 +239,36 @@
       "resmi_tarihin_golgesi": "For two centuries the expedition was remembered under the name of physician Francisco Javier de Balmis; the only woman on the expedition, who cared for the children carrying the vaccine, was recorded under a different name even in the archives.",
       "geri_kazanilan_hafiza": "She was the rectress of the A Coruña orphanage, and her own son was among the children carrying the vaccine. For a long time she was known as 'Isabel López Gandalia'; in 2017 the street named after her in A Coruña was corrected to 'Isabel Zendal Gómez'. She remained in Mexico after the expedition; the Region of Madrid named an emergency hospital after her.",
       "bagli_vaka_id": "cicek-asisinin-bedenleri-1721"
+    },
+    {
+      "id": "ronald-maddison",
+      "isim": "Ronald Maddison",
+      "rol_etiketi": "Paid the Price / Service Test Subject",
+      "donem": "1933–1953",
+      "cografya": "Consett and Porton Down, United Kingdom",
+      "resmi_tarihin_golgesi": "On May 6, 1953, liquid sarin was applied to the arm of a 20-year-old Royal Air Force mechanic who had 'volunteered' for tests at Porton Down, and Maddison died the same day; a secret inquest that year closed the case with a verdict of misadventure.",
+      "geri_kazanilan_hafiza": "After a campaign by his family and Porton Down veterans, a fresh inquest in 2004 returned a verdict of unlawful killing. In 2006 the Ministry of Defence dropped its bid to overturn the verdict, and in 2008 it reached a settlement with 360 veterans and issued a written apology in Parliament.",
+      "bagli_vaka_id": "porton-down-ve-montreal-guvenlik-deneyleri-1953"
+    },
+    {
+      "id": "jesse-gelsinger",
+      "isim": "Jesse Gelsinger",
+      "rol_etiketi": "Paid the Price / Research Volunteer",
+      "donem": "1981–1999",
+      "cografya": "Philadelphia, USA",
+      "resmi_tarihin_golgesi": "An 18-year-old volunteer living with a mild form of OTC deficiency controlled by diet and medication died on September 17, 1999 in a gene therapy trial at the University of Pennsylvania. Later reviews found that serious adverse effects from earlier studies had not been adequately disclosed in the consent form and that the lead investigator and the university held financial stakes in the sponsoring company.",
+      "geri_kazanilan_hafiza": "His father Paul Gelsinger's push for transparency and accountability accelerated the restructuring of human gene therapy oversight by the FDA and NIH; financial conflict-of-interest disclosure and independent data and safety monitoring boards were strengthened at academic medical centers.",
+      "bagli_vaka_id": "jesse-gelsinger-ve-gen-tedavisi-cikar-catismasi-1999"
+    },
+    {
+      "id": "li-wenliang",
+      "isim": "Li Wenliang",
+      "rol_etiketi": "Whistleblower / Ethical Dissent",
+      "donem": "1986–2020",
+      "cografya": "Wuhan, China",
+      "resmi_tarihin_golgesi": "Li, an ophthalmologist at Wuhan Central Hospital, shared a warning with colleagues about SARS-like cases on December 30, 2019; a few days later he was summoned by police and signed a reprimand issued for 'spreading false information online'.",
+      "geri_kazanilan_hafiza": "Back at work, Li caught the disease from a patient and died on February 7, 2020, aged 33. The National Supervisory Commission's report of March 19, 2020 found the reprimand improper and called for it to be withdrawn; Wuhan police revoked the reprimand and apologized to his family. International medical journals remembered Li as the face of early notification and of frontline health workers.",
+      "bagli_vaka_id": "li-wenliang-salgin-ve-bildirim-yukumlulugu-2020"
     }
   ],
   "arsivsel_sessizlik": [
@@ -421,6 +451,69 @@
       "adini_neden_bilmiyoruz": "In 1892 in Breslau, dermatology professor Albert Neisser, hoping to protect against syphilis, injected serum from syphilis patients into women hospitalized for other conditions, among them minors and sex workers, without their knowledge or consent. When some later contracted syphilis, Neisser argued they had caught it through their work. These women appeared in publications only as case numbers; the controversy led to Prussia's 1900 directive requiring consent for research on humans.",
       "kayit_turu": "Clinical Publication, Disciplinary Court Ruling and Peer-Reviewed Historical Literature",
       "bagli_vaka_id": "walter-reed-sari-humma-onam-sozlesmeleri-1900"
+    },
+    {
+      "id": "sessizlik-pernkopf-viyana",
+      "cerceve_etiketi": "[ DELIVERY LEDGER — 'EXECUTED' ]",
+      "donem_ve_yer": "Vienna, 1938–1945",
+      "baslik": "The Executed Behind the Pernkopf Atlas Illustrations",
+      "adini_neden_bilmiyoruz": "The bodies of at least 1,377 people executed by the Nazi judiciary in Vienna were delivered to the University of Vienna's Anatomy Institute; among them were political opponents, members of the resistance and at least seven Jewish victims. In 1998 a commission appointed by the University of Vienna documented the deliveries from the records and concluded that a significant share of the atlas illustrations were most likely prepared using these bodies. Because it is mostly impossible to establish whose body a given illustration was drawn from, this record gives no personal names; none of them is named in the pages of an atlas that served for decades as a standard reference.",
+      "kayit_turu": "Anatomy Institute Delivery Records, University of Vienna Commission Report (1998) and Peer-Reviewed Historical Literature",
+      "bagli_vaka_id": "pernkopf-atlasi-ve-viyana-protokolu-1938"
+    },
+    {
+      "id": "sessizlik-misir-cam-siringa",
+      "cerceve_etiketi": "[ CAMPAIGN RECORD — INJECTION COUNT ONLY ]",
+      "donem_ve_yer": "Nile Delta and Upper Egypt, 1950s–1980s",
+      "baslik": "Villagers Treated with Glass Syringes Who Were Left to Live with Hepatitis C",
+      "adini_neden_bilmiyoruz": "In mass tartar emetic injection campaigns against schistosomiasis, inadequately sterilized glass syringes were reused again and again, and millions of people were infected with hepatitis C. The campaigns kept no individual patient records; because the virus could only be identified in 1989, the scale of transmission became visible through epidemiological studies decades later. The source of infection does not appear in the records of those who went on to develop chronic liver disease, cirrhosis or liver cancer.",
+      "kayit_turu": "Peer-Reviewed Epidemiological Literature (Frank et al., 2000; Strickland, 2006) and WHO Records",
+      "bagli_vaka_id": "misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955"
+    },
+    {
+      "id": "sessizlik-hwang-bagiscilar",
+      "cerceve_etiketi": "[ DONOR CODE — EGG COUNT ]",
+      "donem_ve_yer": "Seoul, South Korea, 2004–2006",
+      "baslik": "The Women Who Provided Eggs for the Hwang Research",
+      "adini_neden_bilmiyoruz": "The 2006 investigations by Seoul National University and the Korean National Bioethics Committee found that more than 2,000 eggs had been collected from at least 119 women for research whose results were fabricated. Some donors were paid or given IVF discounts; two were members of the team's own research staff, and some were hospitalized with severe ovarian hyperstimulation syndrome. Keeping their identities confidential was the right protection; yet the story of scientific fraud often left out what these women paid with their bodies.",
+      "kayit_turu": "Korean National Bioethics Committee and Seoul National University Investigation Reports (2006)",
+      "bagli_vaka_id": "hwang-ve-he-embriyo-arastirmasi-2004"
+    },
+    {
+      "id": "sessizlik-medicus-vericiler",
+      "cerceve_etiketi": "[ COURT JUDGMENT — INITIALS ONLY ]",
+      "donem_ve_yer": "Pristina, Kosovo, 2008",
+      "baslik": "The Impoverished Donors Who Gave Their Kidneys at the Medicus Clinic",
+      "adini_neden_bilmiyoruz": "In the illegal transplants uncovered in November 2008 at the private Medicus Clinic near Pristina, the donors, according to press reports, had been brought with promises of money from poor regions of Türkiye and former Soviet countries. In the 2013 judgment of the Basic Court of Pristina, witnesses and donors appear only by their initials. That anonymity was protective; it also makes it impossible to follow the donors' lives after the transplants in public records.",
+      "kayit_turu": "Basic Court of Pristina Judgment (2013, EULEX anonymized text) and Press Records",
+      "bagli_vaka_id": "organ-ticareti-ve-istanbul-bildirgesi-2008"
+    },
+    {
+      "id": "sessizlik-bernier-dorre",
+      "cerceve_etiketi": "[ LOCK HOSPITAL — TRANSFER RECORD ]",
+      "donem_ve_yer": "Bernier and Dorre Islands, Western Australia, 1908–1919",
+      "baslik": "The Aboriginal Men, Women and Children Held in Lock Hospitals",
+      "adini_neden_bilmiyoruz": "Between 1908 and 1919 the Western Australian administration forcibly removed Aboriginal people suspected of venereal disease from their country and held the men on Bernier Island and the women and children on Dorre Island in lock hospitals. Archival documents and oral history indicate that few of those held actually had syphilis. Colonial health records registered them by diagnostic and transfer categories; what is known of their lives on the islands has been recovered largely through oral history and later research.",
+      "kayit_turu": "Colonial Health Records, Oral History and Peer-Reviewed Literature (Stingemore & Meyer, 2009)",
+      "bagli_vaka_id": "osmanli-ebelik-ve-frengi-denetimi"
+    },
+    {
+      "id": "sessizlik-bilibid-1906",
+      "cerceve_etiketi": "[ PRISON RECORD — 'INMATE' ]",
+      "donem_ve_yer": "Bilibid Prison, Manila, November 1906",
+      "baslik": "The 13 Prisoners Who Died from a Contaminated Cholera Vaccine",
+      "adini_neden_bilmiyoruz": "In November 1906, at Bilibid Prison in the U.S.-administered Philippines, a cholera vaccine that Richard P. Strong gave to 24 prisoners had been contaminated with plague bacteria (Yersinia pestis) through laboratory negligence; 13 prisoners died (Chernin, 1989). The historical literature relays the event as a laboratory error and a death toll; the dead are remembered by number, not by name.",
+      "kayit_turu": "Peer-Reviewed Historical Literature (Chernin, 1989)",
+      "bagli_vaka_id": "goldberger-pelagra-ve-mahkum-bedenleri-1915"
+    },
+    {
+      "id": "sessizlik-irlanda-simfizyotomi",
+      "cerceve_etiketi": "[ OPERATION RECORD — CONSENT FIELD BLANK ]",
+      "donem_ve_yer": "Ireland, 1944–1987",
+      "baslik": "The Girls and Women Subjected to Symphysiotomy Without Consent",
+      "adini_neden_bilmiyoruz": "According to the UN Human Rights Committee's 2014 findings, symphysiotomy, an operation during childbirth that cuts one of the main joints of the pelvis, was performed in Ireland between 1944 and 1987 on about 1,500 girls and women without their free and informed consent; the Committee called for a prompt, independent and thorough investigation. Because medical records are confidential and public sources give only the total number, this record gives no personal names.",
+      "kayit_turu": "UN Human Rights Committee Concluding Observations (2014)",
+      "bagli_vaka_id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014"
     }
   ]
 }

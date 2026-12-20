@@ -44,6 +44,8 @@ export interface BirincilBelgeKaydi {
     kaynak: string;
     lisans: string;
     buton_etiketi?: string;
+    /** "editoryal_kart": typographic document card used when the original cannot be reproduced; not a facsimile. */
+    tur?: "editoryal_kart";
   };
 }
 

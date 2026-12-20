@@ -203,16 +203,16 @@ function main() {
     walkCode(path.join(ROOT, codeDir));
   }
 
-  assert.equal(tr.nesneler.length, 14, "TR objects count must be 14");
-  assert.equal(en.nesneler.length, 14, "EN objects count must be 14");
+  assert.equal(tr.nesneler.length, 17, "TR objects count must be 17");
+  assert.equal(en.nesneler.length, 17, "EN objects count must be 17");
 
-  assert.equal(tr.golge.ismi_geri_verilenler.length, 24, "TR reclaimed names must be 24");
-  assert.equal(en.golge.ismi_geri_verilenler.length, 24, "EN reclaimed names must be 24");
-  assert.equal(tr.golge.arsivsel_sessizlik.length, 20, "TR archival silence frames must be 20");
-  assert.equal(en.golge.arsivsel_sessizlik.length, 20, "EN archival silence frames must be 20");
+  assert.equal(tr.golge.ismi_geri_verilenler.length, 27, "TR reclaimed names must be 27");
+  assert.equal(en.golge.ismi_geri_verilenler.length, 27, "EN reclaimed names must be 27");
+  assert.equal(tr.golge.arsivsel_sessizlik.length, 27, "TR archival silence frames must be 27");
+  assert.equal(en.golge.arsivsel_sessizlik.length, 27, "EN archival silence frames must be 27");
 
-  assert.equal(tr.etik.length, 43, "TR ethics milestones must be 43");
-  assert.equal(en.etik.length, 43, "EN ethics milestones must be 43");
+  assert.equal(tr.etik.length, 49, "TR ethics milestones must be 49");
+  assert.equal(en.etik.length, 49, "EN ethics milestones must be 49");
 
   for (const openFile of [
     "tibbin-hafizasi-vakalar-tr.csv",
@@ -235,7 +235,7 @@ function main() {
   const enCitations = en.vakalar.reduce((sum, v) => sum + v.kaynaklar.length, 0);
   const expectedMasterBib = trCitations + tr.etik.length;
   assert.equal(trCitations, enCitations, "TR and EN total case citations must match");
-  assert.ok(trCitations >= 373, `Expected >= 373 case citations, got ${trCitations}`);
+  assert.ok(trCitations >= 385, `Expected >= 385 case citations, got ${trCitations}`);
 
   // Verify Y1 badge-vs-source-tier alignment, Y2 honest search labels, Y4 per-citation URL parity, and TR===EN tier counts
   const searchUrlPattern =
@@ -368,8 +368,16 @@ function main() {
 
   const trDocsWithFac = tr.belgeler.filter((d) => d.faksimile?.src);
   const enDocsWithFac = en.belgeler.filter((d) => d.faksimile?.src);
-  assert.equal(trDocsWithFac.length, 15, "TR primary documents with facsimiles must be 15 (WHO cover excluded)");
-  assert.equal(enDocsWithFac.length, 15, "EN primary documents with facsimiles must be 15 (WHO cover excluded)");
+  // 15 genuine facsimiles + 1 editorial document card (WHO/RHR/14.23: original cover is © WHO, all rights reserved)
+  const isCard = (d) => d.faksimile?.tur === "editoryal_kart";
+  assert.equal(trDocsWithFac.filter((d) => !isCard(d)).length, 15, "TR primary documents with genuine facsimiles must be 15");
+  assert.equal(enDocsWithFac.filter((d) => !isCard(d)).length, 15, "EN primary documents with genuine facsimiles must be 15");
+  for (const arr of [tr.belgeler, en.belgeler]) {
+    const cards = arr.filter(isCard).map((d) => d.id);
+    assert.deepEqual(cards, ["who-saygili-dogum-2014"], "Only the WHO statement may use an editorial document card");
+  }
+  assert.equal(trDocsWithFac.length, 16, "All 16 TR primary documents must carry a visual (facsimile or editorial card)");
+  assert.equal(enDocsWithFac.length, 16, "All 16 EN primary documents must carry a visual (facsimile or editorial card)");
   for (const doc of [...trDocsWithFac, ...enDocsWithFac]) {
     const abs = path.join(ROOT, "public", doc.faksimile.src.replace(/^\//, ""));
     assert.ok(fs.existsSync(abs), `Missing facsimile file: ${doc.faksimile.src}`);
@@ -416,12 +424,12 @@ function main() {
   assert.equal(tr.sunum.slaytlar.length, 20, "TR deck must contain 20 slides");
   assert.equal(en.sunum.slaytlar.length, 20, "EN deck must contain 20 slides");
   assert.ok(
-    tr.sunum.slaytlar[0].vurgulu_metrikler.some((m) => m.includes("43")),
-    "TR Slide 01 must reflect 43 ethics milestones"
+    tr.sunum.slaytlar[0].vurgulu_metrikler.some((m) => m.includes(String(tr.etik.length))),
+    `TR Slide 01 must reflect ${tr.etik.length} ethics milestones`
   );
   assert.ok(
-    en.sunum.slaytlar[0].vurgulu_metrikler.some((m) => m.includes("43")),
-    "EN Slide 01 must reflect 43 ethics milestones"
+    en.sunum.slaytlar[0].vurgulu_metrikler.some((m) => m.includes(String(en.etik.length))),
+    `EN Slide 01 must reflect ${en.etik.length} ethics milestones`
   );
   assert.ok(
     tr.sunum.slaytlar[0].alt_baslik.includes("75") && en.sunum.slaytlar[0].alt_baslik.includes("75"),
@@ -504,6 +512,9 @@ function main() {
       "nesnelerin faturası (11)", "ledger of objects (11)",
       "246 kayıt", "246 entries", "252 kayıt", "252 entries",
       "1900–2023", "12/12",
+      "1900–2026", "43 etik", "43 ethics", "(43)", "43 dönüm", "43 milestones",
+      "373 vaka kaynağı", "373 dossier sources", "416 kayıt", "416 entries",
+      "24+20", "44 gölge", "44 shadow", "14 nesne", "14 tıbbi", "14 medical", "14 material objects",
     ]) {
       assert.ok(!rawDocLower.includes(stale), `Stale counter '${stale}' found in ${label} (${relPath})`);
     }
@@ -556,6 +567,7 @@ function main() {
     "64 vaka", "64 cases", "64 belgeli", "64 vakalık", "35 etik/hukuki", "35 bioethical",
     "70 vaka", "70 cases", "70 belgeli", "70 vakalık", "41 etik/hukuki", "41 bioethical",
     "vaka (`47`)", "(`17+11`)", "etik eşik (`26`)", "nesne (`9`)",
+    "43 etik/hukuki", "43 bioethical", "14 gündelik", "14 everyday", "(`24+20`)", "etik eşik (`43`)", "nesne (`14`)",
   ];
   for (const docRel of [
     "README.md",

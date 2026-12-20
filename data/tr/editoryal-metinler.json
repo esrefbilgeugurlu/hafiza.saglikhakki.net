@@ -109,9 +109,46 @@
       "donem_veya_baglam": "1977 Dışlaması → 2023 Klinik Formül Reformları",
       "aciklama": "Tıbbi cihazların (nabız oksimetresi), ilaç dozlarının (Zolpidem), genomik veri tabanlarının (%78 Avrupa) ve sağlık yapay zekâlarının dar ve erkek-egemen referans örneklemlerle kurulması sonucu diğer gruplarda sistematik tanı ve tedavi hatası üretmesidir.",
       "bagli_vaka_id": "ilac-dozlari-genetik-ve-klinik-formuller"
+    },
+    {
+      "terim": "Varsayılan Rıza (Opt-out)",
+      "donem_veya_baglam": "1998 İzlanda Sağlık Sektörü Veritabanı Yasası → Günümüz",
+      "aciklama": "Kişi itiraz etmediği sürece verisinin ya da bedeninin bir uygulamaya dahil edildiği onam modelidir. İzlanda'da 1998'de tüm nüfusun sağlık kayıtlarının bu esasla tek bir şirkete devri öngörüldü; genetik bilgi akrabaları da ilgilendirdiği için bireysel itiraz hakkı yeterli koruma sağlamadı ve Yüksek Mahkeme 2003'te anayasal mahremiyet ihlalini tanıdı.",
+      "bagli_vaka_id": "izlanda-saglik-veritabani-ve-genetik-mahremiyet-1998"
+    },
+    {
+      "terim": "Gölge Yazarlık ve Konuk Yazarlık",
+      "donem_veya_baglam": "2000'ler Klinik Kanıt Şeffaflığı Tartışması",
+      "aciklama": "Bir makaleyi asıl kaleme alanın (çoğu zaman sponsor şirketin görevlendirdiği bir tıbbi yazarın) adının gizlenmesi ve katkısı sınırlı akademisyenlerin yazar olarak gösterilmesidir. Dava belgelerine dayanan 2008 JAMA incelemesi rofekoksib yayınlarında bu uygulamaları belgeledi. Gölge yazarlık, kanıtın kimin çıkarına üretildiğini okurdan gizler.",
+      "bagli_vaka_id": "calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001"
+    },
+    {
+      "terim": "İyatrojenik Salgın",
+      "donem_veya_baglam": "1950'ler–1980'ler Mısır → Günümüz Enjeksiyon Güvenliği",
+      "aciklama": "Sağlık hizmetinin kendisinin, örneğin steril olmayan enjeksiyon araçlarının yol açtığı yaygın bulaştır. Mısır'da şistozomiyaza karşı yürütülen kitlesel enjeksiyon kampanyalarında tekrar kullanılan cam şırıngalar milyonlarca insana hepatit C bulaştırdı; iyi niyetli bir halk sağlığı programı modern çağın en büyük iyatrojenik kan yoluyla bulaş olaylarından birine dönüştü.",
+      "bagli_vaka_id": "misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955"
+    },
+    {
+      "terim": "Germ Hattı Genom Düzenleme",
+      "donem_veya_baglam": "2018 Shenzhen İkizleri → Uluslararası Yönetişim Tartışması",
+      "aciklama": "Embriyo, yumurta ya da sperm genomunda yapılan ve sonraki kuşaklara aktarılabilecek değişikliklerdir. 2018'de genomları CRISPR ile düzenlenmiş embriyolardan ikiz kızlar doğdu; Shenzhen'deki mahkeme 2019'da araştırmacıyı 'yasa dışı tıbbi uygulama' suçundan hapis cezasına çarptırdı. Doğan çocukların uzun dönem sağlık durumu bilinmemektedir.",
+      "bagli_vaka_id": "hwang-ve-he-embriyo-arastirmasi-2004"
+    },
+    {
+      "terim": "Organ Ticareti ve Nakil Turizmi",
+      "donem_veya_baglam": "2008 İstanbul Bildirgesi → 2018 Güncellemesi",
+      "aciklama": "Organların para ya da başka bir çıkar karşılığında temin edilmesi ve hastaların organ satın almak için başka ülkelere gitmesidir. 2008'de İstanbul'da toplanan zirvenin kabul ettiği İstanbul Bildirgesi bu kavramları tanımladı ve yasaklanmalarını önerdi; bildirgeye göre organlarını satan yoksul insanlar ister kendi ülkelerindeki varlıklı kişilerce ister yurt dışından gelen nakil turistlerince sömürülür.",
+      "bagli_vaka_id": "organ-ticareti-ve-istanbul-bildirgesi-2008"
     }
   ],
   "guncelleme_gunlugu": [
+    {
+      "tarih": "20 Aralık 2026",
+      "surum": "v2.9.0",
+      "baslik": "Hafıza İlkesi: 5 Karşılaştırma, 1900 Öncesi 6 Etik Eşik, Gölge Arşiv'e 10 Kayıt ve DSÖ Belge Kartı",
+      "aciklama": "Konu seçiminde hafıza ilkesi netleştirildi: ölçütlere uyan ama mevcut bir dosyadan ayrı mekanizma taşımayan olaylar ilgili dosyada karşılaştırma paragrafı olarak, anlamı bir kişinin adında toplanan hikâyeler Gölge Arşiv'de yer alır (Metodoloji, E-d). Bu ilkeyle opioid krizi ve Purdue Pharma (Çalışma 329 dosyası), Wu Lien-teh ve 1910–1911 Mançurya vebası (Britanya Hindistanı veba kampları), Haiti kolerası ve BM'nin 2016 özrü (Li Wenliang), Er-Ruhâvî'nin Edebü't-Tabîb'i (Osmanlı cerrahi rıza senetleri) ve 2005 MDRI raporu ile CPT bulguları (Toptaşı) karşılaştırma paragrafı olarak işlendi; Montreal davalarına Orlikow v. United States (1988) kaynağı eklendi. Direniş ve Etik Çizelgesi, birincil belge seçkisiyle uyumlu olarak 1900 öncesine genişletildi: Hammurabi Kanunları, Hipokrat Yemini, Edebü't-Tabîb, 1832 Anatomi Yasası, 1847 AMA Kodu ve Bulaşıcı Hastalıklar Yasalarının 1886'da kaldırılması (toplam 49 eşik). Gölge Arşiv'e Ronald Maddison, Jesse Gelsinger ve Li Wenliang ile yedi arşivsel sessizlik çerçevesi, Nesnelerin Faturası'na üç nesne, sözlüğe beş kavram eklendi; Adil Tıp rehberinde onam sorularının beşincisi mali çıkar beyanı ve çalışma kaydını da kapsayacak biçimde genişletildi. Özgün kapağı DSÖ'nün telif koruması altında olan Doğumda Saygısızlık ve İstismarın Önlenmesi Bildirgesi, özgün kapak olmadığı açıkça belirtilen editoryal bir belge kartıyla gösterildi. Toplam: 385 vaka kaynağı + 49 etik eşik = 434 kayıt.",
+      "bagli_vaka_id": "toptasi-bimarhanesi-1873"
+    },
     {
       "tarih": "20 Aralık 2026",
       "surum": "v2.8.0",

@@ -7,11 +7,11 @@
       "sira": 1,
       "bolum_etiketi": "PART I · INTRODUCTION & FRAMEWORK",
       "baslik": "Memory of Medicine: Digital Archive on Bodies, Power, and Equitable Healthcare",
-      "alt_baslik": "75 documented case dossiers, 14 material objects, 44 shadow archive records (24 named figures + 20 silence frames), and 43 ethics milestones spanning Antiquity to 21st-century algorithms.",
+      "alt_baslik": "75 documented case dossiers, 17 material objects, 54 shadow archive records (27 named figures + 27 silence frames), and 49 ethics milestones spanning Antiquity to 21st-century algorithms.",
       "tema": "koyu",
       "vurgulu_metrikler": [
         "75 Case Dossiers (Antiquity–Present)",
-        "43 Ethics Milestones (1900–2026)",
+        "49 Ethics Milestones (c. 1750 BCE–2026)",
         "Bilingual TR & EN Open Archive"
       ],
       "maddeler": [
@@ -60,7 +60,7 @@
         },
         {
           "baslik": "Six Integrated Galleries",
-          "aciklama": "Ledger of Objects (14), Shadow Archive (24+20), Atlas of Time & Space (75), Resistance & Ethics (43), Equitable Medicine Guide, and Methodology share one verifiable timeline."
+          "aciklama": "Ledger of Objects (17), Shadow Archive (27+27), Atlas of Time & Space (75), Resistance & Ethics (49), Equitable Medicine Guide, and Methodology share one verifiable timeline."
         }
       ],
       "alt_not": "Each case dossier pairs historical context and those directly harmed with the legal and bioethical protections their struggle produced.",
@@ -95,7 +95,7 @@
         },
         {
           "baslik": "Ledger of Clinical Objects",
-          "aciklama": "Fourteen everyday medical tools and archival objects (including speculum, sulfanilamide bottle, HeLa cells, oral contraceptive, IUD, pulse oximeter, 1900 yellow fever contract, thalidomide tablet, quinine tablet, and five more artifacts) trace hidden human costs."
+          "aciklama": "Seventeen everyday medical tools and archival objects (including speculum, sulfanilamide bottle, HeLa cells, oral contraceptive, IUD, pulse oximeter, 1900 yellow fever contract, thalidomide tablet, quinine tablet, glass syringe, Pernkopf atlas, and six more artifacts) trace hidden human costs."
         },
         {
           "baslik": "Integrated Global & Ottoman-Turkish Scope",
@@ -514,18 +514,18 @@
     {
       "sira": 15,
       "bolum_etiketi": "PART II · HISTORICAL SYNTHESIS",
-      "baslik": "1900–2026 Resistance Timeline: Ethics Won Through Dissent",
+      "baslik": "c. 1750 BCE–2026 Resistance Timeline: Ethics Won Through Dissent",
       "alt_baslik": "No bioethical safeguard materialized spontaneously; every protection was secured by dissenting clinicians, survivor testimonies, and organized patient movements.",
       "tema": "acik",
       "vurgulu_metrikler": [
-        "43 Milestones (1900–2026)",
+        "49 Milestones (c. 1750 BCE–2026)",
         "Clinician & Patient Dissent",
         "Legal & Institutional Gains"
       ],
       "maddeler": [
         {
-          "baslik": "1900–1964: Early Ethical & Statutory Foundations",
-          "aciklama": "From the 1900 Prussian Directive and 1931 German Richtlinien to the 1947 Nuremberg Code, Türkiye's 1961 Law No. 224, the 1962 Kefauver-Harris Amendments, and the 1964 Helsinki Declaration."
+          "baslik": "c. 1750 BCE–1964: From Ancient Codes to Early Ethical & Statutory Foundations",
+          "aciklama": "From the Code of Hammurabi, the Hippocratic Oath, the Adab al-Tabib of al-Ruhawi of Ruha, the 1847 AMA Code and the women's movement that won repeal of the Contagious Diseases Acts in 1886, through the 1900 Prussian and 1931 German guidelines, to the 1947 Nuremberg Code, Türkiye's 1961 Law No. 224, the 1962 Kefauver-Harris Amendments, and the 1964 Helsinki Declaration."
         },
         {
           "baslik": "1973–1998: Oversight & Patient Rights Era",
@@ -689,7 +689,7 @@
       "alt_baslik": "With gratitude to witnesses reclaimed from archival silence, clinicians who defended research ethics from within, scholars, and patient-rights advocates.",
       "tema": "koyu",
       "vurgulu_metrikler": [
-        "75 Dossiers · 373 Dossier Sources + 43 Milestones (416 Entries)",
+        "75 Dossiers · 385 Dossier Sources + 49 Milestones (434 Entries)",
         "CC BY-NC-SA 4.0 Open License",
         "Bilingual TR & EN Exhibition"
       ],
@@ -704,7 +704,7 @@
         },
         {
           "baslik": "Permanent Open Archive",
-          "aciklama": "Explore all 75 dossiers, one-click APA/BibTeX citations, 16 primary document records (15 zoomable facsimiles including 4 BOA records), the multi-pin map, and open-archive portals at hafiza.saglikhakki.net."
+          "aciklama": "Explore all 75 dossiers, one-click APA/BibTeX citations, 16 primary document records (15 zoomable facsimiles including 4 BOA records, plus 1 editorial document card for the WHO statement), the multi-pin map, and open-archive portals at hafiza.saglikhakki.net."
         }
       ],
       "alt_not": "Health Right Association · Truth Justice Memory Center – Memory and Youth Program · bilgi@saglikhakki.net · hafiza.saglikhakki.net · DOI: 10.5281/zenodo.25111010",

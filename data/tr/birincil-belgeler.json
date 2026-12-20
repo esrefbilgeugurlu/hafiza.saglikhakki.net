@@ -219,7 +219,16 @@
     "destekledigi_iddia": "Obstetrik şiddetin bireysel iletişim sorunu değil, küresel ölçekte belgelenmiş ve uluslararası sağlık kuruluşlarınca yasaklanan yapısal bir hak ihlali olduğunu kanıtlar.",
     "acik_erisim_url": "https://iris.who.int/handle/10665/134588",
     "acik_erisim_etiketi": "WHO IRIS Resmî Belge Kaydı",
-    "bagli_vaka_id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014"
+    "bagli_vaka_id": "obstetrik-siddet-ve-anne-olumu-esitsizligi-2014",
+    "faksimile": {
+      "src": "/archive-media/facsimiles/who-rhr-14-23-belge-karti-tr.jpg",
+      "alt": "Sağlık Hakkı Derneği'nin hazırladığı tipografik belge kartı: WHO/RHR/14.23 numaralı DSÖ bildirgesinin özgün başlığı, künyesi ve beş çağrısının editoryal özeti. Özgün kapak değildir; DSÖ amblemi ve kapak fotoğrafı içermez.",
+      "sayfa_etiketi": "Editoryal Belge Kartı · Özgün kapak değildir",
+      "kaynak": "Sağlık Hakkı Derneği (DSÖ belgesinin bibliyografik kaydından)",
+      "lisans": "CC BY-NC-SA 4.0",
+      "buton_etiketi": "Belge Kartını Büyüt",
+      "tur": "editoryal_kart"
+    }
   },
   {
     "id": "boa-piliyoti-1896",

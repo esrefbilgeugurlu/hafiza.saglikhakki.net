@@ -148,7 +148,7 @@
       "Küpeli Saliha Hatun (17th-century woman hernia surgeon documented in Üsküdar sharia court deeds)"
     ],
     "direnis_ve_karsi_bellek": "Archival scholarship by legal and medical historians (Ömür Şaylıgil & Hilmi Özden, 2014, among others) recovering early patient-surgeon agreements and challenging Eurocentric timelines that start written consent history solely in the 20th century.",
-    "bugunku_izi": "Ensuring written consent functions as transparent patient autonomy and dialogue (as codified in Türkiye's 1998 Patient Rights Regulation) rather than defensive liability waivers shielding institutions.",
+    "bugunku_izi": "Ensuring written consent functions as transparent patient autonomy and dialogue (as codified in Türkiye's 1998 Patient Rights Regulation) rather than defensive liability waivers shielding institutions. Centuries before these deeds, the physician Ishaq ibn Ali al-Ruhawi, born in Ruha (Urfa) and deceased before 931, wrote Adab al-Tabib, regarded as one of the earliest surviving works of Arabic medical ethics. Al-Ruhawi wrote that a physician who disregards the experimental principle may make the healthy sick or cause a patient's death, stressed that medical error differs from error in other professions, and proposed that physicians be examined before they begin to practice; the only known manuscript of the work is held today in the Selimiye Library in Edirne (no. 1658) (Kutluer, 2000; Levey, 1967). Whereas the consent deeds shielded the surgeon from blood-money liability, this tradition treated the physician's competence as a precondition of patient safety.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "Archival note: Şaylıgil & Özden (2014) transcribe the date as '26 Dhu al-Qi'dah 933 (24 August 1524)', which is internally inconsistent: 26 Dhu al-Qi'dah 933 corresponds exactly to August 24, 1527 (Julian), suggesting that the Hijri year is correct and the Gregorian year misprinted; paleographic inspection of Bursa A-40/221a is still required. Additional Konya/Gaziantep examples appear in broader Turkish medical historiography rather than these two open-access papers.",
     "kaynaklar": [
@@ -179,6 +179,20 @@
         "kanit_notu": "Independent peer-reviewed article tracing the legal scope of medical consent records in Ottoman court registers.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/40897539/",
         "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Academic Encyclopedia Entry",
+        "referans": "İlhan Kutluer, 'İshak b. Ali er-Ruhâvî', TDV İslâm Ansiklopedisi (Istanbul: TDV İslâm Araştırmaları Merkezi, 2000)",
+        "kanit_notu": "Reports that al-Ruhawi was born in Ruha and died before 931, outlines the main themes of Adab al-Tabib, and notes that the only known manuscript is in the Selimiye Library in Edirne (no. 1658).",
+        "url": "https://islamansiklopedisi.org.tr/ishak-b-ali-er-ruhavi",
+        "url_etiketi": "TDV İslâm Ansiklopedisi"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "M. Levey, Medical Ethics of Medieval Islam with Special Reference to al-Ruhāwī's 'Practical Ethics of the Physician', Transactions of the American Philosophical Society, N.S. 57(3), 1967",
+        "kanit_notu": "Contains the English translation and study of Adab al-Tabib.",
+        "url": "https://search.worldcat.org/search?q=bn:9781422375891",
+        "url_etiketi": "WorldCat (ISBN)"
       }
     ],
     "inclusion": {
@@ -614,7 +628,7 @@
     ],
     "arastirma_notu_adsizlik": "Institutional registers typically logged only the referring authority and brief clinical descriptors, erasing patients' personal histories.",
     "direnis_ve_karsi_bellek": "Luigi Mongeri's humane reform movement against physical restraint, echoed today by patient-rights advocacy and community-based mental healthcare models.",
-    "bugunku_izi": "Combating mental health stigma and reinforcing transparent legal safeguards around involuntary psychiatric admission. One of the gravest comparative examples of institutional confinement is Brazil's Hospital Colônia in Barbacena: according to journalist Daniela Arbex's 2013 book 'Holocausto Brasileiro', about 60,000 people died there, and according to a 2011 local press investigation, 1,853 bodies were sold to 17 medical schools until the early 1980s. Brazil's Law No. 10,216 of 2001 redirected mental health care from a hospital-centred model towards community-based services.",
+    "bugunku_izi": "Combating mental health stigma and reinforcing transparent legal safeguards around involuntary psychiatric admission. One of the gravest comparative examples of institutional confinement is Brazil's Hospital Colônia in Barbacena: according to journalist Daniela Arbex's 2013 book 'Holocausto Brasileiro', about 60,000 people died there, and according to a 2011 local press investigation, 1,853 bodies were sold to 17 medical schools until the early 1980s. Brazil's Law No. 10,216 of 2001 redirected mental health care from a hospital-centred model towards community-based services. One of the documents that opened the recent trace of institutional confinement in Türkiye to debate is 'Behind Closed Doors', a report released in Istanbul on September 28, 2005 by the U.S.-based Mental Disability Rights International (MDRI); it alleged the use of unmodified electroconvulsive therapy (ECT), without anesthesia, and serious human rights abuses in psychiatric hospitals, orphanages and rehabilitation centers. The report of the European Committee for the Prevention of Torture (CPT) on its December 2005 visit recorded that only 512 of the 15,877 ECT sessions given at the Bakırköy Mental Health Hospital in 2005 were administered with anesthesia and muscle relaxants, that in some wards more than 60 percent of patients received ECT, and that consent forms were at times undated, missing or signed by police; the Committee recommended giving priority to modified ECT and obtaining written consent before treatment. A hospital study published in 2008 reported that all patients given ECT at Bakırköy during its survey period received the modified method (Saatçioğlu & Tomruk, 2008).",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "Severe living conditions at Toptaşı reflected not only institutional neglect, but also broader late-Ottoman fiscal collapse, mass wartime displacement, and supply shortages. Statements about the Ottoman Archive documents in this dossier rest on State Archives catalogue entries and an editorial reading of the document images; they are not full transcriptions.",
     "kaynaklar": [
@@ -659,6 +673,27 @@
         "kanit_notu": "Text of the law on the rights of people with mental disorders and the redirection of the care model.",
         "url": "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10216.htm",
         "url_etiketi": "Planalto (Lei 10.216)"
+      },
+      {
+        "tur": "Institutional Report (NGO)",
+        "referans": "Mental Disability Rights International (MDRI), Behind Closed Doors: Human Rights Abuses in the Psychiatric Facilities, Orphanages and Rehabilitation Centers of Turkey (2005; released in Istanbul on September 28, 2005)",
+        "kanit_notu": "Record of the report alleging unmodified ECT and other human rights abuses in psychiatric hospitals, orphanages and rehabilitation centers in Türkiye.",
+        "url": "https://www.driadvocacy.org/reports/behind-closed-doors-human-rights-abuses-psychiatric-facilities-orphanages-and",
+        "url_etiketi": "Disability Rights International"
+      },
+      {
+        "tur": "International Agency Report (Council of Europe CPT)",
+        "referans": "Council of Europe, European Committee for the Prevention of Torture (CPT), Report to the Turkish Government on the visit to Turkey carried out from 7 to 14 December 2005, CPT/Inf (2006) 30, paras. 61–68",
+        "kanit_notu": "Records the 2005 ECT session counts at the Bakırköy Mental Health Hospital, the share of modified treatment, deficiencies in consent forms and the Committee's recommendations.",
+        "url": "https://rm.coe.int/168069824a",
+        "url_etiketi": "Council of Europe (CPT)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Ö. Saatçioğlu & N. B. Tomruk, 'Practice of electroconvulsive therapy at the research and training hospital in Turkey', Social Psychiatry and Psychiatric Epidemiology, 43(8), 2008 (DOI: 10.1007/s00127-008-0351-z)",
+        "kanit_notu": "Reports that all 1,531 patients given ECT at Bakırköy during the survey period received modified ECT.",
+        "url": "https://doi.org/10.1007/s00127-008-0351-z",
+        "url_etiketi": "DOI"
       }
     ],
     "inclusion": {
@@ -831,7 +866,7 @@
       "19 Punjab villagers who died following the 1902 Mulkowal tetanus incident"
     ],
     "direnis_ve_karsi_bellek": "Indian nationalist and community newspapers (notably Kesari and Bal Gangadhar Tilak) exposing coercive searches, neighborhood strikes halting humiliating railway examinations, Ronald Ross and the Lister Institute defending Haffkine during the 1903–1907 reviews, and subsequent reforms tightening both field inoculation technique and laboratory quality assurance.",
-    "bugunku_izi": "The enduring legal debate across South Asia over emergency powers rooted in the 1897 Act and the principle that epidemic control relies on public trust, transparent accountability, and safe field protocols.",
+    "bugunku_izi": "The enduring legal debate across South Asia over emergency powers rooted in the 1897 Act and the principle that epidemic control relies on public trust, transparent accountability, and safe field protocols. A comparative case is the pneumonic plague epidemic in Manchuria in the winter of 1910–1911, which killed an estimated 60,000 people over seven months. Wu Lien-teh, a Penang-born, Cambridge-trained physician appointed by the Chinese government, promoted gauze-and-cotton masks and in April 1911 led the Chinese delegation at the International Plague Conference in Mukden (now Shenyang), attended by 11 nations. Yet this campaign was coercive too: population movement was curtailed, about 1,200 soldiers monitored railway travelers, 600 police searched door to door for the sick, patients were held in freight cars lent by Russian authorities, and more than 2,000 bodies lying in frozen ground were cremated en masse under an imperial edict, although local belief regarded cremation as desecration (Lee et al., 2014). Lynteris (2018) examines the place of the masks used in this epidemic in the visual history of anti-epidemic personal protective equipment. The Manchurian case shows that an intervention run outside colonial rule could also impose bodily and cultural costs, and that the legitimacy of epidemic control depends not only on who runs it but on the extent of coercion and on accountability.",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "belirsizlik_ve_sinir": "The 19 deaths reported in the 1902 Mulkowal incident (bottle 53N) rest on the 1903 inquiry records as well as Eli Chernin (1991, PMID: 2056169) and Pratik Chakrabarti (2012). The initial colonial commission blamed Waldemar Haffkine and his Bombay laboratory's preparation protocol, dismissing him from his post. Subsequent independent reviews by scientists including Ronald Ross and the Lister Institute showed that contamination could plausibly have occurred during field administration (such as an unsterilized or dropped opener used on the bottle), leading to Haffkine's formal exoneration in 1907. Historical evidence thus requires balancing laboratory sterility debates against field-contamination hypotheses without asserting an undisputed manufacturing failure.",
     "kaynaklar": [
@@ -862,6 +897,20 @@
         "kanit_notu": "Documents the laboratory-versus-field contamination debate, Ronald Ross's defense, and Haffkine's 1907 exoneration (PMID: 2056169).",
         "url": "https://pubmed.ncbi.nlm.nih.gov/2056169/",
         "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "K. H. Lee, D. T. Wong, T. M. Ho & K. H. Ng, 'Dr Wu Lien-teh: modernising post-1911 China's public health service', Singapore Medical Journal, 55(2), 2014, 99–102 (DOI: 10.11622/smedj.2014025; PMC4291938)",
+        "kanit_notu": "Reports the death toll of the 1910–1911 Manchurian epidemic, the mask, isolation and movement-restriction measures, the deployment of soldiers and police, the cremation edict and the Mukden conference.",
+        "url": "https://doi.org/10.11622/smedj.2014025",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "C. Lynteris, 'Plague Masks: The Visual Emergence of Anti-Epidemic Personal Protection Equipment', Medical Anthropology, 37(6), 2018, 442–457 (DOI: 10.1080/01459740.2017.1423072)",
+        "kanit_notu": "Examines the place of the masks of the 1910–1911 Manchurian epidemic in the visual history of anti-epidemic personal protective equipment.",
+        "url": "https://doi.org/10.1080/01459740.2017.1423072",
+        "url_etiketi": "DOI"
       }
     ],
     "inclusion": {
@@ -970,7 +1019,7 @@
     ],
     "arastirma_notu_adsizlik": "Colonial sanitary ledgers meticulously tallied injection counts and mortality percentages while omitting the names, consent, and testimonies of subjected villagers.",
     "direnis_ve_karsi_bellek": "Local communities across Central Africa evading compulsory injection roll-calls (documented by Lachenal, 2017), underscoring modern community-consent standards.",
-    "bugunku_izi": "Why historical coercion in colonial campaigns still shapes contemporary medical trust in Central Africa (documented empirically by Lowes & Montero, 2021), underscoring community consent and equal global-health partnerships over top-down 'magic bullet' interventions.",
+    "bugunku_izi": "Why historical coercion in colonial campaigns still shapes contemporary medical trust in Central Africa (documented empirically by Lowes & Montero, 2021), underscoring community consent and equal global-health partnerships over top-down 'magic bullet' interventions. For the iatrogenic cost of mass injection campaigns that became visible only decades later, see the Egyptian schistosomiasis campaigns dossier.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "kanit_alt_notu": "Contemporary Primary Publication (Atoxyl, 1907) · Archive-Based Academic Research (Lomidine, 1948–1954)",
     "belirsizlik_ve_sinir": "To clarify specific claim-to-source attributions across four layers: (1) The quantitative scale of over 10 million preventive pentamidine/Lomidine injections (1948–1954 across French Equatorial Africa, Cameroon, and Belgian Congo) rests on Guillaume Lachenal (2017) alongside Lowes & Montero (2021, pp. 1284–1314). (2) Compulsory village roll-calls were enforced especially across rural Cameroon and French Equatorial Africa by mobile SGHMP teams. (3) Documentary asymmetry granting consent to European personnel while imposing compulsory campaigns on colonized subjects derives from French and Cameroonian colonial sanitary archives examined by Lachenal (2017). (4) The November 1954 Gribi (Yokadouma) toll—roughly 300 injected villagers, hundreds of necrosis cases, and approx. 30–32 gas-gangrene deaths—draws directly on colonial inquiry files cited in Lachenal (2017), who also shows officials suppressed broader toxicity/efficacy doubts to prolong the campaigns. Evidentiary tier distinction: The 1907 British Medical Journal report (PMC2356542) serves as a contemporary primary publication strictly for the 1906–1907 East African Atoxyl campaign. Primary French and Cameroonian colonial sanitary records for the 1948–1954 Lomidine sweeps and the November 1954 Gribi inquiry are cited indirectly through Guillaume Lachenal's (2017) archival monograph and Lowes & Montero's (2021) peer-reviewed study.",
@@ -2423,7 +2472,7 @@
       "Patients subjected to 'depatterning' at the Allan Memorial who reported memory loss and lasting harm, and the families who carried that burden for decades"
     ],
     "arastirma_notu_adsizlik": "Maddison's name entered the record through his family's half-century struggle. Most Montreal patients appear only in compensation applications and court files, often through the accounts of their relatives.",
-    "direnis_ve_karsi_bellek": "Maddison's family and Porton Down veterans secured the 2004 inquest and the 2008 settlement through years of campaigning; in 2006 the Ministry of Defence abandoned its attempt to quash the unlawful killing verdict, and on January 31, 2008 it reached a £3 million settlement with 360 veterans and made a written apology to Parliament. In Montreal, patients and families sought compensation from the 1980s onward; a May 1986 report by Justice Department counsel George Cooper described the procedures as unjustifiable assaults on the brain, and in 1992 an Order in Council provided for $100,000 ex gratia payments to depatterned patients without any admission of liability. In July 2025 the Superior Court of Québec authorized a class action brought by patients' relatives.",
+    "direnis_ve_karsi_bellek": "Maddison's family and Porton Down veterans secured the 2004 inquest and the 2008 settlement through years of campaigning; in 2006 the Ministry of Defence abandoned its attempt to quash the unlawful killing verdict, and on January 31, 2008 it reached a £3 million settlement with 360 veterans and made a written apology to Parliament. In Montreal, patients and families sought compensation from the 1980s onward; a May 1986 report by Justice Department counsel George Cooper described the procedures as unjustifiable assaults on the brain, and in 1992 an Order in Council provided for $100,000 ex gratia payments to depatterned patients without any admission of liability. In July 2025 the Superior Court of Québec authorized a class action brought by patients' relatives. In the United States, former patients including Velma Orlikow sued the U.S. government under the Federal Tort Claims Act on the ground that Cameron's research had been funded by the CIA (Orlikow v. United States, 682 F. Supp. 77, 1988).",
     "bugunku_izi": "The Porton Down case is cited as a precedent showing how voluntariness is constrained within military hierarchies. The Montreal class action covers immediate family members and estates as well as patients, bringing before a court the question of harm that persists across generations. Both cases are a reminder that independent ethics review and informed consent must come before secrecy even in research justified by security.",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "belirsizlik_ve_sinir": "(1) The jury did not state the basis for the unlawful killing verdict in Maddison's case; the court judgment lists absence of consent and gross negligence among the possible bases. (2) The 2008 settlement was made in full and final settlement without admission of liability. (3) The Cooper report did not accept legal or moral responsibility on the government's part. According to Torbay (2023), Cameron was probably unaware that the funds came from the CIA; the dossier makes no finding on this. (4) The Montreal class action is ongoing; authorization does not mean the plaintiffs have been found right. No conclusions are drawn about the defendant institutions, and the language of institutions and mechanisms is used.",
@@ -2476,6 +2525,13 @@
         "kanit_notu": "Explains that in July 2025 the Superior Court of Québec authorized a class action on behalf of patients, their immediate families and estates, and that authorization does not mean the court has found for the plaintiffs.",
         "url": "https://educaloi.qc.ca/en/legal-news/a-class-action-for-victims-of-the-mkultra-program/",
         "url_etiketi": "Éducaloi"
+      },
+      {
+        "tur": "Court Decision",
+        "referans": "Orlikow v. United States, 682 F. Supp. 77 (D.D.C., January 19, 1988)",
+        "kanit_notu": "Decision in the Federal Tort Claims Act suit brought by plaintiffs for injuries from a research project they alleged was funded by the CIA and used by Dr. Ewen Cameron.",
+        "url": "https://leagle.com/decision/1988759682fsupp771735",
+        "url_etiketi": "Leagle"
       }
     ],
     "inclusion": {
@@ -2508,7 +2564,7 @@
     ],
     "arastirma_notu_adsizlik": "Because the campaigns treated millions of rural villagers, individual injection logs and transmission chains do not exist. This dossier draws on epidemiological cohort studies and official WHO validation records.",
     "direnis_ve_karsi_bellek": "From the late 1990s onward, Egyptian and international epidemiologists traced Egypt's high HCV prevalence not to individual behavior but to historical mass-injection campaigns. Public-health advocacy and domestic production of generic direct-acting antivirals (DAAs) enabled the nationwide '100 Million Seha' campaign, screening more than 60 million people.",
-    "bugunku_izi": "On October 9, 2023, the WHO validated Egypt as the first country to achieve 'Gold Tier' status on the path to eliminating Hepatitis C. The dossier shows how essential sterilization safety, recordkeeping and independent monitoring are even in well-intentioned mass interventions—and how iatrogenic harm can be addressed through public policy, affordable treatment and transparency.",
+    "bugunku_izi": "On October 9, 2023, the WHO validated Egypt as the first country to achieve 'Gold Tier' status on the path to eliminating Hepatitis C. The dossier shows how essential sterilization safety, recordkeeping and independent monitoring are even in well-intentioned mass interventions—and how iatrogenic harm can be addressed through public policy, affordable treatment and transparency. For similar risks of mass injection campaigns in the colonial era, see the colonial Africa Lomidine dossier.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "(1) Because HCV was identified only in 1989, exact transmission counts from the 1950s–1980s were not measured directly and rely on retrospective epidemiological estimates. (2) While mass antischistosomal injections were the primary driver, literature notes that unsafe injections in other formal and informal health settings also contributed. (3) Historically, clinicians administering the campaigns did not know of the virus.",
     "kaynaklar": [
@@ -2710,7 +2766,7 @@
     ],
     "arastirma_notu_adsizlik": "In the Oxford Survey of Childhood Cancers, which covered 8,513 cases, the children and their families appear in publications only as case-control pairs.",
     "direnis_ve_karsi_bellek": "Stewart answered her critics by continuing her analyses with statistician George Kneale and in 1975 published a review covering 8,513 cases. At retirement age she joined a study of health data from workers at the Hanford nuclear site in the United States; its findings suggested low-dose radiation risk could be higher than officially accepted. By the time she died in 2002, aged 95, routine X-rays in pregnancy had long been abandoned.",
-    "bugunku_izi": "Avoiding ionizing radiation in pregnancy and the 'as low as reasonably achievable' principle are now basic rules of radiology. Stewart's story also shows that patients' and families' accounts, despite the risk of recall bias, can be the first sign of harm; it recalls Kelsey's skepticism in the thalidomide case (see the related dossier).",
+    "bugunku_izi": "Avoiding ionizing radiation in pregnancy and the 'as low as reasonably achievable' principle are now basic rules of radiology. Stewart's story also shows that patients' and families' accounts, despite the risk of recall bias, can be the first sign of harm; it recalls Kelsey's skepticism in the thalidomide case (see the related dossier). For the form that punishing an early warning took during an epidemic, see the Li Wenliang dossier.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "(1) The finding is documented in the 1956 Lancet and 1958 BMJ papers and the 1975 review. (2) Early criticism was not only institutional resistance; the case-control method's vulnerability to recall bias was a legitimate scientific question, which Stewart addressed in later work. (3) The failure of some prospective studies to show the association prolonged the debate. (4) Estimates of the size of the risk vary between studies.",
     "kaynaklar": [
@@ -2778,7 +2834,7 @@
     ],
     "arastirma_notu_adsizlik": "Some Minamata patients entered history by testifying under their own names; those denied official diagnosis often remained invisible in the records. The children in Needleman's study appear in publications only through the lead levels in their baby teeth.",
     "direnis_ve_karsi_bellek": "In Minamata, patients and their families forced the company and the state to accept responsibility through decades of lawsuits and protests; shortly before his death, Hosokawa testified from his hospital bed that the cat experiment had been concealed. Needleman's findings were repeatedly confirmed by independent research in later years and helped remove lead from gasoline.",
-    "bugunku_izi": "The Minamata Convention on Mercury, signed in 2013, carried the disaster's name into international law. It is now widely accepted that no blood lead level in children has been proven safe; the Flint water crisis (2014) showed that acting on this knowledge remains difficult. In Türkiye, the Dilovası case shows that the tension between physicians' findings and industrial interests is still current (see the Asbestos and Dilovası dossier). In Bhopal, India, on December 3, 1984 more than 40 tons of methyl isocyanate gas leaked from a pesticide plant, immediately killing at least 3,800 people. The Indian Council of Medical Research (ICMR) records that doctors had to treat victims without knowing the nature of the gas; its pathology and toxicology studies covering 1984–1992 were published as a technical report only in 2010.",
+    "bugunku_izi": "The Minamata Convention on Mercury, signed in 2013, carried the disaster's name into international law. It is now widely accepted that no blood lead level in children has been proven safe; the Flint water crisis (2014) showed that acting on this knowledge remains difficult. In Türkiye, the Dilovası case shows that the tension between physicians' findings and industrial interests is still current (see the Asbestos and Dilovası dossier). In Bhopal, India, on December 3, 1984 more than 40 tons of methyl isocyanate gas leaked from a pesticide plant, immediately killing at least 3,800 people. The Indian Council of Medical Research (ICMR) records that doctors had to treat victims without knowing the nature of the gas; its pathology and toxicology studies covering 1984–1992 were published as a technical report only in 2010. For the form that punishing an early warning took during an epidemic, see the Li Wenliang dossier.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "(1) Hosokawa's cat experiment and its concealment rest on company and court records and later historical studies. (2) The gap between officially recognized Minamata patients and people with symptoms is the subject of a debate over diagnostic criteria; the dossier gives no definitive number. (3) The misconduct charge against Needleman was rejected in 1993, and his results were confirmed by later independent studies. (4) The dossier treats the two events as instances of the same mechanism at different scales; their magnitudes are not compared.",
     "pairMechanism": "Physicians' and researchers' findings of industrial harm being concealed by corporate decision or targeted for discrediting through industry-linked allegations, with children and poor communities bearing most of the cost.",
@@ -3737,7 +3793,7 @@
       "The mothers and newborns who took part in the Dilovası study; their names are confidential under research ethics"
     ],
     "direnis_ve_karsi_bellek": "Village soil sampling and chest X-ray surveys by chest physicians and public-health specialists; the Türkiye National Mesothelioma Surveillance and Environmental Asbestos Exposure Control Program (TUNMES), run by the Turkish Mesothelioma Working Group and the Turkish Public Health Institute, and the Türkiye Asbestos Control Strategic Plan (2012); the Turkish Medical Association's Dilovası Report (2011) calling for the area to be declared a pilot zone; colleagues' solidarity with Hamzaoğlu and the Turkish Bioethics Association's Research Ethics Award.",
-    "bugunku_izi": "The 2013 Regulation on Health and Safety Measures in Work with Asbestos; TUNMES data recorded 5,617 confirmed mesothelioma cases in 2008–2012, ongoing exposure in 379 villages and 158,068 people living in high-risk areas (Metintaş et al., 2017); asbestos risk in post-earthquake debris removal and urban redevelopment (see the 2010–2013 milestone on the Resistance page); recognition that sharing public-health findings with the public is part of the right to health.",
+    "bugunku_izi": "The 2013 Regulation on Health and Safety Measures in Work with Asbestos; TUNMES data recorded 5,617 confirmed mesothelioma cases in 2008–2012, ongoing exposure in 379 villages and 158,068 people living in high-risk areas (Metintaş et al., 2017); asbestos risk in post-earthquake debris removal and urban redevelopment (see the 2010–2013 milestone on the Resistance page); recognition that sharing public-health findings with the public is part of the right to health. For the form that punishing an early warning took during an epidemic, see the Li Wenliang dossier.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "The Dilovası heavy-metal findings come from a small preliminary report (Hamzaoğlu et al., 2014) and the cause-of-death study is descriptive (2011); neither establishes causation for individual cancer cases. The dossier documents not the certainty of the findings but the administrative and legal reaction to the physician who disclosed them, and the public's right to know. The link between asbestos or erionite and mesothelioma is well established in international peer-reviewed literature; national incidence estimates vary by method. Litigation over the word \"charlatan\" has produced different outcomes at different stages; the dossier mentions it without stating an outcome.",
     "kaynaklar": [
@@ -4088,7 +4144,7 @@
       "Carletta Tilousi and Havasupai tribal members who donated blood in hope of diabetes treatment"
     ],
     "direnis_ve_karsi_bellek": "Carletta Tilousi and the Havasupai Tribe's seven-year litigation (Havasupai Tribe v. Arizona Board of Regents, 2008/2010), catalyzing tiered genomic consent models and Indigenous CARE Data Governance Principles.",
-    "bugunku_izi": "Modern biobank ethics affirming that one blanket signature does not authorize unrelated future genomic studies without transparent re-consent and community oversight.",
+    "bugunku_izi": "Modern biobank ethics affirming that one blanket signature does not authorize unrelated future genomic studies without transparent re-consent and community oversight. For the national-scale counterpart of genetic data used beyond the scope of consent, see the Iceland Health Sector Database dossier.",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "belirsizlik_ve_sinir": "Although the 2010 legal settlement carried no formal admission of institutional liability, the case stands in NEJM and global bioethics scholarship as a watershed precedent on secondary biospecimen governance.",
     "kaynaklar": [
@@ -4220,7 +4276,7 @@
     ],
     "arastirma_notu_adsizlik": "The case became visible through a landmark constitutional challenge; the number of citizens who did not know about or could not exercise opt-out rights for deceased relatives was never systematically recorded.",
     "direnis_ve_karsi_bellek": "Mannvernd (the Association of Icelanders for Ethics in Science and Medicine), physicians and scholars mounted sustained ethical and public opposition to presumed consent. The Guðmundsdóttir judgment became an international precedent in biobank and population-health data governance.",
-    "bugunku_izi": "As secondary uses of electronic health records, biobanks and AI training datasets expand globally, the Guðmundsdóttir ruling remains a core reference recognizing that genetic privacy extends beyond a single individual to connected family members.",
+    "bugunku_izi": "As secondary uses of electronic health records, biobanks and AI training datasets expand globally, the Guðmundsdóttir ruling remains a core reference recognizing that genetic privacy extends beyond a single individual to connected family members. For the effect on a community of genetic samples used beyond the scope of consent, see the Havasupai dossier.",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "belirsizlik_ve_sinir": "(1) The Supreme Court did not reject genomic research or encryption safeguards outright; it found the statute's data-transfer rules too vague and held that transferring a deceased father's records violated his living daughter's constitutional privacy (Article 71). (2) deCODE genetics subsequently continued research using separate explicit opt-in biobank consent. (3) The dossier emphasizes explicit consent and statutory clarity, not a ban on commercial or public data research.",
     "kaynaklar": [
@@ -4437,7 +4493,7 @@
     ],
     "arastirma_notu_adsizlik": "Affected patients appear outside individual lawsuits only in aggregate adverse-event reports. This dossier traces institutional mechanisms through peer-reviewed reanalyses and official settlement records.",
     "direnis_ve_karsi_bellek": "In 2004–2005, the International Committee of Medical Journal Editors (ICMJE) made prospective public trial registration a prerequisite for publication. In 2007, Congress enacted FDAAA Section 801 mandating results reporting on ClinicalTrials.gov. In 2015, independent investigators under the RIAT (Restoring Invisible and Abandoned Trials) initiative reanalyzed and republished Study 329 from raw data.",
-    "bugunku_izi": "GlaxoSmithKline's July 2012 $3 billion U.S. Department of Justice settlement (covering unlawful promotion and failure to report safety data) and post-rofecoxib reforms reshaped clinical-evidence transparency. Yet Zarin et al. (NEJM, 2019) show that compliance gaps persist on ClinicalTrials.gov and that independent scrutiny remains indispensable.",
+    "bugunku_izi": "GlaxoSmithKline's July 2012 $3 billion U.S. Department of Justice settlement (covering unlawful promotion and failure to report safety data) and post-rofecoxib reforms reshaped clinical-evidence transparency. Yet Zarin et al. (NEJM, 2019) show that compliance gaps persist on ClinicalTrials.gov and that independent scrutiny remains indispensable. In the same period, the U.S. opioid crisis showed the public health cost of letting commercial promotion outrun risk information. Purdue Pharma's extended-release oxycodone OxyContin, launched in 1996, was aggressively marketed, and its sales grew from $48 million in 1996 to almost $1.1 billion in 2000; in May 2007 a Purdue affiliate and three executives pleaded guilty to misbranding the drug by claiming it was less addictive and less subject to abuse than other opioids (Van Zee, 2009). In November 2020 Purdue Pharma pleaded guilty to a conspiracy to defraud the United States and violate the Food, Drug, and Cosmetic Act and to two conspiracies to violate the federal Anti-Kickback Statute (U.S. Department of Justice, 2020). As with Study 329 and Vioxx, the problem was risk information placed in the service of sales strategy.",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "belirsizlik_ve_sinir": "(1) The 2012 GSK and 2011 Merck/Vioxx U.S. DOJ settlements encompassed multiple promotion, pricing and reporting claims and cannot be reduced to a single journal article. (2) This dossier examines the mechanism of selective reporting and ghostwriting plus transparency reforms, not the pharmaceutical sector as a whole. (3) Retrospective verification became possible only when raw data were made accessible.",
     "kaynaklar": [
@@ -4482,6 +4538,20 @@
         "kanit_notu": "Ten-year assessment documenting progress and ongoing compliance gaps in ClinicalTrials.gov results reporting under FDAAA 2007.",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8591666/",
         "url_etiketi": "PubMed Central"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "A. Van Zee, 'The Promotion and Marketing of OxyContin: Commercial Triumph, Public Health Tragedy', American Journal of Public Health, 99(2), 2009, 221–227 (DOI: 10.2105/AJPH.2007.131714; PMC2622774)",
+        "kanit_notu": "Documents OxyContin's post-1996 marketing strategy, sales growth and the May 2007 misbranding guilty plea.",
+        "url": "https://doi.org/10.2105/AJPH.2007.131714",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Official Institutional Statement",
+        "referans": "U.S. Department of Justice, 'Opioid Manufacturer Purdue Pharma Pleads Guilty to Fraud and Kickback Conspiracies' (November 24, 2020)",
+        "kanit_notu": "Official announcement that Purdue Pharma pleaded guilty in federal court to a fraud and regulatory-violation conspiracy and to two kickback conspiracies.",
+        "url": "https://www.justice.gov/archives/opa/pr/opioid-manufacturer-purdue-pharma-pleads-guilty-fraud-and-kickback-conspiracies",
+        "url_etiketi": "U.S. Department of Justice"
       }
     ],
     "inclusion": {
@@ -4864,7 +4934,7 @@
     ],
     "arastirma_notu_adsizlik": "Li's name became widely known through the public mourning that followed his death; most health workers who fell ill in the first weeks of the outbreak appear only in official counts.",
     "direnis_ve_karsi_bellek": "Li's death prompted widespread mourning in China and criticism of local authorities' initial response; on March 4, 2020 the National Health Commission and other bodies honored him among health workers commended for fighting the epidemic. International medical journals remembered him as a face of early notification and of frontline health workers.",
-    "bugunku_izi": "Following the experience of COVID-19, the World Health Assembly adopted amendments to the International Health Regulations (2005) in June 2024, which entered into force on September 19, 2025. Early detection of epidemics depends on open and rapid notification and on health workers' warnings being assessed rather than punished; this principle underpins shared security against epidemics that know no borders.",
+    "bugunku_izi": "Following the experience of COVID-19, the World Health Assembly adopted amendments to the International Health Regulations (2005) in June 2024, which entered into force on September 19, 2025. Early detection of epidemics depends on open and rapid notification and on health workers' warnings being assessed rather than punished; this principle underpins shared security against epidemics that know no borders. Delays in notification and in accepting responsibility also occur when the source of an epidemic is an institution. In October 2010 an epidemic began in Haiti, a country where no cholera had been reported for more than a century. A field investigation by French and Haitian researchers reported that the first cluster appeared near Mirebalais next to a United Nations camp with deficient sanitation, and that the findings strongly suggested the epidemic was triggered by contamination of the Artibonite River and one of its tributaries downstream from that military camp (Piarroux et al., 2011). Six years after the outbreak began, on December 1, 2016, UN Secretary-General Ban Ki-moon apologized to the Haitian people before the General Assembly; he said the UN had not done enough with regard to the outbreak and its spread and expressed deep regret for the organization's role, but did not directly attribute the source of the epidemic to peacekeepers. For earlier instances of the pattern of silencing the person who warns or suppressing findings, see the Minamata, Alice Stewart and asbestos dossiers.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "(1) The content of the warning message and the details of the police interview are reported through the official release of the investigation report and contemporary publications. (2) The effect of delays in assessing early warnings on the course of the epidemic cannot be measured; the dossier makes no causal claim. (3) The dossier does not name individual police officers and does not enter debates about the origins of the virus.",
     "kaynaklar": [
@@ -4902,6 +4972,20 @@
         "kanit_notu": "Reports that Wuhan police revoked the reprimand and apologized to Li's family.",
         "url": "https://www.rfa.org/english/news/china/wuhan-doctor-03202020122023.html",
         "url_etiketi": "Radio Free Asia"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "R. Piarroux et al., 'Understanding the Cholera Epidemic, Haiti', Emerging Infectious Diseases, 17(7), 2011, 1161–1168 (DOI: 10.3201/eid1707.110059; PMC3381400)",
+        "kanit_notu": "Uses spatiotemporal analysis from a French-Haitian field investigation to report that the first cluster began next to the UN camp at Mirebalais and that contamination of the Artibonite strongly suggests the trigger of the epidemic.",
+        "url": "https://doi.org/10.3201/eid1707.110059",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "International Agency Document",
+        "referans": "United Nations, 'Secretary-General Apologizes for United Nations Role in Haiti Cholera Epidemic, Urges International Funding of New Response to Disease' (SG/SM/18323, December 1, 2016)",
+        "kanit_notu": "Records Secretary-General Ban Ki-moon's apology to the Haitian people before the General Assembly and the new two-track approach of about $400 million.",
+        "url": "https://press.un.org/en/2016/sgsm18323.doc.htm",
+        "url_etiketi": "UN Press"
       }
     ],
     "inclusion": {

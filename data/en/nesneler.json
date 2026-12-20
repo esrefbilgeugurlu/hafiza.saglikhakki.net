@@ -124,5 +124,32 @@
     "gorunen_yuz": "Lifesaving antimalarial medication distributed free to impoverished villagers under Law No. 839 (1926).",
     "gizli_fatura": "While mandating free quinine distribution for the rural poor (Art. 3), the same statute imposed compulsory physical swamp-drainage labor on residents aged 15–65 (Art. 6) and authorized village relocation (Art. 13)—highlighting the tension between public-health gains and state compulsion.",
     "bagli_vaka_id": "erken-cumhuriyet-sitma-ve-trahom-mucadelesi-1926"
+  },
+  {
+    "id": "cam-siringa-1955",
+    "nesne_adi": "Reused Glass Syringe (Schistosomiasis Campaigns)",
+    "donem": "1950s–1980s",
+    "cografya": "Nile Delta and Upper Egypt",
+    "gorunen_yuz": "The instrument of a mass injection treatment that reached millions of people against schistosomiasis, a widespread disease of poverty in rural Egypt.",
+    "gizli_fatura": "Inadequately sterilized glass syringes, reused again and again, infected millions of people with hepatitis C; the medical literature records this as one of the largest iatrogenic blood-borne transmission events of the modern era. The cost was paid decades later in liver disease; the national screening and treatment program Egypt launched in 2018 culminated in WHO's 'Gold Tier' validation in 2023.",
+    "bagli_vaka_id": "misir-sistozomiyaz-kampanyalari-ve-hepatit-c-1955"
+  },
+  {
+    "id": "nakil-bekleme-listesi-2008",
+    "nesne_adi": "Transplant Waiting-List Number",
+    "donem": "2008–",
+    "cografya": "Pristina, Istanbul and cross-border transplant networks",
+    "gorunen_yuz": "The fairness guarantee of the transplant system, ensuring that donated organs are allocated by medical criteria and by turn.",
+    "gizli_fatura": "Organ trafficking networks offered recipients who could pay high fees a route outside this queue; the cost was borne by impoverished donors who gave a kidney on the promise of money. The Declaration of Istanbul, adopted in Istanbul in 2008, defined organ trafficking, transplant commercialism and transplant tourism and called for their prohibition; the Medicus case uncovered the same year showed how hard it is to prosecute cross-border networks.",
+    "bagli_vaka_id": "organ-ticareti-ve-istanbul-bildirgesi-2008"
+  },
+  {
+    "id": "pernkopf-atlasi-1937",
+    "nesne_adi": "Pernkopf Topographic Anatomy Atlas",
+    "donem": "1937–1994",
+    "cografya": "Vienna, Austria",
+    "gorunen_yuz": "A topographic anatomy atlas whose detailed color illustrations served surgeons and anatomists as a standard reference for decades.",
+    "gizli_fatura": "In 1998 a commission appointed by the University of Vienna concluded that a significant share of the illustrations were most likely prepared using the bodies of people executed by the Nazi judiciary and delivered to the Anatomy Institute; printing and licensing of the illustrations had been halted in 1994. Whether the atlas should be used today remains contested.",
+    "bagli_vaka_id": "pernkopf-atlasi-ve-viyana-protokolu-1938"
   }
 ]

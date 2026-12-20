@@ -4,7 +4,7 @@
     {
       "baslik": "Historical and Economic Exploitation (Non-Consensual or Precarious Participation)",
       "aciklama": "Marginalized groups—enslaved people, prisoners of war, disabled individuals, and low-income workers—bearing the highest risks in non-consensual or early-stage studies without sharing in the resulting benefits.",
-      "tarihsel_ornek": "Anarcha, Tuskegee, colonial Africa, Ravensbrück, Holmesburg, Guatemala, and contemporary serial Phase I enrollment driven by economic precarity.",
+      "tarihsel_ornek": "Anarcha, Tuskegee, colonial Africa, Ravensbrück, the executed people behind the Pernkopf atlas illustrations, the servicemen who 'volunteered' for sarin tests at Porton Down, Holmesburg, Guatemala, and contemporary serial Phase I enrollment driven by economic precarity.",
       "guncel_cozum_ilkesi": "Independent ethics review, non-coercive participation safeguards, and enforceable post-trial access to proven treatments."
     },
     {
@@ -22,13 +22,13 @@
     },
     {
       "paydas": "Academia & Medical Education",
-      "temel_sorumluluk": "Embed medical history and bioethics into core clinical curricula rather than electives, and standardize diverse skin tones and sex-sensitive clinical signs in teaching atlases.",
-      "somut_iyi_ornek": "Race-neutral eGFR (2021) and spirometry (2023) reforms, the open-access 'Mind the Gap' handbook, and NIH's 'All of Us' inclusive biobank."
+      "temel_sorumluluk": "Embed medical history and bioethics into core clinical curricula rather than electives, and standardize diverse skin tones and sex-sensitive clinical signs in teaching atlases. Advocate clear disclosure of researchers' financial conflicts of interest and prospective trial registration as conditions of publication.",
+      "somut_iyi_ornek": "Race-neutral eGFR (2021) and spirometry (2023) reforms, the open-access 'Mind the Gap' handbook, and NIH's 'All of Us' inclusive biobank. ICMJE's requirement of prospective trial registration as a condition of publication (2004–2005)."
     },
     {
       "paydas": "Pharmaceutical & Health-Tech Ecosystem",
-      "temel_sorumluluk": "Partner with patient organizations early in trial design, and expand tiered pricing, voluntary licensing, and technology transfer across low- and middle-income countries.",
-      "somut_iyi_ornek": "ICH-GCP (1996) international standards, FDORA (2022) diversity plan preparations, patient advisory boards, transparent compassionate-access criteria, Medicines Patent Pool (MPP) voluntary licenses, and DNDi R&D partnerships."
+      "temel_sorumluluk": "Partner with patient organizations early in trial design, and expand tiered pricing, voluntary licensing, and technology transfer across low- and middle-income countries. Register clinical trials in advance and publish all results, including negative ones.",
+      "somut_iyi_ornek": "ICH-GCP (1996) international standards, FDORA (2022) diversity plan preparations, patient advisory boards, transparent compassionate-access criteria, Medicines Patent Pool (MPP) voluntary licenses, and DNDi R&D partnerships. Results reporting on ClinicalTrials.gov required under the U.S. FDAAA (2007)."
     },
     {
       "paydas": "Civil Society, Patient Coalitions & Youth",
@@ -59,8 +59,8 @@
     },
     {
       "sira": 5,
-      "soru": "If this is research, has it been approved by an independent ethics committee, and what compensation or coverage applies in case of research-related injury?",
-      "neden_onemli": "Independent ethical oversight and participant insurance are non-negotiable safety shields in modern clinical research."
+      "soru": "If this is research, has it been approved by an independent ethics committee, what compensation or coverage applies in case of research-related injury, has any financial interest of the researcher or institution in this study been disclosed, and is the study listed in a public registry?",
+      "neden_onemli": "Independent ethical oversight and participant insurance are non-negotiable safety shields in modern clinical research. In the Gelsinger case, it emerged later that the lead investigator and the university held financial stakes in the sponsoring company; Study 329 and Vioxx showed the cost of negative findings remaining invisible. Public registries such as ClinicalTrials.gov make it possible to track a study's existence and results."
     }
   ]
 }

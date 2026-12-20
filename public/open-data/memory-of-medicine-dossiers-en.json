@@ -34,7 +34,7 @@
     "kapsam": "Ottoman Empire",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "low",
-    "kaynak_sayisi": 4,
+    "kaynak_sayisi": 6,
     "ozet": "Sixteenth- and seventeenth-century Ottoman sharia court registers (şer'iyye sicilleri) preserve surgical consent deeds (rıza-nâme) notarized before a kadi between patient and surgeon. The Bursa register entry dated 26 Dhu al-Qi'dah 933 (August 24, 1527; given as 1524 in the source article; A-40/221a) was published by Şaylıgil & Özden (2014). The 1677 Üsküdar deed involving female surgeon Küpeli Saliha Hatun was published by Demirsoy et al. (2019). Rather than establishing modern biomedical autonomy, these deeds served primarily as pre-operative financial liability waivers protecting surgeons from blood-money (diyet) claims.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/osmanli-cerrahi-riza-senetleri-1524"
   },
@@ -125,7 +125,7 @@
     "kapsam": "Ottoman to Republic / Türkiye",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "low",
-    "kaynak_sayisi": 6,
+    "kaynak_sayisi": 9,
     "ozet": "In November 1873 it was decided to move the patients of the Süleymaniye asylum to the Toptaşı barracks in Üsküdar, citing an illness that had broken out among them and the inadequacy of the building. The transfer was completed by February 1874, opening the institutional era of modern psychiatry in the Ottoman Empire. Despite chief physician Luigi Mongeri's landmark reforms abolishing physical chains and advocating humane care, chronic underfunding, imperial wars, and severe overcrowding turned Toptaşı into a harsh space of confinement for destitute and abandoned patients until its 1927 transfer to Bakırköy.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/toptasi-bimarhanesi-1873"
   },
@@ -164,7 +164,7 @@
     "kapsam": "Global",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "sensitivity": "low",
-    "kaynak_sayisi": 4,
+    "kaynak_sayisi": 6,
     "ozet": "Following the 1896 Bombay bubonic plague outbreak, British colonial authorities enacted the sweeping Epidemic Diseases Act of February 4, 1897. Armed house-to-house searches, humiliating public strip-inspections at railway stations, demolition of working-class tenements, and forced segregation camps provoked fierce public opposition. During the same period, Waldemar Haffkine's plague vaccine was widely administered in colonial prisons and poor districts; in 1902, tetanus cases and 19 deaths occurred following vaccination in the village of Mulkowal, Punjab. The incident sparked intense scrutiny over vaccine sterilization, bottling, and field-administration protocols. Although an initial colonial inquiry implicated Haffkine, subsequent independent scientific reviews and his formal exoneration in 1907 demonstrated that the tragedy could not be reduced to a single individual or an undisputed manufacturing error.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/britanya-hindistani-veba-kamplari-1897"
   },
@@ -476,7 +476,7 @@
     "kapsam": "Global",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "sensitivity": "medium",
-    "kaynak_sayisi": 7,
+    "kaynak_sayisi": 8,
     "ozet": "On May 6, 1953, at Britain's Porton Down chemical warfare research facility, liquid sarin was applied to the arm of Ronald Maddison, a 20-year-old Royal Air Force engineer who had taken part in the tests as a 'volunteer'. He died the same day. A secret inquest in 1953 returned a verdict of misadventure; at a new inquest in 2004 the jury returned a verdict of unlawful killing. In the same years, at the Allan Memorial Institute in Montreal, psychiatrist D. Ewen Cameron subjected patients who had come with depression and other complaints to 'depatterning'. The procedure combined intensive electroshock, weeks of drug-induced sleep and recorded messages played over and over, with the aim of erasing patterns of thought. This work was funded in part through covert channels linked to the U.S. Central Intelligence Agency (CIA) and in part by Canadian government research grants.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/porton-down-ve-montreal-guvenlik-deneyleri-1953"
   },
@@ -840,7 +840,7 @@
     "kapsam": "Global",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
     "sensitivity": "medium",
-    "kaynak_sayisi": 6,
+    "kaynak_sayisi": 8,
     "ozet": "The 2001 publication of Study 329 presented paroxetine as effective and safe for adolescent depression. Yet a 2015 independent RIAT reanalysis of raw patient data found no efficacy over placebo and increased serious harms. In the 2000 Vioxx/VIGOR trial, a 2005 NEJM Expression of Concern disclosed three omitted myocardial infarctions. A 2008 JAMA study of litigation documents further documented guest authorship and ghostwriting in rofecoxib articles. Both cases became part of the transparency debate that produced mandatory prospective trial registration under ICMJE (2004–2005) and results reporting under the U.S. FDAAA (2007).",
     "url": "https://hafiza.saglikhakki.net/en/atlas/calisma-329-vioxx-ve-klinik-kanit-seffafligi-2001"
   },
@@ -918,7 +918,7 @@
     "kapsam": "Global",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "sensitivity": "medium",
-    "kaynak_sayisi": 5,
+    "kaynak_sayisi": 7,
     "ozet": "On December 30, 2019 Li Wenliang, an ophthalmologist at Wuhan Central Hospital, shared a warning in a messaging group of fellow doctors about cases of a SARS-like illness; the warning helped his colleagues take precautions. Days later he was summoned by police and signed a reprimand issued to him for 'spreading false information on the internet'. Li returned to work, contracted the disease from a patient and died on February 7, 2020 at the age of 33. The National Supervisory Commission released its investigation report on March 19, 2020. It found the reprimand inappropriate and not in line with law enforcement procedures, and urged that it be revoked and those responsible held accountable. Wuhan police revoked the reprimand and apologized to his family.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/li-wenliang-salgin-ve-bildirim-yukumlulugu-2020"
   },

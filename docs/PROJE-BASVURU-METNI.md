@@ -19,7 +19,7 @@ Platformun hem uluslararası tıp tarihi ve biyoetik literatürünü Türkçeye 
 * **Çok Paydaşlı Adil Tıp Gündemi:** Bilime, aşıya veya klinik araştırmalara karşı olmayan; "Sömürü mü, Dışlanma mı?" ikili asimetrisini çözerek kamu, akademi, sağlık teknolojisi ekosistemi ve gençlik/sivil toplumun ortak sorumluluğuyla daha kapsayıcı ve erişilebilir bir tıp kültürünü savunan kapanış modülü ve 5 soruluk Aydınlatılmış Onam Rehberi sunar.
 
 ## 4. Metodoloji, Doğrulama ve Görsel Etik
-* **Üç Katmanlı Kanıt Standardı:** **75 vaka**, **14 gündelik tıbbi nesne** ve **43 etik/hukuki dönüm noktasının** tamamı birincil arşiv, mevzuat veya hakemli akademik literatüre dayanır.
+* **Üç Katmanlı Kanıt Standardı:** **75 vaka**, **17 gündelik tıbbi nesne** ve **49 etik/hukuki dönüm noktasının** tamamı birincil arşiv, mevzuat veya hakemli akademik literatüre dayanır.
 * **Arşiv vs. Söylenti Şeffaflığı:** Kayıp kayıtlar (Antik İskenderiye) ve arşivle çelişen popüler anlatılar (Seydibeşir esir kampı iddiaları, aktif savaş bölgelerinde gizli ticari Faz I deneyleri söylentisi) açık şeffaflık kutularıyla ele alınır.
 * **Travma Pornosuna Hayır (53 Vaka Görseli + 1 Tipografik Çerçeve) & Çerezsiz Erişim:** Grafik şiddet veya işkence fotoğrafı kullanılmaz; 53 vaka kamu malı tarihî belge/kurum görselleri veya özel editoryal plakalarla, 1 vaka (Lobotomi ve Vipeholm dosyası) ise açık etiketli tipografik çerçeveyle sunulur. Site izleyici/reklam çerezi olmadan `CC BY-NC-SA 4.0` lisansıyla yayınlanır.
 
