@@ -291,24 +291,25 @@
   },
   {
     "id": "ingiltere-anatomi-yasasi-1832",
-    "baslik": "1832 Anatomi Yasası: Yoksulların Kadavraları",
-    "donem": "1832",
+    "baslik": "Burke ve Hare'den 1832 Anatomi Yasası'na: Anatomi Piyasası ve Yoksulların Bedenleri",
+    "donem": "1827–1832",
     "yil_siralama": 1832,
-    "cografya": "Birleşik Krallık",
+    "cografya": "Edinburgh ve Londra, Birleşik Krallık",
     "kapsam": "Küresel",
     "eksenler": [
       "Sınıf Ayrımı ve Yoksulluk"
     ],
-    "ozet": "Tıp fakültelerinin artan kadavra ihtiyacını karşılamak ve mezar hırsızlığını önlemek gerekçesiyle çıkarılan 1832 Anatomi Yasası, belirli koşullarda yakınlarınca sahiplenilmeyen veya cenaze masrafı karşılanamayan düşkünler evi ve hastane sakinlerinin bedenlerinin yetkili anatomi okullarına teslim edilmesine yasal izin verdi. Bu düzenleme, cenazesini kaldıracak ekonomik gücü bulunmayan yoksulları diseksiyon sistemine karşı savunmasız bıraktı.",
-    "iktidar_faili_ve_mekanizma": "Britanya Parlamentosu yasama gücü ve anatomi eğitimi piyasası; yoksulun ölümü üzerindeki bedensel mülkiyetin devletçe kaldırılması.",
+    "ozet": "Özel anatomi okulları çoğaldıkça diseksiyon için yasal beden arzı talebi karşılamadı; mezarlardan beden çıkaran 'diriltici'lerin (resurrection men) beslediği bir ceset piyasası doğdu. 1827–1828'de Edinburgh'da William Burke ve William Hare çoğu yoksul ve kimsesiz en az 16 kişiyi öldürerek bedenlerini anatomist Dr. Robert Knox'un okuluna sattı. Bir beden yazın 8, kışın 10 sterline alınıyordu. Son kurban Margery Campbell (Docherty) Knox'un diseksiyon odasında bulundu. Burke 28 Ocak 1829'da asıldı ve bedeni kamuya açık olarak diseksiyona verildi; Hare tanıklık karşılığında serbest kaldı, Knox yargılanmadı. 1832 Anatomi Yasası krize, düşkünler evlerinde ve hastanelerde ölüp yakınlarınca sahiplenilmeyen ya da cenaze masrafı karşılanamayan yoksulların bedenlerini anatomi okullarına açarak yanıt verdi.",
+    "iktidar_faili_ve_mekanizma": "Anatomi eğitimi piyasası ve özel anatomi okulları: yasal arz talebi karşılamadığı için okullar bedenleri kaynağı sorgulanmadan satın aldı; 1829 soruşturma komitesi Knox'un okulunda bedenleri getirenlerin sorgulanmamasını 'çok uygunsuz' buldu. Parlamento krize, diseksiyonun yükünü idam edilen suçludan yoksula kaydırarak yanıt verdi; yoksulun ölümü üzerindeki beden hakkı yasayla kaldırıldı.",
     "silinen_isimler": [
-      "19. yüzyıl düşkünler evlerinde ölen binlerce sahipsiz yoksul"
+      "19. yüzyıl düşkünler evlerinde ölen binlerce sahipsiz yoksul",
+      "Burke ve Hare'in 1827–1828'de öldürdüğü en az 16 kişi: aralarında Abigail Simpson, Mary Paterson, Mary Haldane ve kızı, Bayan Ostler, James Wilson ('Daft Jamie') ve Margery Campbell (Docherty) bulunuyor; diğerleri kayıtlara yalnızca 'yaşlı bir İrlandalı kadın ve işitme engelli torunu' ya da 'İngiliz bir seyyar satıcı' diye geçti"
     ],
-    "arastirma_notu_adsizlik": "Yasa metni (Section XI) teslim edilen bedenler için isim, yaş ve cinsiyet kaydı ile ölüm belgesi tutulmasını öngörse de, düşkünler evinde cenaze masrafını karşılayamayan yoksulların bireysel sesleri anatomi defterlerinin arkasında görünmez kaldı.",
-    "direnis_ve_karsi_bellek": "İşçi sınıfı örgütlenmeleri, cenaze yardımlaşma sandıkları (burial clubs) kurarak üyelerinin bedenlerini anatomi masalarından korumak için kolektif dayanışma ağları oluşturdu.",
-    "bugunku_izi": "Modern tıp eğitiminde yalnızca kişinin sağlığında veya ailesinin açık yazılı rızasıyla gerçekleşen gönüllü beden bağışı protokolleri.",
+    "arastirma_notu_adsizlik": "Yasa metni (Section XI) teslim edilen bedenler için isim, yaş ve cinsiyet kaydı ile ölüm belgesi tutulmasını öngörse de, düşkünler evinde cenaze masrafını karşılayamayan yoksulların bireysel sesleri anatomi defterlerinin arkasında görünmez kaldı. Burke'ün itiraflarında kurbanların yaklaşık yarısı adıyla değil yaşı, işi ya da kökeniyle anılır; anatomi okulunda bedenler 'konu' (subject) olarak teslim alındı.",
+    "direnis_ve_karsi_bellek": "İşçi sınıfı örgütlenmeleri, cenaze yardımlaşma sandıkları (burial clubs) kurarak üyelerinin bedenlerini anatomi masalarından korumak için kolektif dayanışma ağları oluşturdu. 1829'da Edinburgh'da halkın öfkesi Knox'a yöneldi ve yargılanması talep edildi; James Wilson'ın ailesi Hare hakkında özel kovuşturma başlattı, ancak dava Lord Advocate'ın talebiyle düşürüldü.",
+    "bugunku_izi": "Birleşik Krallık'ta 2004 İnsan Dokusu Yasası, anatomik inceleme için bedenin kullanılmasını rızaya bağladı; modern tıp eğitimi gönüllü beden bağışına dayanır. Rızasız beden ticareti bugün de görülür: ABD'de bir cenaze evinin 2010–2018 arasında yüzlerce kişinin bedenini ya da beden parçasını, ailelere yakılacağını söyleyerek beden simsarlarına sattığı 2023'te ikrar ve federal mahkûmiyetle sabit oldu. Royal College of Surgeons 2023'te, John Hunter'ın Charles Byrne'ın vasiyetine rağmen edindiği iskeleti sergiden kaldırdı. Irksal boyut için bkz. Ölümden Sonra Irkçılık dosyası; ölüm sonrası doku ve rıza için Alder Hey dosyası.",
     "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
-    "belirsizlik_ve_sinir": "Yasa metni ve parlamento tutanakları eksiksizdir; ancak ülke genelindeki yerel düşkünler evlerinden sevk edilen tüm bireylerin toplam sayısı yerel kayıt farklılıkları nedeniyle tahmini aralıklarla hesaplanır.",
+    "belirsizlik_ve_sinir": "Kurban sayısı (16) Burke'ün itiraflarına dayanır; sıralama ve bazı kimlikler kaynaklarda farklıdır. John Robison başkanlığındaki komite 21 Mart 1829'da Knox'un cinayetlerden haberdar olduğuna dair kanıt bulmadığını, ancak okulun beden kabul uygulamasını dikkatsiz bulduğunu bildirdi; Knox'un sorumluluğu tarihçiler arasında tartışmalıdır (Rosner 2010). Diseksiyon cezasının suçludan yoksula kaydığı değerlendirmesi Ruth Richardson'a aittir. Düşkünler evlerinden sevk edilen kişilerin toplam sayısı yerel kayıt farklılıkları nedeniyle tahmini aralıklarla hesaplanır.",
     "kaynaklar": [
       {
         "tur": "Mevzuat / Tutanak",
@@ -330,6 +331,62 @@
         "kanit_notu": "1832 Anatomi Yasası sonrasında düşkünler evi ve hastane bedenlerinin üniversite anatomi diseksiyonlarına aktarım pratiğini arşiv kayıtlarıyla inceler.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/18828238/",
         "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Birincil Kaynak (Dava Kaydı ve İtiraflar)",
+        "referans": "West Port Murders; or, An Authentic Account of the Atrocious Murders Committed by Burke and His Associates (Edinburgh: Thomas Ireland, 1829) — 24 Aralık 1828 tarihli dava kaydı, Burke'ün resmî itirafları ve cinayet listesi",
+        "kanit_notu": "Burke ve Helen M'Dougal hakkındaki iddianameyi (Mary Paterson, James Wilson ve Margery Campbell/Docherty), Burke'ün itiraflarını, 16 cinayetlik listeyi ve beden başına ödenen ücretleri (yazın 8, kışın 10 sterlin) dönemin yayını olarak sunar.",
+        "url": "https://www.gutenberg.org/ebooks/67416",
+        "url_etiketi": "Project Gutenberg (tam metin)"
+      },
+      {
+        "tur": "Kurumsal Kaynak (Edinburgh Üniversitesi Anatomi Müzesi)",
+        "referans": "University of Edinburgh, Anatomical Museum, 'William Burke' koleksiyon kaydı",
+        "kanit_notu": "Burke'ün 25 Aralık 1828'de suçlu bulunduğunu, 28 Ocak 1829'da asıldığını, hükmün kamuya açık diseksiyonu da kapsadığını ve iskeletinin müzede tutulduğunu belirtir.",
+        "url": "https://biomedical-sciences.ed.ac.uk/anatomy/anatomical-museum/collection/people/burke",
+        "url_etiketi": "Edinburgh Üniversitesi"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Lisa Rosner, The Anatomy Murders: Being the True and Spectacular History of Edinburgh's Notorious Burke and Hare and of the Man of Science Who Abetted Them in the Commission of Their Most Heinous Crimes (Philadelphia: University of Pennsylvania Press, 2010; ISBN 978-0-8122-4191-4)",
+        "kanit_notu": "Cinayetleri Edinburgh'un anatomi okulları arasındaki rekabet, kadavra piyasası, yoksulların yaşamı ve 'konu' (subject) olarak kaydedilen kurbanlar bağlamında inceleyen akademik monografi.",
+        "url": "https://search.worldcat.org/search?q=bn:9780812241914",
+        "url_etiketi": "WorldCat (ISBN)"
+      },
+      {
+        "tur": "Tarihsel Derleme (Knox Soruşturma Raporu Metniyle)",
+        "referans": "George MacGregor, The History of Burke and Hare and of the Resurrectionist Times (Glasgow: Thomas D. Morison, 1884), Bölüm XXXVIII: 'Inquiry into Dr. Knox's Relations with Burke and Hare — Report of Committee'",
+        "kanit_notu": "John Robison başkanlığındaki komitenin 21 Mart 1829'da yayımlanan raporunu aktarır: Knox'un cinayetlerden haberdar olduğuna dair kanıt bulunmadığı, ancak bedenleri getirenleri sorgulamama uygulamasının 'çok uygunsuz' olduğu.",
+        "url": "https://www.gutenberg.org/ebooks/41380",
+        "url_etiketi": "Project Gutenberg (tam metin)"
+      },
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Len Doyal & Thomas Muinzer, 'Should the skeleton of \"the Irish giant\" be buried at sea?', BMJ, 343, 2011, d7597 (PMID: 22187392; DOI: 10.1136/bmj.d7597)",
+        "kanit_notu": "Charles Byrne'ın denize gömülme vasiyetine rağmen bedeninin John Hunter tarafından ele geçirildiğini ve iskeletin sergilenmesinin etik sorunlarını tartışır.",
+        "url": "https://doi.org/10.1136/bmj.d7597",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Kurumsal Kaynak (Royal College of Surgeons of England)",
+        "referans": "Board of Trustees of the Hunterian Collection, 'Statement on the skeleton of Charles Byrne' (11 Ocak 2023)",
+        "kanit_notu": "Mütevelli heyetinin, Royal College of Surgeons Konseyi'nin onayıyla, Byrne'ın iskeletini yeni Hunterian Müzesi'nde sergilememe kararını duyurur.",
+        "url": "https://www.rcseng.ac.uk/news-and-events/news/archive/statement-on-the-skeleton-of-charles-byrne/",
+        "url_etiketi": "RCS England"
+      },
+      {
+        "tur": "Kurum Belgesi (ABD Adalet Bakanlığı)",
+        "referans": "U.S. Attorney's Office, District of Colorado, 'Sunset Mesa Funeral Home Operators Sentenced to Federal Prison For Illegal Body Part Scheme' (Ocak 2023)",
+        "kanit_notu": "Bir cenaze evinin 2010–2018 arasında yüzlerce kişinin bedenini ya da beden parçasını ailelere yakılacağını söyleyerek beden simsarlarına sattığının ikrar ve federal mahkûmiyetle sabit olduğunu bildirir.",
+        "url": "https://www.justice.gov/usao-co/pr/sunset-mesa-funeral-home-operators-sentenced-federal-prison-illegal-body-part-scheme",
+        "url_etiketi": "justice.gov"
+      },
+      {
+        "tur": "Mevzuat",
+        "referans": "Human Tissue Act 2004 (c. 30), Royal Assent 15 Kasım 2004; anatomik inceleme dahil faaliyetler için rıza hükümleri (legislation.gov.uk)",
+        "kanit_notu": "Anatomik inceleme amacıyla beden kullanımını rızaya bağlayan ve İnsan Dokusu Kurumu'nu (HTA) kuran yasa.",
+        "url": "https://www.legislation.gov.uk/ukpga/2004/30",
+        "url_etiketi": "legislation.gov.uk"
       }
     ],
     "inclusion": {
@@ -339,7 +396,7 @@
       "k4": true,
       "k5": true
     },
-    "sensitivity": "low",
+    "sensitivity": "medium",
     "boardApproval": null,
     "pairMechanism": null
   },
@@ -677,6 +734,104 @@
       "k5": true
     },
     "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
+  },
+  {
+    "id": "olumden-sonra-irkcilik-ve-anatomi-1852",
+    "baslik": "Ölümden Sonra Irkçılık: Siyah Mezarlıklarından Anatomi Masalarına (Georgia ve Virginia)",
+    "donem": "1844–1994",
+    "yil_siralama": 1852,
+    "cografya": "Augusta (Georgia) ve Richmond (Virginia), ABD",
+    "kapsam": "Küresel",
+    "eksenler": [
+      "Irkçılık ve Sömürgecilik",
+      "Sınıf Ayrımı ve Yoksulluk"
+    ],
+    "ozet": "Uygulamalı diseksiyon 19. yüzyılda ABD tıp eğitiminin merkezine geçince kadavra talebi yasal arzı aştı; mezar soygunlarının hedefi orantısız biçimde köleleştirilmiş ve özgür Siyahlar, göçmenler ve yoksullardı. Georgia Tıp Koleji'nin yedi öğretim üyesi 1852'de Charleston köle pazarından Grandison Harris'i 700 dolara ortaklaşa satın aldı ve onu Augusta'nın Siyah ve yoksul sakinlerinin gömüldüğü Cedar Grove Mezarlığı'ndan beden çıkarmakla görevlendirdi. 1989'da kolejin eski binasının bodrumunda 10.000'i aşkın insan kemiği bulundu. Richmond'da Virginia Tıp Koleji'nin yanındaki bir kuyuda 1994'te, diseksiyondan sonra atıldığı düşünülen ve çoğunluğu Afrika kökenli, aralarında çocukların da bulunduğu onlarca kişinin kalıntıları ortaya çıktı.",
+    "iktidar_faili_ve_mekanizma": "Tıp kolejleri ve anatomi eğitimi: beden ihtiyacı, mezarlarını koruyacak hukuki ve toplumsal güçten yoksun toplulukların mezarlıklarından karşılandı. Kölelik düzeni kolejlere bir insanı satın alıp bu işe zorlama imkânı verdi; güçlü kesimler soygunları kendi mezarlıklarına dokunulmadıkça hoş gördü. Diseksiyondan sonra kalıntılar kayıt tutulmadan bodrumlara ve kuyulara atıldı.",
+    "silinen_isimler": [
+      "Augusta'daki Cedar Grove Mezarlığı'ndan çıkarılan, kolej bodrumunda kemikleri bulunan Siyah ve yoksul Augustalılar",
+      "Richmond'daki Doğu Marshall Caddesi Kuyusu'nda kalıntıları bulunan, çoğunluğu Afrika kökenli yetişkinler ve çocuklar"
+    ],
+    "arastirma_notu_adsizlik": "Yasa dışı yollarla alınan bedenler için hiçbir kayıt tutulmadı; kuyudaki ve bodrumdaki kalıntılar kimliksiz kemik topluluklarına dönüştü. Richmond'da adları bilinmeyen bu insanların yerine, Siyah topluluktan gönüllüler 'Aile Temsil Konseyi' adıyla simgesel torunlar olarak karar sürecine katıldı.",
+    "direnis_ve_karsi_bellek": "Siyah topluluklar mezarlarını korumaya ve yetkililere başvurmaya çalıştı. Richmond'da Dr. Shawn Utsey'in 2011 tarihli 'Until the Well Runs Dry' belgeseli ve adli antropoloji raporu konuyu yeniden gündeme taşıdı; VCU'nun 2013'te kurduğu planlama komitesi, toplum temsilcilerinden oluşan Aile Temsil Konseyi'nin oluşturulmasına yardım etti ve konsey araştırma, anma ve yeniden defin önerilerini sundu. Benzer bir mekanizma Avrupa'da da görüldü: Londra ve Paris'te 'Hottentot Venüsü' adıyla sergilenen Sarah (Saartjie) Baartman 1815'te öldükten sonra Georges Cuvier bedeninin diseksiyonunu yaptı; vücut kalıbı ve iskeleti 1974'e kadar Musée de l'Homme'da sergilendi ve Güney Afrika'nın talebiyle Fransa 2002'de kalıntıları bir yasayla iade etti.",
+    "bugunku_izi": "ABD'nin çoğu eyaletinde sahipsiz bedenlerin rıza olmadan diseksiyonu hâlâ yasaldır; 2019'da yanıt veren 89 tıp fakültesinin yaklaşık %12,4'ü sahipsiz beden kullandığını bildirdi (AMA, 2024). Virginia Commonwealth University Mütevelli Heyeti 24 Nisan 2026'da kuyudan çıkan kalıntılar için anıt ve defin alanını onayladı; inşaatın 2027 yazında başlaması bekleniyor. Fransa'nın 2002 yasası, bir müze koleksiyonundaki insan kalıntılarını yasayla koleksiyondan çıkarıp iade eden bir örnek oldu. Britanya'daki ceset piyasası için bkz. 1832 Anatomi Yasası dosyası.",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "belirsizlik_ve_sinir": "Augusta bodrumundaki kemiklerin kaç kişiye ait olduğu kaynaklarda farklı tahmin edilir. Richmond kuyusunda VCU'nun ilk analizi 53 kişiyi (9'u çocuk) saptadı; 2026'daki DNA araştırması en az 43 yetişkin ve 3 çocuğu doğruladı. Kalıntıların kuyuya atıldığı tarih kesin değildir; VCU 1800'ler olarak değerlendirir. Grandison Harris kölelik döneminde kolejin mülkü olarak bu işe zorlanmış, kölelik sona erdikten bir süre sonra kolejde ücretli hademe olarak çalışmıştır; bu dosya sorumluluğu onu satın alan ve görevlendiren kurumsal yapı üzerinden ele alır.",
+    "kaynaklar": [
+      {
+        "tur": "Hakemli Makale",
+        "referans": "Edward C. Halperin, 'The poor, the Black, and the marginalized as the source of cadavers in United States anatomical education', Clinical Anatomy, 20(5), 2007, 489–495 (PMID: 17226823; DOI: 10.1002/ca.20445)",
+        "kanit_notu": "ABD'de 18.–19. yüzyılda kadavra talebinin yasal arzı aştığını, köleleştirilmiş ve özgür Siyahların, göçmenlerin ve yoksulların mezarlarının soygunların hedefi olduğunu ve güçlü kesimlerin bunu kendi mezarlıklarına dokunulmadıkça hoş gördüğünü belgeler.",
+        "url": "https://doi.org/10.1002/ca.20445",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Akademik Kitap",
+        "referans": "Robert L. Blakely & Judith M. Harrington (ed.), Bones in the Basement: Postmortem Racism in Nineteenth-Century Medical Training (Washington, DC: Smithsonian Institution Press, 1997; ISBN 1-56098-750-2)",
+        "kanit_notu": "Georgia Tıp Koleji'nin eski binasının bodrumunda 1989'da bulunan kalıntıların biyoarkeolojik ve tarihsel incelemesi.",
+        "url": "https://search.worldcat.org/search?q=bn:1560987502",
+        "url_etiketi": "WorldCat (ISBN)"
+      },
+      {
+        "tur": "Kurumsal Kaynak (Augusta Üniversitesi)",
+        "referans": "Nick Garrett, 'Known but to God: The story of the Resurrection Man', Jagwire, Augusta University (6 Haziran 2016)",
+        "kanit_notu": "Grandison Harris'in 1852'de Charleston köle pazarında 700 dolara kolejin yedi öğretim üyesince ortaklaşa satın alındığını, Cedar Grove Mezarlığı'ndan beden çıkarmakla görevlendirildiğini ve 1989'da bodrumda 10.000'i aşkın kemik bulunduğunu aktarır.",
+        "url": "https://jagwire.augusta.edu/known-but-to-god-the-story-of-the-resurrection-man/",
+        "url_etiketi": "Augusta University"
+      },
+      {
+        "tur": "Kurumsal Rapor (Virginia Commonwealth University)",
+        "referans": "VCU, East Marshall Street Well Project — 'About' (proje tarihçesi ve Aile Temsil Konseyi)",
+        "kanit_notu": "Nisan 1994'te Kontos binası inşaatında bulunan kuyuyu, çoğunluğu Afrika kökenli 53 kişinin (9'u çocuk) kalıntılarını, bunların diseksiyon sonrası atıldığını, 1994–2019 arasında Smithsonian'da depoda kaldığını ve toplum temelli karar sürecini belgeler.",
+        "url": "https://emsw.vcu.edu/about",
+        "url_etiketi": "emsw.vcu.edu"
+      },
+      {
+        "tur": "Kurumsal Kaynak (Virginia Commonwealth University)",
+        "referans": "VCU News, 'East Marshall Street Well memorial' (24 Nisan 2026)",
+        "kanit_notu": "Mütevelli Heyeti'nin anıt ve defin alanını onayladığını, yeni DNA araştırmasına göre en az 43 yetişkin ve 3 çocuğun kalıntılarının bulunduğunu ve inşaatın 2027 yazında başlamasının beklendiğini bildirir.",
+        "url": "https://news.vcu.edu/article/east-marshall-street-well-memorial",
+        "url_etiketi": "VCU News"
+      },
+      {
+        "tur": "Kurum Belgesi (Amerikan Tabipler Birliği)",
+        "referans": "American Medical Association, 'Unclaimed bodies in medical education: Ethics of unclaimed bodies in cadaveric dissection in medical education' (Issue Brief, Mayıs 2024)",
+        "kanit_notu": "ABD'nin çoğu eyaletinde sahipsiz bedenlerin rıza olmadan diseksiyonunun hâlâ yasal olduğunu ve 2019'da yanıt veren 89 tıp fakültesinin yaklaşık %12,4'ünün sahipsiz beden kullandığını bildirir.",
+        "url": "https://ama-assn.org/system/files/issue-brief-unclaimed-bodies-medical-education.pdf",
+        "url_etiketi": "AMA (PDF)"
+      },
+      {
+        "tur": "Resmî Komisyon Raporu (Fransa Senatosu)",
+        "referans": "Philippe Richert, Sénat Kültür İşleri Komisyonu Raporu No. 177 (2001–2002), Saartjie Baartman'ın kalıntılarının Güney Afrika'ya iadesine ilişkin kanun teklifi (23 Ocak 2002)",
+        "kanit_notu": "Baartman'ın 1810'da Londra'ya, 1814'te Paris'e götürüldüğünü, ölümünden sonra Georges Cuvier'nin Doğal Tarih Müzesi'nde diseksiyon yaptığını, vücut kalıbı ve iskeletinin Musée de l'Homme'da sergilenip 1974'te depoya kaldırıldığını aktarır.",
+        "url": "https://www.senat.fr/rap/l01-177/l01-1771.pdf",
+        "url_etiketi": "senat.fr (PDF)"
+      },
+      {
+        "tur": "Mevzuat",
+        "referans": "Loi n° 2002-323 du 6 mars 2002 relative à la restitution par la France de la dépouille mortelle de Saartjie Baartman à l'Afrique du Sud (JORF, 7 Mart 2002)",
+        "kanit_notu": "Baartman'ın kalıntılarını Ulusal Doğal Tarih Müzesi koleksiyonlarından çıkaran ve iki ay içinde Güney Afrika'ya teslimini öngören tek maddelik yasa.",
+        "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000776900",
+        "url_etiketi": "Légifrance"
+      },
+      {
+        "tur": "Akademik Vaka Notu (Cenevre Üniversitesi Art-Law Centre)",
+        "referans": "ArThemis / Art-Law Centre, University of Geneva, 'Sarah Baartman – France and South Africa' (vaka notu, 2013)",
+        "kanit_notu": "Baartman'ın 1815'te öldüğünü, Güney Afrika'nın 6 Ekim 2000 tarihli resmî iade talebini, kalıntıların Mayıs 2002'de iadesini ve 9 Ağustos 2002'deki Khoisan törenini aktarır.",
+        "url": "https://plone.unige.ch/art-adr/cases-affaires/sarah-baartman-2013-france-and-south-africa/case-note-2013-sarah-baartman",
+        "url_etiketi": "Université de Genève"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
     "boardApproval": null,
     "pairMechanism": null
   },
@@ -4181,7 +4336,7 @@
       "Kurum koleksiyonlarında yalnızca kap numarasıyla kayıtlı ölü doğumlar ve fetüsler"
     ],
     "direnis_ve_karsi_bellek": "Ailelerin örgütlenerek kamu soruşturması, özür ve organların iadesi için kampanya yürütmesi (ör. PITY II); Saklanan Organlar Komisyonu'nun (Retained Organs Commission) iade sürecini yönetmesi; yasal reformun aile taleplerine dayanması.",
-    "bugunku_izi": "2004 İnsan Dokusu Yasası \"uygun onam\"ı yasal şart yaptı ve onamsız düzenlenmiş faaliyetleri suç olarak tanımladı; İnsan Dokusu Otoritesi lisanslama yapar. Biyobanka, otopsi materyali ve artık doku kullanımında onam tartışmaları için uluslararası emsaldir.",
+    "bugunku_izi": "2004 İnsan Dokusu Yasası \"uygun onam\"ı yasal şart yaptı ve onamsız düzenlenmiş faaliyetleri suç olarak tanımladı; İnsan Dokusu Otoritesi lisanslama yapar. Biyobanka, otopsi materyali ve artık doku kullanımında onam tartışmaları için uluslararası emsaldir. Ölüm sonrası bedenin anatomi için kullanılmasının tarihsel arka planı için bkz. 1832 Anatomi Yasası dosyası.",
     "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
     "belirsizlik_ve_sinir": "Redfern Raporu'nun bazı bulguları ve basındaki sunumu sonradan eleştirildi: eleştiriler, onamsız saklama ile tıbbi eğitim ve araştırma için yerleşik uygulamalar arasındaki ayrımın raporda ve kamuoyunda bulanıklaştığını öne sürer (Dewar ve Boddington, 2004). Ulusal düzeyde saklanan organ sayıları farklı sayımlara ve tanımlara göre değişen tahminlerdir. Raporda adı geçen patolog ve kurum yöneticileri sitede adlandırılmaz; kurum ve mekanizma dili kullanılır.",
     "kaynaklar": [

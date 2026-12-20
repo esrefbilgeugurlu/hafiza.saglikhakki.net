@@ -77,6 +77,14 @@ export const CASE_COORDINATES: Record<string, CaseCoordinate> = {
       en: "London Workhouses & Parliament (United Kingdom)",
     },
   },
+  "olumden-sonra-irkcilik-ve-anatomi-1852": {
+    lat: 37.54,
+    lng: -77.43,
+    site: {
+      tr: "Virginia Tıp Koleji, Doğu Marshall Caddesi (Richmond, ABD)",
+      en: "Medical College of Virginia, East Marshall Street (Richmond, USA)",
+    },
+  },
   "gillick-karari-ergen-onami-1985": {
     lat: 51.4995,
     lng: -0.1248,

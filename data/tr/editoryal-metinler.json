@@ -139,9 +139,28 @@
       "donem_veya_baglam": "2008 İstanbul Bildirgesi → 2018 Güncellemesi",
       "aciklama": "Organların para ya da başka bir çıkar karşılığında temin edilmesi ve hastaların organ satın almak için başka ülkelere gitmesidir. 2008'de İstanbul'da toplanan zirvenin kabul ettiği İstanbul Bildirgesi bu kavramları tanımladı ve yasaklanmalarını önerdi; bildirgeye göre organlarını satan yoksul insanlar ister kendi ülkelerindeki varlıklı kişilerce ister yurt dışından gelen nakil turistlerince sömürülür.",
       "bagli_vaka_id": "organ-ticareti-ve-istanbul-bildirgesi-2008"
+    },
+    {
+      "terim": "Diriltici (Resurrection Man) ve 'Burking'",
+      "donem_veya_baglam": "18.–19. yy Britanya ve ABD anatomi eğitimi",
+      "aciklama": "Anatomi okullarına satmak için yeni gömülmüş bedenleri mezarlardan çıkaranlara İngilizcede 'resurrection men' (diriltici) denirdi. 1828 Edinburgh cinayetlerinden sonra, bedenini satmak için birini iz bırakmadan boğarak öldürmeye 'burking' adı verildi. İki pratik de yasal beden arzının tıp eğitiminin talebini karşılamadığı ve okulların bedenlerin kaynağını sormadığı bir piyasada ortaya çıktı.",
+      "bagli_vaka_id": "ingiltere-anatomi-yasasi-1832"
+    },
+    {
+      "terim": "Ölümden Sonra Irkçılık (Postmortem Racism)",
+      "donem_veya_baglam": "19. yy ABD tıp eğitimi → bugünkü iade ve yeniden defin süreçleri",
+      "aciklama": "Irksal eşitsizliğin ölümden sonra da sürmesi: Siyah ve yoksul toplulukların mezarlarının anatomi için orantısız biçimde soyulması, kalıntıların rızasız diseksiyonu, koleksiyonlarda sergilenmesi ya da kayıtsız atılması. Terim, Blakely ve Harrington'ın 1997 tarihli 'Bones in the Basement' çalışmasının alt başlığında geçer; bugün iade, yeniden defin ve topluluk temelli karar süreçleri bu mirasla yüzleşme yolları olarak tartışılır.",
+      "bagli_vaka_id": "olumden-sonra-irkcilik-ve-anatomi-1852"
     }
   ],
   "guncelleme_gunlugu": [
+    {
+      "tarih": "20 Aralık 2026",
+      "surum": "v2.11.0",
+      "baslik": "Anatomi Piyasası: Burke ve Hare, Ölümden Sonra Irkçılık Dosyası ve Gölge Arşiv'e 4 Kayıt",
+      "aciklama": "1832 Anatomi Yasası dosyası, yasayı doğuran krizi de kapsayacak biçimde genişletildi: 1827–1828'de Edinburgh'da William Burke ve William Hare'in en az 16 kişiyi öldürerek bedenlerini anatomist Robert Knox'un okuluna satması, 1829 dava kaydı ve itiraflar, Knox hakkındaki soruşturma komitesinin bulguları ve 2004 İnsan Dokusu Yasası'yla gelen rıza ilkesi eklendi. Anatomi için beden temininin ırksal boyutunu ele alan yeni 'Ölümden Sonra Irkçılık' dosyası, Georgia Tıp Koleji'nin satın aldığı Grandison Harris'e Siyah mezarlığından beden çıkartmasını, kolej bodrumunda 1989'da bulunan kemikleri ve Richmond'daki Doğu Marshall Caddesi Kuyusu'nu, Sarah Baartman'ın kalıntılarının 2002'deki iadesiyle karşılaştırarak anlatır. Gölge Arşiv'e Charles Byrne ve Sarah Baartman ile Burke ve Hare'in adı kaydedilmeyen kurbanları ve Doğu Marshall Caddesi Kuyusu'ndaki insanlar için iki sessizlik çerçevesi, sözlüğe iki kavram eklendi. Toplam: 77 dosya, 410 vaka kaynağı + 49 etik eşik = 459 kayıt.",
+      "bagli_vaka_id": "ingiltere-anatomi-yasasi-1832"
+    },
     {
       "tarih": "20 Aralık 2026",
       "surum": "v2.10.0",

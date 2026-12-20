@@ -54,14 +54,14 @@
   {
     "id": "ingiltere-anatomi-yasasi-1832",
     "yil_siralama": 1832,
-    "donem": "1832",
-    "baslik": "1832 Anatomi Yasası: Yoksulların Kadavraları",
-    "cografya": "Birleşik Krallık",
+    "donem": "1827–1832",
+    "baslik": "Burke ve Hare'den 1832 Anatomi Yasası'na: Anatomi Piyasası ve Yoksulların Bedenleri",
+    "cografya": "Edinburgh ve Londra, Birleşik Krallık",
     "kapsam": "Küresel",
     "kanit_seviyesi": "Mahkeme / Mevzuat Kaydı + Akademik Monografi",
-    "sensitivity": "low",
-    "kaynak_sayisi": 3,
-    "ozet": "Tıp fakültelerinin artan kadavra ihtiyacını karşılamak ve mezar hırsızlığını önlemek gerekçesiyle çıkarılan 1832 Anatomi Yasası, belirli koşullarda yakınlarınca sahiplenilmeyen veya cenaze masrafı karşılanamayan düşkünler evi ve hastane sakinlerinin bedenlerinin yetkili anatomi okullarına teslim edilmesine yasal izin verdi. Bu düzenleme, cenazesini kaldıracak ekonomik gücü bulunmayan yoksulları diseksiyon sistemine karşı savunmasız bıraktı.",
+    "sensitivity": "medium",
+    "kaynak_sayisi": 11,
+    "ozet": "Özel anatomi okulları çoğaldıkça diseksiyon için yasal beden arzı talebi karşılamadı; mezarlardan beden çıkaran 'diriltici'lerin (resurrection men) beslediği bir ceset piyasası doğdu. 1827–1828'de Edinburgh'da William Burke ve William Hare çoğu yoksul ve kimsesiz en az 16 kişiyi öldürerek bedenlerini anatomist Dr. Robert Knox'un okuluna sattı. Bir beden yazın 8, kışın 10 sterline alınıyordu. Son kurban Margery Campbell (Docherty) Knox'un diseksiyon odasında bulundu. Burke 28 Ocak 1829'da asıldı ve bedeni kamuya açık olarak diseksiyona verildi; Hare tanıklık karşılığında serbest kaldı, Knox yargılanmadı. 1832 Anatomi Yasası krize, düşkünler evlerinde ve hastanelerde ölüp yakınlarınca sahiplenilmeyen ya da cenaze masrafı karşılanamayan yoksulların bedenlerini anatomi okullarına açarak yanıt verdi.",
     "url": "https://hafiza.saglikhakki.net/tr/atlas/ingiltere-anatomi-yasasi-1832"
   },
   {
@@ -128,6 +128,19 @@
     "kaynak_sayisi": 3,
     "ozet": "Tıp dili tarih boyunca toplumsal itaatsizliği bastırmak için sahte veya ideolojik tanılar üretti. 1851'de ABD'li hekim Samuel A. Cartwright, kölelikten kaçmaya çalışan siyahları 'drapetomani' adlı bir akıl hastalığından muzdarip ilan etti ve tedavi olarak kırbaçlamayı önerdi. Aynı dönemde ataerkil kalıplara uymayan, öfkelenen veya bağımsızlık talep eden kadınlar 'histeri' tanısıyla akıl hastanelerine kapatıldı; ilerleyen yüzyılda elektroşok ve lobotomi gibi müdahalelere maruz kaldı.",
     "url": "https://hafiza.saglikhakki.net/tr/atlas/itaatsizligin-tibbilesmesi-1851"
+  },
+  {
+    "id": "olumden-sonra-irkcilik-ve-anatomi-1852",
+    "yil_siralama": 1852,
+    "donem": "1844–1994",
+    "baslik": "Ölümden Sonra Irkçılık: Siyah Mezarlıklarından Anatomi Masalarına (Georgia ve Virginia)",
+    "cografya": "Augusta (Georgia) ve Richmond (Virginia), ABD",
+    "kapsam": "Küresel",
+    "kanit_seviyesi": "Birincil Arşiv + Hakemli Literatür",
+    "sensitivity": "medium",
+    "kaynak_sayisi": 9,
+    "ozet": "Uygulamalı diseksiyon 19. yüzyılda ABD tıp eğitiminin merkezine geçince kadavra talebi yasal arzı aştı; mezar soygunlarının hedefi orantısız biçimde köleleştirilmiş ve özgür Siyahlar, göçmenler ve yoksullardı. Georgia Tıp Koleji'nin yedi öğretim üyesi 1852'de Charleston köle pazarından Grandison Harris'i 700 dolara ortaklaşa satın aldı ve onu Augusta'nın Siyah ve yoksul sakinlerinin gömüldüğü Cedar Grove Mezarlığı'ndan beden çıkarmakla görevlendirdi. 1989'da kolejin eski binasının bodrumunda 10.000'i aşkın insan kemiği bulundu. Richmond'da Virginia Tıp Koleji'nin yanındaki bir kuyuda 1994'te, diseksiyondan sonra atıldığı düşünülen ve çoğunluğu Afrika kökenli, aralarında çocukların da bulunduğu onlarca kişinin kalıntıları ortaya çıktı.",
+    "url": "https://hafiza.saglikhakki.net/tr/atlas/olumden-sonra-irkcilik-ve-anatomi-1852"
   },
   {
     "id": "toptasi-bimarhanesi-1873",

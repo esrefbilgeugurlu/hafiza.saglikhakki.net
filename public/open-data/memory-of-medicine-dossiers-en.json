@@ -54,14 +54,14 @@
   {
     "id": "ingiltere-anatomi-yasasi-1832",
     "yil_siralama": 1832,
-    "donem": "1832",
-    "baslik": "The 1832 Anatomy Act: Paupers' Bodies and the Dissection Table",
-    "cografya": "United Kingdom",
+    "donem": "1827–1832",
+    "baslik": "From Burke and Hare to the 1832 Anatomy Act: The Anatomy Market and the Bodies of the Poor",
+    "cografya": "Edinburgh and London, United Kingdom",
     "kapsam": "Global",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
-    "sensitivity": "low",
-    "kaynak_sayisi": 3,
-    "ozet": "Enacted to meet medical schools' growing demand for cadavers and curb grave-robbing, Britain's 1832 Anatomy Act authorized, under specified conditions, the transfer of unclaimed bodies from workhouses and public hospitals to licensed anatomy schools. This framework disproportionately exposed impoverished people—especially those lacking the means or family support to arrange burial—to dissection.",
+    "sensitivity": "medium",
+    "kaynak_sayisi": 11,
+    "ozet": "As private anatomy schools multiplied, the legal supply of bodies for dissection fell short of demand, and a cadaver market fed by 'resurrection men' who took bodies from graves emerged. In Edinburgh in 1827–1828, William Burke and William Hare killed at least 16 people, most of them poor or without family, and sold their bodies to the school of the anatomist Dr. Robert Knox. A body fetched £8 in summer and £10 in winter. The last victim, Margery Campbell (Docherty), was found in Knox's dissecting rooms. Burke was hanged on January 28, 1829, and his body was publicly dissected; Hare went free in exchange for his testimony, and Knox was never tried. The 1832 Anatomy Act answered the crisis by opening to the anatomy schools the bodies of poor people who died in workhouses and hospitals and were not claimed by relatives or whose funerals could not be paid for.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/ingiltere-anatomi-yasasi-1832"
   },
   {
@@ -128,6 +128,19 @@
     "kaynak_sayisi": 3,
     "ozet": "Medical authority has repeatedly invented or deployed diagnostic labels to suppress social disobedience. In 1851, Southern U.S. physician Samuel A. Cartwright coined 'drapetomania' to classify enslaved Black people who fled bondage as mentally ill, prescribing whipping as a 'cure.' Across the 19th and 20th centuries, women who defied patriarchal norms or demanded autonomy were routinely labeled 'hysterical,' confined to asylums, and subjected to electroshock or lobotomy.",
     "url": "https://hafiza.saglikhakki.net/en/atlas/itaatsizligin-tibbilesmesi-1851"
+  },
+  {
+    "id": "olumden-sonra-irkcilik-ve-anatomi-1852",
+    "yil_siralama": 1852,
+    "donem": "1844–1994",
+    "baslik": "Postmortem Racism: From Black Cemeteries to the Dissecting Table (Georgia and Virginia)",
+    "cografya": "Augusta (Georgia) and Richmond (Virginia), USA",
+    "kapsam": "Global",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "sensitivity": "medium",
+    "kaynak_sayisi": 9,
+    "ozet": "When hands-on dissection moved to the center of American medical education in the 19th century, demand for cadavers exceeded legal supply, and grave robbing fell disproportionately on enslaved and free African Americans, immigrants and the poor. In 1852 the seven faculty members of the Medical College of Georgia jointly bought Grandison Harris at the Charleston slave market for $700. They assigned him to take bodies from Cedar Grove Cemetery, where Augusta's Black and poor residents were buried. In 1989 more than 10,000 human bones were found in the basement of the college's old building. In Richmond in 1994, a well beside the Medical College of Virginia yielded the remains of dozens of people, mostly of African descent and including children, believed to have been discarded after dissection.",
+    "url": "https://hafiza.saglikhakki.net/en/atlas/olumden-sonra-irkcilik-ve-anatomi-1852"
   },
   {
     "id": "toptasi-bimarhanesi-1873",

@@ -309,6 +309,26 @@
       "resmi_tarihin_golgesi": "1962'de Twentieth Century dergisinde, 1967'de Human Guinea Pigs kitabında Britanya ve ABD hastanelerinde hastalar üzerinde onam alınmadan yapılan deneyleri kaynaklarıyla belgeledi; meslektaşlarından yoğun eleştiri gördü ve meslek çevrelerince dışlandı.",
       "geri_kazanilan_hafiza": "Çalışması Kraliyet Hekimler Koleji'nin reformlarını ve Britanya'da araştırma etik kurullarının kurulmasını hızlandırdı. Koleje üyelik (FRCP) ancak 1993'te, ölümünden bir yıl önce verildi.",
       "bagli_vaka_id": "willowbrook-ve-beecher-ifsasi-1956"
+    },
+    {
+      "id": "charles-byrne",
+      "isim": "Charles Byrne",
+      "rol_etiketi": "Vasiyeti Çiğnenen Beden / 'İrlandalı Dev'",
+      "donem": "1761–1783",
+      "cografya": "İrlanda ve Londra",
+      "resmi_tarihin_golgesi": "Olağanüstü boyu nedeniyle Londra'da seyirciye sergilenen Byrne, bedeninin anatomistlerin eline geçmesinden korkarak denize gömülmeyi istedi. 1783'teki ölümünün ardından cerrah ve anatomist John Hunter bedeni ele geçirdi; iskeleti iki yüzyıl boyunca Hunterian Müzesi'nde sergilendi.",
+      "geri_kazanilan_hafiza": "2011'de tıp etiği uzmanı Len Doyal ile hukukçu Thomas Muinzer BMJ'de iskeletin sergiden kaldırılıp Byrne'ın vasiyetine uygun biçimde denize gömülmesini savundu. Hunterian Koleksiyonu mütevelli heyeti 11 Ocak 2023'te iskeleti yeni müzede sergilememe kararı aldı; iskelet araştırma için koleksiyonda tutuluyor, denize gömülme vasiyeti ise yerine getirilmedi.",
+      "bagli_vaka_id": "ingiltere-anatomi-yasasi-1832"
+    },
+    {
+      "id": "sarah-baartman",
+      "isim": "Sarah (Saartjie) Baartman",
+      "rol_etiketi": "Sergilenen ve Diseksiyon Edilen Beden / İade Edilen Kalıntılar",
+      "donem": "y. 1789–1815",
+      "cografya": "Güney Afrika, Londra ve Paris",
+      "resmi_tarihin_golgesi": "Khoisan kökenli Baartman 1810'da Londra'ya, 1814'te Paris'e götürülerek 'Hottentot Venüsü' adıyla seyirciye sergilendi. 1815'teki ölümünden sonra Georges Cuvier Doğal Tarih Müzesi'nde bedeninin diseksiyonunu yaptı; vücut kalıbı ve iskeleti 1974'e kadar Musée de l'Homme'da sergilendi.",
+      "geri_kazanilan_hafiza": "Güney Afrika'nın 6 Ekim 2000 tarihli resmî talebinin ardından Fransa Parlamentosu 6 Mart 2002'de 2002-323 sayılı yasayı çıkardı; kalıntıları müze koleksiyonundan çıkarıldı, Mayıs 2002'de Güney Afrika'ya iade edildi ve 9 Ağustos 2002'de Khoisan geleneğine göre tören yapıldı.",
+      "bagli_vaka_id": "olumden-sonra-irkcilik-ve-anatomi-1852"
     }
   ],
   "arsivsel_sessizlik": [
@@ -572,6 +592,24 @@
       "adini_neden_bilmiyoruz": "Metil cıvadan etkilenen balıkçı aileleri arasında, resmî tanı ölçütleri nedeniyle 'Minamata hastası' olarak tanınmayan ve tazminatın dışında kalan binlerce kişi vardır. Hastalığın kayıtlı tarihi resmî tanınmayla sınırlı kaldığı için bu insanların deneyimi istatistiklere ve dosyalara bütünüyle yansımadı.",
       "kayit_turu": "Avrupa Çevre Ajansı 'Late Lessons from Early Warnings' Raporu (2013) ve Hakemli Literatür",
       "bagli_vaka_id": "minamata-ve-kursun-susturulan-bulgu-1956"
+    },
+    {
+      "id": "sessizlik-burke-hare-kurbanlari",
+      "cerceve_etiketi": "[ İTİRAF KAYDI — 'YAŞLI BİR KADIN', 'İNGİLİZ BİR SEYYAR SATICI' ]",
+      "donem_ve_yer": "Edinburgh, West Port, 1827–1828",
+      "baslik": "Burke ve Hare'in Adı Kaydedilmeyen Kurbanları",
+      "adini_neden_bilmiyoruz": "16 kurbanın yaklaşık yarısı, Burke'ün 1829 itiraflarında ve dönemin yayınlarında adıyla değil 'İngiliz bir seyyar satıcı', 'yaşlı İrlandalı bir kadın ve işitme engelli torunu', 'bir kül toplayıcı' ya da 'kırdan gelen bir kadın' gibi tanımlarla geçer. Anatomi okulu bedenleri 'konu' olarak teslim aldı ve kim olduklarını sormadı; bu insanların adlarını bugün bilmiyoruz.",
+      "kayit_turu": "1829 Dava Kaydı ve İtiraflar (West Port Murders) ve Akademik Monografi (Rosner, 2010)",
+      "bagli_vaka_id": "ingiltere-anatomi-yasasi-1832"
+    },
+    {
+      "id": "sessizlik-dogu-marshall-kuyusu",
+      "cerceve_etiketi": "[ KUYU — KONTOS BİNASI İNŞAATI, 1994 — KAYIT YOK ]",
+      "donem_ve_yer": "Richmond, Virginia, 19. yüzyıl",
+      "baslik": "Doğu Marshall Caddesi Kuyusu'ndaki İnsanlar",
+      "adini_neden_bilmiyoruz": "1994'te Virginia Tıp Koleji'nin yanındaki bir kuyuda bulunan kalıntılar, çoğunluğu Afrika kökenli, aralarında çocukların da bulunduğu onlarca kişiye aittir. Bedenler yasa dışı yollarla alınmış, diseksiyondan sonra kuyuya atılmıştı; kayıt tutulmadı. Kalıntılar 1994–2019 arasında Smithsonian'da depoda kaldı. Adları bilinmediği için Richmond'un Siyah topluluğundan gönüllüler onların simgesel torunları olarak karar sürecine katıldı.",
+      "kayit_turu": "Virginia Commonwealth University Doğu Marshall Caddesi Kuyusu Projesi Kurumsal Kayıtları (1994–2026)",
+      "bagli_vaka_id": "olumden-sonra-irkcilik-ve-anatomi-1852"
     }
   ]
 }

@@ -309,6 +309,26 @@
       "resmi_tarihin_golgesi": "In Twentieth Century magazine in 1962 and in his 1967 book Human Guinea Pigs, he documented with references experiments carried out on patients without consent in British and American hospitals; he faced intense criticism from colleagues and was ostracized by the profession.",
       "geri_kazanilan_hafiza": "His work hastened the Royal College of Physicians' reforms and the establishment of research ethics committees in Britain. He was made a Fellow of the College (FRCP) only in 1993, a year before his death.",
       "bagli_vaka_id": "willowbrook-ve-beecher-ifsasi-1956"
+    },
+    {
+      "id": "charles-byrne",
+      "isim": "Charles Byrne",
+      "rol_etiketi": "A Body Taken Against His Will / 'The Irish Giant'",
+      "donem": "1761–1783",
+      "cografya": "Ireland and London",
+      "resmi_tarihin_golgesi": "Exhibited to London audiences because of his extraordinary height, Byrne feared that his body would fall into the hands of anatomists and asked to be buried at sea. After his death in 1783 the surgeon and anatomist John Hunter obtained the body; the skeleton was displayed at the Hunterian Museum for two centuries.",
+      "geri_kazanilan_hafiza": "In 2011 the medical ethicist Len Doyal and the lawyer Thomas Muinzer argued in the BMJ that the skeleton should be removed from display and buried at sea as Byrne wished. On January 11, 2023, the trustees of the Hunterian Collection decided not to display the skeleton in the new museum; it is kept in the collection for research, and his wish for burial at sea has not been fulfilled.",
+      "bagli_vaka_id": "ingiltere-anatomi-yasasi-1832"
+    },
+    {
+      "id": "sarah-baartman",
+      "isim": "Sarah (Saartjie) Baartman",
+      "rol_etiketi": "A Body Exhibited and Dissected / Remains Returned",
+      "donem": "c. 1789–1815",
+      "cografya": "South Africa, London and Paris",
+      "resmi_tarihin_golgesi": "Of Khoisan origin, Baartman was taken to London in 1810 and to Paris in 1814 and exhibited to audiences as the 'Hottentot Venus'. After her death in 1815 Georges Cuvier dissected her body at the Natural History Museum; her body cast and skeleton were displayed at the Musée de l'Homme until 1974.",
+      "geri_kazanilan_hafiza": "Following South Africa's official request of October 6, 2000, the French Parliament passed Law No. 2002-323 on March 6, 2002; her remains were removed from the museum collection, returned to South Africa in May 2002, and a Khoisan ceremony was held on August 9, 2002.",
+      "bagli_vaka_id": "olumden-sonra-irkcilik-ve-anatomi-1852"
     }
   ],
   "arsivsel_sessizlik": [
@@ -572,6 +592,24 @@
       "adini_neden_bilmiyoruz": "Among fishing families affected by methylmercury are thousands of people who, because of the official diagnostic criteria, were not recognized as 'Minamata disease patients' and were left outside compensation. Because the recorded history of the disease is bounded by official recognition, their experience is not fully reflected in statistics and files.",
       "kayit_turu": "European Environment Agency 'Late Lessons from Early Warnings' Report (2013) and Peer-Reviewed Literature",
       "bagli_vaka_id": "minamata-ve-kursun-susturulan-bulgu-1956"
+    },
+    {
+      "id": "sessizlik-burke-hare-kurbanlari",
+      "cerceve_etiketi": "[ CONFESSION RECORD — 'AN OLD WOMAN', 'AN ENGLISH PEDLAR' ]",
+      "donem_ve_yer": "Edinburgh, West Port, 1827–1828",
+      "baslik": "The Unnamed Victims of Burke and Hare",
+      "adini_neden_bilmiyoruz": "About half of the 16 victims appear in Burke's 1829 confessions and contemporary publications not by name but as 'an English pedlar', 'an old Irishwoman and her grandson, who was deaf', 'a cinder gatherer' or 'a woman from the country'. The anatomy school received the bodies as 'subjects' and did not ask who they were; we do not know these people's names today.",
+      "kayit_turu": "1829 Trial Record and Confessions (West Port Murders) and Academic Monograph (Rosner, 2010)",
+      "bagli_vaka_id": "ingiltere-anatomi-yasasi-1832"
+    },
+    {
+      "id": "sessizlik-dogu-marshall-kuyusu",
+      "cerceve_etiketi": "[ WELL — KONTOS BUILDING CONSTRUCTION, 1994 — NO RECORD ]",
+      "donem_ve_yer": "Richmond, Virginia, 19th century",
+      "baslik": "The People of the East Marshall Street Well",
+      "adini_neden_bilmiyoruz": "The remains found in 1994 in a well beside the Medical College of Virginia belong to dozens of people, mostly of African descent and including children. Their bodies had been obtained unlawfully and thrown into the well after dissection; no record was kept. The remains sat in storage at the Smithsonian from 1994 to 2019. Because their names are unknown, volunteers from Richmond's Black community took part in the decision process as their symbolic descendants.",
+      "kayit_turu": "Virginia Commonwealth University East Marshall Street Well Project Institutional Records (1994–2026)",
+      "bagli_vaka_id": "olumden-sonra-irkcilik-ve-anatomi-1852"
     }
   ]
 }

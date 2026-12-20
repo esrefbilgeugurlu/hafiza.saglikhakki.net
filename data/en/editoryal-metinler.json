@@ -139,9 +139,28 @@
       "donem_veya_baglam": "2008 Declaration of Istanbul → 2018 Update",
       "aciklama": "Obtaining organs for money or other gain, and patients traveling to other countries to buy organs. The Declaration of Istanbul, adopted at a summit held in Istanbul in 2008, defined these concepts and called for their prohibition; according to the Declaration, poor people who sell their organs are exploited either by richer people in their own countries or by transplant tourists from abroad.",
       "bagli_vaka_id": "organ-ticareti-ve-istanbul-bildirgesi-2008"
+    },
+    {
+      "terim": "Resurrection Men and 'Burking'",
+      "donem_veya_baglam": "18th–19th-century British and American anatomy teaching",
+      "aciklama": "People who dug newly buried bodies out of graves to sell to anatomy schools were called 'resurrection men'. After the 1828 Edinburgh murders, killing someone by smothering without leaving marks in order to sell the body came to be called 'burking'. Both practices arose in a market where the legal supply of bodies fell short of the demand of medical education and schools did not ask where bodies came from.",
+      "bagli_vaka_id": "ingiltere-anatomi-yasasi-1832"
+    },
+    {
+      "terim": "Postmortem Racism",
+      "donem_veya_baglam": "19th-century American medical education → present-day repatriation and reburial",
+      "aciklama": "The continuation of racial inequality after death: the disproportionate robbing of Black and poor communities' graves for anatomy, the dissection of remains without consent, their display in collections or their disposal without record. The term appears in the subtitle of Blakely and Harrington's 1997 study 'Bones in the Basement'; today repatriation, reburial and community-based decision processes are discussed as ways of confronting this legacy.",
+      "bagli_vaka_id": "olumden-sonra-irkcilik-ve-anatomi-1852"
     }
   ],
   "guncelleme_gunlugu": [
+    {
+      "tarih": "December 20, 2026",
+      "surum": "v2.11.0",
+      "baslik": "The Anatomy Market: Burke and Hare, a Postmortem Racism Dossier and 4 Shadow Archive Records",
+      "aciklama": "The 1832 Anatomy Act dossier was expanded to cover the crisis that produced the Act: the killing of at least 16 people in Edinburgh in 1827–1828 by William Burke and William Hare, who sold the bodies to the school of the anatomist Robert Knox, the 1829 trial record and confessions, the findings of the committee of inquiry on Knox, and the consent principle introduced by the Human Tissue Act 2004. A new 'Postmortem Racism' dossier addresses the racial dimension of obtaining bodies for anatomy: the Medical College of Georgia's purchase of Grandison Harris to take bodies from a Black cemetery, the bones found in the college basement in 1989, and Richmond's East Marshall Street Well, compared with the 2002 return of Sarah Baartman's remains. The Shadow Archive gained Charles Byrne and Sarah Baartman plus two silence frames, for the unnamed victims of Burke and Hare and for the people of the East Marshall Street Well, and the glossary gained two terms. Total: 77 dossiers, 410 dossier sources + 49 milestones = 459 entries.",
+      "bagli_vaka_id": "ingiltere-anatomi-yasasi-1832"
+    },
     {
       "tarih": "December 20, 2026",
       "surum": "v2.10.0",

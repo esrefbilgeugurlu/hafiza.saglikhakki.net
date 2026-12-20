@@ -291,24 +291,25 @@
   },
   {
     "id": "ingiltere-anatomi-yasasi-1832",
-    "baslik": "The 1832 Anatomy Act: Paupers' Bodies and the Dissection Table",
-    "donem": "1832",
+    "baslik": "From Burke and Hare to the 1832 Anatomy Act: The Anatomy Market and the Bodies of the Poor",
+    "donem": "1827–1832",
     "yil_siralama": 1832,
-    "cografya": "United Kingdom",
+    "cografya": "Edinburgh and London, United Kingdom",
     "kapsam": "Global",
     "eksenler": [
       "Class Divide and Poverty"
     ],
-    "ozet": "Enacted to meet medical schools' growing demand for cadavers and curb grave-robbing, Britain's 1832 Anatomy Act authorized, under specified conditions, the transfer of unclaimed bodies from workhouses and public hospitals to licensed anatomy schools. This framework disproportionately exposed impoverished people—especially those lacking the means or family support to arrange burial—to dissection.",
-    "iktidar_faili_ve_mekanizma": "Parliamentary legislation and the medical education market stripping the destitute of bodily sovereignty even in death.",
+    "ozet": "As private anatomy schools multiplied, the legal supply of bodies for dissection fell short of demand, and a cadaver market fed by 'resurrection men' who took bodies from graves emerged. In Edinburgh in 1827–1828, William Burke and William Hare killed at least 16 people, most of them poor or without family, and sold their bodies to the school of the anatomist Dr. Robert Knox. A body fetched £8 in summer and £10 in winter. The last victim, Margery Campbell (Docherty), was found in Knox's dissecting rooms. Burke was hanged on January 28, 1829, and his body was publicly dissected; Hare went free in exchange for his testimony, and Knox was never tried. The 1832 Anatomy Act answered the crisis by opening to the anatomy schools the bodies of poor people who died in workhouses and hospitals and were not claimed by relatives or whose funerals could not be paid for.",
+    "iktidar_faili_ve_mekanizma": "The anatomy teaching market and private anatomy schools: because legal supply fell short of demand, schools bought bodies without asking where they came from; the 1829 committee of inquiry found the practice at Knox's school of not questioning those who brought bodies 'very improper'. Parliament answered the crisis by shifting the burden of dissection from executed criminals to the poor; the poor person's claim over their own body after death was removed by statute.",
     "silinen_isimler": [
-      "Thousands of unclaimed workhouse poor dissected across 19th-century Britain"
+      "Thousands of unclaimed poor who died in 19th-century workhouses",
+      "At least 16 people killed by Burke and Hare in 1827–1828: among them Abigail Simpson, Mary Paterson, Mary Haldane and her daughter, Mrs. Ostler, James Wilson ('Daft Jamie') and Margery Campbell (Docherty); the others entered the records only as 'an old Irishwoman and her grandson, who was deaf' or 'an English pedlar'"
     ],
-    "arastirma_notu_adsizlik": "Although Section XI required institutions to record name, age, sex, and cause-of-death certificates for transferred cadavers, the personal agency and mourning of destitute workhouse residents remained marginalized behind anatomical ledgers.",
-    "direnis_ve_karsi_bellek": "Working-class communities organized mutual-aid 'burial clubs,' pooling scarce wages to shield their members' bodies from compulsory dissection.",
-    "bugunku_izi": "Modern anatomical education governed strictly by voluntary whole-body donation programs grounded in explicit prior written consent.",
+    "arastirma_notu_adsizlik": "Although the Act (Section XI) required records of name, age and sex and a certificate of death for each body delivered, the individual voices of paupers who could not afford a funeral remained hidden behind anatomy registers. In Burke's confessions about half of the victims appear not by name but by age, occupation or origin; the anatomy school received the bodies as 'subjects'.",
+    "direnis_ve_karsi_bellek": "Working-class organizations formed burial clubs, collective mutual-aid networks that protected their members' bodies from the dissecting table. In Edinburgh in 1829 public anger turned on Knox, with demands that he be put on trial; the family of James Wilson brought a private prosecution against Hare, but it was dropped at the request of the Lord Advocate.",
+    "bugunku_izi": "In the United Kingdom, the Human Tissue Act 2004 made the use of a body for anatomical examination conditional on consent; modern medical education relies on voluntary body donation. Body trading without consent persists: in 2023 guilty pleas and federal sentences established that a US funeral home had, between 2010 and 2018, sold the bodies or body parts of hundreds of people to body brokers while telling families they would be cremated. In 2023 the Royal College of Surgeons removed from display the skeleton that John Hunter obtained against Charles Byrne's wishes. For the racial dimension, see the Postmortem Racism dossier; for tissue and consent after death, the Alder Hey dossier.",
     "kanit_seviyesi": "Legal / Legislative Record + Academic Monograph",
-    "belirsizlik_ve_sinir": "The statutory text and parliamentary debates are fully preserved; however, exact nationwide totals of individuals transferred from local workhouses remain estimated ranges due to uneven parish record-keeping.",
+    "belirsizlik_ve_sinir": "The number of victims (16) rests on Burke's confessions; the order and some identities differ between sources. On March 21, 1829, a committee chaired by John Robison reported that it found no evidence that Knox knew of the murders but judged the school's practice of receiving bodies to be careless; Knox's responsibility remains debated among historians (Rosner 2010). The assessment that the penalty of dissection shifted from the criminal to the poor is Ruth Richardson's. The total number of people sent from workhouses is estimated in ranges because local records differ.",
     "kaynaklar": [
       {
         "tur": "Legislation / Transcript",
@@ -330,6 +331,62 @@
         "kanit_notu": "Examines post-1832 institutional transfers of unclaimed bodies to university anatomy departments using archival records.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/18828238/",
         "url_etiketi": "PubMed"
+      },
+      {
+        "tur": "Primary Source (Trial Record and Confessions)",
+        "referans": "West Port Murders; or, An Authentic Account of the Atrocious Murders Committed by Burke and His Associates (Edinburgh: Thomas Ireland, 1829) — trial record of 24 December 1828, Burke's official confessions and list of murders",
+        "kanit_notu": "A contemporaneous publication giving the indictment of Burke and Helen M'Dougal (Mary Paterson, James Wilson and Margery Campbell/Docherty), Burke's confessions, the list of 16 murders and the prices paid per body (£8 in summer, £10 in winter).",
+        "url": "https://www.gutenberg.org/ebooks/67416",
+        "url_etiketi": "Project Gutenberg (full text)"
+      },
+      {
+        "tur": "Institutional Source (University of Edinburgh Anatomical Museum)",
+        "referans": "University of Edinburgh, Anatomical Museum, 'William Burke' collection record",
+        "kanit_notu": "States that Burke was found guilty on 25 December 1828 and hanged on 28 January 1829, that the sentence included public dissection, and that his skeleton is held in the museum.",
+        "url": "https://biomedical-sciences.ed.ac.uk/anatomy/anatomical-museum/collection/people/burke",
+        "url_etiketi": "University of Edinburgh"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "Lisa Rosner, The Anatomy Murders: Being the True and Spectacular History of Edinburgh's Notorious Burke and Hare and of the Man of Science Who Abetted Them in the Commission of Their Most Heinous Crimes (Philadelphia: University of Pennsylvania Press, 2010; ISBN 978-0-8122-4191-4)",
+        "kanit_notu": "Academic monograph situating the murders within the rivalry of Edinburgh's anatomy schools, the cadaver market, the lives of the poor and victims recorded as 'subjects'.",
+        "url": "https://search.worldcat.org/search?q=bn:9780812241914",
+        "url_etiketi": "WorldCat (ISBN)"
+      },
+      {
+        "tur": "Historical Compilation (with the Text of the Knox Inquiry Report)",
+        "referans": "George MacGregor, The History of Burke and Hare and of the Resurrectionist Times (Glasgow: Thomas D. Morison, 1884), Chapter XXXVIII: 'Inquiry into Dr. Knox's Relations with Burke and Hare — Report of Committee'",
+        "kanit_notu": "Reproduces the report of the committee chaired by John Robison, published on 21 March 1829: no evidence that Knox knew of the murders, but the practice of not questioning those who brought bodies was 'very improper'.",
+        "url": "https://www.gutenberg.org/ebooks/41380",
+        "url_etiketi": "Project Gutenberg (full text)"
+      },
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Len Doyal & Thomas Muinzer, 'Should the skeleton of \"the Irish giant\" be buried at sea?', BMJ, 343, 2011, d7597 (PMID: 22187392; DOI: 10.1136/bmj.d7597)",
+        "kanit_notu": "Discusses how John Hunter obtained Charles Byrne's body despite his wish to be buried at sea, and the ethics of displaying the skeleton.",
+        "url": "https://doi.org/10.1136/bmj.d7597",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Institutional Source (Royal College of Surgeons of England)",
+        "referans": "Board of Trustees of the Hunterian Collection, 'Statement on the skeleton of Charles Byrne' (11 January 2023)",
+        "kanit_notu": "Announces the trustees' decision, approved by the Council of the Royal College of Surgeons, not to display Byrne's skeleton in the new Hunterian Museum.",
+        "url": "https://www.rcseng.ac.uk/news-and-events/news/archive/statement-on-the-skeleton-of-charles-byrne/",
+        "url_etiketi": "RCS England"
+      },
+      {
+        "tur": "Agency Document (U.S. Department of Justice)",
+        "referans": "U.S. Attorney's Office, District of Colorado, 'Sunset Mesa Funeral Home Operators Sentenced to Federal Prison For Illegal Body Part Scheme' (January 2023)",
+        "kanit_notu": "Reports that a funeral home's sale, between 2010 and 2018, of the bodies or body parts of hundreds of people to body brokers, while telling families they would be cremated, was established by guilty pleas and federal sentences.",
+        "url": "https://www.justice.gov/usao-co/pr/sunset-mesa-funeral-home-operators-sentenced-federal-prison-illegal-body-part-scheme",
+        "url_etiketi": "justice.gov"
+      },
+      {
+        "tur": "Legislation",
+        "referans": "Human Tissue Act 2004 (c. 30), Royal Assent 15 November 2004; consent provisions for activities including anatomical examination (legislation.gov.uk)",
+        "kanit_notu": "Statute making the use of a body for anatomical examination conditional on consent and establishing the Human Tissue Authority.",
+        "url": "https://www.legislation.gov.uk/ukpga/2004/30",
+        "url_etiketi": "legislation.gov.uk"
       }
     ],
     "inclusion": {
@@ -339,7 +396,7 @@
       "k4": true,
       "k5": true
     },
-    "sensitivity": "low",
+    "sensitivity": "medium",
     "boardApproval": null,
     "pairMechanism": null
   },
@@ -677,6 +734,104 @@
       "k5": true
     },
     "sensitivity": "low",
+    "boardApproval": null,
+    "pairMechanism": null
+  },
+  {
+    "id": "olumden-sonra-irkcilik-ve-anatomi-1852",
+    "baslik": "Postmortem Racism: From Black Cemeteries to the Dissecting Table (Georgia and Virginia)",
+    "donem": "1844–1994",
+    "yil_siralama": 1852,
+    "cografya": "Augusta (Georgia) and Richmond (Virginia), USA",
+    "kapsam": "Global",
+    "eksenler": [
+      "Racism and Colonialism",
+      "Class Divide and Poverty"
+    ],
+    "ozet": "When hands-on dissection moved to the center of American medical education in the 19th century, demand for cadavers exceeded legal supply, and grave robbing fell disproportionately on enslaved and free African Americans, immigrants and the poor. In 1852 the seven faculty members of the Medical College of Georgia jointly bought Grandison Harris at the Charleston slave market for $700. They assigned him to take bodies from Cedar Grove Cemetery, where Augusta's Black and poor residents were buried. In 1989 more than 10,000 human bones were found in the basement of the college's old building. In Richmond in 1994, a well beside the Medical College of Virginia yielded the remains of dozens of people, mostly of African descent and including children, believed to have been discarded after dissection.",
+    "iktidar_faili_ve_mekanizma": "Medical colleges and anatomy teaching: the need for bodies was met from the cemeteries of communities that lacked the legal and social power to protect their graves. Slavery allowed colleges to buy a human being and force him into this work; the politically powerful tolerated grave robbing except when it affected their own burial sites. After dissection, remains were thrown into basements and wells without any record.",
+    "silinen_isimler": [
+      "Black and poor residents of Augusta taken from Cedar Grove Cemetery, whose bones were found in the college basement",
+      "The adults and children, mostly of African descent, whose remains were found in Richmond's East Marshall Street Well"
+    ],
+    "arastirma_notu_adsizlik": "No records were kept for bodies obtained unlawfully; the remains in the well and the basement became unidentified collections of bones. In Richmond, volunteers from the Black community took part in the decision process as symbolic descendants, as the 'Family Representative Council', in place of these people whose names are unknown.",
+    "direnis_ve_karsi_bellek": "Black communities tried to protect their graves and petitioned the authorities. In Richmond, Dr. Shawn Utsey's 2011 documentary 'Until the Well Runs Dry' and a forensic anthropology report brought the issue back to public attention; the planning committee VCU set up in 2013 helped form a Family Representative Council of community members, which put forward recommendations on research, memorialization and reburial. A similar mechanism appeared in Europe: after Sarah (Saartjie) Baartman, exhibited in London and Paris as the 'Hottentot Venus', died in 1815, Georges Cuvier dissected her body; her body cast and skeleton were displayed at the Musée de l'Homme until 1974, and at South Africa's request France returned her remains by statute in 2002.",
+    "bugunku_izi": "Dissection of unclaimed bodies without consent remains legal in most US states; in 2019 about 12.4% of 89 responding medical schools reported using unclaimed bodies (AMA, 2024). On April 24, 2026, the Virginia Commonwealth University Board of Visitors approved a memorial and interment site for the remains recovered from the well; construction is expected to begin in summer 2027. France's 2002 law offered an example of removing human remains from a museum collection by statute and returning them. For the British cadaver market, see the 1832 Anatomy Act dossier.",
+    "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
+    "belirsizlik_ve_sinir": "Estimates of how many people the bones in the Augusta basement represent differ between sources. In the Richmond well, VCU's first analysis identified 53 people (nine of them children); DNA research in 2026 confirmed at least 43 adults and three children. The date the remains were discarded is not certain; VCU places it in the 1800s. Grandison Harris was forced into this work as the college's property under slavery and, some time after emancipation, worked at the college as a paid porter; this dossier addresses responsibility through the institution that bought and assigned him.",
+    "kaynaklar": [
+      {
+        "tur": "Peer-Reviewed Article",
+        "referans": "Edward C. Halperin, 'The poor, the Black, and the marginalized as the source of cadavers in United States anatomical education', Clinical Anatomy, 20(5), 2007, 489–495 (PMID: 17226823; DOI: 10.1002/ca.20445)",
+        "kanit_notu": "Documents that demand for cadavers exceeded legal supply in 18th- and 19th-century America, that the graves of enslaved and free African Americans, immigrants and the poor were the targets of grave robbing, and that the politically powerful tolerated this except when it affected their own burial sites.",
+        "url": "https://doi.org/10.1002/ca.20445",
+        "url_etiketi": "DOI"
+      },
+      {
+        "tur": "Academic Book",
+        "referans": "Robert L. Blakely & Judith M. Harrington (eds.), Bones in the Basement: Postmortem Racism in Nineteenth-Century Medical Training (Washington, DC: Smithsonian Institution Press, 1997; ISBN 1-56098-750-2)",
+        "kanit_notu": "Bioarchaeological and historical study of the remains found in 1989 in the basement of the Medical College of Georgia's old building.",
+        "url": "https://search.worldcat.org/search?q=bn:1560987502",
+        "url_etiketi": "WorldCat (ISBN)"
+      },
+      {
+        "tur": "Institutional Source (Augusta University)",
+        "referans": "Nick Garrett, 'Known but to God: The story of the Resurrection Man', Jagwire, Augusta University (June 6, 2016)",
+        "kanit_notu": "Reports that Grandison Harris was bought in 1852 at the Charleston slave market for $700, jointly owned by the college's seven faculty members, assigned to take bodies from Cedar Grove Cemetery, and that more than 10,000 bones were found in the basement in 1989.",
+        "url": "https://jagwire.augusta.edu/known-but-to-god-the-story-of-the-resurrection-man/",
+        "url_etiketi": "Augusta University"
+      },
+      {
+        "tur": "Institutional Report (Virginia Commonwealth University)",
+        "referans": "VCU, East Marshall Street Well Project — 'About' (project history and Family Representative Council)",
+        "kanit_notu": "Documents the well found in April 1994 during construction of the Kontos building, the remains of 53 people (including nine children), mainly of African descent, discarded after dissection, their storage at the Smithsonian from 1994 to 2019, and the community-based decision process.",
+        "url": "https://emsw.vcu.edu/about",
+        "url_etiketi": "emsw.vcu.edu"
+      },
+      {
+        "tur": "Institutional Source (Virginia Commonwealth University)",
+        "referans": "VCU News, 'East Marshall Street Well memorial' (April 24, 2026)",
+        "kanit_notu": "Reports the Board of Visitors' approval of the memorial and interment site, new DNA research identifying at least 43 adults and three children, and construction expected to begin in summer 2027.",
+        "url": "https://news.vcu.edu/article/east-marshall-street-well-memorial",
+        "url_etiketi": "VCU News"
+      },
+      {
+        "tur": "Agency Document (American Medical Association)",
+        "referans": "American Medical Association, 'Unclaimed bodies in medical education: Ethics of unclaimed bodies in cadaveric dissection in medical education' (Issue Brief, May 2024)",
+        "kanit_notu": "States that dissection of unclaimed bodies without informed consent remains legal in most US states, and that about 12.4% of 89 responding medical schools reported using unclaimed bodies in 2019.",
+        "url": "https://ama-assn.org/system/files/issue-brief-unclaimed-bodies-medical-education.pdf",
+        "url_etiketi": "AMA (PDF)"
+      },
+      {
+        "tur": "Official Commission Report (French Senate)",
+        "referans": "Philippe Richert, Report No. 177 (2001–2002) of the Senate Cultural Affairs Committee on the bill to return the remains of Saartjie Baartman to South Africa (January 23, 2002)",
+        "kanit_notu": "States that Baartman was taken to London in 1810 and to Paris in 1814, that after her death Georges Cuvier dissected her body at the Natural History Museum, and that her body cast and skeleton were displayed at the Musée de l'Homme until they were withdrawn to storage in 1974.",
+        "url": "https://www.senat.fr/rap/l01-177/l01-1771.pdf",
+        "url_etiketi": "senat.fr (PDF)"
+      },
+      {
+        "tur": "Legislation",
+        "referans": "Loi n° 2002-323 du 6 mars 2002 relative à la restitution par la France de la dépouille mortelle de Saartjie Baartman à l'Afrique du Sud (JORF, March 7, 2002)",
+        "kanit_notu": "Single-article law removing Baartman's remains from the collections of the National Museum of Natural History and providing for their handover to South Africa within two months.",
+        "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000776900",
+        "url_etiketi": "Légifrance"
+      },
+      {
+        "tur": "Academic Case Note (University of Geneva Art-Law Centre)",
+        "referans": "ArThemis / Art-Law Centre, University of Geneva, 'Sarah Baartman – France and South Africa' (case note, 2013)",
+        "kanit_notu": "States that Baartman died in 1815, and records South Africa's official request of October 6, 2000, the return of the remains in May 2002 and the Khoisan ceremony of August 9, 2002.",
+        "url": "https://plone.unige.ch/art-adr/cases-affaires/sarah-baartman-2013-france-and-south-africa/case-note-2013-sarah-baartman",
+        "url_etiketi": "Université de Genève"
+      }
+    ],
+    "inclusion": {
+      "k1": true,
+      "k2": true,
+      "k3": true,
+      "k4": true,
+      "k5": true
+    },
+    "sensitivity": "medium",
     "boardApproval": null,
     "pairMechanism": null
   },
@@ -4181,7 +4336,7 @@
       "Stillbirths and fetuses recorded in institutional collections only by container number"
     ],
     "direnis_ve_karsi_bellek": "Families organizing to campaign for a public inquiry, an apology and the return of organs (e.g. PITY II); the Retained Organs Commission overseeing returns; legal reform built on families' demands.",
-    "bugunku_izi": "The Human Tissue Act 2004 made appropriate consent a legal requirement and made regulated activities without consent an offense; the Human Tissue Authority licenses such activities. An international precedent for consent debates on biobanks, post-mortem material and residual tissue.",
+    "bugunku_izi": "The Human Tissue Act 2004 made appropriate consent a legal requirement and made regulated activities without consent an offense; the Human Tissue Authority licenses such activities. An international precedent for consent debates on biobanks, post-mortem material and residual tissue. For the historical background of using bodies for anatomy after death, see the 1832 Anatomy Act dossier.",
     "kanit_seviyesi": "Primary Archive + Peer-Reviewed Literature",
     "belirsizlik_ve_sinir": "Some of the Redfern Report's findings and their press coverage were later criticized as blurring the distinction between retention without consent and established practices for medical education and research (Dewar and Boddington, 2004). National counts of retained organs are estimates that vary with census methods and definitions. The pathologist and managers named in the report are not named on the site; institutional, mechanism-focused language is used.",
     "kaynaklar": [

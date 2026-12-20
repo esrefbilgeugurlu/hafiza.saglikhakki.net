@@ -149,6 +149,54 @@
     "method": "pubmed_doi",
     "ref_hash": "77fc8da2f573"
   },
+  "case-ingiltere-anatomi-yasasi-1832-3": {
+    "verified_by": "Editorial Archive Audit (v2.11.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "8e7690646df8"
+  },
+  "case-ingiltere-anatomi-yasasi-1832-4": {
+    "verified_by": "Editorial Archive Audit (v2.11.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "50d5d7b07ccb"
+  },
+  "case-ingiltere-anatomi-yasasi-1832-5": {
+    "verified_by": "Editorial Archive Audit (v2.11.0)",
+    "verified_at": "2026-12-20",
+    "method": "bibliographic_ref",
+    "ref_hash": "e61b709ecadb"
+  },
+  "case-ingiltere-anatomi-yasasi-1832-6": {
+    "verified_by": "Editorial Archive Audit (v2.11.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "64ff1e032f23"
+  },
+  "case-ingiltere-anatomi-yasasi-1832-7": {
+    "verified_by": "Editorial Archive Audit (v2.11.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "3aa4e9d9ea28"
+  },
+  "case-ingiltere-anatomi-yasasi-1832-8": {
+    "verified_by": "Editorial Archive Audit (v2.11.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "b0c96acb53e6"
+  },
+  "case-ingiltere-anatomi-yasasi-1832-9": {
+    "verified_by": "Editorial Archive Audit (v2.11.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "402dd66243e3"
+  },
+  "case-ingiltere-anatomi-yasasi-1832-10": {
+    "verified_by": "Editorial Archive Audit (v2.11.0)",
+    "verified_at": "2026-12-20",
+    "method": "primary_archive",
+    "ref_hash": "7f79f0e8cc9b"
+  },
   "case-osmanli-karantina-ve-tahaffuzhaneler-1838-0": {
     "verified_by": "Editorial Archive Audit (v2.5.0)",
     "verified_at": "2026-12-18",
@@ -286,6 +334,60 @@
     "verified_at": "2026-12-18",
     "method": "pubmed_doi",
     "ref_hash": "a891418f8285"
+  },
+  "case-olumden-sonra-irkcilik-ve-anatomi-1852-0": {
+    "verified_by": "Editorial Archive Audit (v2.11.0)",
+    "verified_at": "2026-12-20",
+    "method": "pubmed_doi",
+    "ref_hash": "146497282345"
+  },
+  "case-olumden-sonra-irkcilik-ve-anatomi-1852-1": {
+    "verified_by": "Editorial Archive Audit (v2.11.0)",
+    "verified_at": "2026-12-20",
+    "method": "bibliographic_ref",
+    "ref_hash": "9b0bc4a9bb5b"
+  },
+  "case-olumden-sonra-irkcilik-ve-anatomi-1852-2": {
+    "verified_by": "Editorial Archive Audit (v2.11.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "d5be0700b2c2"
+  },
+  "case-olumden-sonra-irkcilik-ve-anatomi-1852-3": {
+    "verified_by": "Editorial Archive Audit (v2.11.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "804cdd945d2a"
+  },
+  "case-olumden-sonra-irkcilik-ve-anatomi-1852-4": {
+    "verified_by": "Editorial Archive Audit (v2.11.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "bbd739b1cfae"
+  },
+  "case-olumden-sonra-irkcilik-ve-anatomi-1852-5": {
+    "verified_by": "Editorial Archive Audit (v2.11.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "4d87c6d6242c"
+  },
+  "case-olumden-sonra-irkcilik-ve-anatomi-1852-6": {
+    "verified_by": "Editorial Archive Audit (v2.11.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "8407316bb8d4"
+  },
+  "case-olumden-sonra-irkcilik-ve-anatomi-1852-7": {
+    "verified_by": "Editorial Archive Audit (v2.11.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "73923d89d482"
+  },
+  "case-olumden-sonra-irkcilik-ve-anatomi-1852-8": {
+    "verified_by": "Editorial Archive Audit (v2.11.0)",
+    "verified_at": "2026-12-20",
+    "method": "institutional",
+    "ref_hash": "9d6f6206f801"
   },
   "case-toptasi-bimarhanesi-1873-0": {
     "verified_by": "Editorial Archive Audit (v2.5.3)",
