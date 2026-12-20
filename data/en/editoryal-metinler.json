@@ -156,6 +156,12 @@
   "guncelleme_gunlugu": [
     {
       "tarih": "December 20, 2026",
+      "surum": "v2.12.2",
+      "baslik": "Visual Coverage Completed",
+      "aciklama": "All 33 reclaimed names in the Shadow Archive and all 49 ethics milestones are now shown with an open-licensed image, data chart or editorial plate; the licenses of the new images were verified on their source pages. Image captions are now visible on Ethics Timeline cards, and images without a direct link to the event are marked as 'contextual image' in the caption. Six captions were factually corrected (Declaration of Helsinki, 2024 International Health Regulations, Declaration of Malta, NIH Revitalization Act, Patient Rights Regulation, Porton Down); the license of the Hankey image was corrected and the image restored to its original resolution."
+    },
+    {
+      "tarih": "December 20, 2026",
       "surum": "v2.12.1",
       "baslik": "Full Archive Audit Corrections",
       "aciklama": "Verified findings from a full archive audit against the fixed rules were applied. Isabel Zendal Gómez in the Shadow Archive is now linked to the text and sources of the Bodies of Smallpox Inoculation dossier (a publication based on Galician archival records was added), and the origin of the Balmis children was corrected to match the sources. In the HIV/AIDS dossier, the 'Court Judgment' label on the Doha Declaration source was corrected and a separate source was added for the 2001 withdrawal of the Pretoria lawsuit. The summaries of the Vaccine Memory (Telkihhâne) and Heybeliada Sanatorium dossiers were narrowed to each dossier's shared mechanism, and the Nusret Fişek dossier now notes that the model was never implemented evenly across the country. Four multi-event dossiers received a shared-mechanism record. The term for informed consent in Turkish, person-first language, English date format, TR–EN parity, period-article and State Archives catalog labels, and image year fields were corrected; four of these rules are now checked automatically. Total: 421 dossier sources + 49 milestones = 470 entries.",

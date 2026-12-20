@@ -148,6 +148,9 @@ export function EthicsTimeline({
                           </span>
                         </button>
                         <figcaption className="border-t border-[var(--border)] px-2.5 py-1 font-mono-code text-[10px] text-[var(--ink-muted)]">
+                          <span className="mb-0.5 block font-sans text-[11px] leading-snug text-[var(--ink)]">
+                            {media.caption[locale]}
+                          </span>
                           {formatMediaDateLabel(
                             media.year[locale],
                             media.source[locale],
