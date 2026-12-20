@@ -5,3 +5,16 @@ runConfig:
   minInstances: 0
   maxInstances: 5
   concurrency: 80
+env:
+  - variable: ADVISORY_SMTP_PASS
+    secret: ADVISORY_SMTP_PASS
+    availability:
+      - RUNTIME
+  - variable: ADVISORY_SMTP_USER
+    value: esref@saglikhakki.net
+    availability:
+      - RUNTIME
+  - variable: ADVISORY_FEEDBACK_TO
+    value: bilgi@saglikhakki.net
+    availability:
+      - RUNTIME
